@@ -11,7 +11,7 @@
 - Commits since 1 Sep 2026: 137 (0 credit an AI assistant)
 - Instruction files found (AGENTS.md, CLAUDE.md, Copilot files, skills): 9
 - Dokimi: [intel/dokimi](https://github.com/intel/dokimi) at `f310d2873a`
-- Cost of the measurements: $0.022 reported
+- Cost of the measurements: $0.022
 
 ## Free checks
 
@@ -26,13 +26,13 @@ Dokimi started Claude Code (Haiku) from 15 places in the repo: the root, each fo
 
 - Expected loads (a file applies to its own folder and everything below it): **33 of 33** seen.
 - Loads outside the file's folder: 0.
-- 3 cells were marked "truncated". The model miscopied one character of a marker; the files are far below any size limit. They are counted as reached (backlog B-004).
+- 3 cells were marked "truncated". The model miscopied one character of a marker; the files are far below any size limit. They are counted as reached.
 - `.github/copilot-instructions.md` loaded in 0 of 15 start points. Claude Code does not read Copilot files; this is expected.
 - Cost: $0.022 for 15 probes.
 
 ## Every run
 
-Each run folder holds the exact command, versions, full output and a report. Costs are the price Claude Code reported where Dokimi recorded it; other commands record only the number of calls.
+Each run folder holds the exact command, versions, full output and a report. Cost is the price Claude Code reported, or the number of model calls.
 
 | Run | What it measures | Model | Result | Cost | Tree |
 |---|---|---|---|---|---|
@@ -42,9 +42,9 @@ Each run folder holds the exact command, versions, full output and a report. Cos
 
 The nested AGENTS.md layout works for Claude Code: each folder's rules arrive when work starts there or touches a file there, and stay out of unrelated folders. No change needed for Claude Code. Other assistants were not measured.
 
-## Pull requests
+## Proposed change
 
-None opened.
+None needed.
 
 ## Proof
 

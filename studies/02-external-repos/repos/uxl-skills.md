@@ -11,7 +11,7 @@
 - Commits since 1 Sep 2026: 9 (0 credit an AI assistant)
 - Instruction files found (AGENTS.md, CLAUDE.md, Copilot files, skills): 12
 - Dokimi: [intel/dokimi](https://github.com/intel/dokimi) at `f310d2873a`
-- Cost of the measurements: $4.42 reported; 313 more model calls, price not recorded; 1 run(s) without a call count
+- Cost of the measurements: $4.42 + 313 model calls
 
 ## Free checks
 
@@ -27,7 +27,7 @@ These run without any model calls.
 **Reach.** The repo's CLAUDE.md tells the assistant to read AGENTS.md but does not import it. When a CLAUDE.md exists, Claude Code does not load AGENTS.md on its own.
 
 - As shipped: AGENTS.md reached Claude Code at **0 of 5** start points ([B1-reach-claude-haiku](../proof/uxl-skills/runs/B1-reach-claude-haiku__20261201T221617Z/REPORT.md)).
-- With one line, `@AGENTS.md`, added to CLAUDE.md: 3 of 5 ([B1b-reach-claude-with-at-import](../proof/uxl-skills/runs/B1b-reach-claude-with-at-import__20261201T222307Z/REPORT.md)). The two misses start inside `.github/`; a repeat gave 0 of 2 there ([B1c-repeat-cwd-github](../proof/uxl-skills/runs/B1c-repeat-cwd-github__20261201T222332Z/REPORT.md)). Claude Code's documentation says a file imported from outside the start folder needs a one-time approval; Dokimi's fresh test setup never gives it, so those cells were not measured (backlog G-007).
+- With one line, `@AGENTS.md`, added to CLAUDE.md: 3 of 5 ([B1b-reach-claude-with-at-import](../proof/uxl-skills/runs/B1b-reach-claude-with-at-import__20261201T222307Z/REPORT.md)). The two misses start inside `.github/`; a repeat gave 0 of 2 there ([B1c-repeat-cwd-github](../proof/uxl-skills/runs/B1c-repeat-cwd-github__20261201T222332Z/REPORT.md)). Claude Code's documentation says a file imported from outside the start folder needs a one-time approval; Dokimi's fresh test setup never gives it, so those cells were not measured.
 - The free `repo budget` check had already warned about this before any paid run (see Free checks).
 
 **Real loading.** The repo's 33 eval prompts all say "Use $skill to ...", so they only test a skill after it is named. With the skill name removed, real Claude Code was asked each request once:
@@ -38,17 +38,17 @@ These run without any model calls.
 | Haiku, 10 turns | 9 of 33 (27%) | 2 | $0.170 |
 | Sonnet, 10 turns | 25 of 33 (76%) | 6 | $2.07 |
 
-The 3-turn run is not valid: 23 of 33 runs hit the turn limit, 16 of them before loading any skill (backlog G-008).
+The 3-turn run is not valid: 23 of 33 runs hit the turn limit, 16 of them before loading any skill.
 
 **Routing** (the model sees only the 8 skill descriptions and picks one; Haiku, 3 repeats): 87 of 99 picks right. uxl-sycl-build-debug kept 6 of 12 of its own requests; the rest went to the oneMath and oneDNN skills, whose descriptions also cover link and runtime errors. A container CPU-limit slowdown went to uxl-onetbb instead of uxl-performance-validation (3 of 12 picks for that skill's requests went elsewhere).
 
-**Fix tried on a fork branch, then measured again:**
+**Proposed change, measured again:**
 
 | Change | Routing (Haiku, 3 repeats) | Real loading (Sonnet) |
 |---|---|---|
 | As shipped | 87 of 99 | 25 of 33 |
 | Boundary sentences for build-debug and for the container case | 88 of 99 | not run |
-| Container sentence only (the commit upstream PR #26 was opened from) | 93 of 99 | 24 of 33 |
+| Container sentence only (as proposed in PR #26) | 93 of 99 | 24 of 33 |
 
 With the container sentence, uxl-performance-validation kept 12 of 12 of its requests in routing. Real loading did not change (25 vs 24 of 33, one run each).
 
@@ -56,46 +56,40 @@ With the container sentence, uxl-performance-validation kept 12 of 12 of its req
 
 ## Every run
 
-Each run folder holds the exact command, versions, full output and a report. Costs are the price Claude Code reported where Dokimi recorded it; other commands record only the number of calls.
+Each run folder holds the exact command, versions, full output and a report. Cost is the price Claude Code reported, or the number of model calls.
 
 | Run | What it measures | Model | Result | Cost | Tree |
 |---|---|---|---|---|---|
 | [B1-reach-claude-haiku](../proof/uxl-skills/runs/B1-reach-claude-haiku__20261201T221617Z/REPORT.md) | Reach: which guidance files Claude Code actually loads | haiku | 5 loaded, 0 marked truncated, 15 not loaded over 5 start points | $0.004 | pinned |
-| [B1b-reach-claude-with-at-import](../proof/uxl-skills/runs/B1b-reach-claude-with-at-import__20261201T222307Z/REPORT.md) | Reach: which guidance files Claude Code actually loads | haiku | 8 loaded, 0 marked truncated, 12 not loaded over 5 start points | $0.006 | patched copy: CLAUDE.md imports @AGENTS.md |
-| [B1c-repeat-cwd-github](../proof/uxl-skills/runs/B1c-repeat-cwd-github__20261201T222332Z/REPORT.md) | Reach: which guidance files Claude Code actually loads | haiku | 2 loaded, 0 marked truncated, 6 not loaded over 2 start points | $0.002 | repeat of the 2 surprising cells |
+| [B1b-reach-claude-with-at-import](../proof/uxl-skills/runs/B1b-reach-claude-with-at-import__20261201T222307Z/REPORT.md) | Reach: which guidance files Claude Code actually loads | haiku | 8 loaded, 0 marked truncated, 12 not loaded over 5 start points | $0.006 | with the proposed change |
+| [B1c-repeat-cwd-github](../proof/uxl-skills/runs/B1c-repeat-cwd-github__20261201T222332Z/REPORT.md) | Reach: which guidance files Claude Code actually loads | haiku | 2 loaded, 0 marked truncated, 6 not loaded over 2 start points | $0.002 | with the proposed change |
 | [C1-routing-lexical](../proof/uxl-skills/runs/C1-routing-lexical__20261202T004641Z/REPORT.md) | Routing floor: word overlap only (free) | - | 6 skills drew other skills' requests on shared words | free | pinned |
-| [C2-routing-haiku-reps3](../proof/uxl-skills/runs/C2-routing-haiku-reps3__20261202T004651Z/REPORT.md) | Routing: which skill a model picks from the descriptions alone | haiku | 87 of 99 picks right (88%); agreement across repeats 0.98 | 99 model calls, price not recorded | pinned |
+| [C2-routing-haiku-reps3](../proof/uxl-skills/runs/C2-routing-haiku-reps3__20261202T004651Z/REPORT.md) | Routing: which skill a model picks from the descriptions alone | haiku | 87 of 99 picks right (88%); agreement across repeats 0.98 | 99 model calls | pinned |
 | [C2a-routing-estimate](../proof/uxl-skills/runs/C2a-routing-estimate__20261202T004642Z/REPORT.md) | Cost estimate (free) | haiku | estimate only, no model calls | free | pinned |
 | [C3-trigger-probe-haiku](../proof/uxl-skills/runs/C3-trigger-probe-haiku__20261202T005041Z/REPORT.md) | Real loading: does Claude Code load the right skill | haiku | right skill 8 of 33, wrong skill 3; 23 runs hit the 3-turn limit | $0.117 | pinned |
 | [C3b-trigger-probe-haiku-turns10](../proof/uxl-skills/runs/C3b-trigger-probe-haiku-turns10__20261202T005222Z/REPORT.md) | Real loading: does Claude Code load the right skill | haiku | right skill 9 of 33, wrong skill 2; 1 run hit the 10-turn limit | $0.170 | pinned |
 | [C3c-trigger-probe-sonnet-turns10](../proof/uxl-skills/runs/C3c-trigger-probe-sonnet-turns10__20261202T005518Z/REPORT.md) | Real loading: does Claude Code load the right skill | sonnet | right skill 25 of 33, wrong skill 6 | $2.07 | pinned |
-| [C4-skill-coverage-onemath](../proof/uxl-skills/runs/C4-skill-coverage-onemath__20261202T005759Z/REPORT.md) | Eval coverage: do the skill's own evals check what it asks for | sonnet | 14 of 34 requirements have an eval check | 2 model calls, price not recorded | pinned |
-| [C4-skill-coverage-smoke-onemath](../proof/uxl-skills/runs/C4-skill-coverage-smoke-onemath__20261202T005745Z/REPORT.md) | Eval coverage: do the skill's own evals check what it asks for | sonnet | stopped early: the dollar cap cannot price this model (backlog G-009) | not recorded | pinned |
-| [C4-skill-coverage-uxl-oneccl](../proof/uxl-skills/runs/C4-skill-coverage-uxl-oneccl__20261202T005820Z/REPORT.md) | Eval coverage: do the skill's own evals check what it asks for | sonnet | 20 of 31 requirements have an eval check | 2 model calls, price not recorded | pinned |
-| [C4-skill-coverage-uxl-onedal](../proof/uxl-skills/runs/C4-skill-coverage-uxl-onedal__20261202T005835Z/REPORT.md) | Eval coverage: do the skill's own evals check what it asks for | sonnet | 15 of 31 requirements have an eval check | 2 model calls, price not recorded | pinned |
-| [C4-skill-coverage-uxl-onednn](../proof/uxl-skills/runs/C4-skill-coverage-uxl-onednn__20261202T005848Z/REPORT.md) | Eval coverage: do the skill's own evals check what it asks for | sonnet | 20 of 31 requirements have an eval check | 2 model calls, price not recorded | pinned |
-| [C4-skill-coverage-uxl-onedpl](../proof/uxl-skills/runs/C4-skill-coverage-uxl-onedpl__20261202T005903Z/REPORT.md) | Eval coverage: do the skill's own evals check what it asks for | sonnet | 20 of 31 requirements have an eval check | 2 model calls, price not recorded | pinned |
-| [C4-skill-coverage-uxl-onetbb](../proof/uxl-skills/runs/C4-skill-coverage-uxl-onetbb__20261202T005916Z/REPORT.md) | Eval coverage: do the skill's own evals check what it asks for | sonnet | 27 of 40 requirements have an eval check | 2 model calls, price not recorded | pinned |
-| [C4-skill-coverage-uxl-performance-validation](../proof/uxl-skills/runs/C4-skill-coverage-uxl-performance-validation__20261202T005935Z/REPORT.md) | Eval coverage: do the skill's own evals check what it asks for | sonnet | 23 of 33 requirements have an eval check | 2 model calls, price not recorded | pinned |
-| [C4-skill-coverage-uxl-sycl-build-debug](../proof/uxl-skills/runs/C4-skill-coverage-uxl-sycl-build-debug__20261202T005949Z/REPORT.md) | Eval coverage: do the skill's own evals check what it asks for | sonnet | 19 of 33 requirements have an eval check | 2 model calls, price not recorded | pinned |
-| [C5-routing-haiku-reps3-after-boundaries](../proof/uxl-skills/runs/C5-routing-haiku-reps3-after-boundaries__20261202T182830Z/REPORT.md) | Routing: which skill a model picks from the descriptions alone | haiku | 88 of 99 picks right (89%); agreement across repeats 0.98 | 99 model calls, price not recorded | fork branch implicit-trigger-evals, same queries as C2 |
-| [C5b-routing-haiku-reps3-container-only](../proof/uxl-skills/runs/C5b-routing-haiku-reps3-container-only__20261202T183442Z/REPORT.md) | Routing: which skill a model picks from the descriptions alone | haiku | 93 of 99 picks right (94%); agreement across repeats 1.00 | 99 model calls, price not recorded | fork branch implicit-trigger-evals after dropping the build-debug sentence |
-| [C6-trigger-probe-sonnet-turns10-branch](../proof/uxl-skills/runs/C6-trigger-probe-sonnet-turns10-branch__20261202T190945Z/REPORT.md) | Real loading: does Claude Code load the right skill | sonnet | right skill 24 of 33, wrong skill 7 | $2.05 | fork branch implicit-trigger-evals; compare C3c |
+| [C4-skill-coverage-onemath](../proof/uxl-skills/runs/C4-skill-coverage-onemath__20261202T005759Z/REPORT.md) | Eval coverage: do the skill's own evals check what it asks for | sonnet | 14 of 34 requirements have an eval check | 2 model calls | pinned |
+| [C4-skill-coverage-smoke-onemath](../proof/uxl-skills/runs/C4-skill-coverage-smoke-onemath__20261202T005745Z/REPORT.md) | Eval coverage: do the skill's own evals check what it asks for | sonnet | stopped early: Dokimi's dollar cap cannot price this model | - | pinned |
+| [C4-skill-coverage-uxl-oneccl](../proof/uxl-skills/runs/C4-skill-coverage-uxl-oneccl__20261202T005820Z/REPORT.md) | Eval coverage: do the skill's own evals check what it asks for | sonnet | 20 of 31 requirements have an eval check | 2 model calls | pinned |
+| [C4-skill-coverage-uxl-onedal](../proof/uxl-skills/runs/C4-skill-coverage-uxl-onedal__20261202T005835Z/REPORT.md) | Eval coverage: do the skill's own evals check what it asks for | sonnet | 15 of 31 requirements have an eval check | 2 model calls | pinned |
+| [C4-skill-coverage-uxl-onednn](../proof/uxl-skills/runs/C4-skill-coverage-uxl-onednn__20261202T005848Z/REPORT.md) | Eval coverage: do the skill's own evals check what it asks for | sonnet | 20 of 31 requirements have an eval check | 2 model calls | pinned |
+| [C4-skill-coverage-uxl-onedpl](../proof/uxl-skills/runs/C4-skill-coverage-uxl-onedpl__20261202T005903Z/REPORT.md) | Eval coverage: do the skill's own evals check what it asks for | sonnet | 20 of 31 requirements have an eval check | 2 model calls | pinned |
+| [C4-skill-coverage-uxl-onetbb](../proof/uxl-skills/runs/C4-skill-coverage-uxl-onetbb__20261202T005916Z/REPORT.md) | Eval coverage: do the skill's own evals check what it asks for | sonnet | 27 of 40 requirements have an eval check | 2 model calls | pinned |
+| [C4-skill-coverage-uxl-performance-validation](../proof/uxl-skills/runs/C4-skill-coverage-uxl-performance-validation__20261202T005935Z/REPORT.md) | Eval coverage: do the skill's own evals check what it asks for | sonnet | 23 of 33 requirements have an eval check | 2 model calls | pinned |
+| [C4-skill-coverage-uxl-sycl-build-debug](../proof/uxl-skills/runs/C4-skill-coverage-uxl-sycl-build-debug__20261202T005949Z/REPORT.md) | Eval coverage: do the skill's own evals check what it asks for | sonnet | 19 of 33 requirements have an eval check | 2 model calls | pinned |
+| [C5-routing-haiku-reps3-after-boundaries](../proof/uxl-skills/runs/C5-routing-haiku-reps3-after-boundaries__20261202T182830Z/REPORT.md) | Routing: which skill a model picks from the descriptions alone | haiku | 88 of 99 picks right (89%); agreement across repeats 0.98 | 99 model calls | with the proposed change |
+| [C5b-routing-haiku-reps3-container-only](../proof/uxl-skills/runs/C5b-routing-haiku-reps3-container-only__20261202T183442Z/REPORT.md) | Routing: which skill a model picks from the descriptions alone | haiku | 93 of 99 picks right (94%); agreement across repeats 1.00 | 99 model calls | with the proposed change |
+| [C6-trigger-probe-sonnet-turns10-branch](../proof/uxl-skills/runs/C6-trigger-probe-sonnet-turns10-branch__20261202T190945Z/REPORT.md) | Real loading: does Claude Code load the right skill | sonnet | right skill 24 of 33, wrong skill 7 | $2.05 | with the proposed change |
 
 ## What it means for the maintainers
 
 Claude Code users of this repo were not getting AGENTS.md, the file the maintainers treat as canonical; a one-line import fixes it. The evals cannot catch a skill that fails to load, because every prompt names its skill; prompts without the name do. Smaller models load these skills much less often than larger ones, so short "use when" descriptions are worth testing. Overlaps between the build-debug skill and the library skills need a stated boundary, or evals that accept either skill.
 
-## Pull requests
+## Proposed change
 
-States checked on 5 Dec 2026.
-
-| Pull request | Where | State | Change |
-|---|---|---|---|
-| [uxlfoundation/skills#25](https://github.com/uxlfoundation/skills/pull/25) | upstream | open | CLAUDE.md: import AGENTS.md so Claude Code loads it |
-| [uxlfoundation/skills#26](https://github.com/uxlfoundation/skills/pull/26) | upstream | open | skills: implicit trigger prompts; container CPU-limit slowdowns go to uxl-performance-validation |
-| [vchamarthi/uxl-skills#1](https://github.com/vchamarthi/uxl-skills/pull/1) | fork | open, draft | same change as upstream #25 |
-| [vchamarthi/uxl-skills#2](https://github.com/vchamarthi/uxl-skills/pull/2) | fork | open, draft | same change as upstream #26 |
+- [uxlfoundation/skills#25](https://github.com/uxlfoundation/skills/pull/25): CLAUDE.md: import AGENTS.md so Claude Code loads it
+- [uxlfoundation/skills#26](https://github.com/uxlfoundation/skills/pull/26): skills: implicit trigger prompts; container CPU-limit slowdowns go to uxl-performance-validation
 
 ## Proof
 
@@ -103,6 +97,5 @@ States checked on 5 Dec 2026.
 - Lab report: [../proof/uxl-skills/LAB_REPORT.md](../proof/uxl-skills/LAB_REPORT.md)
 - Free check outputs: [../proof/uxl-skills/00-context/](../proof/uxl-skills/00-context/)
 - Phase notes: [../proof/uxl-skills/PHASE-C-skills.md](../proof/uxl-skills/PHASE-C-skills.md)
-- PR drafts as written before opening: [../proof/uxl-skills/pr-drafts/](../proof/uxl-skills/pr-drafts/)
 
 Terms used here are explained in the [study README](../README.md#terms).

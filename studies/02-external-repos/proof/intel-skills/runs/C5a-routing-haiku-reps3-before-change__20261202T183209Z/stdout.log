@@ -1,4 +1,4 @@
-OK Saved all-vs-all routing: <lab>/intel-skills/runs/C5a-routing-haiku-reps3-fork-main-before__20261202T183209Z/routing.json
+OK Saved all-vs-all routing: <lab>/intel-skills/runs/C5a-routing-haiku-reps3-before-change__20261202T183209Z/routing.json
 all-vs-all: 40 skills in the field, 44 queries over 12 skills with queries
 lexical: dpnp-troubleshooting picked for 3 of 41 sibling queries (from dpnp-memory, dpnp-migration, dpnp-quickstart)
 lexical: openvino-gpu-run picked for 3 of 40 sibling queries (from ai-inference-deploy)

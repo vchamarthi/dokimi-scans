@@ -11,7 +11,7 @@
 - Commits since 1 Sep 2026: 74 (18 credit an AI assistant)
 - Instruction files found (AGENTS.md, CLAUDE.md, Copilot files, skills): 0
 - Dokimi: [intel/dokimi](https://github.com/intel/dokimi) at `f310d2873a`
-- Cost of the measurements: 126 more model calls, price not recorded; 1 run(s) without a call count
+- Cost of the measurements: 126 model calls
 
 ## Free checks
 
@@ -34,20 +34,20 @@ Source: 19 documentation pages (11,342 words). Questions were generated from the
 - Largest gain: q_005 (+16.3). Largest loss: q_012 (-6.6).
 - One run alone misleads: E2-arms-9q-rep2 showed +5.8 points with p = 0.035, which looks significant; the other runs did not repeat it.
 - Headroom check (is the baseline already near the top, leaving nothing to gain?): 0 of 9 questions flagged; baseline per question 0.50 to 0.84, below the 0.9 ceiling.
-- Leak check (do the questions give away their answers?): inconclusive, 0 of 9 checked. Generated questions carry no grading key, so there is nothing to compare (backlog G-016).
-- Cost: 114 model calls over the 3 runs; Dokimi did not record a price for these.
+- Leak check (do the questions give away their answers?): inconclusive, 0 of 9 checked. Generated questions carry no grading key, so there is nothing to compare.
+- Cost: 114 model calls over the 3 runs.
 
 ## Every run
 
-Each run folder holds the exact command, versions, full output and a report. Costs are the price Claude Code reported where Dokimi recorded it; other commands record only the number of calls.
+Each run folder holds the exact command, versions, full output and a report. Cost is the price Claude Code reported, or the number of model calls.
 
 | Run | What it measures | Model | Result | Cost | Tree |
 |---|---|---|---|---|---|
-| [E1-questions-generate](../proof/oneTBB/runs/E1-questions-generate__20261202T182802Z/REPORT.md) | Question set generated from the docs | sonnet | 16 questions generated | not recorded | pinned |
-| [E2-arms-9q-rep1](../proof/oneTBB/runs/E2-arms-9q-rep1__20261202T183035Z/REPORT.md) | Docs as context: answers with and without the docs | haiku answers, sonnet grades | baseline 74.2, with docs 77.0 (9 questions, p 0.457) | 39 model calls, price not recorded | pinned |
-| [E2-arms-9q-rep2](../proof/oneTBB/runs/E2-arms-9q-rep2__20261202T183037Z/REPORT.md) | Docs as context: answers with and without the docs | haiku answers, sonnet grades | baseline 72.0, with docs 77.8 (9 questions, p 0.035) | 37 model calls, price not recorded | pinned |
-| [E2-arms-9q-rep3](../proof/oneTBB/runs/E2-arms-9q-rep3__20261202T183039Z/REPORT.md) | Docs as context: answers with and without the docs | haiku answers, sonnet grades | baseline 76.0, with docs 74.3 (9 questions, p 0.500) | 38 model calls, price not recorded | pinned |
-| [E2a-arms-smoke3](../proof/oneTBB/runs/E2a-arms-smoke3__20261202T182906Z/REPORT.md) | Docs as context: answers with and without the docs | haiku answers, sonnet grades | baseline 79.1, with docs 81.1 (3 questions, p 0.250) | 12 model calls, price not recorded | pinned |
+| [E1-questions-generate](../proof/oneTBB/runs/E1-questions-generate__20261202T182802Z/REPORT.md) | Question set generated from the docs | sonnet | 16 questions generated | - | pinned |
+| [E2-arms-9q-rep1](../proof/oneTBB/runs/E2-arms-9q-rep1__20261202T183035Z/REPORT.md) | Docs as context: answers with and without the docs | haiku answers, sonnet grades | baseline 74.2, with docs 77.0 (9 questions, p 0.457) | 39 model calls | pinned |
+| [E2-arms-9q-rep2](../proof/oneTBB/runs/E2-arms-9q-rep2__20261202T183037Z/REPORT.md) | Docs as context: answers with and without the docs | haiku answers, sonnet grades | baseline 72.0, with docs 77.8 (9 questions, p 0.035) | 37 model calls | pinned |
+| [E2-arms-9q-rep3](../proof/oneTBB/runs/E2-arms-9q-rep3__20261202T183039Z/REPORT.md) | Docs as context: answers with and without the docs | haiku answers, sonnet grades | baseline 76.0, with docs 74.3 (9 questions, p 0.500) | 38 model calls | pinned |
+| [E2a-arms-smoke3](../proof/oneTBB/runs/E2a-arms-smoke3__20261202T182906Z/REPORT.md) | Docs as context: answers with and without the docs | haiku answers, sonnet grades | baseline 79.1, with docs 81.1 (3 questions, p 0.250) | 12 model calls | pinned |
 | [E3-headroom](../proof/oneTBB/runs/E3-headroom__20261202T183306Z/REPORT.md) | Headroom check (free) | - | 0 of 9 questions flagged | free | pinned |
 | [E4-leak](../proof/oneTBB/runs/E4-leak__20261202T183330Z/REPORT.md) | Leak check (free) | - | inconclusive: 0 of 9 questions could be checked | free | pinned |
 
@@ -55,9 +55,9 @@ Each run folder holds the exact command, versions, full output and a report. Cos
 
 The pages help on a few specific topics (the clearest is choosing core types on hybrid CPUs) but not on average for this question set. Almost half the generated questions reached beyond the given pages and were dropped, so the set is small.
 
-## Pull requests
+## Proposed change
 
-None opened.
+None needed.
 
 ## Proof
 

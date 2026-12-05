@@ -20,8 +20,6 @@ Placeholders (see build.py for the full list):
 # commit date and the NVIDIA snapshot date recorded in proof/.
 SCAN_DATE = "2 December 2026"
 
-# The draft pull request on a public fork that holds the scanner fixes.
-FIX_PR_URL = "https://github.com/vchamarthi/dokimi/pull/106"
 
 VENDORS = [
     {

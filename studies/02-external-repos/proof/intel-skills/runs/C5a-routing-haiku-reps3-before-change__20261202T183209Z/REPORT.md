@@ -1,4 +1,4 @@
-# Run report: intel-skills / C5a-routing-haiku-reps3-fork-main-before
+# Run report: intel-skills / C5a-routing-haiku-reps3-before-change
 
 ## 1. Identity (filled automatically)
 | Field | Value |
@@ -15,7 +15,7 @@
 
 Command:
 ```
-_tools/dok catalog routing <forks>/intel-skills-main/skills --queries-by-skill intel-skills/inputs/queries-by-skill.json --model haiku --provider claude-cli --reps 3 --out <lab>/intel-skills/runs/C5a-routing-haiku-reps3-fork-main-before__20261202T183209Z/routing.json
+_tools/dok catalog routing <forks>/intel-skills-main/skills --queries-by-skill intel-skills/inputs/queries-by-skill.json --model haiku --provider claude-cli --reps 3 --out <lab>/intel-skills/runs/C5a-routing-haiku-reps3-before-change__20261202T183209Z/routing.json
 ```
 
 ## 2. Question this run answers

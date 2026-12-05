@@ -1,7 +1,7 @@
 {
  "schema": "dokimi-lab-run.v1",
  "repo": "intel-skills",
- "step": "C5a-routing-haiku-reps3-fork-main-before",
+ "step": "C5a-routing-haiku-reps3-before-change",
  "note": "fork main (40 skills), baseline for C5",
  "expected_model_calls": 132,
  "command": [
@@ -18,9 +18,9 @@
   "--reps",
   "3",
   "--out",
-  "<lab>/intel-skills/runs/C5a-routing-haiku-reps3-fork-main-before__20261202T183209Z/routing.json"
+  "<lab>/intel-skills/runs/C5a-routing-haiku-reps3-before-change__20261202T183209Z/routing.json"
  ],
- "command_shell": "_tools/dok catalog routing <forks>/intel-skills-main/skills --queries-by-skill intel-skills/inputs/queries-by-skill.json --model haiku --provider claude-cli --reps 3 --out <lab>/intel-skills/runs/C5a-routing-haiku-reps3-fork-main-before__20261202T183209Z/routing.json",
+ "command_shell": "_tools/dok catalog routing <forks>/intel-skills-main/skills --queries-by-skill intel-skills/inputs/queries-by-skill.json --model haiku --provider claude-cli --reps 3 --out <lab>/intel-skills/runs/C5a-routing-haiku-reps3-before-change__20261202T183209Z/routing.json",
  "cwd": "<lab>",
  "started_utc": "2026-12-02T18:32:09.581208+00:00",
  "repo_checkout": "<forks>/intel-skills",

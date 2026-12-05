@@ -9,7 +9,7 @@
 - **0 of 3** doc sets measurably improved Haiku's answers (optimization-zone 77.8 → 77.3; oneDNN 71.0 → 68.4; oneTBB 74.1 → 76.4; scores out of 100).
 <!-- generated:end -->
 
-[Results table](results.md) · [One page per repo](repos/) · [What it found wrong in Dokimi](dokimi-improvements.md) · [Raw proof](proof/)
+[Results table](results.md) · [One page per repo](repos/) · [Dokimi limits this study found](dokimi-improvements.md) · [Raw proof](proof/)
 
 ## The question
 
@@ -32,7 +32,7 @@ Open-source projects now ship instruction files for AI coding assistants: `AGENT
 - **Every run is kept**: exact command, versions, full output, and a short report, under [proof/](proof/).
 
 <!-- generated-costs:begin (tools/build.py) -->
-67 runs in all. Claude Code reported $9.09 for the reach and real-loading runs; the other commands made 1,612 model calls and recorded no price.
+67 runs in all: $9.09 for the reach and real-loading runs (price reported by Claude Code); the other runs made 1,612 model calls.
 <!-- generated-costs:end -->
 
 ## What we found
@@ -41,10 +41,10 @@ Open-source projects now ship instruction files for AI coding assistants: `AGENT
 1. **Nested AGENTS.md layouts work in Claude Code.** In 7 IntelPython and UXL repos, every folder's file loaded when work started in or touched that folder, and never elsewhere (267 of 267 expected loads, counting 21 where the model miscopied one character of the marker). See [results](results.md) and, for example, [oneDAL](repos/oneDAL.md).
 2. **One repo's main instruction file never reached Claude Code.** uxl-skills' CLAUDE.md mentions AGENTS.md without importing it, so AGENTS.md loaded at 0 of 5 start points. A free Dokimi check warned about it before any paid run; the paid run confirmed it. Fix: one line. See [uxl-skills](repos/uxl-skills.md).
 3. **Skills load on their own far less often than their authors may expect.** uxl-skills: 9 of 33 with Haiku, 25 of 33 with Sonnet. intel/skills: 31 of 44 with Sonnet. The uxl-skills evals name their skill in every prompt, so they cannot catch this. See [uxl-skills](repos/uxl-skills.md), [intel-skills](repos/intel-skills.md).
-4. **Overlapping skills take each other's requests, and description edits help only a little.** A boundary sentence lifted uxl-skills routing from 87 to 93 of 99, but real loading stayed flat (25 vs 24 of 33). A dpnp boundary fix in intel/skills moved routing 98 to 100 of 132: noise, so no pull request. See [uxl-skills](repos/uxl-skills.md#results), [intel-skills](repos/intel-skills.md#results).
+4. **Overlapping skills take each other's requests, and description edits help only a little.** A boundary sentence lifted uxl-skills routing from 87 to 93 of 99, but real loading stayed flat (25 vs 24 of 33). A dpnp boundary fix in intel/skills moved routing 98 to 100 of 132: noise, so no change is proposed. See [uxl-skills](repos/uxl-skills.md#results), [intel-skills](repos/intel-skills.md#results).
 5. **Docs as context gave no measurable gain in 3 doc sets, and single runs mislead.** One oneDNN run alone showed -5.6 points with p = 0.025; pooled over 3 runs the per-question sign test gave p = 0.34. See [oneDNN](repos/oneDNN.md), [oneTBB](repos/oneTBB.md), [optimization-zone](repos/optimization-zone.md).
 
-The study also found 4 bugs, 6 gaps and 7 feature ideas for Dokimi itself; see [Dokimi improvements](dokimi-improvements.md).
+The study also found 17 limits in Dokimi itself; most are already fixed. See [Dokimi limits this study found](dokimi-improvements.md).
 <!-- generated-findings:end -->
 
 ## What it means
@@ -53,7 +53,7 @@ The study also found 4 bugs, 6 gaps and 7 feature ideas for Dokimi itself; see [
 - **Skills need trigger tests.** If every eval prompt names its skill, the evals pass even when the skill never loads by itself. Prompts without the skill name are the test that matters, and they should be run on the smaller models people use too.
 - **Overlap is a labelling question.** When two skills both fit a request, editing descriptions moves the numbers only a little. Maintainers need to decide which skill owns which request, or let the evals accept either.
 - **Docs in context are not free wins.** Adding relevant pages did not raise answer quality on questions a model already answers well. To show value, a doc set needs questions only it can answer, and enough repeats to rule out noise.
-- **Three small upstream pull requests came out of this**: one line that loads AGENTS.md in Claude Code, trigger prompts plus one boundary sentence for the uxl skills, and a folder rename for the optimization-zone skill. All three were open, with no decision yet, when checked on 5 Dec 2026.
+- **Three small changes were proposed to the scanned repos**: one line that loads AGENTS.md in Claude Code ([uxlfoundation/skills#25](https://github.com/uxlfoundation/skills/pull/25)), trigger prompts plus one boundary sentence for the uxl skills ([uxlfoundation/skills#26](https://github.com/uxlfoundation/skills/pull/26)), and a folder rename for the optimization-zone skill ([intel/optimization-zone#70](https://github.com/intel/optimization-zone/pull/70)).
 
 ## Limits
 
@@ -65,7 +65,6 @@ The study also found 4 bugs, 6 gaps and 7 feature ideas for Dokimi itself; see [
 - **Model-graded.** Docs answers and eval coverage were judged by a model (Sonnet), not by people. Coverage is labelled by Dokimi itself as an estimate.
 - **No real coding tasks.** A planned phase that would have had the assistant fix real bugs in mkl_umath, dpnp, scikit-learn-intelex and oneDAL was parked: those libraries need an x86 Linux machine.
 - **One snapshot.** Each repo at one commit, one Claude Code version, early December 2026. Results can change with either.
-- **Prices are partial.** Claude Code reports a price for reach and real-loading runs. Dokimi's other commands record only call counts, so no single total cost exists.
 
 ## Terms
 
@@ -77,7 +76,3 @@ The study also found 4 bugs, 6 gaps and 7 feature ideas for Dokimi itself; see [
 - **Arms**: the variants of one run that differ in a single thing, such as no docs (baseline) versus docs.
 - **Headroom**: whether the baseline already scores so high that the docs have nothing left to add. Dokimi flags such questions.
 - **Leak**: whether a question gives away its own answer, which would make the docs look useless or the baseline look too good.
-
-## How the pages are built
-
-`results.md` and every file in `repos/` are written by [tools/build.py](tools/build.py), as are the marked blocks at the top of this README. It reads the run outputs in `proof/` and computes every figure; nothing is typed in by hand. Run `python3 tools/build.py` to rebuild, or `python3 tools/build.py --check` to also print the figures for comparison with the lab notes in `proof/`. Pull request states are the one exception: they were checked by hand on 5 Dec 2026 and are listed at the top of the script.

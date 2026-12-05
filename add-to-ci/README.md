@@ -123,5 +123,5 @@ release-notes  ok
   - the "unused file" rule, for files that are kept on purpose;
   - the "trigger wording" rule.
 
-  Fixes are proposed in [a draft pull request](https://github.com/vchamarthi/dokimi/pull/106) and aren't in a Dokimi release yet. Warnings never fail the check, so these false alarms won't block a merge.
+  A fix is in progress in Dokimi. Warnings never fail the check, so these false alarms won't block a merge.
 - The free scan checks the files themselves. It doesn't run an AI assistant. To measure whether an assistant actually loads or benefits from a skill, see the paid measurements in the [external repos study](../studies/02-external-repos/).

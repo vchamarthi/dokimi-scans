@@ -26,7 +26,7 @@ AI coding assistants follow files written by people: **skills** (`SKILL.md`) and
 
 ![Guidance reach, skill loading and docs as context across 15 external repos](assets/external-repos.svg)
 
-→ [Study overview](studies/02-external-repos/) · [All 15 repos](studies/02-external-repos/results.md) · [What it found wrong in Dokimi](studies/02-external-repos/dokimi-improvements.md)
+→ [Study overview](studies/02-external-repos/) · [All 15 repos](studies/02-external-repos/results.md)
 
 ## Read with care
 
@@ -55,11 +55,10 @@ studies/
   02-external-repos/           README → results → one page per repo → proof/
 add-to-ci/                     paste-ready GitHub Actions template for the free scan
 reproduce/                     pinned commits and rerun instructions
-assets/                        these infographics and the script that draws them
+assets/                        the infographics
 site/index.html                one-page visual summary (download and open in a browser)
 ```
 
-Study pages are generated from the proof files by scripts, so their numbers aren't typed by hand. The infographics are drawn by a script from the same ledgers and pages.
 
 ## About the content
 

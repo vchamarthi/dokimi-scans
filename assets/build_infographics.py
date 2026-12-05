@@ -142,7 +142,7 @@ def signal_noise():
         x += w
     cards = [
         ("765 of 943", "false alarms came from two rules:", "\"unused file\" 512, \"trigger wording\" 253"),
-        ("5,036 → 4,502", "flags on the same files after Dokimi fixes", "(draft pull request, not yet released)"),
+        ("5,036 → 4,502", "flags on the same files after Dokimi fixes", "(fix in progress in Dokimi)"),
         ("A person still judges", "a flag is a lead, not a verdict: the top false", "alarm advised deleting files vendors need"),
     ]
     for i, (big, l1, l2) in enumerate(cards):

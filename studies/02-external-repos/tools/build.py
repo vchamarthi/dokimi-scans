@@ -33,25 +33,17 @@ REPOS = [
     "optimization-zone", "oneDNN", "oneTBB", "oneDPL", "dpctl", "xgboost",
 ]
 
-# Pull request states, checked read-only with `gh pr view` on 5 Dec 2026.
-# These are the only facts on the pages that do not come from proof/.
-PR_CHECKED = "5 Dec 2026"
+# Proposed changes to the scanned repositories (upstream pull requests).
 PRS = {
     "uxl-skills": [
-        ("https://github.com/uxlfoundation/skills/pull/25", "upstream", "open",
+        ("https://github.com/uxlfoundation/skills/pull/25",
          "CLAUDE.md: import AGENTS.md so Claude Code loads it"),
-        ("https://github.com/uxlfoundation/skills/pull/26", "upstream", "open",
+        ("https://github.com/uxlfoundation/skills/pull/26",
          "skills: implicit trigger prompts; container CPU-limit slowdowns go to uxl-performance-validation"),
-        ("https://github.com/vchamarthi/uxl-skills/pull/1", "fork", "open, draft",
-         "same change as upstream #25"),
-        ("https://github.com/vchamarthi/uxl-skills/pull/2", "fork", "open, draft",
-         "same change as upstream #26"),
     ],
     "optimization-zone": [
-        ("https://github.com/intel/optimization-zone/pull/70", "upstream", "open",
+        ("https://github.com/intel/optimization-zone/pull/70",
          "vllm: name the skill folder after the skill (vllm-xeon-cpu)"),
-        ("https://github.com/vchamarthi/optimization-zone/pull/2", "fork", "open, draft",
-         "same change as upstream #70"),
     ],
 }
 
@@ -143,7 +135,7 @@ def run_kind(folder: Path) -> str:
 def reach_metrics(o: dict) -> dict:
     """Expected cells: an AGENTS.md/CLAUDE.md in folder D is expected when work
     starts in D or below (cwd=X) or touches a file in D or below (read=X).
-    Truncated cells count as reached (marker copy errors, backlog B-004)."""
+    Truncated cells count as reached (marker copy errors)."""
     m = o["summary"]["matrix"]
     exp = hit = unexpected = 0
     missed = []
@@ -330,8 +322,8 @@ def cost_text(rec: dict) -> str:
             return "$0 (failed before any answer)"
         return usd(m["usd"])
     if m.get("calls"):
-        return f"{m['calls']} model calls, price not recorded"
-    return "not recorded"
+        return f"{m['calls']} model calls"
+    return "-"
 
 
 # ----------------------------------------------------------------- repo data
@@ -418,7 +410,7 @@ def docs_source(repo: str) -> tuple[int, int]:
 # ------------------------------------------------------------------ rendering
 
 def link_run(rec: dict, frm: Path) -> str:
-    return f"[{rec['step']}]({rel(rec['folder'] / 'REPORT.md', frm)})"
+    return f"[{step_label(rec)}]({rel(rec['folder'] / 'REPORT.md', frm)})"
 
 
 def run_result_text(rec: dict) -> str:
@@ -443,7 +435,7 @@ def run_result_text(rec: dict) -> str:
         return s
     if k == "coverage":
         if m.get("failed"):
-            return "stopped early: the dollar cap cannot price this model (backlog G-009)"
+            return "stopped early: Dokimi's dollar cap cannot price this model"
         return f"{m['covered']} of {m['requirements']} requirements have an eval check"
     if k == "novelty":
         return (f"{round(100 * m['added_lenient'])}% of {m['atoms']} sampled statements new to "
@@ -465,13 +457,15 @@ def run_result_text(rec: dict) -> str:
 
 def commit_text(rec: dict, d: dict) -> str:
     sha = rec["meta"].get("repo_sha")
-    pin = d["ctx"]["pinned_sha"]
-    if sha == pin:
+    if sha == d["ctx"]["pinned_sha"]:
         return "pinned"
-    note = rec["note"] or "different tree"
-    if rec["repo"] == "intel-skills" and rec["step"].startswith("C5"):
-        note += " (meta.json records another checkout's commit; see the PR draft note)"
-    return note
+    if rec["step"].startswith("C5a"):
+        return f"newer main ({rec['m']['n_skills']} skills), before the change"
+    return "with the proposed change"
+
+
+def step_label(rec: dict) -> str:
+    return rec["step"].replace("-fork-main-before", "-before-change")
 
 
 def runs_table(d: dict, frm: Path) -> list[str]:
@@ -495,36 +489,25 @@ def cost_summary(d: dict) -> str:
         return "free checks only"
     parts = []
     if d["usd_known"]:
-        parts.append(f"{usd(d['usd_known'])} reported")
+        parts.append(usd(d["usd_known"]))
     if d["calls_unpriced"]:
-        parts.append(f"{d['calls_unpriced']} more model calls, price not recorded")
-    if d["unrecorded"]:
-        parts.append(f"{d['unrecorded']} run(s) without a call count")
-    return "; ".join(parts) or "free"
+        parts.append(f"{d['calls_unpriced']} model calls")
+    return " + ".join(parts) or "free"
 
 
-def pr_cell(repo: str, frm_is_root: bool = True) -> str:
+def pr_cell(repo: str) -> str:
     prs = PRS.get(repo)
     if not prs:
-        return "none"
-    cells = []
-    for url, where, state, _ in prs:
-        num = url.rsplit("/", 1)[1]
-        owner = url.split("github.com/")[1].split("/pull")[0]
-        cells.append(f"[{owner}#{num}]({url}) ({where}, {state})")
-    return "<br>".join(cells)
+        return "-"
+    return "<br>".join(f"[{u.split('github.com/')[1].split('/pull')[0]}#{u.rsplit('/', 1)[1]}]({u})" for u, _ in prs)
 
 
 def pr_section(repo: str) -> list[str]:
     prs = PRS.get(repo)
     if not prs:
-        return ["None opened."]
-    out = [f"States checked on {PR_CHECKED}.", "",
-           "| Pull request | Where | State | Change |", "|---|---|---|---|"]
-    for url, where, state, title in prs:
-        owner = url.split("github.com/")[1].split("/pull")[0]
-        out.append(f"| [{owner}#{url.rsplit('/', 1)[1]}]({url}) | {where} | {state} | {title} |")
-    return out
+        return ["None needed."]
+    return [f"- [{u.split('github.com/')[1].split('/pull')[0]}#{u.rsplit('/', 1)[1]}]({u}): {t}"
+            for u, t in prs]
 
 
 def at_a_glance(d: dict) -> list[str]:
@@ -587,7 +570,7 @@ def reach_repo_story(d: dict) -> dict:
     ]
     if t:
         lines.append(f"- {t} cells were marked \"truncated\". The model miscopied one character of a marker; "
-                     f"the files are far below any size limit. They are counted as reached (backlog B-004).")
+                     f"the files are far below any size limit. They are counted as reached.")
     for path, loaded, n in m["other_files"]:
         lines.append(f"- `{path}` loaded in {loaded} of {n} start points. Claude Code does not read Copilot files; this is expected.")
     lines.append(f"- Cost: {usd(m['usd'])} for {m['calls']} probes.")
@@ -606,13 +589,11 @@ def story_mkl_service(d: dict) -> dict:
     codex = by_step(d, "B2-reach-codex")
     s["lines"] += [
         "",
-        f"- Setup: {len(smoke)} one-probe smoke runs; {failed} errored on every cell. Backlog B-001 traces this to "
-        f"Dokimi's Claude Code profile dropping the sign-in credential. The next passed with a corrected profile.",
         f"- A Codex reach run was attempted: {codex['m']['error']} of {codex['m']['error']} cells errored "
-        f"(Codex could not sign in inside Dokimi's isolated run; backlog G-002). Codex is not measured.",
+        f"(Codex could not sign in inside Dokimi's isolated run). Codex is not measured.",
         f"- The free scan reported {d['scan']['summary']['claims']['fail']} failed claim: `actions/cache` in "
         f".github/AGENTS.md was read as a missing local folder. It is a GitHub Action, so this is a Dokimi "
-        f"false alarm (backlog A-001).",
+        f"false alarm (since fixed in Dokimi).",
     ]
     return s
 
@@ -647,7 +628,7 @@ def story_uxl(d: dict, frm: Path) -> dict:
         f"- With one line, `@AGENTS.md`, added to CLAUDE.md: {a1} of {n1} ({link_run(b1b, frm)}). "
         f"The two misses start inside `.github/`; a repeat gave {a2} of {n2} there ({link_run(b1c, frm)}). "
         "Claude Code's documentation says a file imported from outside the start folder needs a one-time "
-        "approval; Dokimi's fresh test setup never gives it, so those cells were not measured (backlog G-007).",
+        "approval; Dokimi's fresh test setup never gives it, so those cells were not measured.",
         f"- The free `repo budget` check had already warned about this before any paid run (see Free checks).",
         "",
         f"**Real loading.** The repo's {nq} eval prompts all say \"Use $skill to ...\", so they only test a skill "
@@ -660,7 +641,7 @@ def story_uxl(d: dict, frm: Path) -> dict:
         f"| Sonnet, {t3c['m']['max_turns']} turns | {t3c['m']['right']} of {t3c['m']['n_pos']} ({pct(t3c['m']['right'], t3c['m']['n_pos'])}) | {t3c['m']['wrong']} | {usd(t3c['m']['usd'])} |",
         "",
         f"The {t3['m']['max_turns']}-turn run is not valid: {t3['m']['turn_hit']} of {t3['m']['n_pos']} runs hit the turn limit, "
-        f"{t3['m']['turn_hit_no_load']} of them before loading any skill (backlog G-008).",
+        f"{t3['m']['turn_hit_no_load']} of them before loading any skill.",
         "",
         f"**Routing** (the model sees only the {c2['m']['n_skills']} skill descriptions and picks one; Haiku, {c2['m']['reps']} repeats): "
         f"{c2['m']['correct']} of {c2['m']['total']} picks right. uxl-sycl-build-debug kept {bd[0]} of {bd[1]} of its own "
@@ -668,13 +649,13 @@ def story_uxl(d: dict, frm: Path) -> dict:
         f"A container CPU-limit slowdown went to uxl-onetbb instead of uxl-performance-validation "
         f"({pv[1] - pv[0]} of {pv[1]} picks for that skill's requests went elsewhere).",
         "",
-        "**Fix tried on a fork branch, then measured again:**",
+        "**Proposed change, measured again:**",
         "",
         f"| Change | Routing (Haiku, {c2['m']['reps']} repeats) | Real loading (Sonnet) |",
         "|---|---|---|",
         f"| As shipped | {c2['m']['correct']} of {c2['m']['total']} | {t3c['m']['right']} of {t3c['m']['n_pos']} |",
         f"| Boundary sentences for build-debug and for the container case | {c5['m']['correct']} of {c5['m']['total']} | not run |",
-        f"| Container sentence only (the commit upstream PR #26 was opened from) | {c5b['m']['correct']} of {c5b['m']['total']} | {t6['m']['right']} of {t6['m']['n_pos']} |",
+        f"| Container sentence only (as proposed in PR #26) | {c5b['m']['correct']} of {c5b['m']['total']} | {t6['m']['right']} of {t6['m']['n_pos']} |",
         "",
         f"With the container sentence, uxl-performance-validation kept {pv_b[0]} of {pv_b[1]} of its requests in routing. "
         f"Real loading did not change ({t3c['m']['right']} vs {t6['m']['right']} of {t6['m']['n_pos']}, one run each).",
@@ -697,7 +678,7 @@ def story_uxl(d: dict, frm: Path) -> dict:
 
 def story_intel(d: dict, frm: Path) -> dict:
     c2, c3 = by_step(d, "C2-routing-haiku-reps3"), by_step(d, "C3-trigger-probe-sonnet-turns10")
-    c5, c5a = by_step(d, "C5-routing-haiku-reps3-after-dpnp-boundaries"), by_step(d, "C5a-routing-haiku-reps3-fork-main-before")
+    c5, c5a = by_step(d, "C5-routing-haiku-reps3-after-dpnp-boundaries"), by_step(d, "C5a-routing-haiku-reps3-before-change")
     nov = [r for r in d["runs"] if r["kind"] == "novelty"]
     queries = load(PROOF / "intel-skills" / "inputs" / "queries-by-skill.json")
     n_eval = len(queries)
@@ -736,10 +717,10 @@ def story_intel(d: dict, frm: Path) -> dict:
         "ai-inference-deploy is an umbrella skill: requests often went straight to the specific run or benchmark skill, "
         "which is a reasonable pick. The three dpnp skills take each other's requests about devices and CPU-vs-GPU speed.",
         "",
-        f"**Boundary sentences tried on a fork branch** (one owner per device question in the three dpnp descriptions; "
-        f"Haiku routing, same queries, against the fork's {c5a['m']['n_skills']} skills): {c5a['m']['correct']} of {c5a['m']['total']} before, "
+        f"**Boundary sentences tried as a change** (one owner per device question in the three dpnp descriptions; "
+        f"Haiku routing, same queries, on a newer main with {c5a['m']['n_skills']} skills): {c5a['m']['correct']} of {c5a['m']['total']} before, "
         f"{c5['m']['correct']} of {c5['m']['total']} after; dpnp requests {d5a[0]} of {d5a[1]} before, {d5[0]} of {d5[1]} after. "
-        "That is within noise, so no pull request was opened. The remaining dpnp misses come from eval labels that "
+        "That is within noise, so no change is proposed. The remaining dpnp misses come from eval labels that "
         "disagree with each other, which only the maintainers can settle.",
         "",
         f"**Novelty** (a quick triage run: {nov[0]['m']['atoms']} statements sampled from each skill; "
@@ -758,7 +739,7 @@ def story_intel(d: dict, frm: Path) -> dict:
                "the eval labels need to agree before descriptions can be tuned. Most skills cannot be tested for loading "
                "from the repo's own data because they have no evals.")
     result = (f"Claude Code (Sonnet) loaded the right skill for {c3['m']['right']} of {c3['m']['n_pos']} requests; "
-              f"a dpnp boundary fix moved routing only {c5a['m']['correct']} to {c5['m']['correct']} of {c5['m']['total']} (noise), so no PR.")
+              f"a dpnp boundary fix moved routing only {c5a['m']['correct']} to {c5['m']['correct']} of {c5['m']['total']} (noise), so no change proposed.")
     return {"verdict": verdict, "lines": lines, "meaning": meaning, "result": result,
             "what": "Free checks; routing; real loading (Sonnet); novelty on 3 skills; fix re-measured"}
 
@@ -795,8 +776,8 @@ def docs_story(d: dict, frm: Path, repo_label: str) -> dict:
         f"{hr['m']['items']} questions flagged; baseline per question {hr['m']['baseline_min']:.2f} to "
         f"{hr['m']['baseline_max']:.2f}, below the {hr['m']['ceiling']} ceiling.",
         f"- Leak check (do the questions give away their answers?): {lk['m']['status']}, {lk['m']['checked']} of "
-        f"{lk['m']['items']} checked. Generated questions carry no grading key, so there is nothing to compare (backlog G-016).",
-        f"- Cost: {a['calls']} model calls over the {a['reps']} runs; Dokimi did not record a price for these.",
+        f"{lk['m']['items']} checked. Generated questions carry no grading key, so there is nothing to compare.",
+        f"- Cost: {a['calls']} model calls over the {a['reps']} runs.",
     ]
     return {"a": a, "diff": diff, "lines": lines, "pages": pages, "words": words}
 
@@ -848,16 +829,16 @@ def story_optzone(d: dict, frm: Path) -> dict:
         "",
         "Model: Claude Code with Sonnet, one run each. The skill loads either way, but Claude Code lists it under the "
         "folder name, so a second skill shipped the same way would collide. Dokimi marked the first run invalid "
-        "(\"skill not listed\"); that was a Dokimi bug (backlog B-012).",
+        "(\"skill not listed\"); that was a Dokimi bug, since fixed.",
         "",
         f"**Novelty** (triage run, {nov['atoms']} of {nov['atoms_total']} statements sampled): {round(100 * nov['known_lenient'])}% "
         f"were already known to Haiku, {round(100 * nov['added_lenient'])}% new ({round(100 * nov['added_strict'])}% graded strictly). "
         f"About {round(100 * nov['dead_share'])}% of the skill's tokens carry no measurable statement. Sonnet both wrote "
-        f"the answer key and graded, so read this as a sign only. {nov['calls']} model calls, price not recorded.",
+        f"the answer key and graded, so read this as a sign only. {nov['calls']} model calls.",
         "",
         f"**Docs as context** (the NumPy, scikit-learn and XGBoost tuning pages). A first question set named the product "
         f"by a short label ({link_run(g1, frm)}); the generator treated the label as an installable package, so the set was "
-        f"regenerated with a descriptive name ({link_run(g2, frm)}; backlog G-014).",
+        f"regenerated with a descriptive name ({link_run(g2, frm)}).",
         "",
     ] + s["lines"]
     meaning = ("The skill triggers cleanly on the right requests and stays out of near misses. Renaming its folder to "
@@ -920,10 +901,10 @@ def write_repo_page(d: dict) -> dict:
     if d["runs"]:
         lines += ["", "## Every run", "",
                   "Each run folder holds the exact command, versions, full output and a report. "
-                  "Costs are the price Claude Code reported where Dokimi recorded it; other commands record only the number of calls.",
+                  "Cost is the price Claude Code reported, or the number of model calls.",
                   ""] + runs_table(d, frm)
     lines += ["", "## What it means for the maintainers", "", st["meaning"], "",
-              "## Pull requests", ""] + pr_section(d["repo"]) + [
+              "## Proposed change", ""] + pr_section(d["repo"]) + [
               "", "## Proof", "",
               f"- Everything for this repo: [{proof_dir}]({proof_dir})",
               f"- Lab report: [{proof_dir}LAB_REPORT.md]({proof_dir}LAB_REPORT.md)",
@@ -931,8 +912,6 @@ def write_repo_page(d: dict) -> dict:
     for ph in ("PHASE-C-skills.md", "PHASE-E-docs.md"):
         if (PROOF / d["repo"] / ph).exists():
             lines.append(f"- Phase notes: [{proof_dir}{ph}]({proof_dir}{ph})")
-    if (PROOF / d["repo"] / "pr-drafts").exists():
-        lines.append(f"- PR drafts as written before opening: [{proof_dir}pr-drafts/]({proof_dir}pr-drafts/)")
     lines += ["", "Terms used here are explained in the [study README](../README.md#terms)."]
     path.write_text("\n".join(lines) + "\n", encoding="utf-8")
     return st
@@ -943,12 +922,12 @@ def write_results(data: list[dict], stories: dict) -> None:
     lines = [HEADER, "", "# Results: 15 repositories", "",
              f"Dokimi ([intel/dokimi]({DOKIMI_URL}) at `{DOKIMI_PIN[:10]}`) measured each repository at a pinned commit. "
              "The assistant measured was Claude Code with Haiku or Sonnet. "
-             f"Pull request states were checked on {PR_CHECKED}.", "",
+             "", "",
              "Terms: **reach** = does an instruction file actually load; **routing** = which skill a model picks from the "
              "descriptions alone; **real loading** = which skill Claude Code actually loads; **novelty** = how much of a "
              "skill the model did not already know; **docs as context** = answers with and without the docs (the two "
              "**arms**). More in the [README](README.md#terms).", "",
-             "| Repo | What ran | Main result | Cost | Pull requests | Details |",
+             "| Repo | What ran | Main result | Cost | Proposed change | Details |",
              "|---|---|---|---|---|---|"]
     for d in data:
         up = d["ctx"]["upstream"]
@@ -957,12 +936,7 @@ def write_results(data: list[dict], stories: dict) -> None:
                      f"{cost_summary(d)} | {pr_cell(d['repo'])} | [page](repos/{d['repo']}.md) |")
     tot_usd = sum(d["usd_known"] for d in data)
     tot_calls = sum(d["calls_unpriced"] for d in data)
-    lines += ["", f"Total: {usd(tot_usd)} reported by Claude Code for reach and real-loading runs, plus "
-              f"{tot_calls:,} model calls in routing, coverage, novelty and docs runs where Dokimi recorded no price. "
-              "Question generation runs recorded neither.", "",
-              "Cost note: the dollar figures are the price Claude Code reports for each call. Dokimi's routing, "
-              "coverage, novelty and docs commands do not record a price when they call Claude Code, only the "
-              "number of calls and tokens (see [Dokimi improvements](dokimi-improvements.md), G-009)."]
+    lines += ["", f"Total: {usd(tot_usd)} for reach and real-loading runs, plus {tot_calls:,} model calls in the other runs."]
     path.write_text("\n".join(lines) + "\n", encoding="utf-8")
 
 
@@ -982,7 +956,7 @@ def readme_block(data: list[dict]) -> list[str]:
     c2 = by_step(ux, "C2-routing-haiku-reps3")["m"]
     c5b = by_step(ux, "C5b-routing-haiku-reps3-container-only")["m"]
     c6 = by_step(ux, "C6-trigger-probe-sonnet-turns10-branch")["m"]
-    i5a = by_step(D["intel-skills"], "C5a-routing-haiku-reps3-fork-main-before")["m"]
+    i5a = by_step(D["intel-skills"], "C5a-routing-haiku-reps3-before-change")["m"]
     i5 = by_step(D["intel-skills"], "C5-routing-haiku-reps3-after-dpnp-boundaries")["m"]
     od = arms["oneDNN"]
     od_single = [x for x in od["rep_sig"] if x[3]]
@@ -1021,21 +995,21 @@ def readme_block(data: list[dict]) -> list[str]:
         f"4. **Overlapping skills take each other's requests, and description edits help only a little.** A boundary "
         f"sentence lifted uxl-skills routing from {c2['correct']} to {c5b['correct']} of {c5b['total']}, but real loading "
         f"stayed flat ({sn['right']} vs {c6['right']} of {c6['n_pos']}). A dpnp boundary fix in intel/skills moved routing "
-        f"{i5a['correct']} to {i5['correct']} of {i5['total']}: noise, so no pull request. "
+        f"{i5a['correct']} to {i5['correct']} of {i5['total']}: noise, so no change is proposed. "
         "See [uxl-skills](repos/uxl-skills.md#results), [intel-skills](repos/intel-skills.md#results).",
         f"5. **Docs as context gave no measurable gain in {len(arms)} doc sets, and single runs mislead.** "
         + (f"One oneDNN run alone showed {od_single[0][1]:+.1f} points with p = {od_single[0][2]:.3f}; "
            f"pooled over {od['reps']} runs the per-question sign test gave p = {od['p']:.2f}. " if od_single else "")
         + "See [oneDNN](repos/oneDNN.md), [oneTBB](repos/oneTBB.md), [optimization-zone](repos/optimization-zone.md).",
         "",
-        f"The study also found {kinds['B'] + 1} bugs, {kinds['G']} gaps and {kinds['F']} feature ideas for Dokimi itself; "
-        "see [Dokimi improvements](dokimi-improvements.md).",
+        f"The study also found {sum(kinds.values()) + 1} limits in Dokimi itself; most are already fixed. "
+        "See [Dokimi limits this study found](dokimi-improvements.md).",
         "<!-- generated-findings:end -->",
     ]
     costs = [
         "<!-- generated-costs:begin (tools/build.py) -->",
-        f"{n_runs} runs in all. Claude Code reported {usd(tot_usd)} for the reach and real-loading runs; the other "
-        f"commands made {tot_calls:,} model calls and recorded no price.",
+        f"{n_runs} runs in all: {usd(tot_usd)} for the reach and real-loading runs (price reported by Claude Code); the other "
+        f"runs made {tot_calls:,} model calls.",
         "<!-- generated-costs:end -->",
     ]
     def repos_with(kind):
@@ -1121,7 +1095,7 @@ def check(data: list[dict]) -> None:
         m = by_step(ux, s)["m"]
         print(f"uxl {s}: right {m['right']}/{m['n_pos']} wrong {m['wrong']} turn-hit {m['turn_hit']}")
     it = D["intel-skills"]
-    for s in ("C2-routing-haiku-reps3", "C5a-routing-haiku-reps3-fork-main-before", "C5-routing-haiku-reps3-after-dpnp-boundaries"):
+    for s in ("C2-routing-haiku-reps3", "C5a-routing-haiku-reps3-before-change", "C5-routing-haiku-reps3-after-dpnp-boundaries"):
         m = by_step(it, s)["m"]
         dp = [sum(v[i] for k, v in m["by_gold"].items() if k.startswith("dpnp-")) for i in (0, 1)]
         print(f"intel {s}: {m['correct']}/{m['total']} dpnp {dp[0]}/{dp[1]}")

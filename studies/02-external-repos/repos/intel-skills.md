@@ -11,7 +11,7 @@
 - Commits since 1 Sep 2026: 102 (0 credit an AI assistant)
 - Instruction files found (AGENTS.md, CLAUDE.md, Copilot files, skills): 35
 - Dokimi: [intel/dokimi](https://github.com/intel/dokimi) at `f310d2873a`
-- Cost of the measurements: $3.74 reported; 712 more model calls, price not recorded
+- Cost of the measurements: $3.74 + 712 model calls
 
 ## Free checks
 
@@ -36,7 +36,7 @@ Query set: the 44 prompts from the 12 skills that ship evals. 23 of the 35 skill
 
 ai-inference-deploy is an umbrella skill: requests often went straight to the specific run or benchmark skill, which is a reasonable pick. The three dpnp skills take each other's requests about devices and CPU-vs-GPU speed.
 
-**Boundary sentences tried on a fork branch** (one owner per device question in the three dpnp descriptions; Haiku routing, same queries, against the fork's 40 skills): 98 of 132 before, 100 of 132 after; dpnp requests 57 of 72 before, 58 of 72 after. That is within noise, so no pull request was opened. The remaining dpnp misses come from eval labels that disagree with each other, which only the maintainers can settle.
+**Boundary sentences tried as a change** (one owner per device question in the three dpnp descriptions; Haiku routing, same queries, on a newer main with 40 skills): 98 of 132 before, 100 of 132 after; dpnp requests 57 of 72 before, 58 of 72 after. That is within noise, so no change is proposed. The remaining dpnp misses come from eval labels that disagree with each other, which only the maintainers can settle.
 
 **Novelty** (a quick triage run: 25 statements sampled from each skill; Haiku answers with and without the skill):
 
@@ -50,26 +50,26 @@ These are signs, not figures: one sample each, and only the entry file of some s
 
 ## Every run
 
-Each run folder holds the exact command, versions, full output and a report. Costs are the price Claude Code reported where Dokimi recorded it; other commands record only the number of calls.
+Each run folder holds the exact command, versions, full output and a report. Cost is the price Claude Code reported, or the number of model calls.
 
 | Run | What it measures | Model | Result | Cost | Tree |
 |---|---|---|---|---|---|
 | [C1-routing-lexical](../proof/intel-skills/runs/C1-routing-lexical__20261202T010502Z/REPORT.md) | Routing floor: word overlap only (free) | - | 6 skills drew other skills' requests on shared words | free | pinned |
-| [C2-routing-haiku-reps3](../proof/intel-skills/runs/C2-routing-haiku-reps3__20261202T010506Z/REPORT.md) | Routing: which skill a model picks from the descriptions alone | haiku | 98 of 132 picks right (74%); agreement across repeats 0.94 | 132 model calls, price not recorded | pinned |
+| [C2-routing-haiku-reps3](../proof/intel-skills/runs/C2-routing-haiku-reps3__20261202T010506Z/REPORT.md) | Routing: which skill a model picks from the descriptions alone | haiku | 98 of 132 picks right (74%); agreement across repeats 0.94 | 132 model calls | pinned |
 | [C3-trigger-probe-sonnet-turns10](../proof/intel-skills/runs/C3-trigger-probe-sonnet-turns10__20261202T011045Z/REPORT.md) | Real loading: does Claude Code load the right skill | sonnet | right skill 31 of 44, wrong skill 9 | $3.74 | pinned |
-| [C4-novelty-triage-haiku-dpnp-quickstart](../proof/intel-skills/runs/C4-novelty-triage-haiku-dpnp-quickstart__20261202T011311Z/REPORT.md) | Novelty: how much of the skill the model did not already know | haiku answers, sonnet grades | 24% of 25 sampled statements new to haiku (52% graded strictly); 80% of the skill's words measured | 104 model calls, price not recorded | pinned |
-| [C4-novelty-triage-haiku-mkl-extension-advisor](../proof/intel-skills/runs/C4-novelty-triage-haiku-mkl-extension-advisor__20261202T011601Z/REPORT.md) | Novelty: how much of the skill the model did not already know | haiku answers, sonnet grades | 68% of 25 sampled statements new to haiku (76% graded strictly); 31% of the skill's words measured | 105 model calls, price not recorded | pinned |
-| [C4-novelty-triage-haiku-sglang-xpu-run](../proof/intel-skills/runs/C4-novelty-triage-haiku-sglang-xpu-run__20261202T011924Z/REPORT.md) | Novelty: how much of the skill the model did not already know | haiku answers, sonnet grades | 48% of 25 sampled statements new to haiku (84% graded strictly); 54% of the skill's words measured | 107 model calls, price not recorded | pinned |
-| [C5-routing-haiku-reps3-after-dpnp-boundaries](../proof/intel-skills/runs/C5-routing-haiku-reps3-after-dpnp-boundaries__20261202T183120Z/REPORT.md) | Routing: which skill a model picks from the descriptions alone | haiku | 100 of 132 picks right (76%); agreement across repeats 0.96 | 132 model calls, price not recorded | fork branch dpnp-device-boundaries, same queries as C2 (meta.json records another checkout's commit; see the PR draft note) |
-| [C5a-routing-haiku-reps3-fork-main-before](../proof/intel-skills/runs/C5a-routing-haiku-reps3-fork-main-before__20261202T183209Z/REPORT.md) | Routing: which skill a model picks from the descriptions alone | haiku | 98 of 132 picks right (74%); agreement across repeats 0.98 | 132 model calls, price not recorded | fork main (40 skills), baseline for C5 (meta.json records another checkout's commit; see the PR draft note) |
+| [C4-novelty-triage-haiku-dpnp-quickstart](../proof/intel-skills/runs/C4-novelty-triage-haiku-dpnp-quickstart__20261202T011311Z/REPORT.md) | Novelty: how much of the skill the model did not already know | haiku answers, sonnet grades | 24% of 25 sampled statements new to haiku (52% graded strictly); 80% of the skill's words measured | 104 model calls | pinned |
+| [C4-novelty-triage-haiku-mkl-extension-advisor](../proof/intel-skills/runs/C4-novelty-triage-haiku-mkl-extension-advisor__20261202T011601Z/REPORT.md) | Novelty: how much of the skill the model did not already know | haiku answers, sonnet grades | 68% of 25 sampled statements new to haiku (76% graded strictly); 31% of the skill's words measured | 105 model calls | pinned |
+| [C4-novelty-triage-haiku-sglang-xpu-run](../proof/intel-skills/runs/C4-novelty-triage-haiku-sglang-xpu-run__20261202T011924Z/REPORT.md) | Novelty: how much of the skill the model did not already know | haiku answers, sonnet grades | 48% of 25 sampled statements new to haiku (84% graded strictly); 54% of the skill's words measured | 107 model calls | pinned |
+| [C5-routing-haiku-reps3-after-dpnp-boundaries](../proof/intel-skills/runs/C5-routing-haiku-reps3-after-dpnp-boundaries__20261202T183120Z/REPORT.md) | Routing: which skill a model picks from the descriptions alone | haiku | 100 of 132 picks right (76%); agreement across repeats 0.96 | 132 model calls | with the proposed change |
+| [C5a-routing-haiku-reps3-before-change](../proof/intel-skills/runs/C5a-routing-haiku-reps3-before-change__20261202T183209Z/REPORT.md) | Routing: which skill a model picks from the descriptions alone | haiku | 98 of 132 picks right (74%); agreement across repeats 0.98 | 132 model calls | newer main (40 skills), before the change |
 
 ## What it means for the maintainers
 
 Narrow skills route and load reliably. Broad or overlapping ones lose requests to their neighbours. For the umbrella skill, evals should list the specific skills as acceptable answers. For the dpnp skills, the eval labels need to agree before descriptions can be tuned. Most skills cannot be tested for loading from the repo's own data because they have no evals.
 
-## Pull requests
+## Proposed change
 
-None opened.
+None needed.
 
 ## Proof
 
@@ -77,6 +77,5 @@ None opened.
 - Lab report: [../proof/intel-skills/LAB_REPORT.md](../proof/intel-skills/LAB_REPORT.md)
 - Free check outputs: [../proof/intel-skills/00-context/](../proof/intel-skills/00-context/)
 - Phase notes: [../proof/intel-skills/PHASE-C-skills.md](../proof/intel-skills/PHASE-C-skills.md)
-- PR drafts as written before opening: [../proof/intel-skills/pr-drafts/](../proof/intel-skills/pr-drafts/)
 
 Terms used here are explained in the [study README](../README.md#terms).

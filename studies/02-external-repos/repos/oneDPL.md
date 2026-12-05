@@ -27,9 +27,9 @@ Only the free checks ran. Dokimi's reach dry run stopped with "no guidance files
 
 Nothing to fix. If the maintainers add an AGENTS.md later, the same free checks and a reach run will show whether Claude Code loads it.
 
-## Pull requests
+## Proposed change
 
-None opened.
+None needed.
 
 ## Proof
 

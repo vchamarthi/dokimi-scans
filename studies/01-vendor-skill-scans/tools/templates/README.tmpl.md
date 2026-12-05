@@ -47,7 +47,7 @@ Those files can go wrong in quiet ways. A link points to a file that is not ther
 - **Install steps that can change under you**, in {fact:vendors_installs} repositories: {g:real:install-unpinned} floating installs and {g:real:pipe-to-shell} downloads piped straight into a shell. Stripe's {v:stripe:real} findings all come from a handful of such instructions, repeated in every packaged copy ([Stripe](vendors/stripe.md)).
 - **Retired AI models used as live examples or defaults**, in {fact:vendors_models} repositories ({g:real:legacy-model-id} occurrences). Anthropic's MCP evaluation helper defaults to a retired model ([Anthropic](vendors/anthropic.md)). OpenAI's older model guide still recommends retired models ([OpenAI skills](vendors/openai-skills.md)).
 - **Packaging that breaks the skill format**, in {fact:vendors_format} repositories. One Cursor skill cannot be read because of a YAML mistake ([Cursor](vendors/cursor.md)). Declared skill names that differ from the folder name, which the open format does not allow, were confirmed {g:real:name-mismatch} times.
-- **Dokimi was wrong {g:false} times.** The two noisiest rules caused {fact:top2_sum} of those. Fixes to Dokimi cut the flags on the same files from {fact:replay_before} to {fact:replay_after} ([Where Dokimi was wrong](false-alarms.md)). GitHub's lever catalog had no confirmed problem at all ([GitHub lever](vendors/github-lever.md)).
+- **Dokimi was wrong {g:false} times.** The two noisiest rules caused {fact:top2_sum} of those. A fix is in progress in Dokimi. With it, the flags on the same files fall from {fact:replay_before} to {fact:replay_after} ([Where Dokimi was wrong](false-alarms.md)). GitHub's lever catalog had no confirmed problem at all ([GitHub lever](vendors/github-lever.md)).
 
 ## What it means
 
@@ -64,7 +64,7 @@ Those files can go wrong in quiet ways. A link points to a file that is not ther
 - **A person judged every flag.** Judgments were made from the source alone, with a written reason for each. Another reviewer could judge some differently, especially the unclear ones. Every judgment is in the ledgers so you can check it.
 - **False alarms are a real cost.** {g:false} false alarms against {g:real} confirmed occurrences means a reviewer spends real time sorting flags.
 - **No vendor was contacted.** These are outside observations of public repositories. Nothing here has been confirmed by the vendors.
-- **The fixes are not released yet.** The improved scanner is in a [draft pull request]({fact:fix_pr}) on a public fork. Released Dokimi still gives the baseline results.
+- **False-alarm fixes.** A fix is in progress in Dokimi.
 
 ## Vendor pages
 
@@ -90,5 +90,4 @@ Those files can go wrong in quiet ways. A link points to a file that is not ther
 - [results.md](results.md): one row per repository, with links to the pinned commit.
 - [vendors/](vendors/): one page per repository, with the main findings and false alarms.
 - [false-alarms.md](false-alarms.md): where Dokimi was wrong and what was changed.
-- [proof/](proof/): command receipts, raw output, reviewer notes and the verdict ledgers.
-- [tools/build.py](tools/build.py): builds every page here from the proof files. Every count comes from the ledgers, and every GitHub link is pinned to the scanned commit by the script. The wording, the file paths and line numbers that the links point to, and the scan date are written in [tools/content.py](tools/content.py) and the templates; the script stops if a highlighted ledger row cannot be found. Run `python3 tools/build.py --check` to confirm the pages match the proof.
+- [proof/](proof/): command receipts, raw output, notes and every verdict.

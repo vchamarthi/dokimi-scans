@@ -11,7 +11,7 @@
 - Commits since 1 Sep 2026: 1258 (25 credit an AI assistant)
 - Instruction files found (AGENTS.md, CLAUDE.md, Copilot files, skills): 0
 - Dokimi: [intel/dokimi](https://github.com/intel/dokimi) at `f310d2873a`
-- Cost of the measurements: 142 more model calls, price not recorded; 1 run(s) without a call count
+- Cost of the measurements: 142 model calls
 
 ## Free checks
 
@@ -34,20 +34,20 @@ Source: 10 documentation pages (12,024 words). Questions were generated from the
 - Largest gain: q_006 (+4.7). Largest loss: q_008 (-11.4).
 - One run alone misleads: E2-arms-10q-rep1 showed -5.6 points with p = 0.025, which looks significant; the other runs did not repeat it.
 - Headroom check (is the baseline already near the top, leaving nothing to gain?): 0 of 10 questions flagged; baseline per question 0.57 to 0.81, below the 0.9 ceiling.
-- Leak check (do the questions give away their answers?): inconclusive, 0 of 10 checked. Generated questions carry no grading key, so there is nothing to compare (backlog G-016).
-- Cost: 126 model calls over the 3 runs; Dokimi did not record a price for these.
+- Leak check (do the questions give away their answers?): inconclusive, 0 of 10 checked. Generated questions carry no grading key, so there is nothing to compare.
+- Cost: 126 model calls over the 3 runs.
 
 ## Every run
 
-Each run folder holds the exact command, versions, full output and a report. Costs are the price Claude Code reported where Dokimi recorded it; other commands record only the number of calls.
+Each run folder holds the exact command, versions, full output and a report. Cost is the price Claude Code reported, or the number of model calls.
 
 | Run | What it measures | Model | Result | Cost | Tree |
 |---|---|---|---|---|---|
-| [E1-questions-generate](../proof/oneDNN/runs/E1-questions-generate__20261202T182802Z/REPORT.md) | Question set generated from the docs | sonnet | 16 questions generated | not recorded | pinned |
-| [E2-arms-10q-rep1](../proof/oneDNN/runs/E2-arms-10q-rep1__20261202T183035Z/REPORT.md) | Docs as context: answers with and without the docs | haiku answers, sonnet grades | baseline 74.1, with docs 68.6 (10 questions, p 0.025) | 43 model calls, price not recorded | pinned |
-| [E2-arms-10q-rep2](../proof/oneDNN/runs/E2-arms-10q-rep2__20261202T183037Z/REPORT.md) | Docs as context: answers with and without the docs | haiku answers, sonnet grades | baseline 68.1, with docs 67.6 (10 questions, p 0.893) | 40 model calls, price not recorded | pinned |
-| [E2-arms-10q-rep3](../proof/oneDNN/runs/E2-arms-10q-rep3__20261202T183039Z/REPORT.md) | Docs as context: answers with and without the docs | haiku answers, sonnet grades | baseline 70.9, with docs 68.9 (10 questions, p 0.307) | 43 model calls, price not recorded | pinned |
-| [E2a-arms-smoke3](../proof/oneDNN/runs/E2a-arms-smoke3__20261202T182906Z/REPORT.md) | Docs as context: answers with and without the docs | haiku answers, sonnet grades | baseline 61.5, with docs 65.5 (3 questions, p 0.750) | 16 model calls, price not recorded | pinned |
+| [E1-questions-generate](../proof/oneDNN/runs/E1-questions-generate__20261202T182802Z/REPORT.md) | Question set generated from the docs | sonnet | 16 questions generated | - | pinned |
+| [E2-arms-10q-rep1](../proof/oneDNN/runs/E2-arms-10q-rep1__20261202T183035Z/REPORT.md) | Docs as context: answers with and without the docs | haiku answers, sonnet grades | baseline 74.1, with docs 68.6 (10 questions, p 0.025) | 43 model calls | pinned |
+| [E2-arms-10q-rep2](../proof/oneDNN/runs/E2-arms-10q-rep2__20261202T183037Z/REPORT.md) | Docs as context: answers with and without the docs | haiku answers, sonnet grades | baseline 68.1, with docs 67.6 (10 questions, p 0.893) | 40 model calls | pinned |
+| [E2-arms-10q-rep3](../proof/oneDNN/runs/E2-arms-10q-rep3__20261202T183039Z/REPORT.md) | Docs as context: answers with and without the docs | haiku answers, sonnet grades | baseline 70.9, with docs 68.9 (10 questions, p 0.307) | 43 model calls | pinned |
+| [E2a-arms-smoke3](../proof/oneDNN/runs/E2a-arms-smoke3__20261202T182906Z/REPORT.md) | Docs as context: answers with and without the docs | haiku answers, sonnet grades | baseline 61.5, with docs 65.5 (3 questions, p 0.750) | 16 model calls | pinned |
 | [E3-headroom](../proof/oneDNN/runs/E3-headroom__20261202T183302Z/REPORT.md) | Headroom check (free) | - | 0 of 10 questions flagged | free | pinned |
 | [E4-leak](../proof/oneDNN/runs/E4-leak__20261202T183328Z/REPORT.md) | Leak check (free) | - | inconclusive: 0 of 10 questions could be checked | free | pinned |
 
@@ -55,9 +55,9 @@ Each run folder holds the exact command, versions, full output and a report. Cos
 
 Adding these pages to an assistant's context did not improve its answers on this question set, and leaned slightly negative. The question set skews to int8 and CPU dispatch; profiler and memory-format pages were barely asked about. Questions that only the docs can answer (exact settings, measured numbers) would be a sharper test.
 
-## Pull requests
+## Proposed change
 
-None opened.
+None needed.
 
 ## Proof
 

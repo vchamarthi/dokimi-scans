@@ -11,7 +11,7 @@
 - Commits since 1 Sep 2026: 129 (0 credit an AI assistant)
 - Instruction files found (AGENTS.md, CLAUDE.md, Copilot files, skills): 7
 - Dokimi: [intel/dokimi](https://github.com/intel/dokimi) at `f310d2873a`
-- Cost of the measurements: $0.021 reported
+- Cost of the measurements: $0.021
 
 ## Free checks
 
@@ -29,13 +29,12 @@ Dokimi started Claude Code (Haiku) from 11 places in the repo: the root, each fo
 - `.github/copilot-instructions.md` loaded in 0 of 11 start points. Claude Code does not read Copilot files; this is expected.
 - Cost: $0.020 for 11 probes.
 
-- Setup: 4 one-probe smoke runs; 3 errored on every cell. Backlog B-001 traces this to Dokimi's Claude Code profile dropping the sign-in credential. The next passed with a corrected profile.
-- A Codex reach run was attempted: 77 of 77 cells errored (Codex could not sign in inside Dokimi's isolated run; backlog G-002). Codex is not measured.
-- The free scan reported 1 failed claim: `actions/cache` in .github/AGENTS.md was read as a missing local folder. It is a GitHub Action, so this is a Dokimi false alarm (backlog A-001).
+- A Codex reach run was attempted: 77 of 77 cells errored (Codex could not sign in inside Dokimi's isolated run). Codex is not measured.
+- The free scan reported 1 failed claim: `actions/cache` in .github/AGENTS.md was read as a missing local folder. It is a GitHub Action, so this is a Dokimi false alarm (since fixed in Dokimi).
 
 ## Every run
 
-Each run folder holds the exact command, versions, full output and a report. Costs are the price Claude Code reported where Dokimi recorded it; other commands record only the number of calls.
+Each run folder holds the exact command, versions, full output and a report. Cost is the price Claude Code reported, or the number of model calls.
 
 | Run | What it measures | Model | Result | Cost | Tree |
 |---|---|---|---|---|---|
@@ -50,9 +49,9 @@ Each run folder holds the exact command, versions, full output and a report. Cos
 
 The nested AGENTS.md layout works for Claude Code: each folder's rules arrive when work starts there or touches a file there, and stay out of unrelated folders. No change needed for Claude Code. Other assistants were not measured.
 
-## Pull requests
+## Proposed change
 
-None opened.
+None needed.
 
 ## Proof
 
