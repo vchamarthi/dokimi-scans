@@ -1,0 +1,984 @@
+[
+  {
+    "source": "repo scan",
+    "code": "path",
+    "location": "AGENTS.md:28",
+    "verdict": "info",
+    "proof": "The naming-conventions example illustrates script naming, with an explicit “e.g.”. It does not promise that sample script in the repository.",
+    "claim": "kebab-case.sh",
+    "raw_status": "unresolved"
+  },
+  {
+    "source": "repo scan",
+    "code": "path",
+    "location": "AGENTS.md:28",
+    "verdict": "info",
+    "proof": "The naming-conventions example illustrates script naming, with an explicit “e.g.”. It does not promise that sample script in the repository.",
+    "claim": "deploy.sh",
+    "raw_status": "unresolved"
+  },
+  {
+    "source": "repo scan",
+    "code": "path",
+    "location": "AGENTS.md:108",
+    "verdict": "info",
+    "proof": "The string names the claude.ai website and its settings route. This is an external host, not a checkout path.",
+    "claim": "claude.ai/settings/capabilities",
+    "raw_status": "unresolved"
+  },
+  {
+    "source": "repo scan",
+    "code": "identifier",
+    "location": "skills/composition-patterns/AGENTS.md:561",
+    "verdict": "info",
+    "proof": "The passage refers to an example UI component, discussed in the surrounding example code. It makes no promise of a tracked source file.",
+    "claim": "ForwardButton",
+    "raw_status": "unresolved_identifier"
+  },
+  {
+    "source": "repo scan",
+    "code": "identifier",
+    "location": "skills/composition-patterns/AGENTS.md:561",
+    "verdict": "info",
+    "proof": "The passage refers to an example UI component, discussed in the surrounding example code. It makes no promise of a tracked source file.",
+    "claim": "MessagePreview",
+    "raw_status": "unresolved_identifier"
+  },
+  {
+    "source": "repo scan",
+    "code": "link",
+    "location": "skills/react-best-practices/AGENTS.md:116",
+    "verdict": "real",
+    "proof": "./async-defer-await.md does not resolve from skills/react-best-practices/AGENTS.md. The referenced document is present at skills/react-best-practices/rules/async-defer-await.md.",
+    "claim": "./async-defer-await.md",
+    "raw_status": "fail"
+  },
+  {
+    "source": "repo scan",
+    "code": "link",
+    "location": "skills/react-best-practices/AGENTS.md:219",
+    "verdict": "real",
+    "proof": "./async-cheap-condition-before-await.md does not resolve from skills/react-best-practices/AGENTS.md. The referenced document is present at skills/react-best-practices/rules/async-cheap-condition-before-await.md.",
+    "claim": "./async-cheap-condition-before-await.md",
+    "raw_status": "fail"
+  },
+  {
+    "source": "repo scan",
+    "code": "path",
+    "location": "skills/react-best-practices/AGENTS.md:436",
+    "verdict": "info",
+    "proof": "The passage describes a filename convention or TypeScript type-declaration suffix. No particular repository file is promised.",
+    "claim": "index.js",
+    "raw_status": "unresolved"
+  },
+  {
+    "source": "repo scan",
+    "code": "path",
+    "location": "skills/react-best-practices/AGENTS.md:471",
+    "verdict": "info",
+    "proof": "The passage describes a filename convention or TypeScript type-declaration suffix. No particular repository file is promised.",
+    "claim": ".d.ts",
+    "raw_status": "unresolved"
+  },
+  {
+    "source": "repo scan",
+    "code": "path",
+    "location": "skills/react-best-practices/AGENTS.md:471",
+    "verdict": "info",
+    "proof": "The text uses lucide-react/dist/esm/icons/check as a library import, npm package or lint rule in a consuming application; resolving it as a local checkout file would be inappropriate. Source context: > **TypeScript warning:** Some libraries (notably `lucide-react`) don't ship `.d.ts` files for their deep import paths. Importing from `lucide-react/dist/esm/icons/check` resolves to an implicit `any`",
+    "claim": "lucide-react/dist/esm/icons/check",
+    "raw_status": "unresolved"
+  },
+  {
+    "source": "repo scan",
+    "code": "path",
+    "location": "skills/react-best-practices/AGENTS.md:475",
+    "verdict": "info",
+    "proof": "The text uses @mui/material as a library import, npm package or lint rule in a consuming application; resolving it as a local checkout file would be inappropriate. Source context: Libraries commonly affected: `lucide-react`, `@mui/material`, `@mui/icons-material`, `@tabler/icons-react`, `react-icons`, `@headlessui/react`, `@radix-ui/react-*`, `lodash`, `ramda`, `date-fns`, `rxj",
+    "claim": "@mui/material",
+    "raw_status": "unresolved"
+  },
+  {
+    "source": "repo scan",
+    "code": "path",
+    "location": "skills/react-best-practices/AGENTS.md:475",
+    "verdict": "info",
+    "proof": "The text uses @mui/icons-material as a library import, npm package or lint rule in a consuming application; resolving it as a local checkout file would be inappropriate. Source context: Libraries commonly affected: `lucide-react`, `@mui/material`, `@mui/icons-material`, `@tabler/icons-react`, `react-icons`, `@headlessui/react`, `@radix-ui/react-*`, `lodash`, `ramda`, `date-fns`, `rxj",
+    "claim": "@mui/icons-material",
+    "raw_status": "unresolved"
+  },
+  {
+    "source": "repo scan",
+    "code": "path",
+    "location": "skills/react-best-practices/AGENTS.md:475",
+    "verdict": "info",
+    "proof": "The text uses @tabler/icons-react as a library import, npm package or lint rule in a consuming application; resolving it as a local checkout file would be inappropriate. Source context: Libraries commonly affected: `lucide-react`, `@mui/material`, `@mui/icons-material`, `@tabler/icons-react`, `react-icons`, `@headlessui/react`, `@radix-ui/react-*`, `lodash`, `ramda`, `date-fns`, `rxj",
+    "claim": "@tabler/icons-react",
+    "raw_status": "unresolved"
+  },
+  {
+    "source": "repo scan",
+    "code": "path",
+    "location": "skills/react-best-practices/AGENTS.md:475",
+    "verdict": "info",
+    "proof": "The text uses @headlessui/react as a library import, npm package or lint rule in a consuming application; resolving it as a local checkout file would be inappropriate. Source context: Libraries commonly affected: `lucide-react`, `@mui/material`, `@mui/icons-material`, `@tabler/icons-react`, `react-icons`, `@headlessui/react`, `@radix-ui/react-*`, `lodash`, `ramda`, `date-fns`, `rxj",
+    "claim": "@headlessui/react",
+    "raw_status": "unresolved"
+  },
+  {
+    "source": "repo scan",
+    "code": "path",
+    "location": "skills/react-best-practices/AGENTS.md:475",
+    "verdict": "info",
+    "proof": "The text uses @radix-ui/react-* as a library import, npm package or lint rule in a consuming application; resolving it as a local checkout file would be inappropriate. Source context: Libraries commonly affected: `lucide-react`, `@mui/material`, `@mui/icons-material`, `@tabler/icons-react`, `react-icons`, `@headlessui/react`, `@radix-ui/react-*`, `lodash`, `ramda`, `date-fns`, `rxj",
+    "claim": "@radix-ui/react-*",
+    "raw_status": "unresolved"
+  },
+  {
+    "source": "repo scan",
+    "code": "path",
+    "location": "skills/react-best-practices/AGENTS.md:555",
+    "verdict": "info",
+    "proof": "The text uses next/dynamic as a library import, npm package or lint rule in a consuming application; resolving it as a local checkout file would be inappropriate. Source context: Use `next/dynamic` to lazy-load large components not needed on initial render.",
+    "claim": "next/dynamic",
+    "raw_status": "unresolved"
+  },
+  {
+    "source": "repo scan",
+    "code": "link",
+    "location": "skills/react-best-practices/AGENTS.md:892",
+    "verdict": "real",
+    "proof": "./server-hoist-static-io.md does not resolve from skills/react-best-practices/AGENTS.md. The referenced document is present at skills/react-best-practices/rules/server-hoist-static-io.md.",
+    "claim": "./server-hoist-static-io.md",
+    "raw_status": "fail"
+  },
+  {
+    "source": "repo scan",
+    "code": "path",
+    "location": "skills/react-best-practices/AGENTS.md:2649",
+    "verdict": "info",
+    "proof": "The text uses next/script as a library import, npm package or lint rule in a consuming application; resolving it as a local checkout file would be inappropriate. Source context: **Note:** In Next.js, prefer the `next/script` component with `strategy` prop instead of raw script tags:",
+    "claim": "next/script",
+    "raw_status": "unresolved"
+  },
+  {
+    "source": "repo scan",
+    "code": "identifier",
+    "location": "skills/react-best-practices/AGENTS.md:2657",
+    "verdict": "info",
+    "proof": "The surrounding passage uses NaN as a language value, type or SDK/component API in an example. There is no claim that it is defined by this repository. Source context: Use explicit ternary operators (`? :`) instead of `&&` for conditional rendering when the condition can be `0`, `NaN`, or other falsy values that render.",
+    "claim": "NaN",
+    "raw_status": "unresolved_identifier"
+  },
+  {
+    "source": "repo scan",
+    "code": "path",
+    "location": "skills/react-native-skills/AGENTS.md:152",
+    "verdict": "info",
+    "proof": "The text uses react/jsx-no-leaked-render as a library import, npm package or lint rule in a consuming application; resolving it as a local checkout file would be inappropriate. Source context: **Lint rule:** Enable `react/jsx-no-leaked-render` from",
+    "claim": "react/jsx-no-leaked-render",
+    "raw_status": "unresolved"
+  },
+  {
+    "source": "repo scan",
+    "code": "identifier",
+    "location": "skills/react-native-skills/AGENTS.md:745",
+    "verdict": "info",
+    "proof": "The surrounding passage uses SolitoImage as a language value, type or SDK/component API in an example. There is no claim that it is defined by this repository. Source context: such as `expo-image` or `SolitoImage` (which uses `expo-image` under the hood).",
+    "claim": "SolitoImage",
+    "raw_status": "unresolved_identifier"
+  },
+  {
+    "source": "repo scan",
+    "code": "identifier",
+    "location": "skills/react-native-skills/AGENTS.md:981",
+    "verdict": "info",
+    "proof": "The surrounding passage uses GestureDetector as a language value, type or SDK/component API in an example. There is no claim that it is defined by this repository. Source context: For animated press states (scale, opacity on press), use `GestureDetector` with",
+    "claim": "GestureDetector",
+    "raw_status": "unresolved_identifier"
+  },
+  {
+    "source": "repo scan",
+    "code": "path",
+    "location": "skills/react-native-skills/AGENTS.md:1179",
+    "verdict": "info",
+    "proof": "The text uses @react-navigation/native-stack as a library import, npm package or lint rule in a consuming application; resolving it as a local checkout file would be inappropriate. Source context: **For stacks:** Use `@react-navigation/native-stack` or expo-router's default",
+    "claim": "@react-navigation/native-stack",
+    "raw_status": "unresolved"
+  },
+  {
+    "source": "repo scan",
+    "code": "path",
+    "location": "skills/react-native-skills/AGENTS.md:1181",
+    "verdict": "info",
+    "proof": "The text uses @react-navigation/stack as a library import, npm package or lint rule in a consuming application; resolving it as a local checkout file would be inappropriate. Source context: stack (which uses native-stack). Avoid `@react-navigation/stack`.",
+    "claim": "@react-navigation/stack",
+    "raw_status": "unresolved"
+  },
+  {
+    "source": "repo scan",
+    "code": "path",
+    "location": "skills/react-native-skills/AGENTS.md:1185",
+    "verdict": "info",
+    "proof": "The text uses @react-navigation/bottom-tabs as a library import, npm package or lint rule in a consuming application; resolving it as a local checkout file would be inappropriate. Source context: tabs. Avoid `@react-navigation/bottom-tabs` when native feel matters.",
+    "claim": "@react-navigation/bottom-tabs",
+    "raw_status": "unresolved"
+  },
+  {
+    "source": "repo scan",
+    "code": "identifier",
+    "location": "skills/react-native-skills/AGENTS.md:1310",
+    "verdict": "info",
+    "proof": "The surrounding passage uses ScrollView as a language value, type or SDK/component API in an example. There is no claim that it is defined by this repository. Source context: first `ScrollView` at the root of each tab screen, so content scrolls correctly",
+    "claim": "ScrollView",
+    "raw_status": "unresolved_identifier"
+  },
+  {
+    "source": "repo scan",
+    "code": "identifier",
+    "location": "skills/react-native-skills/AGENTS.md:2105",
+    "verdict": "info",
+    "proof": "The surrounding passage uses SolitoImage as a language value, type or SDK/component API in an example. There is no claim that it is defined by this repository. Source context: For cross-platform (web + native), use `SolitoImage` from `solito/image` which uses `expo-image` under the hood.",
+    "claim": "SolitoImage",
+    "raw_status": "unresolved_identifier"
+  },
+  {
+    "source": "repo scan",
+    "code": "path",
+    "location": "skills/react-native-skills/AGENTS.md:2105",
+    "verdict": "info",
+    "proof": "The text uses solito/image as a library import, npm package or lint rule in a consuming application; resolving it as a local checkout file would be inappropriate. Source context: For cross-platform (web + native), use `SolitoImage` from `solito/image` which uses `expo-image` under the hood.",
+    "claim": "solito/image",
+    "raw_status": "unresolved"
+  },
+  {
+    "source": "repo scan",
+    "code": "path",
+    "location": "skills/react-native-skills/AGENTS.md:2113",
+    "verdict": "info",
+    "proof": "The text uses @nandorojo/galeria as a library import, npm package or lint rule in a consuming application; resolving it as a local checkout file would be inappropriate. Source context: For image galleries with lightbox (tap to fullscreen), use `@nandorojo/galeria`.",
+    "claim": "@nandorojo/galeria",
+    "raw_status": "unresolved"
+  },
+  {
+    "source": "repo scan",
+    "code": "identifier",
+    "location": "skills/react-native-skills/AGENTS.md:2205",
+    "verdict": "info",
+    "proof": "The surrounding passage uses SolitoImage as a language value, type or SDK/component API in an example. There is no claim that it is defined by this repository. Source context: Works with `expo-image`, `SolitoImage`, `react-native` Image, or any image",
+    "claim": "SolitoImage",
+    "raw_status": "unresolved_identifier"
+  },
+  {
+    "source": "repo scan",
+    "code": "identifier",
+    "location": "skills/react-native-skills/AGENTS.md:2464",
+    "verdict": "info",
+    "proof": "The surrounding passage uses TouchableOpacity as a language value, type or SDK/component API in an example. There is no claim that it is defined by this repository. Source context: Never use `TouchableOpacity` or `TouchableHighlight`. Use `Pressable` from",
+    "claim": "TouchableOpacity",
+    "raw_status": "unresolved_identifier"
+  },
+  {
+    "source": "repo scan",
+    "code": "identifier",
+    "location": "skills/react-native-skills/AGENTS.md:2464",
+    "verdict": "info",
+    "proof": "The surrounding passage uses TouchableHighlight as a language value, type or SDK/component API in an example. There is no claim that it is defined by this repository. Source context: Never use `TouchableOpacity` or `TouchableHighlight`. Use `Pressable` from",
+    "claim": "TouchableHighlight",
+    "raw_status": "unresolved_identifier"
+  },
+  {
+    "source": "repo scan",
+    "code": "identifier",
+    "location": "skills/react-native-skills/AGENTS.md:2516",
+    "verdict": "info",
+    "proof": "The surrounding passage uses GestureDetector as a language value, type or SDK/component API in an example. There is no claim that it is defined by this repository. Source context: **For animated press states (scale, opacity changes):** Use `GestureDetector`",
+    "claim": "GestureDetector",
+    "raw_status": "unresolved_identifier"
+  },
+  {
+    "source": "repo scan",
+    "code": "identifier",
+    "location": "skills/react-native-skills/AGENTS.md:2543",
+    "verdict": "info",
+    "proof": "The passage refers to an example UI component, discussed in the surrounding example code. It makes no promise of a tracked source file.",
+    "claim": "ButtonText",
+    "raw_status": "unresolved_identifier"
+  },
+  {
+    "source": "repo scan",
+    "code": "identifier",
+    "location": "skills/react-native-skills/AGENTS.md:2543",
+    "verdict": "info",
+    "proof": "The passage refers to an example UI component, discussed in the surrounding example code. It makes no promise of a tracked source file.",
+    "claim": "ButtonIcon",
+    "raw_status": "unresolved_identifier"
+  },
+  {
+    "source": "repo scan",
+    "code": "identifier",
+    "location": "skills/react-view-transitions/AGENTS.md:161",
+    "verdict": "info",
+    "proof": "The surrounding passage uses ViewTransitionClassPerType as a language value, type or SDK/component API in an example. There is no claim that it is defined by this repository. Source context: **TypeScript:** `ViewTransitionClassPerType` requires a `default` key in the object.",
+    "claim": "ViewTransitionClassPerType",
+    "raw_status": "unresolved_identifier"
+  },
+  {
+    "source": "repo scan",
+    "code": "path",
+    "location": "skills/react-view-transitions/AGENTS.md:210",
+    "verdict": "info",
+    "proof": "The text uses next/link as a library import, npm package or lint rule in a consuming application; resolving it as a local checkout file would be inappropriate. Source context: - Two ways a wired-up morph silently never fires: (1) `default=\"none\"` with no explicit `share` prop — share resolves to none; (2) type-keyed `share` where the navigation never adds the type — a plain",
+    "claim": "next/link",
+    "raw_status": "unresolved"
+  },
+  {
+    "source": "repo scan",
+    "code": "path",
+    "location": "skills/react-view-transitions/AGENTS.md:313",
+    "verdict": "info",
+    "proof": "The text uses next/link as a library import, npm package or lint rule in a consuming application; resolving it as a local checkout file would be inappropriate. Source context: For Next.js integration (`transitionTypes` on `next/link` and `useRouter`, App Router patterns, Server Components), see [references/nextjs.md](references/nextjs.md).",
+    "claim": "next/link",
+    "raw_status": "unresolved"
+  },
+  {
+    "source": "repo scan",
+    "code": "link",
+    "location": "skills/react-view-transitions/AGENTS.md:366",
+    "verdict": "real",
+    "proof": "css-recipes.md does not resolve from skills/react-view-transitions/AGENTS.md. The referenced document is present at skills/react-view-transitions/references/css-recipes.md.",
+    "claim": "css-recipes.md",
+    "raw_status": "fail"
+  },
+  {
+    "source": "repo scan",
+    "code": "link",
+    "location": "skills/react-view-transitions/AGENTS.md:378",
+    "verdict": "real",
+    "proof": "css-recipes.md#persistent-element-isolation does not resolve from skills/react-view-transitions/AGENTS.md. The referenced document is present at skills/react-view-transitions/references/css-recipes.md.",
+    "claim": "css-recipes.md#persistent-element-isolation",
+    "raw_status": "fail"
+  },
+  {
+    "source": "repo scan",
+    "code": "link",
+    "location": "skills/react-view-transitions/AGENTS.md:378",
+    "verdict": "real",
+    "proof": "css-recipes.md#backdrop-blur-workaround does not resolve from skills/react-view-transitions/AGENTS.md. The referenced document is present at skills/react-view-transitions/references/css-recipes.md.",
+    "claim": "css-recipes.md#backdrop-blur-workaround",
+    "raw_status": "fail"
+  },
+  {
+    "source": "repo scan",
+    "code": "link",
+    "location": "skills/react-view-transitions/AGENTS.md:413",
+    "verdict": "real",
+    "proof": "css-recipes.md#directional-navigation does not resolve from skills/react-view-transitions/AGENTS.md. The referenced document is present at skills/react-view-transitions/references/css-recipes.md.",
+    "claim": "css-recipes.md#directional-navigation",
+    "raw_status": "fail"
+  },
+  {
+    "source": "repo scan",
+    "code": "link",
+    "location": "skills/react-view-transitions/AGENTS.md:463",
+    "verdict": "real",
+    "proof": "patterns.md#suspense-reveal-flicker does not resolve from skills/react-view-transitions/AGENTS.md. The referenced document is present at skills/react-view-transitions/references/patterns.md.",
+    "claim": "patterns.md#suspense-reveal-flicker",
+    "raw_status": "fail"
+  },
+  {
+    "source": "repo scan",
+    "code": "link",
+    "location": "skills/react-view-transitions/AGENTS.md:481",
+    "verdict": "real",
+    "proof": "css-recipes.md#shared-element-morph does not resolve from skills/react-view-transitions/AGENTS.md. The referenced document is present at skills/react-view-transitions/references/css-recipes.md.",
+    "claim": "css-recipes.md#shared-element-morph",
+    "raw_status": "fail"
+  },
+  {
+    "source": "repo scan",
+    "code": "link",
+    "location": "skills/react-view-transitions/AGENTS.md:483",
+    "verdict": "real",
+    "proof": "../SKILL.md#composing-shared-elements-with-list-identity does not resolve from skills/react-view-transitions/AGENTS.md. The referenced document is present at skills/react-view-transitions/SKILL.md.",
+    "claim": "../SKILL.md#composing-shared-elements-with-list-identity",
+    "raw_status": "fail"
+  },
+  {
+    "source": "repo scan",
+    "code": "link",
+    "location": "skills/react-view-transitions/AGENTS.md:500",
+    "verdict": "real",
+    "proof": "troubleshooting.md does not resolve from skills/react-view-transitions/AGENTS.md. The referenced document is present at skills/react-view-transitions/references/troubleshooting.md.",
+    "claim": "troubleshooting.md",
+    "raw_status": "fail"
+  },
+  {
+    "source": "repo scan",
+    "code": "link",
+    "location": "skills/react-view-transitions/AGENTS.md:502",
+    "verdict": "real",
+    "proof": "nextjs.md does not resolve from skills/react-view-transitions/AGENTS.md. The referenced document is present at skills/react-view-transitions/references/nextjs.md.",
+    "claim": "nextjs.md",
+    "raw_status": "fail"
+  },
+  {
+    "source": "repo scan",
+    "code": "link",
+    "location": "skills/react-view-transitions/AGENTS.md:624",
+    "verdict": "real",
+    "proof": "css-recipes.md#persistent-element-isolation does not resolve from skills/react-view-transitions/AGENTS.md. The referenced document is present at skills/react-view-transitions/references/css-recipes.md.",
+    "claim": "css-recipes.md#persistent-element-isolation",
+    "raw_status": "fail"
+  },
+  {
+    "source": "repo scan",
+    "code": "link",
+    "location": "skills/react-view-transitions/AGENTS.md:627",
+    "verdict": "real",
+    "proof": "css-recipes.md#floating-element-isolation-popovers-menus-tooltips-control-clusters does not resolve from skills/react-view-transitions/AGENTS.md. The referenced document is present at skills/react-view-transitions/references/css-recipes.md.",
+    "claim": "css-recipes.md#floating-element-isolation-popovers-menus-tooltips-control-clusters",
+    "raw_status": "fail"
+  },
+  {
+    "source": "repo scan",
+    "code": "link",
+    "location": "skills/react-view-transitions/AGENTS.md:644",
+    "verdict": "real",
+    "proof": "css-recipes.md#sliding-indicator-tab-underline--segmented-pill does not resolve from skills/react-view-transitions/AGENTS.md. The referenced document is present at skills/react-view-transitions/references/css-recipes.md.",
+    "claim": "css-recipes.md#sliding-indicator-tab-underline--segmented-pill",
+    "raw_status": "fail"
+  },
+  {
+    "source": "repo scan",
+    "code": "link",
+    "location": "skills/react-view-transitions/AGENTS.md:644",
+    "verdict": "real",
+    "proof": "nextjs.md#routing-driven-tabs does not resolve from skills/react-view-transitions/AGENTS.md. The referenced document is present at skills/react-view-transitions/references/nextjs.md.",
+    "claim": "nextjs.md#routing-driven-tabs",
+    "raw_status": "fail"
+  },
+  {
+    "source": "repo scan",
+    "code": "link",
+    "location": "skills/react-view-transitions/AGENTS.md:671",
+    "verdict": "real",
+    "proof": "nextjs.md#routing-driven-tabs does not resolve from skills/react-view-transitions/AGENTS.md. The referenced document is present at skills/react-view-transitions/references/nextjs.md.",
+    "claim": "nextjs.md#routing-driven-tabs",
+    "raw_status": "fail"
+  },
+  {
+    "source": "repo scan",
+    "code": "link",
+    "location": "skills/react-view-transitions/AGENTS.md:722",
+    "verdict": "real",
+    "proof": "nextjs.md#layout-level-viewtransition does not resolve from skills/react-view-transitions/AGENTS.md. The referenced document is present at skills/react-view-transitions/references/nextjs.md.",
+    "claim": "nextjs.md#layout-level-viewtransition",
+    "raw_status": "fail"
+  },
+  {
+    "source": "repo scan",
+    "code": "link",
+    "location": "skills/react-view-transitions/AGENTS.md:793",
+    "verdict": "real",
+    "proof": "patterns.md#isolate-elements-from-parent-animations does not resolve from skills/react-view-transitions/AGENTS.md. The referenced document is present at skills/react-view-transitions/references/patterns.md.",
+    "claim": "patterns.md#isolate-elements-from-parent-animations",
+    "raw_status": "fail"
+  },
+  {
+    "source": "repo scan",
+    "code": "link",
+    "location": "skills/react-view-transitions/AGENTS.md:795",
+    "verdict": "real",
+    "proof": "patterns.md#isolate-elements-from-parent-animations does not resolve from skills/react-view-transitions/AGENTS.md. The referenced document is present at skills/react-view-transitions/references/patterns.md.",
+    "claim": "patterns.md#isolate-elements-from-parent-animations",
+    "raw_status": "fail"
+  },
+  {
+    "source": "repo scan",
+    "code": "link",
+    "location": "skills/react-view-transitions/AGENTS.md:803",
+    "verdict": "real",
+    "proof": "patterns.md#layout-displacement-morph does not resolve from skills/react-view-transitions/AGENTS.md. The referenced document is present at skills/react-view-transitions/references/patterns.md.",
+    "claim": "patterns.md#layout-displacement-morph",
+    "raw_status": "fail"
+  },
+  {
+    "source": "repo scan",
+    "code": "link",
+    "location": "skills/react-view-transitions/AGENTS.md:823",
+    "verdict": "real",
+    "proof": "css-recipes.md#backdrop-blur-workaround does not resolve from skills/react-view-transitions/AGENTS.md. The referenced document is present at skills/react-view-transitions/references/css-recipes.md.",
+    "claim": "css-recipes.md#backdrop-blur-workaround",
+    "raw_status": "fail"
+  },
+  {
+    "source": "repo scan",
+    "code": "link",
+    "location": "skills/react-view-transitions/AGENTS.md:1053",
+    "verdict": "real",
+    "proof": "patterns.md#isolate-elements-from-parent-animations does not resolve from skills/react-view-transitions/AGENTS.md. The referenced document is present at skills/react-view-transitions/references/patterns.md.",
+    "claim": "patterns.md#isolate-elements-from-parent-animations",
+    "raw_status": "fail"
+  },
+  {
+    "source": "repo scan",
+    "code": "path",
+    "location": "skills/react-view-transitions/AGENTS.md:1154",
+    "verdict": "info",
+    "proof": "The text names the docs in a target project’s installed Next.js dependency. The vendor skills repository does not contain installed dependencies.",
+    "claim": "node_modules/next/dist/docs/",
+    "raw_status": "unresolved"
+  },
+  {
+    "source": "repo scan",
+    "code": "link",
+    "location": "skills/react-view-transitions/AGENTS.md:1158",
+    "verdict": "real",
+    "proof": "troubleshooting.md does not resolve from skills/react-view-transitions/AGENTS.md. The referenced document is present at skills/react-view-transitions/references/troubleshooting.md.",
+    "claim": "troubleshooting.md",
+    "raw_status": "fail"
+  },
+  {
+    "source": "repo scan",
+    "code": "link",
+    "location": "skills/react-view-transitions/AGENTS.md:1164",
+    "verdict": "real",
+    "proof": "implementation.md does not resolve from skills/react-view-transitions/AGENTS.md. The referenced document is present at skills/react-view-transitions/references/implementation.md.",
+    "claim": "implementation.md",
+    "raw_status": "fail"
+  },
+  {
+    "source": "repo scan",
+    "code": "link",
+    "location": "skills/react-view-transitions/AGENTS.md:1174",
+    "verdict": "real",
+    "proof": "../SKILL.md#composing-shared-elements-with-list-identity does not resolve from skills/react-view-transitions/AGENTS.md. The referenced document is present at skills/react-view-transitions/SKILL.md.",
+    "claim": "../SKILL.md#composing-shared-elements-with-list-identity",
+    "raw_status": "fail"
+  },
+  {
+    "source": "repo scan",
+    "code": "link",
+    "location": "skills/react-view-transitions/AGENTS.md:1178",
+    "verdict": "real",
+    "proof": "patterns.md#composing-with-activity does not resolve from skills/react-view-transitions/AGENTS.md. The referenced document is present at skills/react-view-transitions/references/patterns.md.",
+    "claim": "patterns.md#composing-with-activity",
+    "raw_status": "fail"
+  },
+  {
+    "source": "repo scan",
+    "code": "path",
+    "location": "skills/react-view-transitions/AGENTS.md:1182",
+    "verdict": "info",
+    "proof": "The text uses next/link as a library import, npm package or lint rule in a consuming application; resolving it as a local checkout file would be inappropriate. Source context: ## The `transitionTypes` Prop on `next/link`",
+    "claim": "next/link",
+    "raw_status": "unresolved"
+  },
+  {
+    "source": "repo scan",
+    "code": "link",
+    "location": "skills/react-view-transitions/AGENTS.md:1263",
+    "verdict": "real",
+    "proof": "patterns.md#searchable-grid-with-usedeferredvalue does not resolve from skills/react-view-transitions/AGENTS.md. The referenced document is present at skills/react-view-transitions/references/patterns.md.",
+    "claim": "patterns.md#searchable-grid-with-usedeferredvalue",
+    "raw_status": "fail"
+  },
+  {
+    "source": "repo scan",
+    "code": "link",
+    "location": "skills/react-view-transitions/AGENTS.md:1265",
+    "verdict": "real",
+    "proof": "patterns.md#exclude-elements-with-useoptimistic does not resolve from skills/react-view-transitions/AGENTS.md. The referenced document is present at skills/react-view-transitions/references/patterns.md.",
+    "claim": "patterns.md#exclude-elements-with-useoptimistic",
+    "raw_status": "fail"
+  },
+  {
+    "source": "repo scan",
+    "code": "link",
+    "location": "skills/react-view-transitions/AGENTS.md:1271",
+    "verdict": "real",
+    "proof": "patterns.md#sliding-indicator-tabs does not resolve from skills/react-view-transitions/AGENTS.md. The referenced document is present at skills/react-view-transitions/references/patterns.md.",
+    "claim": "patterns.md#sliding-indicator-tabs",
+    "raw_status": "fail"
+  },
+  {
+    "source": "repo scan",
+    "code": "scan-warning",
+    "location": "repository",
+    "verdict": "info",
+    "proof": "guidance glob matches no file: .github/copilot-instructions.md. Git’s tracked-file inventory confirms this default guidance scope."
+  },
+  {
+    "source": "repo scan",
+    "code": "scan-warning",
+    "location": "repository",
+    "verdict": "info",
+    "proof": "guidance glob matches no file: .github/instructions/*.md. Git’s tracked-file inventory confirms this default guidance scope."
+  },
+  {
+    "source": "repo inspect",
+    "code": "checks.lint.missing",
+    "location": "repository",
+    "verdict": "false",
+    "proof": "packages/react-best-practices-build/src/validate.ts:21 validates rule documents. Its package declares a validate script, and .github/workflows/react-best-practices-ci.yml invokes pnpm validate. The inspector missed this custom content lint.",
+    "message": "no lint script, target, config or pre-commit hook found"
+  },
+  {
+    "source": "repo inspect",
+    "code": "checks.typecheck.missing",
+    "location": "repository",
+    "verdict": "false",
+    "proof": "packages/react-best-practices-build/tsconfig.json:2–15 enables strict checking of src/**/*; TypeScript is declared in that package’s package.json:29.",
+    "message": "node code, no type-check script or config found"
+  },
+  {
+    "source": "repo inspect",
+    "code": "files.large",
+    "location": "skills/react-best-practices/AGENTS.md",
+    "verdict": "info",
+    "proof": "The tracked generated guide is 108,261 bytes. No measured agent impact follows from its size.",
+    "message": "108261 bytes"
+  },
+  {
+    "source": "repo budget",
+    "code": "conditional-loading",
+    "location": "root CLAUDE.md and nested AGENTS.md",
+    "verdict": "info",
+    "proof": "The root CLAUDE.md is a symlink to root AGENTS.md, so the root bytes load. The warning identifies other, nested AGENTS.md files. The skills explicitly point readers to the compiled documents. Automatic or manual loading was not tested.",
+    "message": "CLAUDE.md turns AGENTS.md loading off and no CLAUDE.md imports these, so Claude Code reads none of skills/composition-patterns/AGENTS.md, skills/react-best-practices/AGENTS.md, skills/react-native-skills/AGENTS.md, skills/react-view-transitions/AGENTS.md, skills/vercel-optimize/AGENTS.md unless the agent opens them (import each with `@AGENTS.md` from a CLAUDE.md beside it; `repo reach` measures it)"
+  },
+  {
+    "source": "catalog check",
+    "code": "name-mismatch",
+    "location": "skills/composition-patterns/SKILL.md:2",
+    "verdict": "real",
+    "proof": "name: vercel-composition-patterns in the source directory composition-patterns. The Agent Skills specification requires the parent directory to match; Vercel’s publisher names its archive from metadata. No client rejection was tested.",
+    "message": "name 'vercel-composition-patterns' is not the directory name 'composition-patterns'; rename the directory to 'vercel-composition-patterns' or set name to 'composition-patterns'"
+  },
+  {
+    "source": "catalog check",
+    "code": "bundle-file-unreferenced",
+    "location": "skills/composition-patterns/SKILL.md",
+    "verdict": "false",
+    "proof": "SKILL.md:43–68 indexes rules by filename stem, including patterns-children-over-render-props at line 62. Lines 71–89 show the rules/*.md convention and compiled guide.",
+    "message": "6 of 8 bundled scripts and documents are never named in SKILL.md or a document it names (rules/architecture-compound-components.md, rules/patterns-children-over-render-props.md, rules/patterns-explicit-variants.md, ...); no document names them. Name each one where it is used, or remove it"
+  },
+  {
+    "source": "catalog check",
+    "code": "install-unpinned",
+    "location": "skills/deploy-to-vercel/SKILL.md",
+    "verdict": "real",
+    "proof": "SKILL.md:141 installs Vercel globally without a version. Line 167 selects the moving latest release for deployment.",
+    "message": "2 installs name no version (npm vercel, npx vercel); pin each as `pkg==1.2.3` (pip) or `pkg@1.2.3` (npm)"
+  },
+  {
+    "source": "catalog check",
+    "code": "name-mismatch",
+    "location": "skills/react-best-practices/SKILL.md:2",
+    "verdict": "real",
+    "proof": "name: vercel-react-best-practices in the source directory react-best-practices. The Agent Skills specification requires the parent directory to match; Vercel’s publisher names its archive from metadata. No client rejection was tested.",
+    "message": "name 'vercel-react-best-practices' is not the directory name 'react-best-practices'; rename the directory to 'vercel-react-best-practices' or set name to 'react-best-practices'"
+  },
+  {
+    "source": "catalog check",
+    "code": "install-unpinned",
+    "location": "skills/react-best-practices/SKILL.md",
+    "verdict": "unclear",
+    "proof": "rules/rendering-svg-precision.md:27 invokes npx svgo without an exact version. A user project may already pin it.",
+    "message": "1 install name no version (npx svgo); pin each as `pkg==1.2.3` (pip) or `pkg@1.2.3` (npm)"
+  },
+  {
+    "source": "catalog check",
+    "code": "bundle-file-unreferenced",
+    "location": "skills/react-best-practices/SKILL.md",
+    "verdict": "false",
+    "proof": "SKILL.md:38–131 indexes rule file stems; advanced-effect-event-deps appears at line 127. Lines 132–149 show the rule file convention.",
+    "message": "65 of 70 bundled scripts and documents are never named in SKILL.md or a document it names (rules/advanced-effect-event-deps.md, rules/advanced-event-handler-refs.md, rules/advanced-init-once.md, ...); no document names them. Name each one where it is used, or remove it"
+  },
+  {
+    "source": "catalog check",
+    "code": "name-mismatch",
+    "location": "skills/react-native-skills/SKILL.md:2",
+    "verdict": "real",
+    "proof": "name: vercel-react-native-skills in the source directory react-native-skills. The Agent Skills specification requires the parent directory to match; Vercel’s publisher names its archive from metadata. No client rejection was tested.",
+    "message": "name 'vercel-react-native-skills' is not the directory name 'react-native-skills'; rename the directory to 'vercel-react-native-skills' or set name to 'react-native-skills'"
+  },
+  {
+    "source": "catalog check",
+    "code": "install-unpinned",
+    "location": "skills/react-native-skills/SKILL.md",
+    "verdict": "unclear",
+    "proof": "rules/fonts-config-plugin.md:67 invokes npx expo prebuild in an existing Expo project, which may already pin Expo.",
+    "message": "1 install name no version (npx expo); pin each as `pkg==1.2.3` (pip) or `pkg@1.2.3` (npm)"
+  },
+  {
+    "source": "catalog check",
+    "code": "bundle-file-unreferenced",
+    "location": "skills/react-native-skills/SKILL.md",
+    "verdict": "false",
+    "proof": "SKILL.md:46–102 lists rule stems, including animation-derived-value at line 60. Lines 103–121 demonstrate the rules/*.md path and compiled guide.",
+    "message": "34 of 36 bundled scripts and documents are never named in SKILL.md or a document it names (rules/animation-derived-value.md, rules/animation-gesture-detector-press.md, rules/design-system-compound-components.md, ...); no document names them. Name each one where it is used, or remove it"
+  },
+  {
+    "source": "catalog check",
+    "code": "name-mismatch",
+    "location": "skills/react-view-transitions/SKILL.md:2",
+    "verdict": "real",
+    "proof": "name: vercel-react-view-transitions in the source directory react-view-transitions. The Agent Skills specification requires the parent directory to match; Vercel’s publisher names its archive from metadata. No client rejection was tested.",
+    "message": "name 'vercel-react-view-transitions' is not the directory name 'react-view-transitions'; rename the directory to 'vercel-react-view-transitions' or set name to 'react-view-transitions'"
+  },
+  {
+    "source": "catalog check",
+    "code": "install-unpinned",
+    "location": "skills/react-view-transitions/SKILL.md",
+    "verdict": "real",
+    "proof": "README.md:35 uses npx skills add with an unversioned installer and repository. A fresh installation can change.",
+    "message": "1 install name no version (npx skills); pin each as `pkg==1.2.3` (pip) or `pkg@1.2.3` (npm)"
+  },
+  {
+    "source": "catalog check",
+    "code": "install-unpinned",
+    "location": "skills/vercel-cli-with-tokens/SKILL.md",
+    "verdict": "real",
+    "proof": "SKILL.md:102 and :352 install the Vercel CLI globally without a version.",
+    "message": "1 install name no version (npm vercel); pin each as `pkg==1.2.3` (pip) or `pkg@1.2.3` (npm)"
+  },
+  {
+    "source": "catalog check",
+    "code": "install-unpinned",
+    "location": "skills/vercel-optimize/SKILL.md",
+    "verdict": "real",
+    "proof": "README.md:14 and :22 use an unversioned skill installer and a Vercel CLI install targeting latest. The documented minimum version does not pin the install.",
+    "message": "2 installs name no version (npx skills, npm vercel); pin each as `pkg==1.2.3` (pip) or `pkg@1.2.3` (npm)"
+  },
+  {
+    "source": "catalog check",
+    "code": "bundle-file-unreferenced",
+    "location": "skills/vercel-optimize/SKILL.md",
+    "verdict": "false",
+    "proof": "The alleged orphan modules are imports. scripts/gate-investigations.mjs:9 imports lib/auth-route.mjs, lib/render-report.mjs:7 imports lib/cost-coverage.mjs and scripts/render-report.mjs:8 imports lib/dedup-recs.mjs. Removing these files would break the code.",
+    "message": "70 of 148 bundled scripts and documents are never named in SKILL.md or a document it names (lib/auth-route.mjs, lib/cost-coverage.mjs, lib/dedup-recs.mjs, ...); no document names them. Name each one where it is used, or remove it"
+  },
+  {
+    "source": "catalog check",
+    "code": "granularity-merge",
+    "location": "web-design-guidelines / writing-guidelines",
+    "verdict": "info",
+    "proof": "The raw signal is description-overlap. This lexical/code overlap is a candidate for a routing study. It does not establish that users receive the wrong skill or that a merge helps."
+  },
+  {
+    "source": "catalog check",
+    "code": "granularity-merge",
+    "location": "deploy-to-vercel / vercel-cli-with-tokens",
+    "verdict": "info",
+    "proof": "The raw signal is code-duplicate. This lexical/code overlap is a candidate for a routing study. It does not establish that users receive the wrong skill or that a merge helps."
+  },
+  {
+    "source": "catalog formats",
+    "code": "name-mismatch",
+    "location": "skills/composition-patterns/SKILL.md",
+    "verdict": "info",
+    "proof": "Same folder/name mismatch already counted by catalog check at this path.",
+    "message": "name 'vercel-composition-patterns' differs from its directory 'composition-patterns'"
+  },
+  {
+    "source": "catalog formats",
+    "code": "name-mismatch",
+    "location": "skills/react-best-practices/SKILL.md",
+    "verdict": "info",
+    "proof": "Same folder/name mismatch already counted by catalog check at this path.",
+    "message": "name 'vercel-react-best-practices' differs from its directory 'react-best-practices'"
+  },
+  {
+    "source": "catalog formats",
+    "code": "name-mismatch",
+    "location": "skills/react-native-skills/SKILL.md",
+    "verdict": "info",
+    "proof": "Same folder/name mismatch already counted by catalog check at this path.",
+    "message": "name 'vercel-react-native-skills' differs from its directory 'react-native-skills'"
+  },
+  {
+    "source": "catalog formats",
+    "code": "name-mismatch",
+    "location": "skills/react-view-transitions/SKILL.md",
+    "verdict": "info",
+    "proof": "Same folder/name mismatch already counted by catalog check at this path.",
+    "message": "name 'vercel-react-view-transitions' differs from its directory 'react-view-transitions'"
+  },
+  {
+    "source": "catalog eval",
+    "code": "bundle-file-unreferenced",
+    "location": "skills/composition-patterns",
+    "verdict": "info",
+    "proof": "Same finding at this path in catalog check. The static catalog inventory repeats it in problems and checks.findings.",
+    "message": "6 of 8 bundled scripts and documents are never named in SKILL.md or a document it names (rules/architecture-compound-components.md, rules/patterns-children-over-render-props.md, rules/patterns-explicit-variants.md, ...); no document names them. Name each one where it is used, or remove it"
+  },
+  {
+    "source": "catalog eval",
+    "code": "name-mismatch",
+    "location": "skills/composition-patterns",
+    "verdict": "info",
+    "proof": "Same finding at this path in catalog check. The static catalog inventory repeats it in problems and checks.findings.",
+    "message": "name 'vercel-composition-patterns' is not the directory name 'composition-patterns'; rename the directory to 'vercel-composition-patterns' or set name to 'composition-patterns'"
+  },
+  {
+    "source": "catalog eval",
+    "code": "install-unpinned",
+    "location": "skills/deploy-to-vercel",
+    "verdict": "info",
+    "proof": "Same finding at this path in catalog check. The static catalog inventory repeats it in problems and checks.findings.",
+    "message": "2 installs name no version (npm vercel, npx vercel); pin each as `pkg==1.2.3` (pip) or `pkg@1.2.3` (npm)"
+  },
+  {
+    "source": "catalog eval",
+    "code": "bundle-file-unreferenced",
+    "location": "skills/react-best-practices",
+    "verdict": "info",
+    "proof": "Same finding at this path in catalog check. The static catalog inventory repeats it in problems and checks.findings.",
+    "message": "65 of 70 bundled scripts and documents are never named in SKILL.md or a document it names (rules/advanced-effect-event-deps.md, rules/advanced-event-handler-refs.md, rules/advanced-init-once.md, ...); no document names them. Name each one where it is used, or remove it"
+  },
+  {
+    "source": "catalog eval",
+    "code": "install-unpinned",
+    "location": "skills/react-best-practices",
+    "verdict": "info",
+    "proof": "Same finding at this path in catalog check. The static catalog inventory repeats it in problems and checks.findings.",
+    "message": "1 install name no version (npx svgo); pin each as `pkg==1.2.3` (pip) or `pkg@1.2.3` (npm)"
+  },
+  {
+    "source": "catalog eval",
+    "code": "name-mismatch",
+    "location": "skills/react-best-practices",
+    "verdict": "info",
+    "proof": "Same finding at this path in catalog check. The static catalog inventory repeats it in problems and checks.findings.",
+    "message": "name 'vercel-react-best-practices' is not the directory name 'react-best-practices'; rename the directory to 'vercel-react-best-practices' or set name to 'react-best-practices'"
+  },
+  {
+    "source": "catalog eval",
+    "code": "bundle-file-unreferenced",
+    "location": "skills/react-native-skills",
+    "verdict": "info",
+    "proof": "Same finding at this path in catalog check. The static catalog inventory repeats it in problems and checks.findings.",
+    "message": "34 of 36 bundled scripts and documents are never named in SKILL.md or a document it names (rules/animation-derived-value.md, rules/animation-gesture-detector-press.md, rules/design-system-compound-components.md, ...); no document names them. Name each one where it is used, or remove it"
+  },
+  {
+    "source": "catalog eval",
+    "code": "install-unpinned",
+    "location": "skills/react-native-skills",
+    "verdict": "info",
+    "proof": "Same finding at this path in catalog check. The static catalog inventory repeats it in problems and checks.findings.",
+    "message": "1 install name no version (npx expo); pin each as `pkg==1.2.3` (pip) or `pkg@1.2.3` (npm)"
+  },
+  {
+    "source": "catalog eval",
+    "code": "name-mismatch",
+    "location": "skills/react-native-skills",
+    "verdict": "info",
+    "proof": "Same finding at this path in catalog check. The static catalog inventory repeats it in problems and checks.findings.",
+    "message": "name 'vercel-react-native-skills' is not the directory name 'react-native-skills'; rename the directory to 'vercel-react-native-skills' or set name to 'react-native-skills'"
+  },
+  {
+    "source": "catalog eval",
+    "code": "install-unpinned",
+    "location": "skills/react-view-transitions",
+    "verdict": "info",
+    "proof": "Same finding at this path in catalog check. The static catalog inventory repeats it in problems and checks.findings.",
+    "message": "1 install name no version (npx skills); pin each as `pkg==1.2.3` (pip) or `pkg@1.2.3` (npm)"
+  },
+  {
+    "source": "catalog eval",
+    "code": "name-mismatch",
+    "location": "skills/react-view-transitions",
+    "verdict": "info",
+    "proof": "Same finding at this path in catalog check. The static catalog inventory repeats it in problems and checks.findings.",
+    "message": "name 'vercel-react-view-transitions' is not the directory name 'react-view-transitions'; rename the directory to 'vercel-react-view-transitions' or set name to 'react-view-transitions'"
+  },
+  {
+    "source": "catalog eval",
+    "code": "install-unpinned",
+    "location": "skills/vercel-cli-with-tokens",
+    "verdict": "info",
+    "proof": "Same finding at this path in catalog check. The static catalog inventory repeats it in problems and checks.findings.",
+    "message": "1 install name no version (npm vercel); pin each as `pkg==1.2.3` (pip) or `pkg@1.2.3` (npm)"
+  },
+  {
+    "source": "catalog eval",
+    "code": "bundle-file-unreferenced",
+    "location": "skills/vercel-optimize",
+    "verdict": "info",
+    "proof": "Same finding at this path in catalog check. The static catalog inventory repeats it in problems and checks.findings.",
+    "message": "70 of 148 bundled scripts and documents are never named in SKILL.md or a document it names (lib/auth-route.mjs, lib/cost-coverage.mjs, lib/dedup-recs.mjs, ...); no document names them. Name each one where it is used, or remove it"
+  },
+  {
+    "source": "catalog eval",
+    "code": "install-unpinned",
+    "location": "skills/vercel-optimize",
+    "verdict": "info",
+    "proof": "Same finding at this path in catalog check. The static catalog inventory repeats it in problems and checks.findings.",
+    "message": "2 installs name no version (npx skills, npm vercel); pin each as `pkg==1.2.3` (pip) or `pkg@1.2.3` (npm)"
+  },
+  {
+    "source": "catalog eval",
+    "code": "no_tasks",
+    "location": "skills/deploy-to-vercel",
+    "verdict": "info",
+    "proof": "The static inventory found no loadable executable tasks owned by this skill through the expected metadata. This does not exclude vendor-specific tests."
+  },
+  {
+    "source": "catalog eval",
+    "code": "no_tasks",
+    "location": "skills/vercel-cli-with-tokens",
+    "verdict": "info",
+    "proof": "The static inventory found no loadable executable tasks owned by this skill through the expected metadata. This does not exclude vendor-specific tests."
+  },
+  {
+    "source": "catalog eval",
+    "code": "no_tasks",
+    "location": "skills/composition-patterns",
+    "verdict": "info",
+    "proof": "The static inventory found no loadable executable tasks owned by this skill through the expected metadata. This does not exclude vendor-specific tests."
+  },
+  {
+    "source": "catalog eval",
+    "code": "no_tasks",
+    "location": "skills/vercel-optimize",
+    "verdict": "info",
+    "proof": "The static inventory found no loadable executable tasks owned by this skill through the expected metadata. This does not exclude vendor-specific tests."
+  },
+  {
+    "source": "catalog eval",
+    "code": "no_tasks",
+    "location": "skills/react-best-practices",
+    "verdict": "info",
+    "proof": "The static inventory found no loadable executable tasks owned by this skill through the expected metadata. This does not exclude vendor-specific tests."
+  },
+  {
+    "source": "catalog eval",
+    "code": "no_tasks",
+    "location": "skills/react-native-skills",
+    "verdict": "info",
+    "proof": "The static inventory found no loadable executable tasks owned by this skill through the expected metadata. This does not exclude vendor-specific tests."
+  },
+  {
+    "source": "catalog eval",
+    "code": "no_tasks",
+    "location": "skills/react-view-transitions",
+    "verdict": "info",
+    "proof": "The static inventory found no loadable executable tasks owned by this skill through the expected metadata. This does not exclude vendor-specific tests."
+  },
+  {
+    "source": "catalog eval",
+    "code": "no_tasks",
+    "location": "skills/web-design-guidelines",
+    "verdict": "info",
+    "proof": "The static inventory found no loadable executable tasks owned by this skill through the expected metadata. This does not exclude vendor-specific tests."
+  },
+  {
+    "source": "catalog eval",
+    "code": "no_tasks",
+    "location": "skills/writing-guidelines",
+    "verdict": "info",
+    "proof": "The static inventory found no loadable executable tasks owned by this skill through the expected metadata. This does not exclude vendor-specific tests."
+  }
+]

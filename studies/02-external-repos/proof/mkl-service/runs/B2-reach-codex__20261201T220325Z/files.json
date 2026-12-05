@@ -1,0 +1,77 @@
+[
+ {
+  "path": "meta.json",
+  "bytes": 2882,
+  "sha256": "5d3bcc819133b877bf24f80a8aa778771a0243daa7e7a53ad44fbca8d8ecb50c"
+ },
+ {
+  "path": "out/reach.json",
+  "bytes": 33089,
+  "sha256": "48abd221d94fdadd0898683c7a521c201f4702d4eaf8872d7a3dd4be20e42f28"
+ },
+ {
+  "path": "out/traces/00-cwd_..stdout",
+  "bytes": 2983,
+  "sha256": "cdaecdf050a63b0326d7859be93fc79d7fca5b2333acad07c74925004a702800"
+ },
+ {
+  "path": "out/traces/01-cwd_.github.stdout",
+  "bytes": 2983,
+  "sha256": "651b9b57d24a27b7c87c9e69b45b79d55655780eca5c2c7c24f7482ebc1231b0"
+ },
+ {
+  "path": "out/traces/02-cwd_conda-recipe.stdout",
+  "bytes": 2983,
+  "sha256": "19fbb870321da64c6fd6edefad37e0427197937753e5a5506f15300560fbabbc"
+ },
+ {
+  "path": "out/traces/03-cwd_examples.stdout",
+  "bytes": 2983,
+  "sha256": "e7bd01bb1f22129b84a164452defeda144e1d3269cde7a5d6de4a67288a93e4d"
+ },
+ {
+  "path": "out/traces/04-cwd_mkl.stdout",
+  "bytes": 2983,
+  "sha256": "3fb21dc34686fb6b7130073b9b99dd20af6a9d360b31f4e69c908895f4c01133"
+ },
+ {
+  "path": "out/traces/05-cwd_mkl_tests.stdout",
+  "bytes": 2983,
+  "sha256": "cbc6d281884e5d1d1aa4895798bf81248a726c391fcec32957cd9f1f6938e7c5"
+ },
+ {
+  "path": "out/traces/06-read_.github.stdout",
+  "bytes": 2983,
+  "sha256": "0add6456b1ae54f4393bbe9484e9b5460bd91f5d5d2a5440b060670006183157"
+ },
+ {
+  "path": "out/traces/07-read_conda-recipe.stdout",
+  "bytes": 2983,
+  "sha256": "2f57514d5a8a54e760eb60a8bcebb13735dd2cab1d4841a61217f24eae4fe9b1"
+ },
+ {
+  "path": "out/traces/08-read_examples.stdout",
+  "bytes": 2983,
+  "sha256": "05d94741b7862d3259d472bac4414cfe746008f4c213cd15adddbc6f867c5975"
+ },
+ {
+  "path": "out/traces/09-read_mkl.stdout",
+  "bytes": 2983,
+  "sha256": "a42a2cab6ae19ef8197c955dfa8dc62bcbf8864f0693c37608a8eb08ef5b5aac"
+ },
+ {
+  "path": "out/traces/10-read_mkl_tests.stdout",
+  "bytes": 2983,
+  "sha256": "373f9c2778b22ceb278d24cc9933662476d80b3b07db4338e28e3a14d6360d97"
+ },
+ {
+  "path": "stderr.log",
+  "bytes": 330,
+  "sha256": "2a9dbc1a859424e35edaea0fb253f8106636e92ca28acdc8a63b46951d22f25e"
+ },
+ {
+  "path": "stdout.log",
+  "bytes": 4934,
+  "sha256": "bb2e1dea85a0c1e4680d6c7a80c8dc63def88aa9153b9023f19e188f35d6d12d"
+ }
+]

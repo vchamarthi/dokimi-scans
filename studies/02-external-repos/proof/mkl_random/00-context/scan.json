@@ -1,0 +1,2026 @@
+{
+  "schema_version": "cli_output.v1",
+  "kind": "repo scan",
+  "run_id": "20261201T195552Z-005480d6",
+  "status": "complete",
+  "verdict": null,
+  "reason": null,
+  "error": null,
+  "summary": {
+    "dokimi_version": "0.2.0",
+    "claims": {
+      "ok": 174,
+      "unresolved": 4,
+      "fail": 0,
+      "total": 178
+    },
+    "files": 10,
+    "adapters": "pre-commit"
+  },
+  "subjects": [
+    {
+      "subject": ".github/AGENTS.md",
+      "verdict": null,
+      "findings": [
+        {
+          "level": "warn",
+          "code": "scan-warning",
+          "message": "guidance glob matches no file: **/CLAUDE.md",
+          "file": null,
+          "line": null
+        },
+        {
+          "level": "warn",
+          "code": "scan-warning",
+          "message": "guidance glob matches no file: .github/instructions/*.md",
+          "file": null,
+          "line": null
+        }
+      ]
+    },
+    {
+      "subject": ".github/copilot-instructions.md",
+      "verdict": null,
+      "findings": []
+    },
+    {
+      "subject": "AGENTS.md",
+      "verdict": null,
+      "findings": []
+    },
+    {
+      "subject": "benchmarks/AGENTS.md",
+      "verdict": null,
+      "findings": []
+    },
+    {
+      "subject": "conda-recipe/AGENTS.md",
+      "verdict": null,
+      "findings": []
+    },
+    {
+      "subject": "docs/AGENTS.md",
+      "verdict": null,
+      "findings": []
+    },
+    {
+      "subject": "mkl_random/AGENTS.md",
+      "verdict": null,
+      "findings": []
+    },
+    {
+      "subject": "mkl_random/interfaces/AGENTS.md",
+      "verdict": null,
+      "findings": []
+    },
+    {
+      "subject": "mkl_random/src/AGENTS.md",
+      "verdict": null,
+      "findings": []
+    },
+    {
+      "subject": "mkl_random/tests/AGENTS.md",
+      "verdict": null,
+      "findings": []
+    }
+  ],
+  "artifacts": null,
+  "cost": {
+    "spent_usd": 0.0,
+    "cap_usd": null,
+    "remaining_usd": null,
+    "estimate_kind": null,
+    "calls": 0,
+    "priced": null
+  },
+  "limits": [],
+  "next": [
+    {
+      "argv": [
+        "dokimi",
+        "repo",
+        "budget",
+        "<checkouts>/mkl_random"
+      ],
+      "why": "Count the characters of guidance this source loads at the start of a session.",
+      "spends": false,
+      "est_usd": 0,
+      "kind": "sequence"
+    }
+  ],
+  "data": {
+    "schema_version": "repo_readiness.v1",
+    "run_id": "20261201T195552Z-005480d6",
+    "dokimi_version": "0.2.0",
+    "repo": {
+      "id": "mkl_random",
+      "tree": "<checkouts>/mkl_random",
+      "sha": null,
+      "manifest": "<default>"
+    },
+    "files": [
+      ".github/AGENTS.md",
+      ".github/copilot-instructions.md",
+      "AGENTS.md",
+      "benchmarks/AGENTS.md",
+      "conda-recipe/AGENTS.md",
+      "docs/AGENTS.md",
+      "mkl_random/AGENTS.md",
+      "mkl_random/interfaces/AGENTS.md",
+      "mkl_random/src/AGENTS.md",
+      "mkl_random/tests/AGENTS.md"
+    ],
+    "adapters": [
+      "pre-commit"
+    ],
+    "adapters_detected": true,
+    "counts": {
+      "ok": 174,
+      "unresolved": 4,
+      "fail": 0,
+      "total": 178
+    },
+    "by_source": {
+      "framework": {
+        "ok": 174,
+        "unresolved": 4,
+        "fail": 0,
+        "total": 178
+      },
+      "repository": null
+    },
+    "by_kind": {
+      "identifier": {
+        "ok": 17,
+        "unresolved": 0,
+        "fail": 0,
+        "total": 17
+      },
+      "path": {
+        "ok": 157,
+        "unresolved": 4,
+        "fail": 0,
+        "total": 161
+      }
+    },
+    "by_file": {
+      ".github/AGENTS.md": {
+        "ok": 27,
+        "unresolved": 0,
+        "fail": 0,
+        "total": 27
+      },
+      ".github/copilot-instructions.md": {
+        "ok": 17,
+        "unresolved": 0,
+        "fail": 0,
+        "total": 17
+      },
+      "AGENTS.md": {
+        "ok": 45,
+        "unresolved": 0,
+        "fail": 0,
+        "total": 45
+      },
+      "benchmarks/AGENTS.md": {
+        "ok": 9,
+        "unresolved": 1,
+        "fail": 0,
+        "total": 10
+      },
+      "conda-recipe/AGENTS.md": {
+        "ok": 13,
+        "unresolved": 0,
+        "fail": 0,
+        "total": 13
+      },
+      "docs/AGENTS.md": {
+        "ok": 9,
+        "unresolved": 0,
+        "fail": 0,
+        "total": 9
+      },
+      "mkl_random/AGENTS.md": {
+        "ok": 34,
+        "unresolved": 2,
+        "fail": 0,
+        "total": 36
+      },
+      "mkl_random/interfaces/AGENTS.md": {
+        "ok": 6,
+        "unresolved": 0,
+        "fail": 0,
+        "total": 6
+      },
+      "mkl_random/src/AGENTS.md": {
+        "ok": 7,
+        "unresolved": 0,
+        "fail": 0,
+        "total": 7
+      },
+      "mkl_random/tests/AGENTS.md": {
+        "ok": 7,
+        "unresolved": 1,
+        "fail": 0,
+        "total": 8
+      }
+    },
+    "static": null,
+    "typecheck": null,
+    "warnings": [
+      "guidance glob matches no file: **/CLAUDE.md",
+      "guidance glob matches no file: .github/instructions/*.md"
+    ],
+    "incomplete": false,
+    "incomplete_reasons": [],
+    "scan_config": {
+      "source": null,
+      "identifiers": "unresolved",
+      "identifiers_demoted": 0,
+      "ignore": [],
+      "errors": []
+    },
+    "claims": [
+      {
+        "file": ".github/AGENTS.md",
+        "line": 6,
+        "kind": "path",
+        "claim": "intel-ci.yml",
+        "status": "ok_basename",
+        "why": "bare name; 1 match(es), e.g. .github/workflows/intel-ci.yml",
+        "ctx": "- `intel-ci.yml` \u2014 builds and tests the conda packages of `conda-recipe/` and",
+        "source": "framework"
+      },
+      {
+        "file": ".github/AGENTS.md",
+        "line": 6,
+        "kind": "path",
+        "claim": "conda-recipe/",
+        "status": "ok",
+        "why": "conda-recipe",
+        "ctx": "- `intel-ci.yml` \u2014 builds and tests the conda packages of `conda-recipe/` and",
+        "source": "framework"
+      },
+      {
+        "file": ".github/AGENTS.md",
+        "line": 8,
+        "kind": "path",
+        "claim": "pyproject.toml",
+        "status": "ok",
+        "why": "pyproject.toml",
+        "ctx": "`pyproject.toml` declare (`ci/matrix.py`); see `ci/README.md`",
+        "source": "framework"
+      },
+      {
+        "file": ".github/AGENTS.md",
+        "line": 8,
+        "kind": "path",
+        "claim": "ci/matrix.py",
+        "status": "ok",
+        "why": "ci/matrix.py",
+        "ctx": "`pyproject.toml` declare (`ci/matrix.py`); see `ci/README.md`",
+        "source": "framework"
+      },
+      {
+        "file": ".github/AGENTS.md",
+        "line": 8,
+        "kind": "path",
+        "claim": "ci/README.md",
+        "status": "ok",
+        "why": "ci/README.md",
+        "ctx": "`pyproject.toml` declare (`ci/matrix.py`); see `ci/README.md`",
+        "source": "framework"
+      },
+      {
+        "file": ".github/AGENTS.md",
+        "line": 9,
+        "kind": "path",
+        "claim": "build_pip.yml",
+        "status": "ok_basename",
+        "why": "bare name; 1 match(es), e.g. .github/workflows/build_pip.yml",
+        "ctx": "- `build_pip.yml` \u2014 editable pip build and test, including pre-release NumPy",
+        "source": "framework"
+      },
+      {
+        "file": ".github/AGENTS.md",
+        "line": 10,
+        "kind": "path",
+        "claim": "build-with-clang.yml",
+        "status": "ok_basename",
+        "why": "bare name; 1 match(es), e.g. .github/workflows/build-with-clang.yml",
+        "ctx": "- `build-with-clang.yml` \u2014 build and test with `icx`/`icpx` from the oneAPI apt",
+        "source": "framework"
+      },
+      {
+        "file": ".github/AGENTS.md",
+        "line": 12,
+        "kind": "path",
+        "claim": "build-with-standard-clang.yml",
+        "status": "ok_basename",
+        "why": "bare name; 1 match(es), e.g. .github/workflows/build-with-standard-clang.yml",
+        "ctx": "- `build-with-standard-clang.yml` \u2014 build and test with Ubuntu's `clang`",
+        "source": "framework"
+      },
+      {
+        "file": ".github/AGENTS.md",
+        "line": 14,
+        "kind": "path",
+        "claim": "build-docs.yml",
+        "status": "ok_basename",
+        "why": "bare name; 1 match(es), e.g. .github/workflows/build-docs.yml",
+        "ctx": "- `build-docs.yml` \u2014 Sphinx build; publishes to `gh-pages` from `master`",
+        "source": "framework"
+      },
+      {
+        "file": ".github/AGENTS.md",
+        "line": 15,
+        "kind": "path",
+        "claim": "pre-commit.yml",
+        "status": "ok_basename",
+        "why": "bare name; 1 match(es), e.g. .github/workflows/pre-commit.yml",
+        "ctx": "- `pre-commit.yml` \u2014 lint/format checks",
+        "source": "framework"
+      },
+      {
+        "file": ".github/AGENTS.md",
+        "line": 16,
+        "kind": "path",
+        "claim": "coverity.yml",
+        "status": "ok_basename",
+        "why": "bare name; 1 match(es), e.g. .github/workflows/coverity.yml",
+        "ctx": "- `coverity.yml` \u2014 Coverity static analysis (see `coverity/README.md`)",
+        "source": "framework"
+      },
+      {
+        "file": ".github/AGENTS.md",
+        "line": 16,
+        "kind": "path",
+        "claim": "coverity/README.md",
+        "status": "ok",
+        "why": "coverity/README.md",
+        "ctx": "- `coverity.yml` \u2014 Coverity static analysis (see `coverity/README.md`)",
+        "source": "framework"
+      },
+      {
+        "file": ".github/AGENTS.md",
+        "line": 17,
+        "kind": "path",
+        "claim": "openssf-scorecard.yml",
+        "status": "ok_basename",
+        "why": "bare name; 1 match(es), e.g. .github/workflows/openssf-scorecard.yml",
+        "ctx": "- `openssf-scorecard.yml` \u2014 OpenSSF Scorecard",
+        "source": "framework"
+      },
+      {
+        "file": ".github/AGENTS.md",
+        "line": 18,
+        "kind": "path",
+        "claim": "zizmor.yml",
+        "status": "ok_basename",
+        "why": "bare name; 1 match(es), e.g. .github/workflows/zizmor.yml",
+        "ctx": "- `zizmor.yml` \u2014 GitHub Actions security lint",
+        "source": "framework"
+      },
+      {
+        "file": ".github/AGENTS.md",
+        "line": 20,
+        "kind": "path",
+        "claim": "build_pip.yml",
+        "status": "ok_basename",
+        "why": "bare name; 1 match(es), e.g. .github/workflows/build_pip.yml",
+        "ctx": "The three pip workflows test the editable install: `build_pip.yml` runs",
+        "source": "framework"
+      },
+      {
+        "file": ".github/AGENTS.md",
+        "line": 22,
+        "kind": "path",
+        "claim": "intel-ci.yml",
+        "status": "ok_basename",
+        "why": "bare name; 1 match(es), e.g. .github/workflows/intel-ci.yml",
+        "ctx": "`intel-ci.yml` installs each built conda package and wheel in a test job of its",
+        "source": "framework"
+      },
+      {
+        "file": ".github/AGENTS.md",
+        "line": 23,
+        "kind": "path",
+        "claim": "ci/test.py",
+        "status": "ok",
+        "why": "ci/test.py",
+        "ctx": "own and runs the suite with `ci/test.py`.",
+        "source": "framework"
+      },
+      {
+        "file": ".github/AGENTS.md",
+        "line": 26,
+        "kind": "path",
+        "claim": "copilot-instructions.md",
+        "status": "ok",
+        "why": ".github/copilot-instructions.md",
+        "ctx": "- `copilot-instructions.md` \u2014 GitHub Copilot behavior; points back to the",
+        "source": "framework"
+      },
+      {
+        "file": ".github/AGENTS.md",
+        "line": 27,
+        "kind": "path",
+        "claim": "AGENTS.md",
+        "status": "ok",
+        "why": "AGENTS.md",
+        "ctx": "`AGENTS.md` files",
+        "source": "framework"
+      },
+      {
+        "file": ".github/AGENTS.md",
+        "line": 28,
+        "kind": "path",
+        "claim": "pull_request_template.md",
+        "status": "ok",
+        "why": ".github/pull_request_template.md",
+        "ctx": "- `pull_request_template.md` \u2014 PR description, verification, and checklist",
+        "source": "framework"
+      },
+      {
+        "file": ".github/AGENTS.md",
+        "line": 29,
+        "kind": "path",
+        "claim": "ISSUE_TEMPLATE/",
+        "status": "ok",
+        "why": ".github/ISSUE_TEMPLATE",
+        "ctx": "- `ISSUE_TEMPLATE/` \u2014 bug report and feature request forms; `config.yml` adds",
+        "source": "framework"
+      },
+      {
+        "file": ".github/AGENTS.md",
+        "line": 29,
+        "kind": "path",
+        "claim": "config.yml",
+        "status": "ok_basename",
+        "why": "bare name; 2 match(es), e.g. .github/ISSUE_TEMPLATE/config.yml",
+        "ctx": "- `ISSUE_TEMPLATE/` \u2014 bug report and feature request forms; `config.yml` adds",
+        "source": "framework"
+      },
+      {
+        "file": ".github/AGENTS.md",
+        "line": 32,
+        "kind": "path",
+        "claim": "dependabot.yml",
+        "status": "ok",
+        "why": ".github/dependabot.yml",
+        "ctx": "- `dependabot.yml` \u2014 update schedule for GitHub Actions and pre-commit hooks",
+        "source": "framework"
+      },
+      {
+        "file": ".github/AGENTS.md",
+        "line": 33,
+        "kind": "identifier",
+        "claim": "CODEOWNERS",
+        "status": "ok_stem",
+        "why": "`CODEOWNERS` names .github/CODEOWNERS (no extension)",
+        "ctx": "- `CODEOWNERS` \u2014 default reviewers",
+        "source": "framework"
+      },
+      {
+        "file": ".github/AGENTS.md",
+        "line": 37,
+        "kind": "path",
+        "claim": "intel-ci.yml",
+        "status": "ok_basename",
+        "why": "bare name; 1 match(es), e.g. .github/workflows/intel-ci.yml",
+        "ctx": "`intel-ci.yml`, whose conda matrix is `conda-recipe/conda_build_config.yaml`",
+        "source": "framework"
+      },
+      {
+        "file": ".github/AGENTS.md",
+        "line": 37,
+        "kind": "path",
+        "claim": "conda-recipe/conda_build_config.yaml",
+        "status": "ok",
+        "why": "conda-recipe/conda_build_config.yaml",
+        "ctx": "`intel-ci.yml`, whose conda matrix is `conda-recipe/conda_build_config.yaml`",
+        "source": "framework"
+      },
+      {
+        "file": ".github/AGENTS.md",
+        "line": 38,
+        "kind": "path",
+        "claim": "pyproject.toml",
+        "status": "ok",
+        "why": "pyproject.toml",
+        "ctx": "and whose wheel matrix is the classifiers in `pyproject.toml`.",
+        "source": "framework"
+      },
+      {
+        "file": ".github/copilot-instructions.md",
+        "line": 4,
+        "kind": "identifier",
+        "claim": "mkl_random",
+        "status": "ok",
+        "why": "`mkl_random` found in tracked non-doc files",
+        "ctx": "You are an expert Python/C/Cython developer working on `mkl_random` at Intel.",
+        "source": "framework"
+      },
+      {
+        "file": ".github/copilot-instructions.md",
+        "line": 9,
+        "kind": "path",
+        "claim": "AGENTS.md",
+        "status": "ok",
+        "why": "AGENTS.md",
+        "ctx": "`AGENTS.md` files provide project context.",
+        "source": "framework"
+      },
+      {
+        "file": ".github/copilot-instructions.md",
+        "line": 16,
+        "kind": "path",
+        "claim": "AGENTS.md",
+        "status": "ok",
+        "why": "AGENTS.md",
+        "ctx": "1. Read root `AGENTS.md`. If absent, stop and report.",
+        "source": "framework"
+      },
+      {
+        "file": ".github/copilot-instructions.md",
+        "line": 17,
+        "kind": "path",
+        "claim": "AGENTS.md",
+        "status": "ok",
+        "why": "AGENTS.md",
+        "ctx": "2. For each edited file, locate and follow the nearest `AGENTS.md`.",
+        "source": "framework"
+      },
+      {
+        "file": ".github/copilot-instructions.md",
+        "line": 18,
+        "kind": "path",
+        "claim": "AGENTS.md",
+        "status": "ok",
+        "why": "AGENTS.md",
+        "ctx": "3. If no local file exists, inherit from root `AGENTS.md`.",
+        "source": "framework"
+      },
+      {
+        "file": ".github/copilot-instructions.md",
+        "line": 23,
+        "kind": "path",
+        "claim": "mkl_random/tests/",
+        "status": "ok",
+        "why": "mkl_random/tests",
+        "ctx": "- For behavior changes, update tests in `mkl_random/tests/` in the same step.",
+        "source": "framework"
+      },
+      {
+        "file": ".github/copilot-instructions.md",
+        "line": 25,
+        "kind": "path",
+        "claim": "mkl_random/mklrand.pyx",
+        "status": "ok",
+        "why": "mkl_random/mklrand.pyx",
+        "ctx": "- Edit `mkl_random/mklrand.pyx` and `mkl_random/src/`, not the Cython-generated C++.",
+        "source": "framework"
+      },
+      {
+        "file": ".github/copilot-instructions.md",
+        "line": 25,
+        "kind": "path",
+        "claim": "mkl_random/src/",
+        "status": "ok",
+        "why": "mkl_random/src",
+        "ctx": "- Edit `mkl_random/mklrand.pyx` and `mkl_random/src/`, not the Cython-generated C++.",
+        "source": "framework"
+      },
+      {
+        "file": ".github/copilot-instructions.md",
+        "line": 34,
+        "kind": "path",
+        "claim": "pyproject.toml",
+        "status": "ok",
+        "why": "pyproject.toml",
+        "ctx": "- Build/config: `pyproject.toml`, `meson.build`",
+        "source": "framework"
+      },
+      {
+        "file": ".github/copilot-instructions.md",
+        "line": 35,
+        "kind": "path",
+        "claim": "pyproject.toml",
+        "status": "ok",
+        "why": "pyproject.toml",
+        "ctx": "- Dependencies/packaging: `pyproject.toml`, `conda-recipe/meta.yaml`",
+        "source": "framework"
+      },
+      {
+        "file": ".github/copilot-instructions.md",
+        "line": 35,
+        "kind": "path",
+        "claim": "conda-recipe/meta.yaml",
+        "status": "ok",
+        "why": "conda-recipe/meta.yaml",
+        "ctx": "- Dependencies/packaging: `pyproject.toml`, `conda-recipe/meta.yaml`",
+        "source": "framework"
+      },
+      {
+        "file": ".github/copilot-instructions.md",
+        "line": 36,
+        "kind": "path",
+        "claim": ".github/workflows/*.yml",
+        "status": "ok",
+        "why": "glob .github/workflows/*.yml -> e.g. .github/workflows/build-docs.yml",
+        "ctx": "- CI: `.github/workflows/*.yml`, `ci/README.md`",
+        "source": "framework"
+      },
+      {
+        "file": ".github/copilot-instructions.md",
+        "line": 36,
+        "kind": "path",
+        "claim": "ci/README.md",
+        "status": "ok",
+        "why": "ci/README.md",
+        "ctx": "- CI: `.github/workflows/*.yml`, `ci/README.md`",
+        "source": "framework"
+      },
+      {
+        "file": ".github/copilot-instructions.md",
+        "line": 37,
+        "kind": "path",
+        "claim": "mkl_random/__init__.py",
+        "status": "ok",
+        "why": "mkl_random/__init__.py",
+        "ctx": "- API: `mkl_random/__init__.py`, `mkl_random/mklrand.pyx`, `mkl_random/interfaces/numpy_random.py`",
+        "source": "framework"
+      },
+      {
+        "file": ".github/copilot-instructions.md",
+        "line": 37,
+        "kind": "path",
+        "claim": "mkl_random/mklrand.pyx",
+        "status": "ok",
+        "why": "mkl_random/mklrand.pyx",
+        "ctx": "- API: `mkl_random/__init__.py`, `mkl_random/mklrand.pyx`, `mkl_random/interfaces/numpy_random.py`",
+        "source": "framework"
+      },
+      {
+        "file": ".github/copilot-instructions.md",
+        "line": 37,
+        "kind": "path",
+        "claim": "mkl_random/interfaces/numpy_random.py",
+        "status": "ok",
+        "why": "mkl_random/interfaces/numpy_random.py",
+        "ctx": "- API: `mkl_random/__init__.py`, `mkl_random/mklrand.pyx`, `mkl_random/interfaces/numpy_random.py`",
+        "source": "framework"
+      },
+      {
+        "file": ".github/copilot-instructions.md",
+        "line": 38,
+        "kind": "path",
+        "claim": "mkl_random/tests/",
+        "status": "ok",
+        "why": "mkl_random/tests",
+        "ctx": "- Tests: `mkl_random/tests/`",
+        "source": "framework"
+      },
+      {
+        "file": "AGENTS.md",
+        "line": 6,
+        "kind": "identifier",
+        "claim": "mkl_random",
+        "status": "ok",
+        "why": "`mkl_random` found in tracked non-doc files",
+        "ctx": "`mkl_random` is a NumPy-based interface to Intel\u00ae oneMKL random number",
+        "source": "framework"
+      },
+      {
+        "file": "AGENTS.md",
+        "line": 7,
+        "kind": "identifier",
+        "claim": "MKLRandomState",
+        "status": "ok",
+        "why": "`MKLRandomState` found in tracked non-doc files",
+        "ctx": "generation. `MKLRandomState` exposes the distributions of legacy",
+        "source": "framework"
+      },
+      {
+        "file": "AGENTS.md",
+        "line": 13,
+        "kind": "path",
+        "claim": "mkl_random/",
+        "status": "ok",
+        "why": "mkl_random",
+        "ctx": "- **Package and public API:** `mkl_random/`, `mkl_random/__init__.py`",
+        "source": "framework"
+      },
+      {
+        "file": "AGENTS.md",
+        "line": 13,
+        "kind": "path",
+        "claim": "mkl_random/__init__.py",
+        "status": "ok",
+        "why": "mkl_random/__init__.py",
+        "ctx": "- **Package and public API:** `mkl_random/`, `mkl_random/__init__.py`",
+        "source": "framework"
+      },
+      {
+        "file": "AGENTS.md",
+        "line": 14,
+        "kind": "path",
+        "claim": "mkl_random/mklrand.pyx",
+        "status": "ok",
+        "why": "mkl_random/mklrand.pyx",
+        "ctx": "- **Cython extension:** `mkl_random/mklrand.pyx`",
+        "source": "framework"
+      },
+      {
+        "file": "AGENTS.md",
+        "line": 15,
+        "kind": "path",
+        "claim": "mkl_random/src/",
+        "status": "ok",
+        "why": "mkl_random/src",
+        "ctx": "- **C++ kernels:** `mkl_random/src/`",
+        "source": "framework"
+      },
+      {
+        "file": "AGENTS.md",
+        "line": 16,
+        "kind": "path",
+        "claim": "mkl_random/interfaces/",
+        "status": "ok",
+        "why": "mkl_random/interfaces",
+        "ctx": "- **NumPy interface:** `mkl_random/interfaces/`",
+        "source": "framework"
+      },
+      {
+        "file": "AGENTS.md",
+        "line": 17,
+        "kind": "path",
+        "claim": "mkl_random/_patch_numpy.py",
+        "status": "ok",
+        "why": "mkl_random/_patch_numpy.py",
+        "ctx": "- **Patching:** `mkl_random/_patch_numpy.py`, plus persistent and one-shot",
+        "source": "framework"
+      },
+      {
+        "file": "AGENTS.md",
+        "line": 18,
+        "kind": "path",
+        "claim": "mkl_random/patch.py",
+        "status": "ok",
+        "why": "mkl_random/patch.py",
+        "ctx": "patching in `mkl_random/patch.py`, `mkl_random/with_patch.py`,",
+        "source": "framework"
+      },
+      {
+        "file": "AGENTS.md",
+        "line": 18,
+        "kind": "path",
+        "claim": "mkl_random/with_patch.py",
+        "status": "ok",
+        "why": "mkl_random/with_patch.py",
+        "ctx": "patching in `mkl_random/patch.py`, `mkl_random/with_patch.py`,",
+        "source": "framework"
+      },
+      {
+        "file": "AGENTS.md",
+        "line": 19,
+        "kind": "path",
+        "claim": "mkl_random/_patch_startup.py",
+        "status": "ok",
+        "why": "mkl_random/_patch_startup.py",
+        "ctx": "`mkl_random/_patch_startup.py`, and the `mkl_random/__main__.py` CLI",
+        "source": "framework"
+      },
+      {
+        "file": "AGENTS.md",
+        "line": 19,
+        "kind": "path",
+        "claim": "mkl_random/__main__.py",
+        "status": "ok",
+        "why": "mkl_random/__main__.py",
+        "ctx": "`mkl_random/_patch_startup.py`, and the `mkl_random/__main__.py` CLI",
+        "source": "framework"
+      },
+      {
+        "file": "AGENTS.md",
+        "line": 20,
+        "kind": "path",
+        "claim": "mkl_random/tests/",
+        "status": "ok",
+        "why": "mkl_random/tests",
+        "ctx": "- **Tests:** `mkl_random/tests/`",
+        "source": "framework"
+      },
+      {
+        "file": "AGENTS.md",
+        "line": 21,
+        "kind": "path",
+        "claim": "docs/",
+        "status": "ok",
+        "why": "docs",
+        "ctx": "- **Docs:** `docs/` (Sphinx)",
+        "source": "framework"
+      },
+      {
+        "file": "AGENTS.md",
+        "line": 22,
+        "kind": "path",
+        "claim": "conda-recipe/",
+        "status": "ok",
+        "why": "conda-recipe",
+        "ctx": "- **Packaging:** `conda-recipe/` for the conda packages, `pyproject.toml` for",
+        "source": "framework"
+      },
+      {
+        "file": "AGENTS.md",
+        "line": 22,
+        "kind": "path",
+        "claim": "pyproject.toml",
+        "status": "ok",
+        "why": "pyproject.toml",
+        "ctx": "- **Packaging:** `conda-recipe/` for the conda packages, `pyproject.toml` for",
+        "source": "framework"
+      },
+      {
+        "file": "AGENTS.md",
+        "line": 24,
+        "kind": "path",
+        "claim": "ci/",
+        "status": "ok",
+        "why": "ci",
+        "ctx": "- **CI scripts:** `ci/`",
+        "source": "framework"
+      },
+      {
+        "file": "AGENTS.md",
+        "line": 25,
+        "kind": "path",
+        "claim": "benchmarks/",
+        "status": "ok",
+        "why": "benchmarks",
+        "ctx": "- **Benchmarks:** `benchmarks/`",
+        "source": "framework"
+      },
+      {
+        "file": "AGENTS.md",
+        "line": 26,
+        "kind": "path",
+        "claim": "examples/",
+        "status": "ok",
+        "why": "examples",
+        "ctx": "- **Examples:** `examples/` (parallel Monte Carlo with generator families)",
+        "source": "framework"
+      },
+      {
+        "file": "AGENTS.md",
+        "line": 27,
+        "kind": "path",
+        "claim": "coverity/",
+        "status": "ok",
+        "why": "coverity",
+        "ctx": "- **Coverity:** `coverity/` (Coverity Scan triage guide)",
+        "source": "framework"
+      },
+      {
+        "file": "AGENTS.md",
+        "line": 30,
+        "kind": "path",
+        "claim": "pyproject.toml",
+        "status": "ok",
+        "why": "pyproject.toml",
+        "ctx": "- Build system: `pyproject.toml` + `meson.build`",
+        "source": "framework"
+      },
+      {
+        "file": "AGENTS.md",
+        "line": 34,
+        "kind": "path",
+        "claim": "pyproject.toml",
+        "status": "ok",
+        "why": "pyproject.toml",
+        "ctx": "`pyproject.toml` add MKL",
+        "source": "framework"
+      },
+      {
+        "file": "AGENTS.md",
+        "line": 35,
+        "kind": "path",
+        "claim": "CONTRIBUTING.md",
+        "status": "ok",
+        "why": "CONTRIBUTING.md",
+        "ctx": "- Setup, checks, and style: `CONTRIBUTING.md`",
+        "source": "framework"
+      },
+      {
+        "file": "AGENTS.md",
+        "line": 37,
+        "kind": "path",
+        "claim": "CONTRIBUTING.md",
+        "status": "ok",
+        "why": "CONTRIBUTING.md",
+        "ctx": "install in `CONTRIBUTING.md`",
+        "source": "framework"
+      },
+      {
+        "file": "AGENTS.md",
+        "line": 39,
+        "kind": "path",
+        "claim": "CONTRIBUTING.md",
+        "status": "ok",
+        "why": "CONTRIBUTING.md",
+        "ctx": "`CONTRIBUTING.md`)",
+        "source": "framework"
+      },
+      {
+        "file": "AGENTS.md",
+        "line": 45,
+        "kind": "path",
+        "claim": "mkl_random/mklrand.pyx",
+        "status": "ok",
+        "why": "mkl_random/mklrand.pyx",
+        "ctx": "- Edit `mkl_random/mklrand.pyx` and `mkl_random/src/`, not the",
+        "source": "framework"
+      },
+      {
+        "file": "AGENTS.md",
+        "line": 45,
+        "kind": "path",
+        "claim": "mkl_random/src/",
+        "status": "ok",
+        "why": "mkl_random/src",
+        "ctx": "- Edit `mkl_random/mklrand.pyx` and `mkl_random/src/`, not the",
+        "source": "framework"
+      },
+      {
+        "file": "AGENTS.md",
+        "line": 58,
+        "kind": "path",
+        "claim": "pyproject.toml",
+        "status": "ok",
+        "why": "pyproject.toml",
+        "ctx": "- Build/config: `pyproject.toml`, `meson.build`",
+        "source": "framework"
+      },
+      {
+        "file": "AGENTS.md",
+        "line": 59,
+        "kind": "path",
+        "claim": "pyproject.toml",
+        "status": "ok",
+        "why": "pyproject.toml",
+        "ctx": "- Dependencies: `pyproject.toml`, `conda-recipe/meta.yaml`",
+        "source": "framework"
+      },
+      {
+        "file": "AGENTS.md",
+        "line": 59,
+        "kind": "path",
+        "claim": "conda-recipe/meta.yaml",
+        "status": "ok",
+        "why": "conda-recipe/meta.yaml",
+        "ctx": "- Dependencies: `pyproject.toml`, `conda-recipe/meta.yaml`",
+        "source": "framework"
+      },
+      {
+        "file": "AGENTS.md",
+        "line": 60,
+        "kind": "path",
+        "claim": ".github/workflows/*.yml",
+        "status": "ok",
+        "why": "glob .github/workflows/*.yml -> e.g. .github/workflows/build-docs.yml",
+        "ctx": "- CI/workflows: `.github/workflows/*.yml`, `ci/README.md`",
+        "source": "framework"
+      },
+      {
+        "file": "AGENTS.md",
+        "line": 60,
+        "kind": "path",
+        "claim": "ci/README.md",
+        "status": "ok",
+        "why": "ci/README.md",
+        "ctx": "- CI/workflows: `.github/workflows/*.yml`, `ci/README.md`",
+        "source": "framework"
+      },
+      {
+        "file": "AGENTS.md",
+        "line": 61,
+        "kind": "path",
+        "claim": "mkl_random/__init__.py",
+        "status": "ok",
+        "why": "mkl_random/__init__.py",
+        "ctx": "- Public API: `mkl_random/__init__.py`, `mkl_random/interfaces/numpy_random.py`",
+        "source": "framework"
+      },
+      {
+        "file": "AGENTS.md",
+        "line": 61,
+        "kind": "path",
+        "claim": "mkl_random/interfaces/numpy_random.py",
+        "status": "ok",
+        "why": "mkl_random/interfaces/numpy_random.py",
+        "ctx": "- Public API: `mkl_random/__init__.py`, `mkl_random/interfaces/numpy_random.py`",
+        "source": "framework"
+      },
+      {
+        "file": "AGENTS.md",
+        "line": 62,
+        "kind": "path",
+        "claim": "mkl_random/tests/",
+        "status": "ok",
+        "why": "mkl_random/tests",
+        "ctx": "- Tests: `mkl_random/tests/`",
+        "source": "framework"
+      },
+      {
+        "file": "AGENTS.md",
+        "line": 64,
+        "kind": "path",
+        "claim": ".github/copilot-instructions.md",
+        "status": "ok",
+        "why": ".github/copilot-instructions.md",
+        "ctx": "For behavior policy, see `.github/copilot-instructions.md`.",
+        "source": "framework"
+      },
+      {
+        "file": "AGENTS.md",
+        "line": 67,
+        "kind": "path",
+        "claim": "AGENTS.md",
+        "status": "ok",
+        "why": "AGENTS.md",
+        "ctx": "Use nearest local `AGENTS.md` when present:",
+        "source": "framework"
+      },
+      {
+        "file": "AGENTS.md",
+        "line": 68,
+        "kind": "path",
+        "claim": ".github/AGENTS.md",
+        "status": "ok",
+        "why": ".github/AGENTS.md",
+        "ctx": "- `.github/AGENTS.md` \u2014 CI workflows and automation policy",
+        "source": "framework"
+      },
+      {
+        "file": "AGENTS.md",
+        "line": 69,
+        "kind": "path",
+        "claim": "mkl_random/AGENTS.md",
+        "status": "ok",
+        "why": "mkl_random/AGENTS.md",
+        "ctx": "- `mkl_random/AGENTS.md` \u2014 package modules, the extension, and generators",
+        "source": "framework"
+      },
+      {
+        "file": "AGENTS.md",
+        "line": 70,
+        "kind": "path",
+        "claim": "mkl_random/src/AGENTS.md",
+        "status": "ok",
+        "why": "mkl_random/src/AGENTS.md",
+        "ctx": "- `mkl_random/src/AGENTS.md` \u2014 C++ kernels",
+        "source": "framework"
+      },
+      {
+        "file": "AGENTS.md",
+        "line": 71,
+        "kind": "path",
+        "claim": "mkl_random/interfaces/AGENTS.md",
+        "status": "ok",
+        "why": "mkl_random/interfaces/AGENTS.md",
+        "ctx": "- `mkl_random/interfaces/AGENTS.md` \u2014 `numpy.random` drop-in interface",
+        "source": "framework"
+      },
+      {
+        "file": "AGENTS.md",
+        "line": 72,
+        "kind": "path",
+        "claim": "mkl_random/tests/AGENTS.md",
+        "status": "ok",
+        "why": "mkl_random/tests/AGENTS.md",
+        "ctx": "- `mkl_random/tests/AGENTS.md` \u2014 test scope and conventions",
+        "source": "framework"
+      },
+      {
+        "file": "AGENTS.md",
+        "line": 73,
+        "kind": "path",
+        "claim": "docs/AGENTS.md",
+        "status": "ok",
+        "why": "docs/AGENTS.md",
+        "ctx": "- `docs/AGENTS.md` \u2014 Sphinx documentation",
+        "source": "framework"
+      },
+      {
+        "file": "AGENTS.md",
+        "line": 74,
+        "kind": "path",
+        "claim": "conda-recipe/AGENTS.md",
+        "status": "ok",
+        "why": "conda-recipe/AGENTS.md",
+        "ctx": "- `conda-recipe/AGENTS.md` \u2014 the conda recipe",
+        "source": "framework"
+      },
+      {
+        "file": "AGENTS.md",
+        "line": 75,
+        "kind": "path",
+        "claim": "benchmarks/AGENTS.md",
+        "status": "ok",
+        "why": "benchmarks/AGENTS.md",
+        "ctx": "- `benchmarks/AGENTS.md` \u2014 ASV performance suite",
+        "source": "framework"
+      },
+      {
+        "file": "benchmarks/AGENTS.md",
+        "line": 3,
+        "kind": "identifier",
+        "claim": "mkl_random",
+        "status": "ok",
+        "why": "`mkl_random` found in tracked non-doc files",
+        "ctx": "ASV performance suite for `mkl_random`.",
+        "source": "framework"
+      },
+      {
+        "file": "benchmarks/AGENTS.md",
+        "line": 6,
+        "kind": "path",
+        "claim": "asv.conf.json",
+        "status": "ok",
+        "why": "benchmarks/asv.conf.json",
+        "ctx": "- `asv.conf.json` \u2014 ASV configuration, channels, and regression thresholds",
+        "source": "framework"
+      },
+      {
+        "file": "benchmarks/AGENTS.md",
+        "line": 7,
+        "kind": "path",
+        "claim": "benchmarks/",
+        "status": "ok",
+        "why": "benchmarks",
+        "ctx": "- `benchmarks/` \u2014 benchmark modules plus shared helpers in `_utils.py`",
+        "source": "framework"
+      },
+      {
+        "file": "benchmarks/AGENTS.md",
+        "line": 7,
+        "kind": "path",
+        "claim": "_utils.py",
+        "status": "ok_basename",
+        "why": "bare name; 1 match(es), e.g. benchmarks/benchmarks/_utils.py",
+        "ctx": "- `benchmarks/` \u2014 benchmark modules plus shared helpers in `_utils.py`",
+        "source": "framework"
+      },
+      {
+        "file": "benchmarks/AGENTS.md",
+        "line": 8,
+        "kind": "path",
+        "claim": "README.md",
+        "status": "ok",
+        "why": "README.md",
+        "ctx": "- `README.md` \u2014 coverage table, threading default, measurement notes, and run",
+        "source": "framework"
+      },
+      {
+        "file": "benchmarks/AGENTS.md",
+        "line": 12,
+        "kind": "path",
+        "claim": "asv.conf.json",
+        "status": "ok",
+        "why": "benchmarks/asv.conf.json",
+        "ctx": "- Treat `asv.conf.json` as canonical for ASV settings; treat `README.md` as",
+        "source": "framework"
+      },
+      {
+        "file": "benchmarks/AGENTS.md",
+        "line": 12,
+        "kind": "path",
+        "claim": "README.md",
+        "status": "ok",
+        "why": "README.md",
+        "ctx": "- Treat `asv.conf.json` as canonical for ASV settings; treat `README.md` as",
+        "source": "framework"
+      },
+      {
+        "file": "benchmarks/AGENTS.md",
+        "line": 15,
+        "kind": "path",
+        "claim": "benchmarks/__init__.py",
+        "status": "ok",
+        "why": "benchmarks/benchmarks/__init__.py",
+        "ctx": "`benchmarks/__init__.py`, the fixed seeds, and the warmup calls in the timing",
+        "source": "framework"
+      },
+      {
+        "file": "benchmarks/AGENTS.md",
+        "line": 18,
+        "kind": "path",
+        "claim": "README.md",
+        "status": "ok",
+        "why": "README.md",
+        "ctx": "- Follow the engine and `method=` restrictions in `README.md` when adding",
+        "source": "framework"
+      },
+      {
+        "file": "benchmarks/AGENTS.md",
+        "line": 22,
+        "kind": "path",
+        "claim": ".asv/",
+        "status": "unresolved",
+        "why": "tried .asv, benchmarks/.asv; .gitignore:19 (`.asv/`) ignores it, so it is likely generated rather than tracked",
+        "ctx": "- Results under `.asv/` are local artifacts.",
+        "source": "framework"
+      },
+      {
+        "file": "conda-recipe/AGENTS.md",
+        "line": 6,
+        "kind": "path",
+        "claim": "meta.yaml",
+        "status": "ok",
+        "why": "conda-recipe/meta.yaml",
+        "ctx": "- `meta.yaml` \u2014 package metadata, dependencies, and the package test",
+        "source": "framework"
+      },
+      {
+        "file": "conda-recipe/AGENTS.md",
+        "line": 8,
+        "kind": "path",
+        "claim": "build.sh",
+        "status": "ok",
+        "why": "conda-recipe/build.sh",
+        "ctx": "- `build.sh` / `bld.bat` \u2014 `pip install` of the source tree; neither sets",
+        "source": "framework"
+      },
+      {
+        "file": "conda-recipe/AGENTS.md",
+        "line": 8,
+        "kind": "path",
+        "claim": "bld.bat",
+        "status": "ok",
+        "why": "conda-recipe/bld.bat",
+        "ctx": "- `build.sh` / `bld.bat` \u2014 `pip install` of the source tree; neither sets",
+        "source": "framework"
+      },
+      {
+        "file": "conda-recipe/AGENTS.md",
+        "line": 9,
+        "kind": "identifier",
+        "claim": "MKLROOT",
+        "status": "ok",
+        "why": "`MKLROOT` found in tracked non-doc files",
+        "ctx": "`MKLROOT` (see the comments in both)",
+        "source": "framework"
+      },
+      {
+        "file": "conda-recipe/AGENTS.md",
+        "line": 10,
+        "kind": "path",
+        "claim": "conda_build_config.yaml",
+        "status": "ok",
+        "why": "conda-recipe/conda_build_config.yaml",
+        "ctx": "- `conda_build_config.yaml` \u2014 the Python versions CI builds, NumPy 2 and the",
+        "source": "framework"
+      },
+      {
+        "file": "conda-recipe/AGENTS.md",
+        "line": 11,
+        "kind": "path",
+        "claim": "ci/matrix.py",
+        "status": "ok",
+        "why": "ci/matrix.py",
+        "ctx": "compiler and C library pins for Linux, macOS and Windows. `ci/matrix.py`",
+        "source": "framework"
+      },
+      {
+        "file": "conda-recipe/AGENTS.md",
+        "line": 16,
+        "kind": "path",
+        "claim": "meta.yaml",
+        "status": "ok",
+        "why": "conda-recipe/meta.yaml",
+        "ctx": "- `meta.yaml` pins `mkl` at run time with `pin_compatible`.",
+        "source": "framework"
+      },
+      {
+        "file": "conda-recipe/AGENTS.md",
+        "line": 16,
+        "kind": "identifier",
+        "claim": "pin_compatible",
+        "status": "ok",
+        "why": "`pin_compatible` found in tracked non-doc files",
+        "ctx": "- `meta.yaml` pins `mkl` at run time with `pin_compatible`.",
+        "source": "framework"
+      },
+      {
+        "file": "conda-recipe/AGENTS.md",
+        "line": 17,
+        "kind": "identifier",
+        "claim": "GIT_DESCRIBE_TAG",
+        "status": "ok",
+        "why": "`GIT_DESCRIBE_TAG` found in tracked non-doc files",
+        "ctx": "- The version comes from the git tag (`GIT_DESCRIBE_TAG`).",
+        "source": "framework"
+      },
+      {
+        "file": "conda-recipe/AGENTS.md",
+        "line": 18,
+        "kind": "path",
+        "claim": "intel-ci.yml",
+        "status": "ok_basename",
+        "why": "bare name; 1 match(es), e.g. .github/workflows/intel-ci.yml",
+        "ctx": "- `intel-ci.yml` builds this recipe with `ci/build.py`, which runs the package",
+        "source": "framework"
+      },
+      {
+        "file": "conda-recipe/AGENTS.md",
+        "line": 18,
+        "kind": "path",
+        "claim": "ci/build.py",
+        "status": "ok",
+        "why": "ci/build.py",
+        "ctx": "- `intel-ci.yml` builds this recipe with `ci/build.py`, which runs the package",
+        "source": "framework"
+      },
+      {
+        "file": "conda-recipe/AGENTS.md",
+        "line": 19,
+        "kind": "path",
+        "claim": "meta.yaml",
+        "status": "ok",
+        "why": "conda-recipe/meta.yaml",
+        "ctx": "test in `meta.yaml`, and then tests the built package in a separate job.",
+        "source": "framework"
+      },
+      {
+        "file": "conda-recipe/AGENTS.md",
+        "line": 21,
+        "kind": "path",
+        "claim": "pyproject.toml",
+        "status": "ok",
+        "why": "pyproject.toml",
+        "ctx": "from `pyproject.toml`.",
+        "source": "framework"
+      },
+      {
+        "file": "docs/AGENTS.md",
+        "line": 6,
+        "kind": "path",
+        "claim": "source/",
+        "status": "ok",
+        "why": "docs/source",
+        "ctx": "- `source/` \u2014 pages; `source/conf.py` \u2014 Sphinx configuration",
+        "source": "framework"
+      },
+      {
+        "file": "docs/AGENTS.md",
+        "line": 6,
+        "kind": "path",
+        "claim": "source/conf.py",
+        "status": "ok",
+        "why": "docs/source/conf.py",
+        "ctx": "- `source/` \u2014 pages; `source/conf.py` \u2014 Sphinx configuration",
+        "source": "framework"
+      },
+      {
+        "file": "docs/AGENTS.md",
+        "line": 7,
+        "kind": "path",
+        "claim": "source/reference/",
+        "status": "ok",
+        "why": "docs/source/reference",
+        "ctx": "- `source/reference/` \u2014 API reference, with one page per basic generator",
+        "source": "framework"
+      },
+      {
+        "file": "docs/AGENTS.md",
+        "line": 8,
+        "kind": "path",
+        "claim": "source/maintenance/index.rst",
+        "status": "ok",
+        "why": "docs/source/maintenance/index.rst",
+        "ctx": "- `source/maintenance/index.rst` \u2014 the contributor page; keep its commands in",
+        "source": "framework"
+      },
+      {
+        "file": "docs/AGENTS.md",
+        "line": 9,
+        "kind": "path",
+        "claim": "CONTRIBUTING.md",
+        "status": "ok",
+        "why": "CONTRIBUTING.md",
+        "ctx": "step with `CONTRIBUTING.md`",
+        "source": "framework"
+      },
+      {
+        "file": "docs/AGENTS.md",
+        "line": 12,
+        "kind": "path",
+        "claim": "source/conf.py",
+        "status": "ok",
+        "why": "docs/source/conf.py",
+        "ctx": "- `release` in `source/conf.py` is set by hand; keep it equal to",
+        "source": "framework"
+      },
+      {
+        "file": "docs/AGENTS.md",
+        "line": 13,
+        "kind": "path",
+        "claim": "mkl_random/_version.py",
+        "status": "ok",
+        "why": "mkl_random/_version.py",
+        "ctx": "`mkl_random/_version.py`.",
+        "source": "framework"
+      },
+      {
+        "file": "docs/AGENTS.md",
+        "line": 15,
+        "kind": "path",
+        "claim": "conf.py",
+        "status": "ok_basename",
+        "why": "bare name; 1 match(es), e.g. docs/source/conf.py",
+        "ctx": "changing `conf.py` or adding extensions.",
+        "source": "framework"
+      },
+      {
+        "file": "docs/AGENTS.md",
+        "line": 16,
+        "kind": "path",
+        "claim": ".github/workflows/build-docs.yml",
+        "status": "ok",
+        "why": ".github/workflows/build-docs.yml",
+        "ctx": "- `.github/workflows/build-docs.yml` builds the docs on pull requests (as an",
+        "source": "framework"
+      },
+      {
+        "file": "mkl_random/AGENTS.md",
+        "line": 6,
+        "kind": "path",
+        "claim": "mklrand.pyx",
+        "status": "ok",
+        "why": "mkl_random/mklrand.pyx",
+        "ctx": "- `mklrand.pyx` \u2014 the `mklrand` extension: `MKLRandomState`, the",
+        "source": "framework"
+      },
+      {
+        "file": "mkl_random/AGENTS.md",
+        "line": 6,
+        "kind": "identifier",
+        "claim": "MKLRandomState",
+        "status": "ok",
+        "why": "`MKLRandomState` found in tracked non-doc files",
+        "ctx": "- `mklrand.pyx` \u2014 the `mklrand` extension: `MKLRandomState`, the",
+        "source": "framework"
+      },
+      {
+        "file": "mkl_random/AGENTS.md",
+        "line": 8,
+        "kind": "path",
+        "claim": "__init__.py",
+        "status": "ok",
+        "why": "mkl_random/__init__.py",
+        "ctx": "- `__init__.py` \u2014 public API surface",
+        "source": "framework"
+      },
+      {
+        "file": "mkl_random/AGENTS.md",
+        "line": 9,
+        "kind": "path",
+        "claim": "_init_helper.py",
+        "status": "ok",
+        "why": "mkl_random/_init_helper.py",
+        "ctx": "- `_init_helper.py` \u2014 imported first by `__init__.py`; adds `Library/bin` to",
+        "source": "framework"
+      },
+      {
+        "file": "mkl_random/AGENTS.md",
+        "line": 9,
+        "kind": "path",
+        "claim": "__init__.py",
+        "status": "ok",
+        "why": "mkl_random/__init__.py",
+        "ctx": "- `_init_helper.py` \u2014 imported first by `__init__.py`; adds `Library/bin` to",
+        "source": "framework"
+      },
+      {
+        "file": "mkl_random/AGENTS.md",
+        "line": 9,
+        "kind": "path",
+        "claim": "Library/bin",
+        "status": "unresolved",
+        "why": "tried Library/bin, mkl_random/Library/bin",
+        "ctx": "- `_init_helper.py` \u2014 imported first by `__init__.py`; adds `Library/bin` to",
+        "source": "framework"
+      },
+      {
+        "file": "mkl_random/AGENTS.md",
+        "line": 11,
+        "kind": "path",
+        "claim": "_patch_numpy.py",
+        "status": "ok",
+        "why": "mkl_random/_patch_numpy.py",
+        "ctx": "- `_patch_numpy.py` \u2014 `patch_numpy_random()`, `restore_numpy_random()`,",
+        "source": "framework"
+      },
+      {
+        "file": "mkl_random/AGENTS.md",
+        "line": 13,
+        "kind": "path",
+        "claim": "patch.py",
+        "status": "ok",
+        "why": "mkl_random/patch.py",
+        "ctx": "- `patch.py`, `_patch_startup.py`, `with_patch.py`, `__main__.py` \u2014 persistent",
+        "source": "framework"
+      },
+      {
+        "file": "mkl_random/AGENTS.md",
+        "line": 13,
+        "kind": "path",
+        "claim": "_patch_startup.py",
+        "status": "ok",
+        "why": "mkl_random/_patch_startup.py",
+        "ctx": "- `patch.py`, `_patch_startup.py`, `with_patch.py`, `__main__.py` \u2014 persistent",
+        "source": "framework"
+      },
+      {
+        "file": "mkl_random/AGENTS.md",
+        "line": 13,
+        "kind": "path",
+        "claim": "with_patch.py",
+        "status": "ok",
+        "why": "mkl_random/with_patch.py",
+        "ctx": "- `patch.py`, `_patch_startup.py`, `with_patch.py`, `__main__.py` \u2014 persistent",
+        "source": "framework"
+      },
+      {
+        "file": "mkl_random/AGENTS.md",
+        "line": 13,
+        "kind": "path",
+        "claim": "__main__.py",
+        "status": "ok",
+        "why": "mkl_random/__main__.py",
+        "ctx": "- `patch.py`, `_patch_startup.py`, `with_patch.py`, `__main__.py` \u2014 persistent",
+        "source": "framework"
+      },
+      {
+        "file": "mkl_random/AGENTS.md",
+        "line": 15,
+        "kind": "path",
+        "claim": "_version.py",
+        "status": "ok",
+        "why": "mkl_random/_version.py",
+        "ctx": "- `_version.py` \u2014 the version; `meson.build` reads it",
+        "source": "framework"
+      },
+      {
+        "file": "mkl_random/AGENTS.md",
+        "line": 18,
+        "kind": "identifier",
+        "claim": "MKLRandomState",
+        "status": "ok",
+        "why": "`MKLRandomState` found in tracked non-doc files",
+        "ctx": "- Use `MKLRandomState` for the MKL-specific API and",
+        "source": "framework"
+      },
+      {
+        "file": "mkl_random/AGENTS.md",
+        "line": 21,
+        "kind": "path",
+        "claim": "docs/source/reference/<brng>.rst",
+        "status": "ok",
+        "why": "glob docs/source/reference/*.rst -> e.g. docs/source/reference/api.rst",
+        "ctx": "`docs/source/reference/<brng>.rst` pages still use it, so don't copy that.",
+        "source": "framework"
+      },
+      {
+        "file": "mkl_random/AGENTS.md",
+        "line": 22,
+        "kind": "path",
+        "claim": "mklrand.pyx",
+        "status": "ok",
+        "why": "mkl_random/mklrand.pyx",
+        "ctx": "- Edit `mklrand.pyx`; Cython generates the C++ into the build directory.",
+        "source": "framework"
+      },
+      {
+        "file": "mkl_random/AGENTS.md",
+        "line": 24,
+        "kind": "identifier",
+        "claim": "brng_list",
+        "status": "ok",
+        "why": "`brng_list` found in tracked non-doc files",
+        "ctx": "integer `brng=` accepts (`0 <= brng < BRNG_KINDS`) and indexes `brng_list`.",
+        "source": "framework"
+      },
+      {
+        "file": "mkl_random/AGENTS.md",
+        "line": 26,
+        "kind": "identifier",
+        "claim": "BRNG_KINDS",
+        "status": "ok",
+        "why": "`BRNG_KINDS` found in tracked non-doc files",
+        "ctx": "- the enum and `BRNG_KINDS` in `src/randomkit.h`, and the enum's mirror in",
+        "source": "framework"
+      },
+      {
+        "file": "mkl_random/AGENTS.md",
+        "line": 26,
+        "kind": "path",
+        "claim": "src/randomkit.h",
+        "status": "ok",
+        "why": "mkl_random/src/randomkit.h",
+        "ctx": "- the enum and `BRNG_KINDS` in `src/randomkit.h`, and the enum's mirror in",
+        "source": "framework"
+      },
+      {
+        "file": "mkl_random/AGENTS.md",
+        "line": 27,
+        "kind": "path",
+        "claim": "mklrand.pyx",
+        "status": "ok",
+        "why": "mkl_random/mklrand.pyx",
+        "ctx": "`mklrand.pyx`",
+        "source": "framework"
+      },
+      {
+        "file": "mkl_random/AGENTS.md",
+        "line": 28,
+        "kind": "identifier",
+        "claim": "brng_list",
+        "status": "ok",
+        "why": "`brng_list` found in tracked non-doc files",
+        "ctx": "- `brng_list` in `src/randomkit.cpp`",
+        "source": "framework"
+      },
+      {
+        "file": "mkl_random/AGENTS.md",
+        "line": 28,
+        "kind": "path",
+        "claim": "src/randomkit.cpp",
+        "status": "ok",
+        "why": "mkl_random/src/randomkit.cpp",
+        "ctx": "- `brng_list` in `src/randomkit.cpp`",
+        "source": "framework"
+      },
+      {
+        "file": "mkl_random/AGENTS.md",
+        "line": 30,
+        "kind": "path",
+        "claim": "mklrand.pyx",
+        "status": "ok",
+        "why": "mkl_random/mklrand.pyx",
+        "ctx": "`mklrand.pyx`",
+        "source": "framework"
+      },
+      {
+        "file": "mkl_random/AGENTS.md",
+        "line": 31,
+        "kind": "path",
+        "claim": "tests/test_random.py",
+        "status": "ok",
+        "why": "mkl_random/tests/test_random.py",
+        "ctx": "- in `tests/test_random.py`: `_ALL_BRNGS`, the out-of-range id (`11`) in",
+        "source": "framework"
+      },
+      {
+        "file": "mkl_random/AGENTS.md",
+        "line": 32,
+        "kind": "identifier",
+        "claim": "test_out_of_range_integer_brng_falls_back",
+        "status": "ok",
+        "why": "`test_out_of_range_integer_brng_falls_back` found in tracked non-doc files",
+        "ctx": "`test_out_of_range_integer_brng_falls_back`, and the upper boundary in",
+        "source": "framework"
+      },
+      {
+        "file": "mkl_random/AGENTS.md",
+        "line": 33,
+        "kind": "identifier",
+        "claim": "test_boundary_integer_brng_accepted",
+        "status": "ok",
+        "why": "`test_boundary_integer_brng_accepted` found in tracked non-doc files",
+        "ctx": "`test_boundary_integer_brng_accepted`",
+        "source": "framework"
+      },
+      {
+        "file": "mkl_random/AGENTS.md",
+        "line": 34,
+        "kind": "path",
+        "claim": "README.md",
+        "status": "ok",
+        "why": "README.md",
+        "ctx": "- the generator list in the root `README.md`",
+        "source": "framework"
+      },
+      {
+        "file": "mkl_random/AGENTS.md",
+        "line": 35,
+        "kind": "path",
+        "claim": "docs/source/reference/",
+        "status": "ok",
+        "why": "docs/source/reference",
+        "ctx": "- a new page under `docs/source/reference/`, plus the bullet list and",
+        "source": "framework"
+      },
+      {
+        "file": "mkl_random/AGENTS.md",
+        "line": 36,
+        "kind": "path",
+        "claim": "index.rst",
+        "status": "ok_basename",
+        "why": "bare name; 3 match(es), e.g. docs/source/index.rst",
+        "ctx": "`toctree` in its `index.rst`",
+        "source": "framework"
+      },
+      {
+        "file": "mkl_random/AGENTS.md",
+        "line": 37,
+        "kind": "path",
+        "claim": "docs/source/how_to.rst",
+        "status": "ok",
+        "why": "docs/source/how_to.rst",
+        "ctx": "- the skip-ahead and leap-frog lists in `docs/source/how_to.rst`, if the",
+        "source": "framework"
+      },
+      {
+        "file": "mkl_random/AGENTS.md",
+        "line": 39,
+        "kind": "path",
+        "claim": "benchmarks/benchmarks/_utils.py",
+        "status": "ok",
+        "why": "benchmarks/benchmarks/_utils.py",
+        "ctx": "- `_ENGINES` in `benchmarks/benchmarks/_utils.py`, and `_ENGINES_BITS` if",
+        "source": "framework"
+      },
+      {
+        "file": "mkl_random/AGENTS.md",
+        "line": 40,
+        "kind": "path",
+        "claim": "viRngUniformBits32/64",
+        "status": "unresolved",
+        "why": "tried viRngUniformBits32/64, mkl_random/viRngUniformBits32/64",
+        "ctx": "the generator implements `viRngUniformBits32/64`",
+        "source": "framework"
+      },
+      {
+        "file": "mkl_random/AGENTS.md",
+        "line": 41,
+        "kind": "path",
+        "claim": "mklrand.pyx",
+        "status": "ok",
+        "why": "mkl_random/mklrand.pyx",
+        "ctx": "- Keep `freethreading_compatible=True` in `mklrand.pyx`.",
+        "source": "framework"
+      },
+      {
+        "file": "mkl_random/AGENTS.md",
+        "line": 42,
+        "kind": "path",
+        "claim": "mkl_random/*.py",
+        "status": "ok",
+        "why": "glob mkl_random/*.py -> e.g. mkl_random/__init__.py",
+        "ctx": "- New `mkl_random/*.py` and `interfaces/*.py` modules must be added to the",
+        "source": "framework"
+      },
+      {
+        "file": "mkl_random/AGENTS.md",
+        "line": 42,
+        "kind": "path",
+        "claim": "interfaces/*.py",
+        "status": "ok",
+        "why": "glob mkl_random/interfaces/*.py -> e.g. mkl_random/interfaces/__init__.py",
+        "ctx": "- New `mkl_random/*.py` and `interfaces/*.py` modules must be added to the",
+        "source": "framework"
+      },
+      {
+        "file": "mkl_random/AGENTS.md",
+        "line": 44,
+        "kind": "path",
+        "claim": "tests/",
+        "status": "ok",
+        "why": "mkl_random/tests",
+        "ctx": "installed. `tests/` is installed by `install_subdir`; C++ files go in the",
+        "source": "framework"
+      },
+      {
+        "file": "mkl_random/AGENTS.md",
+        "line": 44,
+        "kind": "identifier",
+        "claim": "install_subdir",
+        "status": "ok",
+        "why": "`install_subdir` found in tracked non-doc files",
+        "ctx": "installed. `tests/` is installed by `install_subdir`; C++ files go in the",
+        "source": "framework"
+      },
+      {
+        "file": "mkl_random/interfaces/AGENTS.md",
+        "line": 6,
+        "kind": "path",
+        "claim": "numpy_random.py",
+        "status": "ok",
+        "why": "mkl_random/interfaces/numpy_random.py",
+        "ctx": "- `numpy_random.py` \u2014 public module; its `__all__` is the covered set, and",
+        "source": "framework"
+      },
+      {
+        "file": "mkl_random/interfaces/AGENTS.md",
+        "line": 7,
+        "kind": "path",
+        "claim": "_patch_numpy.py",
+        "status": "ok",
+        "why": "mkl_random/_patch_numpy.py",
+        "ctx": "exactly what patching replaces (`_patch_numpy.py`)",
+        "source": "framework"
+      },
+      {
+        "file": "mkl_random/interfaces/AGENTS.md",
+        "line": 8,
+        "kind": "path",
+        "claim": "_numpy_random.py",
+        "status": "ok",
+        "why": "mkl_random/interfaces/_numpy_random.py",
+        "ctx": "- `_numpy_random.py` \u2014 implementation",
+        "source": "framework"
+      },
+      {
+        "file": "mkl_random/interfaces/AGENTS.md",
+        "line": 9,
+        "kind": "path",
+        "claim": "README.md",
+        "status": "ok",
+        "why": "README.md",
+        "ctx": "- `README.md` \u2014 human-readable list of the covered classes and functions",
+        "source": "framework"
+      },
+      {
+        "file": "mkl_random/interfaces/AGENTS.md",
+        "line": 13,
+        "kind": "path",
+        "claim": "README.md",
+        "status": "ok",
+        "why": "README.md",
+        "ctx": "- Keep `README.md` in sync with `numpy_random.__all__`.",
+        "source": "framework"
+      },
+      {
+        "file": "mkl_random/interfaces/AGENTS.md",
+        "line": 15,
+        "kind": "path",
+        "claim": "mkl_random/tests/",
+        "status": "ok",
+        "why": "mkl_random/tests",
+        "ctx": "patched NumPy users too; cover them with tests in `mkl_random/tests/`.",
+        "source": "framework"
+      },
+      {
+        "file": "mkl_random/src/AGENTS.md",
+        "line": 6,
+        "kind": "path",
+        "claim": "randomkit.cpp",
+        "status": "ok",
+        "why": "mkl_random/src/randomkit.cpp",
+        "ctx": "- `randomkit.cpp`, `randomkit.h` \u2014 stream state and basic-generator setup",
+        "source": "framework"
+      },
+      {
+        "file": "mkl_random/src/AGENTS.md",
+        "line": 6,
+        "kind": "path",
+        "claim": "randomkit.h",
+        "status": "ok",
+        "why": "mkl_random/src/randomkit.h",
+        "ctx": "- `randomkit.cpp`, `randomkit.h` \u2014 stream state and basic-generator setup",
+        "source": "framework"
+      },
+      {
+        "file": "mkl_random/src/AGENTS.md",
+        "line": 7,
+        "kind": "identifier",
+        "claim": "brng_list",
+        "status": "ok",
+        "why": "`brng_list` found in tracked non-doc files",
+        "ctx": "(`brng_list`)",
+        "source": "framework"
+      },
+      {
+        "file": "mkl_random/src/AGENTS.md",
+        "line": 8,
+        "kind": "path",
+        "claim": "mkl_distributions.cpp",
+        "status": "ok",
+        "why": "mkl_random/src/mkl_distributions.cpp",
+        "ctx": "- `mkl_distributions.cpp`, `mkl_distributions.h` \u2014 distribution kernels on MKL",
+        "source": "framework"
+      },
+      {
+        "file": "mkl_random/src/AGENTS.md",
+        "line": 8,
+        "kind": "path",
+        "claim": "mkl_distributions.h",
+        "status": "ok",
+        "why": "mkl_random/src/mkl_distributions.h",
+        "ctx": "- `mkl_distributions.cpp`, `mkl_distributions.h` \u2014 distribution kernels on MKL",
+        "source": "framework"
+      },
+      {
+        "file": "mkl_random/src/AGENTS.md",
+        "line": 10,
+        "kind": "path",
+        "claim": "numpy_multiiter_workaround.h",
+        "status": "ok",
+        "why": "mkl_random/src/numpy_multiiter_workaround.h",
+        "ctx": "- `numpy_multiiter_workaround.h` \u2014 needed only to build against NumPy < 2.0",
+        "source": "framework"
+      },
+      {
+        "file": "mkl_random/src/AGENTS.md",
+        "line": 14,
+        "kind": "path",
+        "claim": "mklrand.pyx",
+        "status": "ok",
+        "why": "mkl_random/mklrand.pyx",
+        "ctx": "- Coordinate kernel changes with their callers in `mklrand.pyx`.",
+        "source": "framework"
+      },
+      {
+        "file": "mkl_random/tests/AGENTS.md",
+        "line": 7,
+        "kind": "path",
+        "claim": "test_random.py",
+        "status": "ok",
+        "why": "mkl_random/tests/test_random.py",
+        "ctx": "- `test_random.py` \u2014 distributions and generators",
+        "source": "framework"
+      },
+      {
+        "file": "mkl_random/tests/AGENTS.md",
+        "line": 8,
+        "kind": "path",
+        "claim": "test_patch.py",
+        "status": "ok",
+        "why": "mkl_random/tests/test_patch.py",
+        "ctx": "- `test_patch.py` \u2014 patch and restore state",
+        "source": "framework"
+      },
+      {
+        "file": "mkl_random/tests/AGENTS.md",
+        "line": 9,
+        "kind": "path",
+        "claim": "test_cli.py",
+        "status": "ok",
+        "why": "mkl_random/tests/test_cli.py",
+        "ctx": "- `test_cli.py` \u2014 persistent patch install, uninstall, and status",
+        "source": "framework"
+      },
+      {
+        "file": "mkl_random/tests/AGENTS.md",
+        "line": 10,
+        "kind": "path",
+        "claim": "test_freethreading.py",
+        "status": "ok",
+        "why": "mkl_random/tests/test_freethreading.py",
+        "ctx": "- `test_freethreading.py` \u2014 concurrent use; the race tests run only on a",
+        "source": "framework"
+      },
+      {
+        "file": "mkl_random/tests/AGENTS.md",
+        "line": 12,
+        "kind": "path",
+        "claim": "third_party/",
+        "status": "ok",
+        "why": "mkl_random/tests/third_party",
+        "ctx": "- `third_party/` \u2014 tests adapted from NumPy's `numpy/random/tests`",
+        "source": "framework"
+      },
+      {
+        "file": "mkl_random/tests/AGENTS.md",
+        "line": 12,
+        "kind": "path",
+        "claim": "numpy/random/tests",
+        "status": "unresolved",
+        "why": "tried numpy/random/tests, mkl_random/tests/numpy/random/tests, mkl_random/numpy/random/tests",
+        "ctx": "- `third_party/` \u2014 tests adapted from NumPy's `numpy/random/tests`",
+        "source": "framework"
+      },
+      {
+        "file": "mkl_random/tests/AGENTS.md",
+        "line": 22,
+        "kind": "path",
+        "claim": "test_patch.py",
+        "status": "ok",
+        "why": "mkl_random/tests/test_patch.py",
+        "ctx": "- The suite assumes NumPy starts unpatched (`test_patch.py`,",
+        "source": "framework"
+      },
+      {
+        "file": "mkl_random/tests/AGENTS.md",
+        "line": 23,
+        "kind": "path",
+        "claim": "test_freethreading.py",
+        "status": "ok",
+        "why": "mkl_random/tests/test_freethreading.py",
+        "ctx": "`test_freethreading.py`); run `python -m mkl_random --patch uninstall`",
+        "source": "framework"
+      }
+    ]
+  }
+}

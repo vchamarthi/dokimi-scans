@@ -1,0 +1,44 @@
+usage: dokimi tasks run [-h] (--tasks TASKS | --all) --harness NAME
+                        [--baseline-harness BASELINE_HARNESS] [--model MODEL]
+                        [--tasks-root TASKS_ROOT] [--swe-bench FILE]
+                        [--out-dir OUTPUT_DIR] [--out OUT_JSON]
+                        [--out-md OUT_MD] [--reps N]
+                        [--command-template COMMAND_TEMPLATE]
+                        [--network [PHASE=]MODE[:hosts]] [--dry-run]
+
+options:
+  -h, --help            show this help message and exit
+  --tasks TASKS         Comma-separated task names or paths
+  --all                 Run all discovered tasks
+  --harness NAME        Harness ids, repeatable or comma-separated: codex,
+                        claude-code, terminal-bench:<agent>, docker-oracle,
+                        docker-null (docker-null needs docker-oracle; exit 1
+                        unless every task passes both)
+  --baseline-harness BASELINE_HARNESS
+  --model MODEL         Model ref passed to the harness
+  --tasks-root TASKS_ROOT
+                        Directory holding one sub-directory per task (each
+                        with task.toml or task.md). Required for bare task
+                        names and for --all; the tasks live in a separate
+                        evaluation-content checkout, e.g. --tasks-root
+                        /path/to/content-repo/evaluation/harbor/tasks
+  --swe-bench FILE      A SWE-bench dataset (.jsonl or .json rows); --tasks
+                        names instance ids. Each row runs in its prebuilt
+                        swebench/sweb.eval.* image (docker-* harnesses).
+  --out-dir OUTPUT_DIR
+  --out OUT_JSON
+  --out-md OUT_MD       Markdown report path (default: alongside --out)
+  --reps N              Run each (task, harness) cell N times for pass-
+                        rate/cost variance (default: 1)
+  --command-template COMMAND_TEMPLATE
+                        Override command for every harness. Placeholders:
+                        {task_path}, {task}, {model}, {output_dir}, {prompt},
+                        {prompt_quoted}.
+  --network [PHASE=]MODE[:hosts]
+                        Network for a docker-* phase (build, solve, verify, or
+                        all). Bare none or public applies to every phase. For
+                        an allowlist, specify solve or verify, e.g.
+                        solve,verify=allowlist:pypi.org. Repeatable; overrides
+                        the task's own network_mode. Default build=public
+                        solve=none verify=none
+  --dry-run             Build artifact without invoking agents

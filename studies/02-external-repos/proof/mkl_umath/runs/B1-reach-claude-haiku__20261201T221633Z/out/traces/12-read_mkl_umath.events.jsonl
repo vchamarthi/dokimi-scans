@@ -1,0 +1,4 @@
+{"kind": "read", "path": "mkl_umath/REACH_PROBE.txt", "rc": 0, "t": 0.312, "v": 2}
+{"cache_read": 1670, "cache_write": 5579, "input": 2, "kind": "turn", "output": 5, "prompt_tokens": 7251, "t": 0.0, "turn": 0, "v": 2}
+{"cache_read": 7249, "cache_write": 1245, "input": 2, "kind": "turn", "output": 4, "prompt_tokens": 8496, "t": 2.079, "turn": 1, "v": 2}
+{"cache_read": 0, "cache_write": 0, "input": 0, "kind": "usage_remainder", "output": 516, "t": null, "v": 2}

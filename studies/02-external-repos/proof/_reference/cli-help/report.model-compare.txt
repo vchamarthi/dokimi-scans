@@ -1,0 +1,31 @@
+usage: dokimi report model-compare [-h]
+                                   [--regular-runs REGULAR_RUNS [REGULAR_RUNS ...]]
+                                   [--golden-runs GOLDEN_RUNS [GOLDEN_RUNS ...]]
+                                   --run-ids RUN_IDS --out OUT
+                                   [--treatment-arm TREATMENT_ARM]
+                                   [--correction {holm,bh}]
+                                   [--pool-replicates]
+
+options:
+  -h, --help            show this help message and exit
+  --regular-runs REGULAR_RUNS [REGULAR_RUNS ...]
+                        Paths to regular-question arms JSON files (one per
+                        model, same order as --run-ids)
+  --golden-runs GOLDEN_RUNS [GOLDEN_RUNS ...]
+                        Paths to golden-question arms JSON files (one per
+                        model, same order as --run-ids)
+  --run-ids RUN_IDS     Comma-separated run labels (e.g. sonnet46,opus48)
+  --out OUT             Output Markdown file path
+  --treatment-arm TREATMENT_ARM
+                        Name of the treatment arm to use as the scored context
+                        arm. Required when a run contains more than one non-
+                        baseline arm.
+  --correction {holm,bh}
+                        Multiple-comparison correction applied across the
+                        compared runs: holm (family-wise error, default) or bh
+                        (false discovery rate).
+  --pool-replicates     Average runs that share a configuration (same answer
+                        model/provider, judge, sampling, harness, plugin set
+                        and arms) into one row per configuration, instead of
+                        treating them as rival models. Required when any
+                        configuration appears more than once.

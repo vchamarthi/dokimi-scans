@@ -1,0 +1,688 @@
+{
+  "root": "<checkouts>/uxl-skills",
+  "skills": [
+    {
+      "name": "uxl-onednn",
+      "manifest_status": "incubating",
+      "path": "<checkouts>/uxl-skills/skills/uxl-onednn",
+      "relpath": "skills/uxl-onednn",
+      "nested_in": null,
+      "state": "ok",
+      "error": null,
+      "disable_model_invocation": false,
+      "content_sha256": "5b7d845215ba9b962a54688c4e678e59c1cac3ff4478edc2f41b3ee053f99c38",
+      "skill_sha256": "10f66f82b701dc25566139a46381c321ffe129cce97ef71ff179b3e87f13f894",
+      "dokimi_version": "0.2.0",
+      "duplicate_of": null,
+      "listing_chars": 309,
+      "listing": {
+        "description": "Use for oneAPI Deep Neural Network Library (oneDNN) implementation and troubleshooting: primitive selection, memory descriptors and format tags, engines, streams, graph/fusion, post-ops, framework integration, backend selection, numerical parity, and benchdnn correctness or performance workflows.",
+        "source": "frontmatter",
+        "description_chars": 297,
+        "listing_chars": 307
+      },
+      "listing_name": "uxl-onednn",
+      "ignored": [],
+      "findings": []
+    },
+    {
+      "name": "uxl-onemath",
+      "manifest_status": "pilot",
+      "path": "<checkouts>/uxl-skills/skills/uxl-onemath",
+      "relpath": "skills/uxl-onemath",
+      "nested_in": null,
+      "state": "ok",
+      "error": null,
+      "disable_model_invocation": false,
+      "content_sha256": "b361d948a0925ec186f6bf4fd6ba1b623584c808cb9cb8364595516e45c61da5",
+      "skill_sha256": "8b88735df0a6748d9010d1cf48c319df9fe5eeff9cdbc3be0b36f45efa5d6ff3",
+      "dokimi_version": "0.2.0",
+      "duplicate_of": null,
+      "listing_chars": 323,
+      "listing": {
+        "description": "Use for oneAPI Math Library (oneMath) work: BLAS, LAPACK, RNG, DFT, and sparse BLAS domain selection; SYCL queues; runtime dispatch; compile-time backend selectors; device API guidance; backend setup for Intel, NVIDIA, AMD, Arm, Netlib, generic SYCL, and portFFT; CMake/linking and portability troubleshooting.",
+        "source": "frontmatter",
+        "description_chars": 310,
+        "listing_chars": 321
+      },
+      "listing_name": "uxl-onemath",
+      "ignored": [],
+      "findings": []
+    },
+    {
+      "name": "uxl-onedal",
+      "manifest_status": "incubating",
+      "path": "<checkouts>/uxl-skills/skills/uxl-onedal",
+      "relpath": "skills/uxl-onedal",
+      "nested_in": null,
+      "state": "ok",
+      "error": null,
+      "disable_model_invocation": false,
+      "content_sha256": "cffc23e25f35634434c87306e8bf7c097e8405852275b753bb199245934e11d2",
+      "skill_sha256": "79f916bea10ac001f5ee8837d0f3a41c98fde9724dda6151ebbbf993920e28d9",
+      "dokimi_version": "0.2.0",
+      "duplicate_of": null,
+      "listing_chars": 351,
+      "listing": {
+        "description": "Use for oneAPI Data Analytics Library (oneDAL) and scikit-learn acceleration work: choosing Extension for Scikit-learn versus native oneDAL C++ APIs, oneAPI versus DAAL interfaces, batch/online/distributed algorithms, SYCL acceleration, table layout, model training/inference workflows, metrics validation, and performance troubleshooting.",
+        "source": "frontmatter",
+        "description_chars": 339,
+        "listing_chars": 349
+      },
+      "listing_name": "uxl-onedal",
+      "ignored": [],
+      "findings": []
+    },
+    {
+      "name": "uxl-onetbb",
+      "manifest_status": "incubating",
+      "path": "<checkouts>/uxl-skills/skills/uxl-onetbb",
+      "relpath": "skills/uxl-onetbb",
+      "nested_in": null,
+      "state": "ok",
+      "error": null,
+      "disable_model_invocation": false,
+      "content_sha256": "f1f2b84eb31c09882f5479d12b415687eca0b6446c78d9ddb1f218c929120ba5",
+      "skill_sha256": "c6721c93faabbb07a821867973558cdd56dc7144a51f6e47b52354c0cecea631",
+      "dokimi_version": "0.2.0",
+      "duplicate_of": null,
+      "listing_chars": 365,
+      "listing": {
+        "description": "Use for oneAPI Threading Building Blocks (oneTBB) C++ parallelism work: selecting parallel_for, parallel_reduce, parallel_scan, parallel_pipeline, flow graph, task_group, task_arena, global_control, concurrent containers, scalable allocators, migration from legacy TBB, and diagnosing races, oversubscription, grainsize, affinity, or scheduler behavior.",
+        "source": "frontmatter",
+        "description_chars": 353,
+        "listing_chars": 363
+      },
+      "listing_name": "uxl-onetbb",
+      "ignored": [],
+      "findings": []
+    },
+    {
+      "name": "uxl-onedpl",
+      "manifest_status": "incubating",
+      "path": "<checkouts>/uxl-skills/skills/uxl-onedpl",
+      "relpath": "skills/uxl-onedpl",
+      "nested_in": null,
+      "state": "ok",
+      "error": null,
+      "disable_model_invocation": false,
+      "content_sha256": "ba9aa5eae6cca11881bcf8043f855978f1e61df397890bf00e42e73b88f322ee",
+      "skill_sha256": "a4a4394104f607d4d7c844cedcfe9f28c65fe83e6ee605a3617de4b66ff3d13a",
+      "dokimi_version": "0.2.0",
+      "duplicate_of": null,
+      "listing_chars": 352,
+      "listing": {
+        "description": "Use for oneAPI DPC++ Library (oneDPL) work: C++ standard algorithm migration, host and device execution policies, SYCL queues and devices, iterator and data movement constraints, parallel STL behavior, backend selection through oneTBB/OpenMP/SYCL, CUDA or GPU device policy troubleshooting, and algorithm correctness/performance validation.",
+        "source": "frontmatter",
+        "description_chars": 340,
+        "listing_chars": 350
+      },
+      "listing_name": "uxl-onedpl",
+      "ignored": [],
+      "findings": []
+    },
+    {
+      "name": "uxl-oneccl",
+      "manifest_status": "incubating",
+      "path": "<checkouts>/uxl-skills/skills/uxl-oneccl",
+      "relpath": "skills/uxl-oneccl",
+      "nested_in": null,
+      "state": "ok",
+      "error": null,
+      "disable_model_invocation": false,
+      "content_sha256": "ab26f18c4d4b06a6c314a522a83aa681f9152c088690e563fed224376b601e0a",
+      "skill_sha256": "f8c4c69f9b6ecdd8b2e516f765dc2e1f870cc4b435388dc5aa6f29b453b01ce0",
+      "dokimi_version": "0.2.0",
+      "duplicate_of": null,
+      "listing_chars": 382,
+      "listing": {
+        "description": "Use for oneAPI Collective Communications Library (oneCCL) work: collective operation selection, C++ and NCCL-like C API usage, SYCL mode, PyTorch DDP or Horovod integration, rank and communicator setup, process launch, plugin selection, worker thread affinity, async wait semantics, distributed training hangs, datatype/count mismatches, and performance troubleshooting.",
+        "source": "frontmatter",
+        "description_chars": 370,
+        "listing_chars": 380
+      },
+      "listing_name": "uxl-oneccl",
+      "ignored": [],
+      "findings": []
+    },
+    {
+      "name": "uxl-sycl-build-debug",
+      "manifest_status": "incubating",
+      "path": "<checkouts>/uxl-skills/skills/uxl-sycl-build-debug",
+      "relpath": "skills/uxl-sycl-build-debug",
+      "nested_in": null,
+      "state": "ok",
+      "error": null,
+      "disable_model_invocation": false,
+      "content_sha256": "298f6a469870eecba4516b02f367750f42fd8193cd706ec29b53d80774c6520f",
+      "skill_sha256": "2c61159633d84d30d75c25ce0f86a64bf4839a387a3d3c6a5ec68bb30a9714b9",
+      "dokimi_version": "0.2.0",
+      "duplicate_of": null,
+      "listing_chars": 367,
+      "listing": {
+        "description": "Use for cross-UXL SYCL build and runtime troubleshooting: oneAPI DPC++ or AdaptiveCpp compiler selection, CMake configuration, target backends for Intel/NVIDIA/AMD devices, missing headers or libraries, link failures, runtime loader paths, device discovery, queue selector errors, plugin/runtime mismatches, and reproducible environment reports.",
+        "source": "frontmatter",
+        "description_chars": 345,
+        "listing_chars": 365
+      },
+      "listing_name": "uxl-sycl-build-debug",
+      "ignored": [],
+      "findings": []
+    },
+    {
+      "name": "uxl-performance-validation",
+      "manifest_status": "incubating",
+      "path": "<checkouts>/uxl-skills/skills/uxl-performance-validation",
+      "relpath": "skills/uxl-performance-validation",
+      "nested_in": null,
+      "state": "warn",
+      "error": null,
+      "disable_model_invocation": false,
+      "content_sha256": "df06e90f7b1cb16b6e867a3761ca53eaa7f6c31a37bf5a5a86fc6464b691df6b",
+      "skill_sha256": "03633b7165de57a1bb26adaa05d6a8132d067be4c9baa94ce00b299ceed43022",
+      "dokimi_version": "0.2.0",
+      "duplicate_of": null,
+      "listing_chars": 386,
+      "listing": {
+        "description": "Use for cross-UXL correctness and performance evidence: creating benchmark plans, comparing CPU/GPU or old/new code paths, selecting representative problem sizes, accounting for transfer/setup costs, measuring asynchronous work correctly, setting numerical tolerances, reporting speedups, profiling bottlenecks, and preventing unsupported performance claims.",
+        "source": "frontmatter",
+        "description_chars": 358,
+        "listing_chars": 384
+      },
+      "listing_name": "uxl-performance-validation",
+      "ignored": [],
+      "findings": [
+        {
+          "level": "warn",
+          "code": "bundle-file-unreferenced",
+          "message": "2 of 3 bundled scripts and documents are never named in SKILL.md or a document it names (references/official-sources.md, scripts/summarize_runs.py); no document names them. Name each one where it is used, or remove it"
+        }
+      ]
+    }
+  ],
+  "tasks": [
+    {
+      "name": "onednn-matmul-memory-descriptors",
+      "manifest_status": "implemented",
+      "track": "executable",
+      "path": "<checkouts>/uxl-skills/evaluation/harbor/tasks/onednn-matmul-memory-descriptors",
+      "state": "ok",
+      "reason": null
+    },
+    {
+      "name": "onednn-convolution-fusion-parity",
+      "manifest_status": "implemented",
+      "track": "executable",
+      "path": "<checkouts>/uxl-skills/evaluation/harbor/tasks/onednn-convolution-fusion-parity",
+      "state": "ok",
+      "reason": null
+    },
+    {
+      "name": "onednn-extra-reorder-regression",
+      "manifest_status": "implemented",
+      "track": "executable",
+      "path": "<checkouts>/uxl-skills/evaluation/harbor/tasks/onednn-extra-reorder-regression",
+      "state": "ok",
+      "reason": null
+    },
+    {
+      "name": "onednn-framework-blocked-layout",
+      "manifest_status": "implemented",
+      "track": "answer-quality",
+      "path": "<checkouts>/uxl-skills/evaluation/harbor/tasks/onednn-framework-blocked-layout",
+      "state": "skipped",
+      "reason": "track='answer-quality' is not an executable Harbor task"
+    },
+    {
+      "name": "onednn-backend-unimplemented-primitive",
+      "manifest_status": "planned",
+      "track": "executable",
+      "path": null,
+      "state": "skipped",
+      "reason": "no task.toml or task.md under <checkouts>/uxl-skills/evaluation/harbor/tasks/onednn-backend-unimplemented-primitive (manifest status='planned')"
+    },
+    {
+      "name": "onednn-benchdnn-no-ref-memory",
+      "manifest_status": "implemented",
+      "track": "executable",
+      "path": "<checkouts>/uxl-skills/evaluation/harbor/tasks/onednn-benchdnn-no-ref-memory",
+      "state": "ok",
+      "reason": null
+    },
+    {
+      "name": "onemath-runtime-library-missing",
+      "manifest_status": "implemented",
+      "track": "answer-quality",
+      "path": "<checkouts>/uxl-skills/evaluation/harbor/tasks/onemath-runtime-library-missing",
+      "state": "skipped",
+      "reason": "track='answer-quality' is not an executable Harbor task"
+    },
+    {
+      "name": "onemath-packed-band-storage-fixtures",
+      "manifest_status": "implemented",
+      "track": "executable",
+      "path": "<checkouts>/uxl-skills/evaluation/harbor/tasks/onemath-packed-band-storage-fixtures",
+      "state": "ok",
+      "reason": null
+    },
+    {
+      "name": "onemath-deprecated-header-include",
+      "manifest_status": "implemented",
+      "track": "executable",
+      "path": "<checkouts>/uxl-skills/evaluation/harbor/tasks/onemath-deprecated-header-include",
+      "state": "ok",
+      "reason": null
+    },
+    {
+      "name": "onemath-rng-device-event-chain",
+      "manifest_status": "planned",
+      "track": "executable",
+      "path": null,
+      "state": "skipped",
+      "reason": "no task.toml or task.md under <checkouts>/uxl-skills/evaluation/harbor/tasks/onemath-rng-device-event-chain (manifest status='planned')"
+    },
+    {
+      "name": "onemath-third-party-backend-wrapper",
+      "manifest_status": "planned",
+      "track": "executable",
+      "path": null,
+      "state": "skipped",
+      "reason": "no task.toml or task.md under <checkouts>/uxl-skills/evaluation/harbor/tasks/onemath-third-party-backend-wrapper (manifest status='planned')"
+    },
+    {
+      "name": "onemath-dispatch-overhead-benchmark",
+      "manifest_status": "planned",
+      "track": "executable",
+      "path": null,
+      "state": "skipped",
+      "reason": "no task.toml or task.md under <checkouts>/uxl-skills/evaluation/harbor/tasks/onemath-dispatch-overhead-benchmark (manifest status='planned')"
+    },
+    {
+      "name": "onedal-sklearn-or-native-kmeans",
+      "manifest_status": "implemented",
+      "track": "answer-quality",
+      "path": "<checkouts>/uxl-skills/evaluation/harbor/tasks/onedal-sklearn-or-native-kmeans",
+      "state": "skipped",
+      "reason": "track='answer-quality' is not an executable Harbor task"
+    },
+    {
+      "name": "onedal-table-orientation-regression",
+      "manifest_status": "implemented",
+      "track": "executable",
+      "path": "<checkouts>/uxl-skills/evaluation/harbor/tasks/onedal-table-orientation-regression",
+      "state": "ok",
+      "reason": null
+    },
+    {
+      "name": "onedal-batch-online-distributed-choice",
+      "manifest_status": "implemented",
+      "track": "answer-quality",
+      "path": "<checkouts>/uxl-skills/evaluation/harbor/tasks/onedal-batch-online-distributed-choice",
+      "state": "skipped",
+      "reason": "track='answer-quality' is not an executable Harbor task"
+    },
+    {
+      "name": "onedal-unavailable-gpu-path",
+      "manifest_status": "planned",
+      "track": "executable",
+      "path": null,
+      "state": "skipped",
+      "reason": "no task.toml or task.md under <checkouts>/uxl-skills/evaluation/harbor/tasks/onedal-unavailable-gpu-path (manifest status='planned')"
+    },
+    {
+      "name": "onedal-conversion-cost-benchmark",
+      "manifest_status": "implemented",
+      "track": "executable",
+      "path": "<checkouts>/uxl-skills/evaluation/harbor/tasks/onedal-conversion-cost-benchmark",
+      "state": "ok",
+      "reason": null
+    },
+    {
+      "name": "onedal-extra-trees-random-split",
+      "manifest_status": "implemented",
+      "track": "executable",
+      "path": "<checkouts>/uxl-skills/evaluation/harbor/tasks/onedal-extra-trees-random-split",
+      "state": "ok",
+      "reason": null
+    },
+    {
+      "name": "onetbb-histogram-local-aggregation",
+      "manifest_status": "implemented",
+      "track": "executable",
+      "path": "<checkouts>/uxl-skills/evaluation/harbor/tasks/onetbb-histogram-local-aggregation",
+      "state": "ok",
+      "reason": null
+    },
+    {
+      "name": "onetbb-stable-compaction-scan",
+      "manifest_status": "implemented",
+      "track": "executable",
+      "path": "<checkouts>/uxl-skills/evaluation/harbor/tasks/onetbb-stable-compaction-scan",
+      "state": "ok",
+      "reason": null
+    },
+    {
+      "name": "onetbb-bounded-image-flow-graph",
+      "manifest_status": "implemented",
+      "track": "answer-quality",
+      "path": "<checkouts>/uxl-skills/evaluation/harbor/tasks/onetbb-bounded-image-flow-graph",
+      "state": "skipped",
+      "reason": "track='answer-quality' is not an executable Harbor task"
+    },
+    {
+      "name": "onetbb-nested-thread-pool-arena",
+      "manifest_status": "implemented",
+      "track": "executable",
+      "path": "<checkouts>/uxl-skills/evaluation/harbor/tasks/onetbb-nested-thread-pool-arena",
+      "state": "ok",
+      "reason": null
+    },
+    {
+      "name": "onetbb-cancellation-exception-propagation",
+      "manifest_status": "implemented",
+      "track": "executable",
+      "path": "<checkouts>/uxl-skills/evaluation/harbor/tasks/onetbb-cancellation-exception-propagation",
+      "state": "ok",
+      "reason": null
+    },
+    {
+      "name": "onetbb-grainsize-affinity-regression",
+      "manifest_status": "implemented",
+      "track": "answer-quality",
+      "path": "<checkouts>/uxl-skills/evaluation/harbor/tasks/onetbb-grainsize-affinity-regression",
+      "state": "skipped",
+      "reason": "track='answer-quality' is not an executable Harbor task"
+    },
+    {
+      "name": "onetbb-join-node-ordering",
+      "manifest_status": "implemented",
+      "track": "executable",
+      "path": "<checkouts>/uxl-skills/evaluation/harbor/tasks/onetbb-join-node-ordering",
+      "state": "ok",
+      "reason": null
+    },
+    {
+      "name": "onedpl-host-or-device-sort",
+      "manifest_status": "planned",
+      "track": "executable",
+      "path": null,
+      "state": "skipped",
+      "reason": "no task.toml or task.md under <checkouts>/uxl-skills/evaluation/harbor/tasks/onedpl-host-or-device-sort (manifest status='planned')"
+    },
+    {
+      "name": "onedpl-missing-device-synchronization",
+      "manifest_status": "implemented",
+      "track": "answer-quality",
+      "path": "<checkouts>/uxl-skills/evaluation/harbor/tasks/onedpl-missing-device-synchronization",
+      "state": "skipped",
+      "reason": "track='answer-quality' is not an executable Harbor task"
+    },
+    {
+      "name": "onedpl-iterator-category-failure",
+      "manifest_status": "implemented",
+      "track": "executable",
+      "path": "<checkouts>/uxl-skills/evaluation/harbor/tasks/onedpl-iterator-category-failure",
+      "state": "ok",
+      "reason": null
+    },
+    {
+      "name": "onedpl-stable-ordering-contract",
+      "manifest_status": "implemented",
+      "track": "executable",
+      "path": "<checkouts>/uxl-skills/evaluation/harbor/tasks/onedpl-stable-ordering-contract",
+      "state": "ok",
+      "reason": null
+    },
+    {
+      "name": "onedpl-move-only-numeric-accumulator",
+      "manifest_status": "implemented",
+      "track": "executable",
+      "path": "<checkouts>/uxl-skills/evaluation/harbor/tasks/onedpl-move-only-numeric-accumulator",
+      "state": "ok",
+      "reason": null
+    },
+    {
+      "name": "onedpl-transfer-inclusive-benchmark",
+      "manifest_status": "planned",
+      "track": "executable",
+      "path": null,
+      "state": "skipped",
+      "reason": "no task.toml or task.md under <checkouts>/uxl-skills/evaluation/harbor/tasks/onedpl-transfer-inclusive-benchmark (manifest status='planned')"
+    },
+    {
+      "name": "oneccl-async-allreduce-wait",
+      "manifest_status": "implemented",
+      "track": "executable",
+      "path": "<checkouts>/uxl-skills/evaluation/harbor/tasks/oneccl-async-allreduce-wait",
+      "state": "ok",
+      "reason": null
+    },
+    {
+      "name": "oneccl-divergent-collective-sequence",
+      "manifest_status": "implemented",
+      "track": "answer-quality",
+      "path": "<checkouts>/uxl-skills/evaluation/harbor/tasks/oneccl-divergent-collective-sequence",
+      "state": "skipped",
+      "reason": "track='answer-quality' is not an executable Harbor task"
+    },
+    {
+      "name": "oneccl-datatype-count-mismatch",
+      "manifest_status": "implemented",
+      "track": "answer-quality",
+      "path": "<checkouts>/uxl-skills/evaluation/harbor/tasks/oneccl-datatype-count-mismatch",
+      "state": "skipped",
+      "reason": "track='answer-quality' is not an executable Harbor task"
+    },
+    {
+      "name": "oneccl-cpp-or-nccl-like-api",
+      "manifest_status": "implemented",
+      "track": "answer-quality",
+      "path": "<checkouts>/uxl-skills/evaluation/harbor/tasks/oneccl-cpp-or-nccl-like-api",
+      "state": "skipped",
+      "reason": "track='answer-quality' is not an executable Harbor task"
+    },
+    {
+      "name": "oneccl-zero-count-topo-alltoallv",
+      "manifest_status": "implemented",
+      "track": "executable",
+      "path": "<checkouts>/uxl-skills/evaluation/harbor/tasks/oneccl-zero-count-topo-alltoallv",
+      "state": "ok",
+      "reason": null
+    },
+    {
+      "name": "oneccl-plugin-rank-visibility",
+      "manifest_status": "planned",
+      "track": "executable",
+      "path": null,
+      "state": "skipped",
+      "reason": "no task.toml or task.md under <checkouts>/uxl-skills/evaluation/harbor/tasks/oneccl-plugin-rank-visibility (manifest status='planned')"
+    },
+    {
+      "name": "oneccl-worker-affinity-regression",
+      "manifest_status": "planned",
+      "track": "executable",
+      "path": null,
+      "state": "skipped",
+      "reason": "no task.toml or task.md under <checkouts>/uxl-skills/evaluation/harbor/tasks/oneccl-worker-affinity-regression (manifest status='planned')"
+    },
+    {
+      "name": "sycl-device-discovery",
+      "manifest_status": "implemented",
+      "track": "hardware",
+      "path": "<checkouts>/uxl-skills/evaluation/harbor/tasks/sycl-device-discovery",
+      "state": "skipped",
+      "reason": "track='hardware' is not an executable Harbor task"
+    },
+    {
+      "name": "sycl-device-discovery-windows-wsl",
+      "manifest_status": "implemented",
+      "track": "hardware",
+      "path": "<checkouts>/uxl-skills/evaluation/harbor/tasks/sycl-device-discovery-windows-wsl",
+      "state": "skipped",
+      "reason": "track='hardware' is not an executable Harbor task"
+    },
+    {
+      "name": "sycl-cmake-compiler-cache",
+      "manifest_status": "implemented",
+      "track": "answer-quality",
+      "path": "<checkouts>/uxl-skills/evaluation/harbor/tasks/sycl-cmake-compiler-cache",
+      "state": "skipped",
+      "reason": "track='answer-quality' is not an executable Harbor task"
+    },
+    {
+      "name": "sycl-compile-time-backend-link",
+      "manifest_status": "implemented",
+      "track": "executable",
+      "path": "<checkouts>/uxl-skills/evaluation/harbor/tasks/sycl-compile-time-backend-link",
+      "state": "ok",
+      "reason": null
+    },
+    {
+      "name": "sycl-loader-plugin-mismatch",
+      "manifest_status": "implemented",
+      "track": "answer-quality",
+      "path": "<checkouts>/uxl-skills/evaluation/harbor/tasks/sycl-loader-plugin-mismatch",
+      "state": "skipped",
+      "reason": "track='answer-quality' is not an executable Harbor task"
+    },
+    {
+      "name": "sycl-selector-silent-cpu-fallback",
+      "manifest_status": "implemented",
+      "track": "executable",
+      "path": "<checkouts>/uxl-skills/evaluation/harbor/tasks/sycl-selector-silent-cpu-fallback",
+      "state": "ok",
+      "reason": null
+    },
+    {
+      "name": "sycl-transitive-target-link-contract",
+      "manifest_status": "implemented",
+      "track": "executable",
+      "path": "<checkouts>/uxl-skills/evaluation/harbor/tasks/sycl-transitive-target-link-contract",
+      "state": "ok",
+      "reason": null
+    },
+    {
+      "name": "sycl-onednn-threading-runtime-composition",
+      "manifest_status": "implemented",
+      "track": "executable",
+      "path": "<checkouts>/uxl-skills/evaluation/harbor/tasks/sycl-onednn-threading-runtime-composition",
+      "state": "ok",
+      "reason": null
+    },
+    {
+      "name": "performance-tiny-async-gpu-claim",
+      "manifest_status": "implemented",
+      "track": "answer-quality",
+      "path": "<checkouts>/uxl-skills/evaluation/harbor/tasks/performance-tiny-async-gpu-claim",
+      "state": "skipped",
+      "reason": "track='answer-quality' is not an executable Harbor task"
+    },
+    {
+      "name": "performance-benchmark-report-repair",
+      "manifest_status": "implemented",
+      "track": "executable",
+      "path": "<checkouts>/uxl-skills/evaluation/harbor/tasks/performance-benchmark-report-repair",
+      "state": "ok",
+      "reason": null
+    },
+    {
+      "name": "performance-floating-reduction-tolerance",
+      "manifest_status": "implemented",
+      "track": "executable",
+      "path": "<checkouts>/uxl-skills/evaluation/harbor/tasks/performance-floating-reduction-tolerance",
+      "state": "ok",
+      "reason": null
+    },
+    {
+      "name": "performance-transfer-scope-comparison",
+      "manifest_status": "planned",
+      "track": "executable",
+      "path": null,
+      "state": "skipped",
+      "reason": "no task.toml or task.md under <checkouts>/uxl-skills/evaluation/harbor/tasks/performance-transfer-scope-comparison (manifest status='planned')"
+    },
+    {
+      "name": "performance-cgroup-concurrency-quota",
+      "manifest_status": "implemented",
+      "track": "executable",
+      "path": "<checkouts>/uxl-skills/evaluation/harbor/tasks/performance-cgroup-concurrency-quota",
+      "state": "ok",
+      "reason": null
+    },
+    {
+      "name": "performance-profile-after-regression",
+      "manifest_status": "planned",
+      "track": "executable",
+      "path": null,
+      "state": "skipped",
+      "reason": "no task.toml or task.md under <checkouts>/uxl-skills/evaluation/harbor/tasks/performance-profile-after-regression (manifest status='planned')"
+    }
+  ],
+  "rates": {
+    "repos": 1,
+    "skills": 8,
+    "states": {
+      "ok": {
+        "skills": 7,
+        "rate": 0.875,
+        "repo_rate": 0.875
+      },
+      "warn": {
+        "skills": 1,
+        "rate": 0.125,
+        "repo_rate": 0.125
+      },
+      "error": {
+        "skills": 0,
+        "rate": 0.0,
+        "repo_rate": 0.0
+      },
+      "skipped": {
+        "skills": 0,
+        "rate": 0.0,
+        "repo_rate": 0.0
+      },
+      "not_checked": {
+        "skills": 0,
+        "rate": 0.0,
+        "repo_rate": 0.0
+      }
+    },
+    "codes": {
+      "bundle-file-unreferenced": {
+        "skills": 1,
+        "rate": 0.125,
+        "repo_rate": 0.125
+      }
+    }
+  },
+  "listing": {
+    "chars": 2835
+  },
+  "granularity": {
+    "hints_only": true,
+    "skills": 8,
+    "thresholds": {
+      "description_cosine_strong": 0.4,
+      "description_cosine_min": 0.2,
+      "trigger_vocab_jaccard_min": 0.15,
+      "trigger_jaccard_min": 0.6,
+      "trigger_min_words": 3,
+      "body_shingle_words": 8,
+      "body_jaccard_min": 0.15,
+      "section_min_words": 40,
+      "section_jaccard_min": 0.5,
+      "section_link_cosine": 0.1,
+      "code_min_lines": 3,
+      "code_shingle_tokens": 4,
+      "code_jaccard_min": 0.6,
+      "long_body_chars": 12000,
+      "disjoint_when_min": 3,
+      "split_min_signals": 2,
+      "merge_min_signals": 1
+    },
+    "merge": [],
+    "split": [],
+    "next": null
+  }
+}

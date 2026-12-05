@@ -1,0 +1,24 @@
+usage: dokimi baseline compare [-h] --eval EVAL [--product PRODUCT]
+                               [--baseline BASELINE] [--strict]
+                               [--max-context-drop MAX_CONTEXT_DROP]
+                               [--max-lift-drop MAX_LIFT_DROP]
+                               [--min-matched MIN_MATCHED]
+
+options:
+  -h, --help            show this help message and exit
+  --eval EVAL           Path to current eval JSON file
+  --product PRODUCT     Product name for baseline lookup
+  --baseline BASELINE   Baseline name (latest if omitted)
+  --strict              Exit 4 instead of warning when the baseline's answer
+                        or judge model differs from the current eval's
+  --max-context-drop MAX_CONTEXT_DROP
+                        Gate on the mean matched context-score drop in score
+                        points (equality passes)
+  --max-lift-drop MAX_LIFT_DROP
+                        Gate on the mean matched (context minus baseline) lift
+                        drop in score points
+  --min-matched MIN_MATCHED
+                        Minimum matched scored questions under a regression
+                        gate (default: 1); needs --max-context-drop or --max-
+                        lift-drop; complete coverage and matching known models
+                        are always required

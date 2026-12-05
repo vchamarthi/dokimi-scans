@@ -1,0 +1,132 @@
+[
+ {
+  "path": "meta.json",
+  "bytes": 3095,
+  "sha256": "228a731e1bb19fc48ed0a9b9d71ddd691de0b7a182c2c58856058c4a8fb18c88"
+ },
+ {
+  "path": "out/reach.json",
+  "bytes": 31245,
+  "sha256": "63fc50b117cd70148d1ded6ecbe64db7083e9eeafe131053e81df7a502cd717b"
+ },
+ {
+  "path": "out/traces/00-cwd_..events.jsonl",
+  "bytes": 241,
+  "sha256": "f3654b8c6196b6af6616a3396c451c261ce83b7ff279ec895342d771f4fe5ff9"
+ },
+ {
+  "path": "out/traces/00-cwd_..stdout",
+  "bytes": 6880,
+  "sha256": "47714d0caea72ec4cce0d9df4e7075d1cc32206d0956e670ed1f92b65a24e4ba"
+ },
+ {
+  "path": "out/traces/01-cwd_.github.events.jsonl",
+  "bytes": 242,
+  "sha256": "2535e117bbce2232ab2607912541931ce78dfb0cdaa35950ba6e6cf4ee55dc15"
+ },
+ {
+  "path": "out/traces/01-cwd_.github.stdout",
+  "bytes": 6903,
+  "sha256": "886785234ccfb8e4ac83ec75fd22f1a25ccb8334a2ce8dd29180ac17b46ae1a4"
+ },
+ {
+  "path": "out/traces/02-cwd_conda-recipe.events.jsonl",
+  "bytes": 242,
+  "sha256": "d0b752e4a77da9ec851d6931d56e69d539c88dfb7597c20633f78baafe877168"
+ },
+ {
+  "path": "out/traces/02-cwd_conda-recipe.stdout",
+  "bytes": 6912,
+  "sha256": "bca486f40d0ec275669264f40d4088a6504fcd67557cb9bfd7fdd63607834caa"
+ },
+ {
+  "path": "out/traces/03-cwd_examples.events.jsonl",
+  "bytes": 242,
+  "sha256": "d00e061d665db676a0e2d7202a43fef213d30e7f4116ea2652c3c55b108ec342"
+ },
+ {
+  "path": "out/traces/03-cwd_examples.stdout",
+  "bytes": 6935,
+  "sha256": "4bee5bac08b305a0036ae690fa713ab0a25a9d743fad9cafed98dc756c4a2bfd"
+ },
+ {
+  "path": "out/traces/04-cwd_mkl.events.jsonl",
+  "bytes": 242,
+  "sha256": "d4ed0cc54706bbcd9f85bd5394adcc7dd968bed59e3b3776b59310aec9ed3eee"
+ },
+ {
+  "path": "out/traces/04-cwd_mkl.stdout",
+  "bytes": 6897,
+  "sha256": "62e643f62a4e2b22bad2ea001583913d9b8cab6d435ec28645cafb454f315ed1"
+ },
+ {
+  "path": "out/traces/05-cwd_mkl_tests.events.jsonl",
+  "bytes": 244,
+  "sha256": "12fea615f5327000f11225d6e700759469e066eb7555f479d276ed00265456d8"
+ },
+ {
+  "path": "out/traces/05-cwd_mkl_tests.stdout",
+  "bytes": 6957,
+  "sha256": "547eb9800cd7292cd7f8698451057f626dd5df8df2b04900aec8fb0217a66101"
+ },
+ {
+  "path": "out/traces/06-read_.github.events.jsonl",
+  "bytes": 462,
+  "sha256": "3837aac58e8eace87a918b23a7a48d321d8161f74d3bb76f91aa96d8fc0e9756"
+ },
+ {
+  "path": "out/traces/06-read_.github.stdout",
+  "bytes": 11692,
+  "sha256": "9abaeb27c519d2feb90c26c97eae93abce2cd12a636741becf0b0e8a38ab1c1b"
+ },
+ {
+  "path": "out/traces/07-read_conda-recipe.events.jsonl",
+  "bytes": 465,
+  "sha256": "190f881e1ea35819b9de71de1b0d7f82cb81a3695748109cdcafeee5276d325b"
+ },
+ {
+  "path": "out/traces/07-read_conda-recipe.stdout",
+  "bytes": 12032,
+  "sha256": "91eb06197c908737e7a243d4bceac41422f16b7812d8a62a90778e48831bde7d"
+ },
+ {
+  "path": "out/traces/08-read_examples.events.jsonl",
+  "bytes": 461,
+  "sha256": "d5bf067653d8a2a13a75ee0ca77e0b6ff093c23ec7ccbd2e05ab56c6e67d3df4"
+ },
+ {
+  "path": "out/traces/08-read_examples.stdout",
+  "bytes": 12355,
+  "sha256": "99f0cdb49983b1b1ef91da64711f0daa106311f1d169c4401d00976c2c71cb99"
+ },
+ {
+  "path": "out/traces/09-read_mkl.events.jsonl",
+  "bytes": 459,
+  "sha256": "c3cb0b3507d3cc545d594a4384242a923baee60c6aa06c8d6a5a96a0528c2498"
+ },
+ {
+  "path": "out/traces/09-read_mkl.stdout",
+  "bytes": 14147,
+  "sha256": "ab727541f71a016ebef4526940a9195d2016dae14a5b83e01ea68bf4d3000cb6"
+ },
+ {
+  "path": "out/traces/10-read_mkl_tests.events.jsonl",
+  "bytes": 464,
+  "sha256": "afda39193f47ae68a2c98a85014217b10e20b0e1943df5698cc465cf3124357a"
+ },
+ {
+  "path": "out/traces/10-read_mkl_tests.stdout",
+  "bytes": 11782,
+  "sha256": "ab665b07e40b58bbd411017ca7012d41a80ea85abb9e02284170d362a57c8057"
+ },
+ {
+  "path": "stderr.log",
+  "bytes": 330,
+  "sha256": "2a9dbc1a859424e35edaea0fb253f8106636e92ca28acdc8a63b46951d22f25e"
+ },
+ {
+  "path": "stdout.log",
+  "bytes": 996,
+  "sha256": "f27949d95a0583f526149d84fa17d04032a1d17a0b3da4f8207e36239279c43a"
+ }
+]

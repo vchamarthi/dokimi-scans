@@ -1,0 +1,363 @@
+{
+  "schema_version": "cli_output.v1",
+  "kind": "catalog check",
+  "run_id": "20261202T223642Z-132b8ba5",
+  "status": "complete",
+  "verdict": "pass",
+  "reason": null,
+  "error": null,
+  "summary": {
+    "dokimi_version": "0.2.0",
+    "skills": {
+      "ok": 2,
+      "warn": 4,
+      "error": 0,
+      "skipped": 0
+    },
+    "tasks": 0
+  },
+  "subjects": [
+    {
+      "subject": "typescript-build-references",
+      "verdict": "pass",
+      "findings": [
+        {
+          "level": "warn",
+          "code": "install-unpinned",
+          "message": "1 install name no version (npx @monorepo-utils/workspaces-to-typescript-project-references); pin each as `pkg==1.2.3` (pip) or `pkg@1.2.3` (npm)",
+          "file": "plugins/typescript/skills/typescript-build-references/SKILL.md"
+        }
+      ]
+    },
+    {
+      "subject": "typescript-project-setup",
+      "verdict": "pass",
+      "findings": [
+        {
+          "level": "warn",
+          "code": "install-unpinned",
+          "message": "2 installs name no version (npm typescript, npm @types/node); pin each as `pkg==1.2.3` (pip) or `pkg@1.2.3` (npm)",
+          "file": "plugins/typescript/skills/typescript-project-setup/SKILL.md"
+        },
+        {
+          "level": "warn",
+          "code": "description-no-when",
+          "message": "no recognized trigger phrase (e.g. 'use when ...'); check whether the description makes clear when to choose this skill",
+          "file": "plugins/typescript/skills/typescript-project-setup/SKILL.md"
+        }
+      ]
+    },
+    {
+      "subject": "typescript-publish-types",
+      "verdict": "pass",
+      "findings": [
+        {
+          "level": "warn",
+          "code": "body-too-large",
+          "message": "SKILL.md body is 420 lines and about 6157 tokens (characters / 4); the limit is 500 lines or 5000 tokens. Move the detail into bundled files.",
+          "file": "plugins/typescript/skills/typescript-publish-types/SKILL.md"
+        },
+        {
+          "level": "warn",
+          "code": "install-unpinned",
+          "message": "2 installs name no version (npx publint, npx @arethetypeswrong/cli); pin each as `pkg==1.2.3` (pip) or `pkg@1.2.3` (npm)",
+          "file": "plugins/typescript/skills/typescript-publish-types/SKILL.md"
+        }
+      ]
+    },
+    {
+      "subject": "typescript-report-issue",
+      "verdict": "pass",
+      "findings": []
+    },
+    {
+      "subject": "typescript-strict",
+      "verdict": "pass",
+      "findings": []
+    },
+    {
+      "subject": "typescript-update",
+      "verdict": "pass",
+      "findings": [
+        {
+          "level": "warn",
+          "code": "install-unpinned",
+          "message": "5 installs name no version (npx tsc6, npx patch-package, npx tsc, ...); pin each as `pkg==1.2.3` (pip) or `pkg@1.2.3` (npm)",
+          "file": "plugins/typescript/skills/typescript-update/SKILL.md"
+        }
+      ]
+    }
+  ],
+  "artifacts": null,
+  "cost": {
+    "spent_usd": 0.0,
+    "cap_usd": null,
+    "remaining_usd": null,
+    "estimate_kind": null,
+    "calls": 0,
+    "priced": null
+  },
+  "limits": [],
+  "next": [],
+  "data": {
+    "root": "/tmp/task5/microsoft__typescript-skills",
+    "skills": [
+      {
+        "name": "typescript-build-references",
+        "manifest_status": null,
+        "path": "/tmp/task5/microsoft__typescript-skills/plugins/typescript/skills/typescript-build-references",
+        "relpath": "plugins/typescript/skills/typescript-build-references",
+        "nested_in": null,
+        "state": "warn",
+        "error": null,
+        "disable_model_invocation": false,
+        "content_sha256": "3e406cbaaa1eefe387e8c283eac8cdbdd02a0b1e81171e49600791a2aaf6c904",
+        "skill_sha256": "b07f7277b713e8e30bc3ddb3ad874018b40bad59d5bfffff7bfcd28a33d291bb",
+        "dokimi_version": "0.2.0",
+        "duplicate_of": null,
+        "listing_chars": 455,
+        "listing": {
+          "description": "Guidance for configuring TypeScript project references and incremental builds (`tsc -b`/`--build`, `composite`, solution-style tsconfigs) and declaration emission (`.d.ts` files) with `isolatedDeclarations` in an existing repo or monorepo. Use this whenever asked to add project references, build mode, incremental builds, declaration files, or isolated declarations, even when the repo already has a working build or bundler.",
+          "source": "frontmatter",
+          "description_chars": 426,
+          "listing_chars": 453
+        },
+        "listing_name": "typescript-build-references",
+        "ignored": [],
+        "findings": [
+          {
+            "level": "warn",
+            "code": "install-unpinned",
+            "message": "1 install name no version (npx @monorepo-utils/workspaces-to-typescript-project-references); pin each as `pkg==1.2.3` (pip) or `pkg@1.2.3` (npm)"
+          }
+        ]
+      },
+      {
+        "name": "typescript-project-setup",
+        "manifest_status": null,
+        "path": "/tmp/task5/microsoft__typescript-skills/plugins/typescript/skills/typescript-project-setup",
+        "relpath": "plugins/typescript/skills/typescript-project-setup",
+        "nested_in": null,
+        "state": "warn",
+        "error": null,
+        "disable_model_invocation": false,
+        "content_sha256": "ec8688c04362cda822b9d88900e7a58cc9b39f1ea67bea6a16c365fce7baea9b",
+        "skill_sha256": "d469c73afdace1755a4c0e1f5995d397101fde252b928f6c77ef705191c0cfa8",
+        "dokimi_version": "0.2.0",
+        "duplicate_of": null,
+        "listing_chars": 64,
+        "listing": {
+          "description": "How to set up a new TypeScript project",
+          "source": "frontmatter",
+          "description_chars": 38,
+          "listing_chars": 62
+        },
+        "listing_name": "typescript-project-setup",
+        "ignored": [],
+        "findings": [
+          {
+            "level": "warn",
+            "code": "install-unpinned",
+            "message": "2 installs name no version (npm typescript, npm @types/node); pin each as `pkg==1.2.3` (pip) or `pkg@1.2.3` (npm)"
+          },
+          {
+            "level": "warn",
+            "code": "description-no-when",
+            "message": "no recognized trigger phrase (e.g. 'use when ...'); check whether the description makes clear when to choose this skill"
+          }
+        ]
+      },
+      {
+        "name": "typescript-publish-types",
+        "manifest_status": null,
+        "path": "/tmp/task5/microsoft__typescript-skills/plugins/typescript/skills/typescript-publish-types",
+        "relpath": "plugins/typescript/skills/typescript-publish-types",
+        "nested_in": null,
+        "state": "warn",
+        "error": null,
+        "disable_model_invocation": false,
+        "content_sha256": "8210de99c99baeb8e403d4bd1d07279a3e42a582942dd27f8f0990a514f2c10a",
+        "skill_sha256": "ef3c7f3de7396e159e95c694171ec57c7e6df33b2372835a6a81595f53dc2cdc",
+        "dokimi_version": "0.2.0",
+        "duplicate_of": null,
+        "listing_chars": 300,
+        "listing": {
+          "description": "How to publish TypeScript declarations from an npm package so consumers actually resolve them. Use this when asked to add types/typings to a package, ship .d.ts files, fix \"Could not find a declaration file for module\", or make a package's published types resolve correctly.",
+          "source": "frontmatter",
+          "description_chars": 274,
+          "listing_chars": 298
+        },
+        "listing_name": "typescript-publish-types",
+        "ignored": [],
+        "findings": [
+          {
+            "level": "warn",
+            "code": "body-too-large",
+            "message": "SKILL.md body is 420 lines and about 6157 tokens (characters / 4); the limit is 500 lines or 5000 tokens. Move the detail into bundled files."
+          },
+          {
+            "level": "warn",
+            "code": "install-unpinned",
+            "message": "2 installs name no version (npx publint, npx @arethetypeswrong/cli); pin each as `pkg==1.2.3` (pip) or `pkg@1.2.3` (npm)"
+          }
+        ]
+      },
+      {
+        "name": "typescript-report-issue",
+        "manifest_status": null,
+        "path": "/tmp/task5/microsoft__typescript-skills/plugins/typescript/skills/typescript-report-issue",
+        "relpath": "plugins/typescript/skills/typescript-report-issue",
+        "nested_in": null,
+        "state": "ok",
+        "error": null,
+        "disable_model_invocation": true,
+        "content_sha256": "357691e9f6087715ab03b010e050a1fba398e65c86c695cac2d680afadf1f7b5",
+        "skill_sha256": "18b92b2d1c6452659c85811f7290ab9413009d7cc49b7e2359a29ebbe33ea5ec",
+        "dokimi_version": "0.2.0",
+        "duplicate_of": null,
+        "listing_chars": null,
+        "listing": {
+          "description": "Invoke with `/typescript-report-issue`. Skill Version 1.0",
+          "source": "frontmatter",
+          "description_chars": 57,
+          "listing_chars": 80
+        },
+        "listing_name": "typescript-report-issue",
+        "ignored": [],
+        "findings": []
+      },
+      {
+        "name": "typescript-strict",
+        "manifest_status": null,
+        "path": "/tmp/task5/microsoft__typescript-skills/plugins/typescript/skills/typescript-strict",
+        "relpath": "plugins/typescript/skills/typescript-strict",
+        "nested_in": null,
+        "state": "ok",
+        "error": null,
+        "disable_model_invocation": false,
+        "content_sha256": "d26a36ccf9213a0cd38b156566343085f36f48002f5dc7c1d8352f89c2ccfa37",
+        "skill_sha256": "ad8b27097b6636755184f04997ac9bf48d285cb64402c1ea2532dc32f1c453b2",
+        "dokimi_version": "0.2.0",
+        "duplicate_of": null,
+        "listing_chars": 328,
+        "listing": {
+          "description": "Enable TypeScript strict mode (strict, noImplicitAny, strictNullChecks, etc.) in a project and fix the resulting errors without weakening types, tests, or runtime behavior. Use when asked to \"enable strict mode\", \"turn on TypeScript strict\", \"fix strict errors\", or migrate a codebase to strict type checking.",
+          "source": "frontmatter",
+          "description_chars": 309,
+          "listing_chars": 326
+        },
+        "listing_name": "typescript-strict",
+        "ignored": [],
+        "findings": []
+      },
+      {
+        "name": "typescript-update",
+        "manifest_status": null,
+        "path": "/tmp/task5/microsoft__typescript-skills/plugins/typescript/skills/typescript-update",
+        "relpath": "plugins/typescript/skills/typescript-update",
+        "nested_in": null,
+        "state": "warn",
+        "error": null,
+        "disable_model_invocation": false,
+        "content_sha256": "71be08e87807f0771bac4ef404b4d041299d63daafa010ab94c6691ec83aa1ab",
+        "skill_sha256": "fff51895c52c916485cc01500525d112158469c3c19cd0a8267707c703121f4e",
+        "dokimi_version": "0.2.0",
+        "duplicate_of": null,
+        "listing_chars": 172,
+        "listing": {
+          "description": "Guidance for updating to the newer versions of TypeScript. Use this when you need to upgrade TypeScript or as part of a larger dependency update process.",
+          "source": "frontmatter",
+          "description_chars": 153,
+          "listing_chars": 170
+        },
+        "listing_name": "typescript-update",
+        "ignored": [],
+        "findings": [
+          {
+            "level": "warn",
+            "code": "install-unpinned",
+            "message": "5 installs name no version (npx tsc6, npx patch-package, npx tsc, ...); pin each as `pkg==1.2.3` (pip) or `pkg@1.2.3` (npm)"
+          }
+        ]
+      }
+    ],
+    "tasks": [],
+    "rates": {
+      "repos": 1,
+      "skills": 6,
+      "states": {
+        "ok": {
+          "skills": 2,
+          "rate": 0.3333,
+          "repo_rate": 0.3333
+        },
+        "warn": {
+          "skills": 4,
+          "rate": 0.6667,
+          "repo_rate": 0.6667
+        },
+        "error": {
+          "skills": 0,
+          "rate": 0.0,
+          "repo_rate": 0.0
+        },
+        "skipped": {
+          "skills": 0,
+          "rate": 0.0,
+          "repo_rate": 0.0
+        },
+        "not_checked": {
+          "skills": 0,
+          "rate": 0.0,
+          "repo_rate": 0.0
+        }
+      },
+      "codes": {
+        "body-too-large": {
+          "skills": 1,
+          "rate": 0.1667,
+          "repo_rate": 0.1667
+        },
+        "description-no-when": {
+          "skills": 1,
+          "rate": 0.1667,
+          "repo_rate": 0.1667
+        },
+        "install-unpinned": {
+          "skills": 4,
+          "rate": 0.6667,
+          "repo_rate": 0.6667
+        }
+      }
+    },
+    "listing": {
+      "chars": 1319
+    },
+    "granularity": {
+      "hints_only": true,
+      "skills": 5,
+      "thresholds": {
+        "description_cosine_strong": 0.4,
+        "description_cosine_min": 0.2,
+        "trigger_vocab_jaccard_min": 0.15,
+        "trigger_jaccard_min": 0.6,
+        "trigger_min_words": 3,
+        "body_shingle_words": 8,
+        "body_jaccard_min": 0.15,
+        "section_min_words": 40,
+        "section_jaccard_min": 0.5,
+        "section_link_cosine": 0.1,
+        "code_min_lines": 3,
+        "code_shingle_tokens": 4,
+        "code_jaccard_min": 0.6,
+        "long_body_chars": 12000,
+        "disjoint_when_min": 3,
+        "split_min_signals": 2,
+        "merge_min_signals": 1
+      },
+      "merge": [],
+      "split": [],
+      "next": null
+    }
+  }
+}

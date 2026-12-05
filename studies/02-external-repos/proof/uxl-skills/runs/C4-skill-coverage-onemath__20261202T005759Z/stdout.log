@@ -1,0 +1,63 @@
+## Skill coverage: uxl-onemath (candidate checks)
+
+14 of 34 requirements named by a check; 20 candidate checks (uncovered). candidate checks: LLM-estimated, not a verified coverage score.
+
+| Id | Section | Requirement | Checks |
+|---|---|---|---|
+| trig-01 | triggers | Activate for oneAPI Math Library (oneMath) work involving BLAS, LAPACK, RNG, DFT, or sparse BLAS domain selection. | - |
+| trig-02 | triggers | Activate for SYCL queue handling, runtime dispatch, compile-time backend selectors, or device API guidance in oneMath. | onemath-dispatch-choice, onemath-rng-device-api |
+| trig-03 | triggers | Activate for oneMath backend setup on Intel, NVIDIA, AMD, Arm, Netlib, generic SYCL, or portFFT. | onemath-new-backend-plan |
+| trig-04 | triggers | Activate for CMake, linking, or portability troubleshooting involving oneMath. | onemath-build-failure |
+| oos-01 | out_of_scope | Defer compiler, target, device discovery, or runtime loader failures to the cross-cutting uxl-sycl-build-debug skill. | - |
+| mh-01 | must_hold | First identify the domain: BLAS, LAPACK, RNG, DFT, or sparse BLAS. | - |
+| mh-02 | must_hold | Identify the hardware target and compiler before choosing a design. | onemath-build-failure |
+| mh-03 | must_hold | Choose among host API runtime dispatch, host API compile-time dispatch, or the RNG device API. | onemath-dispatch-choice, onemath-rng-device-api |
+| mh-04 | must_hold | Check the current support matrix before making exact backend or OS compatibility claims. | - |
+| mh-05 | must_hold | Read local CMake files and existing examples before editing build files. | - |
+| mh-06 | must_hold | For build, link, or backend-extension tasks, load the relevant reference file before acting. | - |
+| mh-07 | must_hold | Use runtime dispatch when the app should link once and load backends dynamically by device vendor. | onemath-dispatch-choice |
+| mh-08 | must_hold | Use compile-time dispatch when the backend is known at build time, static linking is needed, or explicit backend_selector control is wanted. | onemath-dispatch-choice |
+| mh-09 | must_hold | Use the RNG device API only when random generation occurs inside a SYCL kernel and the API supports it. | onemath-rng-device-api |
+| mh-10 | must_hold | Define the math contract first: operation, layout, precision, dimensions, leading dimensions, batch shape, RNG engine/distribution, or transform placement. | - |
+| mh-11 | must_hold | Select a backend that is supported for the requested domain and hardware. | - |
+| mh-12 | must_hold | Keep SYCL queue ownership explicit; do not silently create queues when surrounding code already owns execution and dependencies. | - |
+| mh-13 | must_hold | Preserve event dependencies for asynchronous calls. | - |
+| mh-14 | must_hold | Update build logic with the exact libraries required by the selected dispatch mode, including backend wrapper libraries for compile-time dispatch. | onemath-build-failure |
+| mh-15 | must_hold | Validate with small known-answer inputs first, then representative problem sizes. | - |
+| mh-16 | must_hold | Prefer oneapi/math.hpp for new work while preserving supported compatibility includes. | - |
+| mh-17 | must_hold | When includes fail, reproduce against the installed include tree and repair packaging or include paths rather than silently changing consumer code. | - |
+| mh-18 | must_hold | Name oneMath and Intel oneMKL precisely, treating oneMKL as one backend/product. | onemath-dispatch-choice |
+| mh-19 | must_hold | Treat leading dimensions, matrix layout, and batch strides as correctness concerns. | - |
+| mh-20 | must_hold | State that runtime dispatch assumes dynamic backend libraries are available at runtime. | onemath-runtime-library-missing |
+| sc-01 | success_criteria | Deliverable states the domain and routine family. | - |
+| sc-02 | success_criteria | Deliverable states the chosen usage model and backend. | onemath-dispatch-choice |
+| sc-03 | success_criteria | Deliverable states compiler, link, and runtime assumptions. | onemath-dispatch-choice |
+| sc-04 | success_criteria | Deliverable includes a correctness test and a performance validation plan. | - |
+| sc-05 | success_criteria | Deliverable lists any unsupported or unverified backend combinations. | - |
+| fm-01 | failure_modes | Do not conflate oneMath with Intel oneMKL. | onemath-dispatch-choice |
+| fm-02 | failure_modes | Do not make backend compatibility claims without checking current docs, since support varies by domain, compiler, OS, and hardware. | - |
+| fm-03 | failure_modes | Do not claim small examples prove acceleration; they validate correctness only. | - |
+| fm-04 | failure_modes | Do not omit explicit backend wrapper libraries when using compile-time dispatch. | - |
+
+Candidate checks (no check names the requirement):
+- trig-01 [triggers] Activate for oneAPI Math Library (oneMath) work involving BLAS, LAPACK, RNG, DFT, or sparse BLAS domain selection.
+- oos-01 [out_of_scope] Defer compiler, target, device discovery, or runtime loader failures to the cross-cutting uxl-sycl-build-debug skill.
+- mh-01 [must_hold] First identify the domain: BLAS, LAPACK, RNG, DFT, or sparse BLAS.
+- mh-04 [must_hold] Check the current support matrix before making exact backend or OS compatibility claims.
+- mh-05 [must_hold] Read local CMake files and existing examples before editing build files.
+- mh-06 [must_hold] For build, link, or backend-extension tasks, load the relevant reference file before acting.
+- mh-10 [must_hold] Define the math contract first: operation, layout, precision, dimensions, leading dimensions, batch shape, RNG engine/distribution, or transform placement.
+- mh-11 [must_hold] Select a backend that is supported for the requested domain and hardware.
+- mh-12 [must_hold] Keep SYCL queue ownership explicit; do not silently create queues when surrounding code already owns execution and dependencies.
+- mh-13 [must_hold] Preserve event dependencies for asynchronous calls.
+- mh-15 [must_hold] Validate with small known-answer inputs first, then representative problem sizes.
+- mh-16 [must_hold] Prefer oneapi/math.hpp for new work while preserving supported compatibility includes.
+- mh-17 [must_hold] When includes fail, reproduce against the installed include tree and repair packaging or include paths rather than silently changing consumer code.
+- mh-19 [must_hold] Treat leading dimensions, matrix layout, and batch strides as correctness concerns.
+- sc-01 [success_criteria] Deliverable states the domain and routine family.
+- sc-04 [success_criteria] Deliverable includes a correctness test and a performance validation plan.
+- sc-05 [success_criteria] Deliverable lists any unsupported or unverified backend combinations.
+- fm-02 [failure_modes] Do not make backend compatibility claims without checking current docs, since support varies by domain, compiler, OS, and hardware.
+- fm-03 [failure_modes] Do not claim small examples prove acceleration; they validate correctness only.
+- fm-04 [failure_modes] Do not omit explicit backend wrapper libraries when using compile-time dispatch.
+

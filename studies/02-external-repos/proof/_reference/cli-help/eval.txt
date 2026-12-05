@@ -1,0 +1,42 @@
+usage: dokimi eval [-h]
+                   {coverage,graph,score,judge,native-import,headroom,redteam,skill-coverage,leak,personas,questions,import,tasks,inspect,triggers,check} ...
+
+positional arguments:
+  {coverage,graph,score,judge,native-import,headroom,redteam,skill-coverage,leak,personas,questions,import,tasks,inspect,triggers,check}
+    coverage            Coverage of a frozen need graph by an eval set's
+                        `needs` labels (no model call) [free]
+    graph               Build the need graph for `eval coverage` from a
+                        skill's name and description (one model call) [paid]
+    score               Score answers: pointwise, pairwise, panel, checklist,
+                        grounding, ragas, reference [paid]
+    judge               Judge calibration: validate, wording, agreement [paid]
+    native-import       Read an `inspect eval --log-format json` log or
+                        `promptfoo eval -o out.json` output as answers + eval
+                        [free]
+    headroom            Flag arms items with no headroom: no-skill ceiling,
+                        all-zero floor, provisional reps [free]
+    redteam             Check grading blocks reject wrong, empty and hedged
+                        answers and accept a canary [paid]
+    skill-coverage      Which checks of an eval set exercise each SKILL.md
+                        requirement; uncovered ones are candidate checks
+                        [paid]
+    leak                Check a skill for held-out answers and lock the
+                        dev/val/test split [free]
+    personas            Persona discovery and management [paid]
+    questions           Question generation [paid]
+    import              Import an answer-only eval (Inspect samples/@task,
+                        OpenAI evals, skill-creator, promptfoo) as questions
+                        with grading checks [free]
+    tasks               Eval tasks: list them, generate repository tasks
+                        [free]
+    inspect             Detect the eval-task format of a file or directory
+                        tree and report its structure (no run) [free]
+    triggers            Trigger sets: build them from question sets [paid]
+    check               Per task: grade on the untouched workspace must fail
+                        the gate, oracle then grade must pass it (score-only:
+                        reach score.max), and the agent's container must not
+                        see tasks or source; --schema-only: the manifest and
+                        task.json checks of `repo validate` [free]
+
+options:
+  -h, --help            show this help message and exit

@@ -1,0 +1,17 @@
+usage: dokimi eval skill-coverage [-h] [--model PROVIDER/MODEL] [--max-usd X]
+                                  [--out FILE]
+                                  skill evals
+
+positional arguments:
+  skill                 SKILL.md, or a skill directory holding one
+  evals                 evals.json, a skill directory (evals/evals.json) or a
+                        tasks root, as for eval coverage
+
+options:
+  -h, --help            show this help message and exit
+  --model PROVIDER/MODEL
+                        Model that lists and maps the requirements (default
+                        anthropic/claude-sonnet-5-5)
+  --max-usd X           Stop before a model call once this much has been spent
+                        (exit 1)
+  --out FILE            skill_coverage.v1 JSON to write

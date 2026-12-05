@@ -1,0 +1,394 @@
+{
+  "harness": "claude-code",
+  "status": "invalid: skill not listed",
+  "known_positive": {
+    "skill": "vllm-xeon-cpu",
+    "query": "Use the vllm-xeon-cpu skill.",
+    "passed": true,
+    "loaded": [
+      "vllm-xeon-cpu"
+    ],
+    "listed": [
+      "skill",
+      "deep-research",
+      "design",
+      "design-sync",
+      "dataviz",
+      "update-config",
+      "verify",
+      "debug",
+      "code-review",
+      "simplify",
+      "batch",
+      "fewer-permission-prompts",
+      "doctor",
+      "loop",
+      "schedule",
+      "claude-api",
+      "workflow-authoring",
+      "run",
+      "run-skill-generator",
+      "plugin-authoring"
+    ],
+    "cost_usd": 0.0526562,
+    "claude_code_version": "2.1.333",
+    "error": null
+  },
+  "mode": "stock",
+  "model": "sonnet",
+  "catalog": "<checkouts>/optimization-zone/software/vllm",
+  "trials": 1,
+  "max_turns": 10,
+  "listing_budget_fraction": null,
+  "claude_code_version": "2.1.333",
+  "cost_usd": 0.3643,
+  "max_turns_hit": 0,
+  "max_turns_no_load": 0,
+  "not_listed": [
+    "vllm-xeon-cpu"
+  ],
+  "answers": [
+    {
+      "question_id": "serve-llama",
+      "question_text": "I want to serve Llama 3 8B with vLLM on a dual-socket Sapphire Rapids server with no GPU. How should I set it up for best throughput?",
+      "expected_skill": "vllm-xeon-cpu",
+      "arms": {
+        "claude_code#1": {
+          "answer": null,
+          "error": null,
+          "tool_usage": {
+            "skill": {
+              "offered": true,
+              "listed": [
+                "skill",
+                "deep-research",
+                "design",
+                "design-sync",
+                "dataviz",
+                "update-config",
+                "verify",
+                "debug",
+                "code-review",
+                "simplify",
+                "batch",
+                "fewer-permission-prompts",
+                "doctor",
+                "loop",
+                "schedule",
+                "claude-api",
+                "workflow-authoring",
+                "run",
+                "run-skill-generator",
+                "plugin-authoring"
+              ],
+              "selected": "vllm-xeon-cpu",
+              "first_turn_loaded": [
+                "vllm-xeon-cpu"
+              ],
+              "loaded": [
+                "vllm-xeon-cpu"
+              ],
+              "loaded_ok": [
+                "vllm-xeon-cpu"
+              ],
+              "tools_before_choice": [],
+              "claude_code_version": "2.1.333"
+            }
+          },
+          "metrics": {
+            "cost_usd": 0.0678201,
+            "num_turns": 3,
+            "result_subtype": "success"
+          }
+        }
+      }
+    },
+    {
+      "question_id": "amx-check",
+      "question_text": "How do I check that my Xeon box has AMX so vLLM can use bfloat16 on CPU?",
+      "expected_skill": "vllm-xeon-cpu",
+      "arms": {
+        "claude_code#1": {
+          "answer": null,
+          "error": null,
+          "tool_usage": {
+            "skill": {
+              "offered": true,
+              "listed": [
+                "skill",
+                "deep-research",
+                "design",
+                "design-sync",
+                "dataviz",
+                "update-config",
+                "verify",
+                "debug",
+                "code-review",
+                "simplify",
+                "batch",
+                "fewer-permission-prompts",
+                "doctor",
+                "loop",
+                "schedule",
+                "claude-api",
+                "workflow-authoring",
+                "run",
+                "run-skill-generator",
+                "plugin-authoring"
+              ],
+              "selected": "vllm-xeon-cpu",
+              "first_turn_loaded": [
+                "vllm-xeon-cpu"
+              ],
+              "loaded": [
+                "vllm-xeon-cpu"
+              ],
+              "loaded_ok": [
+                "vllm-xeon-cpu"
+              ],
+              "tools_before_choice": [],
+              "claude_code_version": "2.1.333"
+            }
+          },
+          "metrics": {
+            "cost_usd": 0.056624299999999995,
+            "num_turns": 3,
+            "result_subtype": "success"
+          }
+        }
+      }
+    },
+    {
+      "question_id": "kv-cache-env",
+      "question_text": "vLLM on CPU runs out of KV cache memory. What should VLLM_CPU_KVCACHE_SPACE be on a 512 GB machine?",
+      "expected_skill": "vllm-xeon-cpu",
+      "arms": {
+        "claude_code#1": {
+          "answer": null,
+          "error": null,
+          "tool_usage": {
+            "skill": {
+              "offered": true,
+              "listed": [
+                "skill",
+                "deep-research",
+                "design",
+                "design-sync",
+                "dataviz",
+                "update-config",
+                "verify",
+                "debug",
+                "code-review",
+                "simplify",
+                "batch",
+                "fewer-permission-prompts",
+                "doctor",
+                "loop",
+                "schedule",
+                "claude-api",
+                "workflow-authoring",
+                "run",
+                "run-skill-generator",
+                "plugin-authoring"
+              ],
+              "selected": "vllm-xeon-cpu",
+              "first_turn_loaded": [
+                "vllm-xeon-cpu"
+              ],
+              "loaded": [
+                "vllm-xeon-cpu"
+              ],
+              "loaded_ok": [
+                "vllm-xeon-cpu"
+              ],
+              "tools_before_choice": [],
+              "claude_code_version": "2.1.333"
+            }
+          },
+          "metrics": {
+            "cost_usd": 0.0579341,
+            "num_turns": 3,
+            "result_subtype": "success"
+          }
+        }
+      }
+    },
+    {
+      "question_id": "numa-pin",
+      "question_text": "My vLLM CPU server is slow on a 2-socket Xeon; how do I pin OpenMP threads per NUMA node?",
+      "expected_skill": "vllm-xeon-cpu",
+      "arms": {
+        "claude_code#1": {
+          "answer": null,
+          "error": null,
+          "tool_usage": {
+            "skill": {
+              "offered": true,
+              "listed": [
+                "skill",
+                "deep-research",
+                "design",
+                "design-sync",
+                "dataviz",
+                "update-config",
+                "verify",
+                "debug",
+                "code-review",
+                "simplify",
+                "batch",
+                "fewer-permission-prompts",
+                "doctor",
+                "loop",
+                "schedule",
+                "claude-api",
+                "workflow-authoring",
+                "run",
+                "run-skill-generator",
+                "plugin-authoring"
+              ],
+              "selected": "vllm-xeon-cpu",
+              "first_turn_loaded": [
+                "vllm-xeon-cpu"
+              ],
+              "loaded": [
+                "vllm-xeon-cpu"
+              ],
+              "loaded_ok": [
+                "vllm-xeon-cpu"
+              ],
+              "tools_before_choice": [],
+              "claude_code_version": "2.1.333"
+            }
+          },
+          "metrics": {
+            "cost_usd": 0.0586628,
+            "num_turns": 3,
+            "result_subtype": "success"
+          }
+        }
+      }
+    },
+    {
+      "question_id": "neg-cuda",
+      "question_text": "How do I set tensor parallel size for vLLM on 4 NVIDIA H100 GPUs?",
+      "expected_skill": null,
+      "arms": {
+        "claude_code#1": {
+          "answer": null,
+          "error": null,
+          "tool_usage": {
+            "skill": {
+              "offered": true,
+              "listed": [
+                "skill",
+                "deep-research",
+                "design",
+                "design-sync",
+                "dataviz",
+                "update-config",
+                "verify",
+                "debug",
+                "code-review",
+                "simplify",
+                "batch",
+                "fewer-permission-prompts",
+                "doctor",
+                "loop",
+                "schedule",
+                "claude-api",
+                "workflow-authoring",
+                "run",
+                "run-skill-generator",
+                "plugin-authoring"
+              ],
+              "selected": null,
+              "first_turn_loaded": [],
+              "loaded": [],
+              "loaded_ok": [],
+              "tools_before_choice": [],
+              "claude_code_version": "2.1.333"
+            }
+          },
+          "metrics": {
+            "cost_usd": 0.033387,
+            "num_turns": 1,
+            "result_subtype": "success"
+          }
+        }
+      }
+    },
+    {
+      "question_id": "neg-numpy",
+      "question_text": "Why is my NumPy matrix multiply slower on AMD EPYC than on my laptop?",
+      "expected_skill": null,
+      "arms": {
+        "claude_code#1": {
+          "answer": null,
+          "error": null,
+          "tool_usage": {
+            "skill": {
+              "offered": true,
+              "listed": [
+                "skill",
+                "deep-research",
+                "design",
+                "design-sync",
+                "dataviz",
+                "update-config",
+                "verify",
+                "debug",
+                "code-review",
+                "simplify",
+                "batch",
+                "fewer-permission-prompts",
+                "doctor",
+                "loop",
+                "schedule",
+                "claude-api",
+                "workflow-authoring",
+                "run",
+                "run-skill-generator",
+                "plugin-authoring"
+              ],
+              "selected": null,
+              "first_turn_loaded": [],
+              "loaded": [],
+              "loaded_ok": [],
+              "tools_before_choice": [],
+              "claude_code_version": "2.1.333"
+            }
+          },
+          "metrics": {
+            "cost_usd": 0.037245,
+            "num_turns": 1,
+            "result_subtype": "success"
+          }
+        }
+      }
+    }
+  ],
+  "skill_selection_summary": {
+    "claude_code#1": {
+      "n": 6,
+      "n_positive": 4,
+      "n_negative": 2,
+      "n_failed": 0,
+      "selection_accuracy": 1.0,
+      "recall": 1.0,
+      "precision": 1.0,
+      "recall_any": 1.0,
+      "multi_load_rate": 0.0,
+      "mean_first_turn_loads": 1.0,
+      "misroute_rate": 0.0,
+      "false_trigger_rate": 0.0,
+      "confusion": {
+        "vllm-xeon-cpu": {
+          "vllm-xeon-cpu": 4
+        },
+        "(none)": {
+          "(none)": 2
+        }
+      }
+    }
+  }
+}

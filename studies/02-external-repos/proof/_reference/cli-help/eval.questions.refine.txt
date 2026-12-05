@@ -1,0 +1,28 @@
+usage: dokimi eval questions refine [-h] --questions QUESTIONS
+                                    --product PRODUCT [--out OUTPUT]
+                                    [--target-beginner TARGET_BEGINNER]
+                                    [--target-intermediate TARGET_INTERMEDIATE]
+                                    [--target-advanced TARGET_ADVANCED]
+                                    [--sim-threshold SIM_THRESHOLD]
+                                    [--dry-run] [--fill-gaps]
+                                    [--fill-model FILL_MODEL]
+                                    [--fill-provider {openai,anthropic,google}]
+
+options:
+  -h, --help            show this help message and exit
+  --questions QUESTIONS
+                        Path to questions JSON file
+  --product PRODUCT     Product name (e.g., oneTBB)
+  --out OUTPUT          Output refined JSON (default:
+                        questions/{product}_refined.json)
+  --target-beginner TARGET_BEGINNER
+  --target-intermediate TARGET_INTERMEDIATE
+  --target-advanced TARGET_ADVANCED
+  --sim-threshold SIM_THRESHOLD
+                        Edit-distance similarity threshold for deduplication
+                        (default: 0.82, range 0-1)
+  --dry-run             Print report only, do not write output file
+  --fill-gaps           Use LLM to generate questions for under-represented
+                        difficulty levels
+  --fill-model FILL_MODEL
+  --fill-provider {openai,anthropic,google}

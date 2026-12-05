@@ -1,0 +1,131 @@
+{
+ "repo": "mkl_umath",
+ "upstream": "IntelPython/mkl_umath",
+ "pinned_sha": "755fbb2f73679653d70c76372e4085d6d30a870d",
+ "pinned_date": "2026-11-29T11:47:12+01:00",
+ "tracked_files": 89,
+ "top_extensions": [
+  [
+   ".py",
+   34
+  ],
+  [
+   ".md",
+   18
+  ],
+  [
+   ".yml",
+   13
+  ],
+  [
+   "(none)",
+   6
+  ],
+  [
+   ".yaml",
+   3
+  ],
+  [
+   ".h",
+   3
+  ],
+  [
+   ".txt",
+   2
+  ],
+  [
+   ".src",
+   2
+  ],
+  [
+   ".json",
+   1
+  ],
+  [
+   ".bat",
+   1
+  ]
+ ],
+ "test_files": 7,
+ "ci_workflows": [
+  ".github/workflows/build-with-clang.yml",
+  ".github/workflows/build-with-standard-clang.yml",
+  ".github/workflows/build_pip.yml",
+  ".github/workflows/coverity.yml",
+  ".github/workflows/intel-ci.yml",
+  ".github/workflows/openssf-scorecard.yml",
+  ".github/workflows/pre-commit.yml",
+  ".github/workflows/zizmor.yml"
+ ],
+ "build_files": [
+  "meson.build",
+  "pyproject.toml"
+ ],
+ "guidance_files": [
+  {
+   "path": ".github/AGENTS.md",
+   "bytes": 1977,
+   "sha256": "724c5a42ba65f484889dbbc826bcf9be06fdfc645fdd38b3c9816ad17e4e2daa",
+   "is_symlink": false
+  },
+  {
+   "path": ".github/copilot-instructions.md",
+   "bytes": 2226,
+   "sha256": "7cb46f3113a3ea2e37f6419511b7cd3d9c39fba31ad50aba7baf66b37ff3f3fc",
+   "is_symlink": false
+  },
+  {
+   "path": "AGENTS.md",
+   "bytes": 4382,
+   "sha256": "6f2fd6c6b924d92792240e45343ee67227e6a7f1e92bac1b4fcd3f36dc631230",
+   "is_symlink": false
+  },
+  {
+   "path": "_vendored/AGENTS.md",
+   "bytes": 700,
+   "sha256": "7a3454517f083d531e72765ed56cf75fd88030061df6296b382bfed6de7f446d",
+   "is_symlink": false
+  },
+  {
+   "path": "benchmarks/AGENTS.md",
+   "bytes": 1485,
+   "sha256": "3ef4cff348f149ff826ed889b67b9039296aabf58a8f9bdb26a68d6aa575f7fd",
+   "is_symlink": false
+  },
+  {
+   "path": "conda-recipe/AGENTS.md",
+   "bytes": 1139,
+   "sha256": "5f6715fbd3217c073a6b6018bce34c749b2572f6e2ca5dcd72abcc0b85bdea24",
+   "is_symlink": false
+  },
+  {
+   "path": "mkl_umath/AGENTS.md",
+   "bytes": 1762,
+   "sha256": "74af3a44fa28e7bd586a4bd9a1e487a5a4008cef03abc1dbead180ce7597e2f0",
+   "is_symlink": false
+  },
+  {
+   "path": "mkl_umath/src/AGENTS.md",
+   "bytes": 1746,
+   "sha256": "37b9726cd01b4ee13fbddd4e1ddb925483760edddcf12b466c65f83ed360f3d5",
+   "is_symlink": false
+  },
+  {
+   "path": "mkl_umath/tests/AGENTS.md",
+   "bytes": 1134,
+   "sha256": "60dcea8c98f23cfbe4a7e7928a35fc248fb5ee69e60b06047865c81907e0f40f",
+   "is_symlink": false
+  }
+ ],
+ "guidance_total_bytes": 16551,
+ "commits_since_2026-09-01": 137,
+ "ai_credited_commits": 0,
+ "reach_runs_per_harness": 15,
+ "free_check_exit_codes": {
+  "scan": 0,
+  "inspect": 0,
+  "budget": 0,
+  "reach-dryrun-claude": 0,
+  "reach-dryrun-codex": 0
+ }
+}

@@ -1,0 +1,288 @@
+{
+  "schema_version": "plan.v1",
+  "run_id": "20261202T220726Z-e080ebcb",
+  "dokimi_version": "0.2.0",
+  "subjects": [
+    {
+      "id": "skill/hf-cli",
+      "kind": "skill",
+      "sha": "b76dfd959d2b2efdd4ccd385df702a962b659cf2",
+      "fingerprint": "eb26d4623c4e55e767b498ec3452b0ff087c6256fd81a172e132ab913588009e"
+    },
+    {
+      "id": "skill/hf-cloud-aws-context-discovery",
+      "kind": "skill",
+      "sha": "b76dfd959d2b2efdd4ccd385df702a962b659cf2",
+      "fingerprint": "de6b671ae2731e8e9b49d470273ea231eab564e49b0a7e63c829688ee4ce78ae"
+    },
+    {
+      "id": "skill/hf-cloud-python-env-setup",
+      "kind": "skill",
+      "sha": "b76dfd959d2b2efdd4ccd385df702a962b659cf2",
+      "fingerprint": "c2f8815027c8383420f4b1a9b311aa06d2807a94ee4aca6a3f84d20a640e622b"
+    },
+    {
+      "id": "skill/hf-cloud-sagemaker-deployment-planner",
+      "kind": "skill",
+      "sha": "b76dfd959d2b2efdd4ccd385df702a962b659cf2",
+      "fingerprint": "b41a85ff40eedc6a6160515f35fd3c9eefc9d7a8369ee0633e5d81ce5740391e"
+    },
+    {
+      "id": "skill/hf-cloud-sagemaker-iam-preflight",
+      "kind": "skill",
+      "sha": "b76dfd959d2b2efdd4ccd385df702a962b659cf2",
+      "fingerprint": "f25eb9d0574e7f17abd3d89c758f324b70071fd5b1520a880b8742e9a2265c3e"
+    },
+    {
+      "id": "skill/hf-cloud-sagemaker-production-defaults",
+      "kind": "skill",
+      "sha": "b76dfd959d2b2efdd4ccd385df702a962b659cf2",
+      "fingerprint": "7d1b04e2a7389e3239a120642b5998189ce84df2231a4f667ce2fc37b47ad864"
+    },
+    {
+      "id": "skill/hf-cloud-serving-image-selection",
+      "kind": "skill",
+      "sha": "b76dfd959d2b2efdd4ccd385df702a962b659cf2",
+      "fingerprint": "c1755dcdc3d0031aadb44f0b5b2f51ba5220f6f09a9dbd6839e4f7517c3fc374"
+    },
+    {
+      "id": "skill/hf-mem",
+      "kind": "skill",
+      "sha": "b76dfd959d2b2efdd4ccd385df702a962b659cf2",
+      "fingerprint": "e3b811f2074acc1701bec6173d1d954791b7b547d85463ddae60fc9294558fb4"
+    },
+    {
+      "id": "skill/huggingface-datasets",
+      "kind": "skill",
+      "sha": "b76dfd959d2b2efdd4ccd385df702a962b659cf2",
+      "fingerprint": "4d4ba01adde6beb8ade12145e2fce4909ffcf7cea3018b68837e07479229dce7"
+    },
+    {
+      "id": "skill/huggingface-gradio",
+      "kind": "skill",
+      "sha": "b76dfd959d2b2efdd4ccd385df702a962b659cf2",
+      "fingerprint": "cad7ca08b4921e55b8e284c154ced76a9cacd6b859c56059b04bd58b34cba82e"
+    },
+    {
+      "id": "skill/huggingface-lora-space-builder",
+      "kind": "skill",
+      "sha": "b76dfd959d2b2efdd4ccd385df702a962b659cf2",
+      "fingerprint": "3feb42f51d03cc3f3df582f3d46cf5d81895a45de492559d2f3074a95ed6cb23"
+    },
+    {
+      "id": "skill/huggingface-papers",
+      "kind": "skill",
+      "sha": "b76dfd959d2b2efdd4ccd385df702a962b659cf2",
+      "fingerprint": "6189a1f5fa33303e94726157ef216fc2b6768903a94f01c4d07e68b8e97c73a2"
+    },
+    {
+      "id": "skill/huggingface-spaces",
+      "kind": "skill",
+      "sha": "b76dfd959d2b2efdd4ccd385df702a962b659cf2",
+      "fingerprint": "48b4d7c7adc8e9e8f2a7762a3898df884568e244260822881d351d742e51d93b"
+    },
+    {
+      "id": "skill/huggingface-trackio",
+      "kind": "skill",
+      "sha": "b76dfd959d2b2efdd4ccd385df702a962b659cf2",
+      "fingerprint": "56aaa61836614fafa67fc9b6f3fa1aa142b5dfa820dd2c17a308c7466829f797"
+    },
+    {
+      "id": "skill/huggingface-vision-trainer",
+      "kind": "skill",
+      "sha": "b76dfd959d2b2efdd4ccd385df702a962b659cf2",
+      "fingerprint": "fa293a995afa24c9d6aa24410b6c138ba896c74877fa38834c61298f54805451"
+    },
+    {
+      "id": "skill/huggingface-zerogpu",
+      "kind": "skill",
+      "sha": "b76dfd959d2b2efdd4ccd385df702a962b659cf2",
+      "fingerprint": "bb6a1cc899deea56fff2896078c02c711c5edf6a09abcfc441b745cb928606bb"
+    },
+    {
+      "id": "skill/train-sentence-transformers",
+      "kind": "skill",
+      "sha": "b76dfd959d2b2efdd4ccd385df702a962b659cf2",
+      "fingerprint": "ccec49d501f0561ed86746b5332c4ad7253972b545daabbcd06d120c295e30f7"
+    },
+    {
+      "id": "skill/transformers-js",
+      "kind": "skill",
+      "sha": "b76dfd959d2b2efdd4ccd385df702a962b659cf2",
+      "fingerprint": "d76d02939069c2c521bb06362458f433998afe588ba0f73940ec9bff6c36d90e"
+    },
+    {
+      "id": "skill/trl-training",
+      "kind": "skill",
+      "sha": "b76dfd959d2b2efdd4ccd385df702a962b659cf2",
+      "fingerprint": "e6b2ab81e32a13ec756bbe0d4bc38a11285c75ab1360e609329b6b3dfa39912a"
+    }
+  ],
+  "suites": [
+    {
+      "id": "catalog-static",
+      "hash": "fdadd591378b4af213acaa6c6947262ee8efe9c4a077478eaad81eb7985256e4",
+      "reasons": [
+        "deterministic catalog integrity and selected skill checks"
+      ]
+    }
+  ],
+  "models": [
+    null
+  ],
+  "harnesses": [
+    "catalog-static"
+  ],
+  "grader": {
+    "id": "catalog-static",
+    "digest": "sha256:a10aa835f10272cd08ca2e6d118ed31503b00770494c4a37c867476d8c02241a"
+  },
+  "varied_variable": "none-static-checks",
+  "cells": [
+    {
+      "cell_id": "c-ca51761438dc781d",
+      "arm": "catalog-static",
+      "model": null,
+      "task": "catalog-integrity",
+      "rep": 1
+    },
+    {
+      "cell_id": "c-34f040f5eebd7d22",
+      "arm": "catalog-static",
+      "model": null,
+      "task": "skill/hf-cli",
+      "rep": 1
+    },
+    {
+      "cell_id": "c-fd231c21a8bc84d8",
+      "arm": "catalog-static",
+      "model": null,
+      "task": "skill/hf-cloud-aws-context-discovery",
+      "rep": 1
+    },
+    {
+      "cell_id": "c-527d1289adc4eb2a",
+      "arm": "catalog-static",
+      "model": null,
+      "task": "skill/hf-cloud-python-env-setup",
+      "rep": 1
+    },
+    {
+      "cell_id": "c-36ec13ce03c13fdd",
+      "arm": "catalog-static",
+      "model": null,
+      "task": "skill/hf-cloud-sagemaker-deployment-planner",
+      "rep": 1
+    },
+    {
+      "cell_id": "c-54c13bfcdfb03abe",
+      "arm": "catalog-static",
+      "model": null,
+      "task": "skill/hf-cloud-sagemaker-iam-preflight",
+      "rep": 1
+    },
+    {
+      "cell_id": "c-83a2c49bd88b2b6e",
+      "arm": "catalog-static",
+      "model": null,
+      "task": "skill/hf-cloud-sagemaker-production-defaults",
+      "rep": 1
+    },
+    {
+      "cell_id": "c-a8f69cb1f9e34603",
+      "arm": "catalog-static",
+      "model": null,
+      "task": "skill/hf-cloud-serving-image-selection",
+      "rep": 1
+    },
+    {
+      "cell_id": "c-7b2cf1512934dfea",
+      "arm": "catalog-static",
+      "model": null,
+      "task": "skill/hf-mem",
+      "rep": 1
+    },
+    {
+      "cell_id": "c-fd7fde781ff022a6",
+      "arm": "catalog-static",
+      "model": null,
+      "task": "skill/huggingface-datasets",
+      "rep": 1
+    },
+    {
+      "cell_id": "c-30ff8e7b652d8cf2",
+      "arm": "catalog-static",
+      "model": null,
+      "task": "skill/huggingface-gradio",
+      "rep": 1
+    },
+    {
+      "cell_id": "c-494cd609f450ccb0",
+      "arm": "catalog-static",
+      "model": null,
+      "task": "skill/huggingface-lora-space-builder",
+      "rep": 1
+    },
+    {
+      "cell_id": "c-9e6fc37cc9f60b18",
+      "arm": "catalog-static",
+      "model": null,
+      "task": "skill/huggingface-papers",
+      "rep": 1
+    },
+    {
+      "cell_id": "c-0400686a2963af4b",
+      "arm": "catalog-static",
+      "model": null,
+      "task": "skill/huggingface-spaces",
+      "rep": 1
+    },
+    {
+      "cell_id": "c-9d13aff3cddab271",
+      "arm": "catalog-static",
+      "model": null,
+      "task": "skill/huggingface-trackio",
+      "rep": 1
+    },
+    {
+      "cell_id": "c-24d559bd0129bb28",
+      "arm": "catalog-static",
+      "model": null,
+      "task": "skill/huggingface-vision-trainer",
+      "rep": 1
+    },
+    {
+      "cell_id": "c-f9774f7d360531de",
+      "arm": "catalog-static",
+      "model": null,
+      "task": "skill/huggingface-zerogpu",
+      "rep": 1
+    },
+    {
+      "cell_id": "c-912aae3a7e5e1960",
+      "arm": "catalog-static",
+      "model": null,
+      "task": "skill/train-sentence-transformers",
+      "rep": 1
+    },
+    {
+      "cell_id": "c-3ba33476e897dcc7",
+      "arm": "catalog-static",
+      "model": null,
+      "task": "skill/transformers-js",
+      "rep": 1
+    },
+    {
+      "cell_id": "c-77095388c48bd65e",
+      "arm": "catalog-static",
+      "model": null,
+      "task": "skill/trl-training",
+      "rep": 1
+    }
+  ],
+  "budget": {
+    "cells": 20,
+    "agent_calls": 0,
+    "cost_usd": 0
+  }
+}

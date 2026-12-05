@@ -1,0 +1,94 @@
+{
+  "source": "a0acf31d730d90248c30237225442bdd991f17b2",
+  "dokimi": "cdec9bd9edf489ca551340282cd6041053cdb859",
+  "cwd": "/tmp/task5-engine/dokimi",
+  "commands": [
+    {
+      "check": "scan",
+      "argv": [
+        "python",
+        "cli.py",
+        "repo",
+        "scan",
+        "/tmp/task5/github__lever",
+        "--json"
+      ],
+      "exit": 0,
+      "seconds": 0.821
+    },
+    {
+      "check": "inspect",
+      "argv": [
+        "python",
+        "cli.py",
+        "repo",
+        "inspect",
+        "/tmp/task5/github__lever",
+        "--json"
+      ],
+      "exit": 0,
+      "seconds": 0.451
+    },
+    {
+      "check": "budget",
+      "argv": [
+        "python",
+        "cli.py",
+        "repo",
+        "budget",
+        "/tmp/task5/github__lever",
+        "--json"
+      ],
+      "exit": 0,
+      "seconds": 0.422
+    },
+    {
+      "check": "formats",
+      "argv": [
+        "python",
+        "cli.py",
+        "catalog",
+        "formats",
+        "--root",
+        "/tmp/task5/github__lever",
+        "--json"
+      ],
+      "exit": 0,
+      "seconds": 0.414
+    },
+    {
+      "check": "check",
+      "argv": [
+        "python",
+        "cli.py",
+        "catalog",
+        "check",
+        "--root",
+        "/tmp/task5/github__lever",
+        "--kind",
+        "skills",
+        "--strict",
+        "--json"
+      ],
+      "exit": 0,
+      "seconds": 1.126
+    },
+    {
+      "check": "eval",
+      "argv": [
+        "python",
+        "cli.py",
+        "catalog",
+        "eval",
+        "/tmp/task5/github__lever",
+        "--tier",
+        "static",
+        "--out-dir",
+        "/tmp/evidence/baseline/github__lever/evaluation",
+        "--json"
+      ],
+      "exit": 0,
+      "seconds": 1.079
+    }
+  ]
+}

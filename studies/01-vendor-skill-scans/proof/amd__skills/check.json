@@ -1,0 +1,2016 @@
+{
+  "schema_version": "cli_output.v1",
+  "kind": "catalog check",
+  "run_id": "20261202T220723Z-15e5366e",
+  "status": "complete",
+  "verdict": "fail",
+  "reason": "3 subject(s) fail under --strict",
+  "error": null,
+  "summary": {
+    "dokimi_version": "0.2.0",
+    "skills": {
+      "ok": 0,
+      "warn": 26,
+      "error": 3,
+      "skipped": 0
+    },
+    "tasks": 0
+  },
+  "subjects": [
+    {
+      "subject": "eaiapps-guided-install",
+      "verdict": "pass",
+      "findings": [
+        {
+          "level": "warn",
+          "code": "allowed-tools-unrestricted-bash",
+          "message": "allowed-tools grants Bash for every command (no pattern, or Bash(*)); scope it, e.g. Bash(git:*) Bash(python3 scripts/*)",
+          "file": "skills/eaiapps-guided-install/SKILL.md"
+        },
+        {
+          "level": "warn",
+          "code": "bundle-file-unreferenced",
+          "message": "1 of 6 bundled scripts and documents are never named in SKILL.md or a document it names (skill-card.md); no document names them. Name each one where it is used, or remove it",
+          "file": "skills/eaiapps-guided-install/SKILL.md"
+        },
+        {
+          "level": "note",
+          "code": "script-lint",
+          "message": "bundled-script lint: ruff 19 (S101 x18, S603 x1)",
+          "file": "skills/eaiapps-guided-install/SKILL.md"
+        }
+      ]
+    },
+    {
+      "subject": "flydsl-kernel-authoring",
+      "verdict": "pass",
+      "findings": [
+        {
+          "level": "warn",
+          "code": "allowed-tools-unrestricted-bash",
+          "message": "allowed-tools grants Bash for every command (no pattern, or Bash(*)); scope it, e.g. Bash(git:*) Bash(python3 scripts/*)",
+          "file": "skills/flydsl-kernel-authoring/SKILL.md"
+        },
+        {
+          "level": "warn",
+          "code": "body-too-large",
+          "message": "SKILL.md body is 498 lines and about 5210 tokens (characters / 4); the limit is 500 lines or 5000 tokens. Move the detail into bundled files.",
+          "file": "skills/flydsl-kernel-authoring/SKILL.md"
+        },
+        {
+          "level": "warn",
+          "code": "bundle-file-unreferenced",
+          "message": "1 of 6 bundled scripts and documents are never named in SKILL.md or a document it names (skill-card.md); no document names them. Name each one where it is used, or remove it",
+          "file": "skills/flydsl-kernel-authoring/SKILL.md"
+        }
+      ]
+    },
+    {
+      "subject": "flydsl-kernel-trace-analysis",
+      "verdict": "pass",
+      "findings": [
+        {
+          "level": "warn",
+          "code": "allowed-tools-unrestricted-bash",
+          "message": "allowed-tools grants Bash for every command (no pattern, or Bash(*)); scope it, e.g. Bash(git:*) Bash(python3 scripts/*)",
+          "file": "skills/flydsl-kernel-trace-analysis/SKILL.md"
+        },
+        {
+          "level": "warn",
+          "code": "bundle-file-unreferenced",
+          "message": "1 of 3 bundled scripts and documents are never named in SKILL.md or a document it names (skill-card.md); no document names them. Name each one where it is used, or remove it",
+          "file": "skills/flydsl-kernel-trace-analysis/SKILL.md"
+        },
+        {
+          "level": "note",
+          "code": "script-lint",
+          "message": "bundled-script lint: ruff 4 (F821 x4)",
+          "file": "skills/flydsl-kernel-trace-analysis/SKILL.md"
+        },
+        {
+          "level": "warn",
+          "code": "description-no-when",
+          "message": "description has no 'when' clause (e.g. 'use when ...'); the model chooses the skill from the description alone",
+          "file": "skills/flydsl-kernel-trace-analysis/SKILL.md"
+        }
+      ]
+    },
+    {
+      "subject": "hyperloom-workload-optimizer",
+      "verdict": "pass",
+      "findings": [
+        {
+          "level": "warn",
+          "code": "install-unpinned",
+          "message": "1 install name no version (pip hyperloom-inference-optimizer); pin each as `pkg==1.2.3` (pip) or `pkg@1.2.3` (npm)",
+          "file": "skills/hyperloom-workload-optimizer/SKILL.md"
+        },
+        {
+          "level": "warn",
+          "code": "bundle-file-unreferenced",
+          "message": "1 of 1 bundled scripts and documents are never named in SKILL.md or a document it names (skill-card.md); no document names them. Name each one where it is used, or remove it",
+          "file": "skills/hyperloom-workload-optimizer/SKILL.md"
+        }
+      ]
+    },
+    {
+      "subject": "lemonade-router-builder",
+      "verdict": "pass",
+      "findings": [
+        {
+          "level": "warn",
+          "code": "body-too-large",
+          "message": "SKILL.md body is 407 lines and about 5747 tokens (characters / 4); the limit is 500 lines or 5000 tokens. Move the detail into bundled files.",
+          "file": "skills/lemonade-router-builder/SKILL.md"
+        },
+        {
+          "level": "warn",
+          "code": "bundle-file-unreferenced",
+          "message": "1 of 5 bundled scripts and documents are never named in SKILL.md or a document it names (skill-card.md); no document names them. Name each one where it is used, or remove it",
+          "file": "skills/lemonade-router-builder/SKILL.md"
+        },
+        {
+          "level": "note",
+          "code": "script-lint",
+          "message": "bundled-script lint: ruff 1 (S603 x1)",
+          "file": "skills/lemonade-router-builder/SKILL.md"
+        }
+      ]
+    },
+    {
+      "subject": "local-ai-app-integration",
+      "verdict": "pass",
+      "findings": [
+        {
+          "level": "warn",
+          "code": "body-too-large",
+          "message": "SKILL.md body is 459 lines and about 5877 tokens (characters / 4); the limit is 500 lines or 5000 tokens. Move the detail into bundled files.",
+          "file": "skills/local-ai-app-integration/SKILL.md"
+        },
+        {
+          "level": "warn",
+          "code": "bundle-file-unreferenced",
+          "message": "1 of 2 bundled scripts and documents are never named in SKILL.md or a document it names (skill-card.md); no document names them. Name each one where it is used, or remove it",
+          "file": "skills/local-ai-app-integration/SKILL.md"
+        }
+      ]
+    },
+    {
+      "subject": "local-ai-use",
+      "verdict": "pass",
+      "findings": [
+        {
+          "level": "warn",
+          "code": "bundle-file-unreferenced",
+          "message": "1 of 4 bundled scripts and documents are never named in SKILL.md or a document it names (skill-card.md); no document names them. Name each one where it is used, or remove it",
+          "file": "skills/local-ai-use/SKILL.md"
+        },
+        {
+          "level": "note",
+          "code": "script-lint",
+          "message": "bundled-script lint: ruff 3 (S310 x1, S603 x1, S604 x1)",
+          "file": "skills/local-ai-use/SKILL.md"
+        }
+      ]
+    },
+    {
+      "subject": "magpie-kernel-evaluator",
+      "verdict": "pass",
+      "findings": [
+        {
+          "level": "warn",
+          "code": "bundle-file-unreferenced",
+          "message": "1 of 3 bundled scripts and documents are never named in SKILL.md or a document it names (skill-card.md); no document names them. Name each one where it is used, or remove it",
+          "file": "skills/magpie-kernel-evaluator/SKILL.md"
+        }
+      ]
+    },
+    {
+      "subject": "moat-cuda-to-rocm",
+      "verdict": "pass",
+      "findings": [
+        {
+          "level": "warn",
+          "code": "body-too-large",
+          "message": "SKILL.md body is 393 lines and about 6231 tokens (characters / 4); the limit is 500 lines or 5000 tokens. Move the detail into bundled files.",
+          "file": "skills/moat-cuda-to-rocm/SKILL.md"
+        },
+        {
+          "level": "warn",
+          "code": "install-unpinned",
+          "message": "1 install name no version (pip cmake); pin each as `pkg==1.2.3` (pip) or `pkg@1.2.3` (npm)",
+          "file": "skills/moat-cuda-to-rocm/SKILL.md"
+        },
+        {
+          "level": "warn",
+          "code": "bundle-file-unreferenced",
+          "message": "1 of 20 bundled scripts and documents are never named in SKILL.md or a document it names (skill-card.md); no document names them. Name each one where it is used, or remove it",
+          "file": "skills/moat-cuda-to-rocm/SKILL.md"
+        },
+        {
+          "level": "note",
+          "code": "script-lint",
+          "message": "bundled-script lint: ruff 1 (S603 x1)",
+          "file": "skills/moat-cuda-to-rocm/SKILL.md"
+        }
+      ]
+    },
+    {
+      "subject": "quark-install",
+      "verdict": "pass",
+      "findings": [
+        {
+          "level": "warn",
+          "code": "install-unpinned",
+          "message": "1 install name no version (pip amd-quark); pin each as `pkg==1.2.3` (pip) or `pkg@1.2.3` (npm)",
+          "file": "skills/quark-install/SKILL.md"
+        },
+        {
+          "level": "warn",
+          "code": "bundle-file-unreferenced",
+          "message": "1 of 1 bundled scripts and documents are never named in SKILL.md or a document it names (skill-card.md); no document names them. Name each one where it is used, or remove it",
+          "file": "skills/quark-install/SKILL.md"
+        }
+      ]
+    },
+    {
+      "subject": "quark-torch-llm-ptq",
+      "verdict": "pass",
+      "findings": [
+        {
+          "level": "warn",
+          "code": "bundle-file-unreferenced",
+          "message": "2 of 6 bundled scripts and documents are never named in SKILL.md or a document it names (references/example-fp8-qwen3-8b.md, skill-card.md); no document names them. Name each one where it is used, or remove it",
+          "file": "skills/quark-torch-llm-ptq/SKILL.md"
+        }
+      ]
+    },
+    {
+      "subject": "rocm-doctor",
+      "verdict": "pass",
+      "findings": [
+        {
+          "level": "warn",
+          "code": "pipe-to-shell",
+          "message": "a download is piped into a shell or interpreter in SKILL.md (line 93); save the file, read it, then run it",
+          "file": "skills/rocm-doctor/SKILL.md"
+        },
+        {
+          "level": "warn",
+          "code": "install-unpinned",
+          "message": "3 installs name no version (pip torch, pip torchvision, pip torchaudio); pin each as `pkg==1.2.3` (pip) or `pkg@1.2.3` (npm)",
+          "file": "skills/rocm-doctor/SKILL.md"
+        },
+        {
+          "level": "warn",
+          "code": "bundle-file-unreferenced",
+          "message": "1 of 2 bundled scripts and documents are never named in SKILL.md or a document it names (skill-card.md); no document names them. Name each one where it is used, or remove it",
+          "file": "skills/rocm-doctor/SKILL.md"
+        },
+        {
+          "level": "note",
+          "code": "script-lint",
+          "message": "bundled-script lint: ruff 3 (S603 x2, S101 x1)",
+          "file": "skills/rocm-doctor/SKILL.md"
+        }
+      ]
+    },
+    {
+      "subject": "rocprof-compute-kernel-bottleneck",
+      "verdict": "pass",
+      "findings": [
+        {
+          "level": "warn",
+          "code": "bundle-file-unreferenced",
+          "message": "1 of 1 bundled scripts and documents are never named in SKILL.md or a document it names (skill-card.md); no document names them. Name each one where it is used, or remove it",
+          "file": "skills/rocprof-compute-kernel-bottleneck/SKILL.md"
+        }
+      ]
+    },
+    {
+      "subject": "rocprof-compute-memory",
+      "verdict": "pass",
+      "findings": [
+        {
+          "level": "warn",
+          "code": "bundle-file-unreferenced",
+          "message": "1 of 1 bundled scripts and documents are never named in SKILL.md or a document it names (skill-card.md); no document names them. Name each one where it is used, or remove it",
+          "file": "skills/rocprof-compute-memory/SKILL.md"
+        }
+      ]
+    },
+    {
+      "subject": "rocprof-compute-pc-sampling",
+      "verdict": "pass",
+      "findings": [
+        {
+          "level": "warn",
+          "code": "bundle-file-unreferenced",
+          "message": "1 of 1 bundled scripts and documents are never named in SKILL.md or a document it names (skill-card.md); no document names them. Name each one where it is used, or remove it",
+          "file": "skills/rocprof-compute-pc-sampling/SKILL.md"
+        }
+      ]
+    },
+    {
+      "subject": "rocprof-compute-roofline",
+      "verdict": "pass",
+      "findings": [
+        {
+          "level": "warn",
+          "code": "bundle-file-unreferenced",
+          "message": "1 of 1 bundled scripts and documents are never named in SKILL.md or a document it names (skill-card.md); no document names them. Name each one where it is used, or remove it",
+          "file": "skills/rocprof-compute-roofline/SKILL.md"
+        }
+      ]
+    },
+    {
+      "subject": "rocprof-compute-speed-of-light",
+      "verdict": "pass",
+      "findings": [
+        {
+          "level": "warn",
+          "code": "bundle-file-unreferenced",
+          "message": "1 of 1 bundled scripts and documents are never named in SKILL.md or a document it names (skill-card.md); no document names them. Name each one where it is used, or remove it",
+          "file": "skills/rocprof-compute-speed-of-light/SKILL.md"
+        }
+      ]
+    },
+    {
+      "subject": "rocprof-compute-torch-trace",
+      "verdict": "pass",
+      "findings": [
+        {
+          "level": "warn",
+          "code": "bundle-file-unreferenced",
+          "message": "1 of 1 bundled scripts and documents are never named in SKILL.md or a document it names (skill-card.md); no document names them. Name each one where it is used, or remove it",
+          "file": "skills/rocprof-compute-torch-trace/SKILL.md"
+        }
+      ]
+    },
+    {
+      "subject": "rocprofiler-pc-sampling",
+      "verdict": "pass",
+      "findings": [
+        {
+          "level": "warn",
+          "code": "bundle-file-unreferenced",
+          "message": "1 of 3 bundled scripts and documents are never named in SKILL.md or a document it names (skill-card.md); no document names them. Name each one where it is used, or remove it",
+          "file": "skills/rocprofiler-pc-sampling/SKILL.md"
+        },
+        {
+          "level": "note",
+          "code": "script-lint",
+          "message": "bundled-script lint: ruff 5 (S108 x4, S101 x1)",
+          "file": "skills/rocprofiler-pc-sampling/SKILL.md"
+        }
+      ]
+    },
+    {
+      "subject": "rocprofiler-systems-choosing-a-profiling-preset",
+      "verdict": "pass",
+      "findings": [
+        {
+          "level": "warn",
+          "code": "bundle-file-unreferenced",
+          "message": "1 of 1 bundled scripts and documents are never named in SKILL.md or a document it names (skill-card.md); no document names them. Name each one where it is used, or remove it",
+          "file": "skills/rocprofiler-systems-choosing-a-profiling-preset/SKILL.md"
+        }
+      ]
+    },
+    {
+      "subject": "rocprofiler-systems-discovering-profiling-options",
+      "verdict": "pass",
+      "findings": [
+        {
+          "level": "warn",
+          "code": "bundle-file-unreferenced",
+          "message": "1 of 1 bundled scripts and documents are never named in SKILL.md or a document it names (skill-card.md); no document names them. Name each one where it is used, or remove it",
+          "file": "skills/rocprofiler-systems-discovering-profiling-options/SKILL.md"
+        }
+      ]
+    },
+    {
+      "subject": "rocprofiler-systems-instrumenting-binaries",
+      "verdict": "pass",
+      "findings": [
+        {
+          "level": "warn",
+          "code": "bundle-file-unreferenced",
+          "message": "1 of 1 bundled scripts and documents are never named in SKILL.md or a document it names (skill-card.md); no document names them. Name each one where it is used, or remove it",
+          "file": "skills/rocprofiler-systems-instrumenting-binaries/SKILL.md"
+        }
+      ]
+    },
+    {
+      "subject": "serving-llms-on-epyc",
+      "verdict": "pass",
+      "findings": [
+        {
+          "level": "warn",
+          "code": "allowed-tools-unrestricted-bash",
+          "message": "allowed-tools grants Bash for every command (no pattern, or Bash(*)); scope it, e.g. Bash(git:*) Bash(python3 scripts/*)",
+          "file": "skills/serving-llms-on-epyc/SKILL.md"
+        },
+        {
+          "level": "warn",
+          "code": "body-too-large",
+          "message": "SKILL.md body is 407 lines and about 5499 tokens (characters / 4); the limit is 500 lines or 5000 tokens. Move the detail into bundled files.",
+          "file": "skills/serving-llms-on-epyc/SKILL.md"
+        },
+        {
+          "level": "warn",
+          "code": "bundle-file-unreferenced",
+          "message": "1 of 7 bundled scripts and documents are never named in SKILL.md or a document it names (skill-card.md); no document names them. Name each one where it is used, or remove it",
+          "file": "skills/serving-llms-on-epyc/SKILL.md"
+        },
+        {
+          "level": "note",
+          "code": "script-lint",
+          "message": "bundled-script lint: ruff 10 (S310 x4, S602 x3, S603 x2)",
+          "file": "skills/serving-llms-on-epyc/SKILL.md"
+        }
+      ]
+    },
+    {
+      "subject": "serving-llms-on-instinct",
+      "verdict": "pass",
+      "findings": [
+        {
+          "level": "warn",
+          "code": "allowed-tools-unrestricted-bash",
+          "message": "allowed-tools grants Bash for every command (no pattern, or Bash(*)); scope it, e.g. Bash(git:*) Bash(python3 scripts/*)",
+          "file": "skills/serving-llms-on-instinct/SKILL.md"
+        },
+        {
+          "level": "warn",
+          "code": "bundle-file-unreferenced",
+          "message": "3 of 7 bundled scripts and documents are never named in SKILL.md or a document it names (scripts/detect.py, scripts/sync_recipes.py, skill-card.md); no document names them. Name each one where it is used, or remove it",
+          "file": "skills/serving-llms-on-instinct/SKILL.md"
+        },
+        {
+          "level": "note",
+          "code": "script-lint",
+          "message": "bundled-script lint: ruff 13 (S603 x7, S602 x2, S310 x2)",
+          "file": "skills/serving-llms-on-instinct/SKILL.md"
+        }
+      ]
+    },
+    {
+      "subject": "tracelens-analysis-orchestrator",
+      "verdict": "pass",
+      "findings": [
+        {
+          "level": "warn",
+          "code": "pipe-to-shell",
+          "message": "a download is piped into a shell or interpreter in evals/README.md (line 50); save the file, read it, then run it",
+          "file": "skills/tracelens-analysis-orchestrator/SKILL.md"
+        },
+        {
+          "level": "warn",
+          "code": "pipe-to-shell",
+          "message": "a download is piped into a shell or interpreter in evals/eval_scripts/run_pi_analysis_in_docker.sh (line 511, 514, 517); save the file, read it, then run it",
+          "file": "skills/tracelens-analysis-orchestrator/SKILL.md"
+        },
+        {
+          "level": "warn",
+          "code": "install-unpinned",
+          "message": "1 install name no version (pip pip); pin each as `pkg==1.2.3` (pip) or `pkg@1.2.3` (npm)",
+          "file": "skills/tracelens-analysis-orchestrator/SKILL.md"
+        },
+        {
+          "level": "warn",
+          "code": "bundle-file-unreferenced",
+          "message": "9 of 22 bundled scripts and documents are never named in SKILL.md or a document it names (agents/convolution-analyzer.md, agents/elementwise-analyzer.md, agents/gemm-analyzer.md, ...); no document names them. Name each one where it is used, or remove it",
+          "file": "skills/tracelens-analysis-orchestrator/SKILL.md"
+        },
+        {
+          "level": "note",
+          "code": "script-lint",
+          "message": "bundled-script lint: ruff 2 (S101 x2)",
+          "file": "skills/tracelens-analysis-orchestrator/SKILL.md"
+        }
+      ]
+    },
+    {
+      "subject": "eval-post-processing",
+      "verdict": "fail",
+      "findings": [
+        {
+          "level": "error",
+          "code": "load-error",
+          "message": "Skill 'eval-post-processing' (/tmp/task5/amd__skills/skills/tracelens-analysis-orchestrator/evals/skills/eval-post-processing/SKILL.md) has no frontmatter: the file does not start with a '---' line, so it has no name or description. Add a YAML block between two '---' lines.",
+          "file": "skills/tracelens-analysis-orchestrator/evals/skills/eval-post-processing/SKILL.md",
+          "line": null
+        }
+      ]
+    },
+    {
+      "subject": "quality-llm-eval",
+      "verdict": "fail",
+      "findings": [
+        {
+          "level": "error",
+          "code": "load-error",
+          "message": "Skill 'quality-llm-eval' (/tmp/task5/amd__skills/skills/tracelens-analysis-orchestrator/evals/skills/quality-llm-eval/SKILL.md) has no frontmatter: the file does not start with a '---' line, so it has no name or description. Add a YAML block between two '---' lines.",
+          "file": "skills/tracelens-analysis-orchestrator/evals/skills/quality-llm-eval/SKILL.md",
+          "line": null
+        }
+      ]
+    },
+    {
+      "subject": "workflow-llm-eval",
+      "verdict": "fail",
+      "findings": [
+        {
+          "level": "error",
+          "code": "load-error",
+          "message": "Skill 'workflow-llm-eval' (/tmp/task5/amd__skills/skills/tracelens-analysis-orchestrator/evals/skills/workflow-llm-eval/SKILL.md) has no frontmatter: the file does not start with a '---' line, so it has no name or description. Add a YAML block between two '---' lines.",
+          "file": "skills/tracelens-analysis-orchestrator/evals/skills/workflow-llm-eval/SKILL.md",
+          "line": null
+        }
+      ]
+    },
+    {
+      "subject": "apu-memory-tuner",
+      "verdict": "pass",
+      "findings": [
+        {
+          "level": "warn",
+          "code": "bundle-file-unreferenced",
+          "message": "1 of 5 bundled scripts and documents are never named in SKILL.md or a document it names (skill-card.md); no document names them. Name each one where it is used, or remove it",
+          "file": "staging/apu-memory-tuner/SKILL.md"
+        },
+        {
+          "level": "note",
+          "code": "script-lint",
+          "message": "bundled-script lint: ruff 3 (S603 x3)",
+          "file": "staging/apu-memory-tuner/SKILL.md"
+        }
+      ]
+    }
+  ],
+  "artifacts": null,
+  "cost": {
+    "spent_usd": 0.0,
+    "cap_usd": null,
+    "remaining_usd": null,
+    "estimate_kind": null,
+    "calls": 0,
+    "priced": null
+  },
+  "limits": [],
+  "next": [],
+  "data": {
+    "root": "/tmp/task5/amd__skills",
+    "skills": [
+      {
+        "name": "eaiapps-guided-install",
+        "manifest_status": null,
+        "path": "/tmp/task5/amd__skills/skills/eaiapps-guided-install",
+        "relpath": "skills/eaiapps-guided-install",
+        "nested_in": null,
+        "state": "warn",
+        "error": null,
+        "disable_model_invocation": false,
+        "content_sha256": "214f63a695ae0e47259f7012462690dca71550b75e1c8fe0a8d040d908ae40f2",
+        "skill_sha256": "fdb11868b466a49a6f65bb6998aaf7a3e3bdfda88963c2e0da29d84710362e60",
+        "dokimi_version": "0.2.0",
+        "duplicate_of": null,
+        "listing_chars": 1013,
+        "listing": {
+          "description": "Guides a user through installing the AI Workbench (AIWB) onto a Kubernetes cluster end-to-end \u2014 preflight cluster readiness (access, StorageClass, GPU operator, required operators/CRDs), install the Helm charts in the correct order, and verify the deployment is healthy with plain-language failure triage. Use when a user wants to install, deploy, or stand up AIWB / the AI Workbench / the enterprise AI stack on a K8s cluster, or asks why their install failed partway. Use PROACTIVELY when a user is following helm/INSTALL.md by hand. Do NOT activate for onboarding models to AIM, general kubectl/helm usage unrelated to installing AIWB, or authoring/running the repo's Robot Framework E2E tests. Do NOT activate for diagnosing an established cluster that is not mid-install, such as hung model downloads, missing GPU metrics, or a pre-install or pre-E2E health sweep. This skill owns the install itself, including verifying it and triaging a component that never becomes ready during it.",
+          "source": "frontmatter",
+          "description_chars": 989,
+          "listing_chars": 1011
+        },
+        "listing_name": "eaiapps-guided-install",
+        "ignored": [],
+        "findings": [
+          {
+            "level": "warn",
+            "code": "allowed-tools-unrestricted-bash",
+            "message": "allowed-tools grants Bash for every command (no pattern, or Bash(*)); scope it, e.g. Bash(git:*) Bash(python3 scripts/*)"
+          },
+          {
+            "level": "warn",
+            "code": "bundle-file-unreferenced",
+            "message": "1 of 6 bundled scripts and documents are never named in SKILL.md or a document it names (skill-card.md); no document names them. Name each one where it is used, or remove it"
+          },
+          {
+            "level": "note",
+            "code": "script-lint",
+            "message": "bundled-script lint: ruff 19 (S101 x18, S603 x1)"
+          }
+        ]
+      },
+      {
+        "name": "flydsl-kernel-authoring",
+        "manifest_status": null,
+        "path": "/tmp/task5/amd__skills/skills/flydsl-kernel-authoring",
+        "relpath": "skills/flydsl-kernel-authoring",
+        "nested_in": null,
+        "state": "warn",
+        "error": null,
+        "disable_model_invocation": false,
+        "content_sha256": "507e6049d7bbc38572f6f22430d19ba64c5720ad34478733c14ccd78679c8fc1",
+        "skill_sha256": "09fa907c5dfdb66e3a8006a1142592da3f5373685101aa09ff6ee50656707817",
+        "dokimi_version": "0.2.0",
+        "duplicate_of": null,
+        "listing_chars": 297,
+        "listing": {
+          "description": "Comprehensive reference for authoring FlyDSL GPU kernels on AMD GPUs. Covers the layout algebra, tiled copy/MMA, buffer ops, loop-carried range loops, SharedAllocator (LDS), autotuning, and common patterns. Use when writing, reviewing, or understanding FlyDSL kernel code.\n",
+          "source": "frontmatter",
+          "description_chars": 273,
+          "listing_chars": 296
+        },
+        "listing_name": "flydsl-kernel-authoring",
+        "ignored": [],
+        "findings": [
+          {
+            "level": "warn",
+            "code": "allowed-tools-unrestricted-bash",
+            "message": "allowed-tools grants Bash for every command (no pattern, or Bash(*)); scope it, e.g. Bash(git:*) Bash(python3 scripts/*)"
+          },
+          {
+            "level": "warn",
+            "code": "body-too-large",
+            "message": "SKILL.md body is 498 lines and about 5210 tokens (characters / 4); the limit is 500 lines or 5000 tokens. Move the detail into bundled files."
+          },
+          {
+            "level": "warn",
+            "code": "bundle-file-unreferenced",
+            "message": "1 of 6 bundled scripts and documents are never named in SKILL.md or a document it names (skill-card.md); no document names them. Name each one where it is used, or remove it"
+          }
+        ]
+      },
+      {
+        "name": "flydsl-kernel-trace-analysis",
+        "manifest_status": null,
+        "path": "/tmp/task5/amd__skills/skills/flydsl-kernel-trace-analysis",
+        "relpath": "skills/flydsl-kernel-trace-analysis",
+        "nested_in": null,
+        "state": "warn",
+        "error": null,
+        "disable_model_invocation": false,
+        "content_sha256": "1025119e1214e25ba7288be7d119a06f00f4b87ef869c0cb3c73baf935c0951b",
+        "skill_sha256": "2fd6f7919cdd6d9ebfdccb26f399179059005dd7a963da063f0dafb6328da2e0",
+        "dokimi_version": "0.2.0",
+        "duplicate_of": null,
+        "listing_chars": 534,
+        "listing": {
+          "description": "Profile GPU kernels using rocprofv3 to collect ATT instruction-level traces, then analyze the trace data using hotspot_analyzer.py to identify top-K stall hotspots (VMEM-load, VMEM-wait, LDS/SMEM-wait, barrier, MFMA stalls) mapped back to source lines, and produce an actionable optimization plan. Also analyzes rocprofv3 PMC counter CSVs (L2 hit rate, partial reads, over-fetch). Usage: /kernel-trace-analysis <cmd> Can also analyze an existing dispatch dir directly: /kernel-trace-analysis --dir <path>\n",
+          "source": "frontmatter",
+          "description_chars": 505,
+          "listing_chars": 533
+        },
+        "listing_name": "flydsl-kernel-trace-analysis",
+        "ignored": [],
+        "findings": [
+          {
+            "level": "warn",
+            "code": "allowed-tools-unrestricted-bash",
+            "message": "allowed-tools grants Bash for every command (no pattern, or Bash(*)); scope it, e.g. Bash(git:*) Bash(python3 scripts/*)"
+          },
+          {
+            "level": "warn",
+            "code": "bundle-file-unreferenced",
+            "message": "1 of 3 bundled scripts and documents are never named in SKILL.md or a document it names (skill-card.md); no document names them. Name each one where it is used, or remove it"
+          },
+          {
+            "level": "note",
+            "code": "script-lint",
+            "message": "bundled-script lint: ruff 4 (F821 x4)"
+          },
+          {
+            "level": "warn",
+            "code": "description-no-when",
+            "message": "description has no 'when' clause (e.g. 'use when ...'); the model chooses the skill from the description alone"
+          }
+        ]
+      },
+      {
+        "name": "hyperloom-workload-optimizer",
+        "manifest_status": null,
+        "path": "/tmp/task5/amd__skills/skills/hyperloom-workload-optimizer",
+        "relpath": "skills/hyperloom-workload-optimizer",
+        "nested_in": null,
+        "state": "warn",
+        "error": null,
+        "disable_model_invocation": false,
+        "content_sha256": "baf471f98d4339b735613586ca6c37e7b73ef42e58f35f1b2990f97b407c0f96",
+        "skill_sha256": "df299d8afc0eb82396edf7d2e02985c620cdef8372a39918171ff872d962ef77",
+        "dokimi_version": "0.2.0",
+        "duplicate_of": null,
+        "listing_chars": 973,
+        "listing": {
+          "description": "Autonomously optimizes end-to-end LLM inference throughput on AMD Instinct GPUs and reports a validated gain, using the Hyperloom multi-agent optimizer. Given a model, framework, workload (TP/EP, concurrency, ISL/OSL, precision), an objective and a time budget, it explores per-workload which levers to pull (serving/config parameters and env, framework enablement and source patches, and hot GPU-kernel rewrites), benchmarks each candidate, and returns the optimization stack that produced the gain. Use when the user wants to make a model serve faster, raise tokens/sec or throughput, optimize or tune vLLM or SGLang on MI300X/MI325X/MI355X, run Hyperloom, run the kernel-agent, quantize-then-optimize with Quark, set up Hyperloom from scratch, or resume a Hyperloom session. Do not use to stand up a server for plain serving, diagnose a broken ROCm install, or run a one-off kernel/benchmark or trace analysis without the optimization loop.",
+          "source": "frontmatter",
+          "description_chars": 943,
+          "listing_chars": 971
+        },
+        "listing_name": "hyperloom-workload-optimizer",
+        "ignored": [],
+        "findings": [
+          {
+            "level": "warn",
+            "code": "install-unpinned",
+            "message": "1 install name no version (pip hyperloom-inference-optimizer); pin each as `pkg==1.2.3` (pip) or `pkg@1.2.3` (npm)"
+          },
+          {
+            "level": "warn",
+            "code": "bundle-file-unreferenced",
+            "message": "1 of 1 bundled scripts and documents are never named in SKILL.md or a document it names (skill-card.md); no document names them. Name each one where it is used, or remove it"
+          }
+        ]
+      },
+      {
+        "name": "lemonade-router-builder",
+        "manifest_status": null,
+        "path": "/tmp/task5/amd__skills/skills/lemonade-router-builder",
+        "relpath": "skills/lemonade-router-builder",
+        "nested_in": null,
+        "state": "warn",
+        "error": null,
+        "disable_model_invocation": false,
+        "content_sha256": "38fbd053069bde4fef4a97ea5e8f966eebe8c224c70437183c32953e2d6839c4",
+        "skill_sha256": "14e0361d2a6e74ebe15ecdc40fb85e29cbb38e79bf494438534adc9fe8dfc7af",
+        "dokimi_version": "0.2.0",
+        "duplicate_of": null,
+        "listing_chars": 884,
+        "listing": {
+          "description": "Turns a natural-language description of routing intent into a valid Lemonade `collection.router` policy JSON. The skill generates and validates the JSON only - it does not register it or call the live server. Use when the user wants to route requests between models (\"route sensitive queries to X and everything else to Y\"), generate a router/hybrid-router config or policy, author a collection.router JSON, split traffic between a small local model and a big/cloud model, add PII/jailbreak/topic classifiers to routing, route on a yes/no or graded question about the prompt using a decision model, or mentions Lemonade Router, routing rules, routing.router, candidates/default_model, keywords_any, semantic_similarity, zero_shot, systemone, decision models (Laya, Julia-1, d3), or LLM-as-router. Fills every field the user did not specify with safe defaults.",
+          "source": "frontmatter",
+          "description_chars": 859,
+          "listing_chars": 882
+        },
+        "listing_name": "lemonade-router-builder",
+        "ignored": [],
+        "findings": [
+          {
+            "level": "warn",
+            "code": "body-too-large",
+            "message": "SKILL.md body is 407 lines and about 5747 tokens (characters / 4); the limit is 500 lines or 5000 tokens. Move the detail into bundled files."
+          },
+          {
+            "level": "warn",
+            "code": "bundle-file-unreferenced",
+            "message": "1 of 5 bundled scripts and documents are never named in SKILL.md or a document it names (skill-card.md); no document names them. Name each one where it is used, or remove it"
+          },
+          {
+            "level": "note",
+            "code": "script-lint",
+            "message": "bundled-script lint: ruff 1 (S603 x1)"
+          }
+        ]
+      },
+      {
+        "name": "local-ai-app-integration",
+        "manifest_status": null,
+        "path": "/tmp/task5/amd__skills/skills/local-ai-app-integration",
+        "relpath": "skills/local-ai-app-integration",
+        "nested_in": null,
+        "state": "warn",
+        "error": null,
+        "disable_model_invocation": false,
+        "content_sha256": "e66d30bcb8969ed98679fa2332b65002d5b94c299b843916d026a1aa6e2718e3",
+        "skill_sha256": "975a64b380416833bbb288f0431fd5c40348ae1969ee28fd9e5d599e55ca257f",
+        "dokimi_version": "0.2.0",
+        "duplicate_of": null,
+        "listing_chars": 576,
+        "listing": {
+          "description": "Integrates local AI capabilities into applications using Embeddable Lemonade. Use when the user wants to add local AI, offline AI, private AI, on-device AI, a local LLM, local chat, embeddings, image generation, speech-to-text, or text-to-speech to an existing app; replace or supplement OpenAI, Anthropic, Ollama, or other cloud AI APIs with a local backend; only use to convert user apps. Do not use when the user just wants the agent itself to generate images, transcribe, or speak locally in the current workspace, even to cut their own API bill.",
+          "source": "frontmatter",
+          "description_chars": 550,
+          "listing_chars": 574
+        },
+        "listing_name": "local-ai-app-integration",
+        "ignored": [],
+        "findings": [
+          {
+            "level": "warn",
+            "code": "body-too-large",
+            "message": "SKILL.md body is 459 lines and about 5877 tokens (characters / 4); the limit is 500 lines or 5000 tokens. Move the detail into bundled files."
+          },
+          {
+            "level": "warn",
+            "code": "bundle-file-unreferenced",
+            "message": "1 of 2 bundled scripts and documents are never named in SKILL.md or a document it names (skill-card.md); no document names them. Name each one where it is used, or remove it"
+          }
+        ]
+      },
+      {
+        "name": "local-ai-use",
+        "manifest_status": null,
+        "path": "/tmp/task5/amd__skills/skills/local-ai-use",
+        "relpath": "skills/local-ai-use",
+        "nested_in": null,
+        "state": "warn",
+        "error": null,
+        "disable_model_invocation": false,
+        "content_sha256": "b93029a8918934626a9ce5ec8286b244022ab92560389ec188d4a612ec6dd3f9",
+        "skill_sha256": "745910140eac2b9aca7bc821d2c065ba2659f66f70ede4d6c9a9cf055f6a3094",
+        "dokimi_version": "0.2.0",
+        "duplicate_of": null,
+        "listing_chars": 1011,
+        "listing": {
+          "description": "Makes this agent generate images, transcribe audio, and synthesize speech on the user's own machine through a local Lemonade Server instead of a paid cloud API. Use it above all to change that routing persistently, from now on \u2014 keep generating pictures locally while chat stays on the cloud; set this workspace up to make images on my own machine \u2014 even when the user asks for no image or file in the same breath. Also use it for a single request the user wants done locally, offline, on-device, or kept private: transcribe this recording, make this picture, read this text aloud. Applies in Claude, Cursor, Codex, or any agent harness. Use when the user wants to cut cost or tokens on image, audio, or voice API calls, or to drop DALL-E, hosted Whisper, ElevenLabs, or other paid multimodal APIs; or mentions Lemonade Server, OmniRouter, SD-Turbo, kokoro, Ryzen AI, or NPU/iGPU/dGPU inference. Changes no application source code; do not use it if the user is adding local AI to an app they ship.",
+          "source": "frontmatter",
+          "description_chars": 997,
+          "listing_chars": 1009
+        },
+        "listing_name": "local-ai-use",
+        "ignored": [],
+        "findings": [
+          {
+            "level": "warn",
+            "code": "bundle-file-unreferenced",
+            "message": "1 of 4 bundled scripts and documents are never named in SKILL.md or a document it names (skill-card.md); no document names them. Name each one where it is used, or remove it"
+          },
+          {
+            "level": "note",
+            "code": "script-lint",
+            "message": "bundled-script lint: ruff 3 (S310 x1, S603 x1, S604 x1)"
+          }
+        ]
+      },
+      {
+        "name": "magpie-kernel-evaluator",
+        "manifest_status": null,
+        "path": "/tmp/task5/amd__skills/skills/magpie-kernel-evaluator",
+        "relpath": "skills/magpie-kernel-evaluator",
+        "nested_in": null,
+        "state": "warn",
+        "error": null,
+        "disable_model_invocation": false,
+        "content_sha256": "b10e48bb8f4f93ecbce94ae90e4da98a191da24285e96a67102365071c73364e",
+        "skill_sha256": "948c38e2fe6bd46fb2404aa6d93b86c836319409ee038aa033fa6ca296c20e40",
+        "dokimi_version": "0.2.0",
+        "duplicate_of": null,
+        "listing_chars": 568,
+        "listing": {
+          "description": "Benchmarks LLM inference and drives GPU kernel optimization with Magpie. Use when the user wants to benchmark vLLM, SGLang, or Atom; capture torch traces; post-process inference traces with TraceLens into prefill/decode and roofline reports; identify top bottleneck kernels or map profiler names to source; analyze or compare HIP, CUDA, PyTorch, or Triton kernels; validate and rank optimized variants; run local, container, or Ray workloads; or mentions Magpie, TraceLens, gap analysis, TTFT, TPOT, kernel evaluation, or AMD GPU optimization.",
+          "source": "frontmatter",
+          "description_chars": 543,
+          "listing_chars": 566
+        },
+        "listing_name": "magpie-kernel-evaluator",
+        "ignored": [],
+        "findings": [
+          {
+            "level": "warn",
+            "code": "bundle-file-unreferenced",
+            "message": "1 of 3 bundled scripts and documents are never named in SKILL.md or a document it names (skill-card.md); no document names them. Name each one where it is used, or remove it"
+          }
+        ]
+      },
+      {
+        "name": "moat-cuda-to-rocm",
+        "manifest_status": null,
+        "path": "/tmp/task5/amd__skills/skills/moat-cuda-to-rocm",
+        "relpath": "skills/moat-cuda-to-rocm",
+        "nested_in": null,
+        "state": "warn",
+        "error": null,
+        "disable_model_invocation": false,
+        "content_sha256": "f08244533c8fdf60cf3c874f41802e8ef4b6e4b0604ecf6e12522a17f969994e",
+        "skill_sha256": "8226e33bde73f4bbea429ced3d5aefa160a5a84cab364c155dc1bfdf535fa233",
+        "dokimi_version": "0.2.0",
+        "duplicate_of": null,
+        "listing_chars": 768,
+        "listing": {
+          "description": "Port a CUDA project to ROCm/HIP for AMD GPUs and keep the port working. Covers strategy selection (CMake HIP language or PyTorch extension), the faults where AMD is strict and CUDA is lenient, wave32/wave64 wavefront portability, CUDA library substitutions and their gaps (cuBLAS, cuSOLVER, cuDNN, cuSPARSE, Thrust, NCCL, RAPIDS, nvJPEG, NVDEC), ROCm build and link problems on Linux and Windows (clang-cl, lld-link, DLL loading, the pip-installed ROCm SDK), and the validation bar. Use when planning, implementing, reviewing or validating a CUDA-to-HIP port, when a HIP build fails to compile or link, when it compiles but misbehaves at runtime, when a CUDA library has no obvious ROCm equivalent, or when syncing a ROCm port with upstream changes.",
+          "source": "frontmatter",
+          "description_chars": 749,
+          "listing_chars": 766
+        },
+        "listing_name": "moat-cuda-to-rocm",
+        "ignored": [],
+        "findings": [
+          {
+            "level": "warn",
+            "code": "body-too-large",
+            "message": "SKILL.md body is 393 lines and about 6231 tokens (characters / 4); the limit is 500 lines or 5000 tokens. Move the detail into bundled files."
+          },
+          {
+            "level": "warn",
+            "code": "install-unpinned",
+            "message": "1 install name no version (pip cmake); pin each as `pkg==1.2.3` (pip) or `pkg@1.2.3` (npm)"
+          },
+          {
+            "level": "warn",
+            "code": "bundle-file-unreferenced",
+            "message": "1 of 20 bundled scripts and documents are never named in SKILL.md or a document it names (skill-card.md); no document names them. Name each one where it is used, or remove it"
+          },
+          {
+            "level": "note",
+            "code": "script-lint",
+            "message": "bundled-script lint: ruff 1 (S603 x1)"
+          }
+        ]
+      },
+      {
+        "name": "quark-install",
+        "manifest_status": null,
+        "path": "/tmp/task5/amd__skills/skills/quark-install",
+        "relpath": "skills/quark-install",
+        "nested_in": null,
+        "state": "warn",
+        "error": null,
+        "disable_model_invocation": false,
+        "content_sha256": "5fee12a0cd9c090d1f1d609dd556e40e3b45bdb323e6b8a8d9f376826ec5ae17",
+        "skill_sha256": "f3a441523b1bad736e270716d6c10c9877bc7085f688aa1e060488132d3ebccf",
+        "dokimi_version": "0.2.0",
+        "duplicate_of": null,
+        "listing_chars": 538,
+        "listing": {
+          "description": "Installs or verifies AMD Quark and ensures the selected Python environment has an accelerator-matched PyTorch. Applies to \"install Quark\", \"set up Quark\", \"pip install amd-quark\", Quark dependency or import failures, ModuleNotFoundError for quark, and Quark kernel compiler errors. Defaults to GPU and requires explicit confirmation before CPU mode. Covers PyPI universal, exactly matched native, local-wheel, and local-source installs. Does not handle standalone PyTorch requests, ONNX Runtime-only setup, or quantization.",
+          "source": "frontmatter",
+          "description_chars": 523,
+          "listing_chars": 536
+        },
+        "listing_name": "quark-install",
+        "ignored": [],
+        "findings": [
+          {
+            "level": "warn",
+            "code": "install-unpinned",
+            "message": "1 install name no version (pip amd-quark); pin each as `pkg==1.2.3` (pip) or `pkg@1.2.3` (npm)"
+          },
+          {
+            "level": "warn",
+            "code": "bundle-file-unreferenced",
+            "message": "1 of 1 bundled scripts and documents are never named in SKILL.md or a document it names (skill-card.md); no document names them. Name each one where it is used, or remove it"
+          }
+        ]
+      },
+      {
+        "name": "quark-torch-llm-ptq",
+        "manifest_status": null,
+        "path": "/tmp/task5/amd__skills/skills/quark-torch-llm-ptq",
+        "relpath": "skills/quark-torch-llm-ptq",
+        "nested_in": null,
+        "state": "warn",
+        "error": null,
+        "disable_model_invocation": false,
+        "content_sha256": "d0397eb2895953ca092f8018d47054d84c3ef10833c9d20d59bc65bffb975528",
+        "skill_sha256": "f153a4d37a07f808756d96fd8c98343618a6679ada5be8850ed3a1de4d9c73dc",
+        "dokimi_version": "0.2.0",
+        "duplicate_of": null,
+        "listing_chars": 430,
+        "listing": {
+          "description": "Runs an end-to-end AMD Quark post-training quantization workflow for PyTorch / Hugging Face LLMs: inspect a Hub or local model, choose a quantization plan, create reproducible artifacts, request execution approval, and produce a quantized model. Applies to Llama, Qwen, Mistral, and similar transformer LLM requests involving FP8, INT4, or another Quark scheme. Does not handle .onnx model inputs or ONNX PTQ.",
+          "source": "frontmatter",
+          "description_chars": 409,
+          "listing_chars": 428
+        },
+        "listing_name": "quark-torch-llm-ptq",
+        "ignored": [],
+        "findings": [
+          {
+            "level": "warn",
+            "code": "bundle-file-unreferenced",
+            "message": "2 of 6 bundled scripts and documents are never named in SKILL.md or a document it names (references/example-fp8-qwen3-8b.md, skill-card.md); no document names them. Name each one where it is used, or remove it"
+          }
+        ]
+      },
+      {
+        "name": "rocm-doctor",
+        "manifest_status": null,
+        "path": "/tmp/task5/amd__skills/skills/rocm-doctor",
+        "relpath": "skills/rocm-doctor",
+        "nested_in": null,
+        "state": "warn",
+        "error": null,
+        "disable_model_invocation": false,
+        "content_sha256": "52e45c3fe62a2457304de7f5c48b2bafd2b6ca37755a82fb6b916053f9968c6d",
+        "skill_sha256": "6c1fa7797a1c0d7203cb0275d9fc75d94d701d50cddb570bbf639290edef8875",
+        "dokimi_version": "0.2.0",
+        "duplicate_of": null,
+        "listing_chars": 1029,
+        "listing": {
+          "description": "Diagnoses why ROCm, the HIP SDK, PyTorch, or llama.cpp is broken on an AMD GPU on Linux, Windows, or WSL2, then applies a low-risk fix with consent or hands back the exact next step. Also routes Lemonade, LM Studio, and Ollama problems to the right upstream channel. Use when the user reports that ROCm or HIP \"isn't working\", torch.cuda.is_available() is False, rocminfo / hipInfo can't see the GPU, a vLLM startup out-of-memory error, a libtorch_cuda.so OSError/ImportError at vLLM start, or hits hipErrorNoBinaryForGpu, HSA_STATUS_ERROR_INVALID_ISA, \"invalid device function\", \"no kernel image is available\", cannot open /dev/kfd, permission denied on /dev/kfd, \"ROCk module is NOT loaded\", a missing libamdhip64.so / amdhip64_6.dll / hipblas.dll / vcruntime140_1.dll, an HSA_OVERRIDE_GFX_VERSION page fault, an iGPU+dGPU crash, a container that can't see the GPU, or a repo-native package-manager install (formerly `amdgpu-install`) / DKMS failure. Backed by the `rocm` CLI (`rocm examine` / `diagnose` / `fix`).",
+          "source": "frontmatter",
+          "description_chars": 1016,
+          "listing_chars": 1027
+        },
+        "listing_name": "rocm-doctor",
+        "ignored": [],
+        "findings": [
+          {
+            "level": "warn",
+            "code": "pipe-to-shell",
+            "message": "a download is piped into a shell or interpreter in SKILL.md (line 93); save the file, read it, then run it"
+          },
+          {
+            "level": "warn",
+            "code": "install-unpinned",
+            "message": "3 installs name no version (pip torch, pip torchvision, pip torchaudio); pin each as `pkg==1.2.3` (pip) or `pkg@1.2.3` (npm)"
+          },
+          {
+            "level": "warn",
+            "code": "bundle-file-unreferenced",
+            "message": "1 of 2 bundled scripts and documents are never named in SKILL.md or a document it names (skill-card.md); no document names them. Name each one where it is used, or remove it"
+          },
+          {
+            "level": "note",
+            "code": "script-lint",
+            "message": "bundled-script lint: ruff 3 (S603 x2, S101 x1)"
+          }
+        ]
+      },
+      {
+        "name": "rocprof-compute-kernel-bottleneck",
+        "manifest_status": null,
+        "path": "/tmp/task5/amd__skills/skills/rocprof-compute-kernel-bottleneck",
+        "relpath": "skills/rocprof-compute-kernel-bottleneck",
+        "nested_in": null,
+        "state": "warn",
+        "error": null,
+        "disable_model_invocation": false,
+        "content_sha256": "f192ccdb478cc094f65014172ee4c36bc43a879c433e37045d065f843da33089",
+        "skill_sha256": "df61ef3b1ac2dad1d89ba58bd4aee8e192574de2a23219504b67020f27b6c96b",
+        "dokimi_version": "0.2.0",
+        "duplicate_of": null,
+        "listing_chars": 603,
+        "listing": {
+          "description": "Profiles an AMD GPU application with rocprof-compute and finds which kernel is slow and why, using performance metrics and PC sampling. Collects counters and selects kernels and dispatches, then analyzes GPU memory throughput, compute efficiency, wavefront occupancy and wavefront limits, scheduler stalls, etc. Use when the user asks to profile, benchmark, or speed up a HIP/ROCm kernel or application, or asks where a kernel's bottleneck is. Not for CUDA tools, Windows even when the user names rocprof-compute, system-wide CPU/MPI tracing, or writing kernel source.",
+          "source": "frontmatter",
+          "description_chars": 568,
+          "listing_chars": 601
+        },
+        "listing_name": "rocprof-compute-kernel-bottleneck",
+        "ignored": [],
+        "findings": [
+          {
+            "level": "warn",
+            "code": "bundle-file-unreferenced",
+            "message": "1 of 1 bundled scripts and documents are never named in SKILL.md or a document it names (skill-card.md); no document names them. Name each one where it is used, or remove it"
+          }
+        ]
+      },
+      {
+        "name": "rocprof-compute-memory",
+        "manifest_status": null,
+        "path": "/tmp/task5/amd__skills/skills/rocprof-compute-memory",
+        "relpath": "skills/rocprof-compute-memory",
+        "nested_in": null,
+        "state": "warn",
+        "error": null,
+        "disable_model_invocation": false,
+        "content_sha256": "4ba77677fcbea2550fcace3347f7eda3da3bf73bdb54829867e9cc137c3c4b35",
+        "skill_sha256": "8bec86ee7df971907a33cf179be1802187b2552d335e00254f695aa0871eddf7",
+        "dokimi_version": "0.2.0",
+        "duplicate_of": null,
+        "listing_chars": 502,
+        "listing": {
+          "description": "Analyzes the AMD GPU memory hierarchy with rocprof-compute, covering the Memory Chart, vL1D and L2 caches, LDS bank conflicts, Infinity Fabric traffic, and the experimental gfx950 memory bandwidth analysis. Use when the user asks about memory bandwidth, cache hit rates, coalescing, LDS conflicts, data locality, HBM traffic, or says a kernel is memory-bound. Not for CUDA tools, Nsight, Windows, host-memory leaks, GPU out-of-memory allocation failures, or system-wide tracing.",
+          "source": "frontmatter",
+          "description_chars": 478,
+          "listing_chars": 500
+        },
+        "listing_name": "rocprof-compute-memory",
+        "ignored": [],
+        "findings": [
+          {
+            "level": "warn",
+            "code": "bundle-file-unreferenced",
+            "message": "1 of 1 bundled scripts and documents are never named in SKILL.md or a document it names (skill-card.md); no document names them. Name each one where it is used, or remove it"
+          }
+        ]
+      },
+      {
+        "name": "rocprof-compute-pc-sampling",
+        "manifest_status": null,
+        "path": "/tmp/task5/amd__skills/skills/rocprof-compute-pc-sampling",
+        "relpath": "skills/rocprof-compute-pc-sampling",
+        "nested_in": null,
+        "state": "warn",
+        "error": null,
+        "disable_model_invocation": false,
+        "content_sha256": "9e132585d2e085db257da2aa3948f6e6d15a7f021c7f0c44a5eb0dd5cabf00e7",
+        "skill_sha256": "d40f80a87a40e2df10b0aaf7bb88e5fcd61310db6aae39bcbe823aea700cbe9c",
+        "dokimi_version": "0.2.0",
+        "duplicate_of": null,
+        "listing_chars": 451,
+        "listing": {
+          "description": "Collects and analyzes rocprof-compute PC sampling to show which individual instructions in an AMD GPU kernel are hot and why wavefronts stall there, with ISA and source line attribution. Use when the user asks which instruction or source line is slow, asks about stall reasons, wants instruction-level or ISA-level detail, or wants hotspots inside a single kernel. Not for CUDA tools, Windows, or whole-application timing.",
+          "source": "frontmatter",
+          "description_chars": 422,
+          "listing_chars": 449
+        },
+        "listing_name": "rocprof-compute-pc-sampling",
+        "ignored": [],
+        "findings": [
+          {
+            "level": "warn",
+            "code": "bundle-file-unreferenced",
+            "message": "1 of 1 bundled scripts and documents are never named in SKILL.md or a document it names (skill-card.md); no document names them. Name each one where it is used, or remove it"
+          }
+        ]
+      },
+      {
+        "name": "rocprof-compute-roofline",
+        "manifest_status": null,
+        "path": "/tmp/task5/amd__skills/skills/rocprof-compute-roofline",
+        "relpath": "skills/rocprof-compute-roofline",
+        "nested_in": null,
+        "state": "warn",
+        "error": null,
+        "disable_model_invocation": false,
+        "content_sha256": "966f50b1c5d5391dfe290e083c09bfa5b425b763d0758987db635a11e18c5175",
+        "skill_sha256": "64c891f10b1608ae39e5a7fd6414f741b2716f04049c3d9b6b0ed002fe3a644f",
+        "dokimi_version": "0.2.0",
+        "duplicate_of": null,
+        "listing_chars": 421,
+        "listing": {
+          "description": "Collects and reads rocprof-compute roofline data to place an AMD GPU kernel against the hardware's peak compute and peak bandwidth ceilings. Use when the user asks whether a kernel is compute-bound or memory-bound, asks about arithmetic intensity or FLOPs per byte, asks how much performance is left on the table, or asks for a roofline. Not for CUDA tools, Windows, or per-instruction analysis.",
+          "source": "frontmatter",
+          "description_chars": 395,
+          "listing_chars": 419
+        },
+        "listing_name": "rocprof-compute-roofline",
+        "ignored": [],
+        "findings": [
+          {
+            "level": "warn",
+            "code": "bundle-file-unreferenced",
+            "message": "1 of 1 bundled scripts and documents are never named in SKILL.md or a document it names (skill-card.md); no document names them. Name each one where it is used, or remove it"
+          }
+        ]
+      },
+      {
+        "name": "rocprof-compute-speed-of-light",
+        "manifest_status": null,
+        "path": "/tmp/task5/amd__skills/skills/rocprof-compute-speed-of-light",
+        "relpath": "skills/rocprof-compute-speed-of-light",
+        "nested_in": null,
+        "state": "warn",
+        "error": null,
+        "disable_model_invocation": false,
+        "content_sha256": "5b5c442bf3f7c5beb9986df2bbf44fd9fef5a8e691e669d2ceda83dd9123e519",
+        "skill_sha256": "7764f59d4998ac030dc670288147a4f11bcb0aa9b6e9280927b30b5634b049ab",
+        "dokimi_version": "0.2.0",
+        "duplicate_of": null,
+        "listing_chars": 568,
+        "listing": {
+          "description": "Reads the rocprof-compute System Speed-of-Light panel to show how close an AMD GPU kernel runs to hardware peak for compute throughput, memory bandwidth, and utilization. Use when the user asks how close to peak a kernel is, what percent of peak it reaches, whether a measured percentage is good enough or normal, whether a utilization number should be higher, or asks for an overall efficiency summary. Not for CUDA tools, Windows, per-instruction analysis, or a datasheet or theoretical-peak question when there is no profile to read.",
+          "source": "frontmatter",
+          "description_chars": 536,
+          "listing_chars": 566
+        },
+        "listing_name": "rocprof-compute-speed-of-light",
+        "ignored": [],
+        "findings": [
+          {
+            "level": "warn",
+            "code": "bundle-file-unreferenced",
+            "message": "1 of 1 bundled scripts and documents are never named in SKILL.md or a document it names (skill-card.md); no document names them. Name each one where it is used, or remove it"
+          }
+        ]
+      },
+      {
+        "name": "rocprof-compute-torch-trace",
+        "manifest_status": null,
+        "path": "/tmp/task5/amd__skills/skills/rocprof-compute-torch-trace",
+        "relpath": "skills/rocprof-compute-torch-trace",
+        "nested_in": null,
+        "state": "warn",
+        "error": null,
+        "disable_model_invocation": false,
+        "content_sha256": "b08397e85490830685f50f0e5fb11038e6b45196f12b6746a0c4592d52c4194f",
+        "skill_sha256": "b56cf88face4bfc23c06e18f9670bf8c1bba080d4ca23f841ffc3dfeaba9d971",
+        "dokimi_version": "0.2.0",
+        "duplicate_of": null,
+        "listing_chars": 552,
+        "listing": {
+          "description": "Attributes AMD GPU kernel performance counters back to the PyTorch or Triton operators that launched them, using rocprof-compute ML API tracing. Use when the user asks which PyTorch layer or operator is slow, wants to map GPU kernels to model code, profiles a training or inference script, asks about torch.compile and Inductor kernels, or wants to select user-defined ROCTx regions from a traced Python profile. Not for CUDA tools, Windows, compiled non-Python binaries, or starting and stopping a profile at ROCTx ranges.",
+          "source": "frontmatter",
+          "description_chars": 523,
+          "listing_chars": 550
+        },
+        "listing_name": "rocprof-compute-torch-trace",
+        "ignored": [],
+        "findings": [
+          {
+            "level": "warn",
+            "code": "bundle-file-unreferenced",
+            "message": "1 of 1 bundled scripts and documents are never named in SKILL.md or a document it names (skill-card.md); no document names them. Name each one where it is used, or remove it"
+          }
+        ]
+      },
+      {
+        "name": "rocprofiler-pc-sampling",
+        "manifest_status": null,
+        "path": "/tmp/task5/amd__skills/skills/rocprofiler-pc-sampling",
+        "relpath": "skills/rocprofiler-pc-sampling",
+        "nested_in": null,
+        "state": "warn",
+        "error": null,
+        "disable_model_invocation": false,
+        "content_sha256": "3d484774d3349832f47def853e6a619db9fa30eb4edef222ac3a98c3e67cf131",
+        "skill_sha256": "51050c462276137584e446cef20b9a3cc634b5bff61d58caa2d5c49d3838737b",
+        "dokimi_version": "0.2.0",
+        "duplicate_of": null,
+        "listing_chars": 369,
+        "listing": {
+          "description": "Profiles a target application using rocprofv3 with program counter sampling enabled and then analyzes the results. Use when the user has a program that runs on an AMD GPU and asks to perform PC sampling, to determine the runtime performance characteristics of their application, to determine stall reasons, or to determine hotspots in the code.",
+          "source": "frontmatter",
+          "description_chars": 344,
+          "listing_chars": 367
+        },
+        "listing_name": "rocprofiler-pc-sampling",
+        "ignored": [],
+        "findings": [
+          {
+            "level": "warn",
+            "code": "bundle-file-unreferenced",
+            "message": "1 of 3 bundled scripts and documents are never named in SKILL.md or a document it names (skill-card.md); no document names them. Name each one where it is used, or remove it"
+          },
+          {
+            "level": "note",
+            "code": "script-lint",
+            "message": "bundled-script lint: ruff 5 (S108 x4, S101 x1)"
+          }
+        ]
+      },
+      {
+        "name": "rocprofiler-systems-choosing-a-profiling-preset",
+        "manifest_status": null,
+        "path": "/tmp/task5/amd__skills/skills/rocprofiler-systems-choosing-a-profiling-preset",
+        "relpath": "skills/rocprofiler-systems-choosing-a-profiling-preset",
+        "nested_in": null,
+        "state": "warn",
+        "error": null,
+        "disable_model_invocation": false,
+        "content_sha256": "7b2f89fe01740f63c5d81868e9f3c78b502f330b655ed9086d5c8e6a3e30a4ae",
+        "skill_sha256": "c30f7cef59d35b48d17b2212ba13263deab44080eb2ea180cba85f27c7f792ae",
+        "dokimi_version": "0.2.0",
+        "duplicate_of": null,
+        "listing_chars": 784,
+        "listing": {
+          "description": "Recommends which rocprofiler-systems runtime profiling preset (balanced, trace-gpu, trace-hpc, sys-trace, workload-trace, etc.) to pass to `rocprof-sys-run --preset=<name>` or `rocprof-sys-sample --preset=<name>` based on the user's workload and profiling goal, and returns the ready-to-run command. Use when the user asks \"which preset should I use\", describes a workload (GPU kernel, MPI, OpenMP, AI/ML training, production overview) and wants profiling guidance, or invokes `rocprof-sys-run`/`rocprof-sys-sample` without picking a preset. Do NOT use for CMake build presets (`cmake --preset debug|release|ci`) used to configure/compile rocprofiler-systems itself \u2014 that is a build-configuration concern, not a profiling-run concern.",
+          "source": "frontmatter",
+          "description_chars": 735,
+          "listing_chars": 782
+        },
+        "listing_name": "rocprofiler-systems-choosing-a-profiling-preset",
+        "ignored": [],
+        "findings": [
+          {
+            "level": "warn",
+            "code": "bundle-file-unreferenced",
+            "message": "1 of 1 bundled scripts and documents are never named in SKILL.md or a document it names (skill-card.md); no document names them. Name each one where it is used, or remove it"
+          }
+        ]
+      },
+      {
+        "name": "rocprofiler-systems-discovering-profiling-options",
+        "manifest_status": null,
+        "path": "/tmp/task5/amd__skills/skills/rocprofiler-systems-discovering-profiling-options",
+        "relpath": "skills/rocprofiler-systems-discovering-profiling-options",
+        "nested_in": null,
+        "state": "warn",
+        "error": null,
+        "disable_model_invocation": false,
+        "content_sha256": "72549d81495a9cac5410bade83b6da8f3f631de8fbb8b43b0c72014a05ccdf9d",
+        "skill_sha256": "3738366ddec77eb0a261552e6d2abd2fc80b1d3401f60e0edd141adfea00163b",
+        "dokimi_version": "0.2.0",
+        "duplicate_of": null,
+        "listing_chars": 697,
+        "listing": {
+          "description": "Answers questions about what rocprofiler-systems configuration options exist and how to use them \u2014 e.g. \"what hardware counters are available on my system\", \"what ROCm APIs can I trace\", \"what settings control sampling/output\", \"how do I persist my configuration\" \u2014 by mapping the question to the right `rocprof-sys-avail` or `rocprof-sys-run --help=<topic>` command. Use when the user wants to discover or explore ROCPROFSYS_* settings, Timemory components, hardware counters, ROCm API tracing domains, or GPU metrics, rather than apply them. Do NOT use this for picking a starting --preset for a workload \u2014 that's `choosing-a-profiling-preset`.",
+          "source": "frontmatter",
+          "description_chars": 646,
+          "listing_chars": 695
+        },
+        "listing_name": "rocprofiler-systems-discovering-profiling-options",
+        "ignored": [],
+        "findings": [
+          {
+            "level": "warn",
+            "code": "bundle-file-unreferenced",
+            "message": "1 of 1 bundled scripts and documents are never named in SKILL.md or a document it names (skill-card.md); no document names them. Name each one where it is used, or remove it"
+          }
+        ]
+      },
+      {
+        "name": "rocprofiler-systems-instrumenting-binaries",
+        "manifest_status": null,
+        "path": "/tmp/task5/amd__skills/skills/rocprofiler-systems-instrumenting-binaries",
+        "relpath": "skills/rocprofiler-systems-instrumenting-binaries",
+        "nested_in": null,
+        "state": "warn",
+        "error": null,
+        "disable_model_invocation": false,
+        "content_sha256": "2694e079bc00b9a729c4661380f460965812c5c5efdc6325bf04f1429d5b0a4f",
+        "skill_sha256": "2850a375a4cf226b4c7f6c88d2b69991463e6350e8a4d9be5452607a838ebabf",
+        "dokimi_version": "0.2.0",
+        "duplicate_of": null,
+        "listing_chars": 944,
+        "listing": {
+          "description": "Guides instrumentation with `rocprof-sys-instrument` - choosing runtime instrumentation vs binary rewrite (`-o`), including or excluding functions and modules with regex options, previewing what will be instrumented with a dry run (`--simulate`, `--dump-info`, `--print-*`), tuning granularity (`--min-instructions`, `--min-address-range`, `--instrument-loops`), rewriting libraries, and diagnosing why a function is missing from, or too numerous in, a trace. Use when the user asks about rocprof-sys-instrument, binary rewrite, instrumenting a shared library, function or module include/exclude regexes, dry runs, or the difference between a function and a module. Do NOT use to pick a `--preset` (use `choosing-a-profiling-preset`), to list settings, counters or ROCm domains (use `discovering-profiling-options`), or to attach to an already-running process (a separate tool, `rocprof-sys-attach`).",
+          "source": "frontmatter",
+          "description_chars": 900,
+          "listing_chars": 942
+        },
+        "listing_name": "rocprofiler-systems-instrumenting-binaries",
+        "ignored": [],
+        "findings": [
+          {
+            "level": "warn",
+            "code": "bundle-file-unreferenced",
+            "message": "1 of 1 bundled scripts and documents are never named in SKILL.md or a document it names (skill-card.md); no document names them. Name each one where it is used, or remove it"
+          }
+        ]
+      },
+      {
+        "name": "serving-llms-on-epyc",
+        "manifest_status": null,
+        "path": "/tmp/task5/amd__skills/skills/serving-llms-on-epyc",
+        "relpath": "skills/serving-llms-on-epyc",
+        "nested_in": null,
+        "state": "warn",
+        "error": null,
+        "disable_model_invocation": false,
+        "content_sha256": "27f5111ab256acb21cabd96310392bd277219724ee6766f2a9248e8663396e3e",
+        "skill_sha256": "57a9ec37b4df649b0fc58d1308b2ab5e507e01974616ca47d6744e76e7c3686f",
+        "dokimi_version": "0.2.0",
+        "duplicate_of": null,
+        "listing_chars": 649,
+        "listing": {
+          "description": "Serves an LLM on a supported AMD EPYC server CPU using vLLM with zentorch, in Docker, Podman, or conda. Use for \"vLLM on CPU\", \"zentorch serving\", or an EPYC CPU endpoint, including on a host that also has AMD Instinct GPUs. Detects the EPYC generation, validates the runtime, checks model support and RAM fit, sizes threads/KV/NUMA, confirms the plan, launches, and verifies the endpoint. Runs one instance on one socket and its memory. Reports and stops on failure; does not retry or debug. Use serving-llms-on-instinct when the endpoint should run on a GPU. Excludes multi-node, EPYC 4000, and pre-Zen4 EPYC without AVX-512.",
+          "source": "frontmatter",
+          "description_chars": 627,
+          "listing_chars": 647
+        },
+        "listing_name": "serving-llms-on-epyc",
+        "ignored": [],
+        "findings": [
+          {
+            "level": "warn",
+            "code": "allowed-tools-unrestricted-bash",
+            "message": "allowed-tools grants Bash for every command (no pattern, or Bash(*)); scope it, e.g. Bash(git:*) Bash(python3 scripts/*)"
+          },
+          {
+            "level": "warn",
+            "code": "body-too-large",
+            "message": "SKILL.md body is 407 lines and about 5499 tokens (characters / 4); the limit is 500 lines or 5000 tokens. Move the detail into bundled files."
+          },
+          {
+            "level": "warn",
+            "code": "bundle-file-unreferenced",
+            "message": "1 of 7 bundled scripts and documents are never named in SKILL.md or a document it names (skill-card.md); no document names them. Name each one where it is used, or remove it"
+          },
+          {
+            "level": "note",
+            "code": "script-lint",
+            "message": "bundled-script lint: ruff 10 (S310 x4, S602 x3, S603 x2)"
+          }
+        ]
+      },
+      {
+        "name": "serving-llms-on-instinct",
+        "manifest_status": null,
+        "path": "/tmp/task5/amd__skills/skills/serving-llms-on-instinct",
+        "relpath": "skills/serving-llms-on-instinct",
+        "nested_in": null,
+        "state": "warn",
+        "error": null,
+        "disable_model_invocation": false,
+        "content_sha256": "54a1aadee60eceaa605a922ea9d825d03eb44c20876fbfd16d68e8415565fdfe",
+        "skill_sha256": "5a29e1e1733c8a582f0925bc135d8909f2cac62d93040695773fbda3106cf324",
+        "dokimi_version": "0.2.0",
+        "duplicate_of": null,
+        "listing_chars": 748,
+        "listing": {
+          "description": "Serves AI models on AMD Instinct GPU hardware using vLLM. Use this skill whenever the user wants to run, serve, deploy, start, host, or launch a language model on an AMD GPU, AMD Instinct, MI300X, MI325X, MI350X, or MI355X. Also use when the user mentions vLLM on ROCm, vLLM on AMD, serving on HBM, or asks how to get a model running on AMD data center hardware. Use when the user asks \"run Qwen3\", \"serve DeepSeek\", \"start a vLLM endpoint\", \"get a model running on my AMD machine\", or any similar phrasing. Handles the full flow: GPU detection, environment validation, vLLM configuration, launch, and health verification. Do not use for NVIDIA GPUs, consumer AMD GPUs (RX series, Radeon), Ryzen AI, NPU, MI250X, or MI100.",
+          "source": "frontmatter",
+          "description_chars": 722,
+          "listing_chars": 746
+        },
+        "listing_name": "serving-llms-on-instinct",
+        "ignored": [],
+        "findings": [
+          {
+            "level": "warn",
+            "code": "allowed-tools-unrestricted-bash",
+            "message": "allowed-tools grants Bash for every command (no pattern, or Bash(*)); scope it, e.g. Bash(git:*) Bash(python3 scripts/*)"
+          },
+          {
+            "level": "warn",
+            "code": "bundle-file-unreferenced",
+            "message": "3 of 7 bundled scripts and documents are never named in SKILL.md or a document it names (scripts/detect.py, scripts/sync_recipes.py, skill-card.md); no document names them. Name each one where it is used, or remove it"
+          },
+          {
+            "level": "note",
+            "code": "script-lint",
+            "message": "bundled-script lint: ruff 13 (S603 x7, S602 x2, S310 x2)"
+          }
+        ]
+      },
+      {
+        "name": "tracelens-analysis-orchestrator",
+        "manifest_status": null,
+        "path": "/tmp/task5/amd__skills/skills/tracelens-analysis-orchestrator",
+        "relpath": "skills/tracelens-analysis-orchestrator",
+        "nested_in": null,
+        "state": "warn",
+        "error": null,
+        "disable_model_invocation": false,
+        "content_sha256": "c757994bdbc2c9d674351a31bb078ccae163148b7c50211f0c1373f93d963e9e",
+        "skill_sha256": "089d2c12117d8726b3520fa197b1e54c2d0a09c213cb87459015ed822c7a15b0",
+        "dokimi_version": "0.2.0",
+        "duplicate_of": null,
+        "listing_chars": 508,
+        "listing": {
+          "description": "Orchestrates modular PyTorch profiler trace analysis with TraceLens: generates perf reports, prepares category data, runs system-level and compute-kernel subagents in parallel, validates outputs, and writes a prioritized stakeholder report (analysis.md). Use when the user asks to follow the analysis orchestrator, run the agentic analysis workflow, run it from config <run.yaml>, analyze a trace, compare two traces, or mentions standalone or comparative TraceLens analysis.",
+          "source": "frontmatter",
+          "description_chars": 475,
+          "listing_chars": 506
+        },
+        "listing_name": "tracelens-analysis-orchestrator",
+        "ignored": [],
+        "findings": [
+          {
+            "level": "warn",
+            "code": "pipe-to-shell",
+            "message": "a download is piped into a shell or interpreter in evals/README.md (line 50); save the file, read it, then run it"
+          },
+          {
+            "level": "warn",
+            "code": "pipe-to-shell",
+            "message": "a download is piped into a shell or interpreter in evals/eval_scripts/run_pi_analysis_in_docker.sh (line 511, 514, 517); save the file, read it, then run it"
+          },
+          {
+            "level": "warn",
+            "code": "install-unpinned",
+            "message": "1 install name no version (pip pip); pin each as `pkg==1.2.3` (pip) or `pkg@1.2.3` (npm)"
+          },
+          {
+            "level": "warn",
+            "code": "bundle-file-unreferenced",
+            "message": "9 of 22 bundled scripts and documents are never named in SKILL.md or a document it names (agents/convolution-analyzer.md, agents/elementwise-analyzer.md, agents/gemm-analyzer.md, ...); no document names them. Name each one where it is used, or remove it"
+          },
+          {
+            "level": "note",
+            "code": "script-lint",
+            "message": "bundled-script lint: ruff 2 (S101 x2)"
+          }
+        ]
+      },
+      {
+        "name": "eval-post-processing",
+        "manifest_status": null,
+        "path": "/tmp/task5/amd__skills/skills/tracelens-analysis-orchestrator/evals/skills/eval-post-processing",
+        "relpath": "skills/tracelens-analysis-orchestrator/evals/skills/eval-post-processing",
+        "nested_in": "skills/tracelens-analysis-orchestrator",
+        "state": "error",
+        "error": "Skill 'eval-post-processing' (/tmp/task5/amd__skills/skills/tracelens-analysis-orchestrator/evals/skills/eval-post-processing/SKILL.md) has no frontmatter: the file does not start with a '---' line, so it has no name or description. Add a YAML block between two '---' lines.",
+        "disable_model_invocation": false,
+        "content_sha256": null,
+        "skill_sha256": "cda74afaab659baf1c7d3da624873110574db82ca7954a93f3da2dd391140b2b",
+        "dokimi_version": "0.2.0",
+        "duplicate_of": null,
+        "listing_chars": null,
+        "listing": {
+          "description": "<!--",
+          "source": "body",
+          "description_chars": 4,
+          "listing_chars": 24
+        },
+        "listing_name": null,
+        "ignored": [],
+        "findings": []
+      },
+      {
+        "name": "quality-llm-eval",
+        "manifest_status": null,
+        "path": "/tmp/task5/amd__skills/skills/tracelens-analysis-orchestrator/evals/skills/quality-llm-eval",
+        "relpath": "skills/tracelens-analysis-orchestrator/evals/skills/quality-llm-eval",
+        "nested_in": "skills/tracelens-analysis-orchestrator",
+        "state": "error",
+        "error": "Skill 'quality-llm-eval' (/tmp/task5/amd__skills/skills/tracelens-analysis-orchestrator/evals/skills/quality-llm-eval/SKILL.md) has no frontmatter: the file does not start with a '---' line, so it has no name or description. Add a YAML block between two '---' lines.",
+        "disable_model_invocation": false,
+        "content_sha256": null,
+        "skill_sha256": "2ac9957fda9eb845fbda5ecc916954ac6fe0efa58e4007af274618cd4b1e6e5d",
+        "dokimi_version": "0.2.0",
+        "duplicate_of": null,
+        "listing_chars": null,
+        "listing": {
+          "description": "<!--",
+          "source": "body",
+          "description_chars": 4,
+          "listing_chars": 20
+        },
+        "listing_name": null,
+        "ignored": [],
+        "findings": []
+      },
+      {
+        "name": "workflow-llm-eval",
+        "manifest_status": null,
+        "path": "/tmp/task5/amd__skills/skills/tracelens-analysis-orchestrator/evals/skills/workflow-llm-eval",
+        "relpath": "skills/tracelens-analysis-orchestrator/evals/skills/workflow-llm-eval",
+        "nested_in": "skills/tracelens-analysis-orchestrator",
+        "state": "error",
+        "error": "Skill 'workflow-llm-eval' (/tmp/task5/amd__skills/skills/tracelens-analysis-orchestrator/evals/skills/workflow-llm-eval/SKILL.md) has no frontmatter: the file does not start with a '---' line, so it has no name or description. Add a YAML block between two '---' lines.",
+        "disable_model_invocation": false,
+        "content_sha256": null,
+        "skill_sha256": "8ed612b7d334a5a542c05900fe4b1630321262f268c46fe980febfe444bd030c",
+        "dokimi_version": "0.2.0",
+        "duplicate_of": null,
+        "listing_chars": null,
+        "listing": {
+          "description": "<!--",
+          "source": "body",
+          "description_chars": 4,
+          "listing_chars": 21
+        },
+        "listing_name": null,
+        "ignored": [],
+        "findings": []
+      },
+      {
+        "name": "apu-memory-tuner",
+        "manifest_status": null,
+        "path": "/tmp/task5/amd__skills/staging/apu-memory-tuner",
+        "relpath": "staging/apu-memory-tuner",
+        "nested_in": null,
+        "state": "warn",
+        "error": null,
+        "disable_model_invocation": false,
+        "content_sha256": "7622962583e1a9be411a241b6415b3ce67374eeee569b17c53a90f715b53db5b",
+        "skill_sha256": "952cdcba458e447ee1429280ef85e53b271c1f94e310bb6de3ff1b15f6c6f86a",
+        "dokimi_version": "0.2.0",
+        "duplicate_of": null,
+        "listing_chars": 1022,
+        "listing": {
+          "description": "Inspects and tunes the shared-vs-dedicated memory split on AMD Ryzen APUs with unified memory (UMA) so larger LLMs and image-gen models fit on the iGPU, or so reserved GPU memory is returned to the CPU. Use when the user mentions Ryzen AI, Strix Halo / Strix Point / Krackan / Phoenix / Hawk Point, Ryzen AI Max, gfx1150 / gfx1151 / gfx1152, integrated Radeon, iGPU memory, UMA Frame Buffer Size, AMD Variable Graphics Memory, VGM, GTT, GART, TTM, pages_limit, amd-ttm, amd-debug-tools, \"shared GPU memory\", \"dedicated GPU memory\", carve-out, \"not enough VRAM\", \"out of VRAM\", \"GPU OOM\", llama.cpp on iGPU, ROCm on APU; or asks how much memory the iGPU can use, how to give the iGPU more memory, how to balance memory between CPU and GPU on UMA, or how to change the BIOS UMA reservation. Read-only diagnostics work everywhere; tuning runs automatically on Linux via `amd-ttm` and prints guided BIOS steps on Windows. Do not use for discrete Radeon cards, Intel iGPUs, or Apple Silicon -- it is APU-only.",
+          "source": "frontmatter",
+          "description_chars": 1004,
+          "listing_chars": 1020
+        },
+        "listing_name": "apu-memory-tuner",
+        "ignored": [],
+        "findings": [
+          {
+            "level": "warn",
+            "code": "bundle-file-unreferenced",
+            "message": "1 of 5 bundled scripts and documents are never named in SKILL.md or a document it names (skill-card.md); no document names them. Name each one where it is used, or remove it"
+          },
+          {
+            "level": "note",
+            "code": "script-lint",
+            "message": "bundled-script lint: ruff 3 (S603 x3)"
+          }
+        ]
+      }
+    ],
+    "tasks": [],
+    "rates": {
+      "repos": 1,
+      "skills": 29,
+      "states": {
+        "ok": {
+          "skills": 0,
+          "rate": 0.0,
+          "repo_rate": 0.0
+        },
+        "warn": {
+          "skills": 26,
+          "rate": 0.8966,
+          "repo_rate": 0.8966
+        },
+        "error": {
+          "skills": 3,
+          "rate": 0.1034,
+          "repo_rate": 0.1034
+        },
+        "skipped": {
+          "skills": 0,
+          "rate": 0.0,
+          "repo_rate": 0.0
+        },
+        "not_checked": {
+          "skills": 0,
+          "rate": 0.0,
+          "repo_rate": 0.0
+        }
+      },
+      "codes": {
+        "allowed-tools-unrestricted-bash": {
+          "skills": 5,
+          "rate": 0.1724,
+          "repo_rate": 0.1724
+        },
+        "body-too-large": {
+          "skills": 5,
+          "rate": 0.1724,
+          "repo_rate": 0.1724
+        },
+        "bundle-file-unreferenced": {
+          "skills": 26,
+          "rate": 0.8966,
+          "repo_rate": 0.8966
+        },
+        "description-no-when": {
+          "skills": 1,
+          "rate": 0.0345,
+          "repo_rate": 0.0345
+        },
+        "install-unpinned": {
+          "skills": 5,
+          "rate": 0.1724,
+          "repo_rate": 0.1724
+        },
+        "pipe-to-shell": {
+          "skills": 2,
+          "rate": 0.069,
+          "repo_rate": 0.069
+        },
+        "script-lint": {
+          "skills": 11,
+          "rate": 0.3793,
+          "repo_rate": 0.3793
+        }
+      }
+    },
+    "listing": {
+      "chars": 17439
+    },
+    "granularity": {
+      "hints_only": true,
+      "skills": 26,
+      "thresholds": {
+        "description_cosine_strong": 0.4,
+        "description_cosine_min": 0.2,
+        "trigger_vocab_jaccard_min": 0.15,
+        "trigger_jaccard_min": 0.6,
+        "trigger_min_words": 3,
+        "body_shingle_words": 8,
+        "body_jaccard_min": 0.15,
+        "section_min_words": 40,
+        "section_jaccard_min": 0.5,
+        "section_link_cosine": 0.1,
+        "code_min_lines": 3,
+        "code_shingle_tokens": 4,
+        "code_jaccard_min": 0.6,
+        "long_body_chars": 12000,
+        "disjoint_when_min": 3,
+        "split_min_signals": 2,
+        "merge_min_signals": 1
+      },
+      "merge": [
+        {
+          "a": "rocprof-compute-roofline",
+          "b": "rocprof-compute-speed-of-light",
+          "signals": [
+            "body-overlap",
+            "section-duplicate"
+          ],
+          "description_cosine": 0.372,
+          "trigger_jaccard": 0.114,
+          "shared_clauses": [],
+          "body_jaccard": 0.26,
+          "duplicated_sections": [
+            {
+              "a": "Before you start",
+              "b": "Before you start",
+              "jaccard": 1.0
+            }
+          ],
+          "duplicated_code_blocks": 0
+        },
+        {
+          "a": "rocprof-compute-kernel-bottleneck",
+          "b": "rocprof-compute-torch-trace",
+          "signals": [
+            "body-overlap",
+            "section-duplicate"
+          ],
+          "description_cosine": 0.242,
+          "trigger_jaccard": 0.043,
+          "shared_clauses": [],
+          "body_jaccard": 0.179,
+          "duplicated_sections": [
+            {
+              "a": "Before you start",
+              "b": "Before you start",
+              "jaccard": 1.0
+            }
+          ],
+          "duplicated_code_blocks": 0
+        },
+        {
+          "a": "rocprof-compute-memory",
+          "b": "rocprof-compute-roofline",
+          "signals": [
+            "body-overlap",
+            "section-duplicate"
+          ],
+          "description_cosine": 0.23,
+          "trigger_jaccard": 0.143,
+          "shared_clauses": [],
+          "body_jaccard": 0.248,
+          "duplicated_sections": [
+            {
+              "a": "Before you start",
+              "b": "Before you start",
+              "jaccard": 1.0
+            }
+          ],
+          "duplicated_code_blocks": 0
+        },
+        {
+          "a": "rocprof-compute-kernel-bottleneck",
+          "b": "rocprof-compute-roofline",
+          "signals": [
+            "body-overlap",
+            "section-duplicate"
+          ],
+          "description_cosine": 0.214,
+          "trigger_jaccard": 0.086,
+          "shared_clauses": [],
+          "body_jaccard": 0.187,
+          "duplicated_sections": [
+            {
+              "a": "Before you start",
+              "b": "Before you start",
+              "jaccard": 1.0
+            }
+          ],
+          "duplicated_code_blocks": 0
+        },
+        {
+          "a": "rocprof-compute-kernel-bottleneck",
+          "b": "rocprof-compute-speed-of-light",
+          "signals": [
+            "body-overlap",
+            "section-duplicate"
+          ],
+          "description_cosine": 0.211,
+          "trigger_jaccard": 0.071,
+          "shared_clauses": [],
+          "body_jaccard": 0.21,
+          "duplicated_sections": [
+            {
+              "a": "Before you start",
+              "b": "Before you start",
+              "jaccard": 1.0
+            }
+          ],
+          "duplicated_code_blocks": 0
+        },
+        {
+          "a": "rocprof-compute-kernel-bottleneck",
+          "b": "rocprof-compute-memory",
+          "signals": [
+            "body-overlap",
+            "section-duplicate"
+          ],
+          "description_cosine": 0.186,
+          "trigger_jaccard": 0.056,
+          "shared_clauses": [],
+          "body_jaccard": 0.199,
+          "duplicated_sections": [
+            {
+              "a": "Before you start",
+              "b": "Before you start",
+              "jaccard": 1.0
+            }
+          ],
+          "duplicated_code_blocks": 0
+        },
+        {
+          "a": "rocprof-compute-memory",
+          "b": "rocprof-compute-speed-of-light",
+          "signals": [
+            "body-overlap",
+            "section-duplicate"
+          ],
+          "description_cosine": 0.146,
+          "trigger_jaccard": 0.054,
+          "shared_clauses": [],
+          "body_jaccard": 0.313,
+          "duplicated_sections": [
+            {
+              "a": "Before you start",
+              "b": "Before you start",
+              "jaccard": 1.0
+            },
+            {
+              "a": "1. Start with the Memory Chart",
+              "b": "1. Get the panel",
+              "jaccard": 0.526
+            }
+          ],
+          "duplicated_code_blocks": 0
+        },
+        {
+          "a": "rocprof-compute-roofline",
+          "b": "rocprof-compute-torch-trace",
+          "signals": [
+            "body-overlap",
+            "section-duplicate"
+          ],
+          "description_cosine": 0.125,
+          "trigger_jaccard": 0.024,
+          "shared_clauses": [],
+          "body_jaccard": 0.213,
+          "duplicated_sections": [
+            {
+              "a": "Before you start",
+              "b": "Before you start",
+              "jaccard": 1.0
+            }
+          ],
+          "duplicated_code_blocks": 0
+        },
+        {
+          "a": "rocprof-compute-speed-of-light",
+          "b": "rocprof-compute-torch-trace",
+          "signals": [
+            "body-overlap",
+            "section-duplicate"
+          ],
+          "description_cosine": 0.1,
+          "trigger_jaccard": 0.043,
+          "shared_clauses": [],
+          "body_jaccard": 0.248,
+          "duplicated_sections": [
+            {
+              "a": "Before you start",
+              "b": "Before you start",
+              "jaccard": 1.0
+            }
+          ],
+          "duplicated_code_blocks": 0
+        },
+        {
+          "a": "rocprof-compute-memory",
+          "b": "rocprof-compute-torch-trace",
+          "signals": [
+            "body-overlap",
+            "section-duplicate"
+          ],
+          "description_cosine": 0.082,
+          "trigger_jaccard": 0.024,
+          "shared_clauses": [],
+          "body_jaccard": 0.237,
+          "duplicated_sections": [
+            {
+              "a": "Before you start",
+              "b": "Before you start",
+              "jaccard": 1.0
+            }
+          ],
+          "duplicated_code_blocks": 0
+        },
+        {
+          "a": "rocprof-compute-kernel-bottleneck",
+          "b": "rocprof-compute-pc-sampling",
+          "signals": [
+            "section-duplicate"
+          ],
+          "description_cosine": 0.27,
+          "trigger_jaccard": 0.086,
+          "shared_clauses": [],
+          "body_jaccard": 0.0,
+          "duplicated_sections": [
+            {
+              "a": "Before you start",
+              "b": "Before you start",
+              "jaccard": 1.0
+            }
+          ],
+          "duplicated_code_blocks": 0
+        },
+        {
+          "a": "rocprof-compute-pc-sampling",
+          "b": "rocprof-compute-roofline",
+          "signals": [
+            "section-duplicate"
+          ],
+          "description_cosine": 0.176,
+          "trigger_jaccard": 0.067,
+          "shared_clauses": [],
+          "body_jaccard": 0.0,
+          "duplicated_sections": [
+            {
+              "a": "Before you start",
+              "b": "Before you start",
+              "jaccard": 1.0
+            }
+          ],
+          "duplicated_code_blocks": 0
+        },
+        {
+          "a": "rocprof-compute-pc-sampling",
+          "b": "rocprof-compute-speed-of-light",
+          "signals": [
+            "section-duplicate"
+          ],
+          "description_cosine": 0.155,
+          "trigger_jaccard": 0.054,
+          "shared_clauses": [],
+          "body_jaccard": 0.0,
+          "duplicated_sections": [
+            {
+              "a": "Before you start",
+              "b": "Before you start",
+              "jaccard": 1.0
+            }
+          ],
+          "duplicated_code_blocks": 0
+        },
+        {
+          "a": "rocprof-compute-pc-sampling",
+          "b": "rocprof-compute-torch-trace",
+          "signals": [
+            "section-duplicate"
+          ],
+          "description_cosine": 0.141,
+          "trigger_jaccard": 0.105,
+          "shared_clauses": [],
+          "body_jaccard": 0.0,
+          "duplicated_sections": [
+            {
+              "a": "Before you start",
+              "b": "Before you start",
+              "jaccard": 1.0
+            }
+          ],
+          "duplicated_code_blocks": 0
+        },
+        {
+          "a": "rocprof-compute-memory",
+          "b": "rocprof-compute-pc-sampling",
+          "signals": [
+            "section-duplicate"
+          ],
+          "description_cosine": 0.087,
+          "trigger_jaccard": 0.067,
+          "shared_clauses": [],
+          "body_jaccard": 0.0,
+          "duplicated_sections": [
+            {
+              "a": "Before you start",
+              "b": "Before you start",
+              "jaccard": 1.0
+            }
+          ],
+          "duplicated_code_blocks": 0
+        }
+      ],
+      "split": [
+        {
+          "skill": "rocprof-compute-kernel-bottleneck",
+          "signals": [
+            "long-body",
+            "section-clusters"
+          ],
+          "body_chars": 12153,
+          "disjoint_when_clauses": 1,
+          "section_clusters": [
+            [
+              "Two sources of performance data",
+              "5. Narrow to a reason",
+              "9. When something looks wrong",
+              "1. Check the environment",
+              "8. Save a report",
+              "7. Compare two runs",
+              "4. Find the hot kernel",
+              "Before you start",
+              "3. Profile",
+              "2. Collect what you need before profiling"
+            ],
+            [
+              "6. Normalization"
+            ]
+          ]
+        }
+      ],
+      "next": {
+        "status": "planned",
+        "paid": true,
+        "argv": [
+          "dokimi",
+          "catalog",
+          "granularity",
+          "--root",
+          "/tmp/task5/amd__skills",
+          "--from-check",
+          "--model",
+          "haiku",
+          "--reps",
+          "3",
+          "--max-usd",
+          "21"
+        ],
+        "command": "dokimi catalog granularity --root /tmp/task5/amd__skills --from-check --model haiku --reps 3 --max-usd 21",
+        "est_usd": 10.5,
+        "estimate": "rough: scaled from the #424 PR family (4 skills, about $7)"
+      }
+    }
+  }
+}

@@ -1,0 +1,94 @@
+{
+  "source": "2d63484fd8cfee92618c79d2131d5e53822cb40f",
+  "dokimi": "cdec9bd9edf489ca551340282cd6041053cdb859",
+  "cwd": "/tmp/task5-engine/dokimi",
+  "commands": [
+    {
+      "check": "scan",
+      "argv": [
+        "python",
+        "cli.py",
+        "repo",
+        "scan",
+        "/tmp/task5/cursor__plugins",
+        "--json"
+      ],
+      "exit": 0,
+      "seconds": 0.79
+    },
+    {
+      "check": "inspect",
+      "argv": [
+        "python",
+        "cli.py",
+        "repo",
+        "inspect",
+        "/tmp/task5/cursor__plugins",
+        "--json"
+      ],
+      "exit": 0,
+      "seconds": 0.5
+    },
+    {
+      "check": "budget",
+      "argv": [
+        "python",
+        "cli.py",
+        "repo",
+        "budget",
+        "/tmp/task5/cursor__plugins",
+        "--json"
+      ],
+      "exit": 0,
+      "seconds": 0.524
+    },
+    {
+      "check": "formats",
+      "argv": [
+        "python",
+        "cli.py",
+        "catalog",
+        "formats",
+        "--root",
+        "/tmp/task5/cursor__plugins",
+        "--json"
+      ],
+      "exit": 0,
+      "seconds": 0.615
+    },
+    {
+      "check": "check",
+      "argv": [
+        "python",
+        "cli.py",
+        "catalog",
+        "check",
+        "--root",
+        "/tmp/task5/cursor__plugins",
+        "--kind",
+        "skills",
+        "--strict",
+        "--json"
+      ],
+      "exit": 1,
+      "seconds": 6.263
+    },
+    {
+      "check": "eval",
+      "argv": [
+        "python",
+        "cli.py",
+        "catalog",
+        "eval",
+        "/tmp/task5/cursor__plugins",
+        "--tier",
+        "static",
+        "--out-dir",
+        "/tmp/evidence/baseline/cursor__plugins/evaluation",
+        "--json"
+      ],
+      "exit": 1,
+      "seconds": 6.456
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+usage: dokimi subjects [-h] {run,evidence} ...
+
+positional arguments:
+  {run,evidence}
+    run           Run subject awareness matrix and write scorecard [paid]
+    evidence      Render a subject scorecard as a skill_evidence.v1 document
+                  (no model calls) [free]
+
+options:
+  -h, --help      show this help message and exit

@@ -1,0 +1,21 @@
+usage: dokimi trace [-h] {inspect,consistency,prefilter} ...
+
+positional arguments:
+  {inspect,consistency,prefilter}
+    inspect             Prompt size at every model call of a Claude Code
+                        stream-json trace: what start-up loaded, how the
+                        history grew, compactions, which tool results weighed
+                        most, failed and repeated tool calls. Several traces
+                        print as one comparison table. [free]
+    consistency         Repeated runs of one task, read from their stream-json
+                        traces: result stability (success, pass@k, pass^k),
+                        path stability (tool mix JSD, order and action edit
+                        distance, resource spread), strategy groups, and
+                        conformance to an optional process contract. [free]
+    prefilter           Which rules of an AGENTS.md or CLAUDE.md the sessions
+                        triggered, acted on and were corrected on, read from
+                        Claude Code session logs: a ranked list of candidates
+                        for ablation, not verdicts. No LLM call. [free]
+
+options:
+  -h, --help            show this help message and exit

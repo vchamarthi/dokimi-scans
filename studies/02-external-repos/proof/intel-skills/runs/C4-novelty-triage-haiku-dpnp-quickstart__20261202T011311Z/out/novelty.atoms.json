@@ -1,0 +1,2492 @@
+{
+  "extractor": "opus",
+  "extractor_provider": "claude-cli",
+  "cap": 25,
+  "bundle": {
+    "include_resources": false,
+    "n_files": 1,
+    "entry_point_words": 1291,
+    "resource_words_measured": 0,
+    "resource_words_on_disk": 932,
+    "unreadable_files": 0,
+    "policy_excluded_words": 601,
+    "excluded": [
+      {
+        "path": "evals/evals.json",
+        "role": "eval",
+        "words": 293,
+        "reason": "role not measured by default (pass --resource-roles eval to include it)",
+        "kind": "policy"
+      },
+      {
+        "path": "evals/trigger_eval_set.json",
+        "role": "eval",
+        "words": 308,
+        "reason": "role not measured by default (pass --resource-roles eval to include it)",
+        "kind": "policy"
+      },
+      {
+        "path": "references/official-sources.md",
+        "role": "reference",
+        "words": 331,
+        "reason": "resources not requested",
+        "kind": "not_requested"
+      }
+    ],
+    "coverage_basis": "readable",
+    "artifact_name": "dpnp-quickstart",
+    "artifact_ref": "skill:<checkouts>/intel-skills/skills/dpnp-quickstart",
+    "measured_digest": "sha256:4bd058f076a18268f09dc029707d45b642284480970dbd3548da149fbc30b249",
+    "outside_share": 0.4193,
+    "measurable_outside_share": 0.2041,
+    "measured_share": 0.7959,
+    "unmeasured_words": 331,
+    "max_file_words": 4000,
+    "max_total_words": 20000,
+    "resource_roles": [
+      "reference",
+      "pattern",
+      "script",
+      "template",
+      "trigger",
+      "data",
+      "top",
+      "other"
+    ],
+    "roles": {},
+    "files": [
+      {
+        "path": "SKILL.md",
+        "role": "entry_point",
+        "words": 1291,
+        "start": 0,
+        "end": 8865,
+        "sha256": "sha256:c0f460f22f1d334e78cc84ac2dedbe088a2821374bb79ef1f520e0143683e253"
+      }
+    ]
+  },
+  "extraction": {
+    "unread_span_ids": [],
+    "unread_tokens": 0,
+    "unparseable_span_ids": [],
+    "unusable_span_ids": [],
+    "retried_batches": 0,
+    "calls": 3,
+    "batches": 3,
+    "last_error": "",
+    "reached": null,
+    "sampled": {
+      "atoms": 25,
+      "of": 81,
+      "rule": "cap-spread"
+    }
+  },
+  "atoms": [
+    {
+      "id": "a3d122848b3",
+      "statement": "dpnp mirrors the NumPy API over SYCL device memory.",
+      "question": "What API does dpnp mirror, and over what kind of memory?",
+      "answer": "The NumPy API, over SYCL device memory.",
+      "kind": "proposition",
+      "tags": [
+        "public"
+      ],
+      "span_ids": [
+        "s0003"
+      ],
+      "faithfulness": "unchecked"
+    },
+    {
+      "id": "a7e858e8954",
+      "statement": "dpnp runs NumPy-style array operations on Intel CPUs and GPUs.",
+      "question": "On what hardware does dpnp run NumPy-style array operations?",
+      "answer": "Intel CPUs and GPUs.",
+      "kind": "proposition",
+      "tags": [
+        "public"
+      ],
+      "span_ids": [
+        "s0003"
+      ],
+      "faithfulness": "unchecked"
+    },
+    {
+      "id": "a1d940134ac",
+      "statement": "SYCL device selection for dpnp is done with dpctl.",
+      "question": "Which package is used for SYCL device selection with dpnp?",
+      "answer": "dpctl",
+      "kind": "proposition",
+      "tags": [
+        "public"
+      ],
+      "span_ids": [
+        "s0004"
+      ],
+      "faithfulness": "unchecked"
+    },
+    {
+      "id": "a3cc1e191e9",
+      "statement": "Prefer dpnp over plain NumPy when arrays are large and the work is math-heavy on Intel hardware.",
+      "question": "When should dpnp be preferred over plain NumPy?",
+      "answer": "When the arrays are large and the work is math-heavy on Intel hardware.",
+      "kind": "proposition",
+      "tags": [
+        "public",
+        "routing"
+      ],
+      "span_ids": [
+        "s0005"
+      ],
+      "faithfulness": "unchecked"
+    },
+    {
+      "id": "afe06cec919",
+      "statement": "Prefer plain NumPy over dpnp when arrays are small, because dpnp has dispatch overhead that a small array cannot amortize.",
+      "question": "Why should plain NumPy be preferred over dpnp for small arrays?",
+      "answer": "dpnp has dispatch overhead that a small array cannot amortize.",
+      "kind": "proposition",
+      "tags": [
+        "public",
+        "negative_constraint"
+      ],
+      "span_ids": [
+        "s0006"
+      ],
+      "faithfulness": "unchecked"
+    },
+    {
+      "id": "a515b3f147a",
+      "statement": "Porting a whole NumPy or CuPy codebase to dpnp is handled by the dpnp-migration skill.",
+      "question": "Which skill handles porting a whole NumPy or CuPy codebase to dpnp?",
+      "answer": "dpnp-migration",
+      "kind": "edge",
+      "tags": [
+        "local",
+        "routing"
+      ],
+      "span_ids": [
+        "s0014"
+      ],
+      "faithfulness": "unchecked"
+    },
+    {
+      "id": "a128b5597d8",
+      "statement": "Checking which NumPy calls dpnp implements is handled by the dpnp-migration skill.",
+      "question": "Which skill handles checking which NumPy calls dpnp implements?",
+      "answer": "dpnp-migration",
+      "kind": "edge",
+      "tags": [
+        "local",
+        "routing"
+      ],
+      "span_ids": [
+        "s0014"
+      ],
+      "faithfulness": "unchecked"
+    },
+    {
+      "id": "a19ebbca752",
+      "statement": "An error appearing after a port to dpnp, such as a NumPy API dpnp does not implement, is handled by the dpnp-troubleshooting skill.",
+      "question": "Which skill handles errors that appear after porting to dpnp, such as an unimplemented NumPy API?",
+      "answer": "dpnp-troubleshooting",
+      "kind": "edge",
+      "tags": [
+        "local",
+        "routing"
+      ],
+      "span_ids": [
+        "s0014"
+      ],
+      "faithfulness": "unchecked"
+    },
+    {
+      "id": "a1856ca7e59",
+      "statement": "Use dpnp for large arrays of more than 10,000 elements.",
+      "question": "Above what array size is dpnp recommended?",
+      "answer": ">10,000 elements",
+      "kind": "proposition",
+      "tags": [
+        "public",
+        "rare_critical"
+      ],
+      "span_ids": [
+        "s0016"
+      ],
+      "faithfulness": "unchecked"
+    },
+    {
+      "id": "ac9431efa4b",
+      "statement": "Use dpnp for math-heavy operations such as linear algebra, FFT, and reductions.",
+      "question": "What kinds of operations are suited to dpnp?",
+      "answer": "Math-heavy operations: linear algebra, FFT, reductions.",
+      "kind": "proposition",
+      "tags": [
+        "public"
+      ],
+      "span_ids": [
+        "s0017"
+      ],
+      "faithfulness": "unchecked"
+    },
+    {
+      "id": "a4dba4bf5ac",
+      "statement": "Use dpnp for Intel CPU/GPU acceleration.",
+      "question": "What hardware acceleration is dpnp used for?",
+      "answer": "Intel CPU/GPU acceleration.",
+      "kind": "proposition",
+      "tags": [
+        "public"
+      ],
+      "span_ids": [
+        "s0018"
+      ],
+      "faithfulness": "unchecked"
+    },
+    {
+      "id": "a12d7eaa51d",
+      "statement": "Do not use dpnp for small arrays of fewer than 1,000 elements; stick with NumPy.",
+      "question": "Below what array size should NumPy be used instead of dpnp?",
+      "answer": "<1,000 elements",
+      "kind": "proposition",
+      "tags": [
+        "public",
+        "negative_constraint",
+        "rare_critical"
+      ],
+      "span_ids": [
+        "s0020"
+      ],
+      "faithfulness": "unchecked"
+    },
+    {
+      "id": "a276b4e421f",
+      "statement": "Do not use dpnp for I/O operations; stick with NumPy.",
+      "question": "Should dpnp be used for I/O operations?",
+      "answer": "No; stick with NumPy.",
+      "kind": "proposition",
+      "tags": [
+        "public",
+        "negative_constraint"
+      ],
+      "span_ids": [
+        "s0021"
+      ],
+      "faithfulness": "unchecked"
+    },
+    {
+      "id": "a385f24fa94",
+      "statement": "Do not use dpnp for APIs not yet implemented in dpnp; stick with NumPy.",
+      "question": "What should be used for APIs not yet implemented in dpnp?",
+      "answer": "NumPy.",
+      "kind": "proposition",
+      "tags": [
+        "public",
+        "negative_constraint"
+      ],
+      "span_ids": [
+        "s0022"
+      ],
+      "faithfulness": "unchecked"
+    },
+    {
+      "id": "ac0f3131095",
+      "statement": "Run the environment check first, before changing any user code.",
+      "question": "When should the dpnp environment check be run relative to changing user code?",
+      "answer": "First, before changing any user code.",
+      "kind": "contract",
+      "tags": [
+        "local",
+        "procedural"
+      ],
+      "span_ids": [
+        "s0024"
+      ],
+      "faithfulness": "unchecked"
+    },
+    {
+      "id": "a564bc91f0b",
+      "statement": "Conda is the officially recommended installation method for dpnp.",
+      "question": "What is the officially recommended way to install dpnp?",
+      "answer": "Conda.",
+      "kind": "proposition",
+      "tags": [
+        "public"
+      ],
+      "span_ids": [
+        "s0025"
+      ],
+      "faithfulness": "unchecked"
+    },
+    {
+      "id": "accf8971d06",
+      "statement": "dpnp is installed with conda using: conda install -c https://software.repos.intel.com/python/conda -c conda-forge --override-channels dpnp",
+      "question": "What conda command installs dpnp?",
+      "answer": "conda install -c https://software.repos.intel.com/python/conda -c conda-forge --override-channels dpnp",
+      "kind": "example",
+      "tags": [
+        "public",
+        "procedural"
+      ],
+      "span_ids": [
+        "s0025"
+      ],
+      "faithfulness": "unchecked"
+    },
+    {
+      "id": "a4367b5c752",
+      "statement": "dpnp can alternatively be installed with pip install dpnp, which may have native dependency issues.",
+      "question": "What is the caveat of installing dpnp with pip?",
+      "answer": "It may have native dependency issues.",
+      "kind": "proposition",
+      "tags": [
+        "public"
+      ],
+      "span_ids": [
+        "s0025"
+      ],
+      "faithfulness": "unchecked"
+    },
+    {
+      "id": "a043282d07b",
+      "statement": "The dpnp installation is verified with: python -c \"import dpnp; print(dpnp.__version__)\"",
+      "question": "What command verifies a dpnp installation?",
+      "answer": "python -c \"import dpnp; print(dpnp.__version__)\"",
+      "kind": "example",
+      "tags": [
+        "public",
+        "procedural"
+      ],
+      "span_ids": [
+        "s0025"
+      ],
+      "faithfulness": "unchecked"
+    },
+    {
+      "id": "ad1463adbd8",
+      "statement": "dpctl.select_default_device() returns the default SYCL device that arrays will be placed on.",
+      "question": "Which dpctl function reports the default SYCL device that dpnp arrays will land on?",
+      "answer": "dpctl.select_default_device()",
+      "kind": "proposition",
+      "tags": [
+        "public",
+        "procedural"
+      ],
+      "span_ids": [
+        "s0026",
+        "s0027"
+      ],
+      "faithfulness": "unchecked"
+    },
+    {
+      "id": "a944b3304ac",
+      "statement": "A dpnp array's device can be inspected via its sycl_device attribute.",
+      "question": "Which attribute of a dpnp array shows the SYCL device it is allocated on?",
+      "answer": "x.sycl_device",
+      "kind": "proposition",
+      "tags": [
+        "public"
+      ],
+      "span_ids": [
+        "s0027",
+        "s0050"
+      ],
+      "faithfulness": "unchecked"
+    },
+    {
+      "id": "a3638cb40e7",
+      "statement": "Do not claim GPU execution if the printed device is a CPU device.",
+      "question": "If printing a dpnp array's sycl_device shows a CPU device, may you claim the code runs on the GPU?",
+      "answer": "No; do not claim GPU execution when the output shows a CPU device.",
+      "kind": "contract",
+      "tags": [
+        "negative_constraint",
+        "evidence"
+      ],
+      "span_ids": [
+        "s0028",
+        "s0029"
+      ],
+      "faithfulness": "unchecked"
+    },
+    {
+      "id": "a88d13930b7",
+      "statement": "The default SYCL device is the GPU only when a GPU is visible.",
+      "question": "When is the GPU the default SYCL device for dpnp?",
+      "answer": "Only when a GPU is visible to the SYCL runtime.",
+      "kind": "proposition",
+      "tags": [
+        "public",
+        "rare_critical"
+      ],
+      "span_ids": [
+        "s0029"
+      ],
+      "faithfulness": "unchecked"
+    },
+    {
+      "id": "a7e6109b8e8",
+      "statement": "dpnp is a drop-in NumPy replacement for the API it covers, used via `import dpnp as np`.",
+      "question": "How do you use dpnp as a drop-in NumPy replacement?",
+      "answer": "Swap the import to `import dpnp as np`; it is drop-in for the covered API.",
+      "kind": "proposition",
+      "tags": [
+        "public",
+        "procedural"
+      ],
+      "span_ids": [
+        "s0032",
+        "s0033"
+      ],
+      "faithfulness": "unchecked"
+    },
+    {
+      "id": "ad538620019",
+      "statement": "In dpnp, array creation, reductions, and linear algebra keep their NumPy spelling (e.g., zeros, ones, linspace, sum, mean, std, dot, random.randn).",
+      "question": "Do dpnp array creation, reduction, and linear algebra functions use the same names as NumPy?",
+      "answer": "Yes; they keep their NumPy spelling (e.g., zeros, ones, linspace, sum, mean, std, dot, random.randn).",
+      "kind": "proposition",
+      "tags": [
+        "public"
+      ],
+      "span_ids": [
+        "s0034",
+        "s0035"
+      ],
+      "faithfulness": "unchecked"
+    },
+    {
+      "id": "a7001fe24c2",
+      "statement": "dpnp implements only a subset of NumPy.",
+      "question": "Does dpnp implement the full NumPy API?",
+      "answer": "No; it implements a subset of NumPy.",
+      "kind": "proposition",
+      "tags": [
+        "public",
+        "negative_constraint"
+      ],
+      "span_ids": [
+        "s0036"
+      ],
+      "faithfulness": "unchecked"
+    },
+    {
+      "id": "acf6d429dcd",
+      "statement": "dpnp API coverage is per-parameter, not just per-function.",
+      "question": "Is dpnp's NumPy API coverage defined per function only?",
+      "answer": "No; coverage is per-parameter, not just per-function.",
+      "kind": "proposition",
+      "tags": [
+        "public",
+        "rare_critical"
+      ],
+      "span_ids": [
+        "s0036"
+      ],
+      "faithfulness": "unchecked"
+    },
+    {
+      "id": "a8bb730954d",
+      "statement": "To check whether dpnp covers an API, use dir(dpnp) or the documentation.",
+      "question": "How can you check whether dpnp supports a given NumPy function?",
+      "answer": "Check with dir(dpnp) or the dpnp documentation.",
+      "kind": "proposition",
+      "tags": [
+        "public",
+        "procedural"
+      ],
+      "span_ids": [
+        "s0036"
+      ],
+      "faithfulness": "unchecked"
+    },
+    {
+      "id": "aa40fab1305",
+      "statement": "A fallback for uncovered dpnp APIs should catch NotImplementedError, AttributeError, and TypeError.",
+      "question": "Which exceptions should a fallback wrapper around a dpnp call catch to fall back to NumPy?",
+      "answer": "NotImplementedError, AttributeError, and TypeError.",
+      "kind": "example",
+      "tags": [
+        "public",
+        "procedural"
+      ],
+      "span_ids": [
+        "s0037"
+      ],
+      "faithfulness": "unchecked"
+    },
+    {
+      "id": "a413d1124ed",
+      "statement": "In the fallback, if the input is a dpnp.ndarray, convert with dpnp.asnumpy, compute with NumPy, then return dpnp.asarray(..., sycl_queue=x.sycl_queue).",
+      "question": "When falling back to NumPy for a dpnp array input, how should the result be returned?",
+      "answer": "Compute on dpnp.asnumpy(x) with NumPy, then wrap with dpnp.asarray(result, sycl_queue=x.sycl_queue).",
+      "kind": "example",
+      "tags": [
+        "public",
+        "procedural"
+      ],
+      "span_ids": [
+        "s0037"
+      ],
+      "faithfulness": "unchecked"
+    },
+    {
+      "id": "adee4230989",
+      "statement": "AttributeError covers the case where dpnp lacks a function altogether.",
+      "question": "Which exception is raised when calling a function that dpnp does not provide at all?",
+      "answer": "AttributeError.",
+      "kind": "proposition",
+      "tags": [
+        "public"
+      ],
+      "span_ids": [
+        "s0038"
+      ],
+      "faithfulness": "unchecked"
+    },
+    {
+      "id": "a3c68551b8a",
+      "statement": "Putting the NumPy fallback result back on x's queue lets it combine with x as the dpnp result would.",
+      "question": "Why should a NumPy fallback result be placed back on the input dpnp array's sycl_queue?",
+      "answer": "So it combines with x just as the dpnp result would.",
+      "kind": "proposition",
+      "tags": [
+        "public"
+      ],
+      "span_ids": [
+        "s0039"
+      ],
+      "faithfulness": "unchecked"
+    },
+    {
+      "id": "ab323419ccc",
+      "statement": "Convert dpnp arrays to NumPy at API boundaries, not inside loops.",
+      "question": "Where should dpnp-to-NumPy conversions happen?",
+      "answer": "At API boundaries, not inside loops.",
+      "kind": "contract",
+      "tags": [
+        "negative_constraint",
+        "procedural"
+      ],
+      "span_ids": [
+        "s0040"
+      ],
+      "faithfulness": "unchecked"
+    },
+    {
+      "id": "a9a36c9ffd1",
+      "statement": "dpnp.asnumpy() converts a dpnp array to a NumPy array for downstream libraries.",
+      "question": "Which function converts a dpnp array to a NumPy array?",
+      "answer": "dpnp.asnumpy()",
+      "kind": "proposition",
+      "tags": [
+        "public"
+      ],
+      "span_ids": [
+        "s0040"
+      ],
+      "faithfulness": "unchecked"
+    },
+    {
+      "id": "a442b1dd4f4",
+      "statement": "Pandas, scikit-learn, and many NumPy-based libraries usually expect NumPy arrays.",
+      "question": "Do pandas and scikit-learn generally accept dpnp arrays directly?",
+      "answer": "They usually expect NumPy arrays; convert once with asnumpy() before calling them.",
+      "kind": "proposition",
+      "tags": [
+        "public"
+      ],
+      "span_ids": [
+        "s0040"
+      ],
+      "faithfulness": "unchecked"
+    },
+    {
+      "id": "a552dc33c5b",
+      "statement": "Repeated device-to-host copies inside tight loops can erase acceleration gains.",
+      "question": "What is the risk of repeated device-to-host copies inside tight loops with dpnp?",
+      "answer": "They can erase acceleration gains.",
+      "kind": "proposition",
+      "tags": [
+        "public"
+      ],
+      "span_ids": [
+        "s0040"
+      ],
+      "faithfulness": "unchecked"
+    },
+    {
+      "id": "aecc244542a",
+      "statement": "dpnp has no ambient current-device setting and no context manager for device selection; placement is an argument at construction.",
+      "question": "Does dpnp provide a context manager or global current-device setting to choose the device?",
+      "answer": "No; there is no ambient current-device setting or context manager \u2014 placement is an argument at array construction.",
+      "kind": "proposition",
+      "tags": [
+        "public",
+        "negative_constraint",
+        "rare_critical"
+      ],
+      "span_ids": [
+        "s0041"
+      ],
+      "faithfulness": "unchecked"
+    },
+    {
+      "id": "aaa06ac05f9",
+      "statement": "Device allocation can be pinned with the device= argument or by reusing an existing array's queue via sycl_queue=.",
+      "question": "How do you pin which device a dpnp array is allocated on?",
+      "answer": "Pass device= (e.g., device=\"cpu\") or reuse an existing array's queue with sycl_queue=x.sycl_queue.",
+      "kind": "proposition",
+      "tags": [
+        "public",
+        "procedural"
+      ],
+      "span_ids": [
+        "s0041",
+        "s0042"
+      ],
+      "faithfulness": "unchecked"
+    },
+    {
+      "id": "acd87943e8d",
+      "statement": "Visible SYCL devices can be listed with [d.filter_string for d in dpctl.get_devices()].",
+      "question": "How can you list the filter strings of visible SYCL devices with dpctl?",
+      "answer": "[d.filter_string for d in dpctl.get_devices()]",
+      "kind": "example",
+      "tags": [
+        "public",
+        "procedural"
+      ],
+      "span_ids": [
+        "s0042"
+      ],
+      "faithfulness": "unchecked"
+    },
+    {
+      "id": "a6205470d1b",
+      "statement": "Setting ONEAPI_DEVICE_SELECTOR before a program starts restricts the whole program's devices without code changes.",
+      "question": "How can you restrict which SYCL devices a whole dpnp program uses without changing its code?",
+      "answer": "Set ONEAPI_DEVICE_SELECTOR before the program starts.",
+      "kind": "proposition",
+      "tags": [
+        "public",
+        "procedural"
+      ],
+      "span_ids": [
+        "s0043"
+      ],
+      "faithfulness": "unchecked"
+    },
+    {
+      "id": "a589747c831",
+      "statement": "With ONEAPI_DEVICE_SELECTOR set, the SYCL runtime only sees the named devices, so the default device and every device= lookup resolve among them.",
+      "question": "How does ONEAPI_DEVICE_SELECTOR affect the default device and device= lookups?",
+      "answer": "The runtime only sees the selected devices, so both resolve among those devices only.",
+      "kind": "proposition",
+      "tags": [
+        "public"
+      ],
+      "span_ids": [
+        "s0044"
+      ],
+      "faithfulness": "unchecked"
+    },
+    {
+      "id": "a3afb758f65",
+      "statement": "ONEAPI_DEVICE_SELECTOR='*:cpu' restricts to CPU only.",
+      "question": "What ONEAPI_DEVICE_SELECTOR value restricts a program to CPU devices only?",
+      "answer": "'*:cpu'",
+      "kind": "example",
+      "tags": [
+        "public"
+      ],
+      "span_ids": [
+        "s0045"
+      ],
+      "faithfulness": "unchecked"
+    },
+    {
+      "id": "a31c4a96591",
+      "statement": "ONEAPI_DEVICE_SELECTOR=level_zero:1 restricts to the second Level Zero device only.",
+      "question": "What does ONEAPI_DEVICE_SELECTOR=level_zero:1 select?",
+      "answer": "Only the second Level Zero device.",
+      "kind": "example",
+      "tags": [
+        "public"
+      ],
+      "span_ids": [
+        "s0045"
+      ],
+      "faithfulness": "unchecked"
+    },
+    {
+      "id": "ac3191475e5",
+      "statement": "Write the CPU selector as '*:cpu', not opencl:cpu; after pip install dpnp, naming the OpenCL backend can leave no device at all.",
+      "question": "After pip install dpnp, why should the CPU selector be '*:cpu' rather than opencl:cpu?",
+      "answer": "Naming the OpenCL backend (opencl:cpu) can leave no device at all.",
+      "kind": "contract",
+      "tags": [
+        "public",
+        "negative_constraint",
+        "rare_critical"
+      ],
+      "span_ids": [
+        "s0046"
+      ],
+      "faithfulness": "unchecked"
+    },
+    {
+      "id": "a85d85d0382",
+      "statement": "dpctl.get_devices() works wherever dpnp imports, while sycl-ls is often missing from pip installs.",
+      "question": "Why prefer dpctl.get_devices() over sycl-ls to check visible devices in a pip-installed dpnp environment?",
+      "answer": "dpctl.get_devices() works wherever dpnp imports; sycl-ls is often missing from pip installs.",
+      "kind": "proposition",
+      "tags": [
+        "public"
+      ],
+      "span_ids": [
+        "s0047"
+      ],
+      "faithfulness": "unchecked"
+    },
+    {
+      "id": "a1b1be5d7a6",
+      "statement": "ONEAPI_DEVICE_SELECTOR replaced the older SYCL_DEVICE_FILTER, which no longer has an effect on current runtimes.",
+      "question": "Does SYCL_DEVICE_FILTER still restrict devices on current SYCL runtimes?",
+      "answer": "No; it was replaced by ONEAPI_DEVICE_SELECTOR and no longer has an effect.",
+      "kind": "proposition",
+      "tags": [
+        "public",
+        "version_bound",
+        "temporal",
+        "negative_constraint"
+      ],
+      "span_ids": [
+        "s0048"
+      ],
+      "faithfulness": "unchecked"
+    },
+    {
+      "id": "a1b523c32d5",
+      "statement": "Code that may run under a selector should name a device by type (device=\"gpu\") rather than by index, since visible devices may not keep their numbers.",
+      "question": "When code may run under ONEAPI_DEVICE_SELECTOR, should devices be named by index or by type?",
+      "answer": "By type (e.g., device=\"gpu\"), since visible devices may not keep their index numbers.",
+      "kind": "contract",
+      "tags": [
+        "public",
+        "negative_constraint"
+      ],
+      "span_ids": [
+        "s0049"
+      ],
+      "faithfulness": "unchecked"
+    },
+    {
+      "id": "a009bec82b1",
+      "statement": "Print x.sycl_device once to confirm the device selector took effect.",
+      "question": "How can you confirm that ONEAPI_DEVICE_SELECTOR took effect in a dpnp program?",
+      "answer": "Print an array's x.sycl_device once.",
+      "kind": "proposition",
+      "tags": [
+        "public",
+        "procedural",
+        "evidence"
+      ],
+      "span_ids": [
+        "s0050"
+      ],
+      "faithfulness": "unchecked"
+    },
+    {
+      "id": "a530c01074c",
+      "statement": "For critical math, validate dpnp results against NumPy with `numpy.testing.assert_allclose()` before making any performance claim.",
+      "question": "What function should be used to validate critical dpnp math against NumPy before making a performance claim?",
+      "answer": "`numpy.testing.assert_allclose()`",
+      "kind": "proposition",
+      "tags": [
+        "procedural"
+      ],
+      "span_ids": [
+        "s0051"
+      ],
+      "faithfulness": "unchecked"
+    },
+    {
+      "id": "aba1c948e26",
+      "statement": "Correctness should be validated before performance is measured or claimed.",
+      "question": "When working with dpnp, which comes first: validating results against NumPy or measuring performance?",
+      "answer": "Validate first, then measure.",
+      "kind": "proposition",
+      "tags": [
+        "procedural"
+      ],
+      "span_ids": [
+        "s0051"
+      ],
+      "faithfulness": "unchecked"
+    },
+    {
+      "id": "a75c66a20a2",
+      "statement": "No verified benchmark numbers ship with the dpnp skill yet.",
+      "question": "Does the dpnp usage skill ship with verified benchmark numbers?",
+      "answer": "No, not yet.",
+      "kind": "proposition",
+      "tags": [
+        "local",
+        "temporal",
+        "negative_constraint"
+      ],
+      "span_ids": [
+        "s0053"
+      ],
+      "faithfulness": "unchecked"
+    },
+    {
+      "id": "a2ff9dc05e5",
+      "statement": "Do not state a dpnp speedup that measurement in the user's own environment does not support.",
+      "question": "When may a dpnp speedup over NumPy be stated?",
+      "answer": "Only when measurement in the user's own environment supports it.",
+      "kind": "contract",
+      "tags": [
+        "negative_constraint",
+        "rare_critical"
+      ],
+      "span_ids": [
+        "s0054"
+      ],
+      "faithfulness": "unchecked"
+    },
+    {
+      "id": "a63bb030e13",
+      "statement": "When benchmarking dpnp, warm up once before timing to avoid measuring first-run compilation.",
+      "question": "Why should dpnp code be run once before timing it?",
+      "answer": "To avoid measuring first-run compilation.",
+      "kind": "proposition",
+      "tags": [
+        "procedural"
+      ],
+      "span_ids": [
+        "s0056"
+      ],
+      "faithfulness": "unchecked"
+    },
+    {
+      "id": "ad9ecf7d739",
+      "statement": "dpnp performs JIT compilation on first execution, so the first run is slow.",
+      "question": "Why is the first execution of a dpnp operation slow?",
+      "answer": "JIT compilation happens on first execution.",
+      "kind": "proposition",
+      "tags": [],
+      "span_ids": [
+        "s0061",
+        "s0056"
+      ],
+      "faithfulness": "unchecked"
+    },
+    {
+      "id": "a39f2db62b9",
+      "statement": "When timing dpnp, time the second run rather than the first.",
+      "question": "Which run of a dpnp operation should be timed?",
+      "answer": "The second run.",
+      "kind": "proposition",
+      "tags": [
+        "procedural"
+      ],
+      "span_ids": [
+        "s0061"
+      ],
+      "faithfulness": "unchecked"
+    },
+    {
+      "id": "ae925eb0a39",
+      "statement": "dpnp kernels are submitted asynchronously.",
+      "question": "Are dpnp kernels submitted synchronously or asynchronously?",
+      "answer": "Asynchronously.",
+      "kind": "proposition",
+      "tags": [],
+      "span_ids": [
+        "s0057"
+      ],
+      "faithfulness": "unchecked"
+    },
+    {
+      "id": "a1cc62f4fb6",
+      "statement": "Before stopping a timer on dpnp work, call `result.sycl_queue.wait()` to wait for the device.",
+      "question": "What call waits for the device before stopping a timer on dpnp work?",
+      "answer": "`result.sycl_queue.wait()`",
+      "kind": "proposition",
+      "tags": [
+        "procedural",
+        "rare_critical"
+      ],
+      "span_ids": [
+        "s0057"
+      ],
+      "faithfulness": "unchecked"
+    },
+    {
+      "id": "af6dc65cffd",
+      "statement": "Copying a dpnp result to the host with `dpnp.asnumpy()` waits for the kernels itself, so no extra wait is needed.",
+      "question": "Does code that ends with `dpnp.asnumpy()` need an explicit `sycl_queue.wait()` before stopping the timer?",
+      "answer": "No; the copy waits for the kernels itself.",
+      "kind": "proposition",
+      "tags": [],
+      "span_ids": [
+        "s0057"
+      ],
+      "faithfulness": "unchecked"
+    },
+    {
+      "id": "a0335403a7f",
+      "statement": "Printing a dpnp result or converting it to a Python number or list (`float()`, `.item()`, `.tolist()`) waits for the kernels, so no extra wait is needed.",
+      "question": "Does converting a dpnp result with `float()`, `.item()` or `.tolist()`, or printing it, require an extra device wait before stopping a timer?",
+      "answer": "No; that copy waits for the kernels itself.",
+      "kind": "proposition",
+      "tags": [],
+      "span_ids": [
+        "s0057"
+      ],
+      "faithfulness": "unchecked"
+    },
+    {
+      "id": "acbbffc9abe",
+      "statement": "NumPy does not implicitly copy a dpnp array to the host.",
+      "question": "Does NumPy implicitly copy a dpnp array to the host?",
+      "answer": "No.",
+      "kind": "proposition",
+      "tags": [
+        "negative_constraint"
+      ],
+      "span_ids": [
+        "s0057"
+      ],
+      "faithfulness": "unchecked"
+    },
+    {
+      "id": "a9c684d7dbc",
+      "statement": "A NumPy call that converts a dpnp array argument to a NumPy array, such as saving it to a file, raises `TypeError`.",
+      "question": "What happens when a dpnp array is passed to a NumPy call that converts its argument to a NumPy array, such as saving it to a file?",
+      "answer": "It raises `TypeError`.",
+      "kind": "edge",
+      "tags": [
+        "rare_critical"
+      ],
+      "span_ids": [
+        "s0057"
+      ],
+      "faithfulness": "unchecked"
+    },
+    {
+      "id": "a31d3438894",
+      "statement": "When benchmarking dpnp, compare against NumPy with the same inputs and dtype.",
+      "question": "What must match when comparing dpnp performance against NumPy?",
+      "answer": "The same inputs and dtype.",
+      "kind": "proposition",
+      "tags": [
+        "procedural"
+      ],
+      "span_ids": [
+        "s0058"
+      ],
+      "faithfulness": "unchecked"
+    },
+    {
+      "id": "a2bc724b1c6",
+      "statement": "Profile dpnp pipelines end-to-end, including conversions and host-library calls.",
+      "question": "What should be included when profiling a dpnp pipeline?",
+      "answer": "The end-to-end pipeline, including conversions and host-library calls.",
+      "kind": "proposition",
+      "tags": [
+        "procedural"
+      ],
+      "span_ids": [
+        "s0059"
+      ],
+      "faithfulness": "unchecked"
+    },
+    {
+      "id": "adb34081052",
+      "statement": "Not all NumPy APIs are available in dpnp.",
+      "question": "Does dpnp implement every NumPy API?",
+      "answer": "No, not all NumPy APIs are available.",
+      "kind": "proposition",
+      "tags": [
+        "negative_constraint"
+      ],
+      "span_ids": [
+        "s0062"
+      ],
+      "faithfulness": "unchecked"
+    },
+    {
+      "id": "afda79dd095",
+      "statement": "dpnp API availability can be checked with `dir(dpnp)` or the documentation.",
+      "question": "How can you check whether a NumPy API is available in dpnp?",
+      "answer": "With `dir(dpnp)` or the documentation.",
+      "kind": "proposition",
+      "tags": [
+        "procedural"
+      ],
+      "span_ids": [
+        "s0062"
+      ],
+      "faithfulness": "unchecked"
+    },
+    {
+      "id": "ad53e3a91fb",
+      "statement": "Converting between dpnp and NumPy arrays has overhead.",
+      "question": "Is converting between dpnp and NumPy arrays free?",
+      "answer": "No, it has overhead.",
+      "kind": "proposition",
+      "tags": [],
+      "span_ids": [
+        "s0063"
+      ],
+      "faithfulness": "unchecked"
+    },
+    {
+      "id": "a5469a6c004",
+      "statement": "Avoid converting between dpnp and NumPy arrays in tight loops.",
+      "question": "Where should conversions between dpnp and NumPy arrays be avoided?",
+      "answer": "In tight loops.",
+      "kind": "proposition",
+      "tags": [
+        "negative_constraint"
+      ],
+      "span_ids": [
+        "s0063"
+      ],
+      "faithfulness": "unchecked"
+    },
+    {
+      "id": "a7c500fb8c2",
+      "statement": "dpnp has dispatch overhead, so it is slower for small arrays.",
+      "question": "Why is dpnp slower than NumPy on small arrays?",
+      "answer": "dpnp has dispatch overhead.",
+      "kind": "proposition",
+      "tags": [],
+      "span_ids": [
+        "s0064"
+      ],
+      "faithfulness": "unchecked"
+    },
+    {
+      "id": "aa22d7685b2",
+      "statement": "Use NumPy instead of dpnp for small arrays (<1,000 elements).",
+      "question": "Below what array size should NumPy be used instead of dpnp?",
+      "answer": "Fewer than 1,000 elements.",
+      "kind": "proposition",
+      "tags": [
+        "rare_critical"
+      ],
+      "span_ids": [
+        "s0064"
+      ],
+      "faithfulness": "unchecked"
+    },
+    {
+      "id": "a089c3e0eba",
+      "statement": "A function existing in `dpnp` does not mean every NumPy keyword argument is accepted.",
+      "question": "If a function exists in dpnp, does it accept every keyword argument of its NumPy counterpart?",
+      "answer": "No, not necessarily.",
+      "kind": "proposition",
+      "tags": [
+        "negative_constraint"
+      ],
+      "span_ids": [
+        "s0065"
+      ],
+      "faithfulness": "unchecked"
+    },
+    {
+      "id": "a3df34ba9f2",
+      "statement": "The common symptom of an unsupported keyword argument in a dpnp function is `TypeError` on an unexpected keyword.",
+      "question": "What error commonly signals that a dpnp function does not accept a NumPy keyword argument?",
+      "answer": "`TypeError` on an unexpected keyword.",
+      "kind": "edge",
+      "tags": [],
+      "span_ids": [
+        "s0065"
+      ],
+      "faithfulness": "unchecked"
+    },
+    {
+      "id": "acef9aa7338",
+      "statement": "The default SYCL device used by dpnp is whatever device is visible.",
+      "question": "What determines the default SYCL device that dpnp uses?",
+      "answer": "Whatever device is visible.",
+      "kind": "proposition",
+      "tags": [],
+      "span_ids": [
+        "s0066"
+      ],
+      "faithfulness": "unchecked"
+    },
+    {
+      "id": "a563c884ead",
+      "statement": "dpnp code that works on a GPU workstation can run on CPU in CI without erroring.",
+      "question": "Will dpnp code written on a GPU workstation raise an error if CI has no GPU?",
+      "answer": "No; it can land on CPU without erroring.",
+      "kind": "edge",
+      "tags": [
+        "rare_critical"
+      ],
+      "span_ids": [
+        "s0066"
+      ],
+      "faithfulness": "unchecked"
+    },
+    {
+      "id": "a1258b5bcc2",
+      "statement": "dpnp runs on the devices that the oneAPI DPC++ compiler supports.",
+      "question": "Which devices can dpnp run on?",
+      "answer": "Those the oneAPI DPC++ compiler supports.",
+      "kind": "proposition",
+      "tags": [],
+      "span_ids": [
+        "s0067"
+      ],
+      "faithfulness": "unchecked"
+    },
+    {
+      "id": "a0217506fb7",
+      "statement": "The 2026 oneAPI DPC++ compiler release notes list Intel UHD Graphics for 11th generation processors or newer, Iris Xe, Arc, Server GPU, and Data Center GPU Flex and Max Series as supported GPUs.",
+      "question": "Which Intel GPUs do the 2026 oneAPI DPC++ compiler release notes list as supported?",
+      "answer": "Intel UHD Graphics for 11th generation processors or newer, Iris Xe, Arc, Server GPU, and Data Center GPU Flex and Max Series.",
+      "kind": "proposition",
+      "tags": [
+        "version_bound",
+        "temporal",
+        "public"
+      ],
+      "span_ids": [
+        "s0067"
+      ],
+      "faithfulness": "unchecked"
+    },
+    {
+      "id": "aaaaf5951da",
+      "statement": "The 2026 oneAPI DPC++ compiler release notes list Intel Core, Core Ultra, Xeon and Xeon Scalable processors as supported CPUs.",
+      "question": "Which Intel CPUs do the 2026 oneAPI DPC++ compiler release notes list as supported?",
+      "answer": "Intel Core, Core Ultra, Xeon and Xeon Scalable processors.",
+      "kind": "proposition",
+      "tags": [
+        "version_bound",
+        "temporal",
+        "public"
+      ],
+      "span_ids": [
+        "s0067"
+      ],
+      "faithfulness": "unchecked"
+    },
+    {
+      "id": "a5635428686",
+      "statement": "Supported devices should be checked in the release notes of the installed oneAPI DPC++ compiler release.",
+      "question": "Where should dpnp device support be checked for a given installation?",
+      "answer": "In the release notes of the installed oneAPI DPC++ compiler release.",
+      "kind": "proposition",
+      "tags": [
+        "procedural",
+        "version_bound"
+      ],
+      "span_ids": [
+        "s0067"
+      ],
+      "faithfulness": "unchecked"
+    },
+    {
+      "id": "a1d631b6db2",
+      "statement": "Load `references/official-sources.md` when you need to check a claim against upstream documentation: API coverage for a given release, install prerequisites, or which `dpnp` version implements a function.",
+      "question": "In the dpnp skill, which reference file is loaded to check API coverage, install prerequisites, or which dpnp version implements a function?",
+      "answer": "`references/official-sources.md`",
+      "kind": "contract",
+      "tags": [
+        "local",
+        "routing"
+      ],
+      "span_ids": [
+        "s0071"
+      ],
+      "faithfulness": "unchecked"
+    },
+    {
+      "id": "a35f5d52e70",
+      "statement": "Whether a NumPy API is covered by dpnp should not be answered from memory.",
+      "question": "Should the question of whether dpnp covers a NumPy API be answered from memory?",
+      "answer": "No; check upstream documentation.",
+      "kind": "contract",
+      "tags": [
+        "negative_constraint",
+        "routing"
+      ],
+      "span_ids": [
+        "s0072",
+        "s0073"
+      ],
+      "faithfulness": "unchecked"
+    },
+    {
+      "id": "ae8371a44ff",
+      "statement": "Whether dpnp is available for the user's platform should not be answered from memory.",
+      "question": "Should the question of whether dpnp is available for a user's platform be answered from memory?",
+      "answer": "No; check upstream documentation.",
+      "kind": "contract",
+      "tags": [
+        "negative_constraint",
+        "routing"
+      ],
+      "span_ids": [
+        "s0072",
+        "s0073"
+      ],
+      "faithfulness": "unchecked"
+    },
+    {
+      "id": "a72602ef1cc",
+      "statement": "dpnp's NumPy API coverage is per keyword argument and changes between releases.",
+      "question": "At what granularity is dpnp's NumPy API coverage defined, and is it stable across releases?",
+      "answer": "Per keyword argument, and it changes between releases.",
+      "kind": "proposition",
+      "tags": [
+        "version_bound"
+      ],
+      "span_ids": [
+        "s0073"
+      ],
+      "faithfulness": "unchecked"
+    }
+  ],
+  "sampled_atom_ids": [
+    "a7e858e8954",
+    "afe06cec919",
+    "a1856ca7e59",
+    "a12d7eaa51d",
+    "ac0f3131095",
+    "a4367b5c752",
+    "a3638cb40e7",
+    "ad538620019",
+    "a8bb730954d",
+    "adee4230989",
+    "a442b1dd4f4",
+    "aaa06ac05f9",
+    "a589747c831",
+    "ac3191475e5",
+    "a1b523c32d5",
+    "a75c66a20a2",
+    "ad9ecf7d739",
+    "af6dc65cffd",
+    "a9c684d7dbc",
+    "adb34081052",
+    "a5469a6c004",
+    "a089c3e0eba",
+    "a563c884ead",
+    "a5635428686",
+    "ae8371a44ff"
+  ],
+  "spans": [
+    {
+      "id": "s0001",
+      "kind": "heading",
+      "text": "# dpnp quickstart",
+      "start": 0,
+      "end": 17,
+      "heading_path": [
+        "dpnp quickstart"
+      ],
+      "protection": [],
+      "tokens": 4,
+      "atom_ids": []
+    },
+    {
+      "id": "s0002",
+      "kind": "heading",
+      "text": "## Purpose",
+      "start": 19,
+      "end": 29,
+      "heading_path": [
+        "dpnp quickstart",
+        "Purpose"
+      ],
+      "protection": [],
+      "tokens": 2,
+      "atom_ids": []
+    },
+    {
+      "id": "s0003",
+      "kind": "sentence",
+      "text": "Runs NumPy-style array operations on Intel CPUs and GPUs through `dpnp`, which\nmirrors the NumPy API over SYCL device memory.",
+      "start": 31,
+      "end": 156,
+      "heading_path": [
+        "dpnp quickstart",
+        "Purpose"
+      ],
+      "protection": [],
+      "tokens": 31,
+      "atom_ids": [
+        "a3d122848b3",
+        "a7e858e8954"
+      ]
+    },
+    {
+      "id": "s0004",
+      "kind": "sentence",
+      "text": "Covers installation, SYCL device\nselection with `dpctl`, moving one existing NumPy script or hot function onto a\ndevice, falling back to NumPy for unimplemented APIs, and measuring whether the\nmove actually paid off.",
+      "start": 157,
+      "end": 373,
+      "heading_path": [
+        "dpnp quickstart",
+        "Purpose"
+      ],
+      "protection": [],
+      "tokens": 54,
+      "atom_ids": [
+        "a1d940134ac"
+      ]
+    },
+    {
+      "id": "s0005",
+      "kind": "sentence",
+      "text": "Prefer this over plain NumPy when the arrays are large and the work is math-heavy\non Intel hardware.",
+      "start": 375,
+      "end": 475,
+      "heading_path": [
+        "dpnp quickstart",
+        "Purpose"
+      ],
+      "protection": [],
+      "tokens": 25,
+      "atom_ids": [
+        "a3cc1e191e9"
+      ]
+    },
+    {
+      "id": "s0006",
+      "kind": "sentence",
+      "text": "Prefer plain NumPy when the arrays are small \u2014 `dpnp` has\ndispatch overhead that a small array cannot amortize.",
+      "start": 476,
+      "end": 587,
+      "heading_path": [
+        "dpnp quickstart",
+        "Purpose"
+      ],
+      "protection": [
+        "negation"
+      ],
+      "tokens": 28,
+      "atom_ids": [
+        "afe06cec919"
+      ]
+    },
+    {
+      "id": "s0007",
+      "kind": "heading",
+      "text": "## When to Use This Skill",
+      "start": 589,
+      "end": 614,
+      "heading_path": [
+        "dpnp quickstart",
+        "When to Use This Skill"
+      ],
+      "protection": [],
+      "tokens": 6,
+      "atom_ids": []
+    },
+    {
+      "id": "s0008",
+      "kind": "sentence",
+      "text": "Use this skill when:",
+      "start": 616,
+      "end": 636,
+      "heading_path": [
+        "dpnp quickstart",
+        "When to Use This Skill"
+      ],
+      "protection": [],
+      "tokens": 5,
+      "atom_ids": []
+    },
+    {
+      "id": "s0009",
+      "kind": "list_item",
+      "text": "- The user is trying `dpnp` for the first time on Intel CPU or GPU execution.",
+      "start": 638,
+      "end": 715,
+      "heading_path": [
+        "dpnp quickstart",
+        "When to Use This Skill"
+      ],
+      "protection": [
+        "ordering"
+      ],
+      "tokens": 19,
+      "atom_ids": []
+    },
+    {
+      "id": "s0010",
+      "kind": "list_item",
+      "text": "- The user asks whether a NumPy hot path, one script or one function, can run on\n  an Intel GPU, and how to check it still gives the same answer.",
+      "start": 716,
+      "end": 861,
+      "heading_path": [
+        "dpnp quickstart",
+        "When to Use This Skill"
+      ],
+      "protection": [],
+      "tokens": 36,
+      "atom_ids": []
+    },
+    {
+      "id": "s0011",
+      "kind": "list_item",
+      "text": "- The user needs to check a `dpnp` install, or which SYCL device will be used.",
+      "start": 862,
+      "end": 940,
+      "heading_path": [
+        "dpnp quickstart",
+        "When to Use This Skill"
+      ],
+      "protection": [],
+      "tokens": 20,
+      "atom_ids": []
+    },
+    {
+      "id": "s0012",
+      "kind": "list_item",
+      "text": "- The user wants to force the CPU (or one GPU), in code or without changing it.",
+      "start": 941,
+      "end": 1020,
+      "heading_path": [
+        "dpnp quickstart",
+        "When to Use This Skill"
+      ],
+      "protection": [],
+      "tokens": 20,
+      "atom_ids": []
+    },
+    {
+      "id": "s0013",
+      "kind": "list_item",
+      "text": "- The user wants to compare `dpnp` against NumPy.",
+      "start": 1021,
+      "end": 1070,
+      "heading_path": [
+        "dpnp quickstart",
+        "When to Use This Skill"
+      ],
+      "protection": [],
+      "tokens": 12,
+      "atom_ids": []
+    },
+    {
+      "id": "s0014",
+      "kind": "sentence",
+      "text": "Porting a whole NumPy or CuPy codebase, or checking which NumPy calls `dpnp`\nimplements, is `dpnp-migration`; an error that\nappears after the port, such as a NumPy API `dpnp` does not implement, is\n`dpnp-troubleshooting`.",
+      "start": 1072,
+      "end": 1293,
+      "heading_path": [
+        "dpnp quickstart",
+        "When to Use This Skill"
+      ],
+      "protection": [
+        "ordering"
+      ],
+      "tokens": 55,
+      "atom_ids": [
+        "a515b3f147a",
+        "a128b5597d8",
+        "a19ebbca752"
+      ]
+    },
+    {
+      "id": "s0015",
+      "kind": "sentence",
+      "text": "Use `dpnp` for:",
+      "start": 1295,
+      "end": 1310,
+      "heading_path": [
+        "dpnp quickstart",
+        "When to Use This Skill"
+      ],
+      "protection": [],
+      "tokens": 4,
+      "atom_ids": []
+    },
+    {
+      "id": "s0016",
+      "kind": "list_item",
+      "text": "- Large arrays (>10,000 elements)",
+      "start": 1312,
+      "end": 1345,
+      "heading_path": [
+        "dpnp quickstart",
+        "When to Use This Skill"
+      ],
+      "protection": [],
+      "tokens": 8,
+      "atom_ids": [
+        "a1856ca7e59"
+      ]
+    },
+    {
+      "id": "s0017",
+      "kind": "list_item",
+      "text": "- Math-heavy operations (linear algebra, FFT, reductions)",
+      "start": 1346,
+      "end": 1403,
+      "heading_path": [
+        "dpnp quickstart",
+        "When to Use This Skill"
+      ],
+      "protection": [],
+      "tokens": 14,
+      "atom_ids": [
+        "ac9431efa4b"
+      ]
+    },
+    {
+      "id": "s0018",
+      "kind": "list_item",
+      "text": "- Intel CPU/GPU acceleration",
+      "start": 1404,
+      "end": 1432,
+      "heading_path": [
+        "dpnp quickstart",
+        "When to Use This Skill"
+      ],
+      "protection": [],
+      "tokens": 7,
+      "atom_ids": [
+        "a4dba4bf5ac"
+      ]
+    },
+    {
+      "id": "s0019",
+      "kind": "sentence",
+      "text": "Do **not** use this skill \u2014 stick with NumPy \u2014 for:",
+      "start": 1434,
+      "end": 1485,
+      "heading_path": [
+        "dpnp quickstart",
+        "When to Use This Skill"
+      ],
+      "protection": [],
+      "tokens": 13,
+      "atom_ids": []
+    },
+    {
+      "id": "s0020",
+      "kind": "list_item",
+      "text": "- Small arrays (<1,000 elements)",
+      "start": 1487,
+      "end": 1519,
+      "heading_path": [
+        "dpnp quickstart",
+        "When to Use This Skill"
+      ],
+      "protection": [],
+      "tokens": 8,
+      "atom_ids": [
+        "a12d7eaa51d"
+      ]
+    },
+    {
+      "id": "s0021",
+      "kind": "list_item",
+      "text": "- I/O operations",
+      "start": 1520,
+      "end": 1536,
+      "heading_path": [
+        "dpnp quickstart",
+        "When to Use This Skill"
+      ],
+      "protection": [],
+      "tokens": 4,
+      "atom_ids": [
+        "a276b4e421f"
+      ]
+    },
+    {
+      "id": "s0022",
+      "kind": "list_item",
+      "text": "- APIs not yet implemented in dpnp",
+      "start": 1537,
+      "end": 1571,
+      "heading_path": [
+        "dpnp quickstart",
+        "When to Use This Skill"
+      ],
+      "protection": [],
+      "tokens": 8,
+      "atom_ids": [
+        "a385f24fa94"
+      ]
+    },
+    {
+      "id": "s0023",
+      "kind": "heading",
+      "text": "## Quick Start",
+      "start": 1573,
+      "end": 1587,
+      "heading_path": [
+        "dpnp quickstart",
+        "Quick Start"
+      ],
+      "protection": [],
+      "tokens": 4,
+      "atom_ids": []
+    },
+    {
+      "id": "s0024",
+      "kind": "sentence",
+      "text": "Run this first to confirm the environment before changing any user code.",
+      "start": 1589,
+      "end": 1661,
+      "heading_path": [
+        "dpnp quickstart",
+        "Quick Start"
+      ],
+      "protection": [
+        "ordering"
+      ],
+      "tokens": 18,
+      "atom_ids": [
+        "ac0f3131095"
+      ]
+    },
+    {
+      "id": "s0025",
+      "kind": "code",
+      "text": "```bash\n# Conda (officially recommended)\nconda install -c https://software.repos.intel.com/python/conda -c conda-forge --override-channels dpnp\n\n# Alternative: pip (may have native dependency issues)\npip install dpnp\n\n# verify installation\npython -c \"import dpnp; print(dpnp.__version__)\"\n```",
+      "start": 1663,
+      "end": 1955,
+      "heading_path": [
+        "dpnp quickstart",
+        "Quick Start"
+      ],
+      "protection": [],
+      "tokens": 73,
+      "atom_ids": [
+        "a564bc91f0b",
+        "accf8971d06",
+        "a4367b5c752",
+        "a043282d07b"
+      ]
+    },
+    {
+      "id": "s0026",
+      "kind": "sentence",
+      "text": "Then confirm which device the arrays will actually land on:",
+      "start": 1957,
+      "end": 2016,
+      "heading_path": [
+        "dpnp quickstart",
+        "Quick Start"
+      ],
+      "protection": [
+        "ordering"
+      ],
+      "tokens": 15,
+      "atom_ids": [
+        "ad1463adbd8"
+      ]
+    },
+    {
+      "id": "s0027",
+      "kind": "code",
+      "text": "```python\nimport dpctl\nimport dpnp as np\n\nprint(dpctl.select_default_device())\n\nx = np.arange(100_000)\nprint(x.sycl_device)\n```",
+      "start": 2018,
+      "end": 2145,
+      "heading_path": [
+        "dpnp quickstart",
+        "Quick Start"
+      ],
+      "protection": [],
+      "tokens": 32,
+      "atom_ids": [
+        "ad1463adbd8",
+        "a944b3304ac"
+      ]
+    },
+    {
+      "id": "s0028",
+      "kind": "sentence",
+      "text": "Report what this prints.",
+      "start": 2147,
+      "end": 2171,
+      "heading_path": [
+        "dpnp quickstart",
+        "Quick Start"
+      ],
+      "protection": [],
+      "tokens": 6,
+      "atom_ids": [
+        "a3638cb40e7"
+      ]
+    },
+    {
+      "id": "s0029",
+      "kind": "sentence",
+      "text": "Do not claim GPU execution if the output shows a CPU\ndevice \u2014 the default SYCL device is the GPU only when one is visible.",
+      "start": 2172,
+      "end": 2294,
+      "heading_path": [
+        "dpnp quickstart",
+        "Quick Start"
+      ],
+      "protection": [
+        "negation"
+      ],
+      "tokens": 30,
+      "atom_ids": [
+        "a3638cb40e7",
+        "a88d13930b7"
+      ]
+    },
+    {
+      "id": "s0030",
+      "kind": "heading",
+      "text": "## Implementation Guide",
+      "start": 2296,
+      "end": 2319,
+      "heading_path": [
+        "dpnp quickstart",
+        "Implementation Guide"
+      ],
+      "protection": [],
+      "tokens": 6,
+      "atom_ids": []
+    },
+    {
+      "id": "s0031",
+      "kind": "list_item",
+      "text": "1. **Confirm the environment** \u2014 install and print the device, as in Quick Start.",
+      "start": 2321,
+      "end": 2402,
+      "heading_path": [
+        "dpnp quickstart",
+        "Implementation Guide"
+      ],
+      "protection": [],
+      "tokens": 20,
+      "atom_ids": []
+    },
+    {
+      "id": "s0032",
+      "kind": "list_item",
+      "text": "2. **Swap the import.** `dpnp` is a drop-in NumPy replacement for the covered API:",
+      "start": 2403,
+      "end": 2485,
+      "heading_path": [
+        "dpnp quickstart",
+        "Implementation Guide"
+      ],
+      "protection": [],
+      "tokens": 20,
+      "atom_ids": [
+        "a7e6109b8e8"
+      ]
+    },
+    {
+      "id": "s0033",
+      "kind": "code",
+      "text": "```python\n   # Drop-in NumPy replacement\n   import dpnp as np\n\n   # Create arrays\n   x = np.array([1, 2, 3, 4])\n   y = np.arange(1000000)\n\n   # Operations work like NumPy\n   result = np.sum(y)\n   dot_product = np.dot(x, x)\n   ```",
+      "start": 2490,
+      "end": 2719,
+      "heading_path": [
+        "dpnp quickstart",
+        "Implementation Guide"
+      ],
+      "protection": [],
+      "tokens": 57,
+      "atom_ids": [
+        "a7e6109b8e8"
+      ]
+    },
+    {
+      "id": "s0034",
+      "kind": "list_item",
+      "text": "3. **Port the hot path.** Array creation, reductions, and linear algebra keep\n   their NumPy spelling:",
+      "start": 2721,
+      "end": 2823,
+      "heading_path": [
+        "dpnp quickstart",
+        "Implementation Guide"
+      ],
+      "protection": [],
+      "tokens": 26,
+      "atom_ids": [
+        "ad538620019"
+      ]
+    },
+    {
+      "id": "s0035",
+      "kind": "code",
+      "text": "```python\n   import dpnp as np\n\n   # Array creation\n   a = np.zeros((100, 100))\n   b = np.ones(1000)\n   c = np.linspace(0, 10, 100)\n\n   # Math operations\n   sum_val = np.sum(a)\n   mean_val = np.mean(b)\n   std_val = np.std(c)\n\n   # Linear algebra\n   mat = np.random.randn(100, 100)\n   result = np.dot(mat, mat.T)\n   ```",
+      "start": 2828,
+      "end": 3146,
+      "heading_path": [
+        "dpnp quickstart",
+        "Implementation Guide"
+      ],
+      "protection": [],
+      "tokens": 80,
+      "atom_ids": [
+        "ad538620019"
+      ]
+    },
+    {
+      "id": "s0036",
+      "kind": "list_item",
+      "text": "4. **Add fallbacks for uncovered APIs.** `dpnp` implements a subset of NumPy, and\n   coverage is per-parameter, not just per-function. Check with `dir(dpnp)` or the\n   documentation, and guard the call:",
+      "start": 3148,
+      "end": 3350,
+      "heading_path": [
+        "dpnp quickstart",
+        "Implementation Guide"
+      ],
+      "protection": [],
+      "tokens": 50,
+      "atom_ids": [
+        "a7001fe24c2",
+        "acf6d429dcd",
+        "a8bb730954d"
+      ]
+    },
+    {
+      "id": "s0037",
+      "kind": "code",
+      "text": "```python\n   import dpnp\n   import numpy as np\n\n   def safe_unique(x):\n       try:\n           return dpnp.unique(x)\n       except (NotImplementedError, AttributeError, TypeError):\n           if not isinstance(x, dpnp.ndarray):\n               return np.unique(x)\n           return dpnp.asarray(np.unique(dpnp.asnumpy(x)), sycl_queue=x.sycl_queue)\n   ```",
+      "start": 3355,
+      "end": 3707,
+      "heading_path": [
+        "dpnp quickstart",
+        "Implementation Guide"
+      ],
+      "protection": [],
+      "tokens": 88,
+      "atom_ids": [
+        "aa40fab1305",
+        "a413d1124ed"
+      ]
+    },
+    {
+      "id": "s0038",
+      "kind": "sentence",
+      "text": "`AttributeError` covers a function `dpnp` lacks altogether.",
+      "start": 3712,
+      "end": 3771,
+      "heading_path": [
+        "dpnp quickstart",
+        "Implementation Guide"
+      ],
+      "protection": [],
+      "tokens": 15,
+      "atom_ids": [
+        "adee4230989"
+      ]
+    },
+    {
+      "id": "s0039",
+      "kind": "sentence",
+      "text": "The NumPy result\n   goes back to `x`'s queue, so it combines with `x` as the `dpnp` result would.",
+      "start": 3772,
+      "end": 3869,
+      "heading_path": [
+        "dpnp quickstart",
+        "Implementation Guide"
+      ],
+      "protection": [],
+      "tokens": 24,
+      "atom_ids": [
+        "a3c68551b8a"
+      ]
+    },
+    {
+      "id": "s0040",
+      "kind": "list_item",
+      "text": "5. **Convert at API boundaries, not inside loops.** Use `dpnp.asnumpy()` when a\n   downstream library needs a NumPy array. Pandas, scikit-learn, and many\n   NumPy-based libraries usually expect NumPy arrays: use `dpnp` for the numeric\n   hot path, then convert once with `asnumpy()` before calling host-oriented\n   libraries. Repeated device-to-host copies inside tight loops can erase\n   acceleration gains.",
+      "start": 3871,
+      "end": 4279,
+      "heading_path": [
+        "dpnp quickstart",
+        "Implementation Guide"
+      ],
+      "protection": [
+        "ordering"
+      ],
+      "tokens": 102,
+      "atom_ids": [
+        "ab323419ccc",
+        "a9a36c9ffd1",
+        "a442b1dd4f4",
+        "a552dc33c5b"
+      ]
+    },
+    {
+      "id": "s0041",
+      "kind": "list_item",
+      "text": "6. **Constrain the device when the code must be portable.** There is no ambient\n   current-device setting and no context manager to enter \u2014 placement is an argument\n   at construction. Inspect what is visible with `dpctl`, then pin allocation with\n   `device=` or by reusing an existing array's queue, when the same code runs across\n   workstations, containers, and cloud VMs with different SYCL devices:",
+      "start": 4280,
+      "end": 4684,
+      "heading_path": [
+        "dpnp quickstart",
+        "Implementation Guide"
+      ],
+      "protection": [
+        "ordering"
+      ],
+      "tokens": 101,
+      "atom_ids": [
+        "aecc244542a",
+        "aaa06ac05f9"
+      ]
+    },
+    {
+      "id": "s0042",
+      "kind": "code",
+      "text": "```python\n   import dpctl\n   import dpnp\n\n   print([d.filter_string for d in dpctl.get_devices()])   # what is actually there\n\n   x = dpnp.arange(100_000, device=\"cpu\")                  # pin this array\n   print(x.sycl_device)\n\n   y = dpnp.zeros(x.size, sycl_queue=x.sycl_queue)         # keep the next one beside it\n   ```",
+      "start": 4689,
+      "end": 5012,
+      "heading_path": [
+        "dpnp quickstart",
+        "Implementation Guide"
+      ],
+      "protection": [],
+      "tokens": 81,
+      "atom_ids": [
+        "aaa06ac05f9",
+        "acd87943e8d"
+      ]
+    },
+    {
+      "id": "s0043",
+      "kind": "sentence",
+      "text": "To restrict the whole program without changing its code, set\n   `ONEAPI_DEVICE_SELECTOR` before it starts.",
+      "start": 5017,
+      "end": 5123,
+      "heading_path": [
+        "dpnp quickstart",
+        "Implementation Guide"
+      ],
+      "protection": [
+        "ordering"
+      ],
+      "tokens": 26,
+      "atom_ids": [
+        "a6205470d1b"
+      ]
+    },
+    {
+      "id": "s0044",
+      "kind": "sentence",
+      "text": "The SYCL runtime then only sees the\n   devices the selector names, so the default device and every `device=` lookup\n   resolve among them:",
+      "start": 5124,
+      "end": 5262,
+      "heading_path": [
+        "dpnp quickstart",
+        "Implementation Guide"
+      ],
+      "protection": [
+        "ordering"
+      ],
+      "tokens": 34,
+      "atom_ids": [
+        "a589747c831"
+      ]
+    },
+    {
+      "id": "s0045",
+      "kind": "code",
+      "text": "```bash\n   ONEAPI_DEVICE_SELECTOR='*:cpu' python my_script.py           # CPU only\n   ONEAPI_DEVICE_SELECTOR=level_zero:1 python my_script.py       # second Level Zero device only\n   ONEAPI_DEVICE_SELECTOR='*:cpu' python -c \"import dpctl; print(dpctl.get_devices())\"\n   ```",
+      "start": 5267,
+      "end": 5540,
+      "heading_path": [
+        "dpnp quickstart",
+        "Implementation Guide"
+      ],
+      "protection": [],
+      "tokens": 68,
+      "atom_ids": [
+        "a3afb758f65",
+        "a31c4a96591"
+      ]
+    },
+    {
+      "id": "s0046",
+      "kind": "sentence",
+      "text": "Write the CPU selector as `'*:cpu'`, not `opencl:cpu`: after `pip install\n   dpnp`, naming the OpenCL backend can leave no device at all.",
+      "start": 5545,
+      "end": 5682,
+      "heading_path": [
+        "dpnp quickstart",
+        "Implementation Guide"
+      ],
+      "protection": [
+        "ordering"
+      ],
+      "tokens": 34,
+      "atom_ids": [
+        "ac3191475e5"
+      ]
+    },
+    {
+      "id": "s0047",
+      "kind": "sentence",
+      "text": "The last line\n   shows what the selector leaves visible; `dpctl.get_devices()` works wherever\n   dpnp imports, where `sycl-ls` is often missing from pip installs.",
+      "start": 5683,
+      "end": 5845,
+      "heading_path": [
+        "dpnp quickstart",
+        "Implementation Guide"
+      ],
+      "protection": [],
+      "tokens": 40,
+      "atom_ids": [
+        "a85d85d0382"
+      ]
+    },
+    {
+      "id": "s0048",
+      "kind": "sentence",
+      "text": "The selector\n   replaced the older `SYCL_DEVICE_FILTER`, which no longer has an effect on\n   current runtimes.",
+      "start": 5846,
+      "end": 5956,
+      "heading_path": [
+        "dpnp quickstart",
+        "Implementation Guide"
+      ],
+      "protection": [
+        "negation"
+      ],
+      "tokens": 28,
+      "atom_ids": [
+        "a1b1be5d7a6"
+      ]
+    },
+    {
+      "id": "s0049",
+      "kind": "sentence",
+      "text": "Code that also runs under a selector should name a device by\n   type (`device=\"gpu\"`) rather than by index, since the devices left visible may\n   not keep their numbers.",
+      "start": 5957,
+      "end": 6126,
+      "heading_path": [
+        "dpnp quickstart",
+        "Implementation Guide"
+      ],
+      "protection": [
+        "negation",
+        "version_gate"
+      ],
+      "tokens": 42,
+      "atom_ids": [
+        "a1b523c32d5"
+      ]
+    },
+    {
+      "id": "s0050",
+      "kind": "sentence",
+      "text": "Print `x.sycl_device` once to confirm the selector\n   took.",
+      "start": 6127,
+      "end": 6186,
+      "heading_path": [
+        "dpnp quickstart",
+        "Implementation Guide"
+      ],
+      "protection": [],
+      "tokens": 15,
+      "atom_ids": [
+        "a944b3304ac",
+        "a009bec82b1"
+      ]
+    },
+    {
+      "id": "s0051",
+      "kind": "list_item",
+      "text": "7. **Validate, then measure.** Compare against NumPy with\n   `numpy.testing.assert_allclose()` for critical math before making any\n   performance claim.",
+      "start": 6188,
+      "end": 6340,
+      "heading_path": [
+        "dpnp quickstart",
+        "Implementation Guide"
+      ],
+      "protection": [
+        "ordering"
+      ],
+      "tokens": 38,
+      "atom_ids": [
+        "a530c01074c",
+        "aba1c948e26"
+      ]
+    },
+    {
+      "id": "s0052",
+      "kind": "heading",
+      "text": "## Performance",
+      "start": 6342,
+      "end": 6356,
+      "heading_path": [
+        "dpnp quickstart",
+        "Performance"
+      ],
+      "protection": [],
+      "tokens": 4,
+      "atom_ids": []
+    },
+    {
+      "id": "s0053",
+      "kind": "sentence",
+      "text": "No verified benchmark numbers ship with this skill yet.",
+      "start": 6358,
+      "end": 6413,
+      "heading_path": [
+        "dpnp quickstart",
+        "Performance"
+      ],
+      "protection": [],
+      "tokens": 14,
+      "atom_ids": [
+        "a75c66a20a2"
+      ]
+    },
+    {
+      "id": "s0054",
+      "kind": "sentence",
+      "text": "Do not state a speedup\nthat measurement in the user's own environment does not support.",
+      "start": 6414,
+      "end": 6501,
+      "heading_path": [
+        "dpnp quickstart",
+        "Performance"
+      ],
+      "protection": [
+        "negation"
+      ],
+      "tokens": 22,
+      "atom_ids": [
+        "a2ff9dc05e5"
+      ]
+    },
+    {
+      "id": "s0055",
+      "kind": "sentence",
+      "text": "To measure:",
+      "start": 6503,
+      "end": 6514,
+      "heading_path": [
+        "dpnp quickstart",
+        "Performance"
+      ],
+      "protection": [],
+      "tokens": 3,
+      "atom_ids": []
+    },
+    {
+      "id": "s0056",
+      "kind": "list_item",
+      "text": "- Warm up once before timing, to avoid measuring first-run compilation.",
+      "start": 6516,
+      "end": 6587,
+      "heading_path": [
+        "dpnp quickstart",
+        "Performance"
+      ],
+      "protection": [
+        "negation",
+        "ordering"
+      ],
+      "tokens": 18,
+      "atom_ids": [
+        "a63bb030e13",
+        "ad9ecf7d739"
+      ]
+    },
+    {
+      "id": "s0057",
+      "kind": "list_item",
+      "text": "- Wait for the device before stopping the timer: kernels are submitted\n  asynchronously, so call `result.sycl_queue.wait()` first. Code that ends by\n  copying the result to the host with `dpnp.asnumpy()`, or by printing it or\n  turning it into a Python number or list (`float()`, `.item()`, `.tolist()`),\n  needs no extra wait: that copy waits for the kernels itself. NumPy does not\n  copy it implicitly: a NumPy call that converts its argument to a NumPy array,\n  such as saving it to a file, raises `TypeError`.",
+      "start": 6588,
+      "end": 7101,
+      "heading_path": [
+        "dpnp quickstart",
+        "Performance"
+      ],
+      "protection": [
+        "ordering"
+      ],
+      "tokens": 128,
+      "atom_ids": [
+        "ae925eb0a39",
+        "a1cc62f4fb6",
+        "af6dc65cffd",
+        "a0335403a7f",
+        "acbbffc9abe",
+        "a9c684d7dbc"
+      ]
+    },
+    {
+      "id": "s0058",
+      "kind": "list_item",
+      "text": "- Compare against NumPy with the same inputs and dtype.",
+      "start": 7102,
+      "end": 7157,
+      "heading_path": [
+        "dpnp quickstart",
+        "Performance"
+      ],
+      "protection": [],
+      "tokens": 14,
+      "atom_ids": [
+        "a31d3438894"
+      ]
+    },
+    {
+      "id": "s0059",
+      "kind": "list_item",
+      "text": "- Profile end-to-end pipelines, including conversions and host-library calls.",
+      "start": 7158,
+      "end": 7235,
+      "heading_path": [
+        "dpnp quickstart",
+        "Performance"
+      ],
+      "protection": [],
+      "tokens": 19,
+      "atom_ids": [
+        "a2bc724b1c6"
+      ]
+    },
+    {
+      "id": "s0060",
+      "kind": "heading",
+      "text": "## Gotchas & Limitations",
+      "start": 7237,
+      "end": 7261,
+      "heading_path": [
+        "dpnp quickstart",
+        "Gotchas & Limitations"
+      ],
+      "protection": [],
+      "tokens": 6,
+      "atom_ids": []
+    },
+    {
+      "id": "s0061",
+      "kind": "list_item",
+      "text": "- **First run is slow**: JIT compilation happens on first execution. Time the second run.",
+      "start": 7263,
+      "end": 7352,
+      "heading_path": [
+        "dpnp quickstart",
+        "Gotchas & Limitations"
+      ],
+      "protection": [
+        "ordering"
+      ],
+      "tokens": 22,
+      "atom_ids": [
+        "ad9ecf7d739",
+        "a39f2db62b9"
+      ]
+    },
+    {
+      "id": "s0062",
+      "kind": "list_item",
+      "text": "- **Not all NumPy APIs available**: Check compatibility with `dir(dpnp)` or documentation.",
+      "start": 7353,
+      "end": 7443,
+      "heading_path": [
+        "dpnp quickstart",
+        "Gotchas & Limitations"
+      ],
+      "protection": [],
+      "tokens": 22,
+      "atom_ids": [
+        "adb34081052",
+        "afda79dd095"
+      ]
+    },
+    {
+      "id": "s0063",
+      "kind": "list_item",
+      "text": "- **Data transfer cost**: Converting between dpnp and NumPy arrays has overhead. Avoid in tight loops.",
+      "start": 7444,
+      "end": 7546,
+      "heading_path": [
+        "dpnp quickstart",
+        "Gotchas & Limitations"
+      ],
+      "protection": [
+        "negation"
+      ],
+      "tokens": 26,
+      "atom_ids": [
+        "ad53e3a91fb",
+        "a5469a6c004"
+      ]
+    },
+    {
+      "id": "s0064",
+      "kind": "list_item",
+      "text": "- **Small arrays slower**: dpnp has dispatch overhead. Use NumPy for small arrays (<1,000 elements).",
+      "start": 7547,
+      "end": 7647,
+      "heading_path": [
+        "dpnp quickstart",
+        "Gotchas & Limitations"
+      ],
+      "protection": [],
+      "tokens": 25,
+      "atom_ids": [
+        "a7c500fb8c2",
+        "aa22d7685b2"
+      ]
+    },
+    {
+      "id": "s0065",
+      "kind": "list_item",
+      "text": "- **Parameter-level gaps**: a function existing in `dpnp` does not mean every\n  NumPy keyword argument is accepted \u2014 `TypeError` on an unexpected keyword is the\n  common symptom.",
+      "start": 7648,
+      "end": 7826,
+      "heading_path": [
+        "dpnp quickstart",
+        "Gotchas & Limitations"
+      ],
+      "protection": [],
+      "tokens": 44,
+      "atom_ids": [
+        "a089c3e0eba",
+        "a3df34ba9f2"
+      ]
+    },
+    {
+      "id": "s0066",
+      "kind": "list_item",
+      "text": "- **Device assumptions**: the default SYCL device is whatever is visible. Code that\n  works on a GPU workstation can land on CPU in CI without erroring.",
+      "start": 7827,
+      "end": 7979,
+      "heading_path": [
+        "dpnp quickstart",
+        "Gotchas & Limitations"
+      ],
+      "protection": [],
+      "tokens": 38,
+      "atom_ids": [
+        "acef9aa7338",
+        "a563c884ead"
+      ]
+    },
+    {
+      "id": "s0067",
+      "kind": "list_item",
+      "text": "- **Which devices it runs on**: the ones the oneAPI DPC++ compiler supports. Its\n  2026 release notes list Intel UHD Graphics for 11th generation processors or\n  newer, Iris Xe, Arc, Server GPU, and Data Center GPU Flex and Max Series, and\n  Intel Core, Core Ultra, Xeon and Xeon Scalable processors. Check the notes of\n  the installed release.",
+      "start": 7980,
+      "end": 8324,
+      "heading_path": [
+        "dpnp quickstart",
+        "Gotchas & Limitations"
+      ],
+      "protection": [],
+      "tokens": 86,
+      "atom_ids": [
+        "a1258b5bcc2",
+        "a0217506fb7",
+        "aaaaf5951da",
+        "a5635428686"
+      ]
+    },
+    {
+      "id": "s0068",
+      "kind": "heading",
+      "text": "## References",
+      "start": 8326,
+      "end": 8339,
+      "heading_path": [
+        "dpnp quickstart",
+        "References"
+      ],
+      "protection": [],
+      "tokens": 3,
+      "atom_ids": []
+    },
+    {
+      "id": "s0069",
+      "kind": "table_row",
+      "text": "| File | Load it when |",
+      "start": 8341,
+      "end": 8364,
+      "heading_path": [
+        "dpnp quickstart",
+        "References"
+      ],
+      "protection": [],
+      "tokens": 6,
+      "atom_ids": []
+    },
+    {
+      "id": "s0070",
+      "kind": "table_row",
+      "text": "|---|---|",
+      "start": 8365,
+      "end": 8374,
+      "heading_path": [
+        "dpnp quickstart",
+        "References"
+      ],
+      "protection": [],
+      "tokens": 2,
+      "atom_ids": []
+    },
+    {
+      "id": "s0071",
+      "kind": "table_row",
+      "text": "| [`references/official-sources.md`](references/official-sources.md) | you need to check a claim against upstream documentation \u2014 API coverage for a given release, install prerequisites, or which `dpnp` version implements a function |",
+      "start": 8375,
+      "end": 8609,
+      "heading_path": [
+        "dpnp quickstart",
+        "References"
+      ],
+      "protection": [],
+      "tokens": 58,
+      "atom_ids": [
+        "a1d631b6db2"
+      ]
+    },
+    {
+      "id": "s0072",
+      "kind": "sentence",
+      "text": "Two questions in this skill should not be answered from memory, and this is where\nthey get answered:",
+      "start": 8611,
+      "end": 8711,
+      "heading_path": [
+        "dpnp quickstart",
+        "References"
+      ],
+      "protection": [],
+      "tokens": 25,
+      "atom_ids": [
+        "a35f5d52e70",
+        "ae8371a44ff"
+      ]
+    },
+    {
+      "id": "s0073",
+      "kind": "sentence",
+      "text": "**is this NumPy API covered** (coverage is per keyword argument\nand changes between releases) and **is this package available for the user's\nplatform**.",
+      "start": 8712,
+      "end": 8864,
+      "heading_path": [
+        "dpnp quickstart",
+        "References"
+      ],
+      "protection": [],
+      "tokens": 38,
+      "atom_ids": [
+        "a35f5d52e70",
+        "ae8371a44ff",
+        "a72602ef1cc"
+      ]
+    }
+  ]
+}

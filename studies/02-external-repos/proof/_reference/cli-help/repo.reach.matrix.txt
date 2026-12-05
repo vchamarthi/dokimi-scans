@@ -1,0 +1,69 @@
+usage: dokimi repo reach [-h] [--manifest MANIFEST]
+                         [--manifest-file MANIFEST_FILE] [--harness HARNESS]
+                         [--model MODEL] [--from REACH_JSON] [--bin BIN]
+                         [--out-dir OUT] [--scenarios SCENARIOS]
+                         [--only SCENARIO] [--work-dir WORK_DIR] [--salt SALT]
+                         [--max-turns MAX_TURNS] [--max-usd-per-cell X]
+                         [--timeout TIMEOUT] [--keep]
+                         [--format {matrix,receipt}] [--dry-run]
+                         [--cache-dir CACHE_DIR]
+                         source
+
+positional arguments:
+  source                Repository source: a local directory (read as it is;
+                        in a git working tree, files git ignores are left
+                        out), <dir>@<rev>, or <https-or-ssh-url>@<rev> (cloned
+                        bare into the cache)
+
+options:
+  -h, --help            show this help message and exit
+  --manifest MANIFEST   Manifest path relative to the repository root
+                        (default: .agent-eval/repo-eval.yaml). With this flag,
+                        --manifest-file and the default path all absent, the
+                        default guidance globs (AGENTS.md, CLAUDE.md, Copilot
+                        instructions) are checked
+  --manifest-file MANIFEST_FILE
+                        Read the manifest from this local file instead of from
+                        the tree, as if it were at --manifest (for a
+                        repository that has not added it yet)
+  --harness HARNESS     Built-in profile name or a harness_profile.v1 YAML
+                        path (default: claude-code)
+  --model MODEL         Model string passed to the harness as it is (required
+                        unless --from)
+  --from REACH_JSON     Read a saved reach.json instead of probing: no harness
+                        runs, no cost. The source is still read, to check the
+                        file's repository, harness and sha; the receipt goes
+                        beside the file
+  --bin BIN             Harness executable (default: the profile's `bin`)
+  --out-dir OUT         Output directory: reach.json and traces/ (default:
+                        reach-out)
+  --scenarios SCENARIOS
+                        Comma list of scenario kinds: root, cwd, read, bash,
+                        shadow (default: root,cwd,read). bash cats each probe
+                        file through the Bash tool, for a profile with a bash
+                        tool mode; shadow writes the profile's
+                        guidance.shadow_file (CLAUDE.local.md for claude-code)
+                        for one scenario at a time; a profile without one
+                        refuses it
+  --only SCENARIO       Run only this scenario id (for example read=cpp);
+                        repeatable
+  --work-dir WORK_DIR   Parent of the temporary workspace (default: the system
+                        temp dir). No ancestor may hold guidance files.
+  --salt SALT           Token salt (default: random per run)
+  --max-turns MAX_TURNS
+                        Turn cap per scenario (default: 4)
+  --max-usd-per-cell X  Per-scenario USD cap (default: 0.10)
+  --timeout TIMEOUT     Per-scenario seconds (default: 300)
+  --keep                Keep the temporary workspace
+  --format {matrix,receipt}
+                        matrix: the table (default). receipt: print the
+                        effective-instructions/v0 receipt as JSON and write it
+                        to effective_instructions.json in --out-dir
+                        (docs/repo-evaluation-contract.md §7.1)
+  --dry-run             Print the files and the exact argv of every scenario;
+                        run no harness. It makes the checks a run makes before
+                        its first harness call, so it builds the workspace and
+                        removes it
+  --cache-dir CACHE_DIR
+                        Clone cache directory (default: $DOKIMI_REPO_CACHE or
+                        ~/.cache/dokimi/repos)

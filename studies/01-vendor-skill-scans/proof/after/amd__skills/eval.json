@@ -1,0 +1,600 @@
+{
+  "schema_version": "cli_output.v1",
+  "kind": "catalog eval",
+  "run_id": "20261202T223619Z-21091a72",
+  "status": "complete",
+  "verdict": "fail",
+  "reason": "3 skill(s) fail, 0 shared finding(s)",
+  "error": null,
+  "summary": {
+    "dokimi_version": "0.2.0",
+    "tier": "static",
+    "skills": 29,
+    "evaluation": {
+      "no_tasks": 29
+    }
+  },
+  "subjects": [
+    {
+      "subject": "apu-memory-tuner",
+      "verdict": "pass",
+      "findings": [
+        {
+          "level": "note",
+          "code": "script-lint",
+          "message": "bundled-script lint: ruff 3 (S603 x3)",
+          "file": "/tmp/task5/amd__skills/staging/apu-memory-tuner/SKILL.md"
+        }
+      ]
+    },
+    {
+      "subject": "eaiapps-guided-install",
+      "verdict": "pass",
+      "findings": [
+        {
+          "level": "warn",
+          "code": "allowed-tools-unrestricted-bash",
+          "message": "allowed-tools grants Bash for every command (no pattern, or Bash(*)); scope it, e.g. Bash(git:*) Bash(python3 scripts/*)",
+          "file": "/tmp/task5/amd__skills/skills/eaiapps-guided-install/SKILL.md"
+        },
+        {
+          "level": "note",
+          "code": "script-lint",
+          "message": "bundled-script lint: ruff 19 (S101 x18, S603 x1)",
+          "file": "/tmp/task5/amd__skills/skills/eaiapps-guided-install/SKILL.md"
+        }
+      ]
+    },
+    {
+      "subject": "eval-post-processing",
+      "verdict": "fail",
+      "findings": [
+        {
+          "level": "error",
+          "code": "skill-load",
+          "message": "Skill 'eval-post-processing' (/tmp/task5/amd__skills/skills/tracelens-analysis-orchestrator/evals/skills/eval-post-processing/SKILL.md) has no frontmatter: the file does not start with a '---' line, so it has no name or description. Add a YAML block between two '---' lines.",
+          "file": "/tmp/task5/amd__skills/skills/tracelens-analysis-orchestrator/evals/skills/eval-post-processing/SKILL.md"
+        }
+      ]
+    },
+    {
+      "subject": "flydsl-kernel-authoring",
+      "verdict": "pass",
+      "findings": [
+        {
+          "level": "warn",
+          "code": "allowed-tools-unrestricted-bash",
+          "message": "allowed-tools grants Bash for every command (no pattern, or Bash(*)); scope it, e.g. Bash(git:*) Bash(python3 scripts/*)",
+          "file": "/tmp/task5/amd__skills/skills/flydsl-kernel-authoring/SKILL.md"
+        },
+        {
+          "level": "warn",
+          "code": "body-too-large",
+          "message": "SKILL.md body is 498 lines and about 5210 tokens (characters / 4); the limit is 500 lines or 5000 tokens. Move the detail into bundled files.",
+          "file": "/tmp/task5/amd__skills/skills/flydsl-kernel-authoring/SKILL.md"
+        }
+      ]
+    },
+    {
+      "subject": "flydsl-kernel-trace-analysis",
+      "verdict": "pass",
+      "findings": [
+        {
+          "level": "warn",
+          "code": "allowed-tools-unrestricted-bash",
+          "message": "allowed-tools grants Bash for every command (no pattern, or Bash(*)); scope it, e.g. Bash(git:*) Bash(python3 scripts/*)",
+          "file": "/tmp/task5/amd__skills/skills/flydsl-kernel-trace-analysis/SKILL.md"
+        },
+        {
+          "level": "warn",
+          "code": "description-no-when",
+          "message": "no recognized trigger phrase (e.g. 'use when ...'); check whether the description makes clear when to choose this skill",
+          "file": "/tmp/task5/amd__skills/skills/flydsl-kernel-trace-analysis/SKILL.md"
+        },
+        {
+          "level": "note",
+          "code": "script-lint",
+          "message": "bundled-script lint: ruff 4 (F821 x4)",
+          "file": "/tmp/task5/amd__skills/skills/flydsl-kernel-trace-analysis/SKILL.md"
+        }
+      ]
+    },
+    {
+      "subject": "hyperloom-workload-optimizer",
+      "verdict": "pass",
+      "findings": [
+        {
+          "level": "warn",
+          "code": "install-unpinned",
+          "message": "1 install name no version (pip hyperloom-inference-optimizer); pin each as `pkg==1.2.3` (pip) or `pkg@1.2.3` (npm)",
+          "file": "/tmp/task5/amd__skills/skills/hyperloom-workload-optimizer/SKILL.md"
+        }
+      ]
+    },
+    {
+      "subject": "lemonade-router-builder",
+      "verdict": "pass",
+      "findings": [
+        {
+          "level": "warn",
+          "code": "body-too-large",
+          "message": "SKILL.md body is 407 lines and about 5747 tokens (characters / 4); the limit is 500 lines or 5000 tokens. Move the detail into bundled files.",
+          "file": "/tmp/task5/amd__skills/skills/lemonade-router-builder/SKILL.md"
+        },
+        {
+          "level": "note",
+          "code": "script-lint",
+          "message": "bundled-script lint: ruff 1 (S603 x1)",
+          "file": "/tmp/task5/amd__skills/skills/lemonade-router-builder/SKILL.md"
+        }
+      ]
+    },
+    {
+      "subject": "local-ai-app-integration",
+      "verdict": "pass",
+      "findings": [
+        {
+          "level": "warn",
+          "code": "body-too-large",
+          "message": "SKILL.md body is 459 lines and about 5877 tokens (characters / 4); the limit is 500 lines or 5000 tokens. Move the detail into bundled files.",
+          "file": "/tmp/task5/amd__skills/skills/local-ai-app-integration/SKILL.md"
+        }
+      ]
+    },
+    {
+      "subject": "local-ai-use",
+      "verdict": "pass",
+      "findings": [
+        {
+          "level": "note",
+          "code": "script-lint",
+          "message": "bundled-script lint: ruff 3 (S310 x1, S603 x1, S604 x1)",
+          "file": "/tmp/task5/amd__skills/skills/local-ai-use/SKILL.md"
+        }
+      ]
+    },
+    {
+      "subject": "magpie-kernel-evaluator",
+      "verdict": "pass",
+      "findings": []
+    },
+    {
+      "subject": "moat-cuda-to-rocm",
+      "verdict": "pass",
+      "findings": [
+        {
+          "level": "warn",
+          "code": "body-too-large",
+          "message": "SKILL.md body is 393 lines and about 6231 tokens (characters / 4); the limit is 500 lines or 5000 tokens. Move the detail into bundled files.",
+          "file": "/tmp/task5/amd__skills/skills/moat-cuda-to-rocm/SKILL.md"
+        },
+        {
+          "level": "warn",
+          "code": "install-unpinned",
+          "message": "1 install name no version (pip cmake); pin each as `pkg==1.2.3` (pip) or `pkg@1.2.3` (npm)",
+          "file": "/tmp/task5/amd__skills/skills/moat-cuda-to-rocm/SKILL.md"
+        },
+        {
+          "level": "note",
+          "code": "script-lint",
+          "message": "bundled-script lint: ruff 1 (S603 x1)",
+          "file": "/tmp/task5/amd__skills/skills/moat-cuda-to-rocm/SKILL.md"
+        }
+      ]
+    },
+    {
+      "subject": "quality-llm-eval",
+      "verdict": "fail",
+      "findings": [
+        {
+          "level": "error",
+          "code": "skill-load",
+          "message": "Skill 'quality-llm-eval' (/tmp/task5/amd__skills/skills/tracelens-analysis-orchestrator/evals/skills/quality-llm-eval/SKILL.md) has no frontmatter: the file does not start with a '---' line, so it has no name or description. Add a YAML block between two '---' lines.",
+          "file": "/tmp/task5/amd__skills/skills/tracelens-analysis-orchestrator/evals/skills/quality-llm-eval/SKILL.md"
+        }
+      ]
+    },
+    {
+      "subject": "quark-install",
+      "verdict": "pass",
+      "findings": [
+        {
+          "level": "warn",
+          "code": "install-unpinned",
+          "message": "1 install name no version (pip amd-quark); pin each as `pkg==1.2.3` (pip) or `pkg@1.2.3` (npm)",
+          "file": "/tmp/task5/amd__skills/skills/quark-install/SKILL.md"
+        }
+      ]
+    },
+    {
+      "subject": "quark-torch-llm-ptq",
+      "verdict": "pass",
+      "findings": [
+        {
+          "level": "warn",
+          "code": "bundle-file-unreferenced",
+          "message": "1 of 5 bundled scripts and documents are never named in SKILL.md or a document it names (references/example-fp8-qwen3-8b.md); no document names them. Name each one where it is used, or remove it",
+          "file": "/tmp/task5/amd__skills/skills/quark-torch-llm-ptq/SKILL.md"
+        }
+      ]
+    },
+    {
+      "subject": "rocm-doctor",
+      "verdict": "pass",
+      "findings": [
+        {
+          "level": "warn",
+          "code": "install-unpinned",
+          "message": "3 installs name no version (pip torch, pip torchvision, pip torchaudio); pin each as `pkg==1.2.3` (pip) or `pkg@1.2.3` (npm)",
+          "file": "/tmp/task5/amd__skills/skills/rocm-doctor/SKILL.md"
+        },
+        {
+          "level": "warn",
+          "code": "pipe-to-shell",
+          "message": "a download is piped into a shell or interpreter in SKILL.md (line 93); save the file, read it, then run it",
+          "file": "/tmp/task5/amd__skills/skills/rocm-doctor/SKILL.md"
+        },
+        {
+          "level": "note",
+          "code": "script-lint",
+          "message": "bundled-script lint: ruff 3 (S603 x2, S101 x1)",
+          "file": "/tmp/task5/amd__skills/skills/rocm-doctor/SKILL.md"
+        }
+      ]
+    },
+    {
+      "subject": "rocprof-compute-kernel-bottleneck",
+      "verdict": "pass",
+      "findings": []
+    },
+    {
+      "subject": "rocprof-compute-memory",
+      "verdict": "pass",
+      "findings": []
+    },
+    {
+      "subject": "rocprof-compute-pc-sampling",
+      "verdict": "pass",
+      "findings": []
+    },
+    {
+      "subject": "rocprof-compute-roofline",
+      "verdict": "pass",
+      "findings": []
+    },
+    {
+      "subject": "rocprof-compute-speed-of-light",
+      "verdict": "pass",
+      "findings": []
+    },
+    {
+      "subject": "rocprof-compute-torch-trace",
+      "verdict": "pass",
+      "findings": []
+    },
+    {
+      "subject": "rocprofiler-pc-sampling",
+      "verdict": "pass",
+      "findings": [
+        {
+          "level": "note",
+          "code": "script-lint",
+          "message": "bundled-script lint: ruff 5 (S108 x4, S101 x1)",
+          "file": "/tmp/task5/amd__skills/skills/rocprofiler-pc-sampling/SKILL.md"
+        }
+      ]
+    },
+    {
+      "subject": "rocprofiler-systems-choosing-a-profiling-preset",
+      "verdict": "pass",
+      "findings": []
+    },
+    {
+      "subject": "rocprofiler-systems-discovering-profiling-options",
+      "verdict": "pass",
+      "findings": []
+    },
+    {
+      "subject": "rocprofiler-systems-instrumenting-binaries",
+      "verdict": "pass",
+      "findings": []
+    },
+    {
+      "subject": "serving-llms-on-epyc",
+      "verdict": "pass",
+      "findings": [
+        {
+          "level": "warn",
+          "code": "allowed-tools-unrestricted-bash",
+          "message": "allowed-tools grants Bash for every command (no pattern, or Bash(*)); scope it, e.g. Bash(git:*) Bash(python3 scripts/*)",
+          "file": "/tmp/task5/amd__skills/skills/serving-llms-on-epyc/SKILL.md"
+        },
+        {
+          "level": "warn",
+          "code": "body-too-large",
+          "message": "SKILL.md body is 407 lines and about 5499 tokens (characters / 4); the limit is 500 lines or 5000 tokens. Move the detail into bundled files.",
+          "file": "/tmp/task5/amd__skills/skills/serving-llms-on-epyc/SKILL.md"
+        },
+        {
+          "level": "note",
+          "code": "script-lint",
+          "message": "bundled-script lint: ruff 10 (S310 x4, S602 x3, S603 x2)",
+          "file": "/tmp/task5/amd__skills/skills/serving-llms-on-epyc/SKILL.md"
+        }
+      ]
+    },
+    {
+      "subject": "serving-llms-on-instinct",
+      "verdict": "pass",
+      "findings": [
+        {
+          "level": "warn",
+          "code": "allowed-tools-unrestricted-bash",
+          "message": "allowed-tools grants Bash for every command (no pattern, or Bash(*)); scope it, e.g. Bash(git:*) Bash(python3 scripts/*)",
+          "file": "/tmp/task5/amd__skills/skills/serving-llms-on-instinct/SKILL.md"
+        },
+        {
+          "level": "warn",
+          "code": "bundle-file-unreferenced",
+          "message": "2 of 6 bundled scripts and documents are never named in SKILL.md or a document it names (scripts/detect.py, scripts/sync_recipes.py); no document names them. Name each one where it is used, or remove it",
+          "file": "/tmp/task5/amd__skills/skills/serving-llms-on-instinct/SKILL.md"
+        },
+        {
+          "level": "note",
+          "code": "script-lint",
+          "message": "bundled-script lint: ruff 13 (S603 x7, S602 x2, S310 x2)",
+          "file": "/tmp/task5/amd__skills/skills/serving-llms-on-instinct/SKILL.md"
+        }
+      ]
+    },
+    {
+      "subject": "tracelens-analysis-orchestrator",
+      "verdict": "pass",
+      "findings": [
+        {
+          "level": "warn",
+          "code": "bundle-file-unreferenced",
+          "message": "8 of 21 bundled scripts and documents are never named in SKILL.md or a document it names (agents/convolution-analyzer.md, agents/elementwise-analyzer.md, agents/gemm-analyzer.md, ...); no document names them. Name each one where it is used, or remove it",
+          "file": "/tmp/task5/amd__skills/skills/tracelens-analysis-orchestrator/SKILL.md"
+        },
+        {
+          "level": "warn",
+          "code": "install-unpinned",
+          "message": "1 install name no version (pip pip); pin each as `pkg==1.2.3` (pip) or `pkg@1.2.3` (npm)",
+          "file": "/tmp/task5/amd__skills/skills/tracelens-analysis-orchestrator/SKILL.md"
+        },
+        {
+          "level": "warn",
+          "code": "pipe-to-shell",
+          "message": "a download is piped into a shell or interpreter in evals/README.md (line 50); save the file, read it, then run it",
+          "file": "/tmp/task5/amd__skills/skills/tracelens-analysis-orchestrator/SKILL.md"
+        },
+        {
+          "level": "warn",
+          "code": "pipe-to-shell",
+          "message": "a download is piped into a shell or interpreter in evals/eval_scripts/run_pi_analysis_in_docker.sh (line 511, 514, 517); save the file, read it, then run it",
+          "file": "/tmp/task5/amd__skills/skills/tracelens-analysis-orchestrator/SKILL.md"
+        },
+        {
+          "level": "note",
+          "code": "script-lint",
+          "message": "bundled-script lint: ruff 2 (S101 x2)",
+          "file": "/tmp/task5/amd__skills/skills/tracelens-analysis-orchestrator/SKILL.md"
+        }
+      ]
+    },
+    {
+      "subject": "workflow-llm-eval",
+      "verdict": "fail",
+      "findings": [
+        {
+          "level": "error",
+          "code": "skill-load",
+          "message": "Skill 'workflow-llm-eval' (/tmp/task5/amd__skills/skills/tracelens-analysis-orchestrator/evals/skills/workflow-llm-eval/SKILL.md) has no frontmatter: the file does not start with a '---' line, so it has no name or description. Add a YAML block between two '---' lines.",
+          "file": "/tmp/task5/amd__skills/skills/tracelens-analysis-orchestrator/evals/skills/workflow-llm-eval/SKILL.md"
+        }
+      ]
+    }
+  ],
+  "artifacts": {
+    "out_dir": "/tmp/evidence/amd__skills/evaluation",
+    "files": [
+      "/tmp/evidence/amd__skills/evaluation/catalog.json",
+      "/tmp/evidence/amd__skills/evaluation/plan.json",
+      "/tmp/evidence/amd__skills/evaluation/result.json",
+      "/tmp/evidence/amd__skills/evaluation/report.md"
+    ]
+  },
+  "cost": {
+    "spent_usd": 0.0,
+    "cap_usd": null,
+    "remaining_usd": null,
+    "estimate_kind": null,
+    "calls": 0,
+    "priced": null
+  },
+  "limits": [],
+  "next": [],
+  "data": {
+    "evaluation": {
+      "apu-memory-tuner": "no_tasks",
+      "eaiapps-guided-install": "no_tasks",
+      "eval-post-processing": "no_tasks",
+      "flydsl-kernel-authoring": "no_tasks",
+      "flydsl-kernel-trace-analysis": "no_tasks",
+      "hyperloom-workload-optimizer": "no_tasks",
+      "lemonade-router-builder": "no_tasks",
+      "local-ai-app-integration": "no_tasks",
+      "local-ai-use": "no_tasks",
+      "magpie-kernel-evaluator": "no_tasks",
+      "moat-cuda-to-rocm": "no_tasks",
+      "quality-llm-eval": "no_tasks",
+      "quark-install": "no_tasks",
+      "quark-torch-llm-ptq": "no_tasks",
+      "rocm-doctor": "no_tasks",
+      "rocprof-compute-kernel-bottleneck": "no_tasks",
+      "rocprof-compute-memory": "no_tasks",
+      "rocprof-compute-pc-sampling": "no_tasks",
+      "rocprof-compute-roofline": "no_tasks",
+      "rocprof-compute-speed-of-light": "no_tasks",
+      "rocprof-compute-torch-trace": "no_tasks",
+      "rocprofiler-pc-sampling": "no_tasks",
+      "rocprofiler-systems-choosing-a-profiling-preset": "no_tasks",
+      "rocprofiler-systems-discovering-profiling-options": "no_tasks",
+      "rocprofiler-systems-instrumenting-binaries": "no_tasks",
+      "serving-llms-on-epyc": "no_tasks",
+      "serving-llms-on-instinct": "no_tasks",
+      "tracelens-analysis-orchestrator": "no_tasks",
+      "workflow-llm-eval": "no_tasks"
+    },
+    "evaluation_rows": [
+      {
+        "name": "apu-memory-tuner",
+        "path": "staging/apu-memory-tuner",
+        "evaluation": "no_tasks"
+      },
+      {
+        "name": "eaiapps-guided-install",
+        "path": "skills/eaiapps-guided-install",
+        "evaluation": "no_tasks"
+      },
+      {
+        "name": "eval-post-processing",
+        "path": "skills/tracelens-analysis-orchestrator/evals/skills/eval-post-processing",
+        "evaluation": "no_tasks"
+      },
+      {
+        "name": "flydsl-kernel-authoring",
+        "path": "skills/flydsl-kernel-authoring",
+        "evaluation": "no_tasks"
+      },
+      {
+        "name": "flydsl-kernel-trace-analysis",
+        "path": "skills/flydsl-kernel-trace-analysis",
+        "evaluation": "no_tasks"
+      },
+      {
+        "name": "hyperloom-workload-optimizer",
+        "path": "skills/hyperloom-workload-optimizer",
+        "evaluation": "no_tasks"
+      },
+      {
+        "name": "lemonade-router-builder",
+        "path": "skills/lemonade-router-builder",
+        "evaluation": "no_tasks"
+      },
+      {
+        "name": "local-ai-app-integration",
+        "path": "skills/local-ai-app-integration",
+        "evaluation": "no_tasks"
+      },
+      {
+        "name": "local-ai-use",
+        "path": "skills/local-ai-use",
+        "evaluation": "no_tasks"
+      },
+      {
+        "name": "magpie-kernel-evaluator",
+        "path": "skills/magpie-kernel-evaluator",
+        "evaluation": "no_tasks"
+      },
+      {
+        "name": "moat-cuda-to-rocm",
+        "path": "skills/moat-cuda-to-rocm",
+        "evaluation": "no_tasks"
+      },
+      {
+        "name": "quality-llm-eval",
+        "path": "skills/tracelens-analysis-orchestrator/evals/skills/quality-llm-eval",
+        "evaluation": "no_tasks"
+      },
+      {
+        "name": "quark-install",
+        "path": "skills/quark-install",
+        "evaluation": "no_tasks"
+      },
+      {
+        "name": "quark-torch-llm-ptq",
+        "path": "skills/quark-torch-llm-ptq",
+        "evaluation": "no_tasks"
+      },
+      {
+        "name": "rocm-doctor",
+        "path": "skills/rocm-doctor",
+        "evaluation": "no_tasks"
+      },
+      {
+        "name": "rocprof-compute-kernel-bottleneck",
+        "path": "skills/rocprof-compute-kernel-bottleneck",
+        "evaluation": "no_tasks"
+      },
+      {
+        "name": "rocprof-compute-memory",
+        "path": "skills/rocprof-compute-memory",
+        "evaluation": "no_tasks"
+      },
+      {
+        "name": "rocprof-compute-pc-sampling",
+        "path": "skills/rocprof-compute-pc-sampling",
+        "evaluation": "no_tasks"
+      },
+      {
+        "name": "rocprof-compute-roofline",
+        "path": "skills/rocprof-compute-roofline",
+        "evaluation": "no_tasks"
+      },
+      {
+        "name": "rocprof-compute-speed-of-light",
+        "path": "skills/rocprof-compute-speed-of-light",
+        "evaluation": "no_tasks"
+      },
+      {
+        "name": "rocprof-compute-torch-trace",
+        "path": "skills/rocprof-compute-torch-trace",
+        "evaluation": "no_tasks"
+      },
+      {
+        "name": "rocprofiler-pc-sampling",
+        "path": "skills/rocprofiler-pc-sampling",
+        "evaluation": "no_tasks"
+      },
+      {
+        "name": "rocprofiler-systems-choosing-a-profiling-preset",
+        "path": "skills/rocprofiler-systems-choosing-a-profiling-preset",
+        "evaluation": "no_tasks"
+      },
+      {
+        "name": "rocprofiler-systems-discovering-profiling-options",
+        "path": "skills/rocprofiler-systems-discovering-profiling-options",
+        "evaluation": "no_tasks"
+      },
+      {
+        "name": "rocprofiler-systems-instrumenting-binaries",
+        "path": "skills/rocprofiler-systems-instrumenting-binaries",
+        "evaluation": "no_tasks"
+      },
+      {
+        "name": "serving-llms-on-epyc",
+        "path": "skills/serving-llms-on-epyc",
+        "evaluation": "no_tasks"
+      },
+      {
+        "name": "serving-llms-on-instinct",
+        "path": "skills/serving-llms-on-instinct",
+        "evaluation": "no_tasks"
+      },
+      {
+        "name": "tracelens-analysis-orchestrator",
+        "path": "skills/tracelens-analysis-orchestrator",
+        "evaluation": "no_tasks"
+      },
+      {
+        "name": "workflow-llm-eval",
+        "path": "skills/tracelens-analysis-orchestrator/evals/skills/workflow-llm-eval",
+        "evaluation": "no_tasks"
+      }
+    ],
+    "shared_findings": [],
+    "plan_digest": "sha256:5525ffec97f394cf32f1bd370311a7603e8655214e4680244ec855109803e50d"
+  }
+}

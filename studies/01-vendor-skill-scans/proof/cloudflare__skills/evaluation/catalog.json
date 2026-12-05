@@ -1,0 +1,968 @@
+{
+  "schema_version": "catalog_eval.v1",
+  "run_id": "20261202T220120Z-a56b6f7c",
+  "dokimi_version": "0.2.0",
+  "tier": "static",
+  "root": "/tmp/task5/cloudflare__skills",
+  "catalog_digest": "2163f17387c1d187f23505588f406514786e9495e79db66dcc4ddab2e8db5756",
+  "selection": {
+    "mode": "all",
+    "changed_paths": [],
+    "selected": [
+      "agents-sdk",
+      "artifacts",
+      "basin",
+      "cf-cli",
+      "cloudflare",
+      "cloudflare-app-bootstrap",
+      "cloudflare-email-service",
+      "cloudflare-one",
+      "cloudflare-one-migrations",
+      "durable-objects",
+      "flagship",
+      "frameworks-on-cloudflare",
+      "gateway-workers",
+      "k2",
+      "nextjs-on-cloudflare",
+      "sandbox-migrate-to-next",
+      "sandbox-next",
+      "sandbox-stable",
+      "turnstile-spin",
+      "web-perf",
+      "workers-best-practices",
+      "workers-development",
+      "workers-profiling",
+      "wrangler"
+    ],
+    "reasons": {
+      "agents-sdk": [
+        "full catalog requested"
+      ],
+      "artifacts": [
+        "full catalog requested"
+      ],
+      "basin": [
+        "full catalog requested"
+      ],
+      "cf-cli": [
+        "full catalog requested"
+      ],
+      "cloudflare": [
+        "full catalog requested"
+      ],
+      "cloudflare-app-bootstrap": [
+        "full catalog requested"
+      ],
+      "cloudflare-email-service": [
+        "full catalog requested"
+      ],
+      "cloudflare-one": [
+        "full catalog requested"
+      ],
+      "cloudflare-one-migrations": [
+        "full catalog requested"
+      ],
+      "durable-objects": [
+        "full catalog requested"
+      ],
+      "flagship": [
+        "full catalog requested"
+      ],
+      "frameworks-on-cloudflare": [
+        "full catalog requested"
+      ],
+      "gateway-workers": [
+        "full catalog requested"
+      ],
+      "k2": [
+        "full catalog requested"
+      ],
+      "nextjs-on-cloudflare": [
+        "full catalog requested"
+      ],
+      "sandbox-migrate-to-next": [
+        "full catalog requested"
+      ],
+      "sandbox-next": [
+        "full catalog requested"
+      ],
+      "sandbox-stable": [
+        "full catalog requested"
+      ],
+      "turnstile-spin": [
+        "full catalog requested"
+      ],
+      "web-perf": [
+        "full catalog requested"
+      ],
+      "workers-best-practices": [
+        "full catalog requested"
+      ],
+      "workers-development": [
+        "full catalog requested"
+      ],
+      "workers-profiling": [
+        "full catalog requested"
+      ],
+      "wrangler": [
+        "full catalog requested"
+      ]
+    },
+    "unclaimed": [],
+    "removed": []
+  },
+  "skills": [
+    {
+      "name": "agents-sdk",
+      "path": "skills/agents-sdk",
+      "bundle_digest": "58e7fc43837f10d6270bae9c68b87178ccce346e6cbcc372ec66001ad3103d67",
+      "checks": {
+        "status": "pass",
+        "findings": [
+          {
+            "level": "warn",
+            "code": "description-no-when",
+            "message": "description has no 'when' clause (e.g. 'use when ...'); the model chooses the skill from the description alone",
+            "path": "skills/agents-sdk"
+          },
+          {
+            "level": "warn",
+            "code": "install-unpinned",
+            "message": "11 installs name no version (npm agents, npm @cloudflare/ai-chat, npm ai, ...); pin each as `pkg==1.2.3` (pip) or `pkg@1.2.3` (npm)",
+            "path": "skills/agents-sdk"
+          }
+        ]
+      },
+      "evaluation": "no_tasks",
+      "evaluated_here": true,
+      "tasks": [],
+      "planned_tasks": [],
+      "evaluation_reason": "no loadable executable tasks owned by metadata.skill"
+    },
+    {
+      "name": "artifacts",
+      "path": "skills/artifacts",
+      "bundle_digest": "dcbcb4eae6b87a8fbf14855fd9ba1966d2b2370c35f8ca1b6eb2d418042973a5",
+      "checks": {
+        "status": "pass",
+        "findings": [
+          {
+            "level": "warn",
+            "code": "install-unpinned",
+            "message": "1 install name no version (npx wrangler); pin each as `pkg==1.2.3` (pip) or `pkg@1.2.3` (npm)",
+            "path": "skills/artifacts"
+          }
+        ]
+      },
+      "evaluation": "no_tasks",
+      "evaluated_here": true,
+      "tasks": [],
+      "planned_tasks": [],
+      "evaluation_reason": "no loadable executable tasks owned by metadata.skill"
+    },
+    {
+      "name": "basin",
+      "path": "skills/basin",
+      "bundle_digest": "b1eff8c39ffacebb5ce2274d34b3f6ece09da81f3ba176fbbc3011e04c99df3d",
+      "checks": {
+        "status": "pass",
+        "findings": [
+          {
+            "level": "warn",
+            "code": "install-unpinned",
+            "message": "1 install name no version (npx wrangler); pin each as `pkg==1.2.3` (pip) or `pkg@1.2.3` (npm)",
+            "path": "skills/basin"
+          }
+        ]
+      },
+      "evaluation": "no_tasks",
+      "evaluated_here": true,
+      "tasks": [],
+      "planned_tasks": [],
+      "evaluation_reason": "no loadable executable tasks owned by metadata.skill"
+    },
+    {
+      "name": "cf-cli",
+      "path": "skills/cf-cli",
+      "bundle_digest": "d9403b56329187606dbe383e91c8cc970374dce131283c1a819455b5f2dc1ebc",
+      "checks": {
+        "status": "pass",
+        "findings": [
+          {
+            "level": "warn",
+            "code": "install-unpinned",
+            "message": "2 installs name no version (npm cf, npx wrangler); pin each as `pkg==1.2.3` (pip) or `pkg@1.2.3` (npm)",
+            "path": "skills/cf-cli"
+          }
+        ]
+      },
+      "evaluation": "no_tasks",
+      "evaluated_here": true,
+      "tasks": [],
+      "planned_tasks": [],
+      "evaluation_reason": "no loadable executable tasks owned by metadata.skill"
+    },
+    {
+      "name": "cloudflare",
+      "path": "skills/cloudflare",
+      "bundle_digest": "df6653b89214bddb57cc76969d14d01ffa57fc93e581d6e846f6ca8b2be7e0fb",
+      "checks": {
+        "status": "pass",
+        "findings": [
+          {
+            "level": "warn",
+            "code": "body-too-large",
+            "message": "SKILL.md body is 169 lines and about 8043 tokens (characters / 4); the limit is 500 lines or 5000 tokens. Move the detail into bundled files.",
+            "path": "skills/cloudflare"
+          },
+          {
+            "level": "warn",
+            "code": "install-unpinned",
+            "message": "1 install name no version (npx wrangler); pin each as `pkg==1.2.3` (pip) or `pkg@1.2.3` (npm)",
+            "path": "skills/cloudflare"
+          },
+          {
+            "level": "warn",
+            "code": "link-escapes-skill",
+            "message": "link '../gateway-workers/SKILL.md' points outside the skill directory; it breaks when the skill is installed alone",
+            "path": "skills/cloudflare",
+            "line": 87
+          },
+          {
+            "level": "warn",
+            "code": "link-escapes-skill",
+            "message": "link '../nextjs-on-cloudflare/SKILL.md' points outside the skill directory; it breaks when the skill is installed alone",
+            "path": "skills/cloudflare",
+            "line": 40
+          },
+          {
+            "level": "warn",
+            "code": "link-escapes-skill",
+            "message": "link '../workers-profiling/SKILL.md' points outside the skill directory; it breaks when the skill is installed alone",
+            "path": "skills/cloudflare",
+            "line": 127
+          },
+          {
+            "level": "warn",
+            "code": "path-missing",
+            "message": "'references/mcp.md' (in 'references/mcp.md') names no file in the skill directory; add the file or fix the path",
+            "path": "skills/cloudflare",
+            "line": 77
+          }
+        ]
+      },
+      "evaluation": "no_tasks",
+      "evaluated_here": true,
+      "tasks": [],
+      "planned_tasks": [],
+      "evaluation_reason": "no loadable executable tasks owned by metadata.skill"
+    },
+    {
+      "name": "cloudflare-app-bootstrap",
+      "path": "skills/cloudflare-app-bootstrap",
+      "bundle_digest": "d2c06a409cb43b2b8d2e2e20735f68d5ad96292b71180c5fa75d7f1cc54d5473",
+      "checks": {
+        "status": "pass",
+        "findings": []
+      },
+      "evaluation": "no_tasks",
+      "evaluated_here": true,
+      "tasks": [],
+      "planned_tasks": [],
+      "evaluation_reason": "no loadable executable tasks owned by metadata.skill"
+    },
+    {
+      "name": "cloudflare-email-service",
+      "path": "skills/cloudflare-email-service",
+      "bundle_digest": "6995a9275f7f0f733a273278dadc1a3335b1ec120fddf9aec4805005f0db508e",
+      "checks": {
+        "status": "pass",
+        "findings": [
+          {
+            "level": "warn",
+            "code": "description-no-when",
+            "message": "description has no 'when' clause (e.g. 'use when ...'); the model chooses the skill from the description alone",
+            "path": "skills/cloudflare-email-service"
+          },
+          {
+            "level": "warn",
+            "code": "install-unpinned",
+            "message": "1 install name no version (npx wrangler); pin each as `pkg==1.2.3` (pip) or `pkg@1.2.3` (npm)",
+            "path": "skills/cloudflare-email-service"
+          }
+        ]
+      },
+      "evaluation": "no_tasks",
+      "evaluated_here": true,
+      "tasks": [],
+      "planned_tasks": [],
+      "evaluation_reason": "no loadable executable tasks owned by metadata.skill"
+    },
+    {
+      "name": "cloudflare-one",
+      "path": "skills/cloudflare-one",
+      "bundle_digest": "fcc038d50e131f65de3fcbbd957a6673c15dcf127ec202a51a3a990230efd96d",
+      "checks": {
+        "status": "pass",
+        "findings": [
+          {
+            "level": "warn",
+            "code": "body-too-large",
+            "message": "SKILL.md body is 198 lines and about 6538 tokens (characters / 4); the limit is 500 lines or 5000 tokens. Move the detail into bundled files.",
+            "path": "skills/cloudflare-one"
+          },
+          {
+            "level": "warn",
+            "code": "link-escapes-skill",
+            "message": "link '../gateway-workers/SKILL.md' points outside the skill directory; it breaks when the skill is installed alone",
+            "path": "skills/cloudflare-one",
+            "line": 74
+          }
+        ]
+      },
+      "evaluation": "no_tasks",
+      "evaluated_here": true,
+      "tasks": [],
+      "planned_tasks": [],
+      "evaluation_reason": "no loadable executable tasks owned by metadata.skill"
+    },
+    {
+      "name": "cloudflare-one-migrations",
+      "path": "skills/cloudflare-one-migrations",
+      "bundle_digest": "76b53442c63b0c1a2af1d98270186e56e2b181a79f65242251b1b42363907280",
+      "checks": {
+        "status": "pass",
+        "findings": [
+          {
+            "level": "warn",
+            "code": "description-no-when",
+            "message": "description has no 'when' clause (e.g. 'use when ...'); the model chooses the skill from the description alone",
+            "path": "skills/cloudflare-one-migrations"
+          }
+        ]
+      },
+      "evaluation": "no_tasks",
+      "evaluated_here": true,
+      "tasks": [],
+      "planned_tasks": [],
+      "evaluation_reason": "no loadable executable tasks owned by metadata.skill"
+    },
+    {
+      "name": "durable-objects",
+      "path": "skills/durable-objects",
+      "bundle_digest": "27713478ebeeba04f13840334ca602bce9128177dce29d71a7eb224334c806cc",
+      "checks": {
+        "status": "pass",
+        "findings": [
+          {
+            "level": "warn",
+            "code": "description-no-when",
+            "message": "description has no 'when' clause (e.g. 'use when ...'); the model chooses the skill from the description alone",
+            "path": "skills/durable-objects"
+          }
+        ]
+      },
+      "evaluation": "no_tasks",
+      "evaluated_here": true,
+      "tasks": [],
+      "planned_tasks": [],
+      "evaluation_reason": "no loadable executable tasks owned by metadata.skill"
+    },
+    {
+      "name": "flagship",
+      "path": "skills/flagship",
+      "bundle_digest": "02b1c4280e14d639e6c600dc28a06d1dacc458f3df8b10a27ae7df14008c7e45",
+      "checks": {
+        "status": "pass",
+        "findings": [
+          {
+            "level": "warn",
+            "code": "install-unpinned",
+            "message": "1 install name no version (npx wrangler); pin each as `pkg==1.2.3` (pip) or `pkg@1.2.3` (npm)",
+            "path": "skills/flagship"
+          }
+        ]
+      },
+      "evaluation": "no_tasks",
+      "evaluated_here": true,
+      "tasks": [],
+      "planned_tasks": [],
+      "evaluation_reason": "no loadable executable tasks owned by metadata.skill"
+    },
+    {
+      "name": "frameworks-on-cloudflare",
+      "path": "skills/frameworks-on-cloudflare",
+      "bundle_digest": "e3daf151b150e72d44db7790aad41373cc426fadde0cb1a61f1279564c09f490",
+      "checks": {
+        "status": "pass",
+        "findings": []
+      },
+      "evaluation": "no_tasks",
+      "evaluated_here": true,
+      "tasks": [],
+      "planned_tasks": [],
+      "evaluation_reason": "no loadable executable tasks owned by metadata.skill"
+    },
+    {
+      "name": "gateway-workers",
+      "path": "skills/gateway-workers",
+      "bundle_digest": "2b5e08902db43171b7679292a5a52775ea9aa780028b63315cd0a709b3be75e2",
+      "checks": {
+        "status": "pass",
+        "findings": [
+          {
+            "level": "warn",
+            "code": "description-no-when",
+            "message": "description has no 'when' clause (e.g. 'use when ...'); the model chooses the skill from the description alone",
+            "path": "skills/gateway-workers"
+          },
+          {
+            "level": "warn",
+            "code": "link-escapes-skill",
+            "message": "link '../cloudflare-one/SKILL.md' points outside the skill directory; it breaks when the skill is installed alone",
+            "path": "skills/gateway-workers",
+            "line": 36
+          },
+          {
+            "level": "warn",
+            "code": "link-escapes-skill",
+            "message": "link '../cloudflare/SKILL.md#choose-the-cli' points outside the skill directory; it breaks when the skill is installed alone",
+            "path": "skills/gateway-workers",
+            "line": 38
+          },
+          {
+            "level": "warn",
+            "code": "link-escapes-skill",
+            "message": "link '../workers-best-practices/SKILL.md' points outside the skill directory; it breaks when the skill is installed alone",
+            "path": "skills/gateway-workers",
+            "line": 37
+          }
+        ]
+      },
+      "evaluation": "no_tasks",
+      "evaluated_here": true,
+      "tasks": [],
+      "planned_tasks": [],
+      "evaluation_reason": "no loadable executable tasks owned by metadata.skill"
+    },
+    {
+      "name": "k2",
+      "path": "skills/k2",
+      "bundle_digest": "2aa2578aea4cc70c71004615fd10652f8bfc2c1f04ae20a952559c94e6569134",
+      "checks": {
+        "status": "pass",
+        "findings": []
+      },
+      "evaluation": "no_tasks",
+      "evaluated_here": true,
+      "tasks": [],
+      "planned_tasks": [],
+      "evaluation_reason": "no loadable executable tasks owned by metadata.skill"
+    },
+    {
+      "name": "nextjs-on-cloudflare",
+      "path": "skills/nextjs-on-cloudflare",
+      "bundle_digest": "c15587b18e4cc49e306a052484cd183d036b665fbe1299531987818400ba2cab",
+      "checks": {
+        "status": "pass",
+        "findings": [
+          {
+            "level": "warn",
+            "code": "install-unpinned",
+            "message": "1 install name no version (npx skills); pin each as `pkg==1.2.3` (pip) or `pkg@1.2.3` (npm)",
+            "path": "skills/nextjs-on-cloudflare"
+          }
+        ]
+      },
+      "evaluation": "no_tasks",
+      "evaluated_here": true,
+      "tasks": [],
+      "planned_tasks": [],
+      "evaluation_reason": "no loadable executable tasks owned by metadata.skill"
+    },
+    {
+      "name": "sandbox-migrate-to-next",
+      "path": "skills/sandbox-migrate-to-next",
+      "bundle_digest": "09366c82a5df772450ca69183e21ed599fc807c8be847da959ce732754789cad",
+      "checks": {
+        "status": "pass",
+        "findings": [
+          {
+            "level": "warn",
+            "code": "description-near-duplicate",
+            "message": "description overlaps skills/sandbox-next (word overlap 62%); the model may pick either",
+            "path": "skills/sandbox-migrate-to-next"
+          },
+          {
+            "level": "warn",
+            "code": "description-near-duplicate",
+            "message": "description overlaps skills/sandbox-stable (word overlap 54%); the model may pick either",
+            "path": "skills/sandbox-migrate-to-next"
+          },
+          {
+            "level": "warn",
+            "code": "description-no-when",
+            "message": "description has no 'when' clause (e.g. 'use when ...'); the model chooses the skill from the description alone",
+            "path": "skills/sandbox-migrate-to-next"
+          },
+          {
+            "level": "warn",
+            "code": "install-unpinned",
+            "message": "2 installs name no version (npm @cloudflare/sandbox, npx wrangler); pin each as `pkg==1.2.3` (pip) or `pkg@1.2.3` (npm)",
+            "path": "skills/sandbox-migrate-to-next"
+          }
+        ]
+      },
+      "evaluation": "no_tasks",
+      "evaluated_here": true,
+      "tasks": [],
+      "planned_tasks": [],
+      "evaluation_reason": "no loadable executable tasks owned by metadata.skill"
+    },
+    {
+      "name": "sandbox-next",
+      "path": "skills/sandbox-next",
+      "bundle_digest": "3f1ddc48feb616e7eb43e2b4294c48709a083b9c86206b9a5b43fcd23e80e317",
+      "checks": {
+        "status": "pass",
+        "findings": [
+          {
+            "level": "warn",
+            "code": "description-near-duplicate",
+            "message": "description overlaps skills/sandbox-migrate-to-next (word overlap 62%); the model may pick either",
+            "path": "skills/sandbox-next"
+          },
+          {
+            "level": "warn",
+            "code": "description-near-duplicate",
+            "message": "description overlaps skills/sandbox-stable (word overlap 64%); the model may pick either",
+            "path": "skills/sandbox-next"
+          }
+        ]
+      },
+      "evaluation": "no_tasks",
+      "evaluated_here": true,
+      "tasks": [],
+      "planned_tasks": [],
+      "evaluation_reason": "no loadable executable tasks owned by metadata.skill"
+    },
+    {
+      "name": "sandbox-stable",
+      "path": "skills/sandbox-stable",
+      "bundle_digest": "f8c4aee1eca0183ef6f61c1e1c2c931c3fdfb7e425485b8afe1809d4d62af231",
+      "checks": {
+        "status": "pass",
+        "findings": [
+          {
+            "level": "warn",
+            "code": "description-near-duplicate",
+            "message": "description overlaps skills/sandbox-migrate-to-next (word overlap 54%); the model may pick either",
+            "path": "skills/sandbox-stable"
+          },
+          {
+            "level": "warn",
+            "code": "description-near-duplicate",
+            "message": "description overlaps skills/sandbox-next (word overlap 64%); the model may pick either",
+            "path": "skills/sandbox-stable"
+          },
+          {
+            "level": "warn",
+            "code": "description-no-when",
+            "message": "description has no 'when' clause (e.g. 'use when ...'); the model chooses the skill from the description alone",
+            "path": "skills/sandbox-stable"
+          }
+        ]
+      },
+      "evaluation": "no_tasks",
+      "evaluated_here": true,
+      "tasks": [],
+      "planned_tasks": [],
+      "evaluation_reason": "no loadable executable tasks owned by metadata.skill"
+    },
+    {
+      "name": "turnstile-spin",
+      "path": "skills/turnstile-spin",
+      "bundle_digest": "08daaaef1e0feeb7b04f2d37f65a852d9578ed0b3f0b83de728128ce46c1abea",
+      "checks": {
+        "status": "pass",
+        "findings": [
+          {
+            "level": "warn",
+            "code": "body-too-large",
+            "message": "SKILL.md body is 335 lines and about 7168 tokens (characters / 4); the limit is 500 lines or 5000 tokens. Move the detail into bundled files.",
+            "path": "skills/turnstile-spin"
+          },
+          {
+            "level": "warn",
+            "code": "description-no-when",
+            "message": "description has no 'when' clause (e.g. 'use when ...'); the model chooses the skill from the description alone",
+            "path": "skills/turnstile-spin"
+          },
+          {
+            "level": "warn",
+            "code": "pipe-to-shell",
+            "message": "a download is piped into a shell or interpreter in SKILL.md (line 259); save the file, read it, then run it",
+            "path": "skills/turnstile-spin"
+          },
+          {
+            "level": "note",
+            "code": "script-lint",
+            "message": "bundled-script lint: ruff 2 (S603 x1, S607 x1)",
+            "path": "skills/turnstile-spin"
+          }
+        ]
+      },
+      "evaluation": "no_tasks",
+      "evaluated_here": true,
+      "tasks": [],
+      "planned_tasks": [],
+      "evaluation_reason": "no loadable executable tasks owned by metadata.skill"
+    },
+    {
+      "name": "web-perf",
+      "path": "skills/web-perf",
+      "bundle_digest": "dc33686245f6c57efcde6b3c1c1e4cf0d3ed9a2c7e1fb14f8e8c157e2e3dbf48",
+      "checks": {
+        "status": "pass",
+        "findings": [
+          {
+            "level": "warn",
+            "code": "description-no-when",
+            "message": "description has no 'when' clause (e.g. 'use when ...'); the model chooses the skill from the description alone",
+            "path": "skills/web-perf"
+          }
+        ]
+      },
+      "evaluation": "no_tasks",
+      "evaluated_here": true,
+      "tasks": [],
+      "planned_tasks": [],
+      "evaluation_reason": "no loadable executable tasks owned by metadata.skill"
+    },
+    {
+      "name": "workers-best-practices",
+      "path": "skills/workers-best-practices",
+      "bundle_digest": "b5548fe0aa78de9cd119d283f05389fcb7bb322556e19ea6f38778c1bcae7d4b",
+      "checks": {
+        "status": "pass",
+        "findings": []
+      },
+      "evaluation": "no_tasks",
+      "evaluated_here": true,
+      "tasks": [],
+      "planned_tasks": [],
+      "evaluation_reason": "no loadable executable tasks owned by metadata.skill"
+    },
+    {
+      "name": "workers-development",
+      "path": "skills/workers-development",
+      "bundle_digest": "ea3ad97992d288d2e888c8a5bcada07e1fb70efa8da96fcedb09fc009f3926ca",
+      "checks": {
+        "status": "pass",
+        "findings": []
+      },
+      "evaluation": "no_tasks",
+      "evaluated_here": true,
+      "tasks": [],
+      "planned_tasks": [],
+      "evaluation_reason": "no loadable executable tasks owned by metadata.skill"
+    },
+    {
+      "name": "workers-profiling",
+      "path": "skills/workers-profiling",
+      "bundle_digest": "495808475fa0c9e363d0f4e2f987e6bb55297043828539f5614e6818679e4c9c",
+      "checks": {
+        "status": "pass",
+        "findings": [
+          {
+            "level": "warn",
+            "code": "description-no-when",
+            "message": "description has no 'when' clause (e.g. 'use when ...'); the model chooses the skill from the description alone",
+            "path": "skills/workers-profiling"
+          }
+        ]
+      },
+      "evaluation": "no_tasks",
+      "evaluated_here": true,
+      "tasks": [],
+      "planned_tasks": [],
+      "evaluation_reason": "no loadable executable tasks owned by metadata.skill"
+    },
+    {
+      "name": "wrangler",
+      "path": "skills/wrangler",
+      "bundle_digest": "585f88002da0548f7297b327538c70c62055d52d64e2d06422132d94449e71f3",
+      "checks": {
+        "status": "pass",
+        "findings": [
+          {
+            "level": "warn",
+            "code": "description-no-when",
+            "message": "description has no 'when' clause (e.g. 'use when ...'); the model chooses the skill from the description alone",
+            "path": "skills/wrangler"
+          }
+        ]
+      },
+      "evaluation": "no_tasks",
+      "evaluated_here": true,
+      "tasks": [],
+      "planned_tasks": [],
+      "evaluation_reason": "no loadable executable tasks owned by metadata.skill"
+    }
+  ],
+  "problems": [
+    {
+      "level": "warn",
+      "code": "description-no-when",
+      "message": "description has no 'when' clause (e.g. 'use when ...'); the model chooses the skill from the description alone",
+      "path": "skills/agents-sdk"
+    },
+    {
+      "level": "warn",
+      "code": "install-unpinned",
+      "message": "11 installs name no version (npm agents, npm @cloudflare/ai-chat, npm ai, ...); pin each as `pkg==1.2.3` (pip) or `pkg@1.2.3` (npm)",
+      "path": "skills/agents-sdk"
+    },
+    {
+      "level": "warn",
+      "code": "install-unpinned",
+      "message": "1 install name no version (npx wrangler); pin each as `pkg==1.2.3` (pip) or `pkg@1.2.3` (npm)",
+      "path": "skills/artifacts"
+    },
+    {
+      "level": "warn",
+      "code": "install-unpinned",
+      "message": "1 install name no version (npx wrangler); pin each as `pkg==1.2.3` (pip) or `pkg@1.2.3` (npm)",
+      "path": "skills/basin"
+    },
+    {
+      "level": "warn",
+      "code": "install-unpinned",
+      "message": "2 installs name no version (npm cf, npx wrangler); pin each as `pkg==1.2.3` (pip) or `pkg@1.2.3` (npm)",
+      "path": "skills/cf-cli"
+    },
+    {
+      "level": "warn",
+      "code": "body-too-large",
+      "message": "SKILL.md body is 169 lines and about 8043 tokens (characters / 4); the limit is 500 lines or 5000 tokens. Move the detail into bundled files.",
+      "path": "skills/cloudflare"
+    },
+    {
+      "level": "warn",
+      "code": "install-unpinned",
+      "message": "1 install name no version (npx wrangler); pin each as `pkg==1.2.3` (pip) or `pkg@1.2.3` (npm)",
+      "path": "skills/cloudflare"
+    },
+    {
+      "level": "warn",
+      "code": "link-escapes-skill",
+      "message": "link '../gateway-workers/SKILL.md' points outside the skill directory; it breaks when the skill is installed alone",
+      "path": "skills/cloudflare",
+      "line": 87
+    },
+    {
+      "level": "warn",
+      "code": "link-escapes-skill",
+      "message": "link '../nextjs-on-cloudflare/SKILL.md' points outside the skill directory; it breaks when the skill is installed alone",
+      "path": "skills/cloudflare",
+      "line": 40
+    },
+    {
+      "level": "warn",
+      "code": "link-escapes-skill",
+      "message": "link '../workers-profiling/SKILL.md' points outside the skill directory; it breaks when the skill is installed alone",
+      "path": "skills/cloudflare",
+      "line": 127
+    },
+    {
+      "level": "warn",
+      "code": "path-missing",
+      "message": "'references/mcp.md' (in 'references/mcp.md') names no file in the skill directory; add the file or fix the path",
+      "path": "skills/cloudflare",
+      "line": 77
+    },
+    {
+      "level": "warn",
+      "code": "description-no-when",
+      "message": "description has no 'when' clause (e.g. 'use when ...'); the model chooses the skill from the description alone",
+      "path": "skills/cloudflare-email-service"
+    },
+    {
+      "level": "warn",
+      "code": "install-unpinned",
+      "message": "1 install name no version (npx wrangler); pin each as `pkg==1.2.3` (pip) or `pkg@1.2.3` (npm)",
+      "path": "skills/cloudflare-email-service"
+    },
+    {
+      "level": "warn",
+      "code": "body-too-large",
+      "message": "SKILL.md body is 198 lines and about 6538 tokens (characters / 4); the limit is 500 lines or 5000 tokens. Move the detail into bundled files.",
+      "path": "skills/cloudflare-one"
+    },
+    {
+      "level": "warn",
+      "code": "link-escapes-skill",
+      "message": "link '../gateway-workers/SKILL.md' points outside the skill directory; it breaks when the skill is installed alone",
+      "path": "skills/cloudflare-one",
+      "line": 74
+    },
+    {
+      "level": "warn",
+      "code": "description-no-when",
+      "message": "description has no 'when' clause (e.g. 'use when ...'); the model chooses the skill from the description alone",
+      "path": "skills/cloudflare-one-migrations"
+    },
+    {
+      "level": "warn",
+      "code": "description-no-when",
+      "message": "description has no 'when' clause (e.g. 'use when ...'); the model chooses the skill from the description alone",
+      "path": "skills/durable-objects"
+    },
+    {
+      "level": "warn",
+      "code": "install-unpinned",
+      "message": "1 install name no version (npx wrangler); pin each as `pkg==1.2.3` (pip) or `pkg@1.2.3` (npm)",
+      "path": "skills/flagship"
+    },
+    {
+      "level": "warn",
+      "code": "description-no-when",
+      "message": "description has no 'when' clause (e.g. 'use when ...'); the model chooses the skill from the description alone",
+      "path": "skills/gateway-workers"
+    },
+    {
+      "level": "warn",
+      "code": "link-escapes-skill",
+      "message": "link '../cloudflare-one/SKILL.md' points outside the skill directory; it breaks when the skill is installed alone",
+      "path": "skills/gateway-workers",
+      "line": 36
+    },
+    {
+      "level": "warn",
+      "code": "link-escapes-skill",
+      "message": "link '../cloudflare/SKILL.md#choose-the-cli' points outside the skill directory; it breaks when the skill is installed alone",
+      "path": "skills/gateway-workers",
+      "line": 38
+    },
+    {
+      "level": "warn",
+      "code": "link-escapes-skill",
+      "message": "link '../workers-best-practices/SKILL.md' points outside the skill directory; it breaks when the skill is installed alone",
+      "path": "skills/gateway-workers",
+      "line": 37
+    },
+    {
+      "level": "warn",
+      "code": "install-unpinned",
+      "message": "1 install name no version (npx skills); pin each as `pkg==1.2.3` (pip) or `pkg@1.2.3` (npm)",
+      "path": "skills/nextjs-on-cloudflare"
+    },
+    {
+      "level": "warn",
+      "code": "description-near-duplicate",
+      "message": "description overlaps skills/sandbox-next (word overlap 62%); the model may pick either",
+      "path": "skills/sandbox-migrate-to-next"
+    },
+    {
+      "level": "warn",
+      "code": "description-near-duplicate",
+      "message": "description overlaps skills/sandbox-stable (word overlap 54%); the model may pick either",
+      "path": "skills/sandbox-migrate-to-next"
+    },
+    {
+      "level": "warn",
+      "code": "description-no-when",
+      "message": "description has no 'when' clause (e.g. 'use when ...'); the model chooses the skill from the description alone",
+      "path": "skills/sandbox-migrate-to-next"
+    },
+    {
+      "level": "warn",
+      "code": "install-unpinned",
+      "message": "2 installs name no version (npm @cloudflare/sandbox, npx wrangler); pin each as `pkg==1.2.3` (pip) or `pkg@1.2.3` (npm)",
+      "path": "skills/sandbox-migrate-to-next"
+    },
+    {
+      "level": "warn",
+      "code": "description-near-duplicate",
+      "message": "description overlaps skills/sandbox-migrate-to-next (word overlap 62%); the model may pick either",
+      "path": "skills/sandbox-next"
+    },
+    {
+      "level": "warn",
+      "code": "description-near-duplicate",
+      "message": "description overlaps skills/sandbox-stable (word overlap 64%); the model may pick either",
+      "path": "skills/sandbox-next"
+    },
+    {
+      "level": "warn",
+      "code": "description-near-duplicate",
+      "message": "description overlaps skills/sandbox-migrate-to-next (word overlap 54%); the model may pick either",
+      "path": "skills/sandbox-stable"
+    },
+    {
+      "level": "warn",
+      "code": "description-near-duplicate",
+      "message": "description overlaps skills/sandbox-next (word overlap 64%); the model may pick either",
+      "path": "skills/sandbox-stable"
+    },
+    {
+      "level": "warn",
+      "code": "description-no-when",
+      "message": "description has no 'when' clause (e.g. 'use when ...'); the model chooses the skill from the description alone",
+      "path": "skills/sandbox-stable"
+    },
+    {
+      "level": "warn",
+      "code": "body-too-large",
+      "message": "SKILL.md body is 335 lines and about 7168 tokens (characters / 4); the limit is 500 lines or 5000 tokens. Move the detail into bundled files.",
+      "path": "skills/turnstile-spin"
+    },
+    {
+      "level": "warn",
+      "code": "description-no-when",
+      "message": "description has no 'when' clause (e.g. 'use when ...'); the model chooses the skill from the description alone",
+      "path": "skills/turnstile-spin"
+    },
+    {
+      "level": "warn",
+      "code": "pipe-to-shell",
+      "message": "a download is piped into a shell or interpreter in SKILL.md (line 259); save the file, read it, then run it",
+      "path": "skills/turnstile-spin"
+    },
+    {
+      "level": "note",
+      "code": "script-lint",
+      "message": "bundled-script lint: ruff 2 (S603 x1, S607 x1)",
+      "path": "skills/turnstile-spin"
+    },
+    {
+      "level": "warn",
+      "code": "description-no-when",
+      "message": "description has no 'when' clause (e.g. 'use when ...'); the model chooses the skill from the description alone",
+      "path": "skills/web-perf"
+    },
+    {
+      "level": "warn",
+      "code": "description-no-when",
+      "message": "description has no 'when' clause (e.g. 'use when ...'); the model chooses the skill from the description alone",
+      "path": "skills/workers-profiling"
+    },
+    {
+      "level": "warn",
+      "code": "description-no-when",
+      "message": "description has no 'when' clause (e.g. 'use when ...'); the model chooses the skill from the description alone",
+      "path": "skills/wrangler"
+    }
+  ],
+  "status": "pass",
+  "source": {
+    "commit": "2487fd59c1c1dea517350e38d0a80ec13e03ee30",
+    "dirty": false
+  },
+  "checker": {
+    "dokimi_version": "0.2.0",
+    "python_version": "3.13.17",
+    "package_sha256": "sha256:a10aa835f10272cd08ca2e6d118ed31503b00770494c4a37c867476d8c02241a"
+  },
+  "plan_digest": "sha256:01855fb06c985848d6f0bd19b7d96125412dd900443e15c8f7884a25d3fa72b8"
+}

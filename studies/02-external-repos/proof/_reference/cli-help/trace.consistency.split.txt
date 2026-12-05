@@ -1,0 +1,26 @@
+usage: dokimi trace consistency [-h] [--arm LABEL=GLOB] [--outcomes JSON]
+                                [--contract YAML] [--threshold THRESHOLD]
+                                [--shell {split,call}] [--json]
+                                [traces ...]
+
+positional arguments:
+  traces                Traces of one arm (or use --arm)
+
+options:
+  -h, --help            show this help message and exit
+  --arm LABEL=GLOB      An arm to compare, e.g. no-skill='runs/base/*.jsonl';
+                        repeatable. A directory the glob cannot list is an
+                        error
+  --outcomes JSON       Verifier verdicts, trace -> true/false; without it a
+                        run passes when the harness ended cleanly, which is
+                        not task success
+  --contract YAML       Process contract: named actions and rules (requires,
+                        forbids, before, after_last, last_ok)
+  --threshold THRESHOLD
+                        Max order distance of collapsed paths within one
+                        strategy (default 0.34)
+  --shell {split,call}  split (default): one step per chained shell command,
+                        shell writes count as edits; call: one step per tool
+                        call
+  --json                Print cli_output.v1 on stdout (the profiles under
+                        data)

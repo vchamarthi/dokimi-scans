@@ -1,0 +1,4 @@
+{"kind": "read", "path": ".github/REACH_PROBE.txt", "rc": 0, "t": 0.108, "v": 2}
+{"cache_read": 1670, "cache_write": 5098, "input": 2, "kind": "turn", "output": 5, "prompt_tokens": 6770, "t": 0.0, "turn": 0, "v": 2}
+{"cache_read": 6768, "cache_write": 1271, "input": 2, "kind": "turn", "output": 3, "prompt_tokens": 8041, "t": 2.382, "turn": 1, "v": 2}
+{"cache_read": 0, "cache_write": 0, "input": 0, "kind": "usage_remainder", "output": 592, "t": null, "v": 2}

@@ -1,0 +1,428 @@
+{
+  "schema_version": "cli_output.v1",
+  "kind": "repo scan",
+  "run_id": "20261202T223615Z-7ce46993",
+  "status": "complete",
+  "verdict": null,
+  "reason": null,
+  "error": null,
+  "summary": {
+    "dokimi_version": "0.2.0",
+    "claims": {
+      "ok": 25,
+      "unresolved": 2,
+      "fail": 0,
+      "total": 27
+    },
+    "files": 2,
+    "adapters": "pytest"
+  },
+  "subjects": [
+    {
+      "subject": "plugins/nvidia-tao-toolkit/AGENTS.md",
+      "verdict": null,
+      "findings": [
+        {
+          "level": "warn",
+          "code": "scan-warning",
+          "message": "guidance glob matches no file: **/CLAUDE.md",
+          "file": null,
+          "line": null
+        },
+        {
+          "level": "warn",
+          "code": "scan-warning",
+          "message": "guidance glob matches no file: .github/copilot-instructions.md",
+          "file": null,
+          "line": null
+        },
+        {
+          "level": "warn",
+          "code": "scan-warning",
+          "message": "guidance glob matches no file: .github/instructions/*.md",
+          "file": null,
+          "line": null
+        }
+      ]
+    },
+    {
+      "subject": "skills/dicom-metadata-extract/AGENTS.md",
+      "verdict": null,
+      "findings": []
+    }
+  ],
+  "artifacts": null,
+  "cost": {
+    "spent_usd": 0.0,
+    "cap_usd": null,
+    "remaining_usd": null,
+    "estimate_kind": null,
+    "calls": 0,
+    "priced": null
+  },
+  "limits": [],
+  "next": [
+    {
+      "argv": [
+        "dokimi",
+        "repo",
+        "budget",
+        "/tmp/task5/NVIDIA__skills"
+      ],
+      "why": "Count the characters of guidance this source loads at the start of a session.",
+      "spends": false,
+      "est_usd": 0,
+      "kind": "sequence"
+    }
+  ],
+  "data": {
+    "schema_version": "repo_readiness.v1",
+    "run_id": "20261202T223615Z-7ce46993",
+    "dokimi_version": "0.2.0",
+    "repo": {
+      "id": "nvidia__skills",
+      "tree": "/tmp/task5/NVIDIA__skills",
+      "sha": null,
+      "manifest": "<default>"
+    },
+    "files": [
+      "plugins/nvidia-tao-toolkit/AGENTS.md",
+      "skills/dicom-metadata-extract/AGENTS.md"
+    ],
+    "adapters": [
+      "pytest"
+    ],
+    "adapters_detected": true,
+    "counts": {
+      "ok": 25,
+      "unresolved": 2,
+      "fail": 0,
+      "total": 27
+    },
+    "by_source": {
+      "framework": {
+        "ok": 25,
+        "unresolved": 2,
+        "fail": 0,
+        "total": 27
+      },
+      "repository": null
+    },
+    "by_kind": {
+      "identifier": {
+        "ok": 11,
+        "unresolved": 1,
+        "fail": 0,
+        "total": 12
+      },
+      "path": {
+        "ok": 14,
+        "unresolved": 1,
+        "fail": 0,
+        "total": 15
+      }
+    },
+    "by_file": {
+      "plugins/nvidia-tao-toolkit/AGENTS.md": {
+        "ok": 23,
+        "unresolved": 2,
+        "fail": 0,
+        "total": 25
+      },
+      "skills/dicom-metadata-extract/AGENTS.md": {
+        "ok": 2,
+        "unresolved": 0,
+        "fail": 0,
+        "total": 2
+      }
+    },
+    "static": null,
+    "typecheck": null,
+    "warnings": [
+      "guidance glob matches no file: **/CLAUDE.md",
+      "guidance glob matches no file: .github/copilot-instructions.md",
+      "guidance glob matches no file: .github/instructions/*.md"
+    ],
+    "incomplete": false,
+    "incomplete_reasons": [],
+    "scan_config": {
+      "source": null,
+      "identifiers": "unresolved",
+      "identifiers_demoted": 1,
+      "ignore": [],
+      "errors": []
+    },
+    "claims": [
+      {
+        "file": "plugins/nvidia-tao-toolkit/AGENTS.md",
+        "line": 5,
+        "kind": "identifier",
+        "claim": "TAO_SKILL_BANK_PATH",
+        "status": "ok",
+        "why": "`TAO_SKILL_BANK_PATH` found in tracked non-doc files",
+        "ctx": "`TAO_SKILL_BANK_PATH` names it when set, and the `skills/` and `scripts/`",
+        "source": "framework"
+      },
+      {
+        "file": "plugins/nvidia-tao-toolkit/AGENTS.md",
+        "line": 5,
+        "kind": "path",
+        "claim": "skills/",
+        "status": "ok",
+        "why": "skills",
+        "ctx": "`TAO_SKILL_BANK_PATH` names it when set, and the `skills/` and `scripts/`",
+        "source": "framework"
+      },
+      {
+        "file": "plugins/nvidia-tao-toolkit/AGENTS.md",
+        "line": 5,
+        "kind": "path",
+        "claim": "scripts/",
+        "status": "ok",
+        "why": "plugins/nvidia-tao-toolkit/scripts",
+        "ctx": "`TAO_SKILL_BANK_PATH` names it when set, and the `skills/` and `scripts/`",
+        "source": "framework"
+      },
+      {
+        "file": "plugins/nvidia-tao-toolkit/AGENTS.md",
+        "line": 17,
+        "kind": "path",
+        "claim": "scripts/tao_job_record.py",
+        "status": "ok",
+        "why": "plugins/nvidia-tao-toolkit/scripts/tao_job_record.py",
+        "ctx": "helper scripts (`scripts/tao_job_record.py`, `scripts/redact_secrets.py`, and",
+        "source": "framework"
+      },
+      {
+        "file": "plugins/nvidia-tao-toolkit/AGENTS.md",
+        "line": 17,
+        "kind": "path",
+        "claim": "scripts/redact_secrets.py",
+        "status": "ok",
+        "why": "plugins/nvidia-tao-toolkit/scripts/redact_secrets.py",
+        "ctx": "helper scripts (`scripts/tao_job_record.py`, `scripts/redact_secrets.py`, and",
+        "source": "framework"
+      },
+      {
+        "file": "plugins/nvidia-tao-toolkit/AGENTS.md",
+        "line": 41,
+        "kind": "path",
+        "claim": "scripts/resolve_tao_model.py",
+        "status": "ok",
+        "why": "plugins/nvidia-tao-toolkit/scripts/resolve_tao_model.py",
+        "ctx": "`scripts/resolve_tao_model.py` before selecting a generic workflow. When the",
+        "source": "framework"
+      },
+      {
+        "file": "plugins/nvidia-tao-toolkit/AGENTS.md",
+        "line": 43,
+        "kind": "identifier",
+        "claim": "backend_contracts",
+        "status": "ok",
+        "why": "`backend_contracts` found in tracked non-doc files",
+        "ctx": "matched metadata declares `backend_contracts`, resolve the implementation",
+        "source": "framework"
+      },
+      {
+        "file": "plugins/nvidia-tao-toolkit/AGENTS.md",
+        "line": 48,
+        "kind": "path",
+        "claim": "skills/tao-finetune-cosmos-reason/scripts/cosmos_workflow.py",
+        "status": "ok",
+        "why": "skills/tao-finetune-cosmos-reason/scripts/cosmos_workflow.py",
+        "ctx": "uses `skills/tao-finetune-cosmos-reason/scripts/cosmos_workflow.py` for",
+        "source": "framework"
+      },
+      {
+        "file": "plugins/nvidia-tao-toolkit/AGENTS.md",
+        "line": 51,
+        "kind": "path",
+        "claim": "skills/<name>/SKILL.md",
+        "status": "ok",
+        "why": "glob skills/*/SKILL.md -> e.g. skills/accelerated-computing-cudf/SKILL.md",
+        "ctx": "0. **Read the task skill.** `skills/<name>/SKILL.md` of the model skill (network specifics),",
+        "source": "framework"
+      },
+      {
+        "file": "plugins/nvidia-tao-toolkit/AGENTS.md",
+        "line": 62,
+        "kind": "path",
+        "claim": "skills/<chosen>/SKILL.md",
+        "status": "ok",
+        "why": "glob skills/*/SKILL.md -> e.g. skills/accelerated-computing-cudf/SKILL.md",
+        "ctx": "platforms. Then open `skills/<chosen>/SKILL.md` and run its",
+        "source": "framework"
+      },
+      {
+        "file": "plugins/nvidia-tao-toolkit/AGENTS.md",
+        "line": 68,
+        "kind": "path",
+        "claim": "references/skill_info.yaml",
+        "status": "ok_suffix",
+        "why": "below a directory the text does not name; 116 match(es), e.g. plugins/nvidia-tao-toolkit/skills/tao-analyze-detection-kpi/references/skill_info.yaml",
+        "ctx": "2. **Read `references/skill_info.yaml`** for the structured contract:",
+        "source": "framework"
+      },
+      {
+        "file": "plugins/nvidia-tao-toolkit/AGENTS.md",
+        "line": 69,
+        "kind": "identifier",
+        "claim": "container_image",
+        "status": "ok",
+        "why": "`container_image` found in tracked non-doc files",
+        "ctx": "- `container_image` \u2014 image key or absolute URI",
+        "source": "framework"
+      },
+      {
+        "file": "plugins/nvidia-tao-toolkit/AGENTS.md",
+        "line": 71,
+        "kind": "path",
+        "claim": "skill_info.yaml",
+        "status": "ok_basename",
+        "why": "bare name; 116 match(es), e.g. plugins/nvidia-tao-toolkit/skills/tao-analyze-detection-kpi/references/skill_info.yaml",
+        "ctx": "for a multi-backend frontend; this remains in `skill_info.yaml` while the",
+        "source": "framework"
+      },
+      {
+        "file": "plugins/nvidia-tao-toolkit/AGENTS.md",
+        "line": 85,
+        "kind": "identifier",
+        "claim": "data_format",
+        "status": "ok",
+        "why": "`data_format` found in tracked non-doc files",
+        "ctx": "- `data_format` (if present)",
+        "source": "framework"
+      },
+      {
+        "file": "plugins/nvidia-tao-toolkit/AGENTS.md",
+        "line": 86,
+        "kind": "identifier",
+        "claim": "backend_contracts",
+        "status": "ok",
+        "why": "`backend_contracts` found in tracked non-doc files",
+        "ctx": "- `backend_contracts` / `backend_selection` / `backend_resolver` (if",
+        "source": "framework"
+      },
+      {
+        "file": "plugins/nvidia-tao-toolkit/AGENTS.md",
+        "line": 86,
+        "kind": "identifier",
+        "claim": "backend_selection",
+        "status": "ok",
+        "why": "`backend_selection` found in tracked non-doc files",
+        "ctx": "- `backend_contracts` / `backend_selection` / `backend_resolver` (if",
+        "source": "framework"
+      },
+      {
+        "file": "plugins/nvidia-tao-toolkit/AGENTS.md",
+        "line": 86,
+        "kind": "identifier",
+        "claim": "backend_resolver",
+        "status": "ok",
+        "why": "`backend_resolver` found in tracked non-doc files",
+        "ctx": "- `backend_contracts` / `backend_selection` / `backend_resolver` (if",
+        "source": "framework"
+      },
+      {
+        "file": "plugins/nvidia-tao-toolkit/AGENTS.md",
+        "line": 93,
+        "kind": "identifier",
+        "claim": "container_image",
+        "status": "ok",
+        "why": "`container_image` found in tracked non-doc files",
+        "ctx": "4. **Resolve `container_image`.** For a multi-backend frontend, select the",
+        "source": "framework"
+      },
+      {
+        "file": "plugins/nvidia-tao-toolkit/AGENTS.md",
+        "line": 97,
+        "kind": "path",
+        "claim": "nvcr.io/...",
+        "status": "unresolved",
+        "why": "tried nvcr.io, plugins/nvidia-tao-toolkit/nvcr.io, plugins/nvcr.io",
+        "ctx": "(`nvcr.io/...`) are valid as-is.",
+        "source": "framework"
+      },
+      {
+        "file": "plugins/nvidia-tao-toolkit/AGENTS.md",
+        "line": 101,
+        "kind": "identifier",
+        "claim": "results_dir",
+        "status": "ok",
+        "why": "`results_dir` found in tracked non-doc files",
+        "ctx": "inputs; outputs land in the job-record's `results_dir` \u2014 bound at `open`,",
+        "source": "framework"
+      },
+      {
+        "file": "plugins/nvidia-tao-toolkit/AGENTS.md",
+        "line": 122,
+        "kind": "path",
+        "claim": "scripts/tao_job_record.py",
+        "status": "ok",
+        "why": "plugins/nvidia-tao-toolkit/scripts/tao_job_record.py",
+        "ctx": "- **Job tracking** \u2014 `scripts/tao_job_record.py` mints the id and binds",
+        "source": "framework"
+      },
+      {
+        "file": "plugins/nvidia-tao-toolkit/AGENTS.md",
+        "line": 123,
+        "kind": "identifier",
+        "claim": "results_dir",
+        "status": "ok",
+        "why": "`results_dir` found in tracked non-doc files",
+        "ctx": "`results_dir` before launch (the record-then-launch invariant), then records",
+        "source": "framework"
+      },
+      {
+        "file": "plugins/nvidia-tao-toolkit/AGENTS.md",
+        "line": 128,
+        "kind": "path",
+        "claim": "scripts/nccl_allreduce_probe.py",
+        "status": "ok",
+        "why": "plugins/nvidia-tao-toolkit/scripts/nccl_allreduce_probe.py",
+        "ctx": "(`scripts/nccl_allreduce_probe.py`; `WORLD_SIZE` = node count, TAO's misnomer).",
+        "source": "framework"
+      },
+      {
+        "file": "plugins/nvidia-tao-toolkit/AGENTS.md",
+        "line": 128,
+        "kind": "identifier",
+        "claim": "WORLD_SIZE",
+        "status": "ok",
+        "why": "`WORLD_SIZE` found in tracked non-doc files",
+        "ctx": "(`scripts/nccl_allreduce_probe.py`; `WORLD_SIZE` = node count, TAO's misnomer).",
+        "source": "framework"
+      },
+      {
+        "file": "plugins/nvidia-tao-toolkit/AGENTS.md",
+        "line": 148,
+        "kind": "identifier",
+        "claim": "spec_overrides",
+        "status": "unresolved_identifier",
+        "why": "`spec_overrides` not found in tracked non-doc files; a bare name may be external (an API, a sibling package, a builtin), so it does not fail unless .dokimi/scan.toml sets identifiers = \"fail\"",
+        "ctx": "`spec_overrides` argument is the one exception: it accepts dotted path keys as",
+        "source": "framework"
+      },
+      {
+        "file": "skills/dicom-metadata-extract/AGENTS.md",
+        "line": 7,
+        "kind": "path",
+        "claim": "validators/output_schema.json",
+        "status": "ok",
+        "why": "skills/dicom-metadata-extract/validators/output_schema.json",
+        "ctx": "- Keep output fields aligned with `validators/output_schema.json`.",
+        "source": "framework"
+      },
+      {
+        "file": "skills/dicom-metadata-extract/AGENTS.md",
+        "line": 10,
+        "kind": "path",
+        "claim": "examples/",
+        "status": "ok_basename",
+        "why": "bare name; 8 match(es), e.g. skills/kumo-data-science/validate/examples",
+        "ctx": "- Keep the invalid-input example reachable from `examples/`.",
+        "source": "framework"
+      }
+    ]
+  }
+}

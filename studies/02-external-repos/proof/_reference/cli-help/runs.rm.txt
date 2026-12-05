@@ -1,0 +1,12 @@
+usage: dokimi runs rm [-h] [--dry-run] [--json] RUN_ID|PATH
+
+positional arguments:
+  RUN_ID|PATH  A run_id from runs list, or a file: its path as runs list
+               prints it (relative to the root), or an absolute path inside
+               the root. A symlink is removed itself, never its target
+
+options:
+  -h, --help   show this help message and exit
+  --dry-run    List what would be removed; remove nothing
+  --json       Print cli_output.v1 on stdout (the run and the paths removed
+               under data)

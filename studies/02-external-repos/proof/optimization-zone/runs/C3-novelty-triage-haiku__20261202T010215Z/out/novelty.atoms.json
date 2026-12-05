@@ -1,0 +1,2622 @@
+{
+  "extractor": "sonnet",
+  "extractor_provider": "claude-cli",
+  "cap": 25,
+  "bundle": {
+    "include_resources": false,
+    "n_files": 1,
+    "entry_point_words": 1170,
+    "resource_words_measured": 0,
+    "resource_words_on_disk": 593,
+    "unreadable_files": 0,
+    "policy_excluded_words": 0,
+    "excluded": [
+      {
+        "path": "references/tuning-matrix.md",
+        "role": "reference",
+        "words": 593,
+        "reason": "resources not requested",
+        "kind": "not_requested"
+      }
+    ],
+    "coverage_basis": "readable",
+    "artifact_name": "vllm-xeon-cpu",
+    "artifact_ref": "skill:<checkouts>/optimization-zone/software/vllm/skill",
+    "measured_digest": "sha256:d9bb1f177aa2a8ca6715a779694390071ce9efe9f959e0d889491e427532c211",
+    "outside_share": 0.3364,
+    "measurable_outside_share": 0.3364,
+    "measured_share": 0.6636,
+    "unmeasured_words": 593,
+    "max_file_words": 4000,
+    "max_total_words": 20000,
+    "resource_roles": [
+      "reference",
+      "pattern",
+      "script",
+      "template",
+      "trigger",
+      "data",
+      "top",
+      "other"
+    ],
+    "roles": {},
+    "files": [
+      {
+        "path": "SKILL.md",
+        "role": "entry_point",
+        "words": 1170,
+        "start": 0,
+        "end": 9413,
+        "sha256": "sha256:b32fad9ea81a5e919ec77dc6961857d58f56b624f702a16aff08553986914e44"
+      }
+    ]
+  },
+  "extraction": {
+    "unread_span_ids": [],
+    "unread_tokens": 0,
+    "unparseable_span_ids": [],
+    "unusable_span_ids": [],
+    "retried_batches": 0,
+    "calls": 5,
+    "batches": 5,
+    "last_error": "",
+    "reached": null,
+    "sampled": {
+      "atoms": 25,
+      "of": 64,
+      "rule": "cap-spread"
+    }
+  },
+  "atoms": [
+    {
+      "id": "a8e94b57cb9",
+      "statement": "The skill for running vLLM on Intel Xeon CPUs is at skill version 1.1.",
+      "question": "What is the version of the skill for deploying vLLM on Intel Xeon CPUs?",
+      "answer": "1.1",
+      "kind": "proposition",
+      "tags": [
+        "version_bound",
+        "local"
+      ],
+      "span_ids": [
+        "s0002"
+      ],
+      "faithfulness": "unchecked"
+    },
+    {
+      "id": "a8446d522d9",
+      "statement": "The skill was tested against vLLM v0.20.2.",
+      "question": "Against which vLLM version was the Intel Xeon CPU vLLM skill tested?",
+      "answer": "v0.20.2",
+      "kind": "proposition",
+      "tags": [
+        "version_bound"
+      ],
+      "span_ids": [
+        "s0003"
+      ],
+      "faithfulness": "unchecked"
+    },
+    {
+      "id": "a023be44b06",
+      "statement": "The minimum vLLM version for the skill is v0.17.0.",
+      "question": "What is the minimum vLLM version supported by the Intel Xeon CPU vLLM skill?",
+      "answer": "v0.17.0",
+      "kind": "proposition",
+      "tags": [
+        "version_bound"
+      ],
+      "span_ids": [
+        "s0004"
+      ],
+      "faithfulness": "unchecked"
+    },
+    {
+      "id": "a7058a3ae72",
+      "statement": "Intel upstreams Xeon CPU optimizations directly to vLLM.",
+      "question": "How does Intel deliver its Xeon CPU optimizations for vLLM?",
+      "answer": "It upstreams them directly to vLLM.",
+      "kind": "proposition",
+      "tags": [
+        "public"
+      ],
+      "span_ids": [
+        "s0006"
+      ],
+      "faithfulness": "unchecked"
+    },
+    {
+      "id": "addad33c9b3",
+      "statement": "The skill encodes deployment, tuning, validation, and a short benchmarking walkthrough, and upstream documentation should always be consulted for the latest.",
+      "question": "What does the vLLM Intel Xeon CPU skill cover, and where should the latest information be sought?",
+      "answer": "It covers deployment, tuning, validation, and a short benchmarking walkthrough; consult upstream vLLM docs for the latest.",
+      "kind": "proposition",
+      "tags": [
+        "routing"
+      ],
+      "span_ids": [
+        "s0007"
+      ],
+      "faithfulness": "unchecked"
+    },
+    {
+      "id": "a15b24de22b",
+      "statement": "Upstream references include the vLLM CPU installation guide (docs.vllm.ai/en/stable/getting_started/installation/cpu/), vLLM SLM/LLM Recipes (recipes.vllm.ai), vLLM optimization and tuning (docs.vllm.ai/en/stable/configuration/optimization/), and the vLLM bench serve CLI (docs.vllm.ai/en/latest/cli/bench/serve.html).",
+      "question": "Which upstream vLLM resources are listed for CPU installation, recipes, optimization and benchmarking?",
+      "answer": "CPU installation guide, vLLM SLM/LLM Recipes (recipes.vllm.ai), optimization and tuning docs, and the vLLM bench serve CLI docs.",
+      "kind": "proposition",
+      "tags": [
+        "routing",
+        "public"
+      ],
+      "span_ids": [
+        "s0008",
+        "s0009",
+        "s0010",
+        "s0011"
+      ],
+      "faithfulness": "unchecked"
+    },
+    {
+      "id": "ab0f85313c6",
+      "statement": "The skill should be invoked to deploy or serve vLLM on an Intel Xeon CPU with no GPU.",
+      "question": "For which deployment scenario is the vLLM Xeon CPU skill intended?",
+      "answer": "Deploying or serving vLLM on an Intel Xeon CPU (no GPU).",
+      "kind": "proposition",
+      "tags": [
+        "routing"
+      ],
+      "span_ids": [
+        "s0014"
+      ],
+      "faithfulness": "unchecked"
+    },
+    {
+      "id": "a14a0b174cc",
+      "statement": "The skill should be invoked to tune CPU-serving performance knobs: KV cache, OMP bind, batched tokens, and num seqs.",
+      "question": "Which CPU-serving performance knobs does the vLLM Xeon skill cover tuning?",
+      "answer": "KV cache, OMP bind, batched tokens, and num seqs.",
+      "kind": "proposition",
+      "tags": [
+        "routing"
+      ],
+      "span_ids": [
+        "s0015"
+      ],
+      "faithfulness": "unchecked"
+    },
+    {
+      "id": "a9b5fad8e24",
+      "statement": "The skill should be invoked to validate Xeon hardware (AMX flags, NUMA topology) before deploying.",
+      "question": "What hardware aspects should be validated on Xeon before deploying vLLM?",
+      "answer": "AMX flags and NUMA topology.",
+      "kind": "proposition",
+      "tags": [
+        "procedural",
+        "routing"
+      ],
+      "span_ids": [
+        "s0016"
+      ],
+      "faithfulness": "unchecked"
+    },
+    {
+      "id": "a911aa0eb68",
+      "statement": "The skill should be invoked to run a minimal CPU benchmark measuring TTFT, TPOT, and throughput.",
+      "question": "Which metrics does the minimal CPU benchmark in the vLLM Xeon skill measure?",
+      "answer": "TTFT, TPOT, and throughput.",
+      "kind": "proposition",
+      "tags": [
+        "routing"
+      ],
+      "span_ids": [
+        "s0017"
+      ],
+      "faithfulness": "unchecked"
+    },
+    {
+      "id": "a74784e822e",
+      "statement": "The skill must not be used for GPU vLLM, model training, deep quantization tuning, model selection (users should be pointed to the Intel Xeon AI Performance Advisor), or non-Xeon CPUs.",
+      "question": "For what use cases should the vLLM Xeon CPU skill not be used, and where should users be pointed for model selection?",
+      "answer": "Not for GPU vLLM, model training, deep quantization tuning, model selection, or non-Xeon CPUs; for model selection point to the Intel Xeon AI Performance Advisor.",
+      "kind": "proposition",
+      "tags": [
+        "negative_constraint",
+        "routing"
+      ],
+      "span_ids": [
+        "s0018"
+      ],
+      "faithfulness": "unchecked"
+    },
+    {
+      "id": "a6ea440fb73",
+      "statement": "The required OS is Linux.",
+      "question": "What OS is required for vLLM on Intel Xeon CPUs per this skill?",
+      "answer": "Linux",
+      "kind": "proposition",
+      "tags": [
+        "version_bound"
+      ],
+      "span_ids": [
+        "s0022"
+      ],
+      "faithfulness": "unchecked"
+    },
+    {
+      "id": "a5b8dfad773",
+      "statement": "Python 3.10\u20133.13 is required, only if not using Docker.",
+      "question": "Which Python versions are required for running vLLM on Xeon CPU without Docker?",
+      "answer": "Python 3.10\u20133.13 (only needed if not using Docker).",
+      "kind": "proposition",
+      "tags": [
+        "version_bound"
+      ],
+      "span_ids": [
+        "s0023"
+      ],
+      "faithfulness": "unchecked"
+    },
+    {
+      "id": "a18449d8298",
+      "statement": "The CPU must be 4th Gen Intel Xeon or newer and must expose amx_tile, amx_bf16, and amx_int8 for best BF16/INT8 performance.",
+      "question": "What CPU generation and flags are required for best BF16/INT8 performance of vLLM on Xeon?",
+      "answer": "4th Gen Intel Xeon or newer exposing amx_tile, amx_bf16, and amx_int8.",
+      "kind": "proposition",
+      "tags": [
+        "version_bound"
+      ],
+      "span_ids": [
+        "s0024"
+      ],
+      "faithfulness": "unchecked"
+    },
+    {
+      "id": "a3216f43b36",
+      "statement": "Required tools are curl, numactl, jq, g++, python3-dev, python3-venv, installable via: sudo apt-get install -y --no-install-recommends curl git jq numactl htop python3-venv python3-full g++ python3-dev.",
+      "question": "Which tools and apt command are needed to prepare a host for vLLM on Xeon CPU?",
+      "answer": "curl, numactl, jq, g++, python3-dev, python3-venv; install with sudo apt-get install -y --no-install-recommends curl git jq numactl htop python3-venv python3-full g++ python3-dev.",
+      "kind": "proposition",
+      "tags": [
+        "procedural"
+      ],
+      "span_ids": [
+        "s0025"
+      ],
+      "faithfulness": "unchecked"
+    },
+    {
+      "id": "a303dde300f",
+      "statement": "g++ and Python headers are required by PyTorch inductor to JIT-compile CPU kernels.",
+      "question": "Why are g++ and Python headers required for CPU vLLM?",
+      "answer": "PyTorch inductor needs them to JIT-compile CPU kernels.",
+      "kind": "proposition",
+      "tags": [
+        "evidence"
+      ],
+      "span_ids": [
+        "s0025"
+      ],
+      "faithfulness": "unchecked"
+    },
+    {
+      "id": "ab193aac3a2",
+      "statement": "Docker with `--cap-add SYS_NICE` and `--security-opt seccomp=unconfined` is permitted for running vLLM CPU on Xeon.",
+      "question": "Which Docker capability and security options are permitted/needed when running vLLM CPU serving on Xeon?",
+      "answer": "`--cap-add SYS_NICE` and `--security-opt seccomp=unconfined`",
+      "kind": "contract",
+      "tags": [
+        "public"
+      ],
+      "span_ids": [
+        "s0026"
+      ],
+      "faithfulness": "unchecked"
+    },
+    {
+      "id": "a7d117fc5fd",
+      "statement": "The hardware validation step aims to confirm Xeon generation, AMX support, and NUMA topology before deploying.",
+      "question": "What three hardware aspects should be confirmed before deploying vLLM on Xeon CPU?",
+      "answer": "Xeon generation, AMX support, and NUMA topology",
+      "kind": "proposition",
+      "tags": [
+        "procedural"
+      ],
+      "span_ids": [
+        "s0028"
+      ],
+      "faithfulness": "unchecked"
+    },
+    {
+      "id": "afa129211b2",
+      "statement": "CPU model, sockets, cores, threads, and NUMA nodes can be inspected with `lscpu | grep -E \"Model name|Socket|Core|Thread|NUMA node\"`.",
+      "question": "Which command inspects CPU model, sockets, cores, threads and NUMA nodes on Linux?",
+      "answer": "lscpu | grep -E \"Model name|Socket|Core|Thread|NUMA node\"",
+      "kind": "example",
+      "tags": [
+        "procedural"
+      ],
+      "span_ids": [
+        "s0029",
+        "s0030"
+      ],
+      "faithfulness": "unchecked"
+    },
+    {
+      "id": "ac1dabf07dc",
+      "statement": "AMX and AVX-512 flags are checked with `lscpu | grep -E \"amx_(tile|bf16|int8)|avx512_bf16|avx512f|avx2\"`.",
+      "question": "Which command checks for AMX and AVX-512 CPU flags on Linux?",
+      "answer": "lscpu | grep -E \"amx_(tile|bf16|int8)|avx512_bf16|avx512f|avx2\"",
+      "kind": "example",
+      "tags": [
+        "procedural"
+      ],
+      "span_ids": [
+        "s0031",
+        "s0032"
+      ],
+      "faithfulness": "unchecked"
+    },
+    {
+      "id": "a46ff5e8c73",
+      "statement": "If all of `amx_tile`, `amx_bf16`, and `amx_int8` are present, proceed; BF16 AMX kernels will activate.",
+      "question": "What happens when amx_tile, amx_bf16 and amx_int8 flags are all present for vLLM CPU inference?",
+      "answer": "Proceed; BF16 AMX kernels will activate.",
+      "kind": "proposition",
+      "tags": [
+        "public"
+      ],
+      "span_ids": [
+        "s0033"
+      ],
+      "faithfulness": "unchecked"
+    },
+    {
+      "id": "ad360bd938c",
+      "statement": "If AMX is missing, vLLM will still run but inference throughput will be substantially lower; a 4th Gen Xeon (Sapphire Rapids) or newer is recommended.",
+      "question": "What is the effect of missing AMX support on vLLM CPU inference, and what hardware is recommended?",
+      "answer": "vLLM still runs but throughput is substantially lower; use a 4th Gen Xeon (Sapphire Rapids) or newer.",
+      "kind": "proposition",
+      "tags": [
+        "public"
+      ],
+      "span_ids": [
+        "s0034"
+      ],
+      "faithfulness": "unchecked"
+    },
+    {
+      "id": "ae45086ee84",
+      "statement": "NUMA topology is inspected with `numactl --hardware`.",
+      "question": "Which command shows NUMA topology on Linux?",
+      "answer": "numactl --hardware",
+      "kind": "example",
+      "tags": [
+        "procedural"
+      ],
+      "span_ids": [
+        "s0035",
+        "s0036"
+      ],
+      "faithfulness": "unchecked"
+    },
+    {
+      "id": "afeebddd934",
+      "statement": "The NUMA node count `N` drives `--tensor-parallel-size` and KV cache sizing.",
+      "question": "What does the NUMA node count determine when configuring vLLM on CPU?",
+      "answer": "`--tensor-parallel-size` and KV cache sizing",
+      "kind": "proposition",
+      "tags": [
+        "public"
+      ],
+      "span_ids": [
+        "s0037"
+      ],
+      "faithfulness": "unchecked"
+    },
+    {
+      "id": "adbe76addeb",
+      "statement": "The Docker fast path serves a model via the official `vllm/vllm-openai-cpu` image with Xeon-tuned environment variables.",
+      "question": "Which official Docker image is used to serve vLLM on CPU via the fast path?",
+      "answer": "vllm/vllm-openai-cpu",
+      "kind": "proposition",
+      "tags": [
+        "public"
+      ],
+      "span_ids": [
+        "s0039"
+      ],
+      "faithfulness": "unchecked"
+    },
+    {
+      "id": "a68a7debaba",
+      "statement": "Docker can be installed on Ubuntu 24.04 with `sudo apt-get install -y docker.io`, enabling it via `systemctl enable --now docker`, adding the user to the docker group with `usermod -aG docker $USER`, and applying with `newgrp docker`.",
+      "question": "How is Docker installed and made usable without re-login on Ubuntu 24.04 in this procedure?",
+      "answer": "apt-get update; apt-get install -y docker.io; systemctl enable --now docker; usermod -aG docker $USER; newgrp docker",
+      "kind": "example",
+      "tags": [
+        "procedural"
+      ],
+      "span_ids": [
+        "s0040",
+        "s0041"
+      ],
+      "faithfulness": "unchecked"
+    },
+    {
+      "id": "a90151a760f",
+      "statement": "Pin a release tag and do not use `latest-x86_64` in production.",
+      "question": "Should the `latest-x86_64` tag of vllm/vllm-openai-cpu be used in production?",
+      "answer": "No; pin a release tag instead.",
+      "kind": "contract",
+      "tags": [
+        "negative_constraint",
+        "public"
+      ],
+      "span_ids": [
+        "s0042"
+      ],
+      "faithfulness": "unchecked"
+    },
+    {
+      "id": "af75f45bca4",
+      "statement": "The example pins VLLM_VERSION=0.20.2 and pulls `vllm/vllm-openai-cpu:v${VLLM_VERSION}-x86_64`.",
+      "question": "What image tag format and example version is used to pull the vLLM CPU image?",
+      "answer": "vllm/vllm-openai-cpu:v${VLLM_VERSION}-x86_64 with VLLM_VERSION=0.20.2",
+      "kind": "example",
+      "tags": [
+        "version_bound"
+      ],
+      "span_ids": [
+        "s0043"
+      ],
+      "faithfulness": "unchecked"
+    },
+    {
+      "id": "aa39928c843",
+      "statement": "The docker run example uses `--security-opt seccomp=unconfined`, `--cap-add SYS_NICE`, `--shm-size=8g`, `-p 8000:8000`, `VLLM_CPU_KVCACHE_SPACE=20`, `VLLM_CPU_OMP_THREADS_BIND=auto`, `VLLM_CPU_NUM_OF_RESERVED_CPU=1`, `--dtype=bfloat16`, `--max-num-batched-tokens 2048`, and `--max-num-seqs 128`.",
+      "question": "What flags and env vars does the example vLLM CPU docker run command use?",
+      "answer": "--security-opt seccomp=unconfined, --cap-add SYS_NICE, --shm-size=8g, -p 8000:8000, VLLM_CPU_KVCACHE_SPACE=20, VLLM_CPU_OMP_THREADS_BIND=auto, VLLM_CPU_NUM_OF_RESERVED_CPU=1, --dtype=bfloat16, --max-num-batched-tokens 2048, --max-num-seqs 128",
+      "kind": "example",
+      "tags": [
+        "procedural"
+      ],
+      "span_ids": [
+        "s0045"
+      ],
+      "faithfulness": "unchecked"
+    },
+    {
+      "id": "ab9c95afb62",
+      "statement": "`SYS_NICE` plus `seccomp=unconfined` enable vLLM's NUMA memory-policy calls; without them serving still works but logs may show `get_mempolicy: Operation not permitted` and NUMA placement weakens.",
+      "question": "What happens if vLLM CPU is run in Docker without SYS_NICE and seccomp=unconfined?",
+      "answer": "Serving still works, but logs may show `get_mempolicy: Operation not permitted` and NUMA placement weakens.",
+      "kind": "edge",
+      "tags": [
+        "negative_constraint"
+      ],
+      "span_ids": [
+        "s0046"
+      ],
+      "faithfulness": "unchecked"
+    },
+    {
+      "id": "a79b575a99c",
+      "statement": "`VLLM_CPU_KVCACHE_SPACE` is in GiB per NUMA node (start at 20\u201340) and must fit in node-local memory.",
+      "question": "What unit and scope does VLLM_CPU_KVCACHE_SPACE use, and what starting range is suggested?",
+      "answer": "GiB per NUMA node; start at 20\u201340, and it must fit in node-local memory.",
+      "kind": "proposition",
+      "tags": [
+        "public"
+      ],
+      "span_ids": [
+        "s0047"
+      ],
+      "faithfulness": "unchecked"
+    },
+    {
+      "id": "aac2d621141",
+      "statement": "`VLLM_CPU_OMP_THREADS_BIND=auto` binds OpenMP workers to NUMA-local cores; for manual control use ranges like `0-31|32-63`.",
+      "question": "What does VLLM_CPU_OMP_THREADS_BIND=auto do, and what is the manual format?",
+      "answer": "It binds OpenMP workers to NUMA-local cores; manual ranges look like `0-31|32-63`.",
+      "kind": "proposition",
+      "tags": [
+        "public"
+      ],
+      "span_ids": [
+        "s0048"
+      ],
+      "faithfulness": "unchecked"
+    },
+    {
+      "id": "a2f3d7f5fd1",
+      "statement": "`VLLM_CPU_NUM_OF_RESERVED_CPU=1` keeps a core free for API serving, tokenization, networking, and OS work.",
+      "question": "What does VLLM_CPU_NUM_OF_RESERVED_CPU=1 do in vLLM CPU?",
+      "answer": "It keeps one core free for API serving, tokenization, networking, and OS work.",
+      "kind": "proposition",
+      "tags": [
+        "public"
+      ],
+      "span_ids": [
+        "s0049"
+      ],
+      "faithfulness": "unchecked"
+    },
+    {
+      "id": "ac46c783cfc",
+      "statement": "When tuning vLLM performance, one knob should be changed per run and results compared.",
+      "question": "How many performance knobs should be changed per run when tuning vLLM CPU inference?",
+      "answer": "One knob per run, then compare.",
+      "kind": "proposition",
+      "tags": [
+        "procedural"
+      ],
+      "span_ids": [
+        "s0054"
+      ],
+      "faithfulness": "unchecked"
+    },
+    {
+      "id": "a5a28b3c10f",
+      "statement": "For online serving, start with `--max-num-batched-tokens 2048` and `--max-num-seqs 128`.",
+      "question": "What starting values for --max-num-batched-tokens and --max-num-seqs are suggested for online serving with vLLM on CPU?",
+      "answer": "--max-num-batched-tokens 2048 and --max-num-seqs 128.",
+      "kind": "proposition",
+      "tags": [
+        "procedural"
+      ],
+      "span_ids": [
+        "s0055",
+        "s0056"
+      ],
+      "faithfulness": "unchecked"
+    },
+    {
+      "id": "aa2c4158d50",
+      "statement": "For offline batch, start with `--max-num-batched-tokens 4096` and `--max-num-seqs 256`.",
+      "question": "What starting values for --max-num-batched-tokens and --max-num-seqs are suggested for offline batch workloads with vLLM on CPU?",
+      "answer": "--max-num-batched-tokens 4096 and --max-num-seqs 256.",
+      "kind": "proposition",
+      "tags": [
+        "procedural"
+      ],
+      "span_ids": [
+        "s0055",
+        "s0057"
+      ],
+      "faithfulness": "unchecked"
+    },
+    {
+      "id": "a7071477f69",
+      "statement": "On a single NUMA node, leave `--tensor-parallel-size` at its default.",
+      "question": "How should --tensor-parallel-size be set for vLLM CPU inference on a single NUMA node?",
+      "answer": "Leave it at the default.",
+      "kind": "proposition",
+      "tags": [
+        "procedural"
+      ],
+      "span_ids": [
+        "s0058",
+        "s0059"
+      ],
+      "faithfulness": "unchecked"
+    },
+    {
+      "id": "adea3e7a671",
+      "statement": "On multi-NUMA systems, set `--tensor-parallel-size` to the NUMA node count N.",
+      "question": "How should --tensor-parallel-size be set for vLLM CPU inference on a multi-NUMA system?",
+      "answer": "Set it to the NUMA node count N.",
+      "kind": "proposition",
+      "tags": [
+        "procedural"
+      ],
+      "span_ids": [
+        "s0058",
+        "s0060"
+      ],
+      "faithfulness": "unchecked"
+    },
+    {
+      "id": "a24a3cc6b1d",
+      "statement": "`--tensor-parallel-size=6` is currently unsupported on CPU and should be avoided.",
+      "question": "Is --tensor-parallel-size=6 supported for vLLM on CPU?",
+      "answer": "No, it is currently unsupported on CPU; avoid it.",
+      "kind": "proposition",
+      "tags": [
+        "negative_constraint",
+        "rare_critical",
+        "temporal"
+      ],
+      "span_ids": [
+        "s0061"
+      ],
+      "faithfulness": "unchecked"
+    },
+    {
+      "id": "add3b6d78b3",
+      "statement": "`VLLM_CPU_KVCACHE_SPACE` is sized in GiB per NUMA node.",
+      "question": "In what unit and scope is VLLM_CPU_KVCACHE_SPACE specified?",
+      "answer": "GiB per NUMA node.",
+      "kind": "proposition",
+      "tags": [
+        "public"
+      ],
+      "span_ids": [
+        "s0062"
+      ],
+      "faithfulness": "unchecked"
+    },
+    {
+      "id": "a70a10dea04",
+      "statement": "Start `VLLM_CPU_KVCACHE_SPACE` at 20\u201340; a larger value gives more concurrency and longer context but must fit in node-local RAM.",
+      "question": "What starting range is suggested for VLLM_CPU_KVCACHE_SPACE and what is the tradeoff of a larger value?",
+      "answer": "Start at 20\u201340 GiB; larger gives more concurrency and longer context but must fit in node-local RAM.",
+      "kind": "proposition",
+      "tags": [
+        "procedural"
+      ],
+      "span_ids": [
+        "s0063"
+      ],
+      "faithfulness": "unchecked"
+    },
+    {
+      "id": "a387f11a149",
+      "statement": "If the server OOMs or pages, halve `VLLM_CPU_KVCACHE_SPACE` and retry.",
+      "question": "What should be done to VLLM_CPU_KVCACHE_SPACE if the CPU vLLM server OOMs or pages?",
+      "answer": "Halve it and retry.",
+      "kind": "proposition",
+      "tags": [
+        "procedural"
+      ],
+      "span_ids": [
+        "s0064"
+      ],
+      "faithfulness": "unchecked"
+    },
+    {
+      "id": "a7a6019cc3c",
+      "statement": "Prefer `auto` for `VLLM_CPU_OMP_THREADS_BIND`; use manual ranges such as `0-31|32-63` only when `auto` mis-pins.",
+      "question": "What value of VLLM_CPU_OMP_THREADS_BIND is preferred, and when should manual ranges be used?",
+      "answer": "Prefer `auto`; use manual ranges (e.g. `0-31|32-63`) only when auto mis-pins.",
+      "kind": "proposition",
+      "tags": [
+        "procedural"
+      ],
+      "span_ids": [
+        "s0065",
+        "s0066"
+      ],
+      "faithfulness": "unchecked"
+    },
+    {
+      "id": "ad4a3946f33",
+      "statement": "Thread pinning can be verified with `numastat -p $(pgrep -f 'vllm serve|api_server' | head -n1)`.",
+      "question": "How can you verify OpenMP thread/NUMA pinning of a running vLLM server?",
+      "answer": "Run `numastat -p $(pgrep -f 'vllm serve|api_server' | head -n1)`.",
+      "kind": "proposition",
+      "tags": [
+        "procedural"
+      ],
+      "span_ids": [
+        "s0066"
+      ],
+      "faithfulness": "unchecked"
+    },
+    {
+      "id": "a008be5bbc0",
+      "statement": "`VLLM_CPU_SGL_KERNEL=1` (experimental) enables x86 small-batch kernels for low-latency small-batch serving, and requires AMX, BF16 weights, and compatible shapes.",
+      "question": "What does VLLM_CPU_SGL_KERNEL=1 do and what does it require?",
+      "answer": "It enables experimental x86 small-batch kernels; requires AMX, BF16 weights, and compatible shapes.",
+      "kind": "proposition",
+      "tags": [
+        "rare_critical"
+      ],
+      "span_ids": [
+        "s0067",
+        "s0068"
+      ],
+      "faithfulness": "unchecked"
+    },
+    {
+      "id": "abc4c1e96d8",
+      "statement": "INT8 or AWQ quantization can reduce weight memory and memory-bandwidth pressure; quality should be validated before promoting.",
+      "question": "What quantization options reduce weight memory and bandwidth pressure on CPU vLLM, and what caveat applies?",
+      "answer": "INT8 or AWQ; validate quality before promoting.",
+      "kind": "proposition",
+      "tags": [
+        "procedural"
+      ],
+      "span_ids": [
+        "s0069",
+        "s0070"
+      ],
+      "faithfulness": "unchecked"
+    },
+    {
+      "id": "aa37b3a7825",
+      "statement": "The CPU benchmark walkthrough checks server reachability with `curl -s http://localhost:8000/v1/models | jq .`, inspects environment with `vllm collect-env` (via `docker exec vllm-cpu` for Docker), and verifies NUMA locality with `numastat -p` on the server PID.",
+      "question": "What commands confirm a vLLM CPU server is reachable and inspect its environment and NUMA locality before benchmarking?",
+      "answer": "`curl -s http://localhost:8000/v1/models | jq .`, `vllm collect-env` (`docker exec vllm-cpu vllm collect-env` for Docker), and `numastat -p <server PID>`.",
+      "kind": "example",
+      "tags": [
+        "procedural"
+      ],
+      "span_ids": [
+        "s0074",
+        "s0075"
+      ],
+      "faithfulness": "unchecked"
+    },
+    {
+      "id": "a3db423e2c6",
+      "statement": "A chat completion request to the vLLM server is sent via POST to http://localhost:8000/v1/chat/completions with a JSON body containing model, messages, and max_tokens.",
+      "question": "How is a chat completion request sent to a local vLLM OpenAI-compatible server on port 8000?",
+      "answer": "POST JSON with model, messages, and max_tokens to http://localhost:8000/v1/chat/completions.",
+      "kind": "example",
+      "tags": [
+        "procedural"
+      ],
+      "span_ids": [
+        "s0051"
+      ],
+      "faithfulness": "unchecked"
+    },
+    {
+      "id": "ac2dfed74ca",
+      "statement": "Warm-ups are used with `vllm bench serve` to avoid measuring JIT/compile overhead.",
+      "question": "Why should warm-ups be used when running `vllm bench serve`?",
+      "answer": "Warm-ups avoid measuring JIT/compile overhead.",
+      "kind": "proposition",
+      "tags": [
+        "procedural"
+      ],
+      "span_ids": [
+        "s0076"
+      ],
+      "faithfulness": "unchecked"
+    },
+    {
+      "id": "a6b9988cc47",
+      "statement": "The example benchmark command is `vllm bench serve --model <model-id> --dataset-name random --random-input-len 128 --random-output-len 128 --num-prompts 100 --num-warmups 5 --request-rate inf --save-result --result-dir ./bench-results --percentile-metrics ttft,tpot,itl`.",
+      "question": "What is an example `vllm bench serve` command using the random dataset with 128 input and output tokens, 100 prompts, and 5 warm-ups?",
+      "answer": "vllm bench serve --model <model-id> --dataset-name random --random-input-len 128 --random-output-len 128 --num-prompts 100 --num-warmups 5 --request-rate inf --save-result --result-dir ./bench-results --percentile-metrics ttft,tpot,itl",
+      "kind": "example",
+      "tags": [
+        "procedural"
+      ],
+      "span_ids": [
+        "s0077"
+      ],
+      "faithfulness": "unchecked"
+    },
+    {
+      "id": "aa37964f47d",
+      "statement": "The benchmark command uses `--request-rate inf`, `--save-result`, `--result-dir ./bench-results`, and `--percentile-metrics ttft,tpot,itl` to send all requests at once, save results as files in ./bench-results, and report percentiles for TTFT, TPOT and ITL.",
+      "question": "Which percentile metrics does the example `vllm bench serve` command request?",
+      "answer": "ttft, tpot, itl (via `--percentile-metrics ttft,tpot,itl`)",
+      "kind": "example",
+      "tags": [
+        "procedural"
+      ],
+      "span_ids": [
+        "s0077"
+      ],
+      "faithfulness": "unchecked"
+    },
+    {
+      "id": "a8a18111fd6",
+      "statement": "If vLLM was deployed via the Docker procedure, prefix `vllm bench serve` with `docker exec vllm-cpu`; on a native/venv install, run it directly.",
+      "question": "How should `vllm bench serve` be invoked when vLLM CPU runs in a Docker container named vllm-cpu versus a native install?",
+      "answer": "Prefix it with `docker exec vllm-cpu` for Docker deployment; run it directly on a native/venv install.",
+      "kind": "contract",
+      "tags": [
+        "procedural",
+        "local"
+      ],
+      "span_ids": [
+        "s0078"
+      ],
+      "faithfulness": "unchecked"
+    },
+    {
+      "id": "a8e4a66f960",
+      "statement": "A native `Failed to infer device type` error means the generic CUDA wheel is installed instead of the CPU wheel.",
+      "question": "What does a `Failed to infer device type` error on a native vLLM CPU install indicate?",
+      "answer": "The generic CUDA wheel is installed instead of the CPU wheel.",
+      "kind": "edge",
+      "tags": [
+        "evidence"
+      ],
+      "span_ids": [
+        "s0079"
+      ],
+      "faithfulness": "unchecked"
+    },
+    {
+      "id": "a594356bcd3",
+      "statement": "The fix for `Failed to infer device type` is to reinstall the wheel whose version ends in `+cpu` (e.g. `0.20.2+cpu`) from `https://download.pytorch.org/whl/cpu`.",
+      "question": "How do you fix a `Failed to infer device type` error for vLLM on CPU?",
+      "answer": "Reinstall the wheel whose version ends in `+cpu` (e.g. `0.20.2+cpu`) from https://download.pytorch.org/whl/cpu.",
+      "kind": "edge",
+      "tags": [
+        "procedural",
+        "version_bound"
+      ],
+      "span_ids": [
+        "s0079",
+        "s0080"
+      ],
+      "faithfulness": "unchecked"
+    },
+    {
+      "id": "a15e420ddf3",
+      "statement": "When benchmarking, sweep methodically with one variable changed per run.",
+      "question": "How many variables should be changed per run when sweeping vLLM benchmarks?",
+      "answer": "One variable per run.",
+      "kind": "contract",
+      "tags": [
+        "procedural"
+      ],
+      "span_ids": [
+        "s0081"
+      ],
+      "faithfulness": "unchecked"
+    },
+    {
+      "id": "a18d14d99ed",
+      "statement": "Input/output lengths to vary in the sweep are 64, 128, 256, 512.",
+      "question": "Which input/output lengths are suggested for a vLLM benchmark sweep?",
+      "answer": "64, 128, 256, 512",
+      "kind": "proposition",
+      "tags": [
+        "procedural"
+      ],
+      "span_ids": [
+        "s0082"
+      ],
+      "faithfulness": "unchecked"
+    },
+    {
+      "id": "ac9c2088681",
+      "statement": "Concurrency is varied via `--num-prompts` with values 10, 50, 100, 200, 500.",
+      "question": "Which `--num-prompts` values are suggested for varying concurrency in a vLLM benchmark sweep?",
+      "answer": "10, 50, 100, 200, 500",
+      "kind": "proposition",
+      "tags": [
+        "procedural"
+      ],
+      "span_ids": [
+        "s0083"
+      ],
+      "faithfulness": "unchecked"
+    },
+    {
+      "id": "a402ac01ce2",
+      "statement": "Metrics to track during benchmarking: TTFT, TPOT, output tokens/sec, requests/sec, peak RSS, NUMA locality, and any OOM events.",
+      "question": "Which metrics should be tracked when benchmarking vLLM on CPU?",
+      "answer": "TTFT, TPOT, output tokens/sec, requests/sec, peak RSS, NUMA locality, and any OOM events.",
+      "kind": "proposition",
+      "tags": [
+        "procedural"
+      ],
+      "span_ids": [
+        "s0084"
+      ],
+      "faithfulness": "unchecked"
+    },
+    {
+      "id": "a67a0af02e8",
+      "statement": "When tuning, change only one of `VLLM_CPU_KVCACHE_SPACE`, `VLLM_CPU_OMP_THREADS_BIND`, `--max-num-batched-tokens`, `--max-num-seqs`, or `--block-size` per run, and compare results using the saved JSON files in `./bench-results`.",
+      "question": "Which knobs should be changed only one at a time per run when tuning vLLM CPU, and where are results compared?",
+      "answer": "VLLM_CPU_KVCACHE_SPACE, VLLM_CPU_OMP_THREADS_BIND, --max-num-batched-tokens, --max-num-seqs, --block-size (one per run); compare saved JSON files in ./bench-results.",
+      "kind": "contract",
+      "tags": [
+        "procedural",
+        "negative_constraint"
+      ],
+      "span_ids": [
+        "s0085"
+      ],
+      "faithfulness": "unchecked"
+    },
+    {
+      "id": "a48b6d48d91",
+      "statement": "The full CI-grade harness is `run-performance-benchmarks.sh` with `ON_CPU=1`, `SERVING_JSON`, `DRY_RUN`, `MODEL_FILTER`, `DTYPE_FILTER`, documented in the upstream vLLM benchmarking docs (https://docs.vllm.ai/en/latest/benchmarking/cli/).",
+      "question": "Which script and settings make up vLLM's CI-grade CPU benchmark harness?",
+      "answer": "`run-performance-benchmarks.sh` with `ON_CPU=1`, `SERVING_JSON`, `DRY_RUN`, `MODEL_FILTER`, `DTYPE_FILTER`.",
+      "kind": "proposition",
+      "tags": [
+        "public",
+        "procedural"
+      ],
+      "span_ids": [
+        "s0086"
+      ],
+      "faithfulness": "unchecked"
+    },
+    {
+      "id": "a671a8dacc1",
+      "statement": "The agent's final output should include the hardware validation summary (Xeon generation, AMX flags present, NUMA node count).",
+      "question": "What hardware validation details should be reported for a vLLM CPU setup on Xeon?",
+      "answer": "Xeon generation, AMX flags present, and NUMA node count.",
+      "kind": "contract",
+      "tags": [
+        "procedural"
+      ],
+      "span_ids": [
+        "s0089"
+      ],
+      "faithfulness": "unchecked"
+    },
+    {
+      "id": "a205bd960da",
+      "statement": "The agent should return the exact `docker run` command used, with values chosen for the user's hardware.",
+      "question": "What Docker information should be returned to the user after the vLLM CPU procedures?",
+      "answer": "The exact `docker run` command used, with values chosen for their hardware.",
+      "kind": "contract",
+      "tags": [
+        "procedural"
+      ],
+      "span_ids": [
+        "s0090"
+      ],
+      "faithfulness": "unchecked"
+    },
+    {
+      "id": "a7b596b434b",
+      "statement": "Tuning recommendations should state the one knob changed per recommendation and the expected metric impact.",
+      "question": "How should tuning recommendations be structured?",
+      "answer": "Each names the one knob changed and the expected metric impact.",
+      "kind": "contract",
+      "tags": [
+        "procedural"
+      ],
+      "span_ids": [
+        "s0091"
+      ],
+      "faithfulness": "unchecked"
+    },
+    {
+      "id": "a4fec4749ba",
+      "statement": "The agent should report benchmark numbers (TTFT, TPOT, throughput) with the corresponding configuration.",
+      "question": "What benchmark results should be reported with their configuration?",
+      "answer": "TTFT, TPOT, and throughput.",
+      "kind": "contract",
+      "tags": [
+        "procedural"
+      ],
+      "span_ids": [
+        "s0092"
+      ],
+      "faithfulness": "unchecked"
+    }
+  ],
+  "sampled_atom_ids": [
+    "a8446d522d9",
+    "a7058a3ae72",
+    "ab0f85313c6",
+    "a9b5fad8e24",
+    "a6ea440fb73",
+    "a3216f43b36",
+    "ab193aac3a2",
+    "ac1dabf07dc",
+    "ad360bd938c",
+    "adbe76addeb",
+    "a90151a760f",
+    "ab9c95afb62",
+    "a2f3d7f5fd1",
+    "ac46c783cfc",
+    "a7071477f69",
+    "a24a3cc6b1d",
+    "a387f11a149",
+    "ad4a3946f33",
+    "aa37b3a7825",
+    "a6b9988cc47",
+    "a8e4a66f960",
+    "a18d14d99ed",
+    "a402ac01ce2",
+    "a671a8dacc1",
+    "a7b596b434b"
+  ],
+  "spans": [
+    {
+      "id": "s0001",
+      "kind": "heading",
+      "text": "# vLLM on Intel Xeon CPUs",
+      "start": 0,
+      "end": 25,
+      "heading_path": [
+        "vLLM on Intel Xeon CPUs"
+      ],
+      "protection": [],
+      "tokens": 6,
+      "atom_ids": []
+    },
+    {
+      "id": "s0002",
+      "kind": "list_item",
+      "text": "- **Skill version**: 1.1",
+      "start": 27,
+      "end": 51,
+      "heading_path": [
+        "vLLM on Intel Xeon CPUs"
+      ],
+      "protection": [
+        "version_gate"
+      ],
+      "tokens": 6,
+      "atom_ids": [
+        "a8e94b57cb9"
+      ]
+    },
+    {
+      "id": "s0003",
+      "kind": "list_item",
+      "text": "- **Tested against vLLM**: `v0.20.2`",
+      "start": 52,
+      "end": 88,
+      "heading_path": [
+        "vLLM on Intel Xeon CPUs"
+      ],
+      "protection": [
+        "version_gate"
+      ],
+      "tokens": 9,
+      "atom_ids": [
+        "a8446d522d9"
+      ]
+    },
+    {
+      "id": "s0004",
+      "kind": "list_item",
+      "text": "- **Minimum vLLM**: `v0.17.0`",
+      "start": 89,
+      "end": 118,
+      "heading_path": [
+        "vLLM on Intel Xeon CPUs"
+      ],
+      "protection": [
+        "version_gate"
+      ],
+      "tokens": 7,
+      "atom_ids": [
+        "a023be44b06"
+      ]
+    },
+    {
+      "id": "s0005",
+      "kind": "heading",
+      "text": "## Upstream First",
+      "start": 120,
+      "end": 137,
+      "heading_path": [
+        "vLLM on Intel Xeon CPUs",
+        "Upstream First"
+      ],
+      "protection": [
+        "ordering"
+      ],
+      "tokens": 4,
+      "atom_ids": []
+    },
+    {
+      "id": "s0006",
+      "kind": "sentence",
+      "text": "Intel upstreams Xeon CPU optimizations directly to vLLM.",
+      "start": 139,
+      "end": 195,
+      "heading_path": [
+        "vLLM on Intel Xeon CPUs",
+        "Upstream First"
+      ],
+      "protection": [],
+      "tokens": 14,
+      "atom_ids": [
+        "a7058a3ae72"
+      ]
+    },
+    {
+      "id": "s0007",
+      "kind": "sentence",
+      "text": "This skill encodes deployment, tuning, validation, and a short benchmarking walkthrough \u2014 always consult upstream for the latest:",
+      "start": 196,
+      "end": 325,
+      "heading_path": [
+        "vLLM on Intel Xeon CPUs",
+        "Upstream First"
+      ],
+      "protection": [],
+      "tokens": 32,
+      "atom_ids": [
+        "addad33c9b3"
+      ]
+    },
+    {
+      "id": "s0008",
+      "kind": "list_item",
+      "text": "- [vLLM CPU installation guide](https://docs.vllm.ai/en/stable/getting_started/installation/cpu/)",
+      "start": 327,
+      "end": 424,
+      "heading_path": [
+        "vLLM on Intel Xeon CPUs",
+        "Upstream First"
+      ],
+      "protection": [],
+      "tokens": 24,
+      "atom_ids": [
+        "a15b24de22b"
+      ]
+    },
+    {
+      "id": "s0009",
+      "kind": "list_item",
+      "text": "- [vLLM SLM/LLM Recipes](https://recipes.vllm.ai/)",
+      "start": 425,
+      "end": 475,
+      "heading_path": [
+        "vLLM on Intel Xeon CPUs",
+        "Upstream First"
+      ],
+      "protection": [],
+      "tokens": 12,
+      "atom_ids": [
+        "a15b24de22b"
+      ]
+    },
+    {
+      "id": "s0010",
+      "kind": "list_item",
+      "text": "- [vLLM optimization and tuning](https://docs.vllm.ai/en/stable/configuration/optimization/)",
+      "start": 476,
+      "end": 568,
+      "heading_path": [
+        "vLLM on Intel Xeon CPUs",
+        "Upstream First"
+      ],
+      "protection": [],
+      "tokens": 23,
+      "atom_ids": [
+        "a15b24de22b"
+      ]
+    },
+    {
+      "id": "s0011",
+      "kind": "list_item",
+      "text": "- [vLLM bench serve CLI](https://docs.vllm.ai/en/latest/cli/bench/serve.html)",
+      "start": 569,
+      "end": 646,
+      "heading_path": [
+        "vLLM on Intel Xeon CPUs",
+        "Upstream First"
+      ],
+      "protection": [],
+      "tokens": 19,
+      "atom_ids": [
+        "a15b24de22b"
+      ]
+    },
+    {
+      "id": "s0012",
+      "kind": "heading",
+      "text": "## When to Use",
+      "start": 648,
+      "end": 662,
+      "heading_path": [
+        "vLLM on Intel Xeon CPUs",
+        "When to Use"
+      ],
+      "protection": [],
+      "tokens": 4,
+      "atom_ids": []
+    },
+    {
+      "id": "s0013",
+      "kind": "sentence",
+      "text": "Invoke this skill when the user wants to:",
+      "start": 664,
+      "end": 705,
+      "heading_path": [
+        "vLLM on Intel Xeon CPUs",
+        "When to Use"
+      ],
+      "protection": [],
+      "tokens": 10,
+      "atom_ids": []
+    },
+    {
+      "id": "s0014",
+      "kind": "list_item",
+      "text": "- Deploy or serve vLLM on an Intel Xeon CPU (no GPU).",
+      "start": 706,
+      "end": 759,
+      "heading_path": [
+        "vLLM on Intel Xeon CPUs",
+        "When to Use"
+      ],
+      "protection": [],
+      "tokens": 13,
+      "atom_ids": [
+        "ab0f85313c6"
+      ]
+    },
+    {
+      "id": "s0015",
+      "kind": "list_item",
+      "text": "- Tune CPU-serving performance knobs (KV cache, OMP bind, batched tokens, num seqs).",
+      "start": 760,
+      "end": 844,
+      "heading_path": [
+        "vLLM on Intel Xeon CPUs",
+        "When to Use"
+      ],
+      "protection": [],
+      "tokens": 21,
+      "atom_ids": [
+        "a14a0b174cc"
+      ]
+    },
+    {
+      "id": "s0016",
+      "kind": "list_item",
+      "text": "- Validate Xeon hardware (AMX flags, NUMA topology) before deploying.",
+      "start": 845,
+      "end": 914,
+      "heading_path": [
+        "vLLM on Intel Xeon CPUs",
+        "When to Use"
+      ],
+      "protection": [
+        "ordering"
+      ],
+      "tokens": 17,
+      "atom_ids": [
+        "a9b5fad8e24"
+      ]
+    },
+    {
+      "id": "s0017",
+      "kind": "list_item",
+      "text": "- Run a minimal CPU benchmark to measure TTFT / TPOT / throughput.",
+      "start": 915,
+      "end": 981,
+      "heading_path": [
+        "vLLM on Intel Xeon CPUs",
+        "When to Use"
+      ],
+      "protection": [],
+      "tokens": 16,
+      "atom_ids": [
+        "a911aa0eb68"
+      ]
+    },
+    {
+      "id": "s0018",
+      "kind": "sentence",
+      "text": "**Do not use** for GPU vLLM, model training, deep quantization tuning, model selection (point users at the [Intel Xeon AI Performance Advisor](https://xeonprocessoradvisor.intel.com/csp-ai-performance-advisor)), or non-Xeon CPUs.",
+      "start": 983,
+      "end": 1212,
+      "heading_path": [
+        "vLLM on Intel Xeon CPUs",
+        "When to Use"
+      ],
+      "protection": [
+        "negation"
+      ],
+      "tokens": 57,
+      "atom_ids": [
+        "a74784e822e"
+      ]
+    },
+    {
+      "id": "s0019",
+      "kind": "heading",
+      "text": "## Prerequisites",
+      "start": 1214,
+      "end": 1230,
+      "heading_path": [
+        "vLLM on Intel Xeon CPUs",
+        "Prerequisites"
+      ],
+      "protection": [],
+      "tokens": 4,
+      "atom_ids": []
+    },
+    {
+      "id": "s0020",
+      "kind": "table_row",
+      "text": "| Item | Requirement |",
+      "start": 1232,
+      "end": 1254,
+      "heading_path": [
+        "vLLM on Intel Xeon CPUs",
+        "Prerequisites"
+      ],
+      "protection": [],
+      "tokens": 6,
+      "atom_ids": []
+    },
+    {
+      "id": "s0021",
+      "kind": "table_row",
+      "text": "| --- | --- |",
+      "start": 1255,
+      "end": 1268,
+      "heading_path": [
+        "vLLM on Intel Xeon CPUs",
+        "Prerequisites"
+      ],
+      "protection": [],
+      "tokens": 3,
+      "atom_ids": []
+    },
+    {
+      "id": "s0022",
+      "kind": "table_row",
+      "text": "| OS | Linux |",
+      "start": 1269,
+      "end": 1283,
+      "heading_path": [
+        "vLLM on Intel Xeon CPUs",
+        "Prerequisites"
+      ],
+      "protection": [],
+      "tokens": 4,
+      "atom_ids": [
+        "a6ea440fb73"
+      ]
+    },
+    {
+      "id": "s0023",
+      "kind": "table_row",
+      "text": "| Python | 3.10\u20133.13 (only if not using Docker) |",
+      "start": 1284,
+      "end": 1333,
+      "heading_path": [
+        "vLLM on Intel Xeon CPUs",
+        "Prerequisites"
+      ],
+      "protection": [
+        "version_gate"
+      ],
+      "tokens": 12,
+      "atom_ids": [
+        "a5b8dfad773"
+      ]
+    },
+    {
+      "id": "s0024",
+      "kind": "table_row",
+      "text": "| CPU | 4th Gen Intel Xeon or newer; must expose `amx_tile`, `amx_bf16`, `amx_int8` for best BF16/INT8 performance |",
+      "start": 1334,
+      "end": 1450,
+      "heading_path": [
+        "vLLM on Intel Xeon CPUs",
+        "Prerequisites"
+      ],
+      "protection": [],
+      "tokens": 29,
+      "atom_ids": [
+        "a18449d8298"
+      ]
+    },
+    {
+      "id": "s0025",
+      "kind": "table_row",
+      "text": "| Tools | `curl`, `numactl`, `jq`, `g++`, `python3-dev`, `python3-venv` (`sudo apt-get install -y --no-install-recommends curl git jq numactl htop python3-venv python3-full g++ python3-dev`). `g++` and Python headers are required by PyTorch inductor to JIT-compile CPU kernels. |",
+      "start": 1451,
+      "end": 1730,
+      "heading_path": [
+        "vLLM on Intel Xeon CPUs",
+        "Prerequisites"
+      ],
+      "protection": [],
+      "tokens": 70,
+      "atom_ids": [
+        "a3216f43b36",
+        "a303dde300f"
+      ]
+    },
+    {
+      "id": "s0026",
+      "kind": "table_row",
+      "text": "| Docker | Recent Docker with `--cap-add SYS_NICE` and `--security-opt seccomp=unconfined` permitted |",
+      "start": 1731,
+      "end": 1833,
+      "heading_path": [
+        "vLLM on Intel Xeon CPUs",
+        "Prerequisites"
+      ],
+      "protection": [],
+      "tokens": 26,
+      "atom_ids": [
+        "ab193aac3a2"
+      ]
+    },
+    {
+      "id": "s0027",
+      "kind": "heading",
+      "text": "## Procedure 1 \u2014 Validate Hardware",
+      "start": 1835,
+      "end": 1869,
+      "heading_path": [
+        "vLLM on Intel Xeon CPUs",
+        "Procedure 1 \u2014 Validate Hardware"
+      ],
+      "protection": [],
+      "tokens": 8,
+      "atom_ids": []
+    },
+    {
+      "id": "s0028",
+      "kind": "sentence",
+      "text": "Goal: confirm Xeon generation, AMX support, and NUMA topology before deploying.",
+      "start": 1871,
+      "end": 1950,
+      "heading_path": [
+        "vLLM on Intel Xeon CPUs",
+        "Procedure 1 \u2014 Validate Hardware"
+      ],
+      "protection": [
+        "ordering"
+      ],
+      "tokens": 20,
+      "atom_ids": [
+        "a7d117fc5fd"
+      ]
+    },
+    {
+      "id": "s0029",
+      "kind": "list_item",
+      "text": "1. Inspect CPU model, sockets, cores, threads, NUMA nodes:",
+      "start": 1952,
+      "end": 2010,
+      "heading_path": [
+        "vLLM on Intel Xeon CPUs",
+        "Procedure 1 \u2014 Validate Hardware"
+      ],
+      "protection": [],
+      "tokens": 14,
+      "atom_ids": [
+        "afa129211b2"
+      ]
+    },
+    {
+      "id": "s0030",
+      "kind": "code",
+      "text": "```bash\n   lscpu | grep -E \"Model name|Socket|Core|Thread|NUMA node\"\n   ```",
+      "start": 2014,
+      "end": 2089,
+      "heading_path": [
+        "vLLM on Intel Xeon CPUs",
+        "Procedure 1 \u2014 Validate Hardware"
+      ],
+      "protection": [],
+      "tokens": 19,
+      "atom_ids": [
+        "afa129211b2"
+      ]
+    },
+    {
+      "id": "s0031",
+      "kind": "list_item",
+      "text": "2. Check for AMX and AVX-512 flags:",
+      "start": 2090,
+      "end": 2125,
+      "heading_path": [
+        "vLLM on Intel Xeon CPUs",
+        "Procedure 1 \u2014 Validate Hardware"
+      ],
+      "protection": [],
+      "tokens": 9,
+      "atom_ids": [
+        "ac1dabf07dc"
+      ]
+    },
+    {
+      "id": "s0032",
+      "kind": "code",
+      "text": "```bash\n   lscpu | grep -E \"amx_(tile|bf16|int8)|avx512_bf16|avx512f|avx2\"\n   ```",
+      "start": 2129,
+      "end": 2210,
+      "heading_path": [
+        "vLLM on Intel Xeon CPUs",
+        "Procedure 1 \u2014 Validate Hardware"
+      ],
+      "protection": [],
+      "tokens": 20,
+      "atom_ids": [
+        "ac1dabf07dc"
+      ]
+    },
+    {
+      "id": "s0033",
+      "kind": "list_item",
+      "text": "- **All of `amx_tile`, `amx_bf16`, `amx_int8` present** \u2192 proceed; BF16 AMX kernels will activate.",
+      "start": 2214,
+      "end": 2312,
+      "heading_path": [
+        "vLLM on Intel Xeon CPUs",
+        "Procedure 1 \u2014 Validate Hardware"
+      ],
+      "protection": [],
+      "tokens": 24,
+      "atom_ids": [
+        "a46ff5e8c73"
+      ]
+    },
+    {
+      "id": "s0034",
+      "kind": "list_item",
+      "text": "- **AMX missing** --> Warn user. vLLM will still run, but inference throughput will be substantially lower. Recommend a 4th Gen Xeon (Sapphire Rapids) or newer.",
+      "start": 2316,
+      "end": 2476,
+      "heading_path": [
+        "vLLM on Intel Xeon CPUs",
+        "Procedure 1 \u2014 Validate Hardware"
+      ],
+      "protection": [],
+      "tokens": 40,
+      "atom_ids": [
+        "ad360bd938c"
+      ]
+    },
+    {
+      "id": "s0035",
+      "kind": "list_item",
+      "text": "3. Inspect NUMA topology:",
+      "start": 2477,
+      "end": 2502,
+      "heading_path": [
+        "vLLM on Intel Xeon CPUs",
+        "Procedure 1 \u2014 Validate Hardware"
+      ],
+      "protection": [],
+      "tokens": 6,
+      "atom_ids": [
+        "ae45086ee84"
+      ]
+    },
+    {
+      "id": "s0036",
+      "kind": "code",
+      "text": "```bash\n   numactl --hardware\n   ```",
+      "start": 2506,
+      "end": 2542,
+      "heading_path": [
+        "vLLM on Intel Xeon CPUs",
+        "Procedure 1 \u2014 Validate Hardware"
+      ],
+      "protection": [],
+      "tokens": 9,
+      "atom_ids": [
+        "ae45086ee84"
+      ]
+    },
+    {
+      "id": "s0037",
+      "kind": "sentence",
+      "text": "Record the NUMA node count `N` \u2014 it drives `--tensor-parallel-size` and KV cache sizing.",
+      "start": 2546,
+      "end": 2634,
+      "heading_path": [
+        "vLLM on Intel Xeon CPUs",
+        "Procedure 1 \u2014 Validate Hardware"
+      ],
+      "protection": [],
+      "tokens": 22,
+      "atom_ids": [
+        "afeebddd934"
+      ]
+    },
+    {
+      "id": "s0038",
+      "kind": "heading",
+      "text": "## Procedure 2 \u2014 Deploy (Docker Fast Path)",
+      "start": 2636,
+      "end": 2678,
+      "heading_path": [
+        "vLLM on Intel Xeon CPUs",
+        "Procedure 2 \u2014 Deploy (Docker Fast Path)"
+      ],
+      "protection": [],
+      "tokens": 10,
+      "atom_ids": []
+    },
+    {
+      "id": "s0039",
+      "kind": "sentence",
+      "text": "Goal: serve a model via the official `vllm/vllm-openai-cpu` image with Xeon-tuned env vars.",
+      "start": 2680,
+      "end": 2771,
+      "heading_path": [
+        "vLLM on Intel Xeon CPUs",
+        "Procedure 2 \u2014 Deploy (Docker Fast Path)"
+      ],
+      "protection": [],
+      "tokens": 23,
+      "atom_ids": [
+        "adbe76addeb"
+      ]
+    },
+    {
+      "id": "s0040",
+      "kind": "list_item",
+      "text": "0. (Optional) Install Docker if not present (Ubuntu 24.04):",
+      "start": 2773,
+      "end": 2832,
+      "heading_path": [
+        "vLLM on Intel Xeon CPUs",
+        "Procedure 2 \u2014 Deploy (Docker Fast Path)"
+      ],
+      "protection": [
+        "version_gate"
+      ],
+      "tokens": 15,
+      "atom_ids": [
+        "a68a7debaba"
+      ]
+    },
+    {
+      "id": "s0041",
+      "kind": "code",
+      "text": "```bash\n   sudo apt-get update\n   sudo apt-get install -y docker.io\n   sudo systemctl enable --now docker\n   sudo usermod -aG docker $USER\n   newgrp docker   # apply group without re-login\n   ```",
+      "start": 2836,
+      "end": 3031,
+      "heading_path": [
+        "vLLM on Intel Xeon CPUs",
+        "Procedure 2 \u2014 Deploy (Docker Fast Path)"
+      ],
+      "protection": [],
+      "tokens": 49,
+      "atom_ids": [
+        "a68a7debaba"
+      ]
+    },
+    {
+      "id": "s0042",
+      "kind": "list_item",
+      "text": "1. Pin a release tag (do not use `latest-x86_64` in production):",
+      "start": 3032,
+      "end": 3096,
+      "heading_path": [
+        "vLLM on Intel Xeon CPUs",
+        "Procedure 2 \u2014 Deploy (Docker Fast Path)"
+      ],
+      "protection": [
+        "negation"
+      ],
+      "tokens": 16,
+      "atom_ids": [
+        "a90151a760f"
+      ]
+    },
+    {
+      "id": "s0043",
+      "kind": "code",
+      "text": "```bash\n   export VLLM_VERSION=0.20.2   # update to the latest release that meets the minimum above\n   docker pull vllm/vllm-openai-cpu:v${VLLM_VERSION}-x86_64\n   ```",
+      "start": 3100,
+      "end": 3266,
+      "heading_path": [
+        "vLLM on Intel Xeon CPUs",
+        "Procedure 2 \u2014 Deploy (Docker Fast Path)"
+      ],
+      "protection": [
+        "version_gate"
+      ],
+      "tokens": 42,
+      "atom_ids": [
+        "af75f45bca4"
+      ]
+    },
+    {
+      "id": "s0044",
+      "kind": "list_item",
+      "text": "2. Run the container with the required Xeon env vars and Docker capabilities:",
+      "start": 3267,
+      "end": 3344,
+      "heading_path": [
+        "vLLM on Intel Xeon CPUs",
+        "Procedure 2 \u2014 Deploy (Docker Fast Path)"
+      ],
+      "protection": [],
+      "tokens": 19,
+      "atom_ids": []
+    },
+    {
+      "id": "s0045",
+      "kind": "code",
+      "text": "```bash\n   docker run --rm \\\n     --name vllm-cpu \\\n     --security-opt seccomp=unconfined \\\n     --cap-add SYS_NICE \\\n     --shm-size=8g \\\n     -p 8000:8000 \\\n     -e HF_TOKEN=\"${HF_TOKEN}\" \\\n     -e VLLM_CPU_KVCACHE_SPACE=20 \\\n     -e VLLM_CPU_OMP_THREADS_BIND=auto \\\n     -e VLLM_CPU_NUM_OF_RESERVED_CPU=1 \\\n     vllm/vllm-openai-cpu:v${VLLM_VERSION}-x86_64 \\\n     <model-id> \\\n     --dtype=bfloat16 \\\n     --max-num-batched-tokens 2048 \\\n     --max-num-seqs 128\n   ```",
+      "start": 3348,
+      "end": 3820,
+      "heading_path": [
+        "vLLM on Intel Xeon CPUs",
+        "Procedure 2 \u2014 Deploy (Docker Fast Path)"
+      ],
+      "protection": [],
+      "tokens": 118,
+      "atom_ids": [
+        "aa39928c843"
+      ]
+    },
+    {
+      "id": "s0046",
+      "kind": "list_item",
+      "text": "- `SYS_NICE` + `seccomp=unconfined` enable vLLM's NUMA memory-policy calls. Without them serving still works but logs may show `get_mempolicy: Operation not permitted` and NUMA placement weakens.",
+      "start": 3824,
+      "end": 4019,
+      "heading_path": [
+        "vLLM on Intel Xeon CPUs",
+        "Procedure 2 \u2014 Deploy (Docker Fast Path)"
+      ],
+      "protection": [],
+      "tokens": 49,
+      "atom_ids": [
+        "ab9c95afb62"
+      ]
+    },
+    {
+      "id": "s0047",
+      "kind": "list_item",
+      "text": "- `VLLM_CPU_KVCACHE_SPACE` is in GiB **per NUMA node** (start `20`\u2013`40`) \u2014 must fit in node-local memory.",
+      "start": 4023,
+      "end": 4128,
+      "heading_path": [
+        "vLLM on Intel Xeon CPUs",
+        "Procedure 2 \u2014 Deploy (Docker Fast Path)"
+      ],
+      "protection": [],
+      "tokens": 26,
+      "atom_ids": [
+        "a79b575a99c"
+      ]
+    },
+    {
+      "id": "s0048",
+      "kind": "list_item",
+      "text": "- `VLLM_CPU_OMP_THREADS_BIND=auto` binds OpenMP workers to NUMA-local cores. For manual control use ranges like `0-31|32-63`.",
+      "start": 4132,
+      "end": 4257,
+      "heading_path": [
+        "vLLM on Intel Xeon CPUs",
+        "Procedure 2 \u2014 Deploy (Docker Fast Path)"
+      ],
+      "protection": [],
+      "tokens": 31,
+      "atom_ids": [
+        "aac2d621141"
+      ]
+    },
+    {
+      "id": "s0049",
+      "kind": "list_item",
+      "text": "- `VLLM_CPU_NUM_OF_RESERVED_CPU=1` keeps a core free for API serving, tokenization, networking, and OS work.",
+      "start": 4261,
+      "end": 4369,
+      "heading_path": [
+        "vLLM on Intel Xeon CPUs",
+        "Procedure 2 \u2014 Deploy (Docker Fast Path)"
+      ],
+      "protection": [],
+      "tokens": 27,
+      "atom_ids": [
+        "a2f3d7f5fd1"
+      ]
+    },
+    {
+      "id": "s0050",
+      "kind": "list_item",
+      "text": "3. Validate the OpenAI-compatible endpoint:",
+      "start": 4370,
+      "end": 4413,
+      "heading_path": [
+        "vLLM on Intel Xeon CPUs",
+        "Procedure 2 \u2014 Deploy (Docker Fast Path)"
+      ],
+      "protection": [],
+      "tokens": 11,
+      "atom_ids": []
+    },
+    {
+      "id": "s0051",
+      "kind": "code",
+      "text": "```bash\n   curl http://localhost:8000/v1/chat/completions \\\n     -H \"Content-Type: application/json\" \\\n     -d '{\n       \"model\": \"<model-id>\",\n       \"messages\": [{\"role\": \"user\", \"content\": \"Give three CPU inference tuning tips.\"}],\n       \"max_tokens\": 128\n     }'\n   ```",
+      "start": 4417,
+      "end": 4691,
+      "heading_path": [
+        "vLLM on Intel Xeon CPUs",
+        "Procedure 2 \u2014 Deploy (Docker Fast Path)"
+      ],
+      "protection": [],
+      "tokens": 68,
+      "atom_ids": [
+        "a3db423e2c6"
+      ]
+    },
+    {
+      "id": "s0052",
+      "kind": "heading",
+      "text": "## Procedure 3 \u2014 Tune Performance Knobs",
+      "start": 4693,
+      "end": 4732,
+      "heading_path": [
+        "vLLM on Intel Xeon CPUs",
+        "Procedure 3 \u2014 Tune Performance Knobs"
+      ],
+      "protection": [],
+      "tokens": 10,
+      "atom_ids": []
+    },
+    {
+      "id": "s0053",
+      "kind": "sentence",
+      "text": "Goal: improve TTFT / TPOT / throughput methodically.",
+      "start": 4734,
+      "end": 4786,
+      "heading_path": [
+        "vLLM on Intel Xeon CPUs",
+        "Procedure 3 \u2014 Tune Performance Knobs"
+      ],
+      "protection": [],
+      "tokens": 13,
+      "atom_ids": []
+    },
+    {
+      "id": "s0054",
+      "kind": "sentence",
+      "text": "**Change one knob per run** and compare.",
+      "start": 4787,
+      "end": 4827,
+      "heading_path": [
+        "vLLM on Intel Xeon CPUs",
+        "Procedure 3 \u2014 Tune Performance Knobs"
+      ],
+      "protection": [],
+      "tokens": 10,
+      "atom_ids": [
+        "ac46c783cfc"
+      ]
+    },
+    {
+      "id": "s0055",
+      "kind": "list_item",
+      "text": "1. Pick the use case:",
+      "start": 4829,
+      "end": 4850,
+      "heading_path": [
+        "vLLM on Intel Xeon CPUs",
+        "Procedure 3 \u2014 Tune Performance Knobs"
+      ],
+      "protection": [],
+      "tokens": 5,
+      "atom_ids": [
+        "a5a28b3c10f",
+        "aa2c4158d50"
+      ]
+    },
+    {
+      "id": "s0056",
+      "kind": "list_item",
+      "text": "- **Online serving** \u2192 start `--max-num-batched-tokens 2048`, `--max-num-seqs 128`.",
+      "start": 4854,
+      "end": 4937,
+      "heading_path": [
+        "vLLM on Intel Xeon CPUs",
+        "Procedure 3 \u2014 Tune Performance Knobs"
+      ],
+      "protection": [],
+      "tokens": 21,
+      "atom_ids": [
+        "a5a28b3c10f"
+      ]
+    },
+    {
+      "id": "s0057",
+      "kind": "list_item",
+      "text": "- **Offline batch** \u2192 start `--max-num-batched-tokens 4096`, `--max-num-seqs 256`.",
+      "start": 4941,
+      "end": 5023,
+      "heading_path": [
+        "vLLM on Intel Xeon CPUs",
+        "Procedure 3 \u2014 Tune Performance Knobs"
+      ],
+      "protection": [],
+      "tokens": 20,
+      "atom_ids": [
+        "aa2c4158d50"
+      ]
+    },
+    {
+      "id": "s0058",
+      "kind": "list_item",
+      "text": "2. Set `--tensor-parallel-size`:",
+      "start": 5024,
+      "end": 5056,
+      "heading_path": [
+        "vLLM on Intel Xeon CPUs",
+        "Procedure 3 \u2014 Tune Performance Knobs"
+      ],
+      "protection": [],
+      "tokens": 8,
+      "atom_ids": [
+        "a7071477f69",
+        "adea3e7a671"
+      ]
+    },
+    {
+      "id": "s0059",
+      "kind": "list_item",
+      "text": "- Single NUMA node \u2192 leave default.",
+      "start": 5060,
+      "end": 5095,
+      "heading_path": [
+        "vLLM on Intel Xeon CPUs",
+        "Procedure 3 \u2014 Tune Performance Knobs"
+      ],
+      "protection": [],
+      "tokens": 9,
+      "atom_ids": [
+        "a7071477f69"
+      ]
+    },
+    {
+      "id": "s0060",
+      "kind": "list_item",
+      "text": "- Multi NUMA \u2192 set to the NUMA node count `N` from Procedure 1.",
+      "start": 5099,
+      "end": 5162,
+      "heading_path": [
+        "vLLM on Intel Xeon CPUs",
+        "Procedure 3 \u2014 Tune Performance Knobs"
+      ],
+      "protection": [],
+      "tokens": 16,
+      "atom_ids": [
+        "adea3e7a671"
+      ]
+    },
+    {
+      "id": "s0061",
+      "kind": "list_item",
+      "text": "- **`--tensor-parallel-size=6` is currently unsupported on CPU; avoid it.**",
+      "start": 5166,
+      "end": 5241,
+      "heading_path": [
+        "vLLM on Intel Xeon CPUs",
+        "Procedure 3 \u2014 Tune Performance Knobs"
+      ],
+      "protection": [
+        "negation"
+      ],
+      "tokens": 19,
+      "atom_ids": [
+        "a24a3cc6b1d"
+      ]
+    },
+    {
+      "id": "s0062",
+      "kind": "list_item",
+      "text": "3. Size `VLLM_CPU_KVCACHE_SPACE` (GiB per NUMA node):",
+      "start": 5242,
+      "end": 5295,
+      "heading_path": [
+        "vLLM on Intel Xeon CPUs",
+        "Procedure 3 \u2014 Tune Performance Knobs"
+      ],
+      "protection": [],
+      "tokens": 13,
+      "atom_ids": [
+        "add3b6d78b3"
+      ]
+    },
+    {
+      "id": "s0063",
+      "kind": "list_item",
+      "text": "- Start at `20`\u2013`40`. Larger value \u2192 more concurrency / longer context, but must fit in node-local RAM.",
+      "start": 5299,
+      "end": 5402,
+      "heading_path": [
+        "vLLM on Intel Xeon CPUs",
+        "Procedure 3 \u2014 Tune Performance Knobs"
+      ],
+      "protection": [],
+      "tokens": 26,
+      "atom_ids": [
+        "a70a10dea04"
+      ]
+    },
+    {
+      "id": "s0064",
+      "kind": "list_item",
+      "text": "- If the server OOMs or pages, halve and retry.",
+      "start": 5406,
+      "end": 5453,
+      "heading_path": [
+        "vLLM on Intel Xeon CPUs",
+        "Procedure 3 \u2014 Tune Performance Knobs"
+      ],
+      "protection": [],
+      "tokens": 12,
+      "atom_ids": [
+        "a387f11a149"
+      ]
+    },
+    {
+      "id": "s0065",
+      "kind": "list_item",
+      "text": "4. Bind OpenMP threads with `VLLM_CPU_OMP_THREADS_BIND`:",
+      "start": 5454,
+      "end": 5510,
+      "heading_path": [
+        "vLLM on Intel Xeon CPUs",
+        "Procedure 3 \u2014 Tune Performance Knobs"
+      ],
+      "protection": [],
+      "tokens": 14,
+      "atom_ids": [
+        "a7a6019cc3c"
+      ]
+    },
+    {
+      "id": "s0066",
+      "kind": "list_item",
+      "text": "- Prefer `auto`. Use manual ranges (`0-31|32-63`) only when `auto` mis-pins (verify with `numastat -p $(pgrep -f 'vllm serve|api_server' | head -n1)`).",
+      "start": 5514,
+      "end": 5665,
+      "heading_path": [
+        "vLLM on Intel Xeon CPUs",
+        "Procedure 3 \u2014 Tune Performance Knobs"
+      ],
+      "protection": [],
+      "tokens": 38,
+      "atom_ids": [
+        "a7a6019cc3c",
+        "ad4a3946f33"
+      ]
+    },
+    {
+      "id": "s0067",
+      "kind": "list_item",
+      "text": "5. (Experimental) Low-latency small-batch serving:",
+      "start": 5666,
+      "end": 5716,
+      "heading_path": [
+        "vLLM on Intel Xeon CPUs",
+        "Procedure 3 \u2014 Tune Performance Knobs"
+      ],
+      "protection": [],
+      "tokens": 12,
+      "atom_ids": [
+        "a008be5bbc0"
+      ]
+    },
+    {
+      "id": "s0068",
+      "kind": "list_item",
+      "text": "- `VLLM_CPU_SGL_KERNEL=1` enables x86 small-batch kernels. Requires AMX, BF16 weights, and compatible shapes.",
+      "start": 5720,
+      "end": 5829,
+      "heading_path": [
+        "vLLM on Intel Xeon CPUs",
+        "Procedure 3 \u2014 Tune Performance Knobs"
+      ],
+      "protection": [],
+      "tokens": 27,
+      "atom_ids": [
+        "a008be5bbc0"
+      ]
+    },
+    {
+      "id": "s0069",
+      "kind": "list_item",
+      "text": "6. Quantization (when functional quality is acceptable):",
+      "start": 5831,
+      "end": 5887,
+      "heading_path": [
+        "vLLM on Intel Xeon CPUs",
+        "Procedure 3 \u2014 Tune Performance Knobs"
+      ],
+      "protection": [],
+      "tokens": 14,
+      "atom_ids": [
+        "abc4c1e96d8"
+      ]
+    },
+    {
+      "id": "s0070",
+      "kind": "list_item",
+      "text": "- Try INT8 or AWQ to reduce weight memory and memory-bandwidth pressure. Validate quality before promoting.",
+      "start": 5891,
+      "end": 5998,
+      "heading_path": [
+        "vLLM on Intel Xeon CPUs",
+        "Procedure 3 \u2014 Tune Performance Knobs"
+      ],
+      "protection": [
+        "ordering"
+      ],
+      "tokens": 27,
+      "atom_ids": [
+        "abc4c1e96d8"
+      ]
+    },
+    {
+      "id": "s0071",
+      "kind": "sentence",
+      "text": "Full knob reference: [tuning matrix](./references/tuning-matrix.md).",
+      "start": 6000,
+      "end": 6068,
+      "heading_path": [
+        "vLLM on Intel Xeon CPUs",
+        "Procedure 3 \u2014 Tune Performance Knobs"
+      ],
+      "protection": [],
+      "tokens": 17,
+      "atom_ids": []
+    },
+    {
+      "id": "s0072",
+      "kind": "heading",
+      "text": "## Procedure 4 \u2014 Benchmark (Minimal CPU Walkthrough)",
+      "start": 6070,
+      "end": 6122,
+      "heading_path": [
+        "vLLM on Intel Xeon CPUs",
+        "Procedure 4 \u2014 Benchmark (Minimal CPU Walkthrough)"
+      ],
+      "protection": [],
+      "tokens": 13,
+      "atom_ids": []
+    },
+    {
+      "id": "s0073",
+      "kind": "sentence",
+      "text": "Goal: measure TTFT, TPOT, and throughput against the running server with a reproducible warm-up.",
+      "start": 6124,
+      "end": 6220,
+      "heading_path": [
+        "vLLM on Intel Xeon CPUs",
+        "Procedure 4 \u2014 Benchmark (Minimal CPU Walkthrough)"
+      ],
+      "protection": [],
+      "tokens": 24,
+      "atom_ids": []
+    },
+    {
+      "id": "s0074",
+      "kind": "list_item",
+      "text": "1. Confirm the server is reachable and inspect environment:",
+      "start": 6222,
+      "end": 6281,
+      "heading_path": [
+        "vLLM on Intel Xeon CPUs",
+        "Procedure 4 \u2014 Benchmark (Minimal CPU Walkthrough)"
+      ],
+      "protection": [],
+      "tokens": 15,
+      "atom_ids": [
+        "aa37b3a7825"
+      ]
+    },
+    {
+      "id": "s0075",
+      "kind": "code",
+      "text": "```bash\n   curl -s http://localhost:8000/v1/models | jq .\n   docker exec vllm-cpu vllm collect-env   # or `vllm collect-env` for native installs\n   SERVER_PID=$(pgrep -f 'vllm serve|api_server' | head -n 1)\n   numastat -p \"${SERVER_PID}\"             # verify NUMA locality\n   ```",
+      "start": 6285,
+      "end": 6564,
+      "heading_path": [
+        "vLLM on Intel Xeon CPUs",
+        "Procedure 4 \u2014 Benchmark (Minimal CPU Walkthrough)"
+      ],
+      "protection": [],
+      "tokens": 70,
+      "atom_ids": [
+        "aa37b3a7825"
+      ]
+    },
+    {
+      "id": "s0076",
+      "kind": "list_item",
+      "text": "2. Run `vllm bench serve` with warm-ups (warm-ups avoid measuring JIT/compile overhead):",
+      "start": 6565,
+      "end": 6653,
+      "heading_path": [
+        "vLLM on Intel Xeon CPUs",
+        "Procedure 4 \u2014 Benchmark (Minimal CPU Walkthrough)"
+      ],
+      "protection": [
+        "negation"
+      ],
+      "tokens": 22,
+      "atom_ids": [
+        "ac2dfed74ca"
+      ]
+    },
+    {
+      "id": "s0077",
+      "kind": "code",
+      "text": "```bash\n   vllm bench serve \\\n     --model <model-id> \\\n     --dataset-name random \\\n     --random-input-len 128 \\\n     --random-output-len 128 \\\n     --num-prompts 100 \\\n     --num-warmups 5 \\\n     --request-rate inf \\\n     --save-result \\\n     --result-dir ./bench-results \\\n     --percentile-metrics ttft,tpot,itl\n   ```",
+      "start": 6657,
+      "end": 6980,
+      "heading_path": [
+        "vLLM on Intel Xeon CPUs",
+        "Procedure 4 \u2014 Benchmark (Minimal CPU Walkthrough)"
+      ],
+      "protection": [],
+      "tokens": 81,
+      "atom_ids": [
+        "a6b9988cc47",
+        "aa37964f47d"
+      ]
+    },
+    {
+      "id": "s0078",
+      "kind": "sentence",
+      "text": "> **Execution context:** prefix `vllm bench serve` with `docker exec vllm-cpu` if you deployed via Procedure 2 (Docker), or run it directly on a native/venv install.",
+      "start": 6984,
+      "end": 7149,
+      "heading_path": [
+        "vLLM on Intel Xeon CPUs",
+        "Procedure 4 \u2014 Benchmark (Minimal CPU Walkthrough)"
+      ],
+      "protection": [],
+      "tokens": 41,
+      "atom_ids": [
+        "a8a18111fd6"
+      ]
+    },
+    {
+      "id": "s0079",
+      "kind": "sentence",
+      "text": "A native `Failed to infer device type` error means the generic CUDA wheel is installed instead of the CPU wheel \u2014 reinstall the wheel whose version ends in `+cpu` (e.g.",
+      "start": 7150,
+      "end": 7318,
+      "heading_path": [
+        "vLLM on Intel Xeon CPUs",
+        "Procedure 4 \u2014 Benchmark (Minimal CPU Walkthrough)"
+      ],
+      "protection": [
+        "negation"
+      ],
+      "tokens": 42,
+      "atom_ids": [
+        "a8e4a66f960",
+        "a594356bcd3"
+      ]
+    },
+    {
+      "id": "s0080",
+      "kind": "sentence",
+      "text": "`0.20.2+cpu`) from `https://download.pytorch.org/whl/cpu`.",
+      "start": 7319,
+      "end": 7377,
+      "heading_path": [
+        "vLLM on Intel Xeon CPUs",
+        "Procedure 4 \u2014 Benchmark (Minimal CPU Walkthrough)"
+      ],
+      "protection": [
+        "version_gate"
+      ],
+      "tokens": 14,
+      "atom_ids": [
+        "a594356bcd3"
+      ]
+    },
+    {
+      "id": "s0081",
+      "kind": "list_item",
+      "text": "3. Sweep methodically \u2014 **one variable per run**:",
+      "start": 7378,
+      "end": 7427,
+      "heading_path": [
+        "vLLM on Intel Xeon CPUs",
+        "Procedure 4 \u2014 Benchmark (Minimal CPU Walkthrough)"
+      ],
+      "protection": [],
+      "tokens": 12,
+      "atom_ids": [
+        "a15e420ddf3"
+      ]
+    },
+    {
+      "id": "s0082",
+      "kind": "list_item",
+      "text": "- Vary input/output lengths: `64`, `128`, `256`, `512`.",
+      "start": 7431,
+      "end": 7486,
+      "heading_path": [
+        "vLLM on Intel Xeon CPUs",
+        "Procedure 4 \u2014 Benchmark (Minimal CPU Walkthrough)"
+      ],
+      "protection": [],
+      "tokens": 14,
+      "atom_ids": [
+        "a18d14d99ed"
+      ]
+    },
+    {
+      "id": "s0083",
+      "kind": "list_item",
+      "text": "- Vary concurrency via `--num-prompts`: `10`, `50`, `100`, `200`, `500`.",
+      "start": 7490,
+      "end": 7562,
+      "heading_path": [
+        "vLLM on Intel Xeon CPUs",
+        "Procedure 4 \u2014 Benchmark (Minimal CPU Walkthrough)"
+      ],
+      "protection": [],
+      "tokens": 18,
+      "atom_ids": [
+        "ac9c2088681"
+      ]
+    },
+    {
+      "id": "s0084",
+      "kind": "list_item",
+      "text": "- Track TTFT, TPOT, output tokens/sec, requests/sec, peak RSS, NUMA locality, and any OOM events.",
+      "start": 7566,
+      "end": 7663,
+      "heading_path": [
+        "vLLM on Intel Xeon CPUs",
+        "Procedure 4 \u2014 Benchmark (Minimal CPU Walkthrough)"
+      ],
+      "protection": [],
+      "tokens": 24,
+      "atom_ids": [
+        "a402ac01ce2"
+      ]
+    },
+    {
+      "id": "s0085",
+      "kind": "list_item",
+      "text": "- When tuning, change only one of `VLLM_CPU_KVCACHE_SPACE`, `VLLM_CPU_OMP_THREADS_BIND`, `--max-num-batched-tokens`, `--max-num-seqs`, or `--block-size` per run. Compare results across runs using the saved JSON files in `./bench-results`.",
+      "start": 7667,
+      "end": 7905,
+      "heading_path": [
+        "vLLM on Intel Xeon CPUs",
+        "Procedure 4 \u2014 Benchmark (Minimal CPU Walkthrough)"
+      ],
+      "protection": [],
+      "tokens": 60,
+      "atom_ids": [
+        "a67a0af02e8"
+      ]
+    },
+    {
+      "id": "s0086",
+      "kind": "list_item",
+      "text": "4. For the full CI-grade harness (`run-performance-benchmarks.sh` with `ON_CPU=1`, `SERVING_JSON`, `DRY_RUN`, `MODEL_FILTER`, `DTYPE_FILTER`), see the upstream [vLLM benchmarking docs](https://docs.vllm.ai/en/latest/benchmarking/cli/).",
+      "start": 7906,
+      "end": 8141,
+      "heading_path": [
+        "vLLM on Intel Xeon CPUs",
+        "Procedure 4 \u2014 Benchmark (Minimal CPU Walkthrough)"
+      ],
+      "protection": [],
+      "tokens": 59,
+      "atom_ids": [
+        "a48b6d48d91"
+      ]
+    },
+    {
+      "id": "s0087",
+      "kind": "heading",
+      "text": "## Output the Agent Should Produce",
+      "start": 8143,
+      "end": 8177,
+      "heading_path": [
+        "vLLM on Intel Xeon CPUs",
+        "Output the Agent Should Produce"
+      ],
+      "protection": [],
+      "tokens": 8,
+      "atom_ids": []
+    },
+    {
+      "id": "s0088",
+      "kind": "sentence",
+      "text": "After running these procedures, return to the user:",
+      "start": 8179,
+      "end": 8230,
+      "heading_path": [
+        "vLLM on Intel Xeon CPUs",
+        "Output the Agent Should Produce"
+      ],
+      "protection": [
+        "ordering"
+      ],
+      "tokens": 13,
+      "atom_ids": []
+    },
+    {
+      "id": "s0089",
+      "kind": "list_item",
+      "text": "- The hardware validation summary (Xeon generation, AMX flags present, NUMA node count).",
+      "start": 8231,
+      "end": 8319,
+      "heading_path": [
+        "vLLM on Intel Xeon CPUs",
+        "Output the Agent Should Produce"
+      ],
+      "protection": [],
+      "tokens": 22,
+      "atom_ids": [
+        "a671a8dacc1"
+      ]
+    },
+    {
+      "id": "s0090",
+      "kind": "list_item",
+      "text": "- The exact `docker run` command used, with values chosen for their hardware.",
+      "start": 8320,
+      "end": 8397,
+      "heading_path": [
+        "vLLM on Intel Xeon CPUs",
+        "Output the Agent Should Produce"
+      ],
+      "protection": [],
+      "tokens": 19,
+      "atom_ids": [
+        "a205bd960da"
+      ]
+    },
+    {
+      "id": "s0091",
+      "kind": "list_item",
+      "text": "- Any tuning recommendations with the **one knob changed** per recommendation and the expected metric impact.",
+      "start": 8398,
+      "end": 8507,
+      "heading_path": [
+        "vLLM on Intel Xeon CPUs",
+        "Output the Agent Should Produce"
+      ],
+      "protection": [],
+      "tokens": 27,
+      "atom_ids": [
+        "a7b596b434b"
+      ]
+    },
+    {
+      "id": "s0092",
+      "kind": "list_item",
+      "text": "- Benchmark numbers (TTFT, TPOT, throughput) with the corresponding configuration.",
+      "start": 8508,
+      "end": 8590,
+      "heading_path": [
+        "vLLM on Intel Xeon CPUs",
+        "Output the Agent Should Produce"
+      ],
+      "protection": [],
+      "tokens": 20,
+      "atom_ids": [
+        "a4fec4749ba"
+      ]
+    },
+    {
+      "id": "s0093",
+      "kind": "heading",
+      "text": "## References",
+      "start": 8592,
+      "end": 8605,
+      "heading_path": [
+        "vLLM on Intel Xeon CPUs",
+        "References"
+      ],
+      "protection": [],
+      "tokens": 3,
+      "atom_ids": []
+    },
+    {
+      "id": "s0094",
+      "kind": "list_item",
+      "text": "- [Tuning matrix](./references/tuning-matrix.md) \u2014 full env-var / CLI knob table with guard rails.",
+      "start": 8607,
+      "end": 8705,
+      "heading_path": [
+        "vLLM on Intel Xeon CPUs",
+        "References"
+      ],
+      "protection": [],
+      "tokens": 24,
+      "atom_ids": []
+    },
+    {
+      "id": "s0095",
+      "kind": "list_item",
+      "text": "- [vLLM CPU installation guide](https://docs.vllm.ai/en/stable/getting_started/installation/cpu/)",
+      "start": 8706,
+      "end": 8803,
+      "heading_path": [
+        "vLLM on Intel Xeon CPUs",
+        "References"
+      ],
+      "protection": [],
+      "tokens": 24,
+      "atom_ids": []
+    },
+    {
+      "id": "s0096",
+      "kind": "list_item",
+      "text": "- [vLLM CPU-supported models](https://docs.vllm.ai/en/stable/models/hardware_supported_models/cpu/)",
+      "start": 8804,
+      "end": 8903,
+      "heading_path": [
+        "vLLM on Intel Xeon CPUs",
+        "References"
+      ],
+      "protection": [],
+      "tokens": 25,
+      "atom_ids": []
+    },
+    {
+      "id": "s0097",
+      "kind": "list_item",
+      "text": "- [vLLM optimization and tuning guide](https://docs.vllm.ai/en/stable/configuration/optimization/)",
+      "start": 8904,
+      "end": 9002,
+      "heading_path": [
+        "vLLM on Intel Xeon CPUs",
+        "References"
+      ],
+      "protection": [],
+      "tokens": 24,
+      "atom_ids": []
+    },
+    {
+      "id": "s0098",
+      "kind": "list_item",
+      "text": "- [vLLM Intel quantization support](https://docs.vllm.ai/en/stable/features/quantization/inc/)",
+      "start": 9003,
+      "end": 9097,
+      "heading_path": [
+        "vLLM on Intel Xeon CPUs",
+        "References"
+      ],
+      "protection": [],
+      "tokens": 24,
+      "atom_ids": []
+    },
+    {
+      "id": "s0099",
+      "kind": "list_item",
+      "text": "- [Intel Xeon AI Performance Advisor (cloud)](https://xeonprocessoradvisor.intel.com/csp-ai-performance-advisor)",
+      "start": 9098,
+      "end": 9210,
+      "heading_path": [
+        "vLLM on Intel Xeon CPUs",
+        "References"
+      ],
+      "protection": [],
+      "tokens": 28,
+      "atom_ids": []
+    },
+    {
+      "id": "s0100",
+      "kind": "list_item",
+      "text": "- [Intel Xeon AI Performance Advisor (on-prem)](https://xeonprocessoradvisor.intel.com/on-prem-ai-performance-advisor)",
+      "start": 9211,
+      "end": 9329,
+      "heading_path": [
+        "vLLM on Intel Xeon CPUs",
+        "References"
+      ],
+      "protection": [],
+      "tokens": 30,
+      "atom_ids": []
+    },
+    {
+      "id": "s0101",
+      "kind": "list_item",
+      "text": "- [Intel AI Software Catalog \u2014 Model Guidance](https://swcatalog.intel.com/models)",
+      "start": 9330,
+      "end": 9412,
+      "heading_path": [
+        "vLLM on Intel Xeon CPUs",
+        "References"
+      ],
+      "protection": [],
+      "tokens": 20,
+      "atom_ids": []
+    }
+  ]
+}

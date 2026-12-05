@@ -1,0 +1,2 @@
+note: no .agent-eval/repo-eval.yaml in <checkouts>/mkl-service; checking the default guidance globs **/AGENTS.md, **/CLAUDE.md, .github/copilot-instructions.md, .github/instructions/*.md (pass --manifest-file to choose)
+7 guidance files, 11 scenarios, at most $0.1 each

@@ -1,0 +1,106 @@
+{
+  "schema_version": "cli_output.v1",
+  "kind": "catalog formats",
+  "run_id": "20261202T223632Z-c7682d33",
+  "status": "complete",
+  "verdict": null,
+  "reason": null,
+  "error": null,
+  "summary": {
+    "dokimi_version": "0.2.0"
+  },
+  "subjects": [],
+  "artifacts": null,
+  "cost": {
+    "spent_usd": 0.0,
+    "cap_usd": null,
+    "remaining_usd": null,
+    "estimate_kind": null,
+    "calls": 0,
+    "priced": null
+  },
+  "limits": [],
+  "next": [],
+  "data": {
+    "root": "/tmp/task5/google-gemini__gemini-skills",
+    "summary": {
+      "claude-plugin": {
+        "n": 1,
+        "loadable": 0,
+        "with_problems": 0,
+        "selected_by": {
+          "install": 1
+        },
+        "hosts": {}
+      },
+      "agent-skill": {
+        "n": 4,
+        "loadable": 4,
+        "with_problems": 0,
+        "selected_by": {
+          "description": 4
+        },
+        "hosts": {}
+      }
+    },
+    "packages": [
+      {
+        "path": ".claude-plugin/plugin.json",
+        "format": "claude-plugin",
+        "name": "gemini-skills",
+        "selected_by": "install",
+        "loadable": false,
+        "host": null,
+        "description_chars": 67,
+        "problems": [],
+        "details": {
+          "skills": 4
+        }
+      },
+      {
+        "path": "skills/gemini-api-cli/SKILL.md",
+        "format": "agent-skill",
+        "name": "gemini-api-cli",
+        "selected_by": "description",
+        "loadable": true,
+        "host": null,
+        "description_chars": 196,
+        "problems": [],
+        "details": {}
+      },
+      {
+        "path": "skills/gemini-api-dev/SKILL.md",
+        "format": "agent-skill",
+        "name": "gemini-api-dev",
+        "selected_by": "description",
+        "loadable": true,
+        "host": null,
+        "description_chars": 494,
+        "problems": [],
+        "details": {}
+      },
+      {
+        "path": "skills/gemini-live-api-dev/SKILL.md",
+        "format": "agent-skill",
+        "name": "gemini-live-api-dev",
+        "selected_by": "description",
+        "loadable": true,
+        "host": null,
+        "description_chars": 481,
+        "problems": [],
+        "details": {}
+      },
+      {
+        "path": "skills/gemini-omni-flash-api/SKILL.md",
+        "format": "agent-skill",
+        "name": "gemini-omni-flash-api",
+        "selected_by": "description",
+        "loadable": true,
+        "host": null,
+        "description_chars": 478,
+        "problems": [],
+        "details": {}
+      }
+    ]
+  }
+}

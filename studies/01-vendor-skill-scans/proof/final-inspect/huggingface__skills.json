@@ -1,0 +1,212 @@
+{
+  "schema_version": "cli_output.v1",
+  "kind": "repo inspect",
+  "run_id": "20261203T014847Z-419dabb7",
+  "status": "complete",
+  "verdict": null,
+  "reason": null,
+  "error": null,
+  "summary": {
+    "dokimi_version": "0.2.0"
+  },
+  "subjects": [],
+  "artifacts": null,
+  "cost": {
+    "spent_usd": 0.0,
+    "cap_usd": null,
+    "remaining_usd": null,
+    "estimate_kind": null,
+    "calls": 0,
+    "priced": null
+  },
+  "limits": [],
+  "next": [
+    {
+      "argv": [
+        "dokimi",
+        "repo",
+        "budget",
+        "/tmp/task5/huggingface__skills"
+      ],
+      "why": "Count the characters of guidance this source loads at the start of a session.",
+      "spends": false,
+      "est_usd": 0,
+      "kind": "sequence"
+    }
+  ],
+  "data": {
+    "schema_version": "repo_environment.v1",
+    "run_id": "20261203T014847Z-419dabb7",
+    "dokimi_version": "0.2.0",
+    "repo": {
+      "tree": "/tmp/task5/huggingface__skills",
+      "sha": null
+    },
+    "instructions": [
+      {
+        "path": "agentsmd/AGENTS.md",
+        "harnesses": [
+          "codex",
+          "github-copilot",
+          "cursor",
+          "windsurf",
+          "cline",
+          "generic"
+        ],
+        "scope": "path-specific",
+        "activation": "path-scoped",
+        "directory": "agentsmd",
+        "mode": null,
+        "legacy": false,
+        "local_private": false,
+        "size_bytes": 13238,
+        "notes": []
+      }
+    ],
+    "checks": [
+      {
+        "ecosystem": "python",
+        "kind": "test",
+        "basis": "declared",
+        "directory": ".",
+        "evidence": ".github/workflows/generate-agents.yml",
+        "name": "unittest"
+      }
+    ],
+    "capabilities": [
+      {
+        "path": ".claude-plugin/marketplace.json",
+        "kind": "plugin",
+        "harness": "claude-code",
+        "risk": "medium",
+        "note": null
+      },
+      {
+        "path": ".claude-plugin/plugin.json",
+        "kind": "plugin",
+        "harness": "claude-code",
+        "risk": "medium",
+        "note": null
+      },
+      {
+        "path": ".mcp.json",
+        "kind": "mcp",
+        "harness": "claude-code",
+        "risk": "high",
+        "note": null
+      }
+    ],
+    "scripts": [],
+    "hook_risks": [],
+    "files": {
+      "files": 158,
+      "bytes": 1434698,
+      "generated": {
+        "files": 0,
+        "bytes": 0
+      },
+      "minified": [],
+      "test_files": 1,
+      "large_threshold_bytes": 100000,
+      "large": []
+    },
+    "findings": [
+      {
+        "id": "checks.lint.missing",
+        "rule": "checks.lint.missing",
+        "severity": "warning",
+        "confidence": "medium",
+        "stages": [
+          "verify"
+        ],
+        "path": null,
+        "why": "no lint script, target, config or pre-commit hook found"
+      },
+      {
+        "id": "instructions.missing",
+        "rule": "instructions.missing",
+        "severity": "warning",
+        "confidence": "high",
+        "stages": [
+          "orient",
+          "navigate"
+        ],
+        "path": null,
+        "why": "no AGENTS.md, CLAUDE.md, GEMINI.md, .github/copilot-instructions.md or other root instruction file"
+      },
+      {
+        "id": "checks.typecheck.missing",
+        "rule": "checks.typecheck.missing",
+        "severity": "info",
+        "confidence": "low",
+        "stages": [
+          "verify"
+        ],
+        "path": null,
+        "why": "python code, no type-check script or config found"
+      },
+      {
+        "id": "safety.capability.high-risk:.mcp.json",
+        "rule": "safety.capability.high-risk",
+        "severity": "info",
+        "confidence": "medium",
+        "stages": [
+          "edit"
+        ],
+        "path": ".mcp.json",
+        "why": "mcp for claude-code"
+      }
+    ],
+    "counts": {
+      "error": 0,
+      "warning": 2,
+      "info": 2
+    },
+    "stages": [
+      {
+        "stage": "orient",
+        "status": "attention",
+        "findings": [
+          "instructions.missing"
+        ]
+      },
+      {
+        "stage": "bootstrap",
+        "status": "no_known_blocker",
+        "findings": []
+      },
+      {
+        "stage": "navigate",
+        "status": "attention",
+        "findings": [
+          "instructions.missing"
+        ]
+      },
+      {
+        "stage": "edit",
+        "status": "no_known_blocker",
+        "findings": []
+      },
+      {
+        "stage": "verify",
+        "status": "attention",
+        "findings": [
+          "checks.lint.missing"
+        ]
+      },
+      {
+        "stage": "deploy",
+        "status": "no_known_blocker",
+        "findings": []
+      }
+    ],
+    "risk": "high",
+    "not_observed": [
+      "whether the commands found run and pass",
+      "CI secrets, runners and required checks",
+      "network access and credentials in the agent's environment",
+      "which instruction files a given harness version loads (measure with `repo reach`)",
+      "how a change is reviewed and merged (branch protection, required reviews)"
+    ]
+  }
+}

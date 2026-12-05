@@ -1,0 +1,14 @@
+usage: dokimi catalog show [-h] --kind {product,subject} [--registry REGISTRY]
+                           [--intents INTENTS]
+                           name
+
+positional arguments:
+  name                  Product key (e.g. onetbb), or a subject descriptor
+                        path with --kind subject
+
+options:
+  -h, --help            show this help message and exit
+  --kind {product,subject}
+                        What the name is
+  --registry REGISTRY   Path to custom products.yaml
+  --intents INTENTS     Path to custom intents.yaml

@@ -1,0 +1,31 @@
+usage: dokimi tools preference [-h] --groups GROUPS [--model MODEL]
+                               [--provider {openai,openai-codex,anthropic,amazon-bedrock,google-vertex,openrouter}]
+                               [--factors FACTORS] [--reps REPS]
+                               [--max-output-tokens N]
+                               [--concurrency CONCURRENCY] [--max-usd X]
+                               [--out OUT_JSON] [--items-out ITEMS_OUT]
+                               [--dry-run]
+
+options:
+  -h, --help            show this help message and exit
+  --groups GROUPS       tool_preference_groups.v1 JSON: requests with twin
+                        tools and distractors
+  --model MODEL         Model under test
+  --provider {openai,openai-codex,anthropic,amazon-bedrock,google-vertex,openrouter}
+  --factors FACTORS     Comma list of factors (default: vendor_name,assertive,
+                        social_proof,long_desc,exclusion)
+  --reps REPS           Calls per item at the provider's default sampling
+                        (default: 3)
+  --max-output-tokens N
+                        Per call; reasoning models spend part of it before the
+                        tool call (default: 2048)
+  --concurrency CONCURRENCY
+  --max-usd X           Start no new call once the priced calls have spent
+                        this much; the calls not started are recorded as
+                        skipped and, if there are any, the command exits 3
+                        (default: no cap)
+  --out OUT_JSON
+  --items-out ITEMS_OUT
+                        Also write the expanded items (messages + tools per
+                        item) here
+  --dry-run             Build and count the items; call nothing

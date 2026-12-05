@@ -1,0 +1,48 @@
+usage: dokimi skill shorten [-h] --artifact ARTIFACT [--max-atoms MAX_ATOMS]
+                            [--all-atoms] [--token-budgets F [F ...]]
+                            [--seed SEED] [--cache-dir CACHE_DIR]
+                            --atoms ATOMS [--model MODEL]
+                            [--extract-model EXTRACT_MODEL]
+                            [--provider {openai,openai-codex,anthropic,amazon-bedrock,google-vertex,openrouter,claude-cli,codex-cli,copilot-cli}]
+                            [--max-output-tokens N] [--lexical-only]
+                            [--allow-unsafe] [--out OUT] [--max-usd X]
+
+options:
+  -h, --help            show this help message and exit
+  --artifact ARTIFACT   skill:<path to SKILL.md or its directory>, or
+                        text:<path>
+  --max-atoms MAX_ATOMS
+                        Atom cap per artifact (default 120). The measurement
+                        is LLM-call bound: atoms × probes × arms × (answer +
+                        grade). Unset by default so that passing the default
+                        value explicitly still overrides a --tier cap
+  --all-atoms           Probe every extracted atom (opt-in: the expensive
+                        sweep); with --atoms, every atom in the file, not only
+                        the cap's sample
+  --token-budgets F [F ...]
+                        Target token fractions for shortening candidates
+  --seed SEED           Seed for the shuffled control and random selection, so
+                        both are reproducible across runs
+  --cache-dir CACHE_DIR
+                        Disk memo of the retention adjudications only, not the
+                        model replies: a rerun with the same directory replays
+                        them at $0. The response cache for replies is separate
+                        and opt-in (set DOKIMI_RESPONSE_CACHE to a writable
+                        directory); without it a rerun pays again for
+                        retention adjudications missing from the memo.
+  --atoms ATOMS         atoms.json from `skill novelty atoms`
+  --model MODEL         Retention adjudicator model (default: claude-
+                        sonnet-5-5, the default judge)
+  --extract-model EXTRACT_MODEL
+  --provider {openai,openai-codex,anthropic,amazon-bedrock,google-vertex,openrouter,claude-cli,codex-cli,copilot-cli}
+  --max-output-tokens N
+  --lexical-only        Run the retention oracle without an LLM adjudicator.
+                        Cheap and reproducible, but blind to contradictions
+  --allow-unsafe        Allow a best-candidate pick that drops protected spans
+  --out OUT             Write the chosen candidate here
+  --max-usd X           Stop the run once its model calls have cost this much
+                        (USD, all roles together; calls in flight can
+                        overshoot it). A call with no known price also stops
+                        it; a reply replayed from DOKIMI_RESPONSE_CACHE counts
+                        $0, so a stopped run can be resumed under the same
+                        cap. Default: no cap

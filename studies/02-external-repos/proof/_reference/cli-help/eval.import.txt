@@ -1,0 +1,15 @@
+usage: dokimi eval import [-h] [--format FORMAT] [--scorer SCORER]
+                          [--task TASK] [--grader GRADER] -o OUTPUT
+                          path
+
+positional arguments:
+  path              Eval file (format detected as by `eval inspect`)
+
+options:
+  -h, --help        show this help message and exit
+  --format FORMAT   Force a format name (default: detected)
+  --scorer SCORER   Inspect samples: scorer to translate (match, choice, ...)
+  --task TASK       Inspect @task file: which task function
+  --grader GRADER   OpenAI evals: registry YAML, or
+                    match|includes|fuzzy_match|json_match|modelgraded:<spec>
+  -o, --out OUTPUT  questions.v2 JSON to write

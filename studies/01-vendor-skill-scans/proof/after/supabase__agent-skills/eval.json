@@ -1,0 +1,75 @@
+{
+  "schema_version": "cli_output.v1",
+  "kind": "catalog eval",
+  "run_id": "20261202T223709Z-208f467f",
+  "status": "complete",
+  "verdict": "pass",
+  "reason": null,
+  "error": null,
+  "summary": {
+    "dokimi_version": "0.2.0",
+    "tier": "static",
+    "skills": 2,
+    "evaluation": {
+      "no_tasks": 2
+    }
+  },
+  "subjects": [
+    {
+      "subject": "supabase",
+      "verdict": "pass",
+      "findings": []
+    },
+    {
+      "subject": "supabase-postgres-best-practices",
+      "verdict": "pass",
+      "findings": [
+        {
+          "level": "warn",
+          "code": "bundle-file-unreferenced",
+          "message": "29 of 31 bundled scripts and documents are never named in SKILL.md or a document it names (references/advanced-full-text-search.md, references/advanced-jsonb-indexing.md, references/conn-idle-timeout.md, ...); no document names them. Name each one where it is used, or remove it",
+          "file": "/tmp/task5/supabase__agent-skills/skills/supabase-postgres-best-practices/SKILL.md"
+        }
+      ]
+    }
+  ],
+  "artifacts": {
+    "out_dir": "/tmp/evidence/supabase__agent-skills/evaluation",
+    "files": [
+      "/tmp/evidence/supabase__agent-skills/evaluation/catalog.json",
+      "/tmp/evidence/supabase__agent-skills/evaluation/plan.json",
+      "/tmp/evidence/supabase__agent-skills/evaluation/result.json",
+      "/tmp/evidence/supabase__agent-skills/evaluation/report.md"
+    ]
+  },
+  "cost": {
+    "spent_usd": 0.0,
+    "cap_usd": null,
+    "remaining_usd": null,
+    "estimate_kind": null,
+    "calls": 0,
+    "priced": null
+  },
+  "limits": [],
+  "next": [],
+  "data": {
+    "evaluation": {
+      "supabase": "no_tasks",
+      "supabase-postgres-best-practices": "no_tasks"
+    },
+    "evaluation_rows": [
+      {
+        "name": "supabase",
+        "path": "skills/supabase",
+        "evaluation": "no_tasks"
+      },
+      {
+        "name": "supabase-postgres-best-practices",
+        "path": "skills/supabase-postgres-best-practices",
+        "evaluation": "no_tasks"
+      }
+    ],
+    "shared_findings": [],
+    "plan_digest": "sha256:cdcbe55d79b23fb55aef7b34e5f3fef5f057c0356a88a0a33356cee421d1df27"
+  }
+}

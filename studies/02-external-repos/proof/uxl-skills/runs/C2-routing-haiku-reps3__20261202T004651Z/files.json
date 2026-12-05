@@ -1,0 +1,22 @@
+[
+ {
+  "path": "meta.json",
+  "bytes": 3184,
+  "sha256": "5965a1dc0a3088592d3b092a9fca6810c736d9718b3eebf87efc1302bb4cee23"
+ },
+ {
+  "path": "routing.json",
+  "bytes": 40686,
+  "sha256": "2484cdaab8d0eef22617dcc441b6656a29a83fd7fb9fe94592c5992cc91d1bdb"
+ },
+ {
+  "path": "stderr.log",
+  "bytes": 196,
+  "sha256": "5aae145685d450ae0345bce230c725c7b7e1092e26162ac9e0cee4c4d86a77a3"
+ },
+ {
+  "path": "stdout.log",
+  "bytes": 1362,
+  "sha256": "9122d4b6e807354442d1d499c42ba9c9ca6face93a0d4a5de5f994420d36c58b"
+ }
+]

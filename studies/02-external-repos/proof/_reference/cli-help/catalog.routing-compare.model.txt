@@ -1,0 +1,13 @@
+usage: dokimi catalog routing-compare [-h] [--arm {lexical,model}] [--out OUT]
+                                      BASE OTHER
+
+positional arguments:
+  BASE                  A result `catalog routing --out` saved
+  OTHER                 The result to compare with BASE
+
+options:
+  -h, --help            show this help message and exit
+  --arm {lexical,model}
+                        Which arm's per-query rows to compare (default
+                        lexical); model needs both runs made with --model
+  --out OUT             Write the comparison as JSON to this file

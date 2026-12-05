@@ -1,0 +1,35 @@
+usage: dokimi eval score pairwise [-h] --answers ANSWERS [--product PRODUCT]
+                                  [--baseline-arm BASELINE_ARM] [--arms ARMS]
+                                  [--judge-model JUDGE_MODEL]
+                                  [--judge-provider {openai,anthropic,google,google-vertex,openrouter,amazon-bedrock,claude-cli,codex-cli,copilot-cli}]
+                                  [--judge-temperature JUDGE_TEMPERATURE]
+                                  [--escalate-model ESCALATE_MODEL]
+                                  [--escalate-provider {openai,anthropic,google,google-vertex,openrouter,amazon-bedrock,claude-cli,codex-cli,copilot-cli}]
+                                  [--escalate-ties]
+                                  [--concurrency CONCURRENCY] [--out OUTPUT]
+
+options:
+  -h, --help            show this help message and exit
+  --answers ANSWERS     Arms output JSON (arms run --out)
+  --product PRODUCT     Library name (default: read from answers file)
+  --baseline-arm BASELINE_ARM
+  --arms ARMS           Comma-separated arms to compare (default: all)
+  --judge-model JUDGE_MODEL
+                        Judge model (default: the default judge for --judge-
+                        provider that is not the answerer's family: claude-
+                        sonnet-5-5 on anthropic and amazon-bedrock, opus on
+                        claude-cli (sonnet when the answerer is opus),
+                        gpt-6.1-sol on openai; other providers need this flag)
+  --judge-provider {openai,anthropic,google,google-vertex,openrouter,amazon-bedrock,claude-cli,codex-cli,copilot-cli}
+  --judge-temperature JUDGE_TEMPERATURE
+                        Judge sampling temperature, recorded as
+                        judge_temperature in the output
+  --escalate-model ESCALATE_MODEL
+                        Re-ask questions the judge left undecided (tie or
+                        order-inconsistent) with this model
+  --escalate-provider {openai,anthropic,google,google-vertex,openrouter,amazon-bedrock,claude-cli,codex-cli,copilot-cli}
+  --escalate-ties       Also escalate questions the judge called TIE in both
+                        orders (default: only order-inconsistent ones)
+  --concurrency CONCURRENCY
+  --out OUTPUT          Output JSON (default: <answers>_pairwise.json);
+                        Markdown written next to it

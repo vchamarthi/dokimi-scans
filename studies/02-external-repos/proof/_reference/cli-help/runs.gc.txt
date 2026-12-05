@@ -1,0 +1,14 @@
+usage: dokimi runs gc [-h] --older-than AGE [--keep-baselines] [--dry-run]
+                      [--json]
+
+options:
+  -h, --help        show this help message and exit
+  --older-than AGE  An age in days, such as 30d: a run whose newest artifact
+                    records a time (or, recording none, has an mtime) before
+                    then is removed
+  --keep-baselines  Keep the runs a baseline points to (runs baseline save),
+                    and those whose run_id a copy saved by baseline save
+                    carries (baselines/eval/manifest.json)
+  --dry-run         List what would be removed; remove nothing
+  --json            Print cli_output.v1 on stdout (the runs removed and kept
+                    under data)

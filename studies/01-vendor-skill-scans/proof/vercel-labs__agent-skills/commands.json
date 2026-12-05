@@ -1,0 +1,94 @@
+{
+  "source": "5a37a6329fbad3666c3207392a6a7c0110e92efb",
+  "dokimi": "cdec9bd9edf489ca551340282cd6041053cdb859",
+  "cwd": "/tmp/task5-engine/dokimi",
+  "commands": [
+    {
+      "check": "scan",
+      "argv": [
+        "python",
+        "cli.py",
+        "repo",
+        "scan",
+        "/tmp/task5/vercel-labs__agent-skills",
+        "--json"
+      ],
+      "exit": 0,
+      "seconds": 0.613
+    },
+    {
+      "check": "inspect",
+      "argv": [
+        "python",
+        "cli.py",
+        "repo",
+        "inspect",
+        "/tmp/task5/vercel-labs__agent-skills",
+        "--json"
+      ],
+      "exit": 0,
+      "seconds": 0.424
+    },
+    {
+      "check": "budget",
+      "argv": [
+        "python",
+        "cli.py",
+        "repo",
+        "budget",
+        "/tmp/task5/vercel-labs__agent-skills",
+        "--json"
+      ],
+      "exit": 0,
+      "seconds": 0.447
+    },
+    {
+      "check": "formats",
+      "argv": [
+        "python",
+        "cli.py",
+        "catalog",
+        "formats",
+        "--root",
+        "/tmp/task5/vercel-labs__agent-skills",
+        "--json"
+      ],
+      "exit": 0,
+      "seconds": 0.456
+    },
+    {
+      "check": "check",
+      "argv": [
+        "python",
+        "cli.py",
+        "catalog",
+        "check",
+        "--root",
+        "/tmp/task5/vercel-labs__agent-skills",
+        "--kind",
+        "skills",
+        "--strict",
+        "--json"
+      ],
+      "exit": 1,
+      "seconds": 2.261
+    },
+    {
+      "check": "eval",
+      "argv": [
+        "python",
+        "cli.py",
+        "catalog",
+        "eval",
+        "/tmp/task5/vercel-labs__agent-skills",
+        "--tier",
+        "static",
+        "--out-dir",
+        "/tmp/evidence/baseline/vercel-labs__agent-skills/evaluation",
+        "--json"
+      ],
+      "exit": 1,
+      "seconds": 2.256
+    }
+  ]
+}

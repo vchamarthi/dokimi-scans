@@ -1,0 +1,3 @@
+Judge response unparseable (attempt 1/3): Judge score 'actionability' is not a number: 'The user can copy the snippets directly and has clear criteria for when to use the setting, plus advice to measure.'
+Judge response unparseable (attempt 1/3): Missing keys in judge response: {'aggregate'}
+Judge response unparseable (attempt 2/3): Missing keys in judge response: {'aggregate'}

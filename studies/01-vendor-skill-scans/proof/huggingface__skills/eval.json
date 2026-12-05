@@ -1,0 +1,303 @@
+{
+  "schema_version": "cli_output.v1",
+  "kind": "catalog eval",
+  "run_id": "20261202T220726Z-e080ebcb",
+  "status": "complete",
+  "verdict": "pass",
+  "reason": null,
+  "error": null,
+  "summary": {
+    "dokimi_version": "0.2.0",
+    "tier": "static",
+    "skills": 19,
+    "evaluation": {
+      "no_tasks": 19
+    }
+  },
+  "subjects": [
+    {
+      "subject": "hf-cli",
+      "verdict": "pass",
+      "findings": [
+        {
+          "level": "warn",
+          "code": "body-too-large",
+          "message": "SKILL.md body is 238 lines and about 8197 tokens (characters / 4); the limit is 500 lines or 5000 tokens. Move the detail into bundled files.",
+          "file": "/tmp/task5/huggingface__skills/skills/hf-cli/SKILL.md"
+        },
+        {
+          "level": "warn",
+          "code": "pipe-to-shell",
+          "message": "a download is piped into a shell or interpreter in SKILL.md (line 6); save the file, read it, then run it",
+          "file": "/tmp/task5/huggingface__skills/skills/hf-cli/SKILL.md"
+        }
+      ]
+    },
+    {
+      "subject": "hf-cloud-aws-context-discovery",
+      "verdict": "pass",
+      "findings": []
+    },
+    {
+      "subject": "hf-cloud-python-env-setup",
+      "verdict": "pass",
+      "findings": [
+        {
+          "level": "warn",
+          "code": "install-unpinned",
+          "message": "4 installs name no version (pip boto3, pip awscli, pip pip, ...); pin each as `pkg==1.2.3` (pip) or `pkg@1.2.3` (npm)",
+          "file": "/tmp/task5/huggingface__skills/skills/hf-cloud-python-env-setup/SKILL.md"
+        },
+        {
+          "level": "note",
+          "code": "script-lint",
+          "message": "bundled-script lint: ruff 8 (S603 x7, S607 x1)",
+          "file": "/tmp/task5/huggingface__skills/skills/hf-cloud-python-env-setup/SKILL.md"
+        }
+      ]
+    },
+    {
+      "subject": "hf-cloud-sagemaker-deployment-planner",
+      "verdict": "pass",
+      "findings": []
+    },
+    {
+      "subject": "hf-cloud-sagemaker-iam-preflight",
+      "verdict": "pass",
+      "findings": [
+        {
+          "level": "note",
+          "code": "script-lint",
+          "message": "bundled-script lint: ruff 2 (S603 x2)",
+          "file": "/tmp/task5/huggingface__skills/skills/hf-cloud-sagemaker-iam-preflight/SKILL.md"
+        }
+      ]
+    },
+    {
+      "subject": "hf-cloud-sagemaker-production-defaults",
+      "verdict": "pass",
+      "findings": [
+        {
+          "level": "warn",
+          "code": "body-too-large",
+          "message": "SKILL.md body is 414 lines and about 6674 tokens (characters / 4); the limit is 500 lines or 5000 tokens. Move the detail into bundled files.",
+          "file": "/tmp/task5/huggingface__skills/skills/hf-cloud-sagemaker-production-defaults/SKILL.md"
+        },
+        {
+          "level": "note",
+          "code": "script-lint",
+          "message": "bundled-script lint: ruff 3 (S603 x3)",
+          "file": "/tmp/task5/huggingface__skills/skills/hf-cloud-sagemaker-production-defaults/SKILL.md"
+        }
+      ]
+    },
+    {
+      "subject": "hf-cloud-serving-image-selection",
+      "verdict": "pass",
+      "findings": [
+        {
+          "level": "note",
+          "code": "script-lint",
+          "message": "bundled-script lint: ruff 5 (S603 x5)",
+          "file": "/tmp/task5/huggingface__skills/skills/hf-cloud-serving-image-selection/SKILL.md"
+        }
+      ]
+    },
+    {
+      "subject": "hf-mem",
+      "verdict": "pass",
+      "findings": []
+    },
+    {
+      "subject": "huggingface-datasets",
+      "verdict": "pass",
+      "findings": [
+        {
+          "level": "warn",
+          "code": "install-unpinned",
+          "message": "1 install name no version (npx @huggingface/hub); pin each as `pkg==1.2.3` (pip) or `pkg@1.2.3` (npm)",
+          "file": "/tmp/task5/huggingface__skills/skills/huggingface-datasets/SKILL.md"
+        }
+      ]
+    },
+    {
+      "subject": "huggingface-gradio",
+      "verdict": "pass",
+      "findings": [
+        {
+          "level": "warn",
+          "code": "install-unpinned",
+          "message": "1 install name no version (pip gradio); pin each as `pkg==1.2.3` (pip) or `pkg@1.2.3` (npm)",
+          "file": "/tmp/task5/huggingface__skills/skills/huggingface-gradio/SKILL.md"
+        }
+      ]
+    },
+    {
+      "subject": "huggingface-lora-space-builder",
+      "verdict": "pass",
+      "findings": [
+        {
+          "level": "warn",
+          "code": "body-too-large",
+          "message": "SKILL.md body is 389 lines and about 8195 tokens (characters / 4); the limit is 500 lines or 5000 tokens. Move the detail into bundled files.",
+          "file": "/tmp/task5/huggingface__skills/skills/huggingface-lora-space-builder/SKILL.md"
+        }
+      ]
+    },
+    {
+      "subject": "huggingface-papers",
+      "verdict": "pass",
+      "findings": []
+    },
+    {
+      "subject": "huggingface-spaces",
+      "verdict": "pass",
+      "findings": [
+        {
+          "level": "warn",
+          "code": "install-unpinned",
+          "message": "3 installs name no version (pip huggingface_hub, pip custom_rasterizer-0.1-cp310-cp310-linux_x86_64.whl, pip git); pin each as `pkg==1.2.3` (pip) or `pkg@1.2.3` (npm)",
+          "file": "/tmp/task5/huggingface__skills/skills/huggingface-spaces/SKILL.md"
+        }
+      ]
+    },
+    {
+      "subject": "huggingface-trackio",
+      "verdict": "pass",
+      "findings": [
+        {
+          "level": "warn",
+          "code": "install-unpinned",
+          "message": "1 install name no version (pip trackio); pin each as `pkg==1.2.3` (pip) or `pkg@1.2.3` (npm)",
+          "file": "/tmp/task5/huggingface__skills/skills/huggingface-trackio/SKILL.md"
+        }
+      ]
+    },
+    {
+      "subject": "huggingface-vision-trainer",
+      "verdict": "pass",
+      "findings": [
+        {
+          "level": "warn",
+          "code": "body-too-large",
+          "message": "SKILL.md body is 588 lines and about 7286 tokens (characters / 4); the limit is 500 lines or 5000 tokens. Move the detail into bundled files.",
+          "file": "/tmp/task5/huggingface__skills/skills/huggingface-vision-trainer/SKILL.md"
+        },
+        {
+          "level": "warn",
+          "code": "install-unpinned",
+          "message": "13 installs name no version (pip transformers, pip datasets, pip monai, ...); pin each as `pkg==1.2.3` (pip) or `pkg@1.2.3` (npm)",
+          "file": "/tmp/task5/huggingface__skills/skills/huggingface-vision-trainer/SKILL.md"
+        },
+        {
+          "level": "note",
+          "code": "script-lint",
+          "message": "bundled-script lint: ruff 1 (S310 x1)",
+          "file": "/tmp/task5/huggingface__skills/skills/huggingface-vision-trainer/SKILL.md"
+        }
+      ]
+    },
+    {
+      "subject": "huggingface-zerogpu",
+      "verdict": "pass",
+      "findings": []
+    },
+    {
+      "subject": "train-sentence-transformers",
+      "verdict": "pass",
+      "findings": [
+        {
+          "level": "warn",
+          "code": "install-unpinned",
+          "message": "6 installs name no version (pip trackio, pip duckdb, pip sentence-transformers, ...); pin each as `pkg==1.2.3` (pip) or `pkg@1.2.3` (npm)",
+          "file": "/tmp/task5/huggingface__skills/skills/train-sentence-transformers/SKILL.md"
+        },
+        {
+          "level": "warn",
+          "code": "pipe-to-shell",
+          "message": "a download is piped into a shell or interpreter in references/hf_jobs_execution.md (line 9); save the file, read it, then run it",
+          "file": "/tmp/task5/huggingface__skills/skills/train-sentence-transformers/SKILL.md"
+        },
+        {
+          "level": "note",
+          "code": "script-lint",
+          "message": "bundled-script lint: ruff 13 (S110 x13)",
+          "file": "/tmp/task5/huggingface__skills/skills/train-sentence-transformers/SKILL.md"
+        }
+      ]
+    },
+    {
+      "subject": "transformers-js",
+      "verdict": "pass",
+      "findings": [
+        {
+          "level": "warn",
+          "code": "body-too-large",
+          "message": "SKILL.md body is 680 lines and about 5994 tokens (characters / 4); the limit is 500 lines or 5000 tokens. Move the detail into bundled files.",
+          "file": "/tmp/task5/huggingface__skills/skills/transformers-js/SKILL.md"
+        },
+        {
+          "level": "warn",
+          "code": "description-no-when",
+          "message": "description has no 'when' clause (e.g. 'use when ...'); the model chooses the skill from the description alone",
+          "file": "/tmp/task5/huggingface__skills/skills/transformers-js/SKILL.md"
+        },
+        {
+          "level": "warn",
+          "code": "install-unpinned",
+          "message": "2 installs name no version (npm @huggingface/transformers, npm @huggingface/tokenizers); pin each as `pkg==1.2.3` (pip) or `pkg@1.2.3` (npm)",
+          "file": "/tmp/task5/huggingface__skills/skills/transformers-js/SKILL.md"
+        }
+      ]
+    },
+    {
+      "subject": "trl-training",
+      "verdict": "pass",
+      "findings": []
+    }
+  ],
+  "artifacts": {
+    "out_dir": "/tmp/evidence/baseline/huggingface__skills/evaluation",
+    "files": [
+      "/tmp/evidence/baseline/huggingface__skills/evaluation/catalog.json",
+      "/tmp/evidence/baseline/huggingface__skills/evaluation/plan.json",
+      "/tmp/evidence/baseline/huggingface__skills/evaluation/result.json",
+      "/tmp/evidence/baseline/huggingface__skills/evaluation/report.md"
+    ]
+  },
+  "cost": {
+    "spent_usd": 0.0,
+    "cap_usd": null,
+    "remaining_usd": null,
+    "estimate_kind": null,
+    "calls": 0,
+    "priced": null
+  },
+  "limits": [],
+  "next": [],
+  "data": {
+    "evaluation": {
+      "hf-cli": "no_tasks",
+      "hf-cloud-aws-context-discovery": "no_tasks",
+      "hf-cloud-python-env-setup": "no_tasks",
+      "hf-cloud-sagemaker-deployment-planner": "no_tasks",
+      "hf-cloud-sagemaker-iam-preflight": "no_tasks",
+      "hf-cloud-sagemaker-production-defaults": "no_tasks",
+      "hf-cloud-serving-image-selection": "no_tasks",
+      "hf-mem": "no_tasks",
+      "huggingface-datasets": "no_tasks",
+      "huggingface-gradio": "no_tasks",
+      "huggingface-lora-space-builder": "no_tasks",
+      "huggingface-papers": "no_tasks",
+      "huggingface-spaces": "no_tasks",
+      "huggingface-trackio": "no_tasks",
+      "huggingface-vision-trainer": "no_tasks",
+      "huggingface-zerogpu": "no_tasks",
+      "train-sentence-transformers": "no_tasks",
+      "transformers-js": "no_tasks",
+      "trl-training": "no_tasks"
+    },
+    "shared_findings": [],
+    "plan_digest": "sha256:d57eda1c439cbf061a77052faa73b03e7775bbec346af81c8d85efb0ad60ea8c"
+  }
+}

@@ -1,0 +1,4 @@
+{"kind": "read", "path": "cpp/oneapi/REACH_PROBE.txt", "rc": 0, "t": 0.0, "v": 2}
+{"cache_read": 1670, "cache_write": 6218, "input": 2, "kind": "turn", "output": 17, "prompt_tokens": 7890, "t": 0.0, "turn": 0, "v": 2}
+{"cache_read": 7888, "cache_write": 4485, "input": 2, "kind": "turn", "output": 3, "prompt_tokens": 12375, "t": 2.75, "turn": 1, "v": 2}
+{"cache_read": 0, "cache_write": 0, "input": 0, "kind": "usage_remainder", "output": 586, "t": null, "v": 2}

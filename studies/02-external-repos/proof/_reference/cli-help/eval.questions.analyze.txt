@@ -1,0 +1,17 @@
+usage: dokimi eval questions analyze [-h] --questions QUESTIONS
+                                     --product PRODUCT [--out OUTPUT]
+                                     [--model MODEL]
+                                     [--provider {openai,openai-codex,anthropic,amazon-bedrock,google-vertex,openrouter,claude-cli,codex-cli,copilot-cli}]
+                                     [--concurrency CONCURRENCY]
+
+options:
+  -h, --help            show this help message and exit
+  --questions QUESTIONS
+                        Path to questions JSON file
+  --product PRODUCT     Product name (e.g., oneTBB)
+  --out OUTPUT          Output report JSON (default:
+                        reports/{product}_question_quality.json)
+  --model MODEL         LLM model for classification
+  --provider {openai,openai-codex,anthropic,amazon-bedrock,google-vertex,openrouter,claude-cli,codex-cli,copilot-cli}
+  --concurrency CONCURRENCY
+                        Parallel classification requests

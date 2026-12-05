@@ -1,0 +1,94 @@
+{
+  "source": "2487fd59c1c1dea517350e38d0a80ec13e03ee30",
+  "dokimi": "cdec9bd9edf489ca551340282cd6041053cdb859",
+  "cwd": "/tmp/task5-engine/dokimi",
+  "commands": [
+    {
+      "check": "scan",
+      "argv": [
+        "python",
+        "cli.py",
+        "repo",
+        "scan",
+        "/tmp/task5/cloudflare__skills",
+        "--json"
+      ],
+      "exit": 0,
+      "seconds": 0.842
+    },
+    {
+      "check": "inspect",
+      "argv": [
+        "python",
+        "cli.py",
+        "repo",
+        "inspect",
+        "/tmp/task5/cloudflare__skills",
+        "--json"
+      ],
+      "exit": 0,
+      "seconds": 0.447
+    },
+    {
+      "check": "budget",
+      "argv": [
+        "python",
+        "cli.py",
+        "repo",
+        "budget",
+        "/tmp/task5/cloudflare__skills",
+        "--json"
+      ],
+      "exit": 0,
+      "seconds": 0.412
+    },
+    {
+      "check": "formats",
+      "argv": [
+        "python",
+        "cli.py",
+        "catalog",
+        "formats",
+        "--root",
+        "/tmp/task5/cloudflare__skills",
+        "--json"
+      ],
+      "exit": 0,
+      "seconds": 0.424
+    },
+    {
+      "check": "check",
+      "argv": [
+        "python",
+        "cli.py",
+        "catalog",
+        "check",
+        "--root",
+        "/tmp/task5/cloudflare__skills",
+        "--kind",
+        "skills",
+        "--strict",
+        "--json"
+      ],
+      "exit": 0,
+      "seconds": 1.815
+    },
+    {
+      "check": "eval",
+      "argv": [
+        "python",
+        "cli.py",
+        "catalog",
+        "eval",
+        "/tmp/task5/cloudflare__skills",
+        "--tier",
+        "static",
+        "--out-dir",
+        "/tmp/evidence/baseline/cloudflare__skills/evaluation",
+        "--json"
+      ],
+      "exit": 0,
+      "seconds": 1.852
+    }
+  ]
+}

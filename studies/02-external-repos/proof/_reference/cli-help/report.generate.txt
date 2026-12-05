@@ -1,0 +1,13 @@
+usage: dokimi report generate [-h] --product PRODUCT --eval EVAL
+                              --questions QUESTIONS [--out OUTPUT]
+                              [--format {markdown,json}]
+
+options:
+  -h, --help            show this help message and exit
+  --product PRODUCT     Product name (e.g., oneTBB)
+  --eval EVAL           Path to eval JSON file
+  --questions QUESTIONS
+                        Path to questions JSON file
+  --out OUTPUT          Output file (default: reports/{product}.md)
+  --format {markdown,json}
+                        Output format

@@ -1,0 +1,13 @@
+usage: dokimi runs baseline [-h] {save,list,rm} ...
+
+positional arguments:
+  {save,list,rm}
+    save          Point NAME at RUN, replacing what it pointed to; with
+                  --expect-previous, only while it points to that run (exit 4
+                  otherwise, the pointer left as it was) [free]
+    list          Every baseline under the runs root: its name, its run and
+                  when it was saved. Reads only. [free]
+    rm            Remove one baseline; the run it points to stays [free]
+
+options:
+  -h, --help      show this help message and exit

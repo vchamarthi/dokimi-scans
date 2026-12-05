@@ -1,0 +1,1169 @@
+{
+  "schema_version": "catalog_eval.v1",
+  "run_id": "20261202T220323Z-276fdcd2",
+  "dokimi_version": "0.2.0",
+  "tier": "static",
+  "root": "/tmp/task5/anthropics__skills",
+  "catalog_digest": "4c77b96444a6fa826e33d36a5187af96f4a4ea2b01f452b9c7a4b0ababbe126d",
+  "selection": {
+    "mode": "all",
+    "changed_paths": [],
+    "selected": [
+      "academy-guide",
+      "algorithmic-art",
+      "brand-guidelines",
+      "canvas-design",
+      "claude-api",
+      "discernment-nudge",
+      "doc-coauthoring",
+      "docx",
+      "frontend-design",
+      "internal-comms",
+      "mcp-builder",
+      "pdf",
+      "pptx",
+      "skill-creator",
+      "slack-gif-creator",
+      "theme-factory",
+      "web-artifacts-builder",
+      "webapp-testing",
+      "xlsx"
+    ],
+    "reasons": {
+      "academy-guide": [
+        "full catalog requested"
+      ],
+      "algorithmic-art": [
+        "full catalog requested"
+      ],
+      "brand-guidelines": [
+        "full catalog requested"
+      ],
+      "canvas-design": [
+        "full catalog requested"
+      ],
+      "claude-api": [
+        "full catalog requested"
+      ],
+      "discernment-nudge": [
+        "full catalog requested"
+      ],
+      "doc-coauthoring": [
+        "full catalog requested"
+      ],
+      "docx": [
+        "full catalog requested"
+      ],
+      "frontend-design": [
+        "full catalog requested"
+      ],
+      "internal-comms": [
+        "full catalog requested"
+      ],
+      "mcp-builder": [
+        "full catalog requested"
+      ],
+      "pdf": [
+        "full catalog requested"
+      ],
+      "pptx": [
+        "full catalog requested"
+      ],
+      "skill-creator": [
+        "full catalog requested"
+      ],
+      "slack-gif-creator": [
+        "full catalog requested"
+      ],
+      "theme-factory": [
+        "full catalog requested"
+      ],
+      "web-artifacts-builder": [
+        "full catalog requested"
+      ],
+      "webapp-testing": [
+        "full catalog requested"
+      ],
+      "xlsx": [
+        "full catalog requested"
+      ]
+    },
+    "unclaimed": [],
+    "removed": []
+  },
+  "skills": [
+    {
+      "name": "academy-guide",
+      "path": "skills/academy-guide",
+      "bundle_digest": "aaf00b9d887f56c69d2ef571e863f5905ebc4d27af8cbb5dddf1c9911b829f83",
+      "checks": {
+        "status": "pass",
+        "findings": []
+      },
+      "evaluation": "no_tasks",
+      "evaluated_here": true,
+      "tasks": [],
+      "planned_tasks": [],
+      "evaluation_reason": "no loadable executable tasks owned by metadata.skill"
+    },
+    {
+      "name": "algorithmic-art",
+      "path": "skills/algorithmic-art",
+      "bundle_digest": "da38e88ac1168e338a1b9d04ad7e3e841e7494097459f7a564ea14c669092a02",
+      "checks": {
+        "status": "pass",
+        "findings": []
+      },
+      "evaluation": "no_tasks",
+      "evaluated_here": true,
+      "tasks": [],
+      "planned_tasks": [],
+      "evaluation_reason": "no loadable executable tasks owned by metadata.skill"
+    },
+    {
+      "name": "brand-guidelines",
+      "path": "skills/brand-guidelines",
+      "bundle_digest": "387124210d463904855769fa2c999e8a4efa54e89ab456f2e07cded594981353",
+      "checks": {
+        "status": "pass",
+        "findings": []
+      },
+      "evaluation": "no_tasks",
+      "evaluated_here": true,
+      "tasks": [],
+      "planned_tasks": [],
+      "evaluation_reason": "no loadable executable tasks owned by metadata.skill"
+    },
+    {
+      "name": "canvas-design",
+      "path": "skills/canvas-design",
+      "bundle_digest": "88bc1c0f9a5808f246656a1b48e376e4d0fc6984534e2acf1e91e4c9e8126b23",
+      "checks": {
+        "status": "pass",
+        "findings": [
+          {
+            "level": "warn",
+            "code": "bundle-file-unreferenced",
+            "message": "27 of 27 bundled scripts and documents are never named in SKILL.md or a document it names (canvas-fonts/ArsenalSC-OFL.txt, canvas-fonts/BigShoulders-OFL.txt, canvas-fonts/Boldonse-OFL.txt, ...); no document names them. Name each one where it is used, or remove it",
+            "path": "skills/canvas-design"
+          }
+        ]
+      },
+      "evaluation": "no_tasks",
+      "evaluated_here": true,
+      "tasks": [],
+      "planned_tasks": [],
+      "evaluation_reason": "no loadable executable tasks owned by metadata.skill"
+    },
+    {
+      "name": "claude-api",
+      "path": "skills/claude-api",
+      "bundle_digest": "21ae30eb82d63f577728eae0a4b1cd341dc68452f4008868585870da6d439e2c",
+      "checks": {
+        "status": "fail",
+        "findings": [
+          {
+            "level": "warn",
+            "code": "body-too-large",
+            "message": "SKILL.md body is 626 lines and about 27933 tokens (characters / 4); the limit is 500 lines or 5000 tokens. Move the detail into bundled files.",
+            "path": "skills/claude-api"
+          },
+          {
+            "level": "error",
+            "code": "description-too-long",
+            "message": "description is 1068 characters; the limit is 1024; shorten it to 1024 characters or fewer",
+            "path": "skills/claude-api",
+            "line": 3
+          },
+          {
+            "level": "warn",
+            "code": "install-unpinned",
+            "message": "7 installs name no version (pip anthropic, npm @anthropic-ai/aws-sdk, npm @anthropic-ai/google-cloud-sdk, ...); pin each as `pkg==1.2.3` (pip) or `pkg@1.2.3` (npm)",
+            "path": "skills/claude-api"
+          },
+          {
+            "level": "warn",
+            "code": "legacy-model-id",
+            "message": "SKILL.md line 16: model ID 'gpt-4' is retired by openai on 2026-10-23; if this text calls the model, use gpt-5.6-sol (the vendor's replacement; check it is still served)",
+            "path": "skills/claude-api"
+          },
+          {
+            "level": "warn",
+            "code": "legacy-model-id",
+            "message": "python/claude-api/sdk-upgrade.md line 157: model ID 'claude-2.1' is retired by anthropic on 2025-07-21; if this text calls the model, use claude-opus-4-8 (the vendor's replacement; check it is still served)",
+            "path": "skills/claude-api"
+          },
+          {
+            "level": "warn",
+            "code": "legacy-model-id",
+            "message": "shared/model-migration.md line 199: model ID 'claude-mythos-preview' is deprecated by anthropic; if this text calls the model, use claude-mythos-5-1 (Project Glasswing) or claude-fable-5-1 (the vendor's replacement; check it is still served)",
+            "path": "skills/claude-api"
+          },
+          {
+            "level": "warn",
+            "code": "legacy-model-id",
+            "message": "shared/model-migration.md line 226: model ID 'claude-sonnet-4-5-20250929' is deprecated by anthropic, retires 2026-11-30; if this text calls the model, use claude-sonnet-5-5 (the vendor's replacement; check it is still served)",
+            "path": "skills/claude-api"
+          },
+          {
+            "level": "warn",
+            "code": "legacy-model-id",
+            "message": "shared/model-migration.md line 227: model ID 'claude-opus-4-1-20250805' is retired by anthropic on 2026-08-05; if this text calls the model, use claude-opus-4-8 (the vendor's replacement; check it is still served)",
+            "path": "skills/claude-api"
+          },
+          {
+            "level": "warn",
+            "code": "legacy-model-id",
+            "message": "shared/model-migration.md line 228: model ID 'claude-opus-4-20250514' is retired by anthropic on 2026-06-15; if this text calls the model, use claude-opus-4-8 (the vendor's replacement; check it is still served)",
+            "path": "skills/claude-api"
+          },
+          {
+            "level": "warn",
+            "code": "legacy-model-id",
+            "message": "shared/model-migration.md line 229: model ID 'claude-sonnet-4-20250514' is retired by anthropic on 2026-06-15; if this text calls the model, use claude-sonnet-5-5 (the vendor's replacement; check it is still served)",
+            "path": "skills/claude-api"
+          },
+          {
+            "level": "warn",
+            "code": "legacy-model-id",
+            "message": "shared/model-migration.md line 230: model ID 'claude-3-haiku-20240307' is retired by anthropic on 2026-04-20; if this text calls the model, use claude-haiku-4-5-20251001 (the vendor's replacement; check it is still served)",
+            "path": "skills/claude-api"
+          },
+          {
+            "level": "warn",
+            "code": "legacy-model-id",
+            "message": "shared/model-migration.md line 231: model ID 'claude-3-7-sonnet-20250219' is retired by anthropic on 2026-02-19; if this text calls the model, use claude-sonnet-5-5 (the vendor's replacement; check it is still served)",
+            "path": "skills/claude-api"
+          },
+          {
+            "level": "warn",
+            "code": "legacy-model-id",
+            "message": "shared/model-migration.md line 232: model ID 'claude-3-5-haiku-20241022' is retired by anthropic on 2026-02-19; if this text calls the model, use claude-haiku-4-5-20251001 (the vendor's replacement; check it is still served)",
+            "path": "skills/claude-api"
+          },
+          {
+            "level": "warn",
+            "code": "legacy-model-id",
+            "message": "shared/model-migration.md line 233: model ID 'claude-3-opus-20240229' is retired by anthropic on 2026-01-05; if this text calls the model, use claude-opus-4-8 (the vendor's replacement; check it is still served)",
+            "path": "skills/claude-api"
+          },
+          {
+            "level": "warn",
+            "code": "legacy-model-id",
+            "message": "shared/model-migration.md line 234: model ID 'claude-3-5-sonnet-20241022' is retired by anthropic on 2025-10-28; if this text calls the model, use claude-sonnet-5-5 (the vendor's replacement; check it is still served)",
+            "path": "skills/claude-api"
+          },
+          {
+            "level": "warn",
+            "code": "legacy-model-id",
+            "message": "shared/model-migration.md line 235: model ID 'claude-3-5-sonnet-20240620' is retired by anthropic on 2025-10-28; if this text calls the model, use claude-sonnet-5-5 (the vendor's replacement; check it is still served)",
+            "path": "skills/claude-api"
+          },
+          {
+            "level": "warn",
+            "code": "legacy-model-id",
+            "message": "shared/model-migration.md line 236: model ID 'claude-3-sonnet-20240229' is retired by anthropic on 2025-07-21; if this text calls the model, use claude-sonnet-5-5 (the vendor's replacement; check it is still served)",
+            "path": "skills/claude-api"
+          },
+          {
+            "level": "warn",
+            "code": "legacy-model-id",
+            "message": "shared/model-migration.md line 237: model ID 'claude-2.0' is retired by anthropic on 2025-07-21; if this text calls the model, use claude-opus-4-8 (the vendor's replacement; check it is still served)",
+            "path": "skills/claude-api"
+          },
+          {
+            "level": "warn",
+            "code": "legacy-model-id",
+            "message": "shared/model-migration.md line 237: model ID 'claude-2.1' is retired by anthropic on 2025-07-21; if this text calls the model, use claude-opus-4-8 (the vendor's replacement; check it is still served)",
+            "path": "skills/claude-api"
+          },
+          {
+            "level": "warn",
+            "code": "legacy-model-id",
+            "message": "shared/model-migration.md line 518: model ID 'claude-opus-4-1' is retired by anthropic on 2026-08-05; if this text calls the model, use claude-opus-4-8 (the vendor's replacement; check it is still served)",
+            "path": "skills/claude-api"
+          },
+          {
+            "level": "warn",
+            "code": "legacy-model-id",
+            "message": "shared/model-migration.md line 519: model ID 'claude-opus-4-0' is retired by anthropic on 2026-06-15; if this text calls the model, use claude-opus-4-8 (the vendor's replacement; check it is still served)",
+            "path": "skills/claude-api"
+          },
+          {
+            "level": "warn",
+            "code": "legacy-model-id",
+            "message": "shared/model-migration.md line 526: model ID 'claude-sonnet-4-5' is deprecated by anthropic, retires 2026-11-30; if this text calls the model, use claude-sonnet-5-5 (the vendor's replacement; check it is still served)",
+            "path": "skills/claude-api"
+          },
+          {
+            "level": "warn",
+            "code": "legacy-model-id",
+            "message": "shared/model-migration.md line 527: model ID 'claude-sonnet-4-0' is retired by anthropic on 2026-06-15; if this text calls the model, use claude-sonnet-5-5 (the vendor's replacement; check it is still served)",
+            "path": "skills/claude-api"
+          },
+          {
+            "level": "warn",
+            "code": "legacy-model-id",
+            "message": "shared/models.md line 107: model ID 'claude-sonnet-4-5-20250929' is deprecated by anthropic, retires 2026-11-30; if this text calls the model, use claude-sonnet-5-5 (the vendor's replacement; check it is still served)",
+            "path": "skills/claude-api"
+          },
+          {
+            "level": "warn",
+            "code": "legacy-model-id",
+            "message": "shared/models.md line 108: model ID 'claude-opus-4-1-20250805' is retired by anthropic on 2026-08-05; if this text calls the model, use claude-opus-4-8 (the vendor's replacement; check it is still served)",
+            "path": "skills/claude-api"
+          },
+          {
+            "level": "warn",
+            "code": "legacy-model-id",
+            "message": "shared/models.md line 109: model ID 'claude-sonnet-4-20250514' is retired by anthropic on 2026-06-15; if this text calls the model, use claude-sonnet-5-5 (the vendor's replacement; check it is still served)",
+            "path": "skills/claude-api"
+          },
+          {
+            "level": "warn",
+            "code": "legacy-model-id",
+            "message": "shared/models.md line 110: model ID 'claude-opus-4-20250514' is retired by anthropic on 2026-06-15; if this text calls the model, use claude-opus-4-8 (the vendor's replacement; check it is still served)",
+            "path": "skills/claude-api"
+          },
+          {
+            "level": "warn",
+            "code": "legacy-model-id",
+            "message": "shared/models.md line 111: model ID 'claude-3-haiku-20240307' is retired by anthropic on 2026-04-20; if this text calls the model, use claude-haiku-4-5-20251001 (the vendor's replacement; check it is still served)",
+            "path": "skills/claude-api"
+          },
+          {
+            "level": "warn",
+            "code": "legacy-model-id",
+            "message": "shared/models.md line 112: model ID 'claude-3-7-sonnet-20250219' is retired by anthropic on 2026-02-19; if this text calls the model, use claude-sonnet-5-5 (the vendor's replacement; check it is still served)",
+            "path": "skills/claude-api"
+          },
+          {
+            "level": "warn",
+            "code": "legacy-model-id",
+            "message": "shared/models.md line 113: model ID 'claude-3-5-haiku-20241022' is retired by anthropic on 2026-02-19; if this text calls the model, use claude-haiku-4-5-20251001 (the vendor's replacement; check it is still served)",
+            "path": "skills/claude-api"
+          },
+          {
+            "level": "warn",
+            "code": "legacy-model-id",
+            "message": "shared/models.md line 114: model ID 'claude-3-opus-20240229' is retired by anthropic on 2026-01-05; if this text calls the model, use claude-opus-4-8 (the vendor's replacement; check it is still served)",
+            "path": "skills/claude-api"
+          },
+          {
+            "level": "warn",
+            "code": "legacy-model-id",
+            "message": "shared/models.md line 115: model ID 'claude-3-5-sonnet-20241022' is retired by anthropic on 2025-10-28; if this text calls the model, use claude-sonnet-5-5 (the vendor's replacement; check it is still served)",
+            "path": "skills/claude-api"
+          },
+          {
+            "level": "warn",
+            "code": "legacy-model-id",
+            "message": "shared/models.md line 116: model ID 'claude-3-5-sonnet-20240620' is retired by anthropic on 2025-10-28; if this text calls the model, use claude-sonnet-5-5 (the vendor's replacement; check it is still served)",
+            "path": "skills/claude-api"
+          },
+          {
+            "level": "warn",
+            "code": "legacy-model-id",
+            "message": "shared/models.md line 117: model ID 'claude-3-sonnet-20240229' is retired by anthropic on 2025-07-21; if this text calls the model, use claude-sonnet-5-5 (the vendor's replacement; check it is still served)",
+            "path": "skills/claude-api"
+          },
+          {
+            "level": "warn",
+            "code": "legacy-model-id",
+            "message": "shared/models.md line 118: model ID 'claude-2.1' is retired by anthropic on 2025-07-21; if this text calls the model, use claude-opus-4-8 (the vendor's replacement; check it is still served)",
+            "path": "skills/claude-api"
+          },
+          {
+            "level": "warn",
+            "code": "legacy-model-id",
+            "message": "shared/models.md line 119: model ID 'claude-2.0' is retired by anthropic on 2025-07-21; if this text calls the model, use claude-opus-4-8 (the vendor's replacement; check it is still served)",
+            "path": "skills/claude-api"
+          },
+          {
+            "level": "warn",
+            "code": "legacy-model-id",
+            "message": "shared/models.md line 82: model ID 'claude-mythos-preview' is deprecated by anthropic; if this text calls the model, use claude-mythos-5-1 (Project Glasswing) or claude-fable-5-1 (the vendor's replacement; check it is still served)",
+            "path": "skills/claude-api"
+          },
+          {
+            "level": "warn",
+            "code": "legacy-model-id",
+            "message": "shared/prompt-audit.md line 125: model ID 'claude-sonnet-4-5' is deprecated by anthropic, retires 2026-11-30; if this text calls the model, use claude-sonnet-5-5 (the vendor's replacement; check it is still served)",
+            "path": "skills/claude-api"
+          },
+          {
+            "level": "note",
+            "code": "script-lint",
+            "message": "bundled-script lint: ruff 2 (S311 x1, S310 x1)",
+            "path": "skills/claude-api"
+          }
+        ]
+      },
+      "evaluation": "no_tasks",
+      "evaluated_here": true,
+      "tasks": [],
+      "planned_tasks": [],
+      "evaluation_reason": "no loadable executable tasks owned by metadata.skill"
+    },
+    {
+      "name": "discernment-nudge",
+      "path": "skills/discernment-nudge",
+      "bundle_digest": "dd5e94cc455c5dca75fa5ec987db69e1f216592a89dd5da0c541409fb72f227b",
+      "checks": {
+        "status": "pass",
+        "findings": []
+      },
+      "evaluation": "no_tasks",
+      "evaluated_here": true,
+      "tasks": [],
+      "planned_tasks": [],
+      "evaluation_reason": "no loadable executable tasks owned by metadata.skill"
+    },
+    {
+      "name": "doc-coauthoring",
+      "path": "skills/doc-coauthoring",
+      "bundle_digest": "402f5596ee9ca8ce8bbe8248abc80161785bf8d0c02d7ca7e17f4c41fcdd3c75",
+      "checks": {
+        "status": "pass",
+        "findings": []
+      },
+      "evaluation": "no_tasks",
+      "evaluated_here": true,
+      "tasks": [],
+      "planned_tasks": [],
+      "evaluation_reason": "no loadable executable tasks owned by metadata.skill"
+    },
+    {
+      "name": "docx",
+      "path": "skills/docx",
+      "bundle_digest": "66eefe4b8d057a04cc41f9d34cddaf53dc011f943bbb9078e5cb731e08589290",
+      "checks": {
+        "status": "pass",
+        "findings": [
+          {
+            "level": "warn",
+            "code": "bundle-file-unreferenced",
+            "message": "7 of 12 bundled scripts and documents are never named in SKILL.md or a document it names (scripts/office/helpers/pptx_chart.py, scripts/office/helpers/pptx_slide.py, scripts/office/helpers/pptx_theme.py, ...); no document names them. Name each one where it is used, or remove it",
+            "path": "skills/docx"
+          },
+          {
+            "level": "warn",
+            "code": "install-unpinned",
+            "message": "1 install name no version (npm docx); pin each as `pkg==1.2.3` (pip) or `pkg@1.2.3` (npm)",
+            "path": "skills/docx"
+          },
+          {
+            "level": "note",
+            "code": "script-lint",
+            "message": "bundled-script lint: ruff 15 (S603 x4, S311 x3, S607 x2)",
+            "path": "skills/docx"
+          }
+        ]
+      },
+      "evaluation": "no_tasks",
+      "evaluated_here": true,
+      "tasks": [],
+      "planned_tasks": [],
+      "evaluation_reason": "no loadable executable tasks owned by metadata.skill"
+    },
+    {
+      "name": "frontend-design",
+      "path": "skills/frontend-design",
+      "bundle_digest": "d55d581490111ef10d26da1a769e6ac863094ea6809423578617d8431d793fd1",
+      "checks": {
+        "status": "pass",
+        "findings": []
+      },
+      "evaluation": "no_tasks",
+      "evaluated_here": true,
+      "tasks": [],
+      "planned_tasks": [],
+      "evaluation_reason": "no loadable executable tasks owned by metadata.skill"
+    },
+    {
+      "name": "internal-comms",
+      "path": "skills/internal-comms",
+      "bundle_digest": "54116b79663d06ea2bb5622acae1a5635d236fee72eb006bf199c1532ca8e935",
+      "checks": {
+        "status": "pass",
+        "findings": []
+      },
+      "evaluation": "no_tasks",
+      "evaluated_here": true,
+      "tasks": [],
+      "planned_tasks": [],
+      "evaluation_reason": "no loadable executable tasks owned by metadata.skill"
+    },
+    {
+      "name": "mcp-builder",
+      "path": "skills/mcp-builder",
+      "bundle_digest": "67d3dde3a0eaaec0a1b5ea01074bddb19d9abb5a9f6640303565775c5ebf2ddc",
+      "checks": {
+        "status": "pass",
+        "findings": [
+          {
+            "level": "warn",
+            "code": "install-unpinned",
+            "message": "14 installs name no version (npx @modelcontextprotocol/codemod, npx @modelcontextprotocol/inspector, pip anthropic, ...); pin each as `pkg==1.2.3` (pip) or `pkg@1.2.3` (npm)",
+            "path": "skills/mcp-builder"
+          },
+          {
+            "level": "warn",
+            "code": "legacy-model-id",
+            "message": "reference/evaluation.md line 488: model ID 'claude-3-7-sonnet-20250219' is retired by anthropic on 2026-02-19; if this text calls the model, use claude-sonnet-5-5 (the vendor's replacement; check it is still served)",
+            "path": "skills/mcp-builder"
+          },
+          {
+            "level": "warn",
+            "code": "legacy-model-id",
+            "message": "scripts/evaluation.py line 223: model ID 'claude-3-7-sonnet-20250219' is retired by anthropic on 2026-02-19; if this text calls the model, use claude-sonnet-5-5 (the vendor's replacement; check it is still served)",
+            "path": "skills/mcp-builder"
+          },
+          {
+            "level": "warn",
+            "code": "legacy-model-id",
+            "message": "scripts/evaluation.py line 318: model ID 'claude-3-5-sonnet-20241022' is retired by anthropic on 2025-10-28; if this text calls the model, use claude-sonnet-5-5 (the vendor's replacement; check it is still served)",
+            "path": "skills/mcp-builder"
+          },
+          {
+            "level": "note",
+            "code": "script-lint",
+            "message": "bundled-script lint: ruff 1 (S314 x1)",
+            "path": "skills/mcp-builder"
+          }
+        ]
+      },
+      "evaluation": "no_tasks",
+      "evaluated_here": true,
+      "tasks": [],
+      "planned_tasks": [],
+      "evaluation_reason": "no loadable executable tasks owned by metadata.skill"
+    },
+    {
+      "name": "pdf",
+      "path": "skills/pdf",
+      "bundle_digest": "a3cf1fad1e33d0c86fd62170ba30cb95c113f72b4576727bd8a9e5d0e58e911e",
+      "checks": {
+        "status": "pass",
+        "findings": [
+          {
+            "level": "warn",
+            "code": "bundle-file-unreferenced",
+            "message": "1 of 10 bundled scripts and documents are never named in SKILL.md or a document it names (scripts/create_validation_image.py); no document names them. Name each one where it is used, or remove it",
+            "path": "skills/pdf"
+          },
+          {
+            "level": "warn",
+            "code": "install-unpinned",
+            "message": "2 installs name no version (pip pytesseract, pip pdf2image); pin each as `pkg==1.2.3` (pip) or `pkg@1.2.3` (npm)",
+            "path": "skills/pdf"
+          }
+        ]
+      },
+      "evaluation": "no_tasks",
+      "evaluated_here": true,
+      "tasks": [],
+      "planned_tasks": [],
+      "evaluation_reason": "no loadable executable tasks owned by metadata.skill"
+    },
+    {
+      "name": "pptx",
+      "path": "skills/pptx",
+      "bundle_digest": "48a27dba2754578f4b368c727ecfb8e53aab13b9214d5a0956db73f0a2be4631",
+      "checks": {
+        "status": "pass",
+        "findings": [
+          {
+            "level": "warn",
+            "code": "body-too-large",
+            "message": "SKILL.md body is 265 lines and about 6839 tokens (characters / 4); the limit is 500 lines or 5000 tokens. Move the detail into bundled files.",
+            "path": "skills/pptx"
+          },
+          {
+            "level": "warn",
+            "code": "bundle-file-unreferenced",
+            "message": "7 of 14 bundled scripts and documents are never named in SKILL.md or a document it names (scripts/office/helpers/pptx_chart.py, scripts/office/helpers/pptx_slide.py, scripts/office/helpers/pptx_theme.py, ...); no document names them. Name each one where it is used, or remove it",
+            "path": "skills/pptx"
+          },
+          {
+            "level": "warn",
+            "code": "install-unpinned",
+            "message": "5 installs name no version (npm pptxgenjs, npm react-icons, npm react, ...); pin each as `pkg==1.2.3` (pip) or `pkg@1.2.3` (npm)",
+            "path": "skills/pptx"
+          },
+          {
+            "level": "note",
+            "code": "script-lint",
+            "message": "bundled-script lint: ruff 13 (S603 x3, S110 x3, S101 x2)",
+            "path": "skills/pptx"
+          }
+        ]
+      },
+      "evaluation": "no_tasks",
+      "evaluated_here": true,
+      "tasks": [],
+      "planned_tasks": [],
+      "evaluation_reason": "no loadable executable tasks owned by metadata.skill"
+    },
+    {
+      "name": "skill-creator",
+      "path": "skills/skill-creator",
+      "bundle_digest": "ab011180da50f7746fdbbb42acda522dd3a3eeaba77f08c6ad0733694824fc40",
+      "checks": {
+        "status": "pass",
+        "findings": [
+          {
+            "level": "warn",
+            "code": "body-too-large",
+            "message": "SKILL.md body is 480 lines and about 8156 tokens (characters / 4); the limit is 500 lines or 5000 tokens. Move the detail into bundled files.",
+            "path": "skills/skill-creator"
+          },
+          {
+            "level": "warn",
+            "code": "legacy-model-id",
+            "message": "references/schemas.md line 228: model ID 'claude-sonnet-4-20250514' is retired by anthropic on 2026-06-15; if this text calls the model, use claude-sonnet-5-5 (the vendor's replacement; check it is still served)",
+            "path": "skills/skill-creator"
+          },
+          {
+            "level": "note",
+            "code": "script-lint",
+            "message": "bundled-script lint: ruff 4 (S603 x3, S607 x1)",
+            "path": "skills/skill-creator"
+          }
+        ]
+      },
+      "evaluation": "no_tasks",
+      "evaluated_here": true,
+      "tasks": [],
+      "planned_tasks": [],
+      "evaluation_reason": "no loadable executable tasks owned by metadata.skill"
+    },
+    {
+      "name": "slack-gif-creator",
+      "path": "skills/slack-gif-creator",
+      "bundle_digest": "a7a1c1bae074eb29d78640727177069cc0e031da3fad277b070c449ade608f1b",
+      "checks": {
+        "status": "pass",
+        "findings": [
+          {
+            "level": "warn",
+            "code": "bundle-file-unreferenced",
+            "message": "4 of 4 bundled scripts and documents are never named in SKILL.md or a document it names (core/easing.py, core/frame_composer.py, core/gif_builder.py, ...); no document names them. Name each one where it is used, or remove it",
+            "path": "skills/slack-gif-creator"
+          },
+          {
+            "level": "warn",
+            "code": "install-unpinned",
+            "message": "3 installs name no version (pip pillow, pip imageio, pip numpy); pin each as `pkg==1.2.3` (pip) or `pkg@1.2.3` (npm)",
+            "path": "skills/slack-gif-creator"
+          }
+        ]
+      },
+      "evaluation": "no_tasks",
+      "evaluated_here": true,
+      "tasks": [],
+      "planned_tasks": [],
+      "evaluation_reason": "no loadable executable tasks owned by metadata.skill"
+    },
+    {
+      "name": "theme-factory",
+      "path": "skills/theme-factory",
+      "bundle_digest": "61afe1b37a5572de661aa9c5309908607223bf7fb28d8e3b270450e7f1efe178",
+      "checks": {
+        "status": "pass",
+        "findings": [
+          {
+            "level": "warn",
+            "code": "description-no-when",
+            "message": "description has no 'when' clause (e.g. 'use when ...'); the model chooses the skill from the description alone",
+            "path": "skills/theme-factory"
+          }
+        ]
+      },
+      "evaluation": "no_tasks",
+      "evaluated_here": true,
+      "tasks": [],
+      "planned_tasks": [],
+      "evaluation_reason": "no loadable executable tasks owned by metadata.skill"
+    },
+    {
+      "name": "web-artifacts-builder",
+      "path": "skills/web-artifacts-builder",
+      "bundle_digest": "79791dbd55cc6db7277b777bb55306c23502644912b8614bb3d9015045b85808",
+      "checks": {
+        "status": "pass",
+        "findings": [
+          {
+            "level": "warn",
+            "code": "install-unpinned",
+            "message": "51 installs name no version (pnpm parcel, pnpm @parcel/config-default, pnpm parcel-resolver-tspaths, ...); pin each as `pkg==1.2.3` (pip) or `pkg@1.2.3` (npm)",
+            "path": "skills/web-artifacts-builder"
+          }
+        ]
+      },
+      "evaluation": "no_tasks",
+      "evaluated_here": true,
+      "tasks": [],
+      "planned_tasks": [],
+      "evaluation_reason": "no loadable executable tasks owned by metadata.skill"
+    },
+    {
+      "name": "webapp-testing",
+      "path": "skills/webapp-testing",
+      "bundle_digest": "781c46e76bcdae9f95167648bb6e7d6b06a3525b389a0212dc824dedc886c1b5",
+      "checks": {
+        "status": "pass",
+        "findings": [
+          {
+            "level": "warn",
+            "code": "description-no-when",
+            "message": "description has no 'when' clause (e.g. 'use when ...'); the model chooses the skill from the description alone",
+            "path": "skills/webapp-testing"
+          },
+          {
+            "level": "note",
+            "code": "script-lint",
+            "message": "bundled-script lint: ruff 3 (S108 x1, S602 x1, S603 x1)",
+            "path": "skills/webapp-testing"
+          }
+        ]
+      },
+      "evaluation": "no_tasks",
+      "evaluated_here": true,
+      "tasks": [],
+      "planned_tasks": [],
+      "evaluation_reason": "no loadable executable tasks owned by metadata.skill"
+    },
+    {
+      "name": "xlsx",
+      "path": "skills/xlsx",
+      "bundle_digest": "1fc77c72136759753a4e82830eb6bc7028a1c12da34a2adb842327bcac97de41",
+      "checks": {
+        "status": "pass",
+        "findings": [
+          {
+            "level": "warn",
+            "code": "bundle-file-unreferenced",
+            "message": "8 of 10 bundled scripts and documents are never named in SKILL.md or a document it names (scripts/office/helpers/pptx_chart.py, scripts/office/helpers/pptx_slide.py, scripts/office/helpers/pptx_theme.py, ...); no document names them. Name each one where it is used, or remove it",
+            "path": "skills/xlsx"
+          },
+          {
+            "level": "note",
+            "code": "script-lint",
+            "message": "bundled-script lint: ruff 13 (S603 x3, S101 x2, S607 x2)",
+            "path": "skills/xlsx"
+          }
+        ]
+      },
+      "evaluation": "no_tasks",
+      "evaluated_here": true,
+      "tasks": [],
+      "planned_tasks": [],
+      "evaluation_reason": "no loadable executable tasks owned by metadata.skill"
+    }
+  ],
+  "problems": [
+    {
+      "level": "warn",
+      "code": "bundle-file-unreferenced",
+      "message": "27 of 27 bundled scripts and documents are never named in SKILL.md or a document it names (canvas-fonts/ArsenalSC-OFL.txt, canvas-fonts/BigShoulders-OFL.txt, canvas-fonts/Boldonse-OFL.txt, ...); no document names them. Name each one where it is used, or remove it",
+      "path": "skills/canvas-design"
+    },
+    {
+      "level": "warn",
+      "code": "body-too-large",
+      "message": "SKILL.md body is 626 lines and about 27933 tokens (characters / 4); the limit is 500 lines or 5000 tokens. Move the detail into bundled files.",
+      "path": "skills/claude-api"
+    },
+    {
+      "level": "error",
+      "code": "description-too-long",
+      "message": "description is 1068 characters; the limit is 1024; shorten it to 1024 characters or fewer",
+      "path": "skills/claude-api",
+      "line": 3
+    },
+    {
+      "level": "warn",
+      "code": "install-unpinned",
+      "message": "7 installs name no version (pip anthropic, npm @anthropic-ai/aws-sdk, npm @anthropic-ai/google-cloud-sdk, ...); pin each as `pkg==1.2.3` (pip) or `pkg@1.2.3` (npm)",
+      "path": "skills/claude-api"
+    },
+    {
+      "level": "warn",
+      "code": "legacy-model-id",
+      "message": "SKILL.md line 16: model ID 'gpt-4' is retired by openai on 2026-10-23; if this text calls the model, use gpt-5.6-sol (the vendor's replacement; check it is still served)",
+      "path": "skills/claude-api"
+    },
+    {
+      "level": "warn",
+      "code": "legacy-model-id",
+      "message": "python/claude-api/sdk-upgrade.md line 157: model ID 'claude-2.1' is retired by anthropic on 2025-07-21; if this text calls the model, use claude-opus-4-8 (the vendor's replacement; check it is still served)",
+      "path": "skills/claude-api"
+    },
+    {
+      "level": "warn",
+      "code": "legacy-model-id",
+      "message": "shared/model-migration.md line 199: model ID 'claude-mythos-preview' is deprecated by anthropic; if this text calls the model, use claude-mythos-5-1 (Project Glasswing) or claude-fable-5-1 (the vendor's replacement; check it is still served)",
+      "path": "skills/claude-api"
+    },
+    {
+      "level": "warn",
+      "code": "legacy-model-id",
+      "message": "shared/model-migration.md line 226: model ID 'claude-sonnet-4-5-20250929' is deprecated by anthropic, retires 2026-11-30; if this text calls the model, use claude-sonnet-5-5 (the vendor's replacement; check it is still served)",
+      "path": "skills/claude-api"
+    },
+    {
+      "level": "warn",
+      "code": "legacy-model-id",
+      "message": "shared/model-migration.md line 227: model ID 'claude-opus-4-1-20250805' is retired by anthropic on 2026-08-05; if this text calls the model, use claude-opus-4-8 (the vendor's replacement; check it is still served)",
+      "path": "skills/claude-api"
+    },
+    {
+      "level": "warn",
+      "code": "legacy-model-id",
+      "message": "shared/model-migration.md line 228: model ID 'claude-opus-4-20250514' is retired by anthropic on 2026-06-15; if this text calls the model, use claude-opus-4-8 (the vendor's replacement; check it is still served)",
+      "path": "skills/claude-api"
+    },
+    {
+      "level": "warn",
+      "code": "legacy-model-id",
+      "message": "shared/model-migration.md line 229: model ID 'claude-sonnet-4-20250514' is retired by anthropic on 2026-06-15; if this text calls the model, use claude-sonnet-5-5 (the vendor's replacement; check it is still served)",
+      "path": "skills/claude-api"
+    },
+    {
+      "level": "warn",
+      "code": "legacy-model-id",
+      "message": "shared/model-migration.md line 230: model ID 'claude-3-haiku-20240307' is retired by anthropic on 2026-04-20; if this text calls the model, use claude-haiku-4-5-20251001 (the vendor's replacement; check it is still served)",
+      "path": "skills/claude-api"
+    },
+    {
+      "level": "warn",
+      "code": "legacy-model-id",
+      "message": "shared/model-migration.md line 231: model ID 'claude-3-7-sonnet-20250219' is retired by anthropic on 2026-02-19; if this text calls the model, use claude-sonnet-5-5 (the vendor's replacement; check it is still served)",
+      "path": "skills/claude-api"
+    },
+    {
+      "level": "warn",
+      "code": "legacy-model-id",
+      "message": "shared/model-migration.md line 232: model ID 'claude-3-5-haiku-20241022' is retired by anthropic on 2026-02-19; if this text calls the model, use claude-haiku-4-5-20251001 (the vendor's replacement; check it is still served)",
+      "path": "skills/claude-api"
+    },
+    {
+      "level": "warn",
+      "code": "legacy-model-id",
+      "message": "shared/model-migration.md line 233: model ID 'claude-3-opus-20240229' is retired by anthropic on 2026-01-05; if this text calls the model, use claude-opus-4-8 (the vendor's replacement; check it is still served)",
+      "path": "skills/claude-api"
+    },
+    {
+      "level": "warn",
+      "code": "legacy-model-id",
+      "message": "shared/model-migration.md line 234: model ID 'claude-3-5-sonnet-20241022' is retired by anthropic on 2025-10-28; if this text calls the model, use claude-sonnet-5-5 (the vendor's replacement; check it is still served)",
+      "path": "skills/claude-api"
+    },
+    {
+      "level": "warn",
+      "code": "legacy-model-id",
+      "message": "shared/model-migration.md line 235: model ID 'claude-3-5-sonnet-20240620' is retired by anthropic on 2025-10-28; if this text calls the model, use claude-sonnet-5-5 (the vendor's replacement; check it is still served)",
+      "path": "skills/claude-api"
+    },
+    {
+      "level": "warn",
+      "code": "legacy-model-id",
+      "message": "shared/model-migration.md line 236: model ID 'claude-3-sonnet-20240229' is retired by anthropic on 2025-07-21; if this text calls the model, use claude-sonnet-5-5 (the vendor's replacement; check it is still served)",
+      "path": "skills/claude-api"
+    },
+    {
+      "level": "warn",
+      "code": "legacy-model-id",
+      "message": "shared/model-migration.md line 237: model ID 'claude-2.0' is retired by anthropic on 2025-07-21; if this text calls the model, use claude-opus-4-8 (the vendor's replacement; check it is still served)",
+      "path": "skills/claude-api"
+    },
+    {
+      "level": "warn",
+      "code": "legacy-model-id",
+      "message": "shared/model-migration.md line 237: model ID 'claude-2.1' is retired by anthropic on 2025-07-21; if this text calls the model, use claude-opus-4-8 (the vendor's replacement; check it is still served)",
+      "path": "skills/claude-api"
+    },
+    {
+      "level": "warn",
+      "code": "legacy-model-id",
+      "message": "shared/model-migration.md line 518: model ID 'claude-opus-4-1' is retired by anthropic on 2026-08-05; if this text calls the model, use claude-opus-4-8 (the vendor's replacement; check it is still served)",
+      "path": "skills/claude-api"
+    },
+    {
+      "level": "warn",
+      "code": "legacy-model-id",
+      "message": "shared/model-migration.md line 519: model ID 'claude-opus-4-0' is retired by anthropic on 2026-06-15; if this text calls the model, use claude-opus-4-8 (the vendor's replacement; check it is still served)",
+      "path": "skills/claude-api"
+    },
+    {
+      "level": "warn",
+      "code": "legacy-model-id",
+      "message": "shared/model-migration.md line 526: model ID 'claude-sonnet-4-5' is deprecated by anthropic, retires 2026-11-30; if this text calls the model, use claude-sonnet-5-5 (the vendor's replacement; check it is still served)",
+      "path": "skills/claude-api"
+    },
+    {
+      "level": "warn",
+      "code": "legacy-model-id",
+      "message": "shared/model-migration.md line 527: model ID 'claude-sonnet-4-0' is retired by anthropic on 2026-06-15; if this text calls the model, use claude-sonnet-5-5 (the vendor's replacement; check it is still served)",
+      "path": "skills/claude-api"
+    },
+    {
+      "level": "warn",
+      "code": "legacy-model-id",
+      "message": "shared/models.md line 107: model ID 'claude-sonnet-4-5-20250929' is deprecated by anthropic, retires 2026-11-30; if this text calls the model, use claude-sonnet-5-5 (the vendor's replacement; check it is still served)",
+      "path": "skills/claude-api"
+    },
+    {
+      "level": "warn",
+      "code": "legacy-model-id",
+      "message": "shared/models.md line 108: model ID 'claude-opus-4-1-20250805' is retired by anthropic on 2026-08-05; if this text calls the model, use claude-opus-4-8 (the vendor's replacement; check it is still served)",
+      "path": "skills/claude-api"
+    },
+    {
+      "level": "warn",
+      "code": "legacy-model-id",
+      "message": "shared/models.md line 109: model ID 'claude-sonnet-4-20250514' is retired by anthropic on 2026-06-15; if this text calls the model, use claude-sonnet-5-5 (the vendor's replacement; check it is still served)",
+      "path": "skills/claude-api"
+    },
+    {
+      "level": "warn",
+      "code": "legacy-model-id",
+      "message": "shared/models.md line 110: model ID 'claude-opus-4-20250514' is retired by anthropic on 2026-06-15; if this text calls the model, use claude-opus-4-8 (the vendor's replacement; check it is still served)",
+      "path": "skills/claude-api"
+    },
+    {
+      "level": "warn",
+      "code": "legacy-model-id",
+      "message": "shared/models.md line 111: model ID 'claude-3-haiku-20240307' is retired by anthropic on 2026-04-20; if this text calls the model, use claude-haiku-4-5-20251001 (the vendor's replacement; check it is still served)",
+      "path": "skills/claude-api"
+    },
+    {
+      "level": "warn",
+      "code": "legacy-model-id",
+      "message": "shared/models.md line 112: model ID 'claude-3-7-sonnet-20250219' is retired by anthropic on 2026-02-19; if this text calls the model, use claude-sonnet-5-5 (the vendor's replacement; check it is still served)",
+      "path": "skills/claude-api"
+    },
+    {
+      "level": "warn",
+      "code": "legacy-model-id",
+      "message": "shared/models.md line 113: model ID 'claude-3-5-haiku-20241022' is retired by anthropic on 2026-02-19; if this text calls the model, use claude-haiku-4-5-20251001 (the vendor's replacement; check it is still served)",
+      "path": "skills/claude-api"
+    },
+    {
+      "level": "warn",
+      "code": "legacy-model-id",
+      "message": "shared/models.md line 114: model ID 'claude-3-opus-20240229' is retired by anthropic on 2026-01-05; if this text calls the model, use claude-opus-4-8 (the vendor's replacement; check it is still served)",
+      "path": "skills/claude-api"
+    },
+    {
+      "level": "warn",
+      "code": "legacy-model-id",
+      "message": "shared/models.md line 115: model ID 'claude-3-5-sonnet-20241022' is retired by anthropic on 2025-10-28; if this text calls the model, use claude-sonnet-5-5 (the vendor's replacement; check it is still served)",
+      "path": "skills/claude-api"
+    },
+    {
+      "level": "warn",
+      "code": "legacy-model-id",
+      "message": "shared/models.md line 116: model ID 'claude-3-5-sonnet-20240620' is retired by anthropic on 2025-10-28; if this text calls the model, use claude-sonnet-5-5 (the vendor's replacement; check it is still served)",
+      "path": "skills/claude-api"
+    },
+    {
+      "level": "warn",
+      "code": "legacy-model-id",
+      "message": "shared/models.md line 117: model ID 'claude-3-sonnet-20240229' is retired by anthropic on 2025-07-21; if this text calls the model, use claude-sonnet-5-5 (the vendor's replacement; check it is still served)",
+      "path": "skills/claude-api"
+    },
+    {
+      "level": "warn",
+      "code": "legacy-model-id",
+      "message": "shared/models.md line 118: model ID 'claude-2.1' is retired by anthropic on 2025-07-21; if this text calls the model, use claude-opus-4-8 (the vendor's replacement; check it is still served)",
+      "path": "skills/claude-api"
+    },
+    {
+      "level": "warn",
+      "code": "legacy-model-id",
+      "message": "shared/models.md line 119: model ID 'claude-2.0' is retired by anthropic on 2025-07-21; if this text calls the model, use claude-opus-4-8 (the vendor's replacement; check it is still served)",
+      "path": "skills/claude-api"
+    },
+    {
+      "level": "warn",
+      "code": "legacy-model-id",
+      "message": "shared/models.md line 82: model ID 'claude-mythos-preview' is deprecated by anthropic; if this text calls the model, use claude-mythos-5-1 (Project Glasswing) or claude-fable-5-1 (the vendor's replacement; check it is still served)",
+      "path": "skills/claude-api"
+    },
+    {
+      "level": "warn",
+      "code": "legacy-model-id",
+      "message": "shared/prompt-audit.md line 125: model ID 'claude-sonnet-4-5' is deprecated by anthropic, retires 2026-11-30; if this text calls the model, use claude-sonnet-5-5 (the vendor's replacement; check it is still served)",
+      "path": "skills/claude-api"
+    },
+    {
+      "level": "note",
+      "code": "script-lint",
+      "message": "bundled-script lint: ruff 2 (S311 x1, S310 x1)",
+      "path": "skills/claude-api"
+    },
+    {
+      "level": "warn",
+      "code": "bundle-file-unreferenced",
+      "message": "7 of 12 bundled scripts and documents are never named in SKILL.md or a document it names (scripts/office/helpers/pptx_chart.py, scripts/office/helpers/pptx_slide.py, scripts/office/helpers/pptx_theme.py, ...); no document names them. Name each one where it is used, or remove it",
+      "path": "skills/docx"
+    },
+    {
+      "level": "warn",
+      "code": "install-unpinned",
+      "message": "1 install name no version (npm docx); pin each as `pkg==1.2.3` (pip) or `pkg@1.2.3` (npm)",
+      "path": "skills/docx"
+    },
+    {
+      "level": "note",
+      "code": "script-lint",
+      "message": "bundled-script lint: ruff 15 (S603 x4, S311 x3, S607 x2)",
+      "path": "skills/docx"
+    },
+    {
+      "level": "warn",
+      "code": "install-unpinned",
+      "message": "14 installs name no version (npx @modelcontextprotocol/codemod, npx @modelcontextprotocol/inspector, pip anthropic, ...); pin each as `pkg==1.2.3` (pip) or `pkg@1.2.3` (npm)",
+      "path": "skills/mcp-builder"
+    },
+    {
+      "level": "warn",
+      "code": "legacy-model-id",
+      "message": "reference/evaluation.md line 488: model ID 'claude-3-7-sonnet-20250219' is retired by anthropic on 2026-02-19; if this text calls the model, use claude-sonnet-5-5 (the vendor's replacement; check it is still served)",
+      "path": "skills/mcp-builder"
+    },
+    {
+      "level": "warn",
+      "code": "legacy-model-id",
+      "message": "scripts/evaluation.py line 223: model ID 'claude-3-7-sonnet-20250219' is retired by anthropic on 2026-02-19; if this text calls the model, use claude-sonnet-5-5 (the vendor's replacement; check it is still served)",
+      "path": "skills/mcp-builder"
+    },
+    {
+      "level": "warn",
+      "code": "legacy-model-id",
+      "message": "scripts/evaluation.py line 318: model ID 'claude-3-5-sonnet-20241022' is retired by anthropic on 2025-10-28; if this text calls the model, use claude-sonnet-5-5 (the vendor's replacement; check it is still served)",
+      "path": "skills/mcp-builder"
+    },
+    {
+      "level": "note",
+      "code": "script-lint",
+      "message": "bundled-script lint: ruff 1 (S314 x1)",
+      "path": "skills/mcp-builder"
+    },
+    {
+      "level": "warn",
+      "code": "bundle-file-unreferenced",
+      "message": "1 of 10 bundled scripts and documents are never named in SKILL.md or a document it names (scripts/create_validation_image.py); no document names them. Name each one where it is used, or remove it",
+      "path": "skills/pdf"
+    },
+    {
+      "level": "warn",
+      "code": "install-unpinned",
+      "message": "2 installs name no version (pip pytesseract, pip pdf2image); pin each as `pkg==1.2.3` (pip) or `pkg@1.2.3` (npm)",
+      "path": "skills/pdf"
+    },
+    {
+      "level": "warn",
+      "code": "body-too-large",
+      "message": "SKILL.md body is 265 lines and about 6839 tokens (characters / 4); the limit is 500 lines or 5000 tokens. Move the detail into bundled files.",
+      "path": "skills/pptx"
+    },
+    {
+      "level": "warn",
+      "code": "bundle-file-unreferenced",
+      "message": "7 of 14 bundled scripts and documents are never named in SKILL.md or a document it names (scripts/office/helpers/pptx_chart.py, scripts/office/helpers/pptx_slide.py, scripts/office/helpers/pptx_theme.py, ...); no document names them. Name each one where it is used, or remove it",
+      "path": "skills/pptx"
+    },
+    {
+      "level": "warn",
+      "code": "install-unpinned",
+      "message": "5 installs name no version (npm pptxgenjs, npm react-icons, npm react, ...); pin each as `pkg==1.2.3` (pip) or `pkg@1.2.3` (npm)",
+      "path": "skills/pptx"
+    },
+    {
+      "level": "note",
+      "code": "script-lint",
+      "message": "bundled-script lint: ruff 13 (S603 x3, S110 x3, S101 x2)",
+      "path": "skills/pptx"
+    },
+    {
+      "level": "warn",
+      "code": "body-too-large",
+      "message": "SKILL.md body is 480 lines and about 8156 tokens (characters / 4); the limit is 500 lines or 5000 tokens. Move the detail into bundled files.",
+      "path": "skills/skill-creator"
+    },
+    {
+      "level": "warn",
+      "code": "legacy-model-id",
+      "message": "references/schemas.md line 228: model ID 'claude-sonnet-4-20250514' is retired by anthropic on 2026-06-15; if this text calls the model, use claude-sonnet-5-5 (the vendor's replacement; check it is still served)",
+      "path": "skills/skill-creator"
+    },
+    {
+      "level": "note",
+      "code": "script-lint",
+      "message": "bundled-script lint: ruff 4 (S603 x3, S607 x1)",
+      "path": "skills/skill-creator"
+    },
+    {
+      "level": "warn",
+      "code": "bundle-file-unreferenced",
+      "message": "4 of 4 bundled scripts and documents are never named in SKILL.md or a document it names (core/easing.py, core/frame_composer.py, core/gif_builder.py, ...); no document names them. Name each one where it is used, or remove it",
+      "path": "skills/slack-gif-creator"
+    },
+    {
+      "level": "warn",
+      "code": "install-unpinned",
+      "message": "3 installs name no version (pip pillow, pip imageio, pip numpy); pin each as `pkg==1.2.3` (pip) or `pkg@1.2.3` (npm)",
+      "path": "skills/slack-gif-creator"
+    },
+    {
+      "level": "warn",
+      "code": "description-no-when",
+      "message": "description has no 'when' clause (e.g. 'use when ...'); the model chooses the skill from the description alone",
+      "path": "skills/theme-factory"
+    },
+    {
+      "level": "warn",
+      "code": "install-unpinned",
+      "message": "51 installs name no version (pnpm parcel, pnpm @parcel/config-default, pnpm parcel-resolver-tspaths, ...); pin each as `pkg==1.2.3` (pip) or `pkg@1.2.3` (npm)",
+      "path": "skills/web-artifacts-builder"
+    },
+    {
+      "level": "warn",
+      "code": "description-no-when",
+      "message": "description has no 'when' clause (e.g. 'use when ...'); the model chooses the skill from the description alone",
+      "path": "skills/webapp-testing"
+    },
+    {
+      "level": "note",
+      "code": "script-lint",
+      "message": "bundled-script lint: ruff 3 (S108 x1, S602 x1, S603 x1)",
+      "path": "skills/webapp-testing"
+    },
+    {
+      "level": "warn",
+      "code": "bundle-file-unreferenced",
+      "message": "8 of 10 bundled scripts and documents are never named in SKILL.md or a document it names (scripts/office/helpers/pptx_chart.py, scripts/office/helpers/pptx_slide.py, scripts/office/helpers/pptx_theme.py, ...); no document names them. Name each one where it is used, or remove it",
+      "path": "skills/xlsx"
+    },
+    {
+      "level": "note",
+      "code": "script-lint",
+      "message": "bundled-script lint: ruff 13 (S603 x3, S101 x2, S607 x2)",
+      "path": "skills/xlsx"
+    }
+  ],
+  "status": "fail",
+  "source": {
+    "commit": "6e83444ffacecd38b93d1be8381967de84a427f6",
+    "dirty": false
+  },
+  "checker": {
+    "dokimi_version": "0.2.0",
+    "python_version": "3.13.17",
+    "package_sha256": "sha256:a10aa835f10272cd08ca2e6d118ed31503b00770494c4a37c867476d8c02241a"
+  },
+  "plan_digest": "sha256:70dd605d38ed9eccd64f436e3309e9d6041dabaaf9aeaa8eb433222be71334ca"
+}

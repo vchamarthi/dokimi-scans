@@ -1,0 +1,62 @@
+## Skill coverage: uxl-onetbb (candidate checks)
+
+27 of 40 requirements named by a check; 13 candidate checks (uncovered). candidate checks: LLM-estimated, not a verified coverage score.
+
+| Id | Section | Requirement | Checks |
+|---|---|---|---|
+| trig-01 | triggers | Activate for oneTBB C++ parallelism work such as choosing parallel_for, parallel_reduce, parallel_scan, parallel_pipeline, flow graph, task_group, task_arena, or global_control. | onetbb-flow-graph, onetbb-loop-choice |
+| trig-02 | triggers | Activate for concurrent containers, scalable allocators, or migration from legacy TBB to oneTBB. | - |
+| trig-03 | triggers | Activate for diagnosing races, oversubscription, grainsize, affinity, or scheduler behavior in oneTBB code. | onetbb-grainsize-affinity-evidence, onetbb-oversubscription |
+| oos-01 | out_of_scope | Do not use oneTBB for GPU offload; direct such requests to oneDPL/SYCL guidance instead. | - |
+| mh-01 | must_hold | Classify the workload shape (independent loop, reduction, scan, pipeline, dependency graph, recursive task tree, shared container) before choosing a pattern. | onetbb-flow-graph |
+| mh-02 | must_hold | Identify mutable state, ordering requirements, exception behavior, blocking calls, and existing thread pools before designing. | - |
+| mh-03 | must_hold | Read nearby existing concurrency code before introducing a new abstraction. | - |
+| mh-04 | must_hold | Use parallel_for for independent iteration spaces and parallel_reduce when partitions accumulate privately then combine. | onetbb-loop-choice |
+| mh-05 | must_hold | Use parallel_scan for prefix operations and parallel_pipeline for ordered streaming stages. | onetbb-flow-graph |
+| mh-06 | must_hold | Use flow graph for irregular dependencies, message passing, and bounded concurrency; use task_group for explicit fork/join. | onetbb-flow-graph |
+| mh-07 | must_hold | Use task_arena or global_control when integrating with existing runtimes or limiting parallelism. | onetbb-oversubscription |
+| mh-08 | must_hold | In resource-owning flow graphs, bound admission before acquiring the expensive resource, using limiter_node with decrementer feedback or a rejecting/input-node pull pattern. | onetbb-flow-failure-capacity |
+| mh-09 | must_hold | Handle rejected try_put calls and do not place an unbounded queue in front of the graph. | - |
+| mh-10 | must_hold | Give every function_node an explicit finite concurrency matched to its resource, and do not treat it as a substitute for a global in-flight bound. | onetbb-flow-failure-capacity |
+| mh-11 | must_hold | Return capacity exactly once after ownership is released on success, failure, exception, and cancellation paths, using a single terminal path or RAII guard. | onetbb-flow-failure-capacity |
+| mh-12 | must_hold | Move blocking external work to a bounded executor via async_node when practical, balancing gateway reserve/release on every callback path and keeping the graph alive until callbacks finish. | - |
+| mh-13 | must_hold | Treat outer-node concurrency, nested oneTBB work, arena size, and foreign thread pools as one runtime budget; avoid unconstrained nested parallel_for in many concurrent node bodies. | onetbb-oversubscription |
+| mh-14 | must_hold | Validate flow graph bounds directly by tracking admissions, completions, live resources, queue depths, RSS, thread counts, throughput, and tail latency over long runs and injected failures. | onetbb-flow-failure-capacity |
+| mh-15 | must_hold | Establish serial behavior with a small test or baseline before parallelizing. | - |
+| mh-16 | must_hold | Make captured state explicit and prefer partition-local temporaries over shared mutation. | onetbb-loop-choice |
+| mh-17 | must_hold | Choose grainsize only after estimating work per element and memory locality; start with default auto_partitioner and add grainsize only when measurements show overhead. | onetbb-grainsize-affinity-evidence |
+| mh-18 | must_hold | Use affinity_partitioner only as a cache-affinity hint for repeated loops over cache-resident data, retaining the same partitioner object across repetitions, and confirm benefit against cold and oversized data. | onetbb-grainsize-affinity-evidence |
+| mh-19 | must_hold | Distinguish oneTBB task affinity from OS thread pinning or NUMA placement; apply task_arena constraints or external placement only when controlled comparisons justify them. | onetbb-grainsize-affinity-evidence |
+| mh-20 | must_hold | Gate tuning results on a serial correctness reference and report warmup, repetitions, median and tail latency, throughput, worker counts, CPU utilization, and workload and placement. | onetbb-grainsize-affinity-evidence |
+| mh-21 | must_hold | Add tests for race-prone behavior, ordering, cancellation, and exceptions, and benchmark with realistic core counts and input sizes, reporting thread limits and affinity if relevant. | onetbb-loop-choice |
+| mh-22 | must_hold | Use key_matching join_node when inputs must correlate by ID and sequencer_node when output must follow sequence order; test multiple workers for mismatches, duplicates, and gaps. | - |
+| mh-23 | must_hold | Consult the references/official-sources.md file for current oneTBB APIs, migration notes, and scheduler details. | - |
+| sc-01 | success_criteria | Deliverable states the selected oneTBB pattern and why alternatives were rejected. | - |
+| sc-02 | success_criteria | Deliverable includes shared-state and ordering analysis. | - |
+| sc-03 | success_criteria | Deliverable states threading limits or arena assumptions. | onetbb-oversubscription |
+| sc-04 | success_criteria | Deliverable states admission, in-flight ownership, and capacity-return rules when resources cross stages. | onetbb-flow-failure-capacity |
+| sc-05 | success_criteria | Deliverable includes a correctness test and benchmark plan. | onetbb-grainsize-affinity-evidence, onetbb-loop-choice, onetbb-oversubscription |
+| sc-06 | success_criteria | Deliverable lists remaining race, determinism, or scheduling risks. | - |
+| fm-01 | failure_modes | Do not assume wrapping a shared-state-mutating lambda in parallel_for makes it safe. | onetbb-loop-choice |
+| fm-02 | failure_modes | Avoid grainsize that is too small (scheduling overhead) or too large (starved cores). | onetbb-grainsize-affinity-evidence |
+| fm-03 | failure_modes | Avoid uncontrolled nested parallelism and foreign thread pools that oversubscribe. | onetbb-oversubscription |
+| fm-04 | failure_modes | Avoid blocking I/O inside oneTBB tasks, which harms scheduler behavior. | onetbb-flow-graph |
+| fm-05 | failure_modes | Do not assume a queueing join_node pairs by logical identity; it pairs by arrival and parallel delivery can reorder. | - |
+| fm-06 | failure_modes | Do not connect only the successful edge to the decrementer, which leaks capacity on failure paths. | onetbb-flow-failure-capacity |
+| fm-07 | failure_modes | Do not treat affinity_partitioner as a universal improvement or as thread pinning. | onetbb-grainsize-affinity-evidence |
+
+Candidate checks (no check names the requirement):
+- trig-02 [triggers] Activate for concurrent containers, scalable allocators, or migration from legacy TBB to oneTBB.
+- oos-01 [out_of_scope] Do not use oneTBB for GPU offload; direct such requests to oneDPL/SYCL guidance instead.
+- mh-02 [must_hold] Identify mutable state, ordering requirements, exception behavior, blocking calls, and existing thread pools before designing.
+- mh-03 [must_hold] Read nearby existing concurrency code before introducing a new abstraction.
+- mh-09 [must_hold] Handle rejected try_put calls and do not place an unbounded queue in front of the graph.
+- mh-12 [must_hold] Move blocking external work to a bounded executor via async_node when practical, balancing gateway reserve/release on every callback path and keeping the graph alive until callbacks finish.
+- mh-15 [must_hold] Establish serial behavior with a small test or baseline before parallelizing.
+- mh-22 [must_hold] Use key_matching join_node when inputs must correlate by ID and sequencer_node when output must follow sequence order; test multiple workers for mismatches, duplicates, and gaps.
+- mh-23 [must_hold] Consult the references/official-sources.md file for current oneTBB APIs, migration notes, and scheduler details.
+- sc-01 [success_criteria] Deliverable states the selected oneTBB pattern and why alternatives were rejected.
+- sc-02 [success_criteria] Deliverable includes shared-state and ordering analysis.
+- sc-06 [success_criteria] Deliverable lists remaining race, determinism, or scheduling risks.
+- fm-05 [failure_modes] Do not assume a queueing join_node pairs by logical identity; it pairs by arrival and parallel delivery can reorder.
+

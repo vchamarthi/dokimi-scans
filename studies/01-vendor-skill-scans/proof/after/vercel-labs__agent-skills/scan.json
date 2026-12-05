@@ -1,0 +1,1350 @@
+{
+  "schema_version": "cli_output.v1",
+  "kind": "repo scan",
+  "run_id": "20261202T223709Z-d5430a01",
+  "status": "complete",
+  "verdict": null,
+  "reason": null,
+  "error": null,
+  "summary": {
+    "dokimi_version": "0.2.0",
+    "claims": {
+      "ok": 26,
+      "unresolved": 37,
+      "fail": 30,
+      "total": 93
+    },
+    "files": 7,
+    "adapters": "none"
+  },
+  "subjects": [
+    {
+      "subject": "AGENTS.md",
+      "verdict": null,
+      "findings": [
+        {
+          "level": "warn",
+          "code": "scan-warning",
+          "message": "guidance glob matches no file: .github/copilot-instructions.md",
+          "file": null,
+          "line": null
+        },
+        {
+          "level": "warn",
+          "code": "scan-warning",
+          "message": "guidance glob matches no file: .github/instructions/*.md",
+          "file": null,
+          "line": null
+        }
+      ]
+    },
+    {
+      "subject": "CLAUDE.md",
+      "verdict": null,
+      "findings": []
+    },
+    {
+      "subject": "skills/composition-patterns/AGENTS.md",
+      "verdict": null,
+      "findings": []
+    },
+    {
+      "subject": "skills/react-best-practices/AGENTS.md",
+      "verdict": null,
+      "findings": [
+        {
+          "level": "warn",
+          "code": "fail",
+          "message": "link: `./async-defer-await.md`: skills/react-best-practices/async-defer-await.md does not exist",
+          "file": "skills/react-best-practices/AGENTS.md",
+          "line": 116
+        },
+        {
+          "level": "warn",
+          "code": "fail",
+          "message": "link: `./async-cheap-condition-before-await.md`: skills/react-best-practices/async-cheap-condition-before-await.md does not exist",
+          "file": "skills/react-best-practices/AGENTS.md",
+          "line": 219
+        },
+        {
+          "level": "warn",
+          "code": "fail",
+          "message": "link: `./server-hoist-static-io.md`: skills/react-best-practices/server-hoist-static-io.md does not exist",
+          "file": "skills/react-best-practices/AGENTS.md",
+          "line": 892
+        }
+      ]
+    },
+    {
+      "subject": "skills/react-native-skills/AGENTS.md",
+      "verdict": null,
+      "findings": []
+    },
+    {
+      "subject": "skills/react-view-transitions/AGENTS.md",
+      "verdict": null,
+      "findings": [
+        {
+          "level": "warn",
+          "code": "fail",
+          "message": "link: `css-recipes.md`: skills/react-view-transitions/css-recipes.md does not exist",
+          "file": "skills/react-view-transitions/AGENTS.md",
+          "line": 366
+        },
+        {
+          "level": "warn",
+          "code": "fail",
+          "message": "link: `css-recipes.md#persistent-element-isolation`: skills/react-view-transitions/css-recipes.md does not exist",
+          "file": "skills/react-view-transitions/AGENTS.md",
+          "line": 378
+        },
+        {
+          "level": "warn",
+          "code": "fail",
+          "message": "link: `css-recipes.md#backdrop-blur-workaround`: skills/react-view-transitions/css-recipes.md does not exist",
+          "file": "skills/react-view-transitions/AGENTS.md",
+          "line": 378
+        },
+        {
+          "level": "warn",
+          "code": "fail",
+          "message": "link: `css-recipes.md#directional-navigation`: skills/react-view-transitions/css-recipes.md does not exist",
+          "file": "skills/react-view-transitions/AGENTS.md",
+          "line": 413
+        },
+        {
+          "level": "warn",
+          "code": "fail",
+          "message": "link: `patterns.md#suspense-reveal-flicker`: skills/react-view-transitions/patterns.md does not exist",
+          "file": "skills/react-view-transitions/AGENTS.md",
+          "line": 463
+        },
+        {
+          "level": "warn",
+          "code": "fail",
+          "message": "link: `css-recipes.md#shared-element-morph`: skills/react-view-transitions/css-recipes.md does not exist",
+          "file": "skills/react-view-transitions/AGENTS.md",
+          "line": 481
+        },
+        {
+          "level": "warn",
+          "code": "fail",
+          "message": "link: `../SKILL.md#composing-shared-elements-with-list-identity`: skills/SKILL.md does not exist",
+          "file": "skills/react-view-transitions/AGENTS.md",
+          "line": 483
+        },
+        {
+          "level": "warn",
+          "code": "fail",
+          "message": "link: `troubleshooting.md`: skills/react-view-transitions/troubleshooting.md does not exist",
+          "file": "skills/react-view-transitions/AGENTS.md",
+          "line": 500
+        },
+        {
+          "level": "warn",
+          "code": "fail",
+          "message": "link: `nextjs.md`: skills/react-view-transitions/nextjs.md does not exist",
+          "file": "skills/react-view-transitions/AGENTS.md",
+          "line": 502
+        },
+        {
+          "level": "warn",
+          "code": "fail",
+          "message": "link: `css-recipes.md#persistent-element-isolation`: skills/react-view-transitions/css-recipes.md does not exist",
+          "file": "skills/react-view-transitions/AGENTS.md",
+          "line": 624
+        },
+        {
+          "level": "warn",
+          "code": "fail",
+          "message": "link: `css-recipes.md#floating-element-isolation-popovers-menus-tooltips-control-cluste`: skills/react-view-transitions/css-recipes.md does not exist",
+          "file": "skills/react-view-transitions/AGENTS.md",
+          "line": 627
+        },
+        {
+          "level": "warn",
+          "code": "fail",
+          "message": "link: `css-recipes.md#sliding-indicator-tab-underline--segmented-pill`: skills/react-view-transitions/css-recipes.md does not exist",
+          "file": "skills/react-view-transitions/AGENTS.md",
+          "line": 644
+        },
+        {
+          "level": "warn",
+          "code": "fail",
+          "message": "link: `nextjs.md#routing-driven-tabs`: skills/react-view-transitions/nextjs.md does not exist",
+          "file": "skills/react-view-transitions/AGENTS.md",
+          "line": 644
+        },
+        {
+          "level": "warn",
+          "code": "fail",
+          "message": "link: `nextjs.md#routing-driven-tabs`: skills/react-view-transitions/nextjs.md does not exist",
+          "file": "skills/react-view-transitions/AGENTS.md",
+          "line": 671
+        },
+        {
+          "level": "warn",
+          "code": "fail",
+          "message": "link: `nextjs.md#layout-level-viewtransition`: skills/react-view-transitions/nextjs.md does not exist",
+          "file": "skills/react-view-transitions/AGENTS.md",
+          "line": 722
+        },
+        {
+          "level": "warn",
+          "code": "fail",
+          "message": "link: `patterns.md#isolate-elements-from-parent-animations`: skills/react-view-transitions/patterns.md does not exist",
+          "file": "skills/react-view-transitions/AGENTS.md",
+          "line": 793
+        },
+        {
+          "level": "warn",
+          "code": "fail",
+          "message": "link: `patterns.md#isolate-elements-from-parent-animations`: skills/react-view-transitions/patterns.md does not exist",
+          "file": "skills/react-view-transitions/AGENTS.md",
+          "line": 795
+        },
+        {
+          "level": "warn",
+          "code": "fail",
+          "message": "link: `patterns.md#layout-displacement-morph`: skills/react-view-transitions/patterns.md does not exist",
+          "file": "skills/react-view-transitions/AGENTS.md",
+          "line": 803
+        },
+        {
+          "level": "warn",
+          "code": "fail",
+          "message": "link: `css-recipes.md#backdrop-blur-workaround`: skills/react-view-transitions/css-recipes.md does not exist",
+          "file": "skills/react-view-transitions/AGENTS.md",
+          "line": 823
+        },
+        {
+          "level": "warn",
+          "code": "fail",
+          "message": "link: `patterns.md#isolate-elements-from-parent-animations`: skills/react-view-transitions/patterns.md does not exist",
+          "file": "skills/react-view-transitions/AGENTS.md",
+          "line": 1053
+        },
+        {
+          "level": "warn",
+          "code": "fail",
+          "message": "link: `troubleshooting.md`: skills/react-view-transitions/troubleshooting.md does not exist",
+          "file": "skills/react-view-transitions/AGENTS.md",
+          "line": 1158
+        },
+        {
+          "level": "warn",
+          "code": "fail",
+          "message": "link: `implementation.md`: skills/react-view-transitions/implementation.md does not exist",
+          "file": "skills/react-view-transitions/AGENTS.md",
+          "line": 1164
+        },
+        {
+          "level": "warn",
+          "code": "fail",
+          "message": "link: `../SKILL.md#composing-shared-elements-with-list-identity`: skills/SKILL.md does not exist",
+          "file": "skills/react-view-transitions/AGENTS.md",
+          "line": 1174
+        },
+        {
+          "level": "warn",
+          "code": "fail",
+          "message": "link: `patterns.md#composing-with-activity`: skills/react-view-transitions/patterns.md does not exist",
+          "file": "skills/react-view-transitions/AGENTS.md",
+          "line": 1178
+        },
+        {
+          "level": "warn",
+          "code": "fail",
+          "message": "link: `patterns.md#searchable-grid-with-usedeferredvalue`: skills/react-view-transitions/patterns.md does not exist",
+          "file": "skills/react-view-transitions/AGENTS.md",
+          "line": 1263
+        },
+        {
+          "level": "warn",
+          "code": "fail",
+          "message": "link: `patterns.md#exclude-elements-with-useoptimistic`: skills/react-view-transitions/patterns.md does not exist",
+          "file": "skills/react-view-transitions/AGENTS.md",
+          "line": 1265
+        },
+        {
+          "level": "warn",
+          "code": "fail",
+          "message": "link: `patterns.md#sliding-indicator-tabs`: skills/react-view-transitions/patterns.md does not exist",
+          "file": "skills/react-view-transitions/AGENTS.md",
+          "line": 1271
+        }
+      ]
+    },
+    {
+      "subject": "skills/vercel-optimize/AGENTS.md",
+      "verdict": null,
+      "findings": []
+    }
+  ],
+  "artifacts": null,
+  "cost": {
+    "spent_usd": 0.0,
+    "cap_usd": null,
+    "remaining_usd": null,
+    "estimate_kind": null,
+    "calls": 0,
+    "priced": null
+  },
+  "limits": [],
+  "next": [
+    {
+      "argv": [
+        "dokimi",
+        "repo",
+        "budget",
+        "/tmp/task5/vercel-labs__agent-skills"
+      ],
+      "why": "Count the characters of guidance this source loads at the start of a session.",
+      "spends": false,
+      "est_usd": 0,
+      "kind": "sequence"
+    }
+  ],
+  "data": {
+    "schema_version": "repo_readiness.v1",
+    "run_id": "20261202T223709Z-d5430a01",
+    "dokimi_version": "0.2.0",
+    "repo": {
+      "id": "vercel-labs__agent-skills",
+      "tree": "/tmp/task5/vercel-labs__agent-skills",
+      "sha": null,
+      "manifest": "<default>"
+    },
+    "files": [
+      "AGENTS.md",
+      "CLAUDE.md",
+      "skills/composition-patterns/AGENTS.md",
+      "skills/react-best-practices/AGENTS.md",
+      "skills/react-native-skills/AGENTS.md",
+      "skills/react-view-transitions/AGENTS.md",
+      "skills/vercel-optimize/AGENTS.md"
+    ],
+    "adapters": [],
+    "adapters_detected": true,
+    "counts": {
+      "ok": 26,
+      "unresolved": 37,
+      "fail": 30,
+      "total": 93
+    },
+    "by_source": {
+      "framework": {
+        "ok": 26,
+        "unresolved": 37,
+        "fail": 30,
+        "total": 93
+      },
+      "repository": null
+    },
+    "by_kind": {
+      "identifier": {
+        "ok": 7,
+        "unresolved": 14,
+        "fail": 0,
+        "total": 21
+      },
+      "link": {
+        "ok": 16,
+        "unresolved": 0,
+        "fail": 30,
+        "total": 46
+      },
+      "path": {
+        "ok": 3,
+        "unresolved": 23,
+        "fail": 0,
+        "total": 26
+      }
+    },
+    "by_file": {
+      "AGENTS.md": {
+        "ok": 0,
+        "unresolved": 3,
+        "fail": 0,
+        "total": 3
+      },
+      "skills/composition-patterns/AGENTS.md": {
+        "ok": 0,
+        "unresolved": 2,
+        "fail": 0,
+        "total": 2
+      },
+      "skills/react-best-practices/AGENTS.md": {
+        "ok": 1,
+        "unresolved": 11,
+        "fail": 3,
+        "total": 15
+      },
+      "skills/react-native-skills/AGENTS.md": {
+        "ok": 2,
+        "unresolved": 16,
+        "fail": 0,
+        "total": 18
+      },
+      "skills/react-view-transitions/AGENTS.md": {
+        "ok": 18,
+        "unresolved": 5,
+        "fail": 27,
+        "total": 50
+      },
+      "skills/vercel-optimize/AGENTS.md": {
+        "ok": 5,
+        "unresolved": 0,
+        "fail": 0,
+        "total": 5
+      }
+    },
+    "static": null,
+    "typecheck": null,
+    "warnings": [
+      "guidance glob matches no file: .github/copilot-instructions.md",
+      "guidance glob matches no file: .github/instructions/*.md"
+    ],
+    "incomplete": false,
+    "incomplete_reasons": [],
+    "scan_config": {
+      "source": null,
+      "identifiers": "unresolved",
+      "identifiers_demoted": 14,
+      "ignore": [],
+      "errors": []
+    },
+    "claims": [
+      {
+        "file": "AGENTS.md",
+        "line": 28,
+        "kind": "path",
+        "claim": "kebab-case.sh",
+        "status": "unresolved",
+        "why": "tried kebab-case.sh",
+        "ctx": "- **Scripts**: `kebab-case.sh` or `kebab-case.mjs` (e.g., `deploy.sh`, `collect-signals.mjs`)",
+        "source": "framework"
+      },
+      {
+        "file": "AGENTS.md",
+        "line": 28,
+        "kind": "path",
+        "claim": "deploy.sh",
+        "status": "unresolved",
+        "why": "tried deploy.sh",
+        "ctx": "- **Scripts**: `kebab-case.sh` or `kebab-case.mjs` (e.g., `deploy.sh`, `collect-signals.mjs`)",
+        "source": "framework"
+      },
+      {
+        "file": "AGENTS.md",
+        "line": 108,
+        "kind": "path",
+        "claim": "claude.ai/settings/capabilities",
+        "status": "unresolved",
+        "why": "tried claude.ai/settings/capabilities",
+        "ctx": "If the skill requires network access, instruct users to add required domains at `claude.ai/settings/capabilities`.",
+        "source": "framework"
+      },
+      {
+        "file": "skills/composition-patterns/AGENTS.md",
+        "line": 561,
+        "kind": "identifier",
+        "claim": "ForwardButton",
+        "status": "unresolved_identifier",
+        "why": "`ForwardButton` not found in tracked non-doc files; a bare name may be external (an API, a sibling package, a builtin), so it does not fail unless .dokimi/scan.toml sets identifiers = \"fail\"",
+        "ctx": "The `ForwardButton` and `MessagePreview` are not visually inside the composer",
+        "source": "framework"
+      },
+      {
+        "file": "skills/composition-patterns/AGENTS.md",
+        "line": 561,
+        "kind": "identifier",
+        "claim": "MessagePreview",
+        "status": "unresolved_identifier",
+        "why": "`MessagePreview` not found in tracked non-doc files; a bare name may be external (an API, a sibling package, a builtin), so it does not fail unless .dokimi/scan.toml sets identifiers = \"fail\"",
+        "ctx": "The `ForwardButton` and `MessagePreview` are not visually inside the composer",
+        "source": "framework"
+      },
+      {
+        "file": "skills/react-best-practices/AGENTS.md",
+        "line": 116,
+        "kind": "link",
+        "claim": "./async-defer-await.md",
+        "status": "fail",
+        "why": "skills/react-best-practices/async-defer-await.md does not exist",
+        "ctx": "This is a specialization of [Defer Await Until Needed](./async-defer-await.md) for `flag && cheapCondition` style checks.",
+        "source": "framework"
+      },
+      {
+        "file": "skills/react-best-practices/AGENTS.md",
+        "line": 219,
+        "kind": "link",
+        "claim": "./async-cheap-condition-before-await.md",
+        "status": "fail",
+        "why": "skills/react-best-practices/async-cheap-condition-before-await.md does not exist",
+        "ctx": "For `await getFlag()` combined with a cheap synchronous guard (`flag && someCondition`), see [Check Cheap Conditions Before Async Flags](./async-cheap-condition-before-await.md).",
+        "source": "framework"
+      },
+      {
+        "file": "skills/react-best-practices/AGENTS.md",
+        "line": 436,
+        "kind": "path",
+        "claim": "index.js",
+        "status": "unresolved",
+        "why": "tried index.js, skills/react-best-practices/index.js, skills/index.js",
+        "ctx": "Import directly from source files instead of barrel files to avoid loading thousands of unused modules. **Barrel files** are entry points that re-export multiple modules (e.g., `index.js` that does `e",
+        "source": "framework"
+      },
+      {
+        "file": "skills/react-best-practices/AGENTS.md",
+        "line": 471,
+        "kind": "path",
+        "claim": ".d.ts",
+        "status": "unresolved",
+        "why": "tried .d.ts, skills/react-best-practices/.d.ts, skills/.d.ts",
+        "ctx": "> **TypeScript warning:** Some libraries (notably `lucide-react`) don't ship `.d.ts` files for their deep import paths. Importing from `lucide-react/dist/esm/icons/check` resolves to an implicit `any`",
+        "source": "framework"
+      },
+      {
+        "file": "skills/react-best-practices/AGENTS.md",
+        "line": 471,
+        "kind": "path",
+        "claim": "lucide-react/dist/esm/icons/check",
+        "status": "unresolved",
+        "why": "tried lucide-react/dist/esm/icons/check, skills/react-best-practices/lucide-react/dist/esm/icons/check, skills/lucide-react/dist/esm/icons/check; .gitignore:4 (`dist`) ignores it, so it is likely generated rather than tracked",
+        "ctx": "> **TypeScript warning:** Some libraries (notably `lucide-react`) don't ship `.d.ts` files for their deep import paths. Importing from `lucide-react/dist/esm/icons/check` resolves to an implicit `any`",
+        "source": "framework"
+      },
+      {
+        "file": "skills/react-best-practices/AGENTS.md",
+        "line": 475,
+        "kind": "path",
+        "claim": "@mui/material",
+        "status": "unresolved",
+        "why": "tried @mui/material, skills/react-best-practices/@mui/material, skills/@mui/material",
+        "ctx": "Libraries commonly affected: `lucide-react`, `@mui/material`, `@mui/icons-material`, `@tabler/icons-react`, `react-icons`, `@headlessui/react`, `@radix-ui/react-*`, `lodash`, `ramda`, `date-fns`, `rxj",
+        "source": "framework"
+      },
+      {
+        "file": "skills/react-best-practices/AGENTS.md",
+        "line": 475,
+        "kind": "path",
+        "claim": "@mui/icons-material",
+        "status": "unresolved",
+        "why": "tried @mui/icons-material, skills/react-best-practices/@mui/icons-material, skills/@mui/icons-material",
+        "ctx": "Libraries commonly affected: `lucide-react`, `@mui/material`, `@mui/icons-material`, `@tabler/icons-react`, `react-icons`, `@headlessui/react`, `@radix-ui/react-*`, `lodash`, `ramda`, `date-fns`, `rxj",
+        "source": "framework"
+      },
+      {
+        "file": "skills/react-best-practices/AGENTS.md",
+        "line": 475,
+        "kind": "path",
+        "claim": "@tabler/icons-react",
+        "status": "unresolved",
+        "why": "tried @tabler/icons-react, skills/react-best-practices/@tabler/icons-react, skills/@tabler/icons-react",
+        "ctx": "Libraries commonly affected: `lucide-react`, `@mui/material`, `@mui/icons-material`, `@tabler/icons-react`, `react-icons`, `@headlessui/react`, `@radix-ui/react-*`, `lodash`, `ramda`, `date-fns`, `rxj",
+        "source": "framework"
+      },
+      {
+        "file": "skills/react-best-practices/AGENTS.md",
+        "line": 475,
+        "kind": "path",
+        "claim": "@headlessui/react",
+        "status": "unresolved",
+        "why": "tried @headlessui/react, skills/react-best-practices/@headlessui/react, skills/@headlessui/react",
+        "ctx": "Libraries commonly affected: `lucide-react`, `@mui/material`, `@mui/icons-material`, `@tabler/icons-react`, `react-icons`, `@headlessui/react`, `@radix-ui/react-*`, `lodash`, `ramda`, `date-fns`, `rxj",
+        "source": "framework"
+      },
+      {
+        "file": "skills/react-best-practices/AGENTS.md",
+        "line": 475,
+        "kind": "path",
+        "claim": "@radix-ui/react-*",
+        "status": "unresolved",
+        "why": "glob @radix-ui/react-* matches nothing in the tree; a build may create it",
+        "ctx": "Libraries commonly affected: `lucide-react`, `@mui/material`, `@mui/icons-material`, `@tabler/icons-react`, `react-icons`, `@headlessui/react`, `@radix-ui/react-*`, `lodash`, `ramda`, `date-fns`, `rxj",
+        "source": "framework"
+      },
+      {
+        "file": "skills/react-best-practices/AGENTS.md",
+        "line": 555,
+        "kind": "path",
+        "claim": "next/dynamic",
+        "status": "unresolved",
+        "why": "tried next/dynamic, skills/react-best-practices/next/dynamic, skills/next/dynamic",
+        "ctx": "Use `next/dynamic` to lazy-load large components not needed on initial render.",
+        "source": "framework"
+      },
+      {
+        "file": "skills/react-best-practices/AGENTS.md",
+        "line": 892,
+        "kind": "link",
+        "claim": "./server-hoist-static-io.md",
+        "status": "fail",
+        "why": "skills/react-best-practices/server-hoist-static-io.md does not exist",
+        "ctx": "For static assets and config, see [Hoist Static I/O to Module Level](./server-hoist-static-io.md).",
+        "source": "framework"
+      },
+      {
+        "file": "skills/react-best-practices/AGENTS.md",
+        "line": 1753,
+        "kind": "identifier",
+        "claim": "UserProfile",
+        "status": "ok",
+        "why": "`UserProfile` found in tracked non-doc files",
+        "ctx": "Every time `UserProfile` renders, `Avatar` and `Stats` are new component types. React unmounts the old instances and mounts new ones, losing any internal state, running effects again, and recreating D",
+        "source": "framework"
+      },
+      {
+        "file": "skills/react-best-practices/AGENTS.md",
+        "line": 2649,
+        "kind": "path",
+        "claim": "next/script",
+        "status": "unresolved",
+        "why": "tried next/script, skills/react-best-practices/next/script, skills/next/script",
+        "ctx": "**Note:** In Next.js, prefer the `next/script` component with `strategy` prop instead of raw script tags:",
+        "source": "framework"
+      },
+      {
+        "file": "skills/react-best-practices/AGENTS.md",
+        "line": 2657,
+        "kind": "identifier",
+        "claim": "NaN",
+        "status": "unresolved_identifier",
+        "why": "`NaN` not found in tracked non-doc files; a bare name may be external (an API, a sibling package, a builtin), so it does not fail unless .dokimi/scan.toml sets identifiers = \"fail\"",
+        "ctx": "Use explicit ternary operators (`? :`) instead of `&&` for conditional rendering when the condition can be `0`, `NaN`, or other falsy values that render.",
+        "source": "framework"
+      },
+      {
+        "file": "skills/react-native-skills/AGENTS.md",
+        "line": 152,
+        "kind": "path",
+        "claim": "react/jsx-no-leaked-render",
+        "status": "unresolved",
+        "why": "tried react/jsx-no-leaked-render, skills/react-native-skills/react/jsx-no-leaked-render, skills/react/jsx-no-leaked-render",
+        "ctx": "**Lint rule:** Enable `react/jsx-no-leaked-render` from",
+        "source": "framework"
+      },
+      {
+        "file": "skills/react-native-skills/AGENTS.md",
+        "line": 745,
+        "kind": "identifier",
+        "claim": "SolitoImage",
+        "status": "unresolved_identifier",
+        "why": "`SolitoImage` not found in tracked non-doc files; a bare name may be external (an API, a sibling package, a builtin), so it does not fail unless .dokimi/scan.toml sets identifiers = \"fail\"",
+        "ctx": "such as `expo-image` or `SolitoImage` (which uses `expo-image` under the hood).",
+        "source": "framework"
+      },
+      {
+        "file": "skills/react-native-skills/AGENTS.md",
+        "line": 981,
+        "kind": "identifier",
+        "claim": "GestureDetector",
+        "status": "unresolved_identifier",
+        "why": "`GestureDetector` not found in tracked non-doc files; a bare name may be external (an API, a sibling package, a builtin), so it does not fail unless .dokimi/scan.toml sets identifiers = \"fail\"",
+        "ctx": "For animated press states (scale, opacity on press), use `GestureDetector` with",
+        "source": "framework"
+      },
+      {
+        "file": "skills/react-native-skills/AGENTS.md",
+        "line": 1179,
+        "kind": "path",
+        "claim": "@react-navigation/native-stack",
+        "status": "unresolved",
+        "why": "tried @react-navigation/native-stack, skills/react-native-skills/@react-navigation/native-stack, skills/@react-navigation/native-stack",
+        "ctx": "**For stacks:** Use `@react-navigation/native-stack` or expo-router's default",
+        "source": "framework"
+      },
+      {
+        "file": "skills/react-native-skills/AGENTS.md",
+        "line": 1181,
+        "kind": "path",
+        "claim": "@react-navigation/stack",
+        "status": "unresolved",
+        "why": "tried @react-navigation/stack, skills/react-native-skills/@react-navigation/stack, skills/@react-navigation/stack",
+        "ctx": "stack (which uses native-stack). Avoid `@react-navigation/stack`.",
+        "source": "framework"
+      },
+      {
+        "file": "skills/react-native-skills/AGENTS.md",
+        "line": 1185,
+        "kind": "path",
+        "claim": "@react-navigation/bottom-tabs",
+        "status": "unresolved",
+        "why": "tried @react-navigation/bottom-tabs, skills/react-native-skills/@react-navigation/bottom-tabs, skills/@react-navigation/bottom-tabs",
+        "ctx": "tabs. Avoid `@react-navigation/bottom-tabs` when native feel matters.",
+        "source": "framework"
+      },
+      {
+        "file": "skills/react-native-skills/AGENTS.md",
+        "line": 1310,
+        "kind": "identifier",
+        "claim": "ScrollView",
+        "status": "unresolved_identifier",
+        "why": "`ScrollView` not found in tracked non-doc files; a bare name may be external (an API, a sibling package, a builtin), so it does not fail unless .dokimi/scan.toml sets identifiers = \"fail\"",
+        "ctx": "first `ScrollView` at the root of each tab screen, so content scrolls correctly",
+        "source": "framework"
+      },
+      {
+        "file": "skills/react-native-skills/AGENTS.md",
+        "line": 2105,
+        "kind": "identifier",
+        "claim": "SolitoImage",
+        "status": "unresolved_identifier",
+        "why": "`SolitoImage` not found in tracked non-doc files; a bare name may be external (an API, a sibling package, a builtin), so it does not fail unless .dokimi/scan.toml sets identifiers = \"fail\"",
+        "ctx": "For cross-platform (web + native), use `SolitoImage` from `solito/image` which uses `expo-image` under the hood.",
+        "source": "framework"
+      },
+      {
+        "file": "skills/react-native-skills/AGENTS.md",
+        "line": 2105,
+        "kind": "path",
+        "claim": "solito/image",
+        "status": "unresolved",
+        "why": "tried solito/image, skills/react-native-skills/solito/image, skills/solito/image",
+        "ctx": "For cross-platform (web + native), use `SolitoImage` from `solito/image` which uses `expo-image` under the hood.",
+        "source": "framework"
+      },
+      {
+        "file": "skills/react-native-skills/AGENTS.md",
+        "line": 2113,
+        "kind": "path",
+        "claim": "@nandorojo/galeria",
+        "status": "unresolved",
+        "why": "tried @nandorojo/galeria, skills/react-native-skills/@nandorojo/galeria, skills/@nandorojo/galeria",
+        "ctx": "For image galleries with lightbox (tap to fullscreen), use `@nandorojo/galeria`.",
+        "source": "framework"
+      },
+      {
+        "file": "skills/react-native-skills/AGENTS.md",
+        "line": 2205,
+        "kind": "identifier",
+        "claim": "SolitoImage",
+        "status": "unresolved_identifier",
+        "why": "`SolitoImage` not found in tracked non-doc files; a bare name may be external (an API, a sibling package, a builtin), so it does not fail unless .dokimi/scan.toml sets identifiers = \"fail\"",
+        "ctx": "Works with `expo-image`, `SolitoImage`, `react-native` Image, or any image",
+        "source": "framework"
+      },
+      {
+        "file": "skills/react-native-skills/AGENTS.md",
+        "line": 2464,
+        "kind": "identifier",
+        "claim": "TouchableOpacity",
+        "status": "unresolved_identifier",
+        "why": "`TouchableOpacity` not found in tracked non-doc files; a bare name may be external (an API, a sibling package, a builtin), so it does not fail unless .dokimi/scan.toml sets identifiers = \"fail\"",
+        "ctx": "Never use `TouchableOpacity` or `TouchableHighlight`. Use `Pressable` from",
+        "source": "framework"
+      },
+      {
+        "file": "skills/react-native-skills/AGENTS.md",
+        "line": 2464,
+        "kind": "identifier",
+        "claim": "TouchableHighlight",
+        "status": "unresolved_identifier",
+        "why": "`TouchableHighlight` not found in tracked non-doc files; a bare name may be external (an API, a sibling package, a builtin), so it does not fail unless .dokimi/scan.toml sets identifiers = \"fail\"",
+        "ctx": "Never use `TouchableOpacity` or `TouchableHighlight`. Use `Pressable` from",
+        "source": "framework"
+      },
+      {
+        "file": "skills/react-native-skills/AGENTS.md",
+        "line": 2516,
+        "kind": "identifier",
+        "claim": "GestureDetector",
+        "status": "unresolved_identifier",
+        "why": "`GestureDetector` not found in tracked non-doc files; a bare name may be external (an API, a sibling package, a builtin), so it does not fail unless .dokimi/scan.toml sets identifiers = \"fail\"",
+        "ctx": "**For animated press states (scale, opacity changes):** Use `GestureDetector`",
+        "source": "framework"
+      },
+      {
+        "file": "skills/react-native-skills/AGENTS.md",
+        "line": 2543,
+        "kind": "identifier",
+        "claim": "ButtonText",
+        "status": "unresolved_identifier",
+        "why": "`ButtonText` not found in tracked non-doc files; a bare name may be external (an API, a sibling package, a builtin), so it does not fail unless .dokimi/scan.toml sets identifiers = \"fail\"",
+        "ctx": "`ButtonText`, and `ButtonIcon`.",
+        "source": "framework"
+      },
+      {
+        "file": "skills/react-native-skills/AGENTS.md",
+        "line": 2543,
+        "kind": "identifier",
+        "claim": "ButtonIcon",
+        "status": "unresolved_identifier",
+        "why": "`ButtonIcon` not found in tracked non-doc files; a bare name may be external (an API, a sibling package, a builtin), so it does not fail unless .dokimi/scan.toml sets identifiers = \"fail\"",
+        "ctx": "`ButtonText`, and `ButtonIcon`.",
+        "source": "framework"
+      },
+      {
+        "file": "skills/react-native-skills/AGENTS.md",
+        "line": 2612,
+        "kind": "identifier",
+        "claim": "node_modules",
+        "status": "ok",
+        "why": "`node_modules` found in tracked non-doc files",
+        "ctx": "directory directly. Autolinking only scans the app's `node_modules`\u2014it won't",
+        "source": "framework"
+      },
+      {
+        "file": "skills/react-native-skills/AGENTS.md",
+        "line": 2822,
+        "kind": "identifier",
+        "claim": "RegExp",
+        "status": "ok",
+        "why": "`RegExp` found in tracked non-doc files",
+        "ctx": "Creating `Intl` objects is significantly more expensive than `RegExp` or plain",
+        "source": "framework"
+      },
+      {
+        "file": "skills/react-view-transitions/AGENTS.md",
+        "line": 7,
+        "kind": "path",
+        "claim": "SKILL.md",
+        "status": "ok",
+        "why": "skills/react-view-transitions/SKILL.md",
+        "ctx": "> This standalone guide is compiled from `SKILL.md` and its reference files",
+        "source": "framework"
+      },
+      {
+        "file": "skills/react-view-transitions/AGENTS.md",
+        "line": 8,
+        "kind": "path",
+        "claim": "AGENTS.md",
+        "status": "ok",
+        "why": "AGENTS.md",
+        "ctx": "> for agents that consume a single `AGENTS.md` document. Edit the source",
+        "source": "framework"
+      },
+      {
+        "file": "skills/react-view-transitions/AGENTS.md",
+        "line": 46,
+        "kind": "identifier",
+        "claim": "ViewTransition",
+        "status": "ok",
+        "why": "`ViewTransition` found in tracked non-doc files",
+        "ctx": "- **Next.js:** Do **not** install `react@canary` \u2014 the App Router already bundles React canary internally. `ViewTransition` works out of the box. `npm ls react` may show a stable-looking version; this",
+        "source": "framework"
+      },
+      {
+        "file": "skills/react-view-transitions/AGENTS.md",
+        "line": 47,
+        "kind": "identifier",
+        "claim": "ViewTransition",
+        "status": "ok",
+        "why": "`ViewTransition` found in tracked non-doc files",
+        "ctx": "- **Without Next.js:** Use stable `react` and `react-dom` 19.3 or newer (`ViewTransition` and `addTransitionType` became stable in React 19.3). Earlier stable React versions do not include these APIs.",
+        "source": "framework"
+      },
+      {
+        "file": "skills/react-view-transitions/AGENTS.md",
+        "line": 54,
+        "kind": "link",
+        "claim": "references/implementation.md",
+        "status": "ok",
+        "why": "resolves to skills/react-view-transitions/references/implementation.md",
+        "ctx": "When adding view transitions to an existing app, **follow [references/implementation.md](references/implementation.md) step by step.** Start with the audit \u2014 do not skip it. Use [references/css-recipe",
+        "source": "framework"
+      },
+      {
+        "file": "skills/react-view-transitions/AGENTS.md",
+        "line": 54,
+        "kind": "link",
+        "claim": "references/css-recipes.md",
+        "status": "ok",
+        "why": "resolves to skills/react-view-transitions/references/css-recipes.md",
+        "ctx": "When adding view transitions to an existing app, **follow [references/implementation.md](references/implementation.md) step by step.** Start with the audit \u2014 do not skip it. Use [references/css-recipe",
+        "source": "framework"
+      },
+      {
+        "file": "skills/react-view-transitions/AGENTS.md",
+        "line": 122,
+        "kind": "link",
+        "claim": "references/css-recipes.md",
+        "status": "ok",
+        "why": "resolves to skills/react-view-transitions/references/css-recipes.md",
+        "ctx": "See [references/css-recipes.md](references/css-recipes.md) for ready-to-use animation recipes.",
+        "source": "framework"
+      },
+      {
+        "file": "skills/react-view-transitions/AGENTS.md",
+        "line": 161,
+        "kind": "identifier",
+        "claim": "ViewTransitionClassPerType",
+        "status": "unresolved_identifier",
+        "why": "`ViewTransitionClassPerType` not found in tracked non-doc files; a bare name may be external (an API, a sibling package, a builtin), so it does not fail unless .dokimi/scan.toml sets identifiers = \"fail\"",
+        "ctx": "**TypeScript:** `ViewTransitionClassPerType` requires a `default` key in the object.",
+        "source": "framework"
+      },
+      {
+        "file": "skills/react-view-transitions/AGENTS.md",
+        "line": 210,
+        "kind": "path",
+        "claim": "next/link",
+        "status": "unresolved",
+        "why": "tried next/link, skills/react-view-transitions/next/link, skills/next/link",
+        "ctx": "- Two ways a wired-up morph silently never fires: (1) `default=\"none\"` with no explicit `share` prop \u2014 share resolves to none; (2) type-keyed `share` where the navigation never adds the type \u2014 a plain",
+        "source": "framework"
+      },
+      {
+        "file": "skills/react-view-transitions/AGENTS.md",
+        "line": 237,
+        "kind": "link",
+        "claim": "references/patterns.md#layout-displacement-morph",
+        "status": "ok",
+        "why": "resolves to skills/react-view-transitions/references/patterns.md",
+        "ctx": "Only content inside an activated boundary animates position \u2014 everything else teleports to its new layout spot. Wrap the sibling content below a growing/shrinking list in a bare `<ViewTransition>` so ",
+        "source": "framework"
+      },
+      {
+        "file": "skills/react-view-transitions/AGENTS.md",
+        "line": 284,
+        "kind": "link",
+        "claim": "references/patterns.md",
+        "status": "ok",
+        "why": "resolves to skills/react-view-transitions/references/patterns.md",
+        "ctx": "For more patterns, see [references/patterns.md](references/patterns.md).",
+        "source": "framework"
+      },
+      {
+        "file": "skills/react-view-transitions/AGENTS.md",
+        "line": 307,
+        "kind": "link",
+        "claim": "references/troubleshooting.md",
+        "status": "ok",
+        "why": "resolves to skills/react-view-transitions/references/troubleshooting.md",
+        "ctx": "When a parent VT mounts/unmounts **as one unit** with nested VTs inside it, the nested ones do not fire their own enter/exit \u2014 only the outermost VT animates. (A child VT mounted inside a *persistent*",
+        "source": "framework"
+      },
+      {
+        "file": "skills/react-view-transitions/AGENTS.md",
+        "line": 313,
+        "kind": "link",
+        "claim": "references/nextjs.md",
+        "status": "ok",
+        "why": "resolves to skills/react-view-transitions/references/nextjs.md",
+        "ctx": "For Next.js integration (`transitionTypes` on `next/link` and `useRouter`, App Router patterns, Server Components), see [references/nextjs.md](references/nextjs.md).",
+        "source": "framework"
+      },
+      {
+        "file": "skills/react-view-transitions/AGENTS.md",
+        "line": 313,
+        "kind": "path",
+        "claim": "next/link",
+        "status": "unresolved",
+        "why": "tried next/link, skills/react-view-transitions/next/link, skills/next/link",
+        "ctx": "For Next.js integration (`transitionTypes` on `next/link` and `useRouter`, App Router patterns, Server Components), see [references/nextjs.md](references/nextjs.md).",
+        "source": "framework"
+      },
+      {
+        "file": "skills/react-view-transitions/AGENTS.md",
+        "line": 319,
+        "kind": "link",
+        "claim": "references/css-recipes.md#reduced-motion",
+        "status": "ok",
+        "why": "resolves to skills/react-view-transitions/references/css-recipes.md",
+        "ctx": "Always add the reduced motion CSS from [references/css-recipes.md](references/css-recipes.md#reduced-motion) to your global stylesheet.",
+        "source": "framework"
+      },
+      {
+        "file": "skills/react-view-transitions/AGENTS.md",
+        "line": 325,
+        "kind": "link",
+        "claim": "references/implementation.md",
+        "status": "ok",
+        "why": "resolves to skills/react-view-transitions/references/implementation.md",
+        "ctx": "- **[references/implementation.md](references/implementation.md)** \u2014 Step-by-step implementation workflow.",
+        "source": "framework"
+      },
+      {
+        "file": "skills/react-view-transitions/AGENTS.md",
+        "line": 326,
+        "kind": "link",
+        "claim": "references/patterns.md",
+        "status": "ok",
+        "why": "resolves to skills/react-view-transitions/references/patterns.md",
+        "ctx": "- **[references/patterns.md](references/patterns.md)** \u2014 Patterns, animation timing, and events API.",
+        "source": "framework"
+      },
+      {
+        "file": "skills/react-view-transitions/AGENTS.md",
+        "line": 327,
+        "kind": "link",
+        "claim": "references/troubleshooting.md",
+        "status": "ok",
+        "why": "resolves to skills/react-view-transitions/references/troubleshooting.md",
+        "ctx": "- **[references/troubleshooting.md](references/troubleshooting.md)** \u2014 Symptom-driven debugging and runtime limitations.",
+        "source": "framework"
+      },
+      {
+        "file": "skills/react-view-transitions/AGENTS.md",
+        "line": 328,
+        "kind": "link",
+        "claim": "references/css-recipes.md",
+        "status": "ok",
+        "why": "resolves to skills/react-view-transitions/references/css-recipes.md",
+        "ctx": "- **[references/css-recipes.md](references/css-recipes.md)** \u2014 Ready-to-use CSS animation recipes.",
+        "source": "framework"
+      },
+      {
+        "file": "skills/react-view-transitions/AGENTS.md",
+        "line": 329,
+        "kind": "link",
+        "claim": "references/nextjs.md",
+        "status": "ok",
+        "why": "resolves to skills/react-view-transitions/references/nextjs.md",
+        "ctx": "- **[references/nextjs.md](references/nextjs.md)** \u2014 Next.js App Router patterns and Server Component details.",
+        "source": "framework"
+      },
+      {
+        "file": "skills/react-view-transitions/AGENTS.md",
+        "line": 366,
+        "kind": "link",
+        "claim": "css-recipes.md",
+        "status": "fail",
+        "why": "skills/react-view-transitions/css-recipes.md does not exist",
+        "ctx": "Choose the animation pattern from the audit and this skill's guidance, then copy only the applicable sections from [css-recipes.md](css-recipes.md). Always include reduced motion. Add live-root, persi",
+        "source": "framework"
+      },
+      {
+        "file": "skills/react-view-transitions/AGENTS.md",
+        "line": 378,
+        "kind": "link",
+        "claim": "css-recipes.md#persistent-element-isolation",
+        "status": "fail",
+        "why": "skills/react-view-transitions/css-recipes.md does not exist",
+        "ctx": "Then add the [Persistent Element Isolation](css-recipes.md#persistent-element-isolation) CSS (prevents the element from animating during page transitions). If the element uses `backdrop-blur` or `back",
+        "source": "framework"
+      },
+      {
+        "file": "skills/react-view-transitions/AGENTS.md",
+        "line": 378,
+        "kind": "link",
+        "claim": "css-recipes.md#backdrop-blur-workaround",
+        "status": "fail",
+        "why": "skills/react-view-transitions/css-recipes.md does not exist",
+        "ctx": "Then add the [Persistent Element Isolation](css-recipes.md#persistent-element-isolation) CSS (prevents the element from animating during page transitions). If the element uses `backdrop-blur` or `back",
+        "source": "framework"
+      },
+      {
+        "file": "skills/react-view-transitions/AGENTS.md",
+        "line": 413,
+        "kind": "link",
+        "claim": "css-recipes.md#directional-navigation",
+        "status": "fail",
+        "why": "skills/react-view-transitions/css-recipes.md does not exist",
+        "ctx": "The `nav-forward` and `nav-back` CSS classes from [Directional Navigation](css-recipes.md#directional-navigation) produce horizontal slides. For simpler apps where directional motion isn't needed, a b",
+        "source": "framework"
+      },
+      {
+        "file": "skills/react-view-transitions/AGENTS.md",
+        "line": 463,
+        "kind": "link",
+        "claim": "patterns.md#suspense-reveal-flicker",
+        "status": "fail",
+        "why": "skills/react-view-transitions/patterns.md does not exist",
+        "ctx": "- If the same element appears in **both** the fallback and the content (a title, a heading), it flickers on reveal \u2014 an opacity dip. Render it **outside** the `<Suspense>` boundary (or pin it), so it ",
+        "source": "framework"
+      },
+      {
+        "file": "skills/react-view-transitions/AGENTS.md",
+        "line": 481,
+        "kind": "link",
+        "claim": "css-recipes.md#shared-element-morph",
+        "status": "fail",
+        "why": "skills/react-view-transitions/css-recipes.md does not exist",
+        "ctx": "The `share=\"morph\"` class uses the [Shared Element Morph](css-recipes.md#shared-element-morph) recipe (controlled duration + motion blur). For a simpler cross-fade, use `share=\"auto\"` (browser default",
+        "source": "framework"
+      },
+      {
+        "file": "skills/react-view-transitions/AGENTS.md",
+        "line": 483,
+        "kind": "link",
+        "claim": "../SKILL.md#composing-shared-elements-with-list-identity",
+        "status": "fail",
+        "why": "skills/SKILL.md does not exist",
+        "ctx": "When list items contain shared elements, compose both patterns with two nested `<ViewTransition>` layers \u2014 an outer keyed VT for list identity and an inner named VT for the cross-route pair. See [Comp",
+        "source": "framework"
+      },
+      {
+        "file": "skills/react-view-transitions/AGENTS.md",
+        "line": 500,
+        "kind": "link",
+        "claim": "troubleshooting.md",
+        "status": "fail",
+        "why": "skills/react-view-transitions/troubleshooting.md does not exist",
+        "ctx": "If any path produces no animation or competing animations, use the symptom-driven [troubleshooting guide](troubleshooting.md).",
+        "source": "framework"
+      },
+      {
+        "file": "skills/react-view-transitions/AGENTS.md",
+        "line": 502,
+        "kind": "link",
+        "claim": "nextjs.md",
+        "status": "fail",
+        "why": "skills/react-view-transitions/nextjs.md does not exist",
+        "ctx": "For Next.js-specific implementation steps (`transitionTypes` on `<Link>`, prefetch behavior, and same-route dynamic segments), see [nextjs.md](nextjs.md).",
+        "source": "framework"
+      },
+      {
+        "file": "skills/react-view-transitions/AGENTS.md",
+        "line": 624,
+        "kind": "link",
+        "claim": "css-recipes.md#persistent-element-isolation",
+        "status": "fail",
+        "why": "skills/react-view-transitions/css-recipes.md does not exist",
+        "ctx": "Pull an element out of the animated `root` snapshot by giving it its own `view-transition-name`. **`view-transition-name: none` is a no-op** \u2014 it's the CSS default, so the element stays in `root` (a c",
+        "source": "framework"
+      },
+      {
+        "file": "skills/react-view-transitions/AGENTS.md",
+        "line": 627,
+        "kind": "link",
+        "claim": "css-recipes.md#floating-element-isolation-popovers-menus-tooltips-control-clusters",
+        "status": "fail",
+        "why": "skills/react-view-transitions/css-recipes.md does not exist",
+        "ctx": "- **Floating elements** (popovers, menus): left open, they're captured in `root` and flicker on settle. Real name + isolation ([Floating Element Isolation](css-recipes.md#floating-element-isolation-po",
+        "source": "framework"
+      },
+      {
+        "file": "skills/react-view-transitions/AGENTS.md",
+        "line": 644,
+        "kind": "link",
+        "claim": "css-recipes.md#sliding-indicator-tab-underline--segmented-pill",
+        "status": "fail",
+        "why": "skills/react-view-transitions/css-recipes.md does not exist",
+        "ctx": "One shared-name indicator rendered under the **active** tab morphs between positions on change (slide the group, disable old/new \u2014 see [Sliding Indicator](css-recipes.md#sliding-indicator-tab-underlin",
+        "source": "framework"
+      },
+      {
+        "file": "skills/react-view-transitions/AGENTS.md",
+        "line": 644,
+        "kind": "link",
+        "claim": "nextjs.md#routing-driven-tabs",
+        "status": "fail",
+        "why": "skills/react-view-transitions/nextjs.md does not exist",
+        "ctx": "One shared-name indicator rendered under the **active** tab morphs between positions on change (slide the group, disable old/new \u2014 see [Sliding Indicator](css-recipes.md#sliding-indicator-tab-underlin",
+        "source": "framework"
+      },
+      {
+        "file": "skills/react-view-transitions/AGENTS.md",
+        "line": 671,
+        "kind": "link",
+        "claim": "nextjs.md#routing-driven-tabs",
+        "status": "fail",
+        "why": "skills/react-view-transitions/nextjs.md does not exist",
+        "ctx": "Because the state change is a transition, if the newly-active tab renders suspending content the whole update \u2014 indicator **and** `aria-current` \u2014 waits for it to commit, and the strip feels dead on c",
+        "source": "framework"
+      },
+      {
+        "file": "skills/react-view-transitions/AGENTS.md",
+        "line": 712,
+        "kind": "identifier",
+        "claim": "ViewTransition",
+        "status": "ok",
+        "why": "`ViewTransition` found in tracked non-doc files",
+        "ctx": "`Activity` is orthogonal to view transitions: it preserves the state of a hidden subtree, `ViewTransition` animates it. Compose them for an in-page show/hide (drawer, panel, tab body) that keeps its s",
+        "source": "framework"
+      },
+      {
+        "file": "skills/react-view-transitions/AGENTS.md",
+        "line": 722,
+        "kind": "link",
+        "claim": "nextjs.md#layout-level-viewtransition",
+        "status": "fail",
+        "why": "skills/react-view-transitions/nextjs.md does not exist",
+        "ctx": "Only reach for Activity when there's state worth preserving \u2014 a stateless element (e.g. the sliding indicator above) gains nothing from it. In Next.js, layout-hosted chrome already persists across nav",
+        "source": "framework"
+      },
+      {
+        "file": "skills/react-view-transitions/AGENTS.md",
+        "line": 793,
+        "kind": "link",
+        "claim": "patterns.md#isolate-elements-from-parent-animations",
+        "status": "fail",
+        "why": "skills/react-view-transitions/patterns.md does not exist",
+        "ctx": "**Open popover flickers when a background transition settles:** it's captured in `root`. Give it a real `view-transition-name` + isolation (not `none`) \u2014 see [Isolate Elements from Parent Animations](",
+        "source": "framework"
+      },
+      {
+        "file": "skills/react-view-transitions/AGENTS.md",
+        "line": 795,
+        "kind": "link",
+        "claim": "patterns.md#isolate-elements-from-parent-animations",
+        "status": "fail",
+        "why": "skills/react-view-transitions/patterns.md does not exist",
+        "ctx": "**Popover closes or goes dead when clicked mid-transition:** named participants are skipped by hit-testing while a transition runs; clicks land on what's beneath and read as outside-clicks. Portal the",
+        "source": "framework"
+      },
+      {
+        "file": "skills/react-view-transitions/AGENTS.md",
+        "line": 803,
+        "kind": "link",
+        "claim": "patterns.md#layout-displacement-morph",
+        "status": "fail",
+        "why": "skills/react-view-transitions/patterns.md does not exist",
+        "ctx": "**Section below a list teleports instead of gliding:** it's outside any activated boundary, its VT has `default=\"none\"` (which disables `update`), or it isn't an immediate sibling of the changing cont",
+        "source": "framework"
+      },
+      {
+        "file": "skills/react-view-transitions/AGENTS.md",
+        "line": 823,
+        "kind": "link",
+        "claim": "css-recipes.md#backdrop-blur-workaround",
+        "status": "fail",
+        "why": "skills/react-view-transitions/css-recipes.md does not exist",
+        "ctx": "**Backdrop-blur flickers:** Use the [Backdrop-Blur Workaround](css-recipes.md#backdrop-blur-workaround).",
+        "source": "framework"
+      },
+      {
+        "file": "skills/react-view-transitions/AGENTS.md",
+        "line": 1053,
+        "kind": "link",
+        "claim": "patterns.md#isolate-elements-from-parent-animations",
+        "status": "fail",
+        "why": "skills/react-view-transitions/patterns.md does not exist",
+        "ctx": "Trade-offs: clicks can hit live elements under still-moving snapshots, and it only helps **unnamed** content \u2014 named participants are skipped by hit-testing for the transition's duration, no CSS overr",
+        "source": "framework"
+      },
+      {
+        "file": "skills/react-view-transitions/AGENTS.md",
+        "line": 1154,
+        "kind": "path",
+        "claim": "node_modules/next/dist/docs/",
+        "status": "unresolved",
+        "why": "tried node_modules/next/dist/docs, skills/react-view-transitions/node_modules/next/dist/docs, skills/node_modules/next/dist/docs; .gitignore:5 (`node_modules`) ignores it, so it is likely generated rather than tracked",
+        "ctx": "Read the current [Next.js View Transitions guide](https://nextjs.org/docs/app/guides/view-transitions) and the matching guide under `node_modules/next/dist/docs/` before editing. The installed version",
+        "source": "framework"
+      },
+      {
+        "file": "skills/react-view-transitions/AGENTS.md",
+        "line": 1158,
+        "kind": "link",
+        "claim": "troubleshooting.md",
+        "status": "fail",
+        "why": "skills/react-view-transitions/troubleshooting.md does not exist",
+        "ctx": "For unexpected or broken animation behavior, see [troubleshooting.md](troubleshooting.md).",
+        "source": "framework"
+      },
+      {
+        "file": "skills/react-view-transitions/AGENTS.md",
+        "line": 1164,
+        "kind": "link",
+        "claim": "implementation.md",
+        "status": "fail",
+        "why": "skills/react-view-transitions/implementation.md does not exist",
+        "ctx": "When following [implementation.md](implementation.md), apply these additions:",
+        "source": "framework"
+      },
+      {
+        "file": "skills/react-view-transitions/AGENTS.md",
+        "line": 1174,
+        "kind": "link",
+        "claim": "../SKILL.md#composing-shared-elements-with-list-identity",
+        "status": "fail",
+        "why": "skills/SKILL.md does not exist",
+        "ctx": "**Do NOT add a layout-level VT wrapping `{children}` if pages have their own VTs.** A nested VT skips its own enter/exit only when it mounts or unmounts *as one unit* with a parent VT, which is exactl",
+        "source": "framework"
+      },
+      {
+        "file": "skills/react-view-transitions/AGENTS.md",
+        "line": 1178,
+        "kind": "link",
+        "claim": "patterns.md#composing-with-activity",
+        "status": "fail",
+        "why": "skills/react-view-transitions/patterns.md does not exist",
+        "ctx": "**Layouts persist across navigations** \u2014 `enter`/`exit` only fire on initial mount, not on route changes. Don't use type-keyed maps in layouts. Because layouts persist, chrome hosted in one (nav, side",
+        "source": "framework"
+      },
+      {
+        "file": "skills/react-view-transitions/AGENTS.md",
+        "line": 1182,
+        "kind": "path",
+        "claim": "next/link",
+        "status": "unresolved",
+        "why": "tried next/link, skills/react-view-transitions/next/link, skills/next/link",
+        "ctx": "## The `transitionTypes` Prop on `next/link`",
+        "source": "framework"
+      },
+      {
+        "file": "skills/react-view-transitions/AGENTS.md",
+        "line": 1263,
+        "kind": "link",
+        "claim": "patterns.md#searchable-grid-with-usedeferredvalue",
+        "status": "fail",
+        "why": "skills/react-view-transitions/patterns.md does not exist",
+        "ctx": "List items wrapped in `<ViewTransition key={item.id}>` will animate reorder. This is the server-component alternative to the client-side [Searchable Grid](patterns.md#searchable-grid-with-usedeferredv",
+        "source": "framework"
+      },
+      {
+        "file": "skills/react-view-transitions/AGENTS.md",
+        "line": 1265,
+        "kind": "link",
+        "claim": "patterns.md#exclude-elements-with-useoptimistic",
+        "status": "fail",
+        "why": "skills/react-view-transitions/patterns.md does not exist",
+        "ctx": "For immediate control feedback while the route commits, use `useOptimistic` for the button state but keep the animated list tied to the committed sort value. See [Exclude Elements with `useOptimistic`",
+        "source": "framework"
+      },
+      {
+        "file": "skills/react-view-transitions/AGENTS.md",
+        "line": 1271,
+        "kind": "link",
+        "claim": "patterns.md#sliding-indicator-tabs",
+        "status": "fail",
+        "why": "skills/react-view-transitions/patterns.md does not exist",
+        "ctx": "The generalized sliding indicator ([Sliding Indicator](patterns.md#sliding-indicator-tabs)) driven by navigation instead of local state: tabs are `<Link>`s, `active` comes from the URL (a server prop)",
+        "source": "framework"
+      },
+      {
+        "file": "skills/vercel-optimize/AGENTS.md",
+        "line": 3,
+        "kind": "link",
+        "claim": "./SKILL.md",
+        "status": "ok",
+        "why": "resolves to skills/vercel-optimize/SKILL.md",
+        "ctx": "Cross-agent entry point for the Vercel Optimize skill. The full procedure is in [SKILL.md](./SKILL.md).",
+        "source": "framework"
+      },
+      {
+        "file": "skills/vercel-optimize/AGENTS.md",
+        "line": 14,
+        "kind": "identifier",
+        "claim": "VERCEL_PROJECT_ID",
+        "status": "ok",
+        "why": "`VERCEL_PROJECT_ID` found in tracked non-doc files",
+        "ctx": "- Linked Vercel project directory (`vercel link`) for route metrics. `VERCEL_PROJECT_ID` can help resolve project config, but it does not replace directory linkage for `vercel metrics`. The project mu",
+        "source": "framework"
+      },
+      {
+        "file": "skills/vercel-optimize/AGENTS.md",
+        "line": 19,
+        "kind": "link",
+        "claim": "./SKILL.md",
+        "status": "ok",
+        "why": "resolves to skills/vercel-optimize/SKILL.md",
+        "ctx": "1. Read [SKILL.md](./SKILL.md).",
+        "source": "framework"
+      },
+      {
+        "file": "skills/vercel-optimize/AGENTS.md",
+        "line": 25,
+        "kind": "link",
+        "claim": "./references/doctrine.md",
+        "status": "ok",
+        "why": "resolves to skills/vercel-optimize/references/doctrine.md",
+        "ctx": "The hard rules are in [references/doctrine.md](./references/doctrine.md): observability first, deterministic gates, candidate-bound scope, and version-aware citations.",
+        "source": "framework"
+      },
+      {
+        "file": "skills/vercel-optimize/AGENTS.md",
+        "line": 42,
+        "kind": "path",
+        "claim": "AGENTS.md",
+        "status": "ok",
+        "why": "AGENTS.md",
+        "ctx": "Then add this to the project `AGENTS.md`:",
+        "source": "framework"
+      }
+    ]
+  }
+}

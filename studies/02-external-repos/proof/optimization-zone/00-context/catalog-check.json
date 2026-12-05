@@ -1,0 +1,104 @@
+{
+  "root": "<checkouts>/optimization-zone",
+  "skills": [
+    {
+      "name": "vllm-xeon-cpu",
+      "manifest_status": null,
+      "path": "<checkouts>/optimization-zone/software/vllm/skill",
+      "relpath": "software/vllm/skill",
+      "nested_in": null,
+      "state": "error",
+      "error": null,
+      "disable_model_invocation": false,
+      "content_sha256": "f348db044bb7716185b1ea23f75a49c8f82cd1451c9d703d8b038408a9e0bb02",
+      "skill_sha256": "d4141e57a81ff6de3c1ba0d22d1dc8cd3d8dba3a7cd17959403990fffff591a1",
+      "dokimi_version": "0.2.0",
+      "duplicate_of": null,
+      "listing_chars": null,
+      "listing": {
+        "description": "Deploy, tune, validate, and benchmark vLLM on Intel Xeon CPUs (CPU-only inference, no GPU). USE FOR: serving and performance optimizing LLMs on Intel Xeon, vLLM CPU install, CPU inference tuning, AMX bfloat16 setup, NUMA pinning, VLLM_CPU_KVCACHE_SPACE, VLLM_CPU_OMP_THREADS_BIND, --dtype=bfloat16, vllm/vllm-openai-cpu Docker image, hardware validation for AMX (amx_tile, amx_bf16, amx_int8), KV cache sizing per NUMA node, --max-num-batched-tokens / --max-num-seqs tuning, vllm bench serve on CPU, TTFT/TPOT measurement. DO NOT USE FOR: GPU vLLM (use upstream vLLM docs), training, quantization tuning beyond INT8/AWQ pointers, model architecture selection (use Intel Xeon AI Performance Advisor), non-Xeon CPUs, vLLM source build deep-dives.",
+        "source": "frontmatter",
+        "description_chars": 744,
+        "listing_chars": 757
+      },
+      "listing_name": "vllm-xeon-cpu",
+      "ignored": [],
+      "findings": [
+        {
+          "level": "error",
+          "code": "name-mismatch",
+          "message": "name 'vllm-xeon-cpu' is not the directory name 'skill'; rename the directory to 'vllm-xeon-cpu' or set name to 'skill'",
+          "line": 2
+        }
+      ]
+    }
+  ],
+  "tasks": [],
+  "rates": {
+    "repos": 1,
+    "skills": 1,
+    "states": {
+      "ok": {
+        "skills": 0,
+        "rate": 0.0,
+        "repo_rate": 0.0
+      },
+      "warn": {
+        "skills": 0,
+        "rate": 0.0,
+        "repo_rate": 0.0
+      },
+      "error": {
+        "skills": 1,
+        "rate": 1.0,
+        "repo_rate": 1.0
+      },
+      "skipped": {
+        "skills": 0,
+        "rate": 0.0,
+        "repo_rate": 0.0
+      },
+      "not_checked": {
+        "skills": 0,
+        "rate": 0.0,
+        "repo_rate": 0.0
+      }
+    },
+    "codes": {
+      "name-mismatch": {
+        "skills": 1,
+        "rate": 1.0,
+        "repo_rate": 1.0
+      }
+    }
+  },
+  "listing": {
+    "chars": 0
+  },
+  "granularity": {
+    "hints_only": true,
+    "skills": 0,
+    "thresholds": {
+      "description_cosine_strong": 0.4,
+      "description_cosine_min": 0.2,
+      "trigger_vocab_jaccard_min": 0.15,
+      "trigger_jaccard_min": 0.6,
+      "trigger_min_words": 3,
+      "body_shingle_words": 8,
+      "body_jaccard_min": 0.15,
+      "section_min_words": 40,
+      "section_jaccard_min": 0.5,
+      "section_link_cosine": 0.1,
+      "code_min_lines": 3,
+      "code_shingle_tokens": 4,
+      "code_jaccard_min": 0.6,
+      "long_body_chars": 12000,
+      "disjoint_when_min": 3,
+      "split_min_signals": 2,
+      "merge_min_signals": 1
+    },
+    "merge": [],
+    "split": [],
+    "next": null
+  }
+}

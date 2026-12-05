@@ -1,0 +1,593 @@
+{
+  "schema_version": "novelty_atoms.v1",
+  "run_id": "20261202T011925Z-d0212cb0",
+  "dokimi_version": "0.2.0",
+  "artifact_ref": "skill:<checkouts>/intel-skills/skills/sglang-xpu-run",
+  "ref_digest": "sha256:83ff8fdc67d8abf920c22eb046e3dc1b5391681060235b37292d64aa5ce1d349",
+  "model": "haiku",
+  "analysis_digest": "sha256:b87993c168c4f650777df3ed92067ddace87f87af5452396f924764d320d7ff8",
+  "with_arm": "full",
+  "conflicts": [],
+  "atoms": [
+    {
+      "id": "a6ec910a092",
+      "statement": "When SGLang silently falls back to CPU, the symptom is throughput about 50\u00d7 lower than expected.",
+      "question": "How do you typically notice that SGLang has silently fallen back to CPU on an Intel XPU host?",
+      "answer": "Throughput is about 50\u00d7 lower than expected.",
+      "kind": "edge",
+      "tags": [
+        "rare_critical",
+        "evidence"
+      ],
+      "span_ids": [
+        "s0004"
+      ],
+      "faithfulness": "unchecked",
+      "needed": null,
+      "scaffolding": null,
+      "conflict": null,
+      "conflict_why": null,
+      "outcome": {
+        "lenient": "redundant",
+        "strict": "added"
+      },
+      "category": null
+    },
+    {
+      "id": "a5a3c838a87",
+      "statement": "The XPU equivalent of the CUDA image lmsysorg/sglang:latest is lmsysorg/sglang:v0.5.20-xpu.",
+      "question": "What Intel XPU image replaces lmsysorg/sglang:latest?",
+      "answer": "lmsysorg/sglang:v0.5.20-xpu",
+      "kind": "proposition",
+      "tags": [
+        "version_bound"
+      ],
+      "span_ids": [
+        "s0013"
+      ],
+      "faithfulness": "unchecked",
+      "needed": null,
+      "scaffolding": null,
+      "conflict": null,
+      "conflict_why": null,
+      "outcome": {
+        "lenient": "added",
+        "strict": "added"
+      },
+      "category": null
+    },
+    {
+      "id": "adcebf1a56b",
+      "statement": "Skip pulling the image when it is already local, since a slow or proxied registry can eat the whole session.",
+      "question": "Why should you skip pulling the SGLang XPU image if already present locally, and how?",
+      "answer": "It's ~36 GB and a slow/proxied registry can eat the whole session; use `docker image inspect \"$IMG\" >/dev/null 2>&1 || docker pull \"$IMG\"`.",
+      "kind": "contract",
+      "tags": [
+        "procedural"
+      ],
+      "span_ids": [
+        "s0021"
+      ],
+      "faithfulness": "unchecked",
+      "needed": null,
+      "scaffolding": null,
+      "conflict": null,
+      "conflict_why": null,
+      "outcome": {
+        "lenient": "redundant",
+        "strict": "added"
+      },
+      "category": null
+    },
+    {
+      "id": "afb6420a21a",
+      "statement": "Do not source setvars.sh in the lmsysorg/sglang:v0.5.20-xpu image.",
+      "question": "Should you source oneAPI's setvars.sh in the lmsysorg/sglang:v0.5.20-xpu container?",
+      "answer": "No, do not source setvars.sh",
+      "kind": "contract",
+      "tags": [
+        "version_bound",
+        "negative_constraint",
+        "procedural"
+      ],
+      "span_ids": [
+        "s0027"
+      ],
+      "faithfulness": "unchecked",
+      "needed": null,
+      "scaffolding": null,
+      "conflict": null,
+      "conflict_why": null,
+      "outcome": {
+        "lenient": "added",
+        "strict": "added"
+      },
+      "category": null
+    },
+    {
+      "id": "a4dad0d7917",
+      "statement": "The XPU pre-flight check should be run when diagnosing (no XPU found, zeInit failure, a new host), not as a gate.",
+      "question": "When should a container XPU-visibility pre-flight check be run for sglang on Intel GPUs?",
+      "answer": "When diagnosing (no XPU found, `zeInit` failure, a new host), not as a gate",
+      "kind": "contract",
+      "tags": [
+        "procedural",
+        "negative_constraint"
+      ],
+      "span_ids": [
+        "s0032"
+      ],
+      "faithfulness": "unchecked",
+      "needed": null,
+      "scaffolding": null,
+      "conflict": null,
+      "conflict_why": null,
+      "outcome": {
+        "lenient": "added",
+        "strict": "added"
+      },
+      "category": null
+    },
+    {
+      "id": "ab2164f85c0",
+      "statement": "Because the image runs as root, which bypasses the group check, --group-add \"$RENDER_GID\" is not strictly required for it.",
+      "question": "Is `--group-add \"$RENDER_GID\"` strictly required for the root-running lmsysorg/sglang XPU image?",
+      "answer": "No, root bypasses the group check",
+      "kind": "proposition",
+      "tags": [
+        "version_bound"
+      ],
+      "span_ids": [
+        "s0037"
+      ],
+      "faithfulness": "unchecked",
+      "needed": null,
+      "scaffolding": null,
+      "conflict": null,
+      "conflict_why": null,
+      "outcome": {
+        "lenient": "redundant",
+        "strict": "added"
+      },
+      "category": null
+    },
+    {
+      "id": "ac322a36fa3",
+      "statement": "Use --shm-size=16g (or --ipc=host) for sglang because its scheduler uses shared memory more aggressively than vLLM.",
+      "question": "What shared memory setting should an sglang container use, and why?",
+      "answer": "`--shm-size=16g` (or `--ipc=host`); sglang's scheduler uses shared memory more aggressively than vLLM",
+      "kind": "proposition",
+      "tags": [],
+      "span_ids": [
+        "s0040"
+      ],
+      "faithfulness": "unchecked",
+      "needed": null,
+      "scaffolding": null,
+      "conflict": null,
+      "conflict_why": null,
+      "outcome": {
+        "lenient": "redundant",
+        "strict": "added"
+      },
+      "category": null
+    },
+    {
+      "id": "a09696f76cf",
+      "statement": "Do not use --rm for the sglang server container, because a container that dies during init takes its log with it; remove it explicitly at cleanup instead.",
+      "question": "Why should the sglang server container not be run with `--rm`?",
+      "answer": "A container that dies during init takes its log (the whole diagnosis) with it; remove it explicitly at cleanup instead",
+      "kind": "contract",
+      "tags": [
+        "negative_constraint",
+        "procedural"
+      ],
+      "span_ids": [
+        "s0047"
+      ],
+      "faithfulness": "unchecked",
+      "needed": null,
+      "scaffolding": null,
+      "conflict": null,
+      "conflict_why": null,
+      "outcome": {
+        "lenient": "redundant",
+        "strict": "added"
+      },
+      "category": null
+    },
+    {
+      "id": "adc58ce8005",
+      "statement": "The readiness loop exits when the server is ready, when the container dies, or at the 120 s deadline.",
+      "question": "Under what conditions does the SGLang XPU readiness polling loop exit?",
+      "answer": "When the server is ready, when the container dies, or at the 120 s deadline.",
+      "kind": "proposition",
+      "tags": [
+        "procedural"
+      ],
+      "span_ids": [
+        "s0053",
+        "s0074"
+      ],
+      "faithfulness": "unchecked",
+      "needed": null,
+      "scaffolding": null,
+      "conflict": null,
+      "conflict_why": null,
+      "outcome": {
+        "lenient": "added",
+        "strict": "added"
+      },
+      "category": null
+    },
+    {
+      "id": "a3f9015c70c",
+      "statement": "The smoke test validates the content of the response, not just HTTP 200.",
+      "question": "Is an HTTP 200 response sufficient for the SGLang XPU smoke test to pass?",
+      "answer": "No. The smoke test validates the content, not just HTTP 200.",
+      "kind": "contract",
+      "tags": [
+        "negative_constraint"
+      ],
+      "span_ids": [
+        "s0053"
+      ],
+      "faithfulness": "unchecked",
+      "needed": null,
+      "scaffolding": null,
+      "conflict": null,
+      "conflict_why": null,
+      "outcome": {
+        "lenient": "added",
+        "strict": "added"
+      },
+      "category": null
+    },
+    {
+      "id": "a4f42fbe5b8",
+      "statement": "The 120 s readiness cap is ample for a small model.",
+      "question": "Is the 120 s readiness deadline in the SGLang XPU verify block sufficient for a small model?",
+      "answer": "Yes, it is ample for a small model.",
+      "kind": "proposition",
+      "tags": [],
+      "span_ids": [
+        "s0054"
+      ],
+      "faithfulness": "unchecked",
+      "needed": null,
+      "scaffolding": null,
+      "conflict": null,
+      "conflict_why": null,
+      "outcome": {
+        "lenient": "added",
+        "strict": "still_missing"
+      },
+      "category": null
+    },
+    {
+      "id": "af6497ac2f8",
+      "statement": "When libfabric binds an unreachable interface, the server reports ready but the first request never returns.",
+      "question": "What is the symptom when libfabric binds an unreachable interface in SGLang XPU TP?",
+      "answer": "The server is ready, but the first request never returns.",
+      "kind": "proposition",
+      "tags": [
+        "rare_critical"
+      ],
+      "span_ids": [
+        "s0062"
+      ],
+      "faithfulness": "unchecked",
+      "needed": null,
+      "scaffolding": null,
+      "conflict": null,
+      "conflict_why": null,
+      "outcome": {
+        "lenient": "added",
+        "strict": "added"
+      },
+      "category": null
+    },
+    {
+      "id": "a1a12c676b6",
+      "statement": "Discover available XPUs and validate the requested TP degree before launching.",
+      "question": "What should be done before launching SGLang with TP on Intel XPU?",
+      "answer": "Discover available XPUs and validate the requested TP degree.",
+      "kind": "contract",
+      "tags": [
+        "procedural"
+      ],
+      "span_ids": [
+        "s0069"
+      ],
+      "faithfulness": "unchecked",
+      "needed": null,
+      "scaffolding": null,
+      "conflict": null,
+      "conflict_why": null,
+      "outcome": {
+        "lenient": "redundant",
+        "strict": "added"
+      },
+      "category": null
+    },
+    {
+      "id": "a4928a571a7",
+      "statement": "The SGLang server args for XPU TP are `--device xpu --tp \"$TP\" --attention-backend intel_xpu --disable-overlap-schedule --page-size 64 --host 0.0.0.0 --port 30000`.",
+      "question": "Which `sglang.launch_server` arguments are used for tensor-parallel serving on Intel XPU?",
+      "answer": "`--device xpu --tp \"$TP\" --attention-backend intel_xpu --disable-overlap-schedule --page-size 64 --host 0.0.0.0 --port 30000`",
+      "kind": "proposition",
+      "tags": [
+        "version_bound"
+      ],
+      "span_ids": [
+        "s0072"
+      ],
+      "faithfulness": "unchecked",
+      "needed": null,
+      "scaffolding": null,
+      "conflict": null,
+      "conflict_why": null,
+      "outcome": {
+        "lenient": "redundant",
+        "strict": "added"
+      },
+      "category": null
+    },
+    {
+      "id": "a2445c4d6cd",
+      "statement": "SGLang should be given `--device xpu` explicitly because it doesn't auto-detect XPU as cleanly as vLLM does.",
+      "question": "Why should `--device xpu` be passed explicitly to SGLang on Intel XPU?",
+      "answer": "SGLang doesn't auto-detect XPU as cleanly as vLLM does.",
+      "kind": "proposition",
+      "tags": [
+        "public"
+      ],
+      "span_ids": [
+        "s0081"
+      ],
+      "faithfulness": "unchecked",
+      "needed": null,
+      "scaffolding": null,
+      "conflict": null,
+      "conflict_why": null,
+      "outcome": {
+        "lenient": "redundant",
+        "strict": "added"
+      },
+      "category": null
+    },
+    {
+      "id": "a5a94ef66e9",
+      "statement": "`--trust-remote-code` is a security opt-in that permits arbitrary Python from the model repo to run in the engine.",
+      "question": "What does SGLang's `--trust-remote-code` flag permit?",
+      "answer": "Arbitrary Python from the model repo to run in the engine; it is a security opt-in.",
+      "kind": "proposition",
+      "tags": [
+        "public"
+      ],
+      "span_ids": [
+        "s0086"
+      ],
+      "faithfulness": "unchecked",
+      "needed": null,
+      "scaffolding": null,
+      "conflict": null,
+      "conflict_why": null,
+      "outcome": {
+        "lenient": "redundant",
+        "strict": "redundant"
+      },
+      "category": null
+    },
+    {
+      "id": "a98fdf566ce",
+      "statement": "With `fp8` quantization in SGLang on XPU, the KV cache stays BF16 unless `--kv-cache-dtype fp8_e4m3` is set.",
+      "question": "With `fp8` quantization in SGLang on XPU, what dtype is the KV cache, and how do you change it?",
+      "answer": "It stays BF16 unless `--kv-cache-dtype fp8_e4m3` is set.",
+      "kind": "edge",
+      "tags": [
+        "public"
+      ],
+      "span_ids": [
+        "s0091"
+      ],
+      "faithfulness": "unchecked",
+      "needed": null,
+      "scaffolding": null,
+      "conflict": null,
+      "conflict_why": null,
+      "outcome": {
+        "lenient": "redundant",
+        "strict": "added"
+      },
+      "category": null
+    },
+    {
+      "id": "a89dd14d6ee",
+      "statement": "XPU graph capture gives less launch overhead but slower startup.",
+      "question": "What is the trade-off of enabling XPU graph capture in SGLang?",
+      "answer": "Less launch overhead, slower startup.",
+      "kind": "proposition",
+      "tags": [
+        "public"
+      ],
+      "span_ids": [
+        "s0098"
+      ],
+      "faithfulness": "unchecked",
+      "needed": null,
+      "scaffolding": null,
+      "conflict": null,
+      "conflict_why": null,
+      "outcome": {
+        "lenient": "redundant",
+        "strict": "redundant"
+      },
+      "category": null
+    },
+    {
+      "id": "a0319d2f3df",
+      "statement": "NEXTN / MTP speculative decoding crashes on the SGLang XPU image.",
+      "question": "Does NEXTN / MTP speculative decoding work on the SGLang XPU image?",
+      "answer": "No, it crashes on this image.",
+      "kind": "proposition",
+      "tags": [
+        "negative_constraint",
+        "version_bound",
+        "rare_critical"
+      ],
+      "span_ids": [
+        "s0104"
+      ],
+      "faithfulness": "unchecked",
+      "needed": null,
+      "scaffolding": null,
+      "conflict": null,
+      "conflict_why": null,
+      "outcome": {
+        "lenient": "added",
+        "strict": "added"
+      },
+      "category": null
+    },
+    {
+      "id": "a3e16a4e1a9",
+      "statement": "The image used is lmsysorg/sglang:v0.5.20-xpu.",
+      "question": "What Docker image tag is used for SGLang on XPU?",
+      "answer": "lmsysorg/sglang:v0.5.20-xpu",
+      "kind": "proposition",
+      "tags": [
+        "version_bound"
+      ],
+      "span_ids": [
+        "s0112"
+      ],
+      "faithfulness": "unchecked",
+      "needed": null,
+      "scaffolding": null,
+      "conflict": null,
+      "conflict_why": null,
+      "outcome": {
+        "lenient": "added",
+        "strict": "added"
+      },
+      "category": null
+    },
+    {
+      "id": "ab5d33327dd",
+      "statement": "Inspect a conflicting container first with `docker ps -a --filter name=sglang-xpu`.",
+      "question": "What command inspects an existing sglang-xpu container on a name conflict?",
+      "answer": "`docker ps -a --filter name=sglang-xpu`",
+      "kind": "example",
+      "tags": [
+        "procedural"
+      ],
+      "span_ids": [
+        "s0115"
+      ],
+      "faithfulness": "unchecked",
+      "needed": null,
+      "scaffolding": null,
+      "conflict": null,
+      "conflict_why": null,
+      "outcome": {
+        "lenient": "redundant",
+        "strict": "added"
+      },
+      "category": null
+    },
+    {
+      "id": "a2618c552c2",
+      "statement": "`RuntimeError: NCCL` on SGLang XPU is usually a --tp / ZE_AFFINITY_MASK mismatch.",
+      "question": "What usually causes `RuntimeError: NCCL` on SGLang XPU?",
+      "answer": "A `--tp` / `ZE_AFFINITY_MASK` mismatch.",
+      "kind": "edge",
+      "tags": [],
+      "span_ids": [
+        "s0120"
+      ],
+      "faithfulness": "unchecked",
+      "needed": null,
+      "scaffolding": null,
+      "conflict": null,
+      "conflict_why": null,
+      "outcome": {
+        "lenient": "added",
+        "strict": "added"
+      },
+      "category": null
+    },
+    {
+      "id": "aa66f583d5d",
+      "statement": "FI_TCP_IFACE=lo pins libfabric, oneCCL's OFI transport, to the loopback interface.",
+      "question": "What does setting FI_TCP_IFACE=lo do for oneCCL?",
+      "answer": "It pins libfabric (oneCCL's OFI transport) to the loopback interface.",
+      "kind": "proposition",
+      "tags": [
+        "public"
+      ],
+      "span_ids": [
+        "s0128"
+      ],
+      "faithfulness": "unchecked",
+      "needed": null,
+      "scaffolding": null,
+      "conflict": null,
+      "conflict_why": null,
+      "outcome": {
+        "lenient": "redundant",
+        "strict": "redundant"
+      },
+      "category": null
+    },
+    {
+      "id": "a9c152e7a56",
+      "statement": "SYCL_UR_USE_LEVEL_ZERO_V2=0 is not needed with this image; device discovery was verified without it.",
+      "question": "Is SYCL_UR_USE_LEVEL_ZERO_V2=0 required with the official SGLang XPU image?",
+      "answer": "No; device discovery was verified without it.",
+      "kind": "edge",
+      "tags": [
+        "negative_constraint",
+        "version_bound",
+        "evidence"
+      ],
+      "span_ids": [
+        "s0133"
+      ],
+      "faithfulness": "unchecked",
+      "needed": null,
+      "scaffolding": null,
+      "conflict": null,
+      "conflict_why": null,
+      "outcome": {
+        "lenient": "added",
+        "strict": "added"
+      },
+      "category": null
+    },
+    {
+      "id": "ae4ca69701a",
+      "statement": "SGLang XPU docs are at https://docs.sglang.io/docs/hardware-platforms/xpu.",
+      "question": "Where are the official SGLang XPU docs?",
+      "answer": "https://docs.sglang.io/docs/hardware-platforms/xpu",
+      "kind": "proposition",
+      "tags": [
+        "public",
+        "routing"
+      ],
+      "span_ids": [
+        "s0144"
+      ],
+      "faithfulness": "unchecked",
+      "needed": null,
+      "scaffolding": null,
+      "conflict": null,
+      "conflict_why": null,
+      "outcome": {
+        "lenient": "added",
+        "strict": "added"
+      },
+      "category": null
+    }
+  ]
+}

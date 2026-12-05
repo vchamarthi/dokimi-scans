@@ -1,0 +1,9 @@
+usage: dokimi tasks [-h] {harnesses,run} ...
+
+positional arguments:
+  {harnesses,run}
+    harnesses      List known coding harness aliases [free]
+    run            Run selected tasks through one or more harnesses [paid]
+
+options:
+  -h, --help       show this help message and exit

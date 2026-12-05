@@ -1,0 +1,18 @@
+usage: dokimi report [-h]
+                     {eval,generate,model-compare,summary,opportunities} ...
+
+positional arguments:
+  {eval,generate,model-compare,summary,opportunities}
+    eval                Generate quality report from eval JSON (dynamic vs
+                        static breakdown) [free]
+    generate            Generate comprehensive report from eval results [free]
+    model-compare       Compare multiple model runs over a common question set
+                        and write a Markdown report [free]
+    summary             Merge cli_output.v1 documents (files or directories of
+                        *.json) into one summary [free]
+    opportunities       Rank novelty, repo, catalog, judge-validity and
+                        llms.txt findings into a queue of fixes (no model
+                        calls) [free]
+
+options:
+  -h, --help            show this help message and exit

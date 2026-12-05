@@ -1,0 +1,48 @@
+{
+  "schema_version": "cli_output.v1",
+  "kind": "repo budget",
+  "run_id": "20261202T220118Z-4a839c72",
+  "status": "complete",
+  "verdict": null,
+  "reason": null,
+  "error": null,
+  "summary": {
+    "dokimi_version": "0.2.0"
+  },
+  "subjects": [],
+  "artifacts": null,
+  "cost": {
+    "spent_usd": 0.0,
+    "cap_usd": null,
+    "remaining_usd": null,
+    "estimate_kind": null,
+    "calls": 0,
+    "priced": null
+  },
+  "limits": [],
+  "next": [],
+  "data": {
+    "schema_version": "repo_budget.v1",
+    "run_id": "20261202T220118Z-4a839c72",
+    "dokimi_version": "0.2.0",
+    "tree": "/tmp/task5/microsoft__typescript-skills",
+    "entries": [
+      {
+        "path": "AGENTS.md",
+        "kind": "guidance",
+        "when": "start",
+        "chars": 916
+      }
+    ],
+    "totals": {
+      "start": 916,
+      "lazy": 0,
+      "on demand": 0,
+      "off": 0
+    },
+    "skills": 0,
+    "duplicate_skills": [],
+    "mcp_servers": [],
+    "warnings": []
+  }
+}

@@ -1,0 +1,224 @@
+{
+ "queries": [
+  {
+   "query_id": "ai-inference-deploy-0",
+   "text": "Deploy model qwen?",
+   "expected_skill": "ai-inference-deploy"
+  },
+  {
+   "query_id": "ai-inference-deploy-1",
+   "text": "I need to serve a model on my Arc Pro and the workload reuses the same long system prompt on every request, so prefix caching matters. Which skill do I use?",
+   "expected_skill": "ai-inference-deploy"
+  },
+  {
+   "query_id": "ai-inference-deploy-2",
+   "text": "I have a GGUF file and an Intel GPU. How do I get it serving?",
+   "expected_skill": "ai-inference-deploy"
+  },
+  {
+   "query_id": "ai-inference-deploy-3",
+   "text": "How do I deploy Llama 3.1 8B on my Intel Arc GPU on Windows?",
+   "expected_skill": "ai-inference-deploy"
+  },
+  {
+   "query_id": "ai-inference-deploy-4",
+   "text": "Can I run a 70B model on Intel's Crescent Island GPU, and how much memory would I need?",
+   "expected_skill": "ai-inference-deploy"
+  },
+  {
+   "query_id": "ai-inference-deploy-5",
+   "text": "Someone told me to run vllm-xpu-run on my Arc B580. What is an XPU, and do I need to get one?",
+   "expected_skill": "ai-inference-deploy"
+  },
+  {
+   "query_id": "ai-inference-deploy-6",
+   "text": "I want to run a chat model on the Intel graphics card in my desktop. Where do I start?",
+   "expected_skill": "ai-inference-deploy"
+  },
+  {
+   "query_id": "ai-inference-deploy-7",
+   "text": "My vLLM server is already up on my Intel GPU. How fast is it?",
+   "expected_skill": "ai-inference-deploy"
+  },
+  {
+   "query_id": "ai-inference-deploy-8",
+   "text": "I want an OpenAI-compatible endpoint for a small chat model on my Core Ultra laptop's built-in GPU, on Linux.",
+   "expected_skill": "ai-inference-deploy"
+  },
+  {
+   "query_id": "ai-inference-deploy-9",
+   "text": "I'm on Windows 11 with Intel Arc graphics and want to serve a model. The GPU query printed this: {\"devices\": [{\"index\": 0, \"name\": \"Intel(R) Arc(TM) B390 GPU\", \"memory_bytes\": null, \"unified_memory\": true, \"class\": \"igpu\"}], \"mem_available_bytes\": null}. Will a 14B model fit?",
+   "expected_skill": "ai-inference-deploy"
+  },
+  {
+   "query_id": "dpnp-interop-0",
+   "text": "I compute features with dpnp and pass them straight to LinearRegression().fit(), which raises a type error about ndarray. What is the fix, and is there anything Intel-specific that helps the training itself?",
+   "expected_skill": "dpnp-interop"
+  },
+  {
+   "query_id": "dpnp-interop-1",
+   "text": "I have a dpnp array x and I need a torch tensor from it, and later I need to bring a torch tensor back into dpnp. What are the two conversions?",
+   "expected_skill": "dpnp-interop"
+  },
+  {
+   "query_id": "dpnp-interop-2",
+   "text": "My mixed pipeline reads a CSV with pandas, normalizes with dpnp, and feeds a PyTorch model. It is slower than the all-NumPy version it replaced, even though the normalization itself got faster. Why, and how should the pipeline be arranged?",
+   "expected_skill": "dpnp-interop"
+  },
+  {
+   "query_id": "dpnp-io-0",
+   "text": "I want to save a dpnp array to a .npy file and load it back later. What is the dpnp equivalent of numpy.save?",
+   "expected_skill": "dpnp-io"
+  },
+  {
+   "query_id": "dpnp-io-1",
+   "text": "I have a 50 GB .npy file and a machine with 16 GB of RAM. I need to apply an element-wise transform with dpnp and write the result to another .npy file. How do I structure this?",
+   "expected_skill": "dpnp-io"
+  },
+  {
+   "query_id": "dpnp-io-2",
+   "text": "My dpnp pipeline produces 50 million float64 values in stages and the whole result does not fit in memory at once. How do I write it to an HDF5 file as it is produced?",
+   "expected_skill": "dpnp-io"
+  },
+  {
+   "query_id": "dpnp-linalg-fft-0",
+   "text": "I ported an FFT step from numpy.fft.fft to dpnp.fft.fft and my regression test now fails: the outputs differ in the last few digits. Is dpnp's FFT wrong?",
+   "expected_skill": "dpnp-linalg-fft"
+  },
+  {
+   "query_id": "dpnp-linalg-fft-1",
+   "text": "I need a matrix exponential in the middle of a dpnp linear algebra pipeline, but dpnp.linalg has no expm. What should I do?",
+   "expected_skill": "dpnp-linalg-fft"
+  },
+  {
+   "query_id": "dpnp-linalg-fft-2",
+   "text": "I have to solve ten thousand independent 100x100 linear systems with dpnp. My current code loops over them and calls dpnp.linalg.solve once per system, and it is slow. What should I change, and how do I time the improvement honestly?",
+   "expected_skill": "dpnp-linalg-fft"
+  },
+  {
+   "query_id": "dpnp-memory-0",
+   "text": "My dpnp script builds one array from a 60 GB dataset and dies with an allocation failure on the GPU. How do I find out how much room the device actually has, and how should I restructure the job?",
+   "expected_skill": "dpnp-memory"
+  },
+  {
+   "query_id": "dpnp-memory-1",
+   "text": "Memory use of my dpnp process climbs steadily inside a loop that computes dpnp.add(a, b) ten thousand times, and eventually the run fails. What is allocating, and how do I stop it?",
+   "expected_skill": "dpnp-memory"
+  },
+  {
+   "query_id": "dpnp-memory-2",
+   "text": "The same dpnp code is fast on my workstation and slow in CI, and I suspect it is not running on a GPU there. How do I confirm which device an array is on, list what is visible, and pin execution to a specific device?",
+   "expected_skill": "dpnp-memory"
+  },
+  {
+   "query_id": "dpnp-migration-0",
+   "text": "I am porting a script to dpnp. Does dpnp support numpy.polynomial.polyfit and numpy.unique with return_counts?",
+   "expected_skill": "dpnp-migration"
+  },
+  {
+   "query_id": "dpnp-migration-1",
+   "text": "My CuPy code calls cupy.cuda.Device(0).use() at startup and then allocates arrays. What is the dpnp equivalent?",
+   "expected_skill": "dpnp-migration"
+  },
+  {
+   "query_id": "dpnp-migration-2",
+   "text": "To be safe I wrapped every dpnp call in my inner loop in try/except and fall back to numpy on failure. The port runs correctly now. Is this the right structure?",
+   "expected_skill": "dpnp-migration"
+  },
+  {
+   "query_id": "dpnp-quickstart-0",
+   "text": "I replaced numpy.unique(arr, sorted=False) with dpnp.unique(arr, sorted=False) in production code and got TypeError: unexpected keyword argument 'sorted'. How should I check API compatibility before migration, and what is the recommended fallback for unsupported parameters?",
+   "expected_skill": "dpnp-quickstart"
+  },
+  {
+   "query_id": "dpnp-quickstart-1",
+   "text": "My dpnp code works on my workstation with a GPU but crashes on a cloud VM with 'Default device is unavailable'. How do I check which device dpnp will use, force CPU, and handle environments where no GPU exists?",
+   "expected_skill": "dpnp-quickstart"
+  },
+  {
+   "query_id": "dpnp-quickstart-2",
+   "text": "I have a 500-element NumPy array processed inside a loop. Will switching to dpnp make it faster on my Intel laptop?",
+   "expected_skill": "dpnp-quickstart"
+  },
+  {
+   "query_id": "dpnp-random-0",
+   "text": "I set numpy.random.seed(42) and dpnp.random.seed(42) and the two randn calls give completely different numbers. Which one is broken, and how do I make them match?",
+   "expected_skill": "dpnp-random"
+  },
+  {
+   "query_id": "dpnp-random-1",
+   "text": "dpnp.random has no dirichlet, but I need Dirichlet samples feeding a dpnp computation. What is the right way to handle this?",
+   "expected_skill": "dpnp-random"
+  },
+  {
+   "query_id": "dpnp-random-2",
+   "text": "For reproducibility I call dpnp.random.seed(0) at the top of every iteration of my training loop before drawing a noise batch. Is that a good idea?",
+   "expected_skill": "dpnp-random"
+  },
+  {
+   "query_id": "dpnp-troubleshooting-0",
+   "text": "One code path calls dpnp.unique and raises NotImplementedError on my release. I was going to guard every dpnp call with hasattr(dpnp, name) before calling it. Is that the right guard, and what should the fallback be?",
+   "expected_skill": "dpnp-troubleshooting"
+  },
+  {
+   "query_id": "dpnp-troubleshooting-1",
+   "text": "import dpnp fails on a fresh machine with ImportError: libsycl.so.9: cannot open shared object file. The package is installed and pip shows it. What is missing and how do I fix it?",
+   "expected_skill": "dpnp-troubleshooting"
+  },
+  {
+   "query_id": "dpnp-troubleshooting-2",
+   "text": "On a build server dpctl.get_devices() returns an empty list and my dpnp code behaves differently than on my laptop. How do I pin execution to the CPU while I debug, both from Python and from the environment?",
+   "expected_skill": "dpnp-troubleshooting"
+  },
+  {
+   "query_id": "mkl-extension-advisor-0",
+   "text": "How do I tell whether numpy's FFT calls in this environment are actually going through mkl_fft? Is mkl_fft.is_patched() returning False enough to say they are not?",
+   "expected_skill": "mkl-extension-advisor"
+  },
+  {
+   "query_id": "mkl-extension-advisor-1",
+   "text": "My simulation draws everything through rng = np.random.default_rng(0) and calls rng.normal and rng.integers in a hot loop. Will installing and patching mkl_random help it?",
+   "expected_skill": "mkl-extension-advisor"
+  },
+  {
+   "query_id": "mkl-extension-advisor-2",
+   "text": "mkl_fft is installed but mkl_fft.interfaces.scipy_fft does not exist, so I cannot register the SciPy FFT backend. Nothing raises, the attribute is just absent. What is wrong with this environment?",
+   "expected_skill": "mkl-extension-advisor"
+  },
+  {
+   "query_id": "onetbb-quickstart-0",
+   "text": "I wrote oneapi::tbb::parallel_for over a range and my lambda takes a size_t index, but it will not compile. Show me a correct parallel_for that writes out[i] = f(in[i]) for i in 0..n.",
+   "expected_skill": "onetbb-quickstart"
+  },
+  {
+   "query_id": "onetbb-quickstart-1",
+   "text": "I am summing a large std::vector<double> inside a oneTBB parallel_for and accumulating into one double captured by reference. The result changes between runs. What is the correct oneTBB way to do this?",
+   "expected_skill": "onetbb-quickstart"
+  },
+  {
+   "query_id": "onetbb-quickstart-2",
+   "text": "How do I link oneTBB into my CMake project, and why might find_package fail on a machine where oneTBB is installed?",
+   "expected_skill": "onetbb-quickstart"
+  },
+  {
+   "query_id": "openvino-gpu-run-0",
+   "text": "Give me the docker command to serve OpenVINO/Qwen3-8B-int4-ov with OpenVINO Model Server on my Intel laptop GPU.",
+   "expected_skill": "openvino-gpu-run"
+  },
+  {
+   "query_id": "openvino-gpu-run-1",
+   "text": "I want to serve meta-llama/Llama-3.2-1B-Instruct with OVMS. It's a normal Hugging Face model, not an OpenVINO one.",
+   "expected_skill": "openvino-gpu-run"
+  },
+  {
+   "query_id": "openvino-gpu-run-2",
+   "text": "The OVMS container is up and /v1/models answers. Am I done?",
+   "expected_skill": "openvino-gpu-run"
+  },
+  {
+   "query_id": "openvino-gpu-run-3",
+   "text": "I started ovms.exe on my Windows laptop with --target_device GPU and the chat endpoint answers. How do I know it's really on the GPU?",
+   "expected_skill": "openvino-gpu-run"
+  }
+ ]
+}

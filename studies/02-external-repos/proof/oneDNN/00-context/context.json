@@ -1,0 +1,84 @@
+{
+ "repo": "oneDNN",
+ "upstream": "uxlfoundation/oneDNN",
+ "pinned_sha": "fd5c79d5d77c29fdfe152a3dd4f9ba68bc882cd1",
+ "pinned_date": "2026-12-01T10:50:48-08:00",
+ "tracked_files": 5702,
+ "top_extensions": [
+  [
+   ".hpp",
+   1796
+  ],
+  [
+   ".cpp",
+   1561
+  ],
+  [
+   "(none)",
+   749
+  ],
+  [
+   ".S",
+   325
+  ],
+  [
+   ".json",
+   289
+  ],
+  [
+   ".md",
+   265
+  ],
+  [
+   ".h",
+   203
+  ],
+  [
+   ".txt",
+   77
+  ],
+  [
+   ".cl",
+   72
+  ],
+  [
+   ".in",
+   69
+  ]
+ ],
+ "test_files": 1601,
+ "ci_workflows": [
+  ".github/workflows/ci-aarch64.yml",
+  ".github/workflows/ci-riscv.yml",
+  ".github/workflows/codeql.yml",
+  ".github/workflows/coverity.yml",
+  ".github/workflows/dispatch-test-pt.yml",
+  ".github/workflows/doc-build.yml",
+  ".github/workflows/labeler.yml",
+  ".github/workflows/nightly-aarch64.yml",
+  ".github/workflows/openssf-scorecard.yml",
+  ".github/workflows/performance-aarch64.yml",
+  ".github/workflows/pr-linter.yml",
+  ".github/workflows/release-binaries.yml",
+  ".github/workflows/weekly-riscv.yml"
+ ],
+ "build_files": [
+  "CMakeLists.txt",
+  "examples/CMakeLists.txt",
+  "pyproject.toml",
+  "src/CMakeLists.txt",
+  "tests/CMakeLists.txt"
+ ],
+ "guidance_files": [],
+ "guidance_total_bytes": 0,
+ "commits_since_2026-09-01": 1258,
+ "ai_credited_commits": 25,
+ "reach_runs_per_harness": null,
+ "free_check_exit_codes": {
+  "scan": 0,
+  "inspect": 0,
+  "budget": 0,
+  "reach-dryrun-claude": 1,
+  "reach-dryrun-codex": 1
+ }
+}

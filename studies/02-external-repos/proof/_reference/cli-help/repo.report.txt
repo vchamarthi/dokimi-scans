@@ -1,0 +1,11 @@
+usage: dokimi repo report [-h] [--json] [--hits] batch_dir
+
+positional arguments:
+  batch_dir   <out>/<batch> of `repo run`
+
+options:
+  -h, --help  show this help message and exit
+  --json      Print cli_output.v1 on stdout (the summary under data)
+  --hits      Instead of the table: each (thread, finding) pair that credited
+              a dokimi:review_replay thread, by task, arm, model and rep
+              (grade.json details.matches)

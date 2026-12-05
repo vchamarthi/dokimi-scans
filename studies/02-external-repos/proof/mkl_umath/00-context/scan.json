@@ -1,0 +1,1924 @@
+{
+  "schema_version": "cli_output.v1",
+  "kind": "repo scan",
+  "run_id": "20261201T195526Z-39178e30",
+  "status": "complete",
+  "verdict": null,
+  "reason": null,
+  "error": null,
+  "summary": {
+    "dokimi_version": "0.2.0",
+    "claims": {
+      "ok": 161,
+      "unresolved": 8,
+      "fail": 0,
+      "total": 169
+    },
+    "files": 9,
+    "adapters": "pre-commit"
+  },
+  "subjects": [
+    {
+      "subject": ".github/AGENTS.md",
+      "verdict": null,
+      "findings": [
+        {
+          "level": "warn",
+          "code": "scan-warning",
+          "message": "guidance glob matches no file: **/CLAUDE.md",
+          "file": null,
+          "line": null
+        },
+        {
+          "level": "warn",
+          "code": "scan-warning",
+          "message": "guidance glob matches no file: .github/instructions/*.md",
+          "file": null,
+          "line": null
+        }
+      ]
+    },
+    {
+      "subject": ".github/copilot-instructions.md",
+      "verdict": null,
+      "findings": []
+    },
+    {
+      "subject": "AGENTS.md",
+      "verdict": null,
+      "findings": []
+    },
+    {
+      "subject": "_vendored/AGENTS.md",
+      "verdict": null,
+      "findings": []
+    },
+    {
+      "subject": "benchmarks/AGENTS.md",
+      "verdict": null,
+      "findings": []
+    },
+    {
+      "subject": "conda-recipe/AGENTS.md",
+      "verdict": null,
+      "findings": []
+    },
+    {
+      "subject": "mkl_umath/AGENTS.md",
+      "verdict": null,
+      "findings": []
+    },
+    {
+      "subject": "mkl_umath/src/AGENTS.md",
+      "verdict": null,
+      "findings": []
+    },
+    {
+      "subject": "mkl_umath/tests/AGENTS.md",
+      "verdict": null,
+      "findings": []
+    }
+  ],
+  "artifacts": null,
+  "cost": {
+    "spent_usd": 0.0,
+    "cap_usd": null,
+    "remaining_usd": null,
+    "estimate_kind": null,
+    "calls": 0,
+    "priced": null
+  },
+  "limits": [],
+  "next": [
+    {
+      "argv": [
+        "dokimi",
+        "repo",
+        "budget",
+        "<checkouts>/mkl_umath"
+      ],
+      "why": "Count the characters of guidance this source loads at the start of a session.",
+      "spends": false,
+      "est_usd": 0,
+      "kind": "sequence"
+    }
+  ],
+  "data": {
+    "schema_version": "repo_readiness.v1",
+    "run_id": "20261201T195526Z-39178e30",
+    "dokimi_version": "0.2.0",
+    "repo": {
+      "id": "mkl_umath",
+      "tree": "<checkouts>/mkl_umath",
+      "sha": null,
+      "manifest": "<default>"
+    },
+    "files": [
+      ".github/AGENTS.md",
+      ".github/copilot-instructions.md",
+      "AGENTS.md",
+      "_vendored/AGENTS.md",
+      "benchmarks/AGENTS.md",
+      "conda-recipe/AGENTS.md",
+      "mkl_umath/AGENTS.md",
+      "mkl_umath/src/AGENTS.md",
+      "mkl_umath/tests/AGENTS.md"
+    ],
+    "adapters": [
+      "pre-commit"
+    ],
+    "adapters_detected": true,
+    "counts": {
+      "ok": 161,
+      "unresolved": 8,
+      "fail": 0,
+      "total": 169
+    },
+    "by_source": {
+      "framework": {
+        "ok": 161,
+        "unresolved": 8,
+        "fail": 0,
+        "total": 169
+      },
+      "repository": null
+    },
+    "by_kind": {
+      "identifier": {
+        "ok": 14,
+        "unresolved": 0,
+        "fail": 0,
+        "total": 14
+      },
+      "path": {
+        "ok": 147,
+        "unresolved": 8,
+        "fail": 0,
+        "total": 155
+      }
+    },
+    "by_file": {
+      ".github/AGENTS.md": {
+        "ok": 24,
+        "unresolved": 0,
+        "fail": 0,
+        "total": 24
+      },
+      ".github/copilot-instructions.md": {
+        "ok": 15,
+        "unresolved": 0,
+        "fail": 0,
+        "total": 15
+      },
+      "AGENTS.md": {
+        "ok": 48,
+        "unresolved": 2,
+        "fail": 0,
+        "total": 50
+      },
+      "_vendored/AGENTS.md": {
+        "ok": 5,
+        "unresolved": 1,
+        "fail": 0,
+        "total": 6
+      },
+      "benchmarks/AGENTS.md": {
+        "ok": 15,
+        "unresolved": 1,
+        "fail": 0,
+        "total": 16
+      },
+      "conda-recipe/AGENTS.md": {
+        "ok": 14,
+        "unresolved": 0,
+        "fail": 0,
+        "total": 14
+      },
+      "mkl_umath/AGENTS.md": {
+        "ok": 21,
+        "unresolved": 3,
+        "fail": 0,
+        "total": 24
+      },
+      "mkl_umath/src/AGENTS.md": {
+        "ok": 14,
+        "unresolved": 1,
+        "fail": 0,
+        "total": 15
+      },
+      "mkl_umath/tests/AGENTS.md": {
+        "ok": 5,
+        "unresolved": 0,
+        "fail": 0,
+        "total": 5
+      }
+    },
+    "static": null,
+    "typecheck": null,
+    "warnings": [
+      "guidance glob matches no file: **/CLAUDE.md",
+      "guidance glob matches no file: .github/instructions/*.md"
+    ],
+    "incomplete": false,
+    "incomplete_reasons": [],
+    "scan_config": {
+      "source": null,
+      "identifiers": "unresolved",
+      "identifiers_demoted": 0,
+      "ignore": [],
+      "errors": []
+    },
+    "claims": [
+      {
+        "file": ".github/AGENTS.md",
+        "line": 6,
+        "kind": "path",
+        "claim": "intel-ci.yml",
+        "status": "ok_basename",
+        "why": "bare name; 1 match(es), e.g. .github/workflows/intel-ci.yml",
+        "ctx": "- `intel-ci.yml` \u2014 builds and tests the conda packages of `conda-recipe/` and",
+        "source": "framework"
+      },
+      {
+        "file": ".github/AGENTS.md",
+        "line": 6,
+        "kind": "path",
+        "claim": "conda-recipe/",
+        "status": "ok",
+        "why": "conda-recipe",
+        "ctx": "- `intel-ci.yml` \u2014 builds and tests the conda packages of `conda-recipe/` and",
+        "source": "framework"
+      },
+      {
+        "file": ".github/AGENTS.md",
+        "line": 8,
+        "kind": "path",
+        "claim": "pyproject.toml",
+        "status": "ok",
+        "why": "pyproject.toml",
+        "ctx": "`pyproject.toml` declare (`ci/matrix.py`); see `ci/README.md`",
+        "source": "framework"
+      },
+      {
+        "file": ".github/AGENTS.md",
+        "line": 8,
+        "kind": "path",
+        "claim": "ci/matrix.py",
+        "status": "ok",
+        "why": "ci/matrix.py",
+        "ctx": "`pyproject.toml` declare (`ci/matrix.py`); see `ci/README.md`",
+        "source": "framework"
+      },
+      {
+        "file": ".github/AGENTS.md",
+        "line": 8,
+        "kind": "path",
+        "claim": "ci/README.md",
+        "status": "ok",
+        "why": "ci/README.md",
+        "ctx": "`pyproject.toml` declare (`ci/matrix.py`); see `ci/README.md`",
+        "source": "framework"
+      },
+      {
+        "file": ".github/AGENTS.md",
+        "line": 9,
+        "kind": "path",
+        "claim": "build_pip.yml",
+        "status": "ok_basename",
+        "why": "bare name; 1 match(es), e.g. .github/workflows/build_pip.yml",
+        "ctx": "- `build_pip.yml` \u2014 editable pip build and test with `icx`, including",
+        "source": "framework"
+      },
+      {
+        "file": ".github/AGENTS.md",
+        "line": 11,
+        "kind": "path",
+        "claim": "build-with-clang.yml",
+        "status": "ok_basename",
+        "why": "bare name; 1 match(es), e.g. .github/workflows/build-with-clang.yml",
+        "ctx": "- `build-with-clang.yml` \u2014 build and test with `icx` from the oneAPI apt",
+        "source": "framework"
+      },
+      {
+        "file": ".github/AGENTS.md",
+        "line": 13,
+        "kind": "path",
+        "claim": "build-with-standard-clang.yml",
+        "status": "ok_basename",
+        "why": "bare name; 1 match(es), e.g. .github/workflows/build-with-standard-clang.yml",
+        "ctx": "- `build-with-standard-clang.yml` \u2014 build and test with upstream clang",
+        "source": "framework"
+      },
+      {
+        "file": ".github/AGENTS.md",
+        "line": 14,
+        "kind": "path",
+        "claim": "pre-commit.yml",
+        "status": "ok_basename",
+        "why": "bare name; 1 match(es), e.g. .github/workflows/pre-commit.yml",
+        "ctx": "- `pre-commit.yml` \u2014 lint/format checks",
+        "source": "framework"
+      },
+      {
+        "file": ".github/AGENTS.md",
+        "line": 15,
+        "kind": "path",
+        "claim": "coverity.yml",
+        "status": "ok_basename",
+        "why": "bare name; 1 match(es), e.g. .github/workflows/coverity.yml",
+        "ctx": "- `coverity.yml` \u2014 Coverity static analysis (see `coverity/README.md`)",
+        "source": "framework"
+      },
+      {
+        "file": ".github/AGENTS.md",
+        "line": 15,
+        "kind": "path",
+        "claim": "coverity/README.md",
+        "status": "ok",
+        "why": "coverity/README.md",
+        "ctx": "- `coverity.yml` \u2014 Coverity static analysis (see `coverity/README.md`)",
+        "source": "framework"
+      },
+      {
+        "file": ".github/AGENTS.md",
+        "line": 16,
+        "kind": "path",
+        "claim": "openssf-scorecard.yml",
+        "status": "ok_basename",
+        "why": "bare name; 1 match(es), e.g. .github/workflows/openssf-scorecard.yml",
+        "ctx": "- `openssf-scorecard.yml` \u2014 OpenSSF Scorecard",
+        "source": "framework"
+      },
+      {
+        "file": ".github/AGENTS.md",
+        "line": 17,
+        "kind": "path",
+        "claim": "zizmor.yml",
+        "status": "ok_basename",
+        "why": "bare name; 1 match(es), e.g. .github/workflows/zizmor.yml",
+        "ctx": "- `zizmor.yml` \u2014 GitHub Actions security lint",
+        "source": "framework"
+      },
+      {
+        "file": ".github/AGENTS.md",
+        "line": 20,
+        "kind": "path",
+        "claim": "intel-ci.yml",
+        "status": "ok_basename",
+        "why": "bare name; 1 match(es), e.g. .github/workflows/intel-ci.yml",
+        "ctx": "install. `intel-ci.yml` installs each built conda package and wheel in a test",
+        "source": "framework"
+      },
+      {
+        "file": ".github/AGENTS.md",
+        "line": 21,
+        "kind": "path",
+        "claim": "ci/test.py",
+        "status": "ok",
+        "why": "ci/test.py",
+        "ctx": "job of its own and runs the suite with `ci/test.py`.",
+        "source": "framework"
+      },
+      {
+        "file": ".github/AGENTS.md",
+        "line": 24,
+        "kind": "path",
+        "claim": "pull_request_template.md",
+        "status": "ok",
+        "why": ".github/pull_request_template.md",
+        "ctx": "- `pull_request_template.md` \u2014 PR description, verification, and checklist",
+        "source": "framework"
+      },
+      {
+        "file": ".github/AGENTS.md",
+        "line": 25,
+        "kind": "path",
+        "claim": "ISSUE_TEMPLATE/",
+        "status": "ok",
+        "why": ".github/ISSUE_TEMPLATE",
+        "ctx": "- `ISSUE_TEMPLATE/` \u2014 bug report and feature request forms; `config.yml` adds",
+        "source": "framework"
+      },
+      {
+        "file": ".github/AGENTS.md",
+        "line": 25,
+        "kind": "path",
+        "claim": "config.yml",
+        "status": "ok_basename",
+        "why": "bare name; 2 match(es), e.g. .github/ISSUE_TEMPLATE/config.yml",
+        "ctx": "- `ISSUE_TEMPLATE/` \u2014 bug report and feature request forms; `config.yml` adds",
+        "source": "framework"
+      },
+      {
+        "file": ".github/AGENTS.md",
+        "line": 28,
+        "kind": "path",
+        "claim": "dependabot.yml",
+        "status": "ok",
+        "why": ".github/dependabot.yml",
+        "ctx": "- `dependabot.yml` \u2014 update schedule for GitHub Actions and pre-commit hooks",
+        "source": "framework"
+      },
+      {
+        "file": ".github/AGENTS.md",
+        "line": 29,
+        "kind": "identifier",
+        "claim": "CODEOWNERS",
+        "status": "ok_stem",
+        "why": "`CODEOWNERS` names .github/CODEOWNERS (no extension)",
+        "ctx": "- `CODEOWNERS` \u2014 default reviewers",
+        "source": "framework"
+      },
+      {
+        "file": ".github/AGENTS.md",
+        "line": 30,
+        "kind": "path",
+        "claim": "copilot-instructions.md",
+        "status": "ok",
+        "why": ".github/copilot-instructions.md",
+        "ctx": "- `copilot-instructions.md` \u2014 behavior policy for coding agents",
+        "source": "framework"
+      },
+      {
+        "file": ".github/AGENTS.md",
+        "line": 33,
+        "kind": "path",
+        "claim": "intel-ci.yml",
+        "status": "ok_basename",
+        "why": "bare name; 1 match(es), e.g. .github/workflows/intel-ci.yml",
+        "ctx": "- Treat workflow YAML as canonical for platform/Python matrices, except `intel-ci.yml`, whose conda matrix is `conda-recipe/conda_build_config.yaml` and whose wheel matrix is the Python classifiers in",
+        "source": "framework"
+      },
+      {
+        "file": ".github/AGENTS.md",
+        "line": 33,
+        "kind": "path",
+        "claim": "conda-recipe/conda_build_config.yaml",
+        "status": "ok",
+        "why": "conda-recipe/conda_build_config.yaml",
+        "ctx": "- Treat workflow YAML as canonical for platform/Python matrices, except `intel-ci.yml`, whose conda matrix is `conda-recipe/conda_build_config.yaml` and whose wheel matrix is the Python classifiers in",
+        "source": "framework"
+      },
+      {
+        "file": ".github/AGENTS.md",
+        "line": 33,
+        "kind": "path",
+        "claim": "pyproject.toml",
+        "status": "ok",
+        "why": "pyproject.toml",
+        "ctx": "- Treat workflow YAML as canonical for platform/Python matrices, except `intel-ci.yml`, whose conda matrix is `conda-recipe/conda_build_config.yaml` and whose wheel matrix is the Python classifiers in",
+        "source": "framework"
+      },
+      {
+        "file": ".github/copilot-instructions.md",
+        "line": 4,
+        "kind": "identifier",
+        "claim": "mkl_umath",
+        "status": "ok",
+        "why": "`mkl_umath` found in tracked non-doc files",
+        "ctx": "You are an expert Python/C/Cython developer working on `mkl_umath` at Intel.",
+        "source": "framework"
+      },
+      {
+        "file": ".github/copilot-instructions.md",
+        "line": 9,
+        "kind": "path",
+        "claim": "AGENTS.md",
+        "status": "ok",
+        "why": "AGENTS.md",
+        "ctx": "`AGENTS.md` files provide project context.",
+        "source": "framework"
+      },
+      {
+        "file": ".github/copilot-instructions.md",
+        "line": 16,
+        "kind": "path",
+        "claim": "AGENTS.md",
+        "status": "ok",
+        "why": "AGENTS.md",
+        "ctx": "1. Read root `AGENTS.md`. If absent, stop and report.",
+        "source": "framework"
+      },
+      {
+        "file": ".github/copilot-instructions.md",
+        "line": 17,
+        "kind": "path",
+        "claim": "AGENTS.md",
+        "status": "ok",
+        "why": "AGENTS.md",
+        "ctx": "2. For each edited file, locate and follow the nearest `AGENTS.md`.",
+        "source": "framework"
+      },
+      {
+        "file": ".github/copilot-instructions.md",
+        "line": 18,
+        "kind": "path",
+        "claim": "AGENTS.md",
+        "status": "ok",
+        "why": "AGENTS.md",
+        "ctx": "3. If no local file exists, inherit from root `AGENTS.md`.",
+        "source": "framework"
+      },
+      {
+        "file": ".github/copilot-instructions.md",
+        "line": 25,
+        "kind": "path",
+        "claim": "mkl_umath/tests/",
+        "status": "ok",
+        "why": "mkl_umath/tests",
+        "ctx": "- For behavior changes, update tests in `mkl_umath/tests/` in the same step.",
+        "source": "framework"
+      },
+      {
+        "file": ".github/copilot-instructions.md",
+        "line": 37,
+        "kind": "path",
+        "claim": "pyproject.toml",
+        "status": "ok",
+        "why": "pyproject.toml",
+        "ctx": "- Build/config: `pyproject.toml`, `meson.build`, `meson.options`",
+        "source": "framework"
+      },
+      {
+        "file": ".github/copilot-instructions.md",
+        "line": 38,
+        "kind": "path",
+        "claim": "pyproject.toml",
+        "status": "ok",
+        "why": "pyproject.toml",
+        "ctx": "- Dependencies/packaging: `pyproject.toml`, `conda-recipe/meta.yaml`",
+        "source": "framework"
+      },
+      {
+        "file": ".github/copilot-instructions.md",
+        "line": 38,
+        "kind": "path",
+        "claim": "conda-recipe/meta.yaml",
+        "status": "ok",
+        "why": "conda-recipe/meta.yaml",
+        "ctx": "- Dependencies/packaging: `pyproject.toml`, `conda-recipe/meta.yaml`",
+        "source": "framework"
+      },
+      {
+        "file": ".github/copilot-instructions.md",
+        "line": 39,
+        "kind": "path",
+        "claim": ".github/workflows/*.yml",
+        "status": "ok",
+        "why": "glob .github/workflows/*.yml -> e.g. .github/workflows/build-with-clang.yml",
+        "ctx": "- CI: `.github/workflows/*.yml`, `ci/README.md`",
+        "source": "framework"
+      },
+      {
+        "file": ".github/copilot-instructions.md",
+        "line": 39,
+        "kind": "path",
+        "claim": "ci/README.md",
+        "status": "ok",
+        "why": "ci/README.md",
+        "ctx": "- CI: `.github/workflows/*.yml`, `ci/README.md`",
+        "source": "framework"
+      },
+      {
+        "file": ".github/copilot-instructions.md",
+        "line": 40,
+        "kind": "path",
+        "claim": "mkl_umath/__init__.py",
+        "status": "ok",
+        "why": "mkl_umath/__init__.py",
+        "ctx": "- API: `mkl_umath/__init__.py`, `mkl_umath/src/_patch_numpy.pyx`",
+        "source": "framework"
+      },
+      {
+        "file": ".github/copilot-instructions.md",
+        "line": 40,
+        "kind": "path",
+        "claim": "mkl_umath/src/_patch_numpy.pyx",
+        "status": "ok",
+        "why": "mkl_umath/src/_patch_numpy.pyx",
+        "ctx": "- API: `mkl_umath/__init__.py`, `mkl_umath/src/_patch_numpy.pyx`",
+        "source": "framework"
+      },
+      {
+        "file": ".github/copilot-instructions.md",
+        "line": 41,
+        "kind": "path",
+        "claim": "mkl_umath/src/*.{c,c.src,pyx}",
+        "status": "ok",
+        "why": "glob mkl_umath/src/*.* -> e.g. mkl_umath/src/AGENTS.md",
+        "ctx": "- Core implementation: `mkl_umath/src/*.{c,c.src,pyx}`",
+        "source": "framework"
+      },
+      {
+        "file": ".github/copilot-instructions.md",
+        "line": 42,
+        "kind": "path",
+        "claim": "mkl_umath/tests/",
+        "status": "ok",
+        "why": "mkl_umath/tests",
+        "ctx": "- Tests: `mkl_umath/tests/`",
+        "source": "framework"
+      },
+      {
+        "file": "AGENTS.md",
+        "line": 6,
+        "kind": "identifier",
+        "claim": "mkl_umath",
+        "status": "ok",
+        "why": "`mkl_umath` found in tracked non-doc files",
+        "ctx": "`mkl_umath` provides NumPy ufunc loops backed by Intel\u00ae oneMKL Vector Math, and",
+        "source": "framework"
+      },
+      {
+        "file": "AGENTS.md",
+        "line": 11,
+        "kind": "path",
+        "claim": "mkl_umath/",
+        "status": "ok",
+        "why": "mkl_umath",
+        "ctx": "- **Package and public API:** `mkl_umath/`, `mkl_umath/__init__.py`",
+        "source": "framework"
+      },
+      {
+        "file": "AGENTS.md",
+        "line": 11,
+        "kind": "path",
+        "claim": "mkl_umath/__init__.py",
+        "status": "ok",
+        "why": "mkl_umath/__init__.py",
+        "ctx": "- **Package and public API:** `mkl_umath/`, `mkl_umath/__init__.py`",
+        "source": "framework"
+      },
+      {
+        "file": "AGENTS.md",
+        "line": 12,
+        "kind": "path",
+        "claim": "mkl_umath/src/ufuncsmodule.c",
+        "status": "ok",
+        "why": "mkl_umath/src/ufuncsmodule.c",
+        "ctx": "- **Ufunc extension:** `mkl_umath/src/ufuncsmodule.c`, plus `__umath_generated.c`",
+        "source": "framework"
+      },
+      {
+        "file": "AGENTS.md",
+        "line": 12,
+        "kind": "path",
+        "claim": "__umath_generated.c",
+        "status": "unresolved",
+        "why": "tried __umath_generated.c",
+        "ctx": "- **Ufunc extension:** `mkl_umath/src/ufuncsmodule.c`, plus `__umath_generated.c`",
+        "source": "framework"
+      },
+      {
+        "file": "AGENTS.md",
+        "line": 13,
+        "kind": "path",
+        "claim": "mkl_umath/generate_umath.py",
+        "status": "ok",
+        "why": "mkl_umath/generate_umath.py",
+        "ctx": "from `mkl_umath/generate_umath.py` and `_umath_doc_generated.h` from",
+        "source": "framework"
+      },
+      {
+        "file": "AGENTS.md",
+        "line": 13,
+        "kind": "path",
+        "claim": "_umath_doc_generated.h",
+        "status": "unresolved",
+        "why": "tried _umath_doc_generated.h",
+        "ctx": "from `mkl_umath/generate_umath.py` and `_umath_doc_generated.h` from",
+        "source": "framework"
+      },
+      {
+        "file": "AGENTS.md",
+        "line": 14,
+        "kind": "path",
+        "claim": "mkl_umath/generate_umath_doc.py",
+        "status": "ok",
+        "why": "mkl_umath/generate_umath_doc.py",
+        "ctx": "`mkl_umath/generate_umath_doc.py`, which reads `ufunc_docstrings_numpy2.py`",
+        "source": "framework"
+      },
+      {
+        "file": "AGENTS.md",
+        "line": 14,
+        "kind": "path",
+        "claim": "ufunc_docstrings_numpy2.py",
+        "status": "ok_basename",
+        "why": "bare name; 1 match(es), e.g. mkl_umath/ufunc_docstrings_numpy2.py",
+        "ctx": "`mkl_umath/generate_umath_doc.py`, which reads `ufunc_docstrings_numpy2.py`",
+        "source": "framework"
+      },
+      {
+        "file": "AGENTS.md",
+        "line": 15,
+        "kind": "path",
+        "claim": "mkl_umath/src/mkl_umath_loops.{c,h}.src",
+        "status": "ok",
+        "why": "glob mkl_umath/src/mkl_umath_loops.*.src -> e.g. mkl_umath/src/mkl_umath_loops.c.src",
+        "ctx": "- **Loop templates:** `mkl_umath/src/mkl_umath_loops.{c,h}.src`",
+        "source": "framework"
+      },
+      {
+        "file": "AGENTS.md",
+        "line": 16,
+        "kind": "path",
+        "claim": "mkl_umath/src/_patch_numpy.pyx",
+        "status": "ok",
+        "why": "mkl_umath/src/_patch_numpy.pyx",
+        "ctx": "- **Patching:** `mkl_umath/src/_patch_numpy.pyx`; persistent and one-shot",
+        "source": "framework"
+      },
+      {
+        "file": "AGENTS.md",
+        "line": 17,
+        "kind": "path",
+        "claim": "mkl_umath/patch.py",
+        "status": "ok",
+        "why": "mkl_umath/patch.py",
+        "ctx": "patching in `mkl_umath/patch.py`, `mkl_umath/with_patch.py`,",
+        "source": "framework"
+      },
+      {
+        "file": "AGENTS.md",
+        "line": 17,
+        "kind": "path",
+        "claim": "mkl_umath/with_patch.py",
+        "status": "ok",
+        "why": "mkl_umath/with_patch.py",
+        "ctx": "patching in `mkl_umath/patch.py`, `mkl_umath/with_patch.py`,",
+        "source": "framework"
+      },
+      {
+        "file": "AGENTS.md",
+        "line": 18,
+        "kind": "path",
+        "claim": "mkl_umath/_patch_startup.py",
+        "status": "ok",
+        "why": "mkl_umath/_patch_startup.py",
+        "ctx": "`mkl_umath/_patch_startup.py`, and the `mkl_umath/__main__.py` CLI",
+        "source": "framework"
+      },
+      {
+        "file": "AGENTS.md",
+        "line": 18,
+        "kind": "path",
+        "claim": "mkl_umath/__main__.py",
+        "status": "ok",
+        "why": "mkl_umath/__main__.py",
+        "ctx": "`mkl_umath/_patch_startup.py`, and the `mkl_umath/__main__.py` CLI",
+        "source": "framework"
+      },
+      {
+        "file": "AGENTS.md",
+        "line": 19,
+        "kind": "path",
+        "claim": "mkl_umath/tests/",
+        "status": "ok",
+        "why": "mkl_umath/tests",
+        "ctx": "- **Tests:** `mkl_umath/tests/`",
+        "source": "framework"
+      },
+      {
+        "file": "AGENTS.md",
+        "line": 20,
+        "kind": "path",
+        "claim": "_vendored/",
+        "status": "ok",
+        "why": "_vendored",
+        "ctx": "- **Vendored helpers:** `_vendored/`",
+        "source": "framework"
+      },
+      {
+        "file": "AGENTS.md",
+        "line": 21,
+        "kind": "path",
+        "claim": "conda-recipe/",
+        "status": "ok",
+        "why": "conda-recipe",
+        "ctx": "- **Packaging:** `conda-recipe/` for the conda packages, `pyproject.toml` for",
+        "source": "framework"
+      },
+      {
+        "file": "AGENTS.md",
+        "line": 21,
+        "kind": "path",
+        "claim": "pyproject.toml",
+        "status": "ok",
+        "why": "pyproject.toml",
+        "ctx": "- **Packaging:** `conda-recipe/` for the conda packages, `pyproject.toml` for",
+        "source": "framework"
+      },
+      {
+        "file": "AGENTS.md",
+        "line": 23,
+        "kind": "path",
+        "claim": "ci/",
+        "status": "ok",
+        "why": "ci",
+        "ctx": "- **CI scripts:** `ci/`",
+        "source": "framework"
+      },
+      {
+        "file": "AGENTS.md",
+        "line": 24,
+        "kind": "path",
+        "claim": "benchmarks/",
+        "status": "ok",
+        "why": "benchmarks",
+        "ctx": "- **Benchmarks:** `benchmarks/`",
+        "source": "framework"
+      },
+      {
+        "file": "AGENTS.md",
+        "line": 27,
+        "kind": "path",
+        "claim": "pyproject.toml",
+        "status": "ok",
+        "why": "pyproject.toml",
+        "ctx": "- Build system: `pyproject.toml` + `meson.build`, with options in `meson.options`",
+        "source": "framework"
+      },
+      {
+        "file": "AGENTS.md",
+        "line": 30,
+        "kind": "path",
+        "claim": "pyproject.toml",
+        "status": "ok",
+        "why": "pyproject.toml",
+        "ctx": "- Runtime deps: `numpy`, NumPy 2 only (see `pyproject.toml`); the conda recipe",
+        "source": "framework"
+      },
+      {
+        "file": "AGENTS.md",
+        "line": 31,
+        "kind": "path",
+        "claim": "pyproject.toml",
+        "status": "ok",
+        "why": "pyproject.toml",
+        "ctx": "and `[tool.gh-ci]` in `pyproject.toml` add the MKL and compiler runtimes",
+        "source": "framework"
+      },
+      {
+        "file": "AGENTS.md",
+        "line": 32,
+        "kind": "path",
+        "claim": ".github/workflows/",
+        "status": "ok",
+        "why": ".github/workflows",
+        "ctx": "- Platforms: Linux and Windows; `.github/workflows/` is canonical for the",
+        "source": "framework"
+      },
+      {
+        "file": "AGENTS.md",
+        "line": 33,
+        "kind": "path",
+        "claim": "intel-ci.yml",
+        "status": "ok_basename",
+        "why": "bare name; 1 match(es), e.g. .github/workflows/intel-ci.yml",
+        "ctx": "matrix, except `intel-ci.yml` (see `.github/AGENTS.md`)",
+        "source": "framework"
+      },
+      {
+        "file": "AGENTS.md",
+        "line": 33,
+        "kind": "path",
+        "claim": ".github/AGENTS.md",
+        "status": "ok",
+        "why": ".github/AGENTS.md",
+        "ctx": "matrix, except `intel-ci.yml` (see `.github/AGENTS.md`)",
+        "source": "framework"
+      },
+      {
+        "file": "AGENTS.md",
+        "line": 34,
+        "kind": "path",
+        "claim": "CONTRIBUTING.md",
+        "status": "ok",
+        "why": "CONTRIBUTING.md",
+        "ctx": "- Setup, checks, and style: `CONTRIBUTING.md`",
+        "source": "framework"
+      },
+      {
+        "file": "AGENTS.md",
+        "line": 36,
+        "kind": "path",
+        "claim": "CONTRIBUTING.md",
+        "status": "ok",
+        "why": "CONTRIBUTING.md",
+        "ctx": "editable install in `CONTRIBUTING.md`",
+        "source": "framework"
+      },
+      {
+        "file": "AGENTS.md",
+        "line": 38,
+        "kind": "path",
+        "claim": "CONTRIBUTING.md",
+        "status": "ok",
+        "why": "CONTRIBUTING.md",
+        "ctx": "`CONTRIBUTING.md`)",
+        "source": "framework"
+      },
+      {
+        "file": "AGENTS.md",
+        "line": 42,
+        "kind": "path",
+        "claim": "generate_umath.py",
+        "status": "ok_basename",
+        "why": "bare name; 1 match(es), e.g. mkl_umath/generate_umath.py",
+        "ctx": "- Edit the `*.src` templates, `generate_umath.py`, and",
+        "source": "framework"
+      },
+      {
+        "file": "AGENTS.md",
+        "line": 43,
+        "kind": "path",
+        "claim": "ufunc_docstrings_numpy2.py",
+        "status": "ok_basename",
+        "why": "bare name; 1 match(es), e.g. mkl_umath/ufunc_docstrings_numpy2.py",
+        "ctx": "`ufunc_docstrings_numpy2.py`, not generated C or headers.",
+        "source": "framework"
+      },
+      {
+        "file": "AGENTS.md",
+        "line": 47,
+        "kind": "path",
+        "claim": "conda-recipe/conda_build_config.yaml",
+        "status": "ok",
+        "why": "conda-recipe/conda_build_config.yaml",
+        "ctx": "`conda-recipe/conda_build_config.yaml` also sets `/fp:precise` on Windows.",
+        "source": "framework"
+      },
+      {
+        "file": "AGENTS.md",
+        "line": 68,
+        "kind": "path",
+        "claim": "pyproject.toml",
+        "status": "ok",
+        "why": "pyproject.toml",
+        "ctx": "- Build/config: `pyproject.toml`, `meson.build`, `meson.options`",
+        "source": "framework"
+      },
+      {
+        "file": "AGENTS.md",
+        "line": 69,
+        "kind": "path",
+        "claim": "pyproject.toml",
+        "status": "ok",
+        "why": "pyproject.toml",
+        "ctx": "- Dependencies: `pyproject.toml`, `conda-recipe/meta.yaml`",
+        "source": "framework"
+      },
+      {
+        "file": "AGENTS.md",
+        "line": 69,
+        "kind": "path",
+        "claim": "conda-recipe/meta.yaml",
+        "status": "ok",
+        "why": "conda-recipe/meta.yaml",
+        "ctx": "- Dependencies: `pyproject.toml`, `conda-recipe/meta.yaml`",
+        "source": "framework"
+      },
+      {
+        "file": "AGENTS.md",
+        "line": 70,
+        "kind": "path",
+        "claim": ".github/workflows/*.yml",
+        "status": "ok",
+        "why": "glob .github/workflows/*.yml -> e.g. .github/workflows/build-with-clang.yml",
+        "ctx": "- CI/workflows: `.github/workflows/*.yml`, `ci/README.md`",
+        "source": "framework"
+      },
+      {
+        "file": "AGENTS.md",
+        "line": 70,
+        "kind": "path",
+        "claim": "ci/README.md",
+        "status": "ok",
+        "why": "ci/README.md",
+        "ctx": "- CI/workflows: `.github/workflows/*.yml`, `ci/README.md`",
+        "source": "framework"
+      },
+      {
+        "file": "AGENTS.md",
+        "line": 71,
+        "kind": "path",
+        "claim": "mkl_umath/__init__.py",
+        "status": "ok",
+        "why": "mkl_umath/__init__.py",
+        "ctx": "- Public API: `mkl_umath/__init__.py`, `mkl_umath/src/_patch_numpy.pyx`",
+        "source": "framework"
+      },
+      {
+        "file": "AGENTS.md",
+        "line": 71,
+        "kind": "path",
+        "claim": "mkl_umath/src/_patch_numpy.pyx",
+        "status": "ok",
+        "why": "mkl_umath/src/_patch_numpy.pyx",
+        "ctx": "- Public API: `mkl_umath/__init__.py`, `mkl_umath/src/_patch_numpy.pyx`",
+        "source": "framework"
+      },
+      {
+        "file": "AGENTS.md",
+        "line": 72,
+        "kind": "path",
+        "claim": "mkl_umath/tests/",
+        "status": "ok",
+        "why": "mkl_umath/tests",
+        "ctx": "- Tests: `mkl_umath/tests/`",
+        "source": "framework"
+      },
+      {
+        "file": "AGENTS.md",
+        "line": 74,
+        "kind": "path",
+        "claim": ".github/copilot-instructions.md",
+        "status": "ok",
+        "why": ".github/copilot-instructions.md",
+        "ctx": "For behavior policy, see `.github/copilot-instructions.md`.",
+        "source": "framework"
+      },
+      {
+        "file": "AGENTS.md",
+        "line": 77,
+        "kind": "path",
+        "claim": "AGENTS.md",
+        "status": "ok",
+        "why": "AGENTS.md",
+        "ctx": "Use nearest local `AGENTS.md` when present:",
+        "source": "framework"
+      },
+      {
+        "file": "AGENTS.md",
+        "line": 78,
+        "kind": "path",
+        "claim": ".github/AGENTS.md",
+        "status": "ok",
+        "why": ".github/AGENTS.md",
+        "ctx": "- `.github/AGENTS.md` \u2014 CI workflows and automation policy",
+        "source": "framework"
+      },
+      {
+        "file": "AGENTS.md",
+        "line": 79,
+        "kind": "path",
+        "claim": "mkl_umath/AGENTS.md",
+        "status": "ok",
+        "why": "mkl_umath/AGENTS.md",
+        "ctx": "- `mkl_umath/AGENTS.md` \u2014 package modules, API, and code generation",
+        "source": "framework"
+      },
+      {
+        "file": "AGENTS.md",
+        "line": 80,
+        "kind": "path",
+        "claim": "mkl_umath/src/AGENTS.md",
+        "status": "ok",
+        "why": "mkl_umath/src/AGENTS.md",
+        "ctx": "- `mkl_umath/src/AGENTS.md` \u2014 loop templates and the two extensions",
+        "source": "framework"
+      },
+      {
+        "file": "AGENTS.md",
+        "line": 81,
+        "kind": "path",
+        "claim": "mkl_umath/tests/AGENTS.md",
+        "status": "ok",
+        "why": "mkl_umath/tests/AGENTS.md",
+        "ctx": "- `mkl_umath/tests/AGENTS.md` \u2014 test scope and conventions",
+        "source": "framework"
+      },
+      {
+        "file": "AGENTS.md",
+        "line": 82,
+        "kind": "path",
+        "claim": "conda-recipe/AGENTS.md",
+        "status": "ok",
+        "why": "conda-recipe/AGENTS.md",
+        "ctx": "- `conda-recipe/AGENTS.md` \u2014 the conda recipe",
+        "source": "framework"
+      },
+      {
+        "file": "AGENTS.md",
+        "line": 83,
+        "kind": "path",
+        "claim": "_vendored/AGENTS.md",
+        "status": "ok",
+        "why": "_vendored/AGENTS.md",
+        "ctx": "- `_vendored/AGENTS.md` \u2014 vendored NumPy template tooling",
+        "source": "framework"
+      },
+      {
+        "file": "AGENTS.md",
+        "line": 84,
+        "kind": "path",
+        "claim": "benchmarks/AGENTS.md",
+        "status": "ok",
+        "why": "benchmarks/AGENTS.md",
+        "ctx": "- `benchmarks/AGENTS.md` \u2014 ASV performance suite",
+        "source": "framework"
+      },
+      {
+        "file": "_vendored/AGENTS.md",
+        "line": 3,
+        "kind": "path",
+        "claim": "numpy/_build_utils",
+        "status": "unresolved",
+        "why": "tried numpy/_build_utils, _vendored/numpy/_build_utils",
+        "ctx": "Build-time template tooling copied from NumPy's `numpy/_build_utils`.",
+        "source": "framework"
+      },
+      {
+        "file": "_vendored/AGENTS.md",
+        "line": 6,
+        "kind": "path",
+        "claim": "conv_template.py",
+        "status": "ok",
+        "why": "_vendored/conv_template.py",
+        "ctx": "- `conv_template.py` \u2014 expands `/**begin repeat ... end repeat**/` blocks in",
+        "source": "framework"
+      },
+      {
+        "file": "_vendored/AGENTS.md",
+        "line": 8,
+        "kind": "path",
+        "claim": "process_src_template.py",
+        "status": "ok",
+        "why": "_vendored/process_src_template.py",
+        "ctx": "- `process_src_template.py` \u2014 command-line wrapper that `meson.build` runs on",
+        "source": "framework"
+      },
+      {
+        "file": "_vendored/AGENTS.md",
+        "line": 9,
+        "kind": "path",
+        "claim": "conv_template.py",
+        "status": "ok",
+        "why": "_vendored/conv_template.py",
+        "ctx": "the `.src` files; loads `conv_template.py`",
+        "source": "framework"
+      },
+      {
+        "file": "_vendored/AGENTS.md",
+        "line": 10,
+        "kind": "path",
+        "claim": "README.md",
+        "status": "ok",
+        "why": "README.md",
+        "ctx": "- `README.md` \u2014 provenance",
+        "source": "framework"
+      },
+      {
+        "file": "_vendored/AGENTS.md",
+        "line": 16,
+        "kind": "path",
+        "claim": "pyproject.toml",
+        "status": "ok",
+        "why": "pyproject.toml",
+        "ctx": "- `black`, `isort`, and `flake8` skip the vendored files (`pyproject.toml`,",
+        "source": "framework"
+      },
+      {
+        "file": "benchmarks/AGENTS.md",
+        "line": 3,
+        "kind": "identifier",
+        "claim": "mkl_umath",
+        "status": "ok",
+        "why": "`mkl_umath` found in tracked non-doc files",
+        "ctx": "ASV performance suite for `mkl_umath`. Paths are relative to this directory,",
+        "source": "framework"
+      },
+      {
+        "file": "benchmarks/AGENTS.md",
+        "line": 4,
+        "kind": "path",
+        "claim": "benchmarks/benchmarks/",
+        "status": "ok",
+        "why": "benchmarks/benchmarks",
+        "ctx": "so the suite itself is under `benchmarks/benchmarks/`.",
+        "source": "framework"
+      },
+      {
+        "file": "benchmarks/AGENTS.md",
+        "line": 7,
+        "kind": "path",
+        "claim": "asv.conf.json",
+        "status": "ok",
+        "why": "benchmarks/asv.conf.json",
+        "ctx": "- `asv.conf.json` \u2014 ASV configuration, channels, and regression thresholds",
+        "source": "framework"
+      },
+      {
+        "file": "benchmarks/AGENTS.md",
+        "line": 8,
+        "kind": "path",
+        "claim": "benchmarks/micro/",
+        "status": "ok",
+        "why": "benchmarks/benchmarks/micro",
+        "ctx": "- `benchmarks/micro/` \u2014 per-ufunc micro-benchmarks",
+        "source": "framework"
+      },
+      {
+        "file": "benchmarks/AGENTS.md",
+        "line": 9,
+        "kind": "path",
+        "claim": "benchmarks/npbench/",
+        "status": "ok",
+        "why": "benchmarks/benchmarks/npbench",
+        "ctx": "- `benchmarks/npbench/` \u2014 end-to-end kernels adapted from npbench",
+        "source": "framework"
+      },
+      {
+        "file": "benchmarks/AGENTS.md",
+        "line": 10,
+        "kind": "path",
+        "claim": "benchmarks/_patch_setup.py",
+        "status": "ok",
+        "why": "benchmarks/benchmarks/_patch_setup.py",
+        "ctx": "- `benchmarks/_patch_setup.py` \u2014 patches NumPy at import",
+        "source": "framework"
+      },
+      {
+        "file": "benchmarks/AGENTS.md",
+        "line": 11,
+        "kind": "path",
+        "claim": "requirements.txt",
+        "status": "ok",
+        "why": "benchmarks/requirements.txt",
+        "ctx": "- `requirements.txt` \u2014 Python packages the benchmarks import, besides `asv`",
+        "source": "framework"
+      },
+      {
+        "file": "benchmarks/AGENTS.md",
+        "line": 12,
+        "kind": "path",
+        "claim": "README.md",
+        "status": "ok",
+        "why": "README.md",
+        "ctx": "- `README.md` \u2014 coverage table, threading default, and run commands",
+        "source": "framework"
+      },
+      {
+        "file": "benchmarks/AGENTS.md",
+        "line": 15,
+        "kind": "path",
+        "claim": "asv.conf.json",
+        "status": "ok",
+        "why": "benchmarks/asv.conf.json",
+        "ctx": "- Run `asv` from this directory, where `asv.conf.json` is, with",
+        "source": "framework"
+      },
+      {
+        "file": "benchmarks/AGENTS.md",
+        "line": 16,
+        "kind": "path",
+        "claim": "README.md",
+        "status": "ok",
+        "why": "README.md",
+        "ctx": "`--python=same` as in `README.md`; without it, asv builds its own conda",
+        "source": "framework"
+      },
+      {
+        "file": "benchmarks/AGENTS.md",
+        "line": 17,
+        "kind": "identifier",
+        "claim": "environment_type",
+        "status": "ok",
+        "why": "`environment_type` found in tracked non-doc files",
+        "ctx": "environments (`environment_type` is `conda`).",
+        "source": "framework"
+      },
+      {
+        "file": "benchmarks/AGENTS.md",
+        "line": 18,
+        "kind": "path",
+        "claim": "asv.conf.json",
+        "status": "ok",
+        "why": "benchmarks/asv.conf.json",
+        "ctx": "- Treat `asv.conf.json` as canonical for ASV settings; treat `README.md` as",
+        "source": "framework"
+      },
+      {
+        "file": "benchmarks/AGENTS.md",
+        "line": 18,
+        "kind": "path",
+        "claim": "README.md",
+        "status": "ok",
+        "why": "README.md",
+        "ctx": "- Treat `asv.conf.json` as canonical for ASV settings; treat `README.md` as",
+        "source": "framework"
+      },
+      {
+        "file": "benchmarks/AGENTS.md",
+        "line": 20,
+        "kind": "path",
+        "claim": "_patch_setup.py",
+        "status": "ok_basename",
+        "why": "bare name; 1 match(es), e.g. benchmarks/benchmarks/_patch_setup.py",
+        "ctx": "- Benchmarks run on patched NumPy only: `_patch_setup.py` raises if patching",
+        "source": "framework"
+      },
+      {
+        "file": "benchmarks/AGENTS.md",
+        "line": 23,
+        "kind": "path",
+        "claim": "benchmarks/__init__.py",
+        "status": "ok",
+        "why": "benchmarks/benchmarks/__init__.py",
+        "ctx": "`benchmarks/__init__.py` and the warmup call in each benchmark's `setup`.",
+        "source": "framework"
+      },
+      {
+        "file": "benchmarks/AGENTS.md",
+        "line": 29,
+        "kind": "path",
+        "claim": ".asv/",
+        "status": "unresolved",
+        "why": "tried .asv, benchmarks/.asv; .gitignore:98 (`.asv/`) ignores it, so it is likely generated rather than tracked",
+        "ctx": "- Results under `.asv/` are local artifacts.",
+        "source": "framework"
+      },
+      {
+        "file": "conda-recipe/AGENTS.md",
+        "line": 7,
+        "kind": "path",
+        "claim": "meta.yaml",
+        "status": "ok",
+        "why": "conda-recipe/meta.yaml",
+        "ctx": "- `meta.yaml` \u2014 package metadata, dependencies, and the package test",
+        "source": "framework"
+      },
+      {
+        "file": "conda-recipe/AGENTS.md",
+        "line": 8,
+        "kind": "path",
+        "claim": "build.sh",
+        "status": "ok",
+        "why": "conda-recipe/build.sh",
+        "ctx": "- `build.sh` / `bld.bat` \u2014 `pip install` with `icx`. On Linux, `build.sh` links",
+        "source": "framework"
+      },
+      {
+        "file": "conda-recipe/AGENTS.md",
+        "line": 8,
+        "kind": "path",
+        "claim": "bld.bat",
+        "status": "ok",
+        "why": "conda-recipe/bld.bat",
+        "ctx": "- `build.sh` / `bld.bat` \u2014 `pip install` with `icx`. On Linux, `build.sh` links",
+        "source": "framework"
+      },
+      {
+        "file": "conda-recipe/AGENTS.md",
+        "line": 8,
+        "kind": "path",
+        "claim": "build.sh",
+        "status": "ok",
+        "why": "conda-recipe/build.sh",
+        "ctx": "- `build.sh` / `bld.bat` \u2014 `pip install` with `icx`. On Linux, `build.sh` links",
+        "source": "framework"
+      },
+      {
+        "file": "conda-recipe/AGENTS.md",
+        "line": 9,
+        "kind": "path",
+        "claim": "bld.bat",
+        "status": "ok",
+        "why": "conda-recipe/bld.bat",
+        "ctx": "MKL's GNU threading layer (`-Dmkl_threading=gnu_thread`); `bld.bat` keeps the",
+        "source": "framework"
+      },
+      {
+        "file": "conda-recipe/AGENTS.md",
+        "line": 10,
+        "kind": "identifier",
+        "claim": "intel_thread",
+        "status": "ok",
+        "why": "`intel_thread` found in tracked non-doc files",
+        "ctx": "`intel_thread` default on Windows",
+        "source": "framework"
+      },
+      {
+        "file": "conda-recipe/AGENTS.md",
+        "line": 11,
+        "kind": "path",
+        "claim": "conda_build_config.yaml",
+        "status": "ok",
+        "why": "conda-recipe/conda_build_config.yaml",
+        "ctx": "- `conda_build_config.yaml` \u2014 the Python versions CI builds, NumPy 2 and the",
+        "source": "framework"
+      },
+      {
+        "file": "conda-recipe/AGENTS.md",
+        "line": 12,
+        "kind": "path",
+        "claim": "ci/matrix.py",
+        "status": "ok",
+        "why": "ci/matrix.py",
+        "ctx": "compiler pins. `ci/matrix.py` reads its `python:` list: one version per",
+        "source": "framework"
+      },
+      {
+        "file": "conda-recipe/AGENTS.md",
+        "line": 17,
+        "kind": "identifier",
+        "claim": "run_exports",
+        "status": "ok",
+        "why": "`run_exports` found in tracked non-doc files",
+        "ctx": "- Run dependencies come from `run_exports`, including `llvm-openmp` and",
+        "source": "framework"
+      },
+      {
+        "file": "conda-recipe/AGENTS.md",
+        "line": 19,
+        "kind": "identifier",
+        "claim": "GIT_DESCRIBE_TAG",
+        "status": "ok",
+        "why": "`GIT_DESCRIBE_TAG` found in tracked non-doc files",
+        "ctx": "- The version comes from the git tag (`GIT_DESCRIBE_TAG`).",
+        "source": "framework"
+      },
+      {
+        "file": "conda-recipe/AGENTS.md",
+        "line": 20,
+        "kind": "path",
+        "claim": "intel-ci.yml",
+        "status": "ok_basename",
+        "why": "bare name; 1 match(es), e.g. .github/workflows/intel-ci.yml",
+        "ctx": "- `intel-ci.yml` builds this recipe with `ci/build.py`, which runs the package",
+        "source": "framework"
+      },
+      {
+        "file": "conda-recipe/AGENTS.md",
+        "line": 20,
+        "kind": "path",
+        "claim": "ci/build.py",
+        "status": "ok",
+        "why": "ci/build.py",
+        "ctx": "- `intel-ci.yml` builds this recipe with `ci/build.py`, which runs the package",
+        "source": "framework"
+      },
+      {
+        "file": "conda-recipe/AGENTS.md",
+        "line": 21,
+        "kind": "path",
+        "claim": "meta.yaml",
+        "status": "ok",
+        "why": "conda-recipe/meta.yaml",
+        "ctx": "test in `meta.yaml` (`pip check` and `pytest --pyargs mkl_umath`), and then",
+        "source": "framework"
+      },
+      {
+        "file": "conda-recipe/AGENTS.md",
+        "line": 24,
+        "kind": "path",
+        "claim": "pyproject.toml",
+        "status": "ok",
+        "why": "pyproject.toml",
+        "ctx": "from `pyproject.toml`.",
+        "source": "framework"
+      },
+      {
+        "file": "mkl_umath/AGENTS.md",
+        "line": 6,
+        "kind": "path",
+        "claim": "__init__.py",
+        "status": "ok",
+        "why": "mkl_umath/__init__.py",
+        "ctx": "- `__init__.py` \u2014 public API: the ufuncs from `_ufuncs` and the patching",
+        "source": "framework"
+      },
+      {
+        "file": "mkl_umath/AGENTS.md",
+        "line": 8,
+        "kind": "path",
+        "claim": "_init_helper.py",
+        "status": "ok",
+        "why": "mkl_umath/_init_helper.py",
+        "ctx": "- `_init_helper.py` \u2014 imported first by `__init__.py`; in a Windows venv, adds",
+        "source": "framework"
+      },
+      {
+        "file": "mkl_umath/AGENTS.md",
+        "line": 8,
+        "kind": "path",
+        "claim": "__init__.py",
+        "status": "ok",
+        "why": "mkl_umath/__init__.py",
+        "ctx": "- `_init_helper.py` \u2014 imported first by `__init__.py`; in a Windows venv, adds",
+        "source": "framework"
+      },
+      {
+        "file": "mkl_umath/AGENTS.md",
+        "line": 9,
+        "kind": "path",
+        "claim": "Library/bin",
+        "status": "unresolved",
+        "why": "tried Library/bin, mkl_umath/Library/bin",
+        "ctx": "`Library/bin` to the DLL search path so the extensions can load",
+        "source": "framework"
+      },
+      {
+        "file": "mkl_umath/AGENTS.md",
+        "line": 10,
+        "kind": "path",
+        "claim": "generate_umath.py",
+        "status": "ok",
+        "why": "mkl_umath/generate_umath.py",
+        "ctx": "- `generate_umath.py` \u2014 the `defdict` of ufuncs and their type signatures;",
+        "source": "framework"
+      },
+      {
+        "file": "mkl_umath/AGENTS.md",
+        "line": 11,
+        "kind": "path",
+        "claim": "__umath_generated.c",
+        "status": "unresolved",
+        "why": "tried __umath_generated.c, mkl_umath/__umath_generated.c",
+        "ctx": "generates `__umath_generated.c` in the build directory",
+        "source": "framework"
+      },
+      {
+        "file": "mkl_umath/AGENTS.md",
+        "line": 12,
+        "kind": "path",
+        "claim": "patch.py",
+        "status": "ok",
+        "why": "mkl_umath/patch.py",
+        "ctx": "- `patch.py`, `_patch_startup.py`, `with_patch.py`, `__main__.py` \u2014 persistent",
+        "source": "framework"
+      },
+      {
+        "file": "mkl_umath/AGENTS.md",
+        "line": 12,
+        "kind": "path",
+        "claim": "_patch_startup.py",
+        "status": "ok",
+        "why": "mkl_umath/_patch_startup.py",
+        "ctx": "- `patch.py`, `_patch_startup.py`, `with_patch.py`, `__main__.py` \u2014 persistent",
+        "source": "framework"
+      },
+      {
+        "file": "mkl_umath/AGENTS.md",
+        "line": 12,
+        "kind": "path",
+        "claim": "with_patch.py",
+        "status": "ok",
+        "why": "mkl_umath/with_patch.py",
+        "ctx": "- `patch.py`, `_patch_startup.py`, `with_patch.py`, `__main__.py` \u2014 persistent",
+        "source": "framework"
+      },
+      {
+        "file": "mkl_umath/AGENTS.md",
+        "line": 12,
+        "kind": "path",
+        "claim": "__main__.py",
+        "status": "ok",
+        "why": "mkl_umath/__main__.py",
+        "ctx": "- `patch.py`, `_patch_startup.py`, `with_patch.py`, `__main__.py` \u2014 persistent",
+        "source": "framework"
+      },
+      {
+        "file": "mkl_umath/AGENTS.md",
+        "line": 14,
+        "kind": "path",
+        "claim": "_version.py",
+        "status": "ok",
+        "why": "mkl_umath/_version.py",
+        "ctx": "- `_version.py` \u2014 the version; `meson.build` reads it",
+        "source": "framework"
+      },
+      {
+        "file": "mkl_umath/AGENTS.md",
+        "line": 15,
+        "kind": "path",
+        "claim": "ufunc_docstrings_numpy2.py",
+        "status": "ok",
+        "why": "mkl_umath/ufunc_docstrings_numpy2.py",
+        "ctx": "- `ufunc_docstrings_numpy2.py` \u2014 the ufunc docstrings, adapted from NumPy; edit",
+        "source": "framework"
+      },
+      {
+        "file": "mkl_umath/AGENTS.md",
+        "line": 16,
+        "kind": "path",
+        "claim": "generate_umath_doc.py",
+        "status": "ok",
+        "why": "mkl_umath/generate_umath_doc.py",
+        "ctx": "them here. `generate_umath_doc.py` turns them into `_umath_doc_generated.h` at",
+        "source": "framework"
+      },
+      {
+        "file": "mkl_umath/AGENTS.md",
+        "line": 16,
+        "kind": "path",
+        "claim": "_umath_doc_generated.h",
+        "status": "unresolved",
+        "why": "tried _umath_doc_generated.h, mkl_umath/_umath_doc_generated.h",
+        "ctx": "them here. `generate_umath_doc.py` turns them into `_umath_doc_generated.h` at",
+        "source": "framework"
+      },
+      {
+        "file": "mkl_umath/AGENTS.md",
+        "line": 18,
+        "kind": "path",
+        "claim": "src/",
+        "status": "ok",
+        "why": "mkl_umath/src",
+        "ctx": "- `src/` \u2014 loop templates and the two extensions",
+        "source": "framework"
+      },
+      {
+        "file": "mkl_umath/AGENTS.md",
+        "line": 19,
+        "kind": "path",
+        "claim": "tests/",
+        "status": "ok",
+        "why": "mkl_umath/tests",
+        "ctx": "- `tests/` \u2014 test suite",
+        "source": "framework"
+      },
+      {
+        "file": "mkl_umath/AGENTS.md",
+        "line": 25,
+        "kind": "path",
+        "claim": "generate_umath.py",
+        "status": "ok",
+        "why": "mkl_umath/generate_umath.py",
+        "ctx": "`generate_umath.py`, the loop and its declaration in",
+        "source": "framework"
+      },
+      {
+        "file": "mkl_umath/AGENTS.md",
+        "line": 26,
+        "kind": "path",
+        "claim": "src/mkl_umath_loops.{c,h}.src",
+        "status": "ok",
+        "why": "glob mkl_umath/src/mkl_umath_loops.*.src -> e.g. mkl_umath/src/mkl_umath_loops.c.src",
+        "ctx": "`src/mkl_umath_loops.{c,h}.src`, its docstring in `ufunc_docstrings_numpy2.py`,",
+        "source": "framework"
+      },
+      {
+        "file": "mkl_umath/AGENTS.md",
+        "line": 26,
+        "kind": "path",
+        "claim": "ufunc_docstrings_numpy2.py",
+        "status": "ok",
+        "why": "mkl_umath/ufunc_docstrings_numpy2.py",
+        "ctx": "`src/mkl_umath_loops.{c,h}.src`, its docstring in `ufunc_docstrings_numpy2.py`,",
+        "source": "framework"
+      },
+      {
+        "file": "mkl_umath/AGENTS.md",
+        "line": 27,
+        "kind": "path",
+        "claim": "__init__.py",
+        "status": "ok",
+        "why": "mkl_umath/__init__.py",
+        "ctx": "and the import and `__all__` in `__init__.py`. See `src/AGENTS.md` for the",
+        "source": "framework"
+      },
+      {
+        "file": "mkl_umath/AGENTS.md",
+        "line": 27,
+        "kind": "path",
+        "claim": "src/AGENTS.md",
+        "status": "ok",
+        "why": "mkl_umath/src/AGENTS.md",
+        "ctx": "and the import and `__all__` in `__init__.py`. See `src/AGENTS.md` for the",
+        "source": "framework"
+      },
+      {
+        "file": "mkl_umath/AGENTS.md",
+        "line": 31,
+        "kind": "path",
+        "claim": "mkl_umath/*.py",
+        "status": "ok",
+        "why": "glob mkl_umath/*.py -> e.g. mkl_umath/__init__.py",
+        "ctx": "- New top-level `mkl_umath/*.py` modules must be listed in `py.install_sources`",
+        "source": "framework"
+      },
+      {
+        "file": "mkl_umath/AGENTS.md",
+        "line": 32,
+        "kind": "path",
+        "claim": "tests/",
+        "status": "ok",
+        "why": "mkl_umath/tests",
+        "ctx": "in `meson.build`, or they are not installed. `tests/` is installed whole by",
+        "source": "framework"
+      },
+      {
+        "file": "mkl_umath/AGENTS.md",
+        "line": 33,
+        "kind": "identifier",
+        "claim": "install_subdir",
+        "status": "ok",
+        "why": "`install_subdir` found in tracked non-doc files",
+        "ctx": "`install_subdir`, and a new extension needs its own `py.extension_module`.",
+        "source": "framework"
+      },
+      {
+        "file": "mkl_umath/src/AGENTS.md",
+        "line": 7,
+        "kind": "path",
+        "claim": "_vendored/process_src_template.py",
+        "status": "ok",
+        "why": "_vendored/process_src_template.py",
+        "ctx": "at build time by `_vendored/process_src_template.py` and compiled into the",
+        "source": "framework"
+      },
+      {
+        "file": "mkl_umath/src/AGENTS.md",
+        "line": 8,
+        "kind": "identifier",
+        "claim": "libmkl_umath_loops",
+        "status": "ok",
+        "why": "`libmkl_umath_loops` found in tracked non-doc files",
+        "ctx": "`libmkl_umath_loops` shared library",
+        "source": "framework"
+      },
+      {
+        "file": "mkl_umath/src/AGENTS.md",
+        "line": 9,
+        "kind": "path",
+        "claim": "ufuncsmodule.c",
+        "status": "ok",
+        "why": "mkl_umath/src/ufuncsmodule.c",
+        "ctx": "- `ufuncsmodule.c` \u2014 the `_ufuncs` extension, built with the generated",
+        "source": "framework"
+      },
+      {
+        "file": "mkl_umath/src/AGENTS.md",
+        "line": 10,
+        "kind": "path",
+        "claim": "__umath_generated.c",
+        "status": "unresolved",
+        "why": "tried __umath_generated.c, mkl_umath/src/__umath_generated.c, mkl_umath/__umath_generated.c; .gitignore:92 (`mkl_umath/src/__umath_generated.c`) ignores it, so it is likely generated rather than tracked",
+        "ctx": "`__umath_generated.c`",
+        "source": "framework"
+      },
+      {
+        "file": "mkl_umath/src/AGENTS.md",
+        "line": 11,
+        "kind": "path",
+        "claim": "_patch_numpy.pyx",
+        "status": "ok",
+        "why": "mkl_umath/src/_patch_numpy.pyx",
+        "ctx": "- `_patch_numpy.pyx` \u2014 the `_patch_numpy` extension; swaps loops into NumPy's",
+        "source": "framework"
+      },
+      {
+        "file": "mkl_umath/src/AGENTS.md",
+        "line": 12,
+        "kind": "identifier",
+        "claim": "PyUFunc_ReplaceLoopBySignature",
+        "status": "ok",
+        "why": "`PyUFunc_ReplaceLoopBySignature` found in tracked non-doc files",
+        "ctx": "ufuncs with `PyUFunc_ReplaceLoopBySignature` and keeps the originals for",
+        "source": "framework"
+      },
+      {
+        "file": "mkl_umath/src/AGENTS.md",
+        "line": 14,
+        "kind": "path",
+        "claim": "fast_loop_macros.h",
+        "status": "ok",
+        "why": "mkl_umath/src/fast_loop_macros.h",
+        "ctx": "- `fast_loop_macros.h`, `blocking_utils.h` \u2014 loop helpers",
+        "source": "framework"
+      },
+      {
+        "file": "mkl_umath/src/AGENTS.md",
+        "line": 14,
+        "kind": "path",
+        "claim": "blocking_utils.h",
+        "status": "ok",
+        "why": "mkl_umath/src/blocking_utils.h",
+        "ctx": "- `fast_loop_macros.h`, `blocking_utils.h` \u2014 loop helpers",
+        "source": "framework"
+      },
+      {
+        "file": "mkl_umath/src/AGENTS.md",
+        "line": 17,
+        "kind": "path",
+        "claim": "AGENTS.md",
+        "status": "ok",
+        "why": "AGENTS.md",
+        "ctx": "- Edit sources, not generated files; the root `AGENTS.md` names the edit points.",
+        "source": "framework"
+      },
+      {
+        "file": "mkl_umath/src/AGENTS.md",
+        "line": 19,
+        "kind": "identifier",
+        "claim": "RuntimeError",
+        "status": "ok",
+        "why": "`RuntimeError` found in tracked non-doc files",
+        "ctx": "ufunc, or the first `patch_numpy_umath()` raises `RuntimeError`. The patcher",
+        "source": "framework"
+      },
+      {
+        "file": "mkl_umath/src/AGENTS.md",
+        "line": 26,
+        "kind": "identifier",
+        "claim": "patch_numpy_umath",
+        "status": "ok",
+        "why": "`patch_numpy_umath` found in tracked non-doc files",
+        "ctx": "the `patch_numpy_umath` docstring.",
+        "source": "framework"
+      },
+      {
+        "file": "mkl_umath/src/AGENTS.md",
+        "line": 30,
+        "kind": "path",
+        "claim": "_patch_numpy.pyx",
+        "status": "ok",
+        "why": "mkl_umath/src/_patch_numpy.pyx",
+        "ctx": "in `_patch_numpy.pyx` and `Py_MOD_GIL_NOT_USED` in `ufuncsmodule.c`.",
+        "source": "framework"
+      },
+      {
+        "file": "mkl_umath/src/AGENTS.md",
+        "line": 30,
+        "kind": "identifier",
+        "claim": "Py_MOD_GIL_NOT_USED",
+        "status": "ok",
+        "why": "`Py_MOD_GIL_NOT_USED` found in tracked non-doc files",
+        "ctx": "in `_patch_numpy.pyx` and `Py_MOD_GIL_NOT_USED` in `ufuncsmodule.c`.",
+        "source": "framework"
+      },
+      {
+        "file": "mkl_umath/src/AGENTS.md",
+        "line": 30,
+        "kind": "path",
+        "claim": "ufuncsmodule.c",
+        "status": "ok",
+        "why": "mkl_umath/src/ufuncsmodule.c",
+        "ctx": "in `_patch_numpy.pyx` and `Py_MOD_GIL_NOT_USED` in `ufuncsmodule.c`.",
+        "source": "framework"
+      },
+      {
+        "file": "mkl_umath/src/AGENTS.md",
+        "line": 32,
+        "kind": "path",
+        "claim": "conda_build_config.yaml",
+        "status": "ok_basename",
+        "why": "bare name; 1 match(es), e.g. conda-recipe/conda_build_config.yaml",
+        "ctx": "the recipe's `conda_build_config.yaml` also sets `/fp:precise` on Windows.",
+        "source": "framework"
+      },
+      {
+        "file": "mkl_umath/tests/AGENTS.md",
+        "line": 7,
+        "kind": "path",
+        "claim": "test_basic.py",
+        "status": "ok",
+        "why": "mkl_umath/tests/test_basic.py",
+        "ctx": "- `test_basic.py` \u2014 loop results compared against NumPy",
+        "source": "framework"
+      },
+      {
+        "file": "mkl_umath/tests/AGENTS.md",
+        "line": 8,
+        "kind": "path",
+        "claim": "test_patching.py",
+        "status": "ok",
+        "why": "mkl_umath/tests/test_patching.py",
+        "ctx": "- `test_patching.py` \u2014 patch and restore state, and the `mkl_umath()` context",
+        "source": "framework"
+      },
+      {
+        "file": "mkl_umath/tests/AGENTS.md",
+        "line": 10,
+        "kind": "path",
+        "claim": "test_cli.py",
+        "status": "ok",
+        "why": "mkl_umath/tests/test_cli.py",
+        "ctx": "- `test_cli.py` \u2014 persistent patch install, uninstall, and status",
+        "source": "framework"
+      },
+      {
+        "file": "mkl_umath/tests/AGENTS.md",
+        "line": 11,
+        "kind": "path",
+        "claim": "test_freethreading.py",
+        "status": "ok",
+        "why": "mkl_umath/tests/test_freethreading.py",
+        "ctx": "- `test_freethreading.py` \u2014 concurrent ufunc use and patching; the GIL check",
+        "source": "framework"
+      },
+      {
+        "file": "mkl_umath/tests/AGENTS.md",
+        "line": 25,
+        "kind": "path",
+        "claim": "CONTRIBUTING.md",
+        "status": "ok",
+        "why": "CONTRIBUTING.md",
+        "ctx": "`CONTRIBUTING.md`); otherwise the source tree shadows the built package",
+        "source": "framework"
+      }
+    ]
+  }
+}

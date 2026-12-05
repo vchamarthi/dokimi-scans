@@ -1,0 +1,143 @@
+{
+ "repo": "uxl-skills",
+ "upstream": "uxlfoundation/skills",
+ "pinned_sha": "136b88515861adb5ae9f0fef20df1f999cad9160",
+ "pinned_date": "2026-10-22T09:54:56-07:00",
+ "tracked_files": 722,
+ "top_extensions": [
+  [
+   ".md",
+   231
+  ],
+  [
+   ".sh",
+   99
+  ],
+  [
+   ".py",
+   82
+  ],
+  [
+   "(none)",
+   48
+  ],
+  [
+   ".cpp",
+   46
+  ],
+  [
+   ".toml",
+   42
+  ],
+  [
+   ".json",
+   38
+  ],
+  [
+   ".hpp",
+   28
+  ],
+  [
+   ".pptx",
+   18
+  ],
+  [
+   ".yaml",
+   15
+  ]
+ ],
+ "test_files": 120,
+ "ci_workflows": [
+  ".github/workflows/deploy-dashboard-pages.yml",
+  ".github/workflows/harbor-hardware.yml",
+  ".github/workflows/harbor-hosted-toolchain.yml",
+  ".github/workflows/validate.yml"
+ ],
+ "build_files": [],
+ "guidance_files": [
+  {
+   "path": ".github/copilot-instructions.md",
+   "bytes": 846,
+   "sha256": "6a79a0d4447dabaa791f402bfb25eedd4f0a5ef366f1a259e1d1ecebbec32d8e",
+   "is_symlink": false
+  },
+  {
+   "path": "AGENTS.md",
+   "bytes": 5478,
+   "sha256": "4b4998823ee2ab1c09bc7ce17c3e6116ed875211ed9e77d0528410bdde553341",
+   "is_symlink": false
+  },
+  {
+   "path": "CLAUDE.md",
+   "bytes": 937,
+   "sha256": "751446c3731adcefb39fa6b24944777da288e68db47625e62204e8bf35fad610",
+   "is_symlink": false
+  },
+  {
+   "path": "GEMINI.md",
+   "bytes": 715,
+   "sha256": "254aa652cf8dc48934a0f75421c6e140a3f7104364afc6a7d442c50fa86777e9",
+   "is_symlink": false
+  },
+  {
+   "path": "skills/uxl-oneccl/SKILL.md",
+   "bytes": 3150,
+   "sha256": "ab26f18c4d4b06a6c314a522a83aa681f9152c088690e563fed224376b601e0a",
+   "is_symlink": false
+  },
+  {
+   "path": "skills/uxl-onedal/SKILL.md",
+   "bytes": 3352,
+   "sha256": "cffc23e25f35634434c87306e8bf7c097e8405852275b753bb199245934e11d2",
+   "is_symlink": false
+  },
+  {
+   "path": "skills/uxl-onednn/SKILL.md",
+   "bytes": 3846,
+   "sha256": "5b7d845215ba9b962a54688c4e678e59c1cac3ff4478edc2f41b3ee053f99c38",
+   "is_symlink": false
+  },
+  {
+   "path": "skills/uxl-onedpl/SKILL.md",
+   "bytes": 2791,
+   "sha256": "ba9aa5eae6cca11881bcf8043f855978f1e61df397890bf00e42e73b88f322ee",
+   "is_symlink": false
+  },
+  {
+   "path": "skills/uxl-onemath/SKILL.md",
+   "bytes": 3974,
+   "sha256": "b361d948a0925ec186f6bf4fd6ba1b623584c808cb9cb8364595516e45c61da5",
+   "is_symlink": false
+  },
+  {
+   "path": "skills/uxl-onetbb/SKILL.md",
+   "bytes": 6195,
+   "sha256": "f1f2b84eb31c09882f5479d12b415687eca0b6446c78d9ddb1f218c929120ba5",
+   "is_symlink": false
+  },
+  {
+   "path": "skills/uxl-performance-validation/SKILL.md",
+   "bytes": 3230,
+   "sha256": "df06e90f7b1cb16b6e867a3761ca53eaa7f6c31a37bf5a5a86fc6464b691df6b",
+   "is_symlink": false
+  },
+  {
+   "path": "skills/uxl-sycl-build-debug/SKILL.md",
+   "bytes": 3187,
+   "sha256": "298f6a469870eecba4516b02f367750f42fd8193cd706ec29b53d80774c6520f",
+   "is_symlink": false
+  }
+ ],
+ "guidance_total_bytes": 37701,
+ "commits_since_2026-09-01": 9,
+ "ai_credited_commits": 0,
+ "reach_runs_per_harness": 5,
+ "free_check_exit_codes": {
+  "scan": 0,
+  "inspect": 0,
+  "budget": 0,
+  "reach-dryrun-claude": 0,
+  "reach-dryrun-codex": 0,
+  "catalog-check": 0
+ }
+}

@@ -1,0 +1,10 @@
+usage: dokimi arms plugin-delta [-h] --baseline FILE --plugin-json PLUGIN_JSON
+                                [--out OUT_JSON] [--out-md OUT_MD]
+
+options:
+  -h, --help            show this help message and exit
+  --baseline FILE       arms.v1 artifact for the baseline/no-plugin cell
+  --plugin-json PLUGIN_JSON
+                        arms.v1 artifact for the plugin-enabled cell
+  --out OUT_JSON
+  --out-md OUT_MD

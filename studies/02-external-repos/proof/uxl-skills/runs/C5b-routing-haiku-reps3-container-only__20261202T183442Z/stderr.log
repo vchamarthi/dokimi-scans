@@ -1,0 +1,2 @@
+ROOT <forks>/uxl-skills/skills: 8 competitors
+all-vs-all: --model makes 99 model calls, one per query and repeat, over 8 cards each

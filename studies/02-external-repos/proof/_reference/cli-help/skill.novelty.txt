@@ -1,0 +1,19 @@
+usage: dokimi skill novelty [-h]
+                            {analyze,atoms,probe,ground,items,view,retest} ...
+
+positional arguments:
+  {analyze,atoms,probe,ground,items,view,retest}
+    analyze             Full pipeline: atoms → probes → categories →
+                        attribution → shortening [paid]
+    atoms               Extract knowledge atoms and spans only [paid]
+    probe               Run paired probes against a saved atom set [paid]
+    ground              Add identifier vetoes from a tool's --help or a C API
+                        to an atoms file [free]
+    items               Item analysis across saved probe runs: which atoms
+                        separate the models [free]
+    view                Re-render the annotated artifact view [free]
+    retest              Noise floor from two analyze runs of the same items
+                        (no model calls) [free]
+
+options:
+  -h, --help            show this help message and exit

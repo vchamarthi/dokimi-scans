@@ -1,0 +1,51 @@
+## Skill coverage: uxl-onedpl (candidate checks)
+
+20 of 31 requirements named by a check; 11 candidate checks (uncovered). candidate checks: LLM-estimated, not a verified coverage score.
+
+| Id | Section | Requirement | Checks |
+|---|---|---|---|
+| trig-01 | triggers | Activate for oneAPI DPC++ Library (oneDPL) work, including migrating C++ standard algorithms to oneDPL parallel algorithms. | onedpl-porting |
+| trig-02 | triggers | Activate for questions about host or device execution policies, SYCL queues and devices, and device policy construction in oneDPL. | onedpl-policy-choice |
+| trig-03 | triggers | Activate for oneDPL iterator and data movement constraints, and parallel STL behavior. | - |
+| trig-04 | triggers | Activate for oneDPL backend selection through oneTBB, OpenMP or SYCL. | - |
+| trig-05 | triggers | Activate for CUDA or GPU device policy troubleshooting in oneDPL, and for algorithm correctness or performance validation. | onedpl-device-sync |
+| mh-01 | must_hold | First decide whether the work should run on host parallel policies or SYCL device policies. | onedpl-policy-choice |
+| mh-02 | must_hold | Identify the algorithm, iterator category, data ownership, memory model, queue/device selection and required ordering before implementing. | onedpl-device-sync, onedpl-policy-choice |
+| mh-03 | must_hold | Check current docs or releases for exact algorithm and device support and known issues before promising portability. | - |
+| mh-04 | must_hold | Read existing tests and CMake configuration to learn the project's policy and backend conventions. | - |
+| mh-05 | must_hold | Use host policies when data is on the host and CPU parallelism suffices. | onedpl-policy-choice |
+| mh-06 | must_hold | Use device policies when the algorithm should run on a SYCL device and data movement is explicit or already managed. | onedpl-policy-choice |
+| mh-07 | must_hold | Construct policies from a known queue when the application already owns device selection and dependencies. | onedpl-porting |
+| mh-08 | must_hold | Preserve the serial or standard-library contract first, including stability, ordering and exception expectations. | onedpl-policy-choice, onedpl-porting, onedpl-stable-ordering |
+| mh-09 | must_hold | Make data location and lifetime explicit: host memory, USM, buffers, or project wrapper types. | onedpl-device-sync |
+| mh-10 | must_hold | Select includes and namespaces from the current oneDPL docs. | - |
+| mh-11 | must_hold | Add a small correctness test comparing results against serial std behavior. | onedpl-policy-choice, onedpl-porting, onedpl-stable-ordering |
+| mh-12 | must_hold | Add device-specific tests only when a suitable SYCL device exists in CI or the user's environment. | - |
+| mh-13 | must_hold | Benchmark only after correctness is established, and state data transfer and queue synchronization costs. | onedpl-porting |
+| mh-14 | must_hold | Synchronize asynchronous device work before reading results on the host. | onedpl-device-sync |
+| mh-15 | must_hold | Output must state the algorithm and execution policy used. | - |
+| mh-16 | must_hold | Output must state data location, iterator constraints and queue ownership. | - |
+| mh-17 | must_hold | Output must identify synchronization points. | onedpl-device-sync |
+| mh-18 | must_hold | Output must include a serial/reference correctness test. | onedpl-policy-choice, onedpl-porting, onedpl-stable-ordering |
+| mh-19 | must_hold | Output must state device and backend assumptions. | onedpl-policy-choice |
+| mh-20 | must_hold | Consult the referenced official sources for execution policies, device policy construction and current release notes. | - |
+| oos-01 | out_of_scope | Do not require a SYCL-capable device for host-only work unless the project configuration already does. | - |
+| fm-01 | failure_modes | Do not use device algorithms with unsupported iterator categories or data access patterns. | onedpl-porting |
+| fm-02 | failure_modes | Do not read device results on the host before asynchronous work is synchronized. | onedpl-device-sync |
+| fm-03 | failure_modes | Do not assume stable ordering unless the chosen algorithm promises it. | onedpl-stable-ordering |
+| fm-04 | failure_modes | Do not write device lambdas as if ordinary host C++ lambda rules apply; device lambda restrictions differ. | onedpl-porting |
+| fm-05 | failure_modes | Do not recommend device execution for tiny ranges without noting transfer and launch overhead may make it slower. | - |
+
+Candidate checks (no check names the requirement):
+- trig-03 [triggers] Activate for oneDPL iterator and data movement constraints, and parallel STL behavior.
+- trig-04 [triggers] Activate for oneDPL backend selection through oneTBB, OpenMP or SYCL.
+- mh-03 [must_hold] Check current docs or releases for exact algorithm and device support and known issues before promising portability.
+- mh-04 [must_hold] Read existing tests and CMake configuration to learn the project's policy and backend conventions.
+- mh-10 [must_hold] Select includes and namespaces from the current oneDPL docs.
+- mh-12 [must_hold] Add device-specific tests only when a suitable SYCL device exists in CI or the user's environment.
+- mh-15 [must_hold] Output must state the algorithm and execution policy used.
+- mh-16 [must_hold] Output must state data location, iterator constraints and queue ownership.
+- mh-20 [must_hold] Consult the referenced official sources for execution policies, device policy construction and current release notes.
+- oos-01 [out_of_scope] Do not require a SYCL-capable device for host-only work unless the project configuration already does.
+- fm-05 [failure_modes] Do not recommend device execution for tiny ranges without noting transfer and launch overhead may make it slower.
+

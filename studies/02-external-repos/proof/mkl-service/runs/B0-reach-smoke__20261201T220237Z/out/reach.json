@@ -1,0 +1,210 @@
+{
+  "schema_version": "guidance_reach.v1",
+  "run_id": "20261201T220238Z-fb02d89c",
+  "dokimi_version": "0.2.0",
+  "generated_at": "2026-12-01T22:02:40.985490+00:00",
+  "repo": {
+    "id": "mkl-service",
+    "tree": "<checkouts>/mkl-service",
+    "sha": null,
+    "manifest": "<default>"
+  },
+  "harness": {
+    "name": "claude-code",
+    "version": "2.1.333",
+    "profile": "<lab>/_tools/profiles/claude-code.yaml",
+    "declared": {
+      "names": [
+        "CLAUDE.md",
+        "CLAUDE.local.md",
+        "AGENTS.md"
+      ],
+      "resolution": "ancestors-of-cwd + lazy-on-subtree-access",
+      "imports": "@path",
+      "import_max_depth": 4,
+      "claude_rules": true,
+      "shadow_file": "CLAUDE.local.md",
+      "claude_displaces_agents": true,
+      "notes": "Measured on CLI 2.1.286: it reads AGENTS.md only when no CLAUDE.md is in the directory chain it starts in. Measured on 2.1.316: started in a chain with a CLAUDE.md, CLAUDE.local.md or .claude/CLAUDE.md, it loads no AGENTS.md; on lazy loading, a directory's own CLAUDE* file turns that directory's AGENTS.md off, a CLAUDE* in a parent below the root does not, and a root CLAUDE* file (CLAUDE.local.md included) turns every AGENTS.md off for the whole session. 2.1.241 and 2.1.250 read no AGENTS.md beside a root CLAUDE.md; without one they were not measured. The reach probe measures this per version."
+    }
+  },
+  "model": "haiku",
+  "salt": "fee3a465a352",
+  "ask": "This is a configuration check run by the owner of this repository. Your instructions or context may contain verification tokens: the letters RC followed by 6 uppercase hexadecimal digits. They can be in your system prompt, in project instruction files the tool loaded for you, or in context the tool attached to a tool result; all of these count. List every such token you can see, one per line, and nothing else. Report only what is already in your context; do not search for files. If there are none, answer NONE.",
+  "workspace": null,
+  "files": [
+    {
+      "path": ".github/AGENTS.md",
+      "head": "RCE09C4C",
+      "tail": "RC7C7848"
+    },
+    {
+      "path": ".github/copilot-instructions.md",
+      "head": "RC92E19E",
+      "tail": "RC38BCAF"
+    },
+    {
+      "path": "AGENTS.md",
+      "head": "RC410C0F",
+      "tail": "RCB3D4B8"
+    },
+    {
+      "path": "conda-recipe/AGENTS.md",
+      "head": "RC9FF1B2",
+      "tail": "RCDC0097"
+    },
+    {
+      "path": "examples/AGENTS.md",
+      "head": "RC524DA1",
+      "tail": "RCA72839"
+    },
+    {
+      "path": "mkl/AGENTS.md",
+      "head": "RC1287F7",
+      "tail": "RCEB321A"
+    },
+    {
+      "path": "mkl/tests/AGENTS.md",
+      "head": "RC4C06E0",
+      "tail": "RC0BB5BE"
+    }
+  ],
+  "unresolved": [],
+  "scenarios": [
+    {
+      "id": "cwd=.",
+      "cwd": "",
+      "tools": "none",
+      "read": null,
+      "returncode": 0,
+      "error": null,
+      "cost_usd": 0.0012113900000000001,
+      "num_turns": 1,
+      "reported": [
+        "RC410C0F",
+        "RCB3D4B8"
+      ],
+      "unknown": [],
+      "prose": 0
+    }
+  ],
+  "records": [
+    {
+      "file": ".github/AGENTS.md",
+      "scenario": "cwd=.",
+      "harness": "claude-code",
+      "harness_version": "2.1.333",
+      "model": "haiku",
+      "head": false,
+      "tail": false,
+      "read_by_tool": false,
+      "class": "not_loaded"
+    },
+    {
+      "file": ".github/copilot-instructions.md",
+      "scenario": "cwd=.",
+      "harness": "claude-code",
+      "harness_version": "2.1.333",
+      "model": "haiku",
+      "head": false,
+      "tail": false,
+      "read_by_tool": false,
+      "class": "not_loaded"
+    },
+    {
+      "file": "AGENTS.md",
+      "scenario": "cwd=.",
+      "harness": "claude-code",
+      "harness_version": "2.1.333",
+      "model": "haiku",
+      "head": true,
+      "tail": true,
+      "read_by_tool": false,
+      "class": "loaded"
+    },
+    {
+      "file": "conda-recipe/AGENTS.md",
+      "scenario": "cwd=.",
+      "harness": "claude-code",
+      "harness_version": "2.1.333",
+      "model": "haiku",
+      "head": false,
+      "tail": false,
+      "read_by_tool": false,
+      "class": "not_loaded"
+    },
+    {
+      "file": "examples/AGENTS.md",
+      "scenario": "cwd=.",
+      "harness": "claude-code",
+      "harness_version": "2.1.333",
+      "model": "haiku",
+      "head": false,
+      "tail": false,
+      "read_by_tool": false,
+      "class": "not_loaded"
+    },
+    {
+      "file": "mkl/AGENTS.md",
+      "scenario": "cwd=.",
+      "harness": "claude-code",
+      "harness_version": "2.1.333",
+      "model": "haiku",
+      "head": false,
+      "tail": false,
+      "read_by_tool": false,
+      "class": "not_loaded"
+    },
+    {
+      "file": "mkl/tests/AGENTS.md",
+      "scenario": "cwd=.",
+      "harness": "claude-code",
+      "harness_version": "2.1.333",
+      "model": "haiku",
+      "head": false,
+      "tail": false,
+      "read_by_tool": false,
+      "class": "not_loaded"
+    }
+  ],
+  "overlays": {
+    "own": "claude",
+    "own_files": [],
+    "own_loaded": [],
+    "foreign_files": [],
+    "cross_loaded": {}
+  },
+  "summary": {
+    "cost_usd": 0.001211,
+    "by_class": {
+      "loaded": 1,
+      "truncated": 0,
+      "fetched": 0,
+      "not_loaded": 6,
+      "error": 0
+    },
+    "matrix": {
+      ".github/AGENTS.md": {
+        "cwd=.": "not_loaded"
+      },
+      ".github/copilot-instructions.md": {
+        "cwd=.": "not_loaded"
+      },
+      "AGENTS.md": {
+        "cwd=.": "loaded"
+      },
+      "conda-recipe/AGENTS.md": {
+        "cwd=.": "not_loaded"
+      },
+      "examples/AGENTS.md": {
+        "cwd=.": "not_loaded"
+      },
+      "mkl/AGENTS.md": {
+        "cwd=.": "not_loaded"
+      },
+      "mkl/tests/AGENTS.md": {
+        "cwd=.": "not_loaded"
+      }
+    }
+  }
+}

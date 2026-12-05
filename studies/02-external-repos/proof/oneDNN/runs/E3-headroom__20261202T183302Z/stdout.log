@@ -1,0 +1,6 @@
+question  reps  no-skill  docs  flag  provisional
+(no item is flagged or provisional)
+
+10 items; no-skill arm 'baseline'; ceiling >= 0.9, floor <= 0, provisional below 3 reps
+ceiling 0, floor 0, provisional 0 (0 of them flagged), unflagged 10, unmeasured 0
+Wrote headroom artifact to <lab>/oneDNN/runs/E3-headroom__20261202T183302Z/headroom.json

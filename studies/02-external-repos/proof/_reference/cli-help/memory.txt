@@ -1,0 +1,10 @@
+usage: dokimi memory [-h] {lint} ...
+
+positional arguments:
+  {lint}
+    lint      Deterministic checks of a memory directory: index dead links,
+              orphans and load limit, frontmatter fields and types, duplicate
+              names, dangling [[wikilinks]], undated relative dates. [free]
+
+options:
+  -h, --help  show this help message and exit

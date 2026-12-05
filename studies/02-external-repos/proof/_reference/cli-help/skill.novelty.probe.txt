@@ -1,0 +1,106 @@
+usage: dokimi skill novelty probe [-h] --artifact ARTIFACT
+                                  [--max-atoms MAX_ATOMS] [--all-atoms]
+                                  [--token-budgets F [F ...]] [--seed SEED]
+                                  [--model MODEL]
+                                  [--provider {openai,openai-codex,anthropic,amazon-bedrock,google-vertex,openrouter,claude-cli,codex-cli,copilot-cli}]
+                                  [--judge-model JUDGE_MODEL]
+                                  [--judge-provider {openai,openai-codex,anthropic,amazon-bedrock,google-vertex,openrouter,claude-cli,codex-cli,copilot-cli}]
+                                  [--judge PROVIDER/MODEL]
+                                  [--judge-aggregate {median,majority,unanimous}]
+                                  [--extract-model EXTRACT_MODEL]
+                                  [--extract-provider {openai,openai-codex,anthropic,amazon-bedrock,google-vertex,openrouter,claude-cli,codex-cli,copilot-cli}]
+                                  [--max-output-tokens N] [--arms ARMS]
+                                  [--context-framing {reference,neutral}]
+                                  [--placebo-text PLACEBO_TEXT]
+                                  [--concurrency CONCURRENCY]
+                                  [--allow-self-judge] [--judge2 MODEL]
+                                  [--judge2-frac JUDGE2_FRAC]
+                                  [--judge2-provider {openai,openai-codex,anthropic,amazon-bedrock,google-vertex,openrouter,claude-cli,codex-cli,copilot-cli}]
+                                  [--no-paraphrase] [--no-reversal]
+                                  [--max-usd X] --atoms ATOMS [--out OUT]
+
+options:
+  -h, --help            show this help message and exit
+  --artifact ARTIFACT   skill:<path to SKILL.md or its directory>, or
+                        text:<path>
+  --max-atoms MAX_ATOMS
+                        Atom cap per artifact (default 120). The measurement
+                        is LLM-call bound: atoms × probes × arms × (answer +
+                        grade). Unset by default so that passing the default
+                        value explicitly still overrides a --tier cap
+  --all-atoms           Probe every extracted atom (opt-in: the expensive
+                        sweep); with --atoms, every atom in the file, not only
+                        the cap's sample
+  --token-budgets F [F ...]
+                        Target token fractions for shortening candidates
+  --seed SEED           Seed for the shuffled control and random selection, so
+                        both are reproducible across runs
+  --model MODEL         The model under measurement — novelty is a property of
+                        the (artifact, model) pair, not of the file
+  --provider {openai,openai-codex,anthropic,amazon-bedrock,google-vertex,openrouter,claude-cli,codex-cli,copilot-cli}
+  --judge-model JUDGE_MODEL
+                        Grading model; must differ from --model (default:
+                        anthropic/claude-sonnet-5-5, or openai/gpt-6.1-sol
+                        when --model is that judge). A --judge-model without
+                        --judge-provider runs on --provider
+  --judge-provider {openai,openai-codex,anthropic,amazon-bedrock,google-vertex,openrouter,claude-cli,codex-cli,copilot-cli}
+                        Provider for the judge. Without --judge-model, the
+                        default judge that runs on this provider; if none
+                        does, the run exits asking for --judge-model
+  --judge PROVIDER/MODEL
+                        A judge, as PROVIDER/MODEL; repeated, it is a panel:
+                        every judge grades every answer and --judge-aggregate
+                        decides. Pick judges from different vendors
+                        (docs/judge-panel-study.md: three from three families
+                        cut the judge spread by a third). Replaces --judge-
+                        model/--judge-provider; the first judge is the default
+                        extractor
+  --judge-aggregate {median,majority,unanimous}
+                        How a panel's verdicts become one: median of the
+                        verdict scale (default), lenient majority, or
+                        unanimous (every judge must agree; not conservative,
+                        it can raise the added share)
+  --extract-model EXTRACT_MODEL
+                        Extractor/adjudicator model (defaults to --judge-
+                        model, so the answering model never writes its own
+                        answer key)
+  --extract-provider {openai,openai-codex,anthropic,amazon-bedrock,google-vertex,openrouter,claude-cli,codex-cli,copilot-cli}
+  --max-output-tokens N
+                        Output-token ceiling. Raise for reasoning models,
+                        which can spend the provider default on reasoning and
+                        return empty text
+  --arms ARMS           Arms to run: no_artifact,full[,placebo][,shuffled][,no
+                        _artifact_repeat] (the last is the noise floor)
+  --context-framing {reference,neutral}
+                        How the context is introduced: as reference material,
+                        or as a document that may be irrelevant (the placebo
+                        framing control)
+  --placebo-text PLACEBO_TEXT
+                        File of domain-mismatched text for the placebo
+                        control: it separates 'this artifact carries
+                        knowledge' from 'this model reacts to any long
+                        context'
+  --concurrency CONCURRENCY
+  --allow-self-judge    Let the answering model grade itself (inflates
+                        scores), or --judge2 be the first judge's model (its
+                        agreement is not independent)
+  --judge2 MODEL        Regrade a seeded subset of the graded runs with this
+                        second judge and report lenient agreement, kappa on
+                        lenient and exact verdict agreement (`judge2` in the
+                        output). Refused when it is the answering model or the
+                        first judge, unless --allow-self-judge
+  --judge2-frac JUDGE2_FRAC
+                        Share of the graded runs the second judge regrades
+                        (default: 0.15)
+  --judge2-provider {openai,openai-codex,anthropic,amazon-bedrock,google-vertex,openrouter,claude-cli,codex-cli,copilot-cli}
+                        Provider for --judge2 (default: the judge's provider)
+  --no-paraphrase
+  --no-reversal
+  --max-usd X           Stop the run once its model calls have cost this much
+                        (USD, all roles together; calls in flight can
+                        overshoot it). A call with no known price also stops
+                        it; a reply replayed from DOKIMI_RESPONSE_CACHE counts
+                        $0, so a stopped run can be resumed under the same
+                        cap. Default: no cap
+  --atoms ATOMS         atoms.json from `skill novelty atoms`
+  --out OUT

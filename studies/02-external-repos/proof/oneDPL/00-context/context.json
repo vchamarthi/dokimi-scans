@@ -1,0 +1,75 @@
+{
+ "repo": "oneDPL",
+ "upstream": "uxlfoundation/oneDPL",
+ "pinned_sha": "159fadd9fb91c01f11b6a662bf0cd3ef3a54de56",
+ "pinned_date": "2026-11-30T17:32:12Z",
+ "tracked_files": 1413,
+ "top_extensions": [
+  [
+   ".cpp",
+   930
+  ],
+  [
+   ".h",
+   208
+  ],
+  [
+   ".txt",
+   79
+  ],
+  [
+   ".rst",
+   56
+  ],
+  [
+   ".md",
+   48
+  ],
+  [
+   "(none)",
+   31
+  ],
+  [
+   ".hpp",
+   11
+  ],
+  [
+   ".inc",
+   8
+  ],
+  [
+   ".png",
+   7
+  ],
+  [
+   ".yml",
+   6
+  ]
+ ],
+ "test_files": 978,
+ "ci_workflows": [
+  ".github/workflows/ci-docs.yml",
+  ".github/workflows/ci-testing.yml",
+  ".github/workflows/clang-format-apply.yml",
+  ".github/workflows/scorecard.yml",
+  ".github/workflows/slack-pr.yaml"
+ ],
+ "build_files": [
+  "CMakeLists.txt",
+  "documentation/Makefile",
+  "make/Makefile",
+  "test/CMakeLists.txt"
+ ],
+ "guidance_files": [],
+ "guidance_total_bytes": 0,
+ "commits_since_2026-09-01": 59,
+ "ai_credited_commits": 1,
+ "reach_runs_per_harness": null,
+ "free_check_exit_codes": {
+  "scan": 0,
+  "inspect": 0,
+  "budget": 0,
+  "reach-dryrun-claude": 1,
+  "reach-dryrun-codex": 1
+ }
+}

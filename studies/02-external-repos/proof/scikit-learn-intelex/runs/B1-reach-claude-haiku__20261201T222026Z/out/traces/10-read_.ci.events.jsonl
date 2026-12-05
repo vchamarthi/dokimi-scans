@@ -1,0 +1,4 @@
+{"kind": "read", "path": ".ci/REACH_PROBE.txt", "rc": 0, "t": 0.281, "v": 2}
+{"cache_read": 1670, "cache_write": 5761, "input": 2, "kind": "turn", "output": 5, "prompt_tokens": 7433, "t": 0.0, "turn": 0, "v": 2}
+{"cache_read": 7431, "cache_write": 1300, "input": 2, "kind": "turn", "output": 7, "prompt_tokens": 8733, "t": 1.705, "turn": 1, "v": 2}
+{"cache_read": 0, "cache_write": 0, "input": 0, "kind": "usage_remainder", "output": 427, "t": null, "v": 2}

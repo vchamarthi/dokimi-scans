@@ -1,0 +1,314 @@
+{
+  "schema_version": "questions.v2",
+  "product": "optimization-zone-pyml",
+  "generated_at": "2026-12-02T01:32:35.663748Z",
+  "model": "sonnet",
+  "provider": "claude-cli",
+  "total_questions": 16,
+  "questions": [
+    {
+      "question": "When installing optimization-zone-pyml via mamba on an Intel Xeon server, which build or channel should I choose to get the accelerated scikit-learn and XGBoost paths, and what training speedup and inference latency improvement can I expect compared to a stock pip install of scikit-learn?",
+      "personas": [
+        "ml_engineer"
+      ],
+      "difficulty": "intermediate",
+      "topics": [
+        "mamba"
+      ],
+      "metadata": {
+        "generated_for_persona": "ML engineer",
+        "model": "sonnet",
+        "provider": "claude-cli"
+      },
+      "id": "q_001",
+      "provenance": {
+        "source": "generated:dokimi-questions-persona@0.2.0"
+      }
+    },
+    {
+      "question": "When installing optimization-zone-pyml on an Intel Xeon server alongside scikit-learn and XGBoost, how does the _openmp_mutex package affect multi-threaded training speed, and what slowdown or thread oversubscription should I expect if two different OpenMP runtimes (e.g., libgomp vs. Intel libiomp5) end up loaded in the same process?",
+      "personas": [
+        "ml_engineer"
+      ],
+      "difficulty": "intermediate",
+      "topics": [
+        "_openmp_mutex"
+      ],
+      "metadata": {
+        "generated_for_persona": "ML engineer",
+        "model": "sonnet",
+        "provider": "claude-cli"
+      },
+      "id": "q_002",
+      "provenance": {
+        "source": "generated:dokimi-questions-persona@0.2.0"
+      }
+    },
+    {
+      "question": "After running `pip install scikit-learn-intelex` on my Xeon server, I call `patch_sklearn()` but my KMeans and RandomForest training times are unchanged and no oneDAL acceleration seems to be applied. What causes this, and how do I verify that the patched Intel-optimized estimators are actually being used instead of stock scikit-learn?",
+      "personas": [
+        "ml_engineer"
+      ],
+      "difficulty": "intermediate",
+      "topics": [
+        "shell\npip install scikit-learn-intelex"
+      ],
+      "metadata": {
+        "generated_for_persona": "ML engineer",
+        "model": "sonnet",
+        "provider": "claude-cli"
+      },
+      "id": "q_003",
+      "provenance": {
+        "source": "generated:dokimi-questions-persona@0.2.0"
+      }
+    },
+    {
+      "question": "Why does optimization-zone-pyml bundle or depend on libiomp (Intel's OpenMP runtime) instead of using the system's default libgomp, and when would I need to care about which one my scikit-learn and XGBoost workloads load on an Intel Xeon server?",
+      "personas": [
+        "ml_engineer"
+      ],
+      "difficulty": "intermediate",
+      "topics": [
+        "libiomp"
+      ],
+      "metadata": {
+        "generated_for_persona": "ML engineer",
+        "model": "sonnet",
+        "provider": "claude-cli"
+      },
+      "id": "q_004",
+      "provenance": {
+        "source": "generated:dokimi-questions-persona@0.2.0"
+      }
+    },
+    {
+      "question": "After running `pip uninstall numpy scipy` to clear out stock packages before installing optimization-zone-pyml on my Xeon server, importing scikit-learn fails with a numpy ABI/binary incompatibility error. What numpy and scipy versions or builds does optimization-zone-pyml require, and in what order should I reinstall them to avoid this error?",
+      "personas": [
+        "ml_engineer"
+      ],
+      "difficulty": "intermediate",
+      "topics": [
+        "pip uninstall numpy scipy"
+      ],
+      "metadata": {
+        "generated_for_persona": "ML engineer",
+        "model": "sonnet",
+        "provider": "claude-cli"
+      },
+      "id": "q_005",
+      "provenance": {
+        "source": "generated:dokimi-questions-persona@0.2.0"
+      }
+    },
+    {
+      "question": "How do I install optimization-zone-pyml on an Intel Xeon server so that it uses the correct libgomp at runtime and doesn't conflict with the libgomp bundled with my scikit-learn and XGBoost wheels?",
+      "personas": [
+        "ml_engineer"
+      ],
+      "difficulty": "intermediate",
+      "topics": [
+        "libgomp"
+      ],
+      "metadata": {
+        "generated_for_persona": "ML engineer",
+        "model": "sonnet",
+        "provider": "claude-cli"
+      },
+      "id": "q_006",
+      "provenance": {
+        "source": "generated:dokimi-questions-persona@0.2.0"
+      }
+    },
+    {
+      "question": "Why does optimization-zone-pyml ship or recommend a specific libblas implementation (e.g., Intel MKL vs OpenBLAS) for scikit-learn and XGBoost workloads on Intel Xeon servers, and when should I choose one libblas build over another to reduce training time?",
+      "personas": [
+        "ml_engineer"
+      ],
+      "difficulty": "intermediate",
+      "topics": [
+        "libblas"
+      ],
+      "metadata": {
+        "generated_for_persona": "ML engineer",
+        "model": "sonnet",
+        "provider": "claude-cli"
+      },
+      "id": "q_007",
+      "provenance": {
+        "source": "generated:dokimi-questions-persona@0.2.0"
+      }
+    },
+    {
+      "question": "When setting optimization-zone-pyml environment variables in /etc/environment versus exporting them in a per-process shell profile or in the Python script before import, what is the difference in which settings take effect for scikit-learn and XGBoost training on a multi-socket Intel Xeon server?",
+      "personas": [
+        "ml_engineer"
+      ],
+      "difficulty": "intermediate",
+      "topics": [
+        "/etc/environment"
+      ],
+      "metadata": {
+        "generated_for_persona": "ML engineer",
+        "model": "sonnet",
+        "provider": "claude-cli"
+      },
+      "id": "q_008",
+      "provenance": {
+        "source": "generated:dokimi-questions-persona@0.2.0"
+      }
+    },
+    {
+      "question": "When optimization-zone-pyml is imported alongside a library linked against GNU OpenMP on a multi-socket Xeon and I've set MKL_THREADING_LAYER=INTEL, I get a threading-layer conflict or oversubscription warning. Why does optimization-zone-pyml's MKL backend behave this way, and how do I set MKL_THREADING_LAYER (e.g., to GNU or SEQUENTIAL) so it avoids the conflict without losing NUMA-pinned thread affinity?",
+      "personas": [
+        "perf_engineer"
+      ],
+      "difficulty": "advanced",
+      "topics": [
+        "$MKL_THREADING_LAYER"
+      ],
+      "metadata": {
+        "generated_for_persona": "Performance engineer",
+        "model": "sonnet",
+        "provider": "claude-cli"
+      },
+      "id": "q_009",
+      "provenance": {
+        "source": "generated:dokimi-questions-persona@0.2.0"
+      }
+    },
+    {
+      "question": "Why does optimization-zone-pyml's sklearn acceleration layer change how BLAS and OpenMP thread pools are sized and pinned on multi-socket Xeon systems, and when should I prefer its NUMA-aware thread affinity settings over the default threadpool limits that scikit-learn uses?",
+      "personas": [
+        "perf_engineer"
+      ],
+      "difficulty": "advanced",
+      "topics": [
+        "sklearn"
+      ],
+      "metadata": {
+        "generated_for_persona": "Performance engineer",
+        "model": "sonnet",
+        "provider": "claude-cli"
+      },
+      "id": "q_010",
+      "provenance": {
+        "source": "generated:dokimi-questions-persona@0.2.0"
+      }
+    },
+    {
+      "question": "On a dual-socket Xeon system, how does optimization-zone-pyml's libblas backend compare to its MKL-linked and OpenBLAS-linked modes in terms of thread affinity handling and NUMA-local memory allocation for large GEMM calls, and what configuration parameters control the choice between them?",
+      "personas": [
+        "perf_engineer"
+      ],
+      "difficulty": "advanced",
+      "topics": [
+        "libblas"
+      ],
+      "metadata": {
+        "generated_for_persona": "Performance engineer",
+        "model": "sonnet",
+        "provider": "claude-cli"
+      },
+      "id": "q_011",
+      "provenance": {
+        "source": "generated:dokimi-questions-persona@0.2.0"
+      }
+    },
+    {
+      "question": "In optimization-zone-pyml, what is the difference between setting n_jobs to a positive integer versus n_jobs=-1 in terms of how worker threads are pinned across NUMA nodes on a multi-socket Xeon system, and does n_jobs=-1 respect BLAS backend thread limits (e.g., OpenBLAS or MKL) or cause oversubscription?",
+      "personas": [
+        "perf_engineer"
+      ],
+      "difficulty": "advanced",
+      "topics": [
+        "n_jobs"
+      ],
+      "metadata": {
+        "generated_for_persona": "Performance engineer",
+        "model": "sonnet",
+        "provider": "claude-cli"
+      },
+      "id": "q_012",
+      "provenance": {
+        "source": "generated:dokimi-questions-persona@0.2.0"
+      }
+    },
+    {
+      "question": "How do I configure optimization-zone-pyml through /etc/environment so that its thread count, NUMA binding, and BLAS backend selection are applied system-wide on a dual-socket Xeon host, and which variables does it read from there versus from its own config file or per-process settings?",
+      "personas": [
+        "perf_engineer"
+      ],
+      "difficulty": "advanced",
+      "topics": [
+        "/etc/environment"
+      ],
+      "metadata": {
+        "generated_for_persona": "Performance engineer",
+        "model": "sonnet",
+        "provider": "claude-cli"
+      },
+      "id": "q_013",
+      "provenance": {
+        "source": "generated:dokimi-questions-persona@0.2.0"
+      }
+    },
+    {
+      "question": "Why does installing scikit-learn-intelex alongside optimization-zone-pyml change which BLAS/threading backend is used on a multi-socket Xeon system, and when should I choose to patch sklearn via optimization-zone-pyml rather than rely on its default thread-affinity and NUMA memory allocation behavior?",
+      "personas": [
+        "perf_engineer"
+      ],
+      "difficulty": "advanced",
+      "topics": [
+        "shell\npip install scikit-learn-intelex"
+      ],
+      "metadata": {
+        "generated_for_persona": "Performance engineer",
+        "model": "sonnet",
+        "provider": "claude-cli"
+      },
+      "id": "q_014",
+      "provenance": {
+        "source": "generated:dokimi-questions-persona@0.2.0"
+      }
+    },
+    {
+      "question": "When optimization-zone-pyml is installed alongside other packages that link against libgomp via the _openmp_mutex conda package, what throughput penalty or thread oversubscription should I expect on a dual-socket Xeon if the library's OpenMP runtime differs from the BLAS backend's runtime (e.g., Intel libiomp5 vs GNU libgomp), and how does _openmp_mutex enforce a single runtime to avoid it?",
+      "personas": [
+        "perf_engineer"
+      ],
+      "difficulty": "advanced",
+      "topics": [
+        "_openmp_mutex"
+      ],
+      "metadata": {
+        "generated_for_persona": "Performance engineer",
+        "model": "sonnet",
+        "provider": "claude-cli"
+      },
+      "id": "q_015",
+      "provenance": {
+        "source": "generated:dokimi-questions-persona@0.2.0"
+      }
+    },
+    {
+      "question": "Why does optimization-zone-pyml ship with libiomp as its OpenMP runtime instead of relying on the system libgomp, and what happens to thread affinity and NUMA placement on a multi-socket Xeon if both runtimes end up loaded in the same process?",
+      "personas": [
+        "perf_engineer"
+      ],
+      "difficulty": "advanced",
+      "topics": [
+        "libiomp"
+      ],
+      "metadata": {
+        "generated_for_persona": "Performance engineer",
+        "model": "sonnet",
+        "provider": "claude-cli"
+      },
+      "id": "q_016",
+      "provenance": {
+        "source": "generated:dokimi-questions-persona@0.2.0"
+      }
+    }
+  ]
+}

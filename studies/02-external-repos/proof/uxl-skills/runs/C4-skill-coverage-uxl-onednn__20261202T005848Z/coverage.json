@@ -1,0 +1,447 @@
+{
+  "schema_version": "skill_coverage.v1",
+  "run_id": "20261202T005850Z-81c074ca",
+  "dokimi_version": "0.2.0",
+  "skill": {
+    "path": "<checkouts>/uxl-skills/skills/uxl-onednn/SKILL.md",
+    "name": "uxl-onednn",
+    "sha256": "5b7d845215ba9b962a54688c4e678e59c1cac3ff4478edc2f41b3ee053f99c38"
+  },
+  "evals_root": "<checkouts>/uxl-skills/skills/uxl-onednn",
+  "method": "llm_static_map",
+  "label": "candidate checks: LLM-estimated, not a verified coverage score",
+  "model": {
+    "model": "sonnet",
+    "provider": "claude-cli"
+  },
+  "requirements": [
+    {
+      "id": "trig-01",
+      "section": "triggers",
+      "text": "Activate for oneDNN implementation or troubleshooting tasks such as primitive selection, memory descriptors and format tags, engines, streams, post-ops, and backend selection.",
+      "covered": false,
+      "checks": [],
+      "units": []
+    },
+    {
+      "id": "trig-02",
+      "section": "triggers",
+      "text": "Activate for oneDNN graph/fusion work, framework integration, numerical parity questions, and benchdnn correctness or performance workflows.",
+      "covered": false,
+      "checks": [],
+      "units": []
+    },
+    {
+      "id": "trig-03",
+      "section": "triggers",
+      "text": "When the user asks about current support, versions, or latest oneDNN behavior, check upstream docs or releases before answering.",
+      "covered": false,
+      "checks": [],
+      "units": []
+    },
+    {
+      "id": "oos-01",
+      "section": "out_of_scope",
+      "text": "Do not substitute generic deep learning advice for official oneDNN docs, examples, tests, and benchdnn behavior.",
+      "covered": false,
+      "checks": [],
+      "units": []
+    },
+    {
+      "id": "mh-01",
+      "section": "must_hold",
+      "text": "Identify the task type: new primitive use, graph/fusion, backend work, framework integration, correctness bug, performance regression, or build issue.",
+      "covered": true,
+      "checks": [
+        "onednn-regression-triage"
+      ],
+      "units": [
+        "onednn-regression-triage"
+      ]
+    },
+    {
+      "id": "mh-02",
+      "section": "must_hold",
+      "text": "Capture target engine, device, data types, tensor shapes, memory layouts, threading/runtime, and whether code is C, C++, or framework glue.",
+      "covered": true,
+      "checks": [
+        "onednn-regression-triage"
+      ],
+      "units": [
+        "onednn-regression-triage"
+      ]
+    },
+    {
+      "id": "mh-03",
+      "section": "must_hold",
+      "text": "Read nearby project code and tests before proposing API usage, and match the existing oneDNN wrapper style.",
+      "covered": false,
+      "checks": [],
+      "units": []
+    },
+    {
+      "id": "mh-04",
+      "section": "must_hold",
+      "text": "Define the semantic contract first: operation, shapes, strides, data types, attributes, expected numerics, and allowed reorder boundaries.",
+      "covered": true,
+      "checks": [
+        "onednn-primitive-plan"
+      ],
+      "units": [
+        "onednn-primitive-plan"
+      ]
+    },
+    {
+      "id": "mh-05",
+      "section": "must_hold",
+      "text": "Use primitives for explicit control and isolated operations; consider graph/fusion only after individual operation parity is established.",
+      "covered": false,
+      "checks": [],
+      "units": []
+    },
+    {
+      "id": "mh-06",
+      "section": "must_hold",
+      "text": "Build memory descriptors deliberately, using optimized or blocked layouts only where surrounding code tolerates reorders.",
+      "covered": true,
+      "checks": [
+        "onednn-primitive-plan"
+      ],
+      "units": [
+        "onednn-primitive-plan"
+      ]
+    },
+    {
+      "id": "mh-07",
+      "section": "must_hold",
+      "text": "Add attributes and post-ops only after the unfused path is correct; build an unfused reference or benchdnn case before fusing and re-check.",
+      "covered": true,
+      "checks": [
+        "onednn-fusion-review"
+      ],
+      "units": [
+        "onednn-fusion-review"
+      ]
+    },
+    {
+      "id": "mh-08",
+      "section": "must_hold",
+      "text": "Validate with a small deterministic case first, then with representative real shapes.",
+      "covered": false,
+      "checks": [],
+      "units": []
+    },
+    {
+      "id": "mh-09",
+      "section": "must_hold",
+      "text": "Support performance claims with benchdnn or existing project benchmarks, reporting baseline, new result, problem shape, engine, build type, and environment.",
+      "covered": true,
+      "checks": [
+        "onednn-regression-triage"
+      ],
+      "units": [
+        "onednn-regression-triage"
+      ]
+    },
+    {
+      "id": "mh-10",
+      "section": "must_hold",
+      "text": "In triage, preserve the exact benchdnn problem descriptor, engine, mode, and mode modifiers before reducing the case.",
+      "covered": true,
+      "checks": [
+        "onednn-benchdnn-mode-triage"
+      ],
+      "units": [
+        "onednn-benchdnn-mode-triage"
+      ]
+    },
+    {
+      "id": "mh-11",
+      "section": "must_hold",
+      "text": "Classify the failing phase: primitive creation, reference-data fill or reorder, execution, correctness comparison, or performance reporting.",
+      "covered": true,
+      "checks": [
+        "onednn-benchdnn-mode-triage"
+      ],
+      "units": [
+        "onednn-benchdnn-mode-triage"
+      ]
+    },
+    {
+      "id": "mh-12",
+      "section": "must_hold",
+      "text": "Capture oneDNN verbose output and selected implementation with the first complete error, and compare the same descriptor against a meaningful control.",
+      "covered": true,
+      "checks": [
+        "onednn-benchdnn-mode-triage"
+      ],
+      "units": [
+        "onednn-benchdnn-mode-triage"
+      ]
+    },
+    {
+      "id": "mh-13",
+      "section": "must_hold",
+      "text": "Run correctness mode before interpreting performance mode results.",
+      "covered": true,
+      "checks": [
+        "onednn-benchdnn-mode-triage"
+      ],
+      "units": [
+        "onednn-benchdnn-mode-triage"
+      ]
+    },
+    {
+      "id": "mh-14",
+      "section": "must_hold",
+      "text": "In run and simulation modes, harness paths must not fill, reorder, map, or compare reference memories.",
+      "covered": true,
+      "checks": [
+        "onednn-benchdnn-mode-triage"
+      ],
+      "units": [
+        "onednn-benchdnn-mode-triage"
+      ]
+    },
+    {
+      "id": "mh-15",
+      "section": "must_hold",
+      "text": "Repair the narrowest project-owned boundary, then rerun the original modes and any available correctness or performance controls.",
+      "covered": true,
+      "checks": [
+        "onednn-benchdnn-mode-triage"
+      ],
+      "units": [
+        "onednn-benchdnn-mode-triage"
+      ]
+    },
+    {
+      "id": "mh-16",
+      "section": "must_hold",
+      "text": "State numerical tolerance, accumulation type, and whether comparison is bitwise or approximate; do not hide numerical differences.",
+      "covered": true,
+      "checks": [
+        "onednn-fusion-review"
+      ],
+      "units": [
+        "onednn-fusion-review"
+      ]
+    },
+    {
+      "id": "mh-17",
+      "section": "must_hold",
+      "text": "Keep data in optimized layout across adjacent primitives when possible, treating reorder placement as part of the design.",
+      "covered": true,
+      "checks": [
+        "onednn-regression-triage"
+      ],
+      "units": [
+        "onednn-regression-triage"
+      ]
+    },
+    {
+      "id": "mh-18",
+      "section": "must_hold",
+      "text": "Read the official-sources reference when a task depends on exact API support, current releases, benchdnn, graph behavior, or backend limitations.",
+      "covered": false,
+      "checks": [],
+      "units": []
+    },
+    {
+      "id": "sc-01",
+      "section": "success_criteria",
+      "text": "Deliverable states the chosen primitive or graph path and the reason for choosing it.",
+      "covered": true,
+      "checks": [
+        "onednn-primitive-plan"
+      ],
+      "units": [
+        "onednn-primitive-plan"
+      ]
+    },
+    {
+      "id": "sc-02",
+      "section": "success_criteria",
+      "text": "Deliverable states engine/device, data types, tensor shapes, and memory layout assumptions.",
+      "covered": true,
+      "checks": [
+        "onednn-primitive-plan"
+      ],
+      "units": [
+        "onednn-primitive-plan"
+      ]
+    },
+    {
+      "id": "sc-03",
+      "section": "success_criteria",
+      "text": "Deliverable includes a correctness validation command or test case.",
+      "covered": true,
+      "checks": [
+        "onednn-primitive-plan"
+      ],
+      "units": [
+        "onednn-primitive-plan"
+      ]
+    },
+    {
+      "id": "sc-04",
+      "section": "success_criteria",
+      "text": "Deliverable includes a benchmark command, or a reason why no performance claim is made.",
+      "covered": true,
+      "checks": [
+        "onednn-primitive-plan"
+      ],
+      "units": [
+        "onednn-primitive-plan"
+      ]
+    },
+    {
+      "id": "sc-05",
+      "section": "success_criteria",
+      "text": "Deliverable lists known limitations and follow-up checks.",
+      "covered": false,
+      "checks": [],
+      "units": []
+    },
+    {
+      "id": "fm-01",
+      "section": "failure_modes",
+      "text": "Do not treat logical tensor shape as physical layout; reorders and blocked formats can dominate runtime.",
+      "covered": true,
+      "checks": [
+        "onednn-regression-triage"
+      ],
+      "units": [
+        "onednn-regression-triage"
+      ]
+    },
+    {
+      "id": "fm-02",
+      "section": "failure_modes",
+      "text": "Do not promise a GPU or CPU backend supports a primitive without checking docs, tests, or runtime errors.",
+      "covered": false,
+      "checks": [],
+      "units": []
+    },
+    {
+      "id": "fm-03",
+      "section": "failure_modes",
+      "text": "Do not treat a passing benchmark harness as proof of a speedup; it is only validation evidence.",
+      "covered": false,
+      "checks": [],
+      "units": []
+    },
+    {
+      "id": "fm-04",
+      "section": "failure_modes",
+      "text": "Do not fuse operations first before establishing a correct unfused reference.",
+      "covered": true,
+      "checks": [
+        "onednn-fusion-review"
+      ],
+      "units": [
+        "onednn-fusion-review"
+      ]
+    }
+  ],
+  "candidate_checks": [
+    {
+      "id": "trig-01",
+      "section": "triggers",
+      "text": "Activate for oneDNN implementation or troubleshooting tasks such as primitive selection, memory descriptors and format tags, engines, streams, post-ops, and backend selection."
+    },
+    {
+      "id": "trig-02",
+      "section": "triggers",
+      "text": "Activate for oneDNN graph/fusion work, framework integration, numerical parity questions, and benchdnn correctness or performance workflows."
+    },
+    {
+      "id": "trig-03",
+      "section": "triggers",
+      "text": "When the user asks about current support, versions, or latest oneDNN behavior, check upstream docs or releases before answering."
+    },
+    {
+      "id": "oos-01",
+      "section": "out_of_scope",
+      "text": "Do not substitute generic deep learning advice for official oneDNN docs, examples, tests, and benchdnn behavior."
+    },
+    {
+      "id": "mh-03",
+      "section": "must_hold",
+      "text": "Read nearby project code and tests before proposing API usage, and match the existing oneDNN wrapper style."
+    },
+    {
+      "id": "mh-05",
+      "section": "must_hold",
+      "text": "Use primitives for explicit control and isolated operations; consider graph/fusion only after individual operation parity is established."
+    },
+    {
+      "id": "mh-08",
+      "section": "must_hold",
+      "text": "Validate with a small deterministic case first, then with representative real shapes."
+    },
+    {
+      "id": "mh-18",
+      "section": "must_hold",
+      "text": "Read the official-sources reference when a task depends on exact API support, current releases, benchdnn, graph behavior, or backend limitations."
+    },
+    {
+      "id": "sc-05",
+      "section": "success_criteria",
+      "text": "Deliverable lists known limitations and follow-up checks."
+    },
+    {
+      "id": "fm-02",
+      "section": "failure_modes",
+      "text": "Do not promise a GPU or CPU backend supports a primitive without checking docs, tests, or runtime errors."
+    },
+    {
+      "id": "fm-03",
+      "section": "failure_modes",
+      "text": "Do not treat a passing benchmark harness as proof of a speedup; it is only validation evidence."
+    }
+  ],
+  "summary": {
+    "requirements": 31,
+    "covered": 20,
+    "candidate_checks": 11,
+    "by_section": {
+      "triggers": {
+        "covered": 0,
+        "total": 3
+      },
+      "out_of_scope": {
+        "covered": 0,
+        "total": 1
+      },
+      "must_hold": {
+        "covered": 14,
+        "total": 18
+      },
+      "success_criteria": {
+        "covered": 4,
+        "total": 5
+      },
+      "failure_modes": {
+        "covered": 2,
+        "total": 4
+      }
+    },
+    "checks": 4,
+    "requirements_dropped": 0,
+    "requirements_unusable": 0,
+    "check_names_dropped": 0
+  },
+  "cost": {
+    "model": "sonnet",
+    "provider": "claude-cli",
+    "role": "coverage",
+    "llm_calls": 2,
+    "input_tokens": 5399,
+    "output_tokens": 2073,
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 5395,
+    "replayed_calls": 0,
+    "usd": null
+  }
+}

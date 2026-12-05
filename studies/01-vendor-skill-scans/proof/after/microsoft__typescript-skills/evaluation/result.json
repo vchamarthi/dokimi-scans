@@ -1,0 +1,50 @@
+{
+  "schema_version": "result.v1",
+  "run_id": "20261202T223642Z-6ff6ae44",
+  "dokimi_version": "0.2.0",
+  "plan_digest": "sha256:a8e574f6eb2689a1034f20012b7162a7cf91c17a5cd9a6caa347aabbcf48c435",
+  "cells": [
+    {
+      "cell_id": "c-ca51761438dc781d",
+      "status": "pass",
+      "model": null,
+      "detail": "Deterministic checks only; task outcomes and skill utility were not measured."
+    },
+    {
+      "cell_id": "c-76fd015652660fdb",
+      "status": "pass",
+      "model": null,
+      "detail": "Deterministic checks only; task outcomes and skill utility were not measured."
+    },
+    {
+      "cell_id": "c-c31a73c4bd0631f8",
+      "status": "pass",
+      "model": null,
+      "detail": "Deterministic checks only; task outcomes and skill utility were not measured."
+    },
+    {
+      "cell_id": "c-05bde0928e1fba9e",
+      "status": "pass",
+      "model": null,
+      "detail": "Deterministic checks only; task outcomes and skill utility were not measured."
+    },
+    {
+      "cell_id": "c-2c39b6c776e711c5",
+      "status": "pass",
+      "model": null,
+      "detail": "Deterministic checks only; task outcomes and skill utility were not measured."
+    },
+    {
+      "cell_id": "c-c1958436df4f134e",
+      "status": "pass",
+      "model": null,
+      "detail": "Deterministic checks only; task outcomes and skill utility were not measured."
+    },
+    {
+      "cell_id": "c-b1a4f412821ae528",
+      "status": "pass",
+      "model": null,
+      "detail": "Deterministic checks only; task outcomes and skill utility were not measured."
+    }
+  ]
+}

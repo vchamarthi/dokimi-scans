@@ -1,0 +1,9 @@
+usage: dokimi eval triggers [-h] {generate} ...
+
+positional arguments:
+  {generate}
+    generate  Build a skill-selection query set (labels + leakage/framing
+              lint) from question sets [paid]
+
+options:
+  -h, --help  show this help message and exit

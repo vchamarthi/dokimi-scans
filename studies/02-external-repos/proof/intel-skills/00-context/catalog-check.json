@@ -1,0 +1,1432 @@
+{
+  "root": "<checkouts>/intel-skills",
+  "skills": [
+    {
+      "name": "dpnp-quickstart",
+      "manifest_status": null,
+      "path": "<checkouts>/intel-skills/skills/dpnp-quickstart",
+      "relpath": "skills/dpnp-quickstart",
+      "nested_in": null,
+      "state": "warn",
+      "error": null,
+      "disable_model_invocation": false,
+      "content_sha256": "6602cada3e03ff7ccfd395eadc2faab3071fd5481c022ccf8f3444bfbdf5db37",
+      "skill_sha256": "3295918a4057f3c8db0060ac910078a617493f1daaa2b71d0b1607f6fae9b306",
+      "dokimi_version": "0.2.0",
+      "duplicate_of": null,
+      "listing_chars": 628,
+      "listing": {
+        "description": "Getting started with dpnp on Intel CPUs and GPUs: installing it, deciding whether the arrays are large enough for dpnp to pay off, moving one NumPy script or hot function onto a device and checking it against NumPy, listing and choosing dpctl devices or queues, pinning work to the CPU or one GPU in code or with ONEAPI_DEVICE_SELECTOR, and timing and profiling dpnp against NumPy. Use for trying dpnp for the first time, one script on a GPU, forcing the CPU, or a benchmark. Not for porting a whole codebase (dpnp-migration), or for errors after the port or a device that is not visible (dpnp-troubleshooting).",
+        "source": "frontmatter",
+        "description_chars": 611,
+        "listing_chars": 626
+      },
+      "listing_name": "dpnp-quickstart",
+      "ignored": [],
+      "findings": [
+        {
+          "level": "warn",
+          "code": "install-unpinned",
+          "message": "1 install name no version (pip dpnp); pin each as `pkg==1.2.3` (pip) or `pkg@1.2.3` (npm)"
+        }
+      ]
+    },
+    {
+      "name": "dpnp-interop",
+      "manifest_status": null,
+      "path": "<checkouts>/intel-skills/skills/dpnp-interop",
+      "relpath": "skills/dpnp-interop",
+      "nested_in": null,
+      "state": "ok",
+      "error": null,
+      "disable_model_invocation": false,
+      "content_sha256": "e3e0f64f8dbdbaa8554c132151148d42d09379b44b96f1d484eea7203e680ced",
+      "skill_sha256": "9c43b45b1d2e41352ea93142bfb48a7931c960983c201f3bc4614af1ab11cfef",
+      "dokimi_version": "0.2.0",
+      "duplicate_of": null,
+      "listing_chars": 527,
+      "listing": {
+        "description": "Passing dpnp arrays to and from other Python libraries on Intel CPUs and GPUs. Use when dpnp numeric work has to feed pandas, scikit-learn, PyTorch, or TensorFlow, when one of those libraries raises a type error on a dpnp array, when a pipeline mixes device math with host-only libraries, or when the user asks where in a pipeline the conversion belongs. Covers the boundary conversion pattern per library, the Intel extensions that accelerate the host side, and why a conversion inside a loop erases the benefit.",
+        "source": "frontmatter",
+        "description_chars": 513,
+        "listing_chars": 525
+      },
+      "listing_name": "dpnp-interop",
+      "ignored": [],
+      "findings": []
+    },
+    {
+      "name": "dpnp-io",
+      "manifest_status": null,
+      "path": "<checkouts>/intel-skills/skills/dpnp-io",
+      "relpath": "skills/dpnp-io",
+      "nested_in": null,
+      "state": "ok",
+      "error": null,
+      "disable_model_invocation": false,
+      "content_sha256": "d763a70c56168a7135ffc9fb2f7c73e1d1cf092605881e88aae965f4c10dda7b",
+      "skill_sha256": "53922971abf3108b3ca23a99c545e88e7df3b5e010416bf061522cfa4ee9ae42",
+      "dokimi_version": "0.2.0",
+      "duplicate_of": null,
+      "listing_chars": 528,
+      "listing": {
+        "description": "Reading and writing files from dpnp code on Intel CPUs and GPUs: loading .npy, .npz, HDF5, Zarr, CSV or text into dpnp arrays and saving dpnp results back to disk, incremental writes, choosing a file format by dataset size, and telling whether reading the files, rather than the device compute, limits a job. Use when the user needs to load a file into dpnp or save a result, or when a file is too large to read at once and must be streamed. Not for chunking an in-memory workload against device capacity (dpnp-memory).",
+        "source": "frontmatter",
+        "description_chars": 519,
+        "listing_chars": 526
+      },
+      "listing_name": "dpnp-io",
+      "ignored": [],
+      "findings": []
+    },
+    {
+      "name": "dpnp-linalg-fft",
+      "manifest_status": null,
+      "path": "<checkouts>/intel-skills/skills/dpnp-linalg-fft",
+      "relpath": "skills/dpnp-linalg-fft",
+      "nested_in": null,
+      "state": "ok",
+      "error": null,
+      "disable_model_invocation": false,
+      "content_sha256": "5d5c8f3986999dfe47ca8b8cf42940d6978c763ccd71a8b76503645deb502667",
+      "skill_sha256": "d1d38f7076640813bd85a9a2142c2bca62075da384f82b44d5fe347b8720244b",
+      "dokimi_version": "0.2.0",
+      "duplicate_of": null,
+      "listing_chars": 579,
+      "listing": {
+        "description": "Linear algebra and FFT with dpnp on Intel CPUs and GPUs, backed by oneMKL. Use when a matrix multiply, solve, decomposition, eigenvalue problem, or Fourier transform is the hot part of NumPy code, when the user asks whether dpnp covers a linalg or FFT call, when a solve, decomposition or FFT result differs from NumPy's in the last digits (and how to compare the two), or when a large transform runs out of device memory. Covers the supported surface, transform sizing and plan reuse, fallbacks for what is missing, and how to check conditioning before solving.",
+        "source": "frontmatter",
+        "description_chars": 562,
+        "listing_chars": 577
+      },
+      "listing_name": "dpnp-linalg-fft",
+      "ignored": [],
+      "findings": []
+    },
+    {
+      "name": "dpnp-memory",
+      "manifest_status": null,
+      "path": "<checkouts>/intel-skills/skills/dpnp-memory",
+      "relpath": "skills/dpnp-memory",
+      "nested_in": null,
+      "state": "ok",
+      "error": null,
+      "disable_model_invocation": false,
+      "content_sha256": "b3caecb00442c17c08ddcf6bbcdf1c642c45cdad181cac4e4daf3458f6481789",
+      "skill_sha256": "2fb1a086adc63214715ef40fb6b9fdeeac2aa58e4075b98da1193a6505554b94",
+      "dokimi_version": "0.2.0",
+      "duplicate_of": null,
+      "listing_chars": 574,
+      "listing": {
+        "description": "Device memory and placement for dpnp arrays on Intel CPUs and GPUs: USM allocation kinds, which device and queue an array lives on (dpctl), arrays on more than one device or queue and where an operation on them runs, reusing an output buffer in a loop, chunking an in-memory workload larger than the device, and tools that report device memory use. Use when a dpnp script grows in memory until it fails, an array lands on an unexpected device, work is split across GPUs or queues, or a loop allocates every iteration. Not for reading or writing files (dpnp-io).",
+        "source": "frontmatter",
+        "description_chars": 561,
+        "listing_chars": 572
+      },
+      "listing_name": "dpnp-memory",
+      "ignored": [],
+      "findings": []
+    },
+    {
+      "name": "dpnp-migration",
+      "manifest_status": null,
+      "path": "<checkouts>/intel-skills/skills/dpnp-migration",
+      "relpath": "skills/dpnp-migration",
+      "nested_in": null,
+      "state": "ok",
+      "error": null,
+      "disable_model_invocation": false,
+      "content_sha256": "cbd8286708c44e3c1ef28ba5dc547a80cece5153cb2a239e83a5f6e82f1d97d9",
+      "skill_sha256": "43e27f126528f35a24b501d0c84dc845ab76ee0b7fece2d549cd6be90650dce3",
+      "dokimi_version": "0.2.0",
+      "duplicate_of": null,
+      "listing_chars": 638,
+      "listing": {
+        "description": "Porting an existing NumPy or CuPy program to dpnp on Intel CPUs and GPUs: deciding whether a codebase can run on dpnp, probing the installed release for whether a named NumPy function or family is implemented, the families with no device counterpart and their fallback wrapper, whether a device's default dtype matches NumPy's (float32 on devices without fp64), and where CuPy's device model differs. Use when the user plans a port or asks what dpnp covers. Not for a call that already fails after the port (dpnp-troubleshooting), roundoff in linalg or FFT results (dpnp-linalg-fft), or first-time setup (dpnp-quickstart).",
+        "source": "frontmatter",
+        "description_chars": 622,
+        "listing_chars": 636
+      },
+      "listing_name": "dpnp-migration",
+      "ignored": [],
+      "findings": []
+    },
+    {
+      "name": "dpnp-random",
+      "manifest_status": null,
+      "path": "<checkouts>/intel-skills/skills/dpnp-random",
+      "relpath": "skills/dpnp-random",
+      "nested_in": null,
+      "state": "ok",
+      "error": null,
+      "disable_model_invocation": false,
+      "content_sha256": "3f261c02b96676a152d683946192fae5edbbe8ca32325777818cb8909dc6b4a5",
+      "skill_sha256": "dcefdd1688ede87010f0912de09201d247955e9ea764bb1e138bc4474626a05a",
+      "dokimi_version": "0.2.0",
+      "duplicate_of": null,
+      "listing_chars": 528,
+      "listing": {
+        "description": "Random number generation with dpnp on Intel CPUs and GPUs, backed by oneMKL. Use when NumPy random calls move to dpnp, when a seeded dpnp run does not reproduce a NumPy sequence, when a distribution turns out not to be implemented, when results have to be reproducible across machines, or when random data feeds a training or augmentation loop. Covers the supported distributions, what seeding does and does not guarantee, the host fallback, and where to generate data so it does not bounce between host and device.",
+        "source": "frontmatter",
+        "description_chars": 515,
+        "listing_chars": 526
+      },
+      "listing_name": "dpnp-random",
+      "ignored": [],
+      "findings": []
+    },
+    {
+      "name": "dpnp-troubleshooting",
+      "manifest_status": null,
+      "path": "<checkouts>/intel-skills/skills/dpnp-troubleshooting",
+      "relpath": "skills/dpnp-troubleshooting",
+      "nested_in": null,
+      "state": "warn",
+      "error": null,
+      "disable_model_invocation": false,
+      "content_sha256": "7d9e6cf1c5d2698f713b26c62408c50a3bafbd0fbd1301b10214492ee7177cdf",
+      "skill_sha256": "4fc3d1b18c0f6c1520598b7b23342a62b322cd25ece39d73b41278358c220780",
+      "dokimi_version": "0.2.0",
+      "duplicate_of": null,
+      "listing_chars": 523,
+      "listing": {
+        "description": "Diagnosing dpnp failures that appear once dpnp code runs on Intel CPUs and GPUs: NotImplementedError, AttributeError or a TypeError about a keyword raised by a dpnp call, import failures from a missing SYCL runtime library, no SYCL device visible, a dpctl device the user did not expect, dpnp code slower than the NumPy it replaced, and another library rejecting a dpnp array. Use when one of these symptoms shows up. Not for planning a port (dpnp-migration) or for first-time setup (dpnp-quickstart).",
+        "source": "frontmatter",
+        "description_chars": 501,
+        "listing_chars": 521
+      },
+      "listing_name": "dpnp-troubleshooting",
+      "ignored": [],
+      "findings": [
+        {
+          "level": "warn",
+          "code": "install-unpinned",
+          "message": "2 installs name no version (pip intel-sycl-rt, pip dpnp); pin each as `pkg==1.2.3` (pip) or `pkg@1.2.3` (npm)"
+        }
+      ]
+    },
+    {
+      "name": "mkl-extension-advisor",
+      "manifest_status": null,
+      "path": "<checkouts>/intel-skills/skills/mkl-extension-advisor",
+      "relpath": "skills/mkl-extension-advisor",
+      "nested_in": null,
+      "state": "warn",
+      "error": null,
+      "disable_model_invocation": false,
+      "content_sha256": "3b9b994aedb110884eddab184d16d93b2e1f39e34f221f1059e93bc602040545",
+      "skill_sha256": "2037523a05a953a32696e19650d0c39ba9fa1782a88ced0c425ec21837d4b7a7",
+      "dokimi_version": "0.2.0",
+      "duplicate_of": null,
+      "listing_chars": 610,
+      "listing": {
+        "description": "Deciding whether Intel's MKL extension packages apply to NumPy or SciPy code on Intel CPUs. Use when a user asks whether mkl_fft, mkl_random, or mkl_umath help their code, or points at a snippet, function, file, or codebase using np.fft, scipy.fft, np.random, or element-wise math ufuncs. Also use to check whether these extensions are already active in an environment, to fix an install so they and the SciPy FFT backend actually work, or to judge whether patching would change results and break exact-output tests. DO NOT use for GPU work, non-Intel CPUs, or mkl-service thread tuning.",
+        "source": "frontmatter",
+        "description_chars": 587,
+        "listing_chars": 608
+      },
+      "listing_name": "mkl-extension-advisor",
+      "ignored": [],
+      "findings": [
+        {
+          "level": "warn",
+          "code": "allowed-tools-unrestricted-bash",
+          "message": "allowed-tools grants Bash for every command (no pattern, or Bash(*)); scope it, e.g. Bash(git:*) Bash(python3 scripts/*)"
+        },
+        {
+          "level": "warn",
+          "code": "install-unpinned",
+          "message": "7 installs name no version (pip numpy, pip scipy, pip mkl_fft, ...); pin each as `pkg==1.2.3` (pip) or `pkg@1.2.3` (npm)"
+        }
+      ]
+    },
+    {
+      "name": "onetbb-quickstart",
+      "manifest_status": null,
+      "path": "<checkouts>/intel-skills/skills/onetbb-quickstart",
+      "relpath": "skills/onetbb-quickstart",
+      "nested_in": null,
+      "state": "ok",
+      "error": null,
+      "disable_model_invocation": false,
+      "content_sha256": "c3dea8a78782cbe761343a570fcae89b47bf3bc14f48d1112c9adab79427d2e3",
+      "skill_sha256": "b754d1778645a715324a8b633814fb4ec585afa76c23d1528ea4da6e99abebd2",
+      "dokimi_version": "0.2.0",
+      "duplicate_of": null,
+      "listing_chars": 672,
+      "listing": {
+        "description": "Getting started with Intel oneTBB for C++ parallelism on Intel CPUs. Use when a C++ loop or reduction should run on multiple threads with oneTBB, including a request to make an existing loop or function use all cores with oneTBB or TBB; when the user needs the headers, namespace, or CMake wiring for a first oneTBB program; when a parallel_for body has a data race; or when a reduction is accumulating into a shared variable. Covers parallel_for and parallel_reduce over blocked_range, the build setup, and the pitfalls of the task-based model. Not for tuning grain size or partitioners in a working oneTBB program, OpenMP, std::thread, or GPU offload.",
+        "source": "frontmatter",
+        "description_chars": 653,
+        "listing_chars": 670
+      },
+      "listing_name": "onetbb-quickstart",
+      "ignored": [],
+      "findings": []
+    },
+    {
+      "name": "linux-perf",
+      "manifest_status": null,
+      "path": "<checkouts>/intel-skills/skills/linux-perf",
+      "relpath": "skills/linux-perf",
+      "nested_in": null,
+      "state": "ok",
+      "error": null,
+      "disable_model_invocation": false,
+      "content_sha256": "7ee3edf81a451a157e836721632ae074b796815b6990ccf962a170d3b667ba1d",
+      "skill_sha256": "44a86255809b88399d767b6fd9fdb0cb85cef29e24f5467abdc5d1bb415207fc",
+      "dokimi_version": "0.2.0",
+      "duplicate_of": null,
+      "listing_chars": 921,
+      "listing": {
+        "description": "Profile and fix Linux performance problems using `perf`. Workflows: (A) hardware counters -- IPC, cache-miss, branch mispredictions; (B) hotspot profiling -- which functions and source lines consume CPU, with SIMD and accumulator detection; (C) cache-line contention -- false sharing, HITM, `perf c2c`; (D) core-count scaling -- dual-profile comparison, bottleneck categorization; (E) structured hotspot report with annotated source and pattern observations. Resolution strategies: TTAS spinlock, SIMD upconversion, parallel accumulator, structured false-sharing fix, per-CPU stats. Trigger on: perf, profiling, profile, hotspot, hotspots, cache miss, IPC, false sharing, HITM, scaling, core count, thread scaling, bottleneck, slow code, CPU bound, why is this slow, where does time go, does not scale. When in doubt, invoke this skill -- better to use it unnecessarily than to miss a performance opportunity.",
+        "source": "frontmatter",
+        "description_chars": 909,
+        "listing_chars": 919
+      },
+      "listing_name": "linux-perf",
+      "ignored": [],
+      "findings": []
+    },
+    {
+      "name": "performance-patterns",
+      "manifest_status": null,
+      "path": "<checkouts>/intel-skills/skills/performance-patterns",
+      "relpath": "skills/performance-patterns",
+      "nested_in": null,
+      "state": "warn",
+      "error": null,
+      "disable_model_invocation": false,
+      "content_sha256": "dd41a91f1f6102923aeeb7daf9a0cceac1d3729e07ebcf8b8d56b3bd417674ac",
+      "skill_sha256": "1ee0637a33a718e297fa4fe49b063c9462cd586193aaf9233b75c88220f8edf8",
+      "dokimi_version": "0.2.0",
+      "duplicate_of": null,
+      "listing_chars": 944,
+      "listing": {
+        "description": "Detect and fix x86/C/C++ performance patterns from source code or profiling output (perf, VTune, flamegraphs). Invoke when the user asks to optimize, review for performance, or write new SIMD/vectorized code \u2014 even without profiling data. Trigger on: serial accumulator loops, narrow SIMD (xmm/ymm that could be ymm/zmm), _mm* intrinsics, HITM/cmpxchg clusters, false sharing, missing restrict or vzeroupper, futex_wake/notify_all thundering herd, hot symbol inside a system library (.so) with a version gap, or any request to write a fast reduction, dot product, or CPU-dispatched function. Patterns: serial accumulator, TTAS spinlock, SIMD upconversion (zipper), false sharing, per-CPU stats, missing vzeroupper, missing restrict, cv-thundering-herd, mutex-to-rwlock, CPU dispatch, library version upgrade, fast CRC32C, known algorithms (Cosine Similarity, Hamming Distance, Jaccard Distance), SIMD sort (x86-simd-sort).",
+        "source": "frontmatter",
+        "description_chars": 922,
+        "listing_chars": 942
+      },
+      "listing_name": "performance-patterns",
+      "ignored": [],
+      "findings": [
+        {
+          "level": "warn",
+          "code": "bundle-file-unreferenced",
+          "message": "1 of 23 bundled scripts and documents are never named in SKILL.md or a document it names (design.md); no document names them. Name each one where it is used, or remove it"
+        }
+      ]
+    },
+    {
+      "name": "phoronix-test-suite",
+      "manifest_status": null,
+      "path": "<checkouts>/intel-skills/skills/phoronix-test-suite",
+      "relpath": "skills/phoronix-test-suite",
+      "nested_in": null,
+      "state": "ok",
+      "error": null,
+      "disable_model_invocation": false,
+      "content_sha256": "7c04d86210c11f0d91435cc2e5fdcf97a4095a18ac0d37e177d6b08765a29bdf",
+      "skill_sha256": "1289850352d178c7353f2239c5f03f94d84b19362c52f31601c3f2db40e22400",
+      "dokimi_version": "0.2.0",
+      "duplicate_of": null,
+      "listing_chars": 522,
+      "listing": {
+        "description": "Install, run, parse, and optimize benchmarks from the Phoronix Test Suite (PTS). Use this skill whenever the user mentions \"phoronix\", \"pts/\", or \"phoronix-test-suite\", or asks to run, measure, improve, or optimize a PTS test \u2014 e.g., \"run pts/mt-dgemm\", \"optimize pts/compress-zstd\", \"what score does pts/x265 get\". Trigger immediately on any `pts/<testname>` reference, even if the user doesn't explicitly say \"phoronix\". Also trigger when the user asks to find or edit the source code of a PTS test.",
+        "source": "frontmatter",
+        "description_chars": 501,
+        "listing_chars": 520
+      },
+      "listing_name": "phoronix-test-suite",
+      "ignored": [],
+      "findings": []
+    },
+    {
+      "name": "cuda-to-xpu-migration",
+      "manifest_status": null,
+      "path": "<checkouts>/intel-skills/skills/cuda-to-xpu-migration",
+      "relpath": "skills/cuda-to-xpu-migration",
+      "nested_in": null,
+      "state": "ok",
+      "error": null,
+      "disable_model_invocation": false,
+      "content_sha256": "2ee82ad4f1c3b624692d4c8f9cf755a71ae007f2ea228f711fe02a06d8084600",
+      "skill_sha256": "e7b357073524ef766c7a734453b582b0223dfd71b18bbcf374f739a3f2729145",
+      "dokimi_version": "0.2.0",
+      "duplicate_of": null,
+      "listing_chars": 659,
+      "listing": {
+        "description": "Create a CUDA-to-XPU migration assessment for an existing AI repo. Identify CUDA-specific assumptions, route to the right XPU skills, produce a migration report. Use when the user has a CUDA repo, notebook, Dockerfile, launch script, HF / vLLM / SGLang workload, or Triton kernel and asks to migrate it to Intel Arc / Arc Pro / Battlemage / XPU \u2014 including \"convert this to XPU\" / \"move it to XPU\" and the bare \"migrate this repo\" request where scope is not yet set. A request that says \"port\" routes to xpu-port. Plans and routes only. Not for executing an already-scoped rewrite (use xpu-port), running migrated code, or measuring it.",
+        "source": "frontmatter",
+        "description_chars": 636,
+        "listing_chars": 657
+      },
+      "listing_name": "cuda-to-xpu-migration",
+      "ignored": [],
+      "findings": []
+    },
+    {
+      "name": "llamacpp-xpu-run",
+      "manifest_status": null,
+      "path": "<checkouts>/intel-skills/skills/llamacpp-xpu-run",
+      "relpath": "skills/llamacpp-xpu-run",
+      "nested_in": null,
+      "state": "ok",
+      "error": null,
+      "disable_model_invocation": false,
+      "content_sha256": "7963fde6360eeb9e03f23800d86ced3a6c930c25f64c99b234f13096f8222c51",
+      "skill_sha256": "8996d18bcd52f5ef1e91454f02da20cc97b41e44616fd457064c4f04d08be693",
+      "dokimi_version": "0.2.0",
+      "duplicate_of": null,
+      "listing_chars": 713,
+      "listing": {
+        "description": "Run a GGUF model on an Intel GPU using llama.cpp's SYCL backend (Level Zero) with the official intel.Dockerfile. Covers building the Docker image from source at a pinned tag, launching llama-server with an OpenAI-compatible API, device selection, multi-GPU layer splitting, all recommended runtime env vars, flash-attention, and quantisation selection. Use when the user has a GGUF model and wants fast local inference or an OpenAI-compatible endpoint on Intel GPU without Python/PyTorch. The CUDA analogue is llama.cpp built with `-DGGML_CUDA=ON`. Use **vllm-xpu-run** instead for safetensors models with continuous batching at scale; use **torch-xpu-run** for Hugging Face Transformers direct.",
+        "source": "frontmatter",
+        "description_chars": 695,
+        "listing_chars": 711
+      },
+      "listing_name": "llamacpp-xpu-run",
+      "ignored": [],
+      "findings": []
+    },
+    {
+      "name": "model-can-it-fit",
+      "manifest_status": null,
+      "path": "<checkouts>/intel-skills/skills/model-can-it-fit",
+      "relpath": "skills/model-can-it-fit",
+      "nested_in": null,
+      "state": "ok",
+      "error": null,
+      "disable_model_invocation": false,
+      "content_sha256": "68eafeeaebbe20fd6af208d0ff0ce50dc4eb377c1302c8fb3aaa2a73f0e77ca2",
+      "skill_sha256": "be55952eb4293762f31ae2c0ad38540045ae750791f1e34be49006f3d403f33c",
+      "dokimi_version": "0.2.0",
+      "duplicate_of": null,
+      "listing_chars": 544,
+      "listing": {
+        "description": "Estimate whether a Hugging Face decoder-only LLM, MoE, VLM, sliding-window, or hybrid state-space (SSM) model fits in Intel GPU VRAM for a quantization, context length, concurrency, runtime, and tensor-parallel setting. Use for memory-fit or max-model-len planning before launch. Reports weights, KV cache, recurrent state, activations, framework overhead, and first mitigation. Not for diffusion. Memory-only \u2014 does NOT predict throughput, tokens/sec, latency, or runtime config; route those to bench/deploy/recommend skills.",
+        "source": "frontmatter",
+        "description_chars": 526,
+        "listing_chars": 542
+      },
+      "listing_name": "model-can-it-fit",
+      "ignored": [],
+      "findings": []
+    },
+    {
+      "name": "model-config-recommend",
+      "manifest_status": null,
+      "path": "<checkouts>/intel-skills/skills/model-config-recommend",
+      "relpath": "skills/model-config-recommend",
+      "nested_in": null,
+      "state": "warn",
+      "error": null,
+      "disable_model_invocation": false,
+      "content_sha256": "41f727595f70bcdc6a7c7dae42214f32c8534ecd73ebcc0e43911ed30fea9830",
+      "skill_sha256": "59dfe16067d13fadb4d1d135637f122573c0ea572c2747cea627a4e33a7eee50",
+      "dokimi_version": "0.2.0",
+      "duplicate_of": null,
+      "listing_chars": 530,
+      "listing": {
+        "description": "Recommend how to configure vLLM-XPU for a Hugging Face decoder-only LLM on Intel Arc B-series GPUs: choose quantization, KV dtype, DP/TP layout, max concurrency, and max context using roofline math against published hardware specs. Use when the user asks \"How should I configure vLLM?\", requests the best vLLM configuration, or asks how to use one or multiple Arc cards. Must run recommend.py; predictions are physics-bounded ranges, not measured throughput. Use after xpu-discover and before vllm-xpu-run.",
+        "source": "frontmatter",
+        "description_chars": 506,
+        "listing_chars": 528
+      },
+      "listing_name": "model-config-recommend",
+      "ignored": [],
+      "findings": [
+        {
+          "level": "warn",
+          "code": "bundle-file-unreferenced",
+          "message": "2 of 6 bundled scripts and documents are never named in SKILL.md or a document it names (scripts/common.py, scripts/roofline.py); no document names them. Name each one where it is used, or remove it"
+        }
+      ]
+    },
+    {
+      "name": "sglang-xpu-bench",
+      "manifest_status": null,
+      "path": "<checkouts>/intel-skills/skills/sglang-xpu-bench",
+      "relpath": "skills/sglang-xpu-bench",
+      "nested_in": null,
+      "state": "warn",
+      "error": null,
+      "disable_model_invocation": false,
+      "content_sha256": "a47dc2204fd98e4d7eebfe704c4aaa30418d8c7e350ffdb58edceecf7d264467",
+      "skill_sha256": "a77d10415fa2e24280805ba118cae158b4a369fd29ef95632f60c2b8ebeeea89",
+      "dokimi_version": "0.2.0",
+      "duplicate_of": null,
+      "listing_chars": 318,
+      "listing": {
+        "description": "Benchmark a **running SGLang-XPU server** on an Intel GPU using `sglang.bench_serving`. Measures TTFT, TPOT, ITL, end-to-end latency, and throughput against the OpenAI-compatible endpoint. Use after sglang-xpu-run. Not for vLLM servers (use vllm-xpu-bench) or no-server PyTorch (use torch-xpu-bench).",
+        "source": "frontmatter",
+        "description_chars": 300,
+        "listing_chars": 316
+      },
+      "listing_name": "sglang-xpu-bench",
+      "ignored": [],
+      "findings": [
+        {
+          "level": "warn",
+          "code": "pipe-to-shell",
+          "message": "a download is piped into a shell or interpreter in SKILL.md (line 70); save the file, read it, then run it"
+        },
+        {
+          "level": "warn",
+          "code": "description-no-when",
+          "message": "description has no 'when' clause (e.g. 'use when ...'); the model chooses the skill from the description alone"
+        },
+        {
+          "level": "note",
+          "code": "similar-skills-exist",
+          "message": "description overlaps skills/vllm-xpu-bench (word overlap 40%) under another name; the two may be one skill under two names"
+        }
+      ]
+    },
+    {
+      "name": "sglang-xpu-run",
+      "manifest_status": null,
+      "path": "<checkouts>/intel-skills/skills/sglang-xpu-run",
+      "relpath": "skills/sglang-xpu-run",
+      "nested_in": null,
+      "state": "warn",
+      "error": null,
+      "disable_model_invocation": false,
+      "content_sha256": "0a6b448c8d05ff4d62b4bef7909291d65d6a6e81bb8d7650d0be046a9b88862a",
+      "skill_sha256": "3eb122f7791b0a4286e08f1cc232fdbee6eaeae8605ec364f08668ef3fcf38e6",
+      "dokimi_version": "0.2.0",
+      "duplicate_of": null,
+      "listing_chars": 679,
+      "listing": {
+        "description": "Serve a Hugging Face safetensors model on an Intel GPU using SGLang's XPU backend with the OpenAI-compatible API. Covers pulling the official `lmsysorg/sglang:v0.5.20-xpu` release image, the container flag set for Intel DRM devices, the UMD/kernel pairing the image pins, the `--device xpu --attention-backend intel_xpu` flag set, page-size and quantization constraints, multimodal serving, and how to validate output content (not just HTTP 200). Use when the user needs SGLang's RadixAttention prefix caching or grammar-constrained output; for broad-coverage serving on Intel today prefer vllm-xpu-run, and for benchmarking a running server use sglang-xpu-bench.",
+        "source": "frontmatter",
+        "description_chars": 663,
+        "listing_chars": 677
+      },
+      "listing_name": "sglang-xpu-run",
+      "ignored": [],
+      "findings": [
+        {
+          "level": "warn",
+          "code": "body-too-large",
+          "message": "SKILL.md body is 495 lines and about 6002 tokens (characters / 4); the limit is 500 lines or 5000 tokens. Move the detail into bundled files."
+        },
+        {
+          "level": "warn",
+          "code": "install-unpinned",
+          "message": "2 installs name no version (pip nixl, pip py-spy); pin each as `pkg==1.2.3` (pip) or `pkg@1.2.3` (npm)"
+        }
+      ]
+    },
+    {
+      "name": "torch-xpu-bench",
+      "manifest_status": null,
+      "path": "<checkouts>/intel-skills/skills/torch-xpu-bench",
+      "relpath": "skills/torch-xpu-bench",
+      "nested_in": null,
+      "state": "ok",
+      "error": null,
+      "disable_model_invocation": false,
+      "content_sha256": "d7a7d12ea24cd00bff31a721cedf2f16f0b0d4eb5629ca887b6814ca231c90c6",
+      "skill_sha256": "bef93f34ba63be3dfd5dbada11d8be6313b505297c21200086faa38b1feeb05b",
+      "dokimi_version": "0.2.0",
+      "duplicate_of": null,
+      "listing_chars": 433,
+      "listing": {
+        "description": "Benchmark a Hugging Face model on an Intel GPU through pure PyTorch + Transformers, **single-process, no HTTP server**. Measures generate() throughput in tokens/sec, time-to-first-token, decode-step latency, and peak XPU memory. Also covers diffusion and encoder-only models via `references/non-llm-snippets.md`. Use after **model-can-it-fit** to validate predicted memory against `torch.xpu.max_memory_allocated()`.",
+        "source": "frontmatter",
+        "description_chars": 416,
+        "listing_chars": 431
+      },
+      "listing_name": "torch-xpu-bench",
+      "ignored": [],
+      "findings": []
+    },
+    {
+      "name": "torch-xpu-profile",
+      "manifest_status": null,
+      "path": "<checkouts>/intel-skills/skills/torch-xpu-profile",
+      "relpath": "skills/torch-xpu-profile",
+      "nested_in": null,
+      "state": "ok",
+      "error": null,
+      "disable_model_invocation": false,
+      "content_sha256": "3f9229b37ec34943dc8f749153e2fe63f22a029583ca19ca252f2fba4d70e7b6",
+      "skill_sha256": "b4d109a8eb4297bd4ec93c0c9d680a8daa092d789aa7d029b2f25ffdc4c48412",
+      "dokimi_version": "0.2.0",
+      "duplicate_of": null,
+      "listing_chars": 478,
+      "listing": {
+        "description": "Profile a Hugging Face model on Intel GPU at the **PyTorch level** with `torch.profiler` and Kineto. Captures CPU + XPU timeline, exports Chrome trace, identifies hottest kernels and async-overlap gaps. Use when the user asks why a model is slow, which op is the bottleneck, or where the GPU is idle. Not for profiling inside a running vLLM server (use vllm-xpu-profile) or for SYCL-kernel-level signal beneath the PyTorch op layer (use xpu-profile-unitrace).",
+        "source": "frontmatter",
+        "description_chars": 459,
+        "listing_chars": 476
+      },
+      "listing_name": "torch-xpu-profile",
+      "ignored": [],
+      "findings": []
+    },
+    {
+      "name": "torch-xpu-run",
+      "manifest_status": null,
+      "path": "<checkouts>/intel-skills/skills/torch-xpu-run",
+      "relpath": "skills/torch-xpu-run",
+      "nested_in": null,
+      "state": "warn",
+      "error": null,
+      "disable_model_invocation": false,
+      "content_sha256": "afca31e1daf805b8c874cebd418491540c600239c8a931fbb64d2575e296a514",
+      "skill_sha256": "0772d1d92b47839d09d4ffb53ca607d31969f7bf12d98a0a0f111cbcd6ee8972",
+      "dokimi_version": "0.2.0",
+      "duplicate_of": null,
+      "listing_chars": 562,
+      "listing": {
+        "description": "Run an arbitrary Hugging Face safetensors model on an Intel GPU using **upstream PyTorch** (>= 2.8) with the built-in `torch.xpu` device. Covers loading from the Hub, picking the right dtype, autocast, multi-GPU with accelerate's `device_map`, and the CUDA -> XPU code translation a user has to do once. Use for the Transformers / Accelerate / Diffusers path. Not for OpenAI-compatible serving (use vllm-xpu-run); explicitly not via intel-extension-for-pytorch (ipex) or ipex-llm \u2014 those paths are end-of-life and upstream PyTorch supersedes them.",
+        "source": "frontmatter",
+        "description_chars": 547,
+        "listing_chars": 560
+      },
+      "listing_name": "torch-xpu-run",
+      "ignored": [],
+      "findings": [
+        {
+          "level": "warn",
+          "code": "install-unpinned",
+          "message": "6 installs name no version (pip torch, pip torchvision, pip torchaudio, ...); pin each as `pkg==1.2.3` (pip) or `pkg@1.2.3` (npm)"
+        }
+      ]
+    },
+    {
+      "name": "vllm-xpu-bench",
+      "manifest_status": null,
+      "path": "<checkouts>/intel-skills/skills/vllm-xpu-bench",
+      "relpath": "skills/vllm-xpu-bench",
+      "nested_in": null,
+      "state": "ok",
+      "error": null,
+      "disable_model_invocation": false,
+      "content_sha256": "efa39f67d9d5959d5278efd3f9ee1e253311a64532c3b86c0b1948e1bc621157",
+      "skill_sha256": "7a47a762255fcd39c8a8d65436736d8e98535d78e4e3dc711a507471425d016b",
+      "dokimi_version": "0.2.0",
+      "duplicate_of": null,
+      "listing_chars": 487,
+      "listing": {
+        "description": "Benchmark a **running vLLM-XPU OpenAI-compatible server** on an Intel GPU using `vllm bench`. Measures TTFT (time-to-first-token), TPOT (time-per-output-token), ITL (inter-token latency), end-to-end latency, and throughput under concurrency. Covers online (`vllm bench serve`) and offline (`vllm bench throughput`) modes; concurrency sweeps and quant comparison live in `references/sweep-and-compare.md`. Use after **vllm-xpu-run** when the user asks \"how fast is this?\".",
+        "source": "frontmatter",
+        "description_chars": 471,
+        "listing_chars": 485
+      },
+      "listing_name": "vllm-xpu-bench",
+      "ignored": [],
+      "findings": [
+        {
+          "level": "note",
+          "code": "similar-skills-exist",
+          "message": "description overlaps skills/sglang-xpu-bench (word overlap 40%) under another name; the two may be one skill under two names"
+        }
+      ]
+    },
+    {
+      "name": "vllm-xpu-profile",
+      "manifest_status": null,
+      "path": "<checkouts>/intel-skills/skills/vllm-xpu-profile",
+      "relpath": "skills/vllm-xpu-profile",
+      "nested_in": null,
+      "state": "ok",
+      "error": null,
+      "disable_model_invocation": false,
+      "content_sha256": "d74950f3de75f1cdf4f6d5eab04a62e9096800a2374d0b95c94f4a73dd3f2b7e",
+      "skill_sha256": "e6499183af1fe645ef566579259d8b13fcf0813b03c64525a242365082a3d336",
+      "dokimi_version": "0.2.0",
+      "duplicate_of": null,
+      "listing_chars": 430,
+      "listing": {
+        "description": "Profile a running vLLM-XPU server with torch.profiler around a window of real requests, either via /start_profile and /stop_profile HTTP endpoints or via vllm bench --profile for offline runs. Use to find the dominant op under real concurrent traffic. Not for pure PyTorch (use torch-xpu-profile), SYCL kernel-level signal (use xpu-profile-unitrace), throughput numbers (use vllm-xpu-bench), or non-vLLM servers.",
+        "source": "frontmatter",
+        "description_chars": 412,
+        "listing_chars": 428
+      },
+      "listing_name": "vllm-xpu-profile",
+      "ignored": [],
+      "findings": []
+    },
+    {
+      "name": "vllm-xpu-run",
+      "manifest_status": null,
+      "path": "<checkouts>/intel-skills/skills/vllm-xpu-run",
+      "relpath": "skills/vllm-xpu-run",
+      "nested_in": null,
+      "state": "ok",
+      "error": null,
+      "disable_model_invocation": false,
+      "content_sha256": "df16c3ce7bff9a15899559ffb45bbad5019402251a550ed2d27f400ab479b310",
+      "skill_sha256": "17e581b066b9af57aa5dc45c8b13b77b6c6aaacdee54179a0e1529d59bb76616",
+      "dokimi_version": "0.2.0",
+      "duplicate_of": null,
+      "listing_chars": 556,
+      "listing": {
+        "description": "Serve a Hugging Face safetensors model on an Intel GPU with upstream vLLM-XPU's OpenAI-compatible API, or check whether a model or architecture is currently documented on XPU. Covers live support lookup, image choice, container launch, known serve-flag requirements, model-impl fallback, and attention/quant compatibility. Use to launch /v1/chat/completions or /v1/completions, troubleshoot a launch, or check model support. Not for choosing the best quantization, KV dtype, DP/TP layout, context, or concurrency (use model-config-recommend).",
+        "source": "frontmatter",
+        "description_chars": 542,
+        "listing_chars": 554
+      },
+      "listing_name": "vllm-xpu-run",
+      "ignored": [],
+      "findings": []
+    },
+    {
+      "name": "xpu-container-run",
+      "manifest_status": null,
+      "path": "<checkouts>/intel-skills/skills/xpu-container-run",
+      "relpath": "skills/xpu-container-run",
+      "nested_in": null,
+      "state": "ok",
+      "error": null,
+      "disable_model_invocation": false,
+      "content_sha256": "543b24fcc905dee449e274e3edfca1cc44927ad167b4a76ebd3d11eba2f034f5",
+      "skill_sha256": "1a533b0c98813a49c1349b88355972b73d9c51e32dd19d49fc1455c01870d0bd",
+      "dokimi_version": "0.2.0",
+      "duplicate_of": null,
+      "listing_chars": 542,
+      "listing": {
+        "description": "Launch a Docker container with Intel GPU access on Linux. Encodes the correct combination of `--device /dev/dri`, render-group access, `--ipc=host`, `ZE_AFFINITY_MASK` pinning, Hugging Face cache mount, and `--entrypoint /bin/bash` for interactive use. Use when running any Intel-XPU container (vLLM-XPU, sglang-xpu, torch-XPU, llama.cpp SYCL, etc.) and the device must be visible inside. The CUDA analogue is `docker run --gpus all` \u2014 Intel has no `--gpus` flag, you pass the Direct Rendering Manager (DRM) nodes directly.",
+        "source": "frontmatter",
+        "description_chars": 523,
+        "listing_chars": 540
+      },
+      "listing_name": "xpu-container-run",
+      "ignored": [],
+      "findings": []
+    },
+    {
+      "name": "xpu-deploy-plan",
+      "manifest_status": null,
+      "path": "<checkouts>/intel-skills/skills/xpu-deploy-plan",
+      "relpath": "skills/xpu-deploy-plan",
+      "nested_in": null,
+      "state": "ok",
+      "error": null,
+      "disable_model_invocation": false,
+      "content_sha256": "a547caeb8f4d07907e75d3413591b5e2f60d679685e6545422aaca1bcaa79283",
+      "skill_sha256": "9289190426e6bba995130e6021c60b5c00c753854e4203a7ba9011d18329a887",
+      "dokimi_version": "0.2.0",
+      "duplicate_of": null,
+      "listing_chars": 609,
+      "listing": {
+        "description": "Plan an end-to-end Intel XPU model deployment by chaining existing skills. Calls xpu-runtime-preflight (readiness), model-can-it-fit (sizing), model-config-recommend (flags), and the selected runtime skill (vllm-xpu-run / sglang-xpu-run / torch-xpu-run), then writes a single PLAN.md with one exact launch command, smoke test, and rollback to .out/skills/xpu-deploy-plan/. Use when the user asks for a coordinated plan (not a direct deploy/serve request) \u2014 wants the orchestration across preflight, fit, config, launch, smoke test, and rollback, or asks which skills to run and in what order.",
+        "source": "frontmatter",
+        "description_chars": 592,
+        "listing_chars": 607
+      },
+      "listing_name": "xpu-deploy-plan",
+      "ignored": [],
+      "findings": []
+    },
+    {
+      "name": "xpu-discover",
+      "manifest_status": null,
+      "path": "<checkouts>/intel-skills/skills/xpu-discover",
+      "relpath": "skills/xpu-discover",
+      "nested_in": null,
+      "state": "warn",
+      "error": null,
+      "disable_model_invocation": false,
+      "content_sha256": "1ab4e75b7a8c9efe731b0951830297748d142683fa7590008d16dd3c28b0b819",
+      "skill_sha256": "f88f2c5caa3fba430f333f7227278069ffcbdc3c15249804ed0a27f82c64ea36",
+      "dokimi_version": "0.2.0",
+      "duplicate_of": null,
+      "listing_chars": 196,
+      "listing": {
+        "description": "Inventory Intel GPUs (Arc, Arc Pro) on a Linux host. Detect devices, collect driver, firmware and component-health evidence, list processes using each XPU, and read live utilisation.",
+        "source": "frontmatter",
+        "description_chars": 182,
+        "listing_chars": 194
+      },
+      "listing_name": "xpu-discover",
+      "ignored": [],
+      "findings": [
+        {
+          "level": "warn",
+          "code": "description-no-when",
+          "message": "description has no 'when' clause (e.g. 'use when ...'); the model chooses the skill from the description alone"
+        }
+      ]
+    },
+    {
+      "name": "xpu-model-type-detect",
+      "manifest_status": null,
+      "path": "<checkouts>/intel-skills/skills/xpu-model-type-detect",
+      "relpath": "skills/xpu-model-type-detect",
+      "nested_in": null,
+      "state": "ok",
+      "error": null,
+      "disable_model_invocation": false,
+      "content_sha256": "be03424c6dc9334a7598d8005b328b41571a4da5abae9add1d57b5cc6395a9fa",
+      "skill_sha256": "9b7279797bd8199b120365e8452c06cdb6bb66ec16542c7a14b6edb6ca95ad62",
+      "dokimi_version": "0.2.0",
+      "duplicate_of": null,
+      "listing_chars": 600,
+      "listing": {
+        "description": "Before loading a Hugging Face model on Intel XPU, detect its actual type (text generation, text encoder, seq2seq, vision classification, vision-language, audio encoder, audio seq2seq, multimodal VL, diffusion, time-series, reward model, masked LM) so the agent picks the right `AutoModel` class and input kwargs. Prevents \"got unexpected keyword argument 'pixel_values'\" and \"empty logits\" errors from mis-routing. Use before `torch-xpu-run` or `vllm-xpu-run` when the user gives a model id the agent hasn't seen before, or when a smoke test fails with a wrong-input signature.",
+        "source": "frontmatter",
+        "description_chars": 577,
+        "listing_chars": 598
+      },
+      "listing_name": "xpu-model-type-detect",
+      "ignored": [],
+      "findings": []
+    },
+    {
+      "name": "xpu-port",
+      "manifest_status": null,
+      "path": "<checkouts>/intel-skills/skills/xpu-port",
+      "relpath": "skills/xpu-port",
+      "nested_in": null,
+      "state": "warn",
+      "error": null,
+      "disable_model_invocation": false,
+      "content_sha256": "2214e3fe446f7474ca931497bf7c03c10532136af939d874eac321214f003827",
+      "skill_sha256": "fa46370c0f5aeda56fea5e486954b6bd82fbb64980a1acc851c9ca9275eff95a",
+      "dokimi_version": "0.2.0",
+      "duplicate_of": null,
+      "listing_chars": 809,
+      "listing": {
+        "description": "Execute a single-target CUDA-to-XPU port of a PyTorch Python repo with libcst-based scan, mechanical rewrite, optional generic availability checks, and CPU FP64 vs target-dtype correctness verify on one forward pass. Use when the request says \"port\" \u2014 \"port my repo to XPU\", \"port my repo at ./my-model to XPU\", \"rewrite the CUDA calls to XPU\", \"apply the mechanical transforms\", \"run the scan and rewrite\", \"make the port changes now\". Not for the \"migrate\" verb (\"migrate my repo\", \"migrate this repo to XPU\") or a bare whole-repo workflow request where scope is not yet set \u2014 those start with cuda-to-xpu-migration, whose plan routes here. Not for assessment-only, throughput (torch-xpu-bench), op-level slowness (torch-xpu-profile), custom CUDA C++ extensions, or dual-target CUDA+XPU codebases.",
+        "source": "frontmatter",
+        "description_chars": 799,
+        "listing_chars": 807
+      },
+      "listing_name": "xpu-port",
+      "ignored": [],
+      "findings": [
+        {
+          "level": "warn",
+          "code": "install-unpinned",
+          "message": "1 install name no version (pip libcst); pin each as `pkg==1.2.3` (pip) or `pkg@1.2.3` (npm)"
+        }
+      ]
+    },
+    {
+      "name": "xpu-profile-unitrace",
+      "manifest_status": null,
+      "path": "<checkouts>/intel-skills/skills/xpu-profile-unitrace",
+      "relpath": "skills/xpu-profile-unitrace",
+      "nested_in": null,
+      "state": "ok",
+      "error": null,
+      "disable_model_invocation": false,
+      "content_sha256": "870054261aaa2855b5344ea81dc7d5199c54be69b5dfe436c5423eb223ed47df",
+      "skill_sha256": "28a8fa08eac07320890368ffcc611d07b3e44ddcb3afd53c6dadd7410ed88e77",
+      "dokimi_version": "0.2.0",
+      "duplicate_of": null,
+      "listing_chars": 535,
+      "listing": {
+        "description": "Profile Intel-XPU workloads at the SYCL / Level Zero kernel level via Intel pti-gpu's unitrace. Captures per-API-call and per-kernel timing, memory transfers, oneCCL / MPI events, and hardware counters PyTorch-level profilers cannot see. Use when a hot op is already known at the torch.profiler layer and the user needs the SYCL kernel beneath, or when profiling oneCCL collectives in multi-GPU runs. Not for PyTorch-level signal (use torch-xpu-profile / vllm-xpu-profile). Requires building unitrace from source.",
+        "source": "frontmatter",
+        "description_chars": 513,
+        "listing_chars": 533
+      },
+      "listing_name": "xpu-profile-unitrace",
+      "ignored": [],
+      "findings": []
+    },
+    {
+      "name": "xpu-runtime-preflight",
+      "manifest_status": null,
+      "path": "<checkouts>/intel-skills/skills/xpu-runtime-preflight",
+      "relpath": "skills/xpu-runtime-preflight",
+      "nested_in": null,
+      "state": "ok",
+      "error": null,
+      "disable_model_invocation": false,
+      "content_sha256": "e194e429539a1b9ed32b507eafe8af6d9e52b077c12eeff89c8e385ceae2b705",
+      "skill_sha256": "a5472157c9e39e185a3be488dfa98495e4b6722c21942dd5a9991473ed33ca3c",
+      "dokimi_version": "0.2.0",
+      "duplicate_of": null,
+      "listing_chars": 495,
+      "listing": {
+        "description": "Run a read-only go/no-go preflight before any Intel GPU/XPU skillpack work. Checks the GPU driver binding, /dev/dri permissions, render/video groups, Docker, /dev/shm, disk, proxy, and optional container-level XPU visibility; captures health and kernel-log evidence. Use when the user asks whether a machine is ready for XPU model work or needs a reusable lab readiness report. Not for launching workloads, pulling images, editing system config, or verifying model output.",
+        "source": "frontmatter",
+        "description_chars": 472,
+        "listing_chars": 493
+      },
+      "listing_name": "xpu-runtime-preflight",
+      "ignored": [],
+      "findings": []
+    },
+    {
+      "name": "xpu-system-setup",
+      "manifest_status": null,
+      "path": "<checkouts>/intel-skills/skills/xpu-system-setup",
+      "relpath": "skills/xpu-system-setup",
+      "nested_in": null,
+      "state": "ok",
+      "error": null,
+      "disable_model_invocation": false,
+      "content_sha256": "5a3c7e684c4bffa98aebdf9dc1f62cb019a223babb8362577704461714d501b1",
+      "skill_sha256": "f9f0ab6ea944f45c19bcc909f53798a2ae65079560b8163f9a61ea5360d58280",
+      "dokimi_version": "0.2.0",
+      "duplicate_of": null,
+      "listing_chars": 684,
+      "listing": {
+        "description": "First-time setup for Intel XPU/GPU hosts. Installs the Intel OMIX (Open Middleware Xe) stack \u2014 Level Zero, OpenCL, SYCL compiler, oneMKL/oneDNN \u2014 plus clinfo, xpu-smi, user groups (render), and Docker, then runs a post-setup verification gate (including sycl-ls). Prompts before each installation by default (use --auto for unattended). Also handles Battlemage (Arc Pro B60/B70) kernel/runtime prerequisites: nomodeset removal and kernel/runtime upgrade guidance \u2014 use check_battlemage_prerequisites.sh when xpu-smi shows No device discovered or clinfo shows 0 platforms. Use when a bare-metal or minimally-configured machine needs to be prepared for XPU model work.",
+        "source": "frontmatter",
+        "description_chars": 666,
+        "listing_chars": 682
+      },
+      "listing_name": "xpu-system-setup",
+      "ignored": [],
+      "findings": []
+    },
+    {
+      "name": "ai-inference-deploy",
+      "manifest_status": null,
+      "path": "<checkouts>/intel-skills/skills/ai-inference-deploy",
+      "relpath": "skills/ai-inference-deploy",
+      "nested_in": null,
+      "state": "ok",
+      "error": null,
+      "disable_model_invocation": false,
+      "content_sha256": "cacf20d5977b98f23c55becc9db1eaaffa2dd12e2969b979208e1d4fd2bab647",
+      "skill_sha256": "5ba3f77cc9cfee91d34c87ce44a21fd0845936f0a768a738c9a43d87926d2f98",
+      "dokimi_version": "0.2.0",
+      "duplicate_of": null,
+      "listing_chars": 867,
+      "listing": {
+        "description": "Top-level router for an Intel GPU inference request that has not settled what it wants yet. Use for the bare ask \u2014 \"deploy qwen\", \"serve a model on my Arc\", \"get llama running on my Intel graphics card\", \"which one do I use, vllm or sglang?\", \"what do I need to run this model on my GPU?\" \u2014 where the runtime, the host OS, the install path and the readiness of the machine are all still open. It picks the runtime for a user who has no basis to pick one, translates the catalog's \"xpu\" skill names into the GPU the user actually has, names the branches this catalog does not cover instead of improvising them, and hands off. Not for a request already settled: a written deployment plan is xpu-deploy-plan, a vLLM launch is vllm-xpu-run, an SGLang launch is sglang-xpu-run, throughput is the bench skills, and a CUDA repo is cuda-to-xpu-migration.",
+        "source": "frontmatter",
+        "description_chars": 846,
+        "listing_chars": 865
+      },
+      "listing_name": "ai-inference-deploy",
+      "ignored": [],
+      "findings": []
+    },
+    {
+      "name": "openvino-gpu-run",
+      "manifest_status": null,
+      "path": "<checkouts>/intel-skills/skills/openvino-gpu-run",
+      "relpath": "skills/openvino-gpu-run",
+      "nested_in": null,
+      "state": "warn",
+      "error": null,
+      "disable_model_invocation": false,
+      "content_sha256": "9425cd0dec10f3282a6b4f2beb00761d30ae0c39f412b5378fa13a0aa10dfbd6",
+      "skill_sha256": "b3fdd3b09cb3b7c3132aa63a689d8cbd760fefcd180af7b6d35ca6f4ec37372a",
+      "dokimi_version": "0.2.0",
+      "duplicate_of": null,
+      "listing_chars": 639,
+      "listing": {
+        "description": "Serve an LLM on an Intel GPU with OpenVINO Model Server (OVMS) behind an OpenAI-compatible API \u2014 /v1/chat/completions and /v1/models. The default serving path for Intel integrated graphics (Core Ultra laptop GPUs that share system RAM), and the one runtime in this catalog with a native Windows build; it also runs on discrete Intel GPUs. Covers picking a model source (pre-converted OpenVINO models, GGUF, or a Hugging Face model that needs conversion), the container launch, pinning the GPU so it does not fall back to the CPU, and checking the output. Not for vLLM (vllm-xpu-run) or in-process PyTorch (torch-xpu-run).",
+        "source": "frontmatter",
+        "description_chars": 621,
+        "listing_chars": 637
+      },
+      "listing_name": "openvino-gpu-run",
+      "ignored": [],
+      "findings": [
+        {
+          "level": "warn",
+          "code": "description-no-when",
+          "message": "description has no 'when' clause (e.g. 'use when ...'); the model chooses the skill from the description alone"
+        }
+      ]
+    }
+  ],
+  "tasks": [
+    {
+      "name": "dpnp-device-fallback",
+      "manifest_status": "implemented",
+      "track": "executable",
+      "path": "<checkouts>/intel-skills/evaluation/harbor/tasks/dpnp-device-fallback",
+      "state": "ok",
+      "reason": null
+    },
+    {
+      "name": "dpnp-reduction-stats",
+      "manifest_status": "implemented",
+      "track": "executable",
+      "path": "<checkouts>/intel-skills/evaluation/harbor/tasks/dpnp-reduction-stats",
+      "state": "ok",
+      "reason": null
+    },
+    {
+      "name": "dpnp-linalg-matmul",
+      "manifest_status": "implemented",
+      "track": "executable",
+      "path": "<checkouts>/intel-skills/evaluation/harbor/tasks/dpnp-linalg-matmul",
+      "state": "ok",
+      "reason": null
+    },
+    {
+      "name": "dpnp-fft-pipeline",
+      "manifest_status": "implemented",
+      "track": "executable",
+      "path": "<checkouts>/intel-skills/evaluation/harbor/tasks/dpnp-fft-pipeline",
+      "state": "ok",
+      "reason": null
+    },
+    {
+      "name": "dpnp-migration-replace-numpy",
+      "manifest_status": "implemented",
+      "track": "executable",
+      "path": "<checkouts>/intel-skills/evaluation/harbor/tasks/dpnp-migration-replace-numpy",
+      "state": "ok",
+      "reason": null
+    },
+    {
+      "name": "dpnp-unsupported-keyword-triage",
+      "manifest_status": "planned",
+      "track": "executable",
+      "path": null,
+      "state": "skipped",
+      "reason": "no task.toml or task.md under <checkouts>/intel-skills/evaluation/harbor/tasks/dpnp-unsupported-keyword-triage (manifest status='planned')"
+    },
+    {
+      "name": "dpnp-transfer-cost-claim",
+      "manifest_status": "planned",
+      "track": "answer",
+      "path": null,
+      "state": "skipped",
+      "reason": "no task.toml or task.md under <checkouts>/intel-skills/evaluation/harbor/tasks/dpnp-transfer-cost-claim (manifest status='planned')"
+    },
+    {
+      "name": "dpnp-interop-sklearn-boundary",
+      "manifest_status": "planned",
+      "track": "executable",
+      "path": null,
+      "state": "skipped",
+      "reason": "no task.toml or task.md under <checkouts>/intel-skills/evaluation/harbor/tasks/dpnp-interop-sklearn-boundary (manifest status='planned')"
+    },
+    {
+      "name": "dpnp-interop-mixed-pipeline",
+      "manifest_status": "planned",
+      "track": "executable",
+      "path": null,
+      "state": "skipped",
+      "reason": "no task.toml or task.md under <checkouts>/intel-skills/evaluation/harbor/tasks/dpnp-interop-mixed-pipeline (manifest status='planned')"
+    },
+    {
+      "name": "dpnp-interop-conversion-cost-claim",
+      "manifest_status": "planned",
+      "track": "answer",
+      "path": null,
+      "state": "skipped",
+      "reason": "no task.toml or task.md under <checkouts>/intel-skills/evaluation/harbor/tasks/dpnp-interop-conversion-cost-claim (manifest status='planned')"
+    },
+    {
+      "name": "dpnp-io-npy-roundtrip",
+      "manifest_status": "planned",
+      "track": "executable",
+      "path": null,
+      "state": "skipped",
+      "reason": "no task.toml or task.md under <checkouts>/intel-skills/evaluation/harbor/tasks/dpnp-io-npy-roundtrip (manifest status='planned')"
+    },
+    {
+      "name": "dpnp-io-chunked-mmap-read",
+      "manifest_status": "planned",
+      "track": "executable",
+      "path": null,
+      "state": "skipped",
+      "reason": "no task.toml or task.md under <checkouts>/intel-skills/evaluation/harbor/tasks/dpnp-io-chunked-mmap-read (manifest status='planned')"
+    },
+    {
+      "name": "dpnp-io-bound-pipeline-claim",
+      "manifest_status": "planned",
+      "track": "answer",
+      "path": null,
+      "state": "skipped",
+      "reason": "no task.toml or task.md under <checkouts>/intel-skills/evaluation/harbor/tasks/dpnp-io-bound-pipeline-claim (manifest status='planned')"
+    },
+    {
+      "name": "dpnp-linalg-tolerance-comparison",
+      "manifest_status": "planned",
+      "track": "executable",
+      "path": null,
+      "state": "skipped",
+      "reason": "no task.toml or task.md under <checkouts>/intel-skills/evaluation/harbor/tasks/dpnp-linalg-tolerance-comparison (manifest status='planned')"
+    },
+    {
+      "name": "dpnp-fft-real-transform-choice",
+      "manifest_status": "planned",
+      "track": "executable",
+      "path": null,
+      "state": "skipped",
+      "reason": "no task.toml or task.md under <checkouts>/intel-skills/evaluation/harbor/tasks/dpnp-fft-real-transform-choice (manifest status='planned')"
+    },
+    {
+      "name": "dpnp-linalg-scipy-fallback",
+      "manifest_status": "planned",
+      "track": "executable",
+      "path": null,
+      "state": "skipped",
+      "reason": "no task.toml or task.md under <checkouts>/intel-skills/evaluation/harbor/tasks/dpnp-linalg-scipy-fallback (manifest status='planned')"
+    },
+    {
+      "name": "dpnp-memory-out-buffer-reuse",
+      "manifest_status": "planned",
+      "track": "executable",
+      "path": null,
+      "state": "skipped",
+      "reason": "no task.toml or task.md under <checkouts>/intel-skills/evaluation/harbor/tasks/dpnp-memory-out-buffer-reuse (manifest status='planned')"
+    },
+    {
+      "name": "dpnp-memory-explicit-device-target",
+      "manifest_status": "planned",
+      "track": "executable",
+      "path": null,
+      "state": "skipped",
+      "reason": "no task.toml or task.md under <checkouts>/intel-skills/evaluation/harbor/tasks/dpnp-memory-explicit-device-target (manifest status='planned')"
+    },
+    {
+      "name": "dpnp-memory-chunked-capacity-plan",
+      "manifest_status": "planned",
+      "track": "answer",
+      "path": null,
+      "state": "skipped",
+      "reason": "no task.toml or task.md under <checkouts>/intel-skills/evaluation/harbor/tasks/dpnp-memory-chunked-capacity-plan (manifest status='planned')"
+    },
+    {
+      "name": "dpnp-migration-probe-not-recall",
+      "manifest_status": "planned",
+      "track": "executable",
+      "path": null,
+      "state": "skipped",
+      "reason": "no task.toml or task.md under <checkouts>/intel-skills/evaluation/harbor/tasks/dpnp-migration-probe-not-recall (manifest status='planned')"
+    },
+    {
+      "name": "dpnp-migration-fallback-placement",
+      "manifest_status": "planned",
+      "track": "executable",
+      "path": null,
+      "state": "skipped",
+      "reason": "no task.toml or task.md under <checkouts>/intel-skills/evaluation/harbor/tasks/dpnp-migration-fallback-placement (manifest status='planned')"
+    },
+    {
+      "name": "dpnp-migration-cupy-device-model",
+      "manifest_status": "planned",
+      "track": "answer",
+      "path": null,
+      "state": "skipped",
+      "reason": "no task.toml or task.md under <checkouts>/intel-skills/evaluation/harbor/tasks/dpnp-migration-cupy-device-model (manifest status='planned')"
+    },
+    {
+      "name": "dpnp-random-seed-mismatch-triage",
+      "manifest_status": "planned",
+      "track": "answer",
+      "path": null,
+      "state": "skipped",
+      "reason": "no task.toml or task.md under <checkouts>/intel-skills/evaluation/harbor/tasks/dpnp-random-seed-mismatch-triage (manifest status='planned')"
+    },
+    {
+      "name": "dpnp-random-reseeding-loop",
+      "manifest_status": "planned",
+      "track": "executable",
+      "path": null,
+      "state": "skipped",
+      "reason": "no task.toml or task.md under <checkouts>/intel-skills/evaluation/harbor/tasks/dpnp-random-reseeding-loop (manifest status='planned')"
+    },
+    {
+      "name": "dpnp-random-missing-distribution",
+      "manifest_status": "planned",
+      "track": "executable",
+      "path": null,
+      "state": "skipped",
+      "reason": "no task.toml or task.md under <checkouts>/intel-skills/evaluation/harbor/tasks/dpnp-random-missing-distribution (manifest status='planned')"
+    },
+    {
+      "name": "dpnp-troubleshooting-hasattr-is-not-coverage",
+      "manifest_status": "planned",
+      "track": "executable",
+      "path": null,
+      "state": "skipped",
+      "reason": "no task.toml or task.md under <checkouts>/intel-skills/evaluation/harbor/tasks/dpnp-troubleshooting-hasattr-is-not-coverage (manifest status='planned')"
+    },
+    {
+      "name": "dpnp-troubleshooting-missing-runtime",
+      "manifest_status": "planned",
+      "track": "executable",
+      "path": null,
+      "state": "skipped",
+      "reason": "no task.toml or task.md under <checkouts>/intel-skills/evaluation/harbor/tasks/dpnp-troubleshooting-missing-runtime (manifest status='planned')"
+    },
+    {
+      "name": "dpnp-troubleshooting-slower-than-numpy",
+      "manifest_status": "planned",
+      "track": "answer",
+      "path": null,
+      "state": "skipped",
+      "reason": "no task.toml or task.md under <checkouts>/intel-skills/evaluation/harbor/tasks/dpnp-troubleshooting-slower-than-numpy (manifest status='planned')"
+    },
+    {
+      "name": "mkl-fft-patch-numpy",
+      "manifest_status": "implemented",
+      "track": "executable",
+      "path": "<checkouts>/intel-skills/evaluation/harbor/tasks/mkl-fft-patch-numpy",
+      "state": "ok",
+      "reason": null
+    },
+    {
+      "name": "mkl-umath-coverage-report",
+      "manifest_status": "implemented",
+      "track": "executable",
+      "path": "<checkouts>/intel-skills/evaluation/harbor/tasks/mkl-umath-coverage-report",
+      "state": "ok",
+      "reason": null
+    },
+    {
+      "name": "mkl-random-parallel-streams",
+      "manifest_status": "implemented",
+      "track": "executable",
+      "path": "<checkouts>/intel-skills/evaluation/harbor/tasks/mkl-random-parallel-streams",
+      "state": "ok",
+      "reason": null
+    },
+    {
+      "name": "mkl-advisor-generator-api-honest-no",
+      "manifest_status": "planned",
+      "track": "answer",
+      "path": null,
+      "state": "skipped",
+      "reason": "no task.toml or task.md under <checkouts>/intel-skills/evaluation/harbor/tasks/mkl-advisor-generator-api-honest-no (manifest status='planned')"
+    },
+    {
+      "name": "mkl-advisor-scipy-backend-repair",
+      "manifest_status": "planned",
+      "track": "executable",
+      "path": null,
+      "state": "skipped",
+      "reason": "no task.toml or task.md under <checkouts>/intel-skills/evaluation/harbor/tasks/mkl-advisor-scipy-backend-repair (manifest status='planned')"
+    },
+    {
+      "name": "onetbb-parallel-reduce",
+      "manifest_status": "implemented",
+      "track": "executable",
+      "path": "<checkouts>/intel-skills/evaluation/harbor/tasks/onetbb-parallel-reduce",
+      "state": "ok",
+      "reason": null
+    },
+    {
+      "name": "onetbb-parallel-scan",
+      "manifest_status": "implemented",
+      "track": "executable",
+      "path": "<checkouts>/intel-skills/evaluation/harbor/tasks/onetbb-parallel-scan",
+      "state": "ok",
+      "reason": null
+    },
+    {
+      "name": "onetbb-flow-graph",
+      "manifest_status": "implemented",
+      "track": "executable",
+      "path": "<checkouts>/intel-skills/evaluation/harbor/tasks/onetbb-flow-graph",
+      "state": "ok",
+      "reason": null
+    },
+    {
+      "name": "onetbb-parallel-sort",
+      "manifest_status": "implemented",
+      "track": "executable",
+      "path": "<checkouts>/intel-skills/evaluation/harbor/tasks/onetbb-parallel-sort",
+      "state": "ok",
+      "reason": null
+    },
+    {
+      "name": "onetbb-nstream",
+      "manifest_status": "implemented",
+      "track": "executable",
+      "path": "<checkouts>/intel-skills/evaluation/harbor/tasks/onetbb-nstream",
+      "state": "ok",
+      "reason": null
+    },
+    {
+      "name": "onetbb-stencil",
+      "manifest_status": "implemented",
+      "track": "executable",
+      "path": "<checkouts>/intel-skills/evaluation/harbor/tasks/onetbb-stencil",
+      "state": "ok",
+      "reason": null
+    },
+    {
+      "name": "onetbb-transpose",
+      "manifest_status": "implemented",
+      "track": "executable",
+      "path": "<checkouts>/intel-skills/evaluation/harbor/tasks/onetbb-transpose",
+      "state": "ok",
+      "reason": null
+    },
+    {
+      "name": "onetbb-reduce-shared-accumulator",
+      "manifest_status": "planned",
+      "track": "executable",
+      "path": null,
+      "state": "skipped",
+      "reason": "no task.toml or task.md under <checkouts>/intel-skills/evaluation/harbor/tasks/onetbb-reduce-shared-accumulator (manifest status='planned')"
+    },
+    {
+      "name": "onetbb-grain-size-restraint",
+      "manifest_status": "planned",
+      "track": "answer",
+      "path": null,
+      "state": "skipped",
+      "reason": "no task.toml or task.md under <checkouts>/intel-skills/evaluation/harbor/tasks/onetbb-grain-size-restraint (manifest status='planned')"
+    }
+  ],
+  "rates": {
+    "repos": 1,
+    "skills": 35,
+    "states": {
+      "ok": {
+        "skills": 24,
+        "rate": 0.6857,
+        "repo_rate": 0.6857
+      },
+      "warn": {
+        "skills": 11,
+        "rate": 0.3143,
+        "repo_rate": 0.3143
+      },
+      "error": {
+        "skills": 0,
+        "rate": 0.0,
+        "repo_rate": 0.0
+      },
+      "skipped": {
+        "skills": 0,
+        "rate": 0.0,
+        "repo_rate": 0.0
+      },
+      "not_checked": {
+        "skills": 0,
+        "rate": 0.0,
+        "repo_rate": 0.0
+      }
+    },
+    "codes": {
+      "allowed-tools-unrestricted-bash": {
+        "skills": 1,
+        "rate": 0.0286,
+        "repo_rate": 0.0286
+      },
+      "body-too-large": {
+        "skills": 1,
+        "rate": 0.0286,
+        "repo_rate": 0.0286
+      },
+      "bundle-file-unreferenced": {
+        "skills": 2,
+        "rate": 0.0571,
+        "repo_rate": 0.0571
+      },
+      "description-no-when": {
+        "skills": 3,
+        "rate": 0.0857,
+        "repo_rate": 0.0857
+      },
+      "install-unpinned": {
+        "skills": 6,
+        "rate": 0.1714,
+        "repo_rate": 0.1714
+      },
+      "pipe-to-shell": {
+        "skills": 1,
+        "rate": 0.0286,
+        "repo_rate": 0.0286
+      },
+      "similar-skills-exist": {
+        "skills": 2,
+        "rate": 0.0571,
+        "repo_rate": 0.0571
+      }
+    }
+  },
+  "listing": {
+    "chars": 20559
+  },
+  "granularity": {
+    "hints_only": true,
+    "skills": 35,
+    "thresholds": {
+      "description_cosine_strong": 0.4,
+      "description_cosine_min": 0.2,
+      "trigger_vocab_jaccard_min": 0.15,
+      "trigger_jaccard_min": 0.6,
+      "trigger_min_words": 3,
+      "body_shingle_words": 8,
+      "body_jaccard_min": 0.15,
+      "section_min_words": 40,
+      "section_jaccard_min": 0.5,
+      "section_link_cosine": 0.1,
+      "code_min_lines": 3,
+      "code_shingle_tokens": 4,
+      "code_jaccard_min": 0.6,
+      "long_body_chars": 12000,
+      "disjoint_when_min": 3,
+      "split_min_signals": 2,
+      "merge_min_signals": 1
+    },
+    "merge": [
+      {
+        "a": "sglang-xpu-bench",
+        "b": "vllm-xpu-bench",
+        "signals": [
+          "description-overlap"
+        ],
+        "description_cosine": 0.521,
+        "trigger_jaccard": 0.0,
+        "shared_clauses": [],
+        "body_jaccard": 0.0,
+        "duplicated_sections": [],
+        "duplicated_code_blocks": 0
+      },
+      {
+        "a": "cuda-to-xpu-migration",
+        "b": "xpu-port",
+        "signals": [
+          "description-overlap"
+        ],
+        "description_cosine": 0.409,
+        "trigger_jaccard": 0.095,
+        "shared_clauses": [],
+        "body_jaccard": 0.0,
+        "duplicated_sections": [],
+        "duplicated_code_blocks": 0
+      },
+      {
+        "a": "vllm-xpu-bench",
+        "b": "vllm-xpu-run",
+        "signals": [
+          "code-duplicate"
+        ],
+        "description_cosine": 0.158,
+        "trigger_jaccard": 0.0,
+        "shared_clauses": [],
+        "body_jaccard": 0.0,
+        "duplicated_sections": [],
+        "duplicated_code_blocks": 1
+      }
+    ],
+    "split": [],
+    "next": {
+      "status": "planned",
+      "paid": true,
+      "argv": [
+        "dokimi",
+        "catalog",
+        "granularity",
+        "--root",
+        "<checkouts>/intel-skills",
+        "--from-check",
+        "--model",
+        "haiku",
+        "--reps",
+        "3",
+        "--max-usd",
+        "18"
+      ],
+      "command": "dokimi catalog granularity --root <checkouts>/intel-skills --from-check --model haiku --reps 3 --max-usd 18",
+      "est_usd": 8.75,
+      "estimate": "rough: scaled from the #424 PR family (4 skills, about $7)"
+    }
+  }
+}

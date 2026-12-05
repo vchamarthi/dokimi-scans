@@ -1,0 +1,5 @@
+usage: dokimi backends [-h] [--json]
+
+options:
+  -h, --help  show this help message and exit
+  --json      Print cli_output.v1 on stdout (rows under data)

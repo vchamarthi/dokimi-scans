@@ -1,0 +1,3 @@
+ROOT <checkouts>/intel-skills/skills: 35 competitors
+all-vs-all: --model makes 132 model calls, one per query and repeat, over 35 cards each
+WARNING: 23 skill(s) in the field have no queries, so they only compete: cuda-to-xpu-migration, linux-perf, llamacpp-xpu-run, model-can-it-fit, model-config-recommend, performance-patterns, phoronix-test-suite, sglang-xpu-bench, sglang-xpu-run, torch-xpu-bench, torch-xpu-profile, torch-xpu-run, vllm-xpu-bench, vllm-xpu-profile, vllm-xpu-run, xpu-container-run, xpu-deploy-plan, xpu-discover, xpu-model-type-detect, xpu-port, xpu-profile-unitrace, xpu-runtime-preflight, xpu-system-setup

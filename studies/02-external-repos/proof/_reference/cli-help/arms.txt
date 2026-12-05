@@ -1,0 +1,13 @@
+usage: dokimi arms [-h] {run,matrix-run,plugin-delta} ...
+
+positional arguments:
+  {run,matrix-run,plugin-delta}
+    run                 Run an N-arm comparison and (optionally) judge it
+                        [paid]
+    matrix-run          Run every cell from a matrix.cells descriptor and
+                        write a rollup [paid]
+    plugin-delta        Compare paired arms artifacts that differ only by
+                        plugin set [free]
+
+options:
+  -h, --help            show this help message and exit

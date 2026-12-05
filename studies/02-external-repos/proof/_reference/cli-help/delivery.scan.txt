@@ -1,0 +1,15 @@
+usage: dokimi delivery scan [-h] [--json] --manifest MANIFEST --tasks TASKS
+                            --corpus CORPUS --out OUT (--model MODEL |
+                            --fixture)
+                            [--provider {openai,openai-codex,anthropic,amazon-bedrock,google-vertex,openrouter,claude-cli,codex-cli,copilot-cli}]
+
+options:
+  -h, --help            show this help message and exit
+  --json
+  --manifest MANIFEST
+  --tasks TASKS
+  --corpus CORPUS
+  --out OUT
+  --model MODEL         Pinned model for a one-turn shell consumer
+  --fixture             Use recorded responses from the task catalog
+  --provider {openai,openai-codex,anthropic,amazon-bedrock,google-vertex,openrouter,claude-cli,codex-cli,copilot-cli}

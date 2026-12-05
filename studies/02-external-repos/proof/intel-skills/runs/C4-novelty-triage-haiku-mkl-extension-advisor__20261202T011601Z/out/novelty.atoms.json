@@ -1,0 +1,3330 @@
+{
+  "extractor": "opus",
+  "extractor_provider": "claude-cli",
+  "cap": 25,
+  "bundle": {
+    "include_resources": false,
+    "n_files": 1,
+    "entry_point_words": 1530,
+    "resource_words_measured": 0,
+    "resource_words_on_disk": 3811,
+    "unreadable_files": 0,
+    "policy_excluded_words": 336,
+    "excluded": [
+      {
+        "path": "evals/evals.json",
+        "role": "eval",
+        "words": 336,
+        "reason": "role not measured by default (pass --resource-roles eval to include it)",
+        "kind": "policy"
+      },
+      {
+        "path": "references/mkl_fft.md",
+        "role": "reference",
+        "words": 780,
+        "reason": "resources not requested",
+        "kind": "not_requested"
+      },
+      {
+        "path": "references/mkl_random.md",
+        "role": "reference",
+        "words": 705,
+        "reason": "resources not requested",
+        "kind": "not_requested"
+      },
+      {
+        "path": "references/mkl_umath.md",
+        "role": "reference",
+        "words": 805,
+        "reason": "resources not requested",
+        "kind": "not_requested"
+      },
+      {
+        "path": "references/official-sources.md",
+        "role": "reference",
+        "words": 497,
+        "reason": "resources not requested",
+        "kind": "not_requested"
+      },
+      {
+        "path": "scripts/probe_env.py",
+        "role": "script",
+        "words": 688,
+        "reason": "resources not requested",
+        "kind": "not_requested"
+      }
+    ],
+    "coverage_basis": "readable",
+    "artifact_name": "mkl-extension-advisor",
+    "artifact_ref": "skill:<checkouts>/intel-skills/skills/mkl-extension-advisor",
+    "measured_digest": "sha256:486b5fcbe6aa407a2f35c08b6f7f5f8921ffd88acd5ce67af8a0fd89f775fa9a",
+    "outside_share": 0.7135,
+    "measurable_outside_share": 0.6943,
+    "measured_share": 0.3057,
+    "unmeasured_words": 3475,
+    "max_file_words": 4000,
+    "max_total_words": 20000,
+    "resource_roles": [
+      "reference",
+      "pattern",
+      "script",
+      "template",
+      "trigger",
+      "data",
+      "top",
+      "other"
+    ],
+    "roles": {},
+    "files": [
+      {
+        "path": "SKILL.md",
+        "role": "entry_point",
+        "words": 1530,
+        "start": 0,
+        "end": 10239,
+        "sha256": "sha256:03b9689965b24d1805e9fda56b6edb6d4aeb0a4678b89ce5f9a85c7ac480f9ff"
+      }
+    ]
+  },
+  "extraction": {
+    "unread_span_ids": [],
+    "unread_tokens": 0,
+    "unparseable_span_ids": [],
+    "unusable_span_ids": [],
+    "retried_batches": 0,
+    "calls": 4,
+    "batches": 4,
+    "last_error": "",
+    "reached": null,
+    "sampled": {
+      "atoms": 25,
+      "of": 127,
+      "rule": "cap-spread"
+    }
+  },
+  "atoms": [
+    {
+      "id": "ad3cfea4c62",
+      "statement": "The MKL extension advisor decides whether `mkl_fft`, `mkl_random`, or `mkl_umath` apply to given NumPy or SciPy code.",
+      "question": "Which three MKL extensions does an MKL extension advisor evaluate for applicability to NumPy/SciPy code?",
+      "answer": "`mkl_fft`, `mkl_random`, and `mkl_umath`",
+      "kind": "proposition",
+      "tags": [
+        "local"
+      ],
+      "span_ids": [
+        "s0003"
+      ],
+      "faithfulness": "unchecked"
+    },
+    {
+      "id": "a3c1294138a",
+      "statement": "The MKL extension advisor presents verified changes with short reasons.",
+      "question": "What does the MKL extension advisor present alongside its verified changes?",
+      "answer": "Short reasons",
+      "kind": "contract",
+      "tags": [
+        "local"
+      ],
+      "span_ids": [
+        "s0003"
+      ],
+      "faithfulness": "unchecked"
+    },
+    {
+      "id": "ae86954c9c6",
+      "statement": "The MKL extension advisor is a fit check, not a profiler.",
+      "question": "Is the MKL extension advisor a profiler?",
+      "answer": "No; it is a fit check, not a profiler.",
+      "kind": "proposition",
+      "tags": [
+        "local",
+        "negative_constraint"
+      ],
+      "span_ids": [
+        "s0004"
+      ],
+      "faithfulness": "unchecked"
+    },
+    {
+      "id": "ad224d14cd7",
+      "statement": "The advisor's judgement runs on two independent axes: Install and Runtime.",
+      "question": "What are the two independent axes on which the MKL extension advisor's judgement runs?",
+      "answer": "Install and Runtime",
+      "kind": "proposition",
+      "tags": [
+        "local"
+      ],
+      "span_ids": [
+        "s0005",
+        "s0006",
+        "s0007",
+        "s0008"
+      ],
+      "faithfulness": "unchecked"
+    },
+    {
+      "id": "a0c720c8dd7",
+      "statement": "The Install axis concerns which numpy binary is present and what it links against.",
+      "question": "In the MKL extension advisor, what does the Install axis assess?",
+      "answer": "Which numpy binary is present and what it links against.",
+      "kind": "proposition",
+      "tags": [
+        "local"
+      ],
+      "span_ids": [
+        "s0006"
+      ],
+      "faithfulness": "unchecked"
+    },
+    {
+      "id": "a6f1db58897",
+      "statement": "The Runtime axis concerns whether call sites dispatch to oneMKL.",
+      "question": "In the MKL extension advisor, what does the Runtime axis assess?",
+      "answer": "Whether call sites dispatch to oneMKL.",
+      "kind": "proposition",
+      "tags": [
+        "local"
+      ],
+      "span_ids": [
+        "s0007"
+      ],
+      "faithfulness": "unchecked"
+    },
+    {
+      "id": "a2d8d7455e8",
+      "statement": "Runtime dispatch to oneMKL is set either by an activation call or by build-level pre-wiring.",
+      "question": "What two mechanisms can make NumPy call sites dispatch to oneMKL?",
+      "answer": "An activation call or build-level pre-wiring.",
+      "kind": "proposition",
+      "tags": [
+        "public"
+      ],
+      "span_ids": [
+        "s0007"
+      ],
+      "faithfulness": "unchecked"
+    },
+    {
+      "id": "a9ca85d4c1f",
+      "statement": "An MKL-backed BLAS says nothing about whether numpy FFT uses MKL.",
+      "question": "Does an MKL-backed BLAS in numpy imply that numpy's FFT uses MKL?",
+      "answer": "No; an MKL-backed BLAS says nothing about FFT.",
+      "kind": "proposition",
+      "tags": [
+        "public",
+        "negative_constraint"
+      ],
+      "span_ids": [
+        "s0009"
+      ],
+      "faithfulness": "unchecked"
+    },
+    {
+      "id": "a6c25e70109",
+      "statement": "numpy's FFT is bundled pocketfft with no BLAS linkage.",
+      "question": "What FFT implementation does numpy bundle, and does it link against BLAS?",
+      "answer": "pocketfft, with no BLAS linkage.",
+      "kind": "proposition",
+      "tags": [
+        "public"
+      ],
+      "span_ids": [
+        "s0009"
+      ],
+      "faithfulness": "unchecked"
+    },
+    {
+      "id": "a9cc4ef155b",
+      "statement": "`threadpool_info()` can report `mkl` while `np.fft.fft.__module__` is still `numpy.fft`.",
+      "question": "If `threadpool_info()` reports `mkl`, can `np.fft.fft.__module__` still be `numpy.fft`?",
+      "answer": "Yes; threadpool can report `mkl` while `np.fft.fft.__module__` is still `numpy.fft`.",
+      "kind": "edge",
+      "tags": [
+        "public",
+        "evidence"
+      ],
+      "span_ids": [
+        "s0009"
+      ],
+      "faithfulness": "unchecked"
+    },
+    {
+      "id": "a55076abe3e",
+      "statement": "An `mkl` entry in the threadpool does not prove numpy's BLAS is MKL.",
+      "question": "Does an `mkl` entry in `threadpool_info()` prove numpy's BLAS is MKL?",
+      "answer": "No.",
+      "kind": "proposition",
+      "tags": [
+        "public",
+        "negative_constraint",
+        "evidence"
+      ],
+      "span_ids": [
+        "s0010",
+        "s0011"
+      ],
+      "faithfulness": "unchecked"
+    },
+    {
+      "id": "ada383c169e",
+      "statement": "Importing any `mkl_*` extension loads oneMKL into the process.",
+      "question": "What happens to the process when any `mkl_*` extension is imported?",
+      "answer": "oneMKL is loaded into the process.",
+      "kind": "proposition",
+      "tags": [
+        "public"
+      ],
+      "span_ids": [
+        "s0011"
+      ],
+      "faithfulness": "unchecked"
+    },
+    {
+      "id": "ab46d073fcb",
+      "statement": "A stock OpenBLAS numpy reports `['mkl', 'openblas', 'openmp']` in the threadpool after `import mkl_fft`.",
+      "question": "What threadpool entries does a stock OpenBLAS numpy report after `import mkl_fft`?",
+      "answer": "`['mkl', 'openblas', 'openmp']`",
+      "kind": "example",
+      "tags": [
+        "public",
+        "evidence"
+      ],
+      "span_ids": [
+        "s0011"
+      ],
+      "faithfulness": "unchecked"
+    },
+    {
+      "id": "ab0e10f7c44",
+      "statement": "To determine numpy's BLAS, read `np.__config__.show()`, not the threadpool.",
+      "question": "What should be read to determine which BLAS numpy is linked against, instead of threadpool info?",
+      "answer": "`np.__config__.show()`",
+      "kind": "contract",
+      "tags": [
+        "public",
+        "procedural",
+        "negative_constraint"
+      ],
+      "span_ids": [
+        "s0012"
+      ],
+      "faithfulness": "unchecked"
+    },
+    {
+      "id": "ac38c2b9833",
+      "statement": "Use the MKL extension advisor when the user asks whether the MKL extensions apply to a snippet, file, or codebase.",
+      "question": "Should the MKL extension advisor be used when a user asks whether MKL extensions apply to a snippet, file, or codebase?",
+      "answer": "Yes.",
+      "kind": "proposition",
+      "tags": [
+        "local",
+        "routing"
+      ],
+      "span_ids": [
+        "s0015"
+      ],
+      "faithfulness": "unchecked"
+    },
+    {
+      "id": "a1bc5c91ed9",
+      "statement": "Use the MKL extension advisor when code calls `np.fft.*`, `scipy.fft.*`, `scipy.fftpack.*`, `np.random.*`, or element-wise math ufuncs on arrays.",
+      "question": "Which code call patterns trigger use of the MKL extension advisor?",
+      "answer": "`np.fft.*`, `scipy.fft.*`, `scipy.fftpack.*`, `np.random.*`, or element-wise math ufuncs on arrays.",
+      "kind": "proposition",
+      "tags": [
+        "local",
+        "routing"
+      ],
+      "span_ids": [
+        "s0016"
+      ],
+      "faithfulness": "unchecked"
+    },
+    {
+      "id": "a3993fa2495",
+      "statement": "Use the MKL extension advisor when an environment has to be checked for whether these extensions are already active.",
+      "question": "Should the MKL extension advisor be used to check whether MKL extensions are already active in an environment?",
+      "answer": "Yes.",
+      "kind": "proposition",
+      "tags": [
+        "local",
+        "routing"
+      ],
+      "span_ids": [
+        "s0017"
+      ],
+      "faithfulness": "unchecked"
+    },
+    {
+      "id": "a52f534524d",
+      "statement": "Use the MKL extension advisor when an install has to be repaired so the extensions or the SciPy FFT backend work.",
+      "question": "Should the MKL extension advisor be used to repair an install so the MKL extensions or the SciPy FFT backend work?",
+      "answer": "Yes.",
+      "kind": "proposition",
+      "tags": [
+        "local",
+        "routing"
+      ],
+      "span_ids": [
+        "s0018"
+      ],
+      "faithfulness": "unchecked"
+    },
+    {
+      "id": "ad1d72e9a38",
+      "statement": "Use the MKL extension advisor when the numerical effect of patching matters because the code has exact-output tests or golden files.",
+      "question": "When does the numerical effect of MKL patching make the MKL extension advisor applicable?",
+      "answer": "When the code has exact-output tests or golden files.",
+      "kind": "proposition",
+      "tags": [
+        "local",
+        "routing"
+      ],
+      "span_ids": [
+        "s0019"
+      ],
+      "faithfulness": "unchecked"
+    },
+    {
+      "id": "a4503321a98",
+      "statement": "Do not use the MKL extension advisor for GPU work.",
+      "question": "Should the MKL extension advisor be used for GPU work?",
+      "answer": "No.",
+      "kind": "proposition",
+      "tags": [
+        "local",
+        "routing",
+        "negative_constraint"
+      ],
+      "span_ids": [
+        "s0020"
+      ],
+      "faithfulness": "unchecked"
+    },
+    {
+      "id": "a6d75dac50b",
+      "statement": "Do not use the MKL extension advisor for non-Intel CPUs.",
+      "question": "Should the MKL extension advisor be used for non-Intel CPUs?",
+      "answer": "No.",
+      "kind": "proposition",
+      "tags": [
+        "local",
+        "routing",
+        "negative_constraint"
+      ],
+      "span_ids": [
+        "s0020"
+      ],
+      "faithfulness": "unchecked"
+    },
+    {
+      "id": "abc6eb49695",
+      "statement": "Do not use the MKL extension advisor for `mkl-service` thread tuning.",
+      "question": "Should the MKL extension advisor be used for `mkl-service` thread tuning?",
+      "answer": "No.",
+      "kind": "proposition",
+      "tags": [
+        "local",
+        "routing",
+        "negative_constraint"
+      ],
+      "span_ids": [
+        "s0020"
+      ],
+      "faithfulness": "unchecked"
+    },
+    {
+      "id": "a99651aff5c",
+      "statement": "Do not use the MKL extension advisor as a source of speedup figures.",
+      "question": "Should the MKL extension advisor be used as a source of speedup figures?",
+      "answer": "No.",
+      "kind": "proposition",
+      "tags": [
+        "local",
+        "routing",
+        "negative_constraint"
+      ],
+      "span_ids": [
+        "s0020"
+      ],
+      "faithfulness": "unchecked"
+    },
+    {
+      "id": "a4d3d6d588b",
+      "statement": "Read the environment with `python scripts/probe_env.py` before advising anything.",
+      "question": "What command should be run to read the environment before giving any MKL extension advice?",
+      "answer": "`python scripts/probe_env.py`",
+      "kind": "contract",
+      "tags": [
+        "local",
+        "procedural"
+      ],
+      "span_ids": [
+        "s0022",
+        "s0023"
+      ],
+      "faithfulness": "unchecked"
+    },
+    {
+      "id": "aa765bbf757",
+      "statement": "`probe_env.py` prints one JSON object.",
+      "question": "What output format does `scripts/probe_env.py` print?",
+      "answer": "One JSON object.",
+      "kind": "contract",
+      "tags": [
+        "local"
+      ],
+      "span_ids": [
+        "s0024"
+      ],
+      "faithfulness": "unchecked"
+    },
+    {
+      "id": "a4914349c81",
+      "statement": "`probe_env.py` output reports whether numpy is MKL-backed.",
+      "question": "Does `probe_env.py` report whether numpy is MKL-backed?",
+      "answer": "Yes.",
+      "kind": "contract",
+      "tags": [
+        "local"
+      ],
+      "span_ids": [
+        "s0024"
+      ],
+      "faithfulness": "unchecked"
+    },
+    {
+      "id": "ab92134bbe7",
+      "statement": "`probe_env.py` output reports whether each surface is patched.",
+      "question": "Does `probe_env.py` report whether each surface is patched?",
+      "answer": "Yes.",
+      "kind": "contract",
+      "tags": [
+        "local"
+      ],
+      "span_ids": [
+        "s0024"
+      ],
+      "faithfulness": "unchecked"
+    },
+    {
+      "id": "aadf220865f",
+      "statement": "`probe_env.py` output reports how FFT got wired.",
+      "question": "Does `probe_env.py` report how FFT got wired?",
+      "answer": "Yes.",
+      "kind": "contract",
+      "tags": [
+        "local"
+      ],
+      "span_ids": [
+        "s0024"
+      ],
+      "faithfulness": "unchecked"
+    },
+    {
+      "id": "a9ec5de955c",
+      "statement": "`probe_env.py` output reports which packages are importable.",
+      "question": "Does `probe_env.py` report which packages are importable?",
+      "answer": "Yes.",
+      "kind": "contract",
+      "tags": [
+        "local"
+      ],
+      "span_ids": [
+        "s0024"
+      ],
+      "faithfulness": "unchecked"
+    },
+    {
+      "id": "a2c5b2c34d0",
+      "statement": "`probe_env.py` output reports any blocking gaps.",
+      "question": "Does `probe_env.py` report blocking gaps?",
+      "answer": "Yes.",
+      "kind": "contract",
+      "tags": [
+        "local"
+      ],
+      "span_ids": [
+        "s0024"
+      ],
+      "faithfulness": "unchecked"
+    },
+    {
+      "id": "ab5ceafb832",
+      "statement": "`probe_env.py` is read-only.",
+      "question": "Does `probe_env.py` modify the environment?",
+      "answer": "No; it is read-only.",
+      "kind": "contract",
+      "tags": [
+        "local",
+        "negative_constraint"
+      ],
+      "span_ids": [
+        "s0025"
+      ],
+      "faithfulness": "unchecked"
+    },
+    {
+      "id": "a43f0a2fd59",
+      "statement": "`probe_env.py` never patches.",
+      "question": "Does `probe_env.py` apply MKL patches?",
+      "answer": "No; it never patches.",
+      "kind": "contract",
+      "tags": [
+        "local",
+        "negative_constraint"
+      ],
+      "span_ids": [
+        "s0025"
+      ],
+      "faithfulness": "unchecked"
+    },
+    {
+      "id": "a58d84211c0",
+      "statement": "`probe_env.py` never times.",
+      "question": "Does `probe_env.py` perform timing measurements?",
+      "answer": "No; it never times.",
+      "kind": "contract",
+      "tags": [
+        "local",
+        "negative_constraint"
+      ],
+      "span_ids": [
+        "s0025"
+      ],
+      "faithfulness": "unchecked"
+    },
+    {
+      "id": "a80e5c59f67",
+      "statement": "`probe_env.py` never writes.",
+      "question": "Does `probe_env.py` write anything?",
+      "answer": "No; it never writes.",
+      "kind": "contract",
+      "tags": [
+        "local",
+        "negative_constraint"
+      ],
+      "span_ids": [
+        "s0025"
+      ],
+      "faithfulness": "unchecked"
+    },
+    {
+      "id": "a943e1963d2",
+      "statement": "If the environment probe script cannot be run, each per-extension reference carries an equivalent probe snippet.",
+      "question": "When the MKL environment probe script cannot be run, what fallback does each per-extension reference provide?",
+      "answer": "An equivalent probe snippet.",
+      "kind": "contract",
+      "tags": [
+        "local",
+        "procedural"
+      ],
+      "span_ids": [
+        "s0026"
+      ],
+      "faithfulness": "unchecked"
+    },
+    {
+      "id": "a17f49436af",
+      "statement": "To determine whether MKL acceleration is active, read the runtime state rather than the installer.",
+      "question": "When checking whether MKL acceleration is in effect for numpy, should you inspect the installer or the runtime state?",
+      "answer": "The runtime state, not the installer.",
+      "kind": "proposition",
+      "tags": [
+        "procedural",
+        "evidence"
+      ],
+      "span_ids": [
+        "s0027"
+      ],
+      "faithfulness": "unchecked"
+    },
+    {
+      "id": "a2ca77e48f6",
+      "statement": "`np.fft.fft.__module__` indicates whether MKL FFT is live.",
+      "question": "Which attribute shows whether MKL-backed FFT is live in numpy?",
+      "answer": "`np.fft.fft.__module__`",
+      "kind": "proposition",
+      "tags": [
+        "evidence",
+        "procedural"
+      ],
+      "span_ids": [
+        "s0028"
+      ],
+      "faithfulness": "unchecked"
+    },
+    {
+      "id": "a3ca13aabbe",
+      "statement": "`is_patched()` indicates how MKL FFT became live (i.e., via patching).",
+      "question": "Which call tells you how numpy's FFT came to be MKL-backed?",
+      "answer": "`is_patched()`",
+      "kind": "proposition",
+      "tags": [
+        "evidence"
+      ],
+      "span_ids": [
+        "s0028"
+      ],
+      "faithfulness": "unchecked"
+    },
+    {
+      "id": "a80175e642f",
+      "statement": "`u.sin.types` shows mkl_umath coverage.",
+      "question": "What can be inspected to check mkl_umath ufunc coverage?",
+      "answer": "`u.sin.types`",
+      "kind": "proposition",
+      "tags": [
+        "evidence"
+      ],
+      "span_ids": [
+        "s0028"
+      ],
+      "faithfulness": "unchecked"
+    },
+    {
+      "id": "aa7f7529a4a",
+      "statement": "The input to analyze may be a snippet, function, file, or codebase, and every call site in it should be scanned and categorized by MKL surface.",
+      "question": "When assessing code for MKL acceleration, what must be done with its call sites?",
+      "answer": "Scan every call site and categorize each by MKL surface (mkl_fft, mkl_random, mkl_umath).",
+      "kind": "contract",
+      "tags": [
+        "procedural"
+      ],
+      "span_ids": [
+        "s0030"
+      ],
+      "faithfulness": "unchecked"
+    },
+    {
+      "id": "a909c602a74",
+      "statement": "Call sites using `np.fft.*`, `scipy.fft.*`, or `scipy.fftpack.*` map to the `mkl_fft` surface.",
+      "question": "Which MKL extension covers `np.fft.*`, `scipy.fft.*` and `scipy.fftpack.*` calls?",
+      "answer": "`mkl_fft`",
+      "kind": "edge",
+      "tags": [
+        "routing"
+      ],
+      "span_ids": [
+        "s0033"
+      ],
+      "faithfulness": "unchecked"
+    },
+    {
+      "id": "a7f028851d6",
+      "statement": "Call sites using `np.random.*`, `RandomState`, or `default_rng`/`Generator` map to the `mkl_random` surface.",
+      "question": "Which MKL extension corresponds to `np.random.*`, `RandomState` and `default_rng`/`Generator` calls?",
+      "answer": "`mkl_random`",
+      "kind": "edge",
+      "tags": [
+        "routing"
+      ],
+      "span_ids": [
+        "s0034"
+      ],
+      "faithfulness": "unchecked"
+    },
+    {
+      "id": "acb7acad91d",
+      "statement": "Element-wise math ufuncs on arrays map to the `mkl_umath` surface.",
+      "question": "Which MKL extension corresponds to element-wise math ufuncs on arrays?",
+      "answer": "`mkl_umath`",
+      "kind": "edge",
+      "tags": [
+        "routing"
+      ],
+      "span_ids": [
+        "s0035"
+      ],
+      "faithfulness": "unchecked"
+    },
+    {
+      "id": "aa96eac9b21",
+      "statement": "Only load references for surfaces the code implicates: one per distinct surface found, and none for a surface the code does not use.",
+      "question": "Which MKL extension references should be loaded when analyzing code?",
+      "answer": "Only one per distinct surface the code uses; none for surfaces it does not use.",
+      "kind": "contract",
+      "tags": [
+        "procedural",
+        "negative_constraint",
+        "routing"
+      ],
+      "span_ids": [
+        "s0036"
+      ],
+      "faithfulness": "unchecked"
+    },
+    {
+      "id": "a16498348dd",
+      "statement": "`references/mkl_fft.md` covers transforms, the SciPy backend, activation and proof.",
+      "question": "What topics does the mkl_fft reference cover?",
+      "answer": "Transforms, the SciPy backend, activation and proof.",
+      "kind": "edge",
+      "tags": [
+        "local",
+        "routing"
+      ],
+      "span_ids": [
+        "s0036"
+      ],
+      "faithfulness": "unchecked"
+    },
+    {
+      "id": "a29ac15d6ba",
+      "statement": "`references/mkl_random.md` covers the covered API, the reproducibility hazard and parallel streams.",
+      "question": "What topics does the mkl_random reference cover?",
+      "answer": "The covered API, the reproducibility hazard and parallel streams.",
+      "kind": "edge",
+      "tags": [
+        "local",
+        "routing"
+      ],
+      "span_ids": [
+        "s0036"
+      ],
+      "faithfulness": "unchecked"
+    },
+    {
+      "id": "a2921dc2b9d",
+      "statement": "`references/mkl_umath.md` covers the coverage probe, the eligibility gates and thread safety.",
+      "question": "What topics does the mkl_umath reference cover?",
+      "answer": "The coverage probe, the eligibility gates and thread safety.",
+      "kind": "edge",
+      "tags": [
+        "local",
+        "routing"
+      ],
+      "span_ids": [
+        "s0036"
+      ],
+      "faithfulness": "unchecked"
+    },
+    {
+      "id": "a843350e791",
+      "statement": "The install axis is established once with `scripts/probe_env.py`, shared by all surfaces.",
+      "question": "Which script establishes the MKL install axis, and how often is it run?",
+      "answer": "`scripts/probe_env.py`, once, shared by all surfaces.",
+      "kind": "contract",
+      "tags": [
+        "local",
+        "procedural"
+      ],
+      "span_ids": [
+        "s0037"
+      ],
+      "faithfulness": "unchecked"
+    },
+    {
+      "id": "abab5389684",
+      "statement": "The install axis must be established before judging any call site.",
+      "question": "Should the install environment be probed before or after judging call sites for MKL fit?",
+      "answer": "Before judging any call site.",
+      "kind": "contract",
+      "tags": [
+        "procedural"
+      ],
+      "span_ids": [
+        "s0037"
+      ],
+      "faithfulness": "unchecked"
+    },
+    {
+      "id": "a2b92ed1e89",
+      "statement": "The answer for a build-wired numpy differs from the answer for a stock numpy.",
+      "question": "Does whether numpy is build-wired to MKL or stock change the recommendation for a call site?",
+      "answer": "Yes; the answer differs between build-wired and stock numpy.",
+      "kind": "proposition",
+      "tags": [
+        "routing"
+      ],
+      "span_ids": [
+        "s0037"
+      ],
+      "faithfulness": "unchecked"
+    },
+    {
+      "id": "a08bdbde297",
+      "statement": "Each call site is judged against the loaded reference for whether the extension covers that call and usage, and an honest no is an acceptable verdict.",
+      "question": "When judging an MKL call site, is 'no fit' an acceptable conclusion?",
+      "answer": "Yes; decide fit, including an honest no.",
+      "kind": "contract",
+      "tags": [
+        "procedural"
+      ],
+      "span_ids": [
+        "s0038"
+      ],
+      "faithfulness": "unchecked"
+    },
+    {
+      "id": "af13dd3a52f",
+      "statement": "When shape or contiguity is not knowable from the code, do not guess and do not time code to discover it.",
+      "question": "If array shape or contiguity can't be determined from code, may you guess or time the code to find out?",
+      "answer": "No; do not guess and do not time code to discover it.",
+      "kind": "contract",
+      "tags": [
+        "negative_constraint",
+        "procedural"
+      ],
+      "span_ids": [
+        "s0038"
+      ],
+      "faithfulness": "unchecked"
+    },
+    {
+      "id": "ab6ca28059a",
+      "statement": "When shape or contiguity is unknown, ask for typical shapes, read the config, or instrument the call site.",
+      "question": "What should be done to learn array shapes or contiguity not knowable from code?",
+      "answer": "Ask for typical shapes, read the config, or instrument the call site.",
+      "kind": "contract",
+      "tags": [
+        "procedural"
+      ],
+      "span_ids": [
+        "s0038"
+      ],
+      "faithfulness": "unchecked"
+    },
+    {
+      "id": "a47f39c6ea7",
+      "statement": "Failing that, answer conditionally on the gate.",
+      "question": "If shapes still can't be determined, how should an MKL recommendation be phrased?",
+      "answer": "Conditionally on the gate.",
+      "kind": "contract",
+      "tags": [
+        "procedural"
+      ],
+      "span_ids": [
+        "s0038"
+      ],
+      "faithfulness": "unchecked"
+    },
+    {
+      "id": "a5a4bef677e",
+      "statement": "At or below the transcendental threshold on the inner dimension, the mkl_umath vector kernel never runs, so no speedup is expected.",
+      "question": "What happens to mkl_umath speedup when the inner dimension is at or below the transcendental threshold?",
+      "answer": "The vector kernel never runs, so expect no speedup.",
+      "kind": "proposition",
+      "tags": [
+        "rare_critical"
+      ],
+      "span_ids": [
+        "s0038"
+      ],
+      "faithfulness": "unchecked"
+    },
+    {
+      "id": "a0afca6db95",
+      "statement": "Patching is worth it only if the inner dimension is well above the transcendental threshold.",
+      "question": "When is patching with mkl_umath worthwhile with respect to inner dimension?",
+      "answer": "Only if the inner dimension is well above the transcendental threshold.",
+      "kind": "proposition",
+      "tags": [
+        "rare_critical"
+      ],
+      "span_ids": [
+        "s0038"
+      ],
+      "faithfulness": "unchecked"
+    },
+    {
+      "id": "ae0d37b6c49",
+      "statement": "Each applicable site is collected with location, the call, the minimal change, and a one-line reason it helps this code.",
+      "question": "What details are recorded for each applicable MKL call site?",
+      "answer": "Location, the call, the minimal change, and a one-line reason it helps this code.",
+      "kind": "contract",
+      "tags": [
+        "procedural"
+      ],
+      "span_ids": [
+        "s0039"
+      ],
+      "faithfulness": "unchecked"
+    },
+    {
+      "id": "a920eb07708",
+      "statement": "Do not add a redundant patch to a surface that is already wired.",
+      "question": "Should an MKL patch be added to a surface that is already wired?",
+      "answer": "No; do not add a redundant patch.",
+      "kind": "contract",
+      "tags": [
+        "negative_constraint"
+      ],
+      "span_ids": [
+        "s0039"
+      ],
+      "faithfulness": "unchecked"
+    },
+    {
+      "id": "a0b9ebf67d0",
+      "statement": "Confirm the whole input was scanned before presenting, and do not stop at the first hit.",
+      "question": "May an MKL analysis stop at the first matching call site?",
+      "answer": "No; confirm the whole input was scanned before presenting.",
+      "kind": "contract",
+      "tags": [
+        "negative_constraint",
+        "procedural"
+      ],
+      "span_ids": [
+        "s0040"
+      ],
+      "faithfulness": "unchecked"
+    },
+    {
+      "id": "a140c5a08df",
+      "statement": "Suggestions are presented grouped by location, each with a diff or code block and a short reason.",
+      "question": "How should MKL suggestions be presented?",
+      "answer": "Grouped by location, each with a diff or code block and a short reason.",
+      "kind": "contract",
+      "tags": [
+        "procedural"
+      ],
+      "span_ids": [
+        "s0041"
+      ],
+      "faithfulness": "unchecked"
+    },
+    {
+      "id": "a818c6e24dd",
+      "statement": "With suggestions, also include install commands if packages are missing, the proof step per surface, and the `mkl_random` confirmation gate.",
+      "question": "Besides diffs, what must accompany MKL suggestions?",
+      "answer": "Install commands if packages are missing, the proof step per surface, and the `mkl_random` confirmation gate.",
+      "kind": "contract",
+      "tags": [
+        "procedural"
+      ],
+      "span_ids": [
+        "s0041"
+      ],
+      "faithfulness": "unchecked"
+    },
+    {
+      "id": "afbb983eb82",
+      "statement": "None of mkl_fft, mkl_random, mkl_umath is a bitwise drop-in.",
+      "question": "Are mkl_fft, mkl_random and mkl_umath bitwise drop-in replacements?",
+      "answer": "No; none of the three is a bitwise drop-in.",
+      "kind": "proposition",
+      "tags": [
+        "negative_constraint",
+        "rare_critical"
+      ],
+      "span_ids": [
+        "s0041"
+      ],
+      "faithfulness": "unchecked"
+    },
+    {
+      "id": "a4cdaa19af6",
+      "statement": "If the code has exact-output tests or golden files, flag the numerical effect.",
+      "question": "What must be flagged when code with exact-output tests or golden files gets MKL suggestions?",
+      "answer": "The numerical effect.",
+      "kind": "contract",
+      "tags": [
+        "procedural",
+        "rare_critical"
+      ],
+      "span_ids": [
+        "s0041"
+      ],
+      "faithfulness": "unchecked"
+    },
+    {
+      "id": "a0bfa1de6ec",
+      "statement": "With no suggestions, say so plainly and why: only uncovered ufuncs, only the `Generator` API, only sub-threshold arrays, only strided views, only FFT helpers, or nothing MKL-relevant.",
+      "question": "What reasons can justify making no MKL suggestions?",
+      "answer": "Only uncovered ufuncs, only the `Generator` API, only sub-threshold arrays, only strided views, only FFT helpers, or nothing MKL-relevant.",
+      "kind": "contract",
+      "tags": [
+        "procedural"
+      ],
+      "span_ids": [
+        "s0041"
+      ],
+      "faithfulness": "unchecked"
+    },
+    {
+      "id": "a21850997b8",
+      "statement": "Do not invent a benefit.",
+      "question": "May a benefit be claimed for MKL patching when none applies?",
+      "answer": "No; do not invent a benefit.",
+      "kind": "contract",
+      "tags": [
+        "negative_constraint"
+      ],
+      "span_ids": [
+        "s0041"
+      ],
+      "faithfulness": "unchecked"
+    },
+    {
+      "id": "ae5db0064f6",
+      "statement": "Apply edits only on confirmation: show suggestions first and edit after the user agrees.",
+      "question": "When may MKL edits be applied to the user's code?",
+      "answer": "Only after showing suggestions and the user agrees.",
+      "kind": "contract",
+      "tags": [
+        "procedural",
+        "negative_constraint"
+      ],
+      "span_ids": [
+        "s0042"
+      ],
+      "faithfulness": "unchecked"
+    },
+    {
+      "id": "a50a0e8c2ab",
+      "statement": "`mkl_random` needs an explicit yes every time, because it changes results.",
+      "question": "Why does applying mkl_random require explicit user confirmation every time?",
+      "answer": "Because it changes results.",
+      "kind": "contract",
+      "tags": [
+        "rare_critical",
+        "procedural"
+      ],
+      "span_ids": [
+        "s0042"
+      ],
+      "faithfulness": "unchecked"
+    },
+    {
+      "id": "aeedf6d19aa",
+      "statement": "When a package is missing, repair the install with conda, Intel channel first.",
+      "question": "When installing missing MKL packages with conda, which channel takes priority?",
+      "answer": "The Intel channel first.",
+      "kind": "contract",
+      "tags": [
+        "procedural"
+      ],
+      "span_ids": [
+        "s0043"
+      ],
+      "faithfulness": "unchecked"
+    },
+    {
+      "id": "ac51b23263e",
+      "statement": "The conda repair command is `conda install -c https://software.repos.intel.com/python/conda -c conda-forge --override-channels \"blas=*=*_intelmkl\" numpy scipy mkl_fft mkl_random mkl_umath mkl-service`.",
+      "question": "What conda command installs the MKL-wired numpy/scipy stack with mkl_fft, mkl_random and mkl_umath?",
+      "answer": "`conda install -c https://software.repos.intel.com/python/conda -c conda-forge --override-channels \"blas=*=*_intelmkl\" numpy scipy mkl_fft mkl_random mkl_umath mkl-service`",
+      "kind": "example",
+      "tags": [
+        "procedural",
+        "public"
+      ],
+      "span_ids": [
+        "s0044"
+      ],
+      "faithfulness": "unchecked"
+    },
+    {
+      "id": "a565a3570f2",
+      "statement": "The conda install pins BLAS with `\"blas=*=*_intelmkl\"`.",
+      "question": "What conda spec selects the Intel MKL BLAS variant?",
+      "answer": "`\"blas=*=*_intelmkl\"`",
+      "kind": "proposition",
+      "tags": [
+        "public"
+      ],
+      "span_ids": [
+        "s0044"
+      ],
+      "faithfulness": "unchecked"
+    },
+    {
+      "id": "a1a9ab3fb0f",
+      "statement": "With pip, Intel's index must be the primary index.",
+      "question": "When installing MKL packages with pip, what role must Intel's index play?",
+      "answer": "It must be the primary index.",
+      "kind": "contract",
+      "tags": [
+        "procedural"
+      ],
+      "span_ids": [
+        "s0045"
+      ],
+      "faithfulness": "unchecked"
+    },
+    {
+      "id": "a6b4b667256",
+      "statement": "The pip command is `pip install --index-url https://software.repos.intel.com/python/pypi numpy scipy mkl_fft mkl_random mkl_umath mkl-service`.",
+      "question": "What pip command installs numpy, scipy and the MKL extensions from Intel's index?",
+      "answer": "`pip install --index-url https://software.repos.intel.com/python/pypi numpy scipy mkl_fft mkl_random mkl_umath mkl-service`",
+      "kind": "example",
+      "tags": [
+        "procedural",
+        "public"
+      ],
+      "span_ids": [
+        "s0046"
+      ],
+      "faithfulness": "unchecked"
+    },
+    {
+      "id": "a1405477463",
+      "statement": "threadpoolctl is not mirrored on Intel's index and is installed separately with `pip install threadpoolctl`.",
+      "question": "Is threadpoolctl available on Intel's Python pip index?",
+      "answer": "No; it is not mirrored there and is installed separately with `pip install threadpoolctl`.",
+      "kind": "proposition",
+      "tags": [
+        "public",
+        "negative_constraint"
+      ],
+      "span_ids": [
+        "s0046"
+      ],
+      "faithfulness": "unchecked"
+    },
+    {
+      "id": "af2e326a2fb",
+      "statement": "Use `--index-url`, not `--extra-index-url`, for Intel's pip index.",
+      "question": "Should Intel's pip index be passed with `--index-url` or `--extra-index-url`?",
+      "answer": "`--index-url`, not `--extra-index-url`.",
+      "kind": "contract",
+      "tags": [
+        "negative_constraint",
+        "rare_critical"
+      ],
+      "span_ids": [
+        "s0047"
+      ],
+      "faithfulness": "unchecked"
+    },
+    {
+      "id": "a1acd212d1d",
+      "statement": "Intel's pip index is a partial mirror.",
+      "question": "Is Intel's Python pip index a full mirror of PyPI?",
+      "answer": "No; it is a partial mirror.",
+      "kind": "proposition",
+      "tags": [
+        "public"
+      ],
+      "span_ids": [
+        "s0048"
+      ],
+      "faithfulness": "unchecked"
+    },
+    {
+      "id": "aacaee8928c",
+      "statement": "pip takes the highest version across indexes.",
+      "question": "With multiple indexes configured, which package version does pip choose?",
+      "answer": "The highest version across indexes.",
+      "kind": "proposition",
+      "tags": [
+        "public"
+      ],
+      "span_ids": [
+        "s0048"
+      ],
+      "faithfulness": "unchecked"
+    },
+    {
+      "id": "aff5bf93d25",
+      "statement": "Using Intel's index as an extra index lets the stock PyPI numpy win.",
+      "question": "What goes wrong if Intel's index is added with `--extra-index-url`?",
+      "answer": "The stock PyPI numpy can win.",
+      "kind": "proposition",
+      "tags": [
+        "rare_critical"
+      ],
+      "span_ids": [
+        "s0048"
+      ],
+      "faithfulness": "unchecked"
+    },
+    {
+      "id": "a6a66f0144b",
+      "statement": "Which numpy wins decides what is build-wired.",
+      "question": "What determines which MKL surfaces are build-wired in a pip install?",
+      "answer": "Which numpy gets installed.",
+      "kind": "proposition",
+      "tags": [
+        "routing"
+      ],
+      "span_ids": [
+        "s0048"
+      ],
+      "faithfulness": "unchecked"
+    },
+    {
+      "id": "a2d4800eeaa",
+      "statement": "Static analysis decides eligibility; measurement decides benefit.",
+      "question": "For MKL acceleration, what decides eligibility and what decides benefit?",
+      "answer": "Static analysis decides eligibility; measurement decides benefit.",
+      "kind": "proposition",
+      "tags": [
+        "procedural"
+      ],
+      "span_ids": [
+        "s0050"
+      ],
+      "faithfulness": "unchecked"
+    },
+    {
+      "id": "add314bee33",
+      "statement": "Whether a call site dispatches to MKL at all is answerable from the code plus the gates.",
+      "question": "Can you tell from the code whether a call site dispatches to MKL at all?",
+      "answer": "Yes; it is answerable from the code plus the gates.",
+      "kind": "proposition",
+      "tags": [
+        "evidence"
+      ],
+      "span_ids": [
+        "s0050"
+      ],
+      "faithfulness": "unchecked"
+    },
+    {
+      "id": "ac52f897e28",
+      "statement": "How much faster code runs with Intel MKL extensions patched in depends on both builds, the thread count, and the CPU.",
+      "question": "What factors determine how much faster code runs when Intel MKL extensions (e.g. mkl_fft) are patched into numpy?",
+      "answer": "Both builds, the thread count, and the CPU.",
+      "kind": "proposition",
+      "tags": [
+        "public"
+      ],
+      "span_ids": [
+        "s0051"
+      ],
+      "faithfulness": "unchecked"
+    },
+    {
+      "id": "a53602eecf0",
+      "statement": "An agent advising on MKL extension eligibility should state no speedup figures of its own.",
+      "question": "Should an agent advising on Intel MKL numpy extensions state its own speedup figures?",
+      "answer": "No; it should state no speedup figures of its own.",
+      "kind": "contract",
+      "tags": [
+        "negative_constraint",
+        "local"
+      ],
+      "span_ids": [
+        "s0052"
+      ],
+      "faithfulness": "unchecked"
+    },
+    {
+      "id": "a1e7e99039b",
+      "statement": "Once eligibility is established, measurement is the legitimate next step, not an illegitimate one.",
+      "question": "After establishing that code is eligible for an MKL patch, is performance measurement appropriate?",
+      "answer": "Yes; measurement is the next step.",
+      "kind": "proposition",
+      "tags": [
+        "procedural",
+        "local"
+      ],
+      "span_ids": [
+        "s0053",
+        "s0054"
+      ],
+      "faithfulness": "unchecked"
+    },
+    {
+      "id": "ab32463c07f",
+      "statement": "After eligibility is established, point the user at measurement on their own hardware, because upstream ships benchmark suites precisely because the answer varies per machine.",
+      "question": "Where should performance of MKL extensions be measured, and why?",
+      "answer": "On the user's own hardware, because the answer varies per machine (upstream ships benchmark suites for this reason).",
+      "kind": "contract",
+      "tags": [
+        "procedural"
+      ],
+      "span_ids": [
+        "s0055"
+      ],
+      "faithfulness": "unchecked"
+    },
+    {
+      "id": "aae66601bbf",
+      "statement": "Performance comparison should use a warmed-up run of the same code with the surface patched and unpatched, at the shapes the code actually uses.",
+      "question": "How should a patched vs. unpatched MKL performance comparison be run?",
+      "answer": "A warmed-up run of the same code, patched and unpatched, at the shapes the code actually uses.",
+      "kind": "contract",
+      "tags": [
+        "procedural"
+      ],
+      "span_ids": [
+        "s0056"
+      ],
+      "faithfulness": "unchecked"
+    },
+    {
+      "id": "a1068fd9271",
+      "statement": "Never use a stopwatch to discover a fact that can be read, such as shape, dtype, or contiguity.",
+      "question": "Should timing be used to discover array properties like shape, dtype, or contiguity?",
+      "answer": "No; never use a stopwatch to discover a fact that can be read.",
+      "kind": "contract",
+      "tags": [
+        "negative_constraint",
+        "procedural"
+      ],
+      "span_ids": [
+        "s0057"
+      ],
+      "faithfulness": "unchecked"
+    },
+    {
+      "id": "a71292d875e",
+      "statement": "Instrumenting a call site to log the inner-loop length is a good way to learn it, and so is asking the user.",
+      "question": "What are acceptable ways to learn the inner-loop length at a call site?",
+      "answer": "Instrument the call site to log it, or ask the user.",
+      "kind": "proposition",
+      "tags": [
+        "procedural"
+      ],
+      "span_ids": [
+        "s0057"
+      ],
+      "faithfulness": "unchecked"
+    },
+    {
+      "id": "a23939fc436",
+      "statement": "Do not claim a sub-threshold regression from MKL dispatch; such a claim is unsupported and build-dependent.",
+      "question": "Should one claim a performance regression for inputs below an MKL dispatch threshold?",
+      "answer": "No; it is unsupported and build-dependent.",
+      "kind": "contract",
+      "tags": [
+        "negative_constraint"
+      ],
+      "span_ids": [
+        "s0058"
+      ],
+      "faithfulness": "unchecked"
+    },
+    {
+      "id": "a5ba63d8559",
+      "statement": "If the user supplies measured numbers, reason about those.",
+      "question": "What should be reasoned about when a user supplies measured performance numbers for MKL patching?",
+      "answer": "The user's measured numbers.",
+      "kind": "contract",
+      "tags": [
+        "procedural"
+      ],
+      "span_ids": [
+        "s0058"
+      ],
+      "faithfulness": "unchecked"
+    },
+    {
+      "id": "a21e8ff931d",
+      "statement": "Proof that MKL FFT is active is np.fft.fft.__module__, not is_patched().",
+      "question": "What is the reliable check that MKL FFT is active in numpy: np.fft.fft.__module__ or is_patched()?",
+      "answer": "np.fft.fft.__module__, not is_patched().",
+      "kind": "proposition",
+      "tags": [
+        "rare_critical",
+        "negative_constraint"
+      ],
+      "span_ids": [
+        "s0060"
+      ],
+      "faithfulness": "unchecked"
+    },
+    {
+      "id": "ab72be6d05b",
+      "statement": "On a build-wired numpy, MKL FFT is live while the patch counter still reads zero.",
+      "question": "On a build-wired numpy, what does the mkl_fft patch counter read even though MKL FFT is live?",
+      "answer": "Zero.",
+      "kind": "edge",
+      "tags": [
+        "rare_critical"
+      ],
+      "span_ids": [
+        "s0060"
+      ],
+      "faithfulness": "unchecked"
+    },
+    {
+      "id": "a3a8eea4ec2",
+      "statement": "Reading np.fft.fft.__module__ and is_patched() together tells you how FFT was wired.",
+      "question": "What does reading np.fft.fft.__module__ together with is_patched() reveal?",
+      "answer": "How the MKL FFT was wired (build-wired vs. patched).",
+      "kind": "proposition",
+      "tags": [
+        "procedural"
+      ],
+      "span_ids": [
+        "s0060"
+      ],
+      "faithfulness": "unchecked"
+    },
+    {
+      "id": "a6aadd3449a",
+      "statement": "An Intel-built numpy arrives build-wired, dispatching FFT and umath to MKL before any activation call.",
+      "question": "Does an Intel-built numpy dispatch FFT and umath to MKL before any activation call?",
+      "answer": "Yes; it arrives build-wired.",
+      "kind": "proposition",
+      "tags": [
+        "public"
+      ],
+      "span_ids": [
+        "s0061"
+      ],
+      "faithfulness": "unchecked"
+    },
+    {
+      "id": "afe5640dc07",
+      "statement": "Intel numpy's build wiring lives in the numpy recipe, which rebinds the numpy/fft globals directly and never touches the patch counter.",
+      "question": "How does Intel's numpy recipe wire MKL FFT, and does it touch the patch counter?",
+      "answer": "It rebinds the numpy/fft globals directly and never touches the patch counter.",
+      "kind": "proposition",
+      "tags": [
+        "rare_critical"
+      ],
+      "span_ids": [
+        "s0061"
+      ],
+      "faithfulness": "unchecked"
+    },
+    {
+      "id": "a0c74324ac3",
+      "statement": "A conda-forge or stock-PyPI numpy leaves the MKL extensions dormant.",
+      "question": "Are MKL extensions active by default with a conda-forge or stock-PyPI numpy?",
+      "answer": "No; they are left dormant.",
+      "kind": "proposition",
+      "tags": [
+        "negative_constraint"
+      ],
+      "span_ids": [
+        "s0061"
+      ],
+      "faithfulness": "unchecked"
+    },
+    {
+      "id": "a94a7116321",
+      "statement": "mkl_fft's CLI can install a persistent .pth patch that applies at every interpreter start and is invisible to pip list.",
+      "question": "What persistent patch mechanism can mkl_fft's CLI install, and is it visible in pip list?",
+      "answer": "A .pth patch applied at every interpreter start; it is invisible to pip list.",
+      "kind": "proposition",
+      "tags": [
+        "rare_critical"
+      ],
+      "span_ids": [
+        "s0062"
+      ],
+      "faithfulness": "unchecked"
+    },
+    {
+      "id": "ad7e71e03fb",
+      "statement": "A sitecustomize.py variant can also persistently apply the MKL patch at interpreter start.",
+      "question": "Besides a .pth file, what other file can persistently apply an MKL patch at interpreter start?",
+      "answer": "sitecustomize.py.",
+      "kind": "proposition",
+      "tags": [],
+      "span_ids": [
+        "s0062"
+      ],
+      "faithfulness": "unchecked"
+    },
+    {
+      "id": "ac804d5dfa8",
+      "statement": "An earlier import in the same process may already have applied the MKL patch.",
+      "question": "Can an earlier import in the same process already have applied an MKL patch?",
+      "answer": "Yes.",
+      "kind": "edge",
+      "tags": [],
+      "span_ids": [
+        "s0062"
+      ],
+      "faithfulness": "unchecked"
+    },
+    {
+      "id": "af572b918d1",
+      "statement": "MKL wiring state must be read from runtime, never inferred from the installer, the channel, or a version string.",
+      "question": "Can MKL patch/wiring state be inferred from the installer, channel, or version string?",
+      "answer": "No; read runtime state instead.",
+      "kind": "contract",
+      "tags": [
+        "negative_constraint",
+        "procedural"
+      ],
+      "span_ids": [
+        "s0062"
+      ],
+      "faithfulness": "unchecked"
+    },
+    {
+      "id": "a1e94779d6f",
+      "statement": "mkl-service is not optional for the mkl_fft SciPy FFT backend; it provides the mkl module the backend imports at module level.",
+      "question": "Is mkl-service required for the mkl_fft SciPy FFT backend, and why?",
+      "answer": "Yes; it provides the mkl module the backend imports at module level.",
+      "kind": "proposition",
+      "tags": [
+        "rare_critical"
+      ],
+      "span_ids": [
+        "s0063"
+      ],
+      "faithfulness": "unchecked"
+    },
+    {
+      "id": "a955da35558",
+      "statement": "Without mkl-service, the mkl_fft SciPy FFT backend disappears silently rather than raising, due to a guard.",
+      "question": "What happens to the mkl_fft SciPy FFT backend if mkl-service is missing?",
+      "answer": "It disappears silently (a guard prevents raising).",
+      "kind": "edge",
+      "tags": [
+        "rare_critical"
+      ],
+      "span_ids": [
+        "s0063"
+      ],
+      "faithfulness": "unchecked"
+    },
+    {
+      "id": "a5223a1afb4",
+      "statement": "scipy is required for the mkl_fft SciPy FFT backend even if the code only touches np.fft today.",
+      "question": "Is scipy required for the mkl_fft SciPy FFT backend even when code only uses np.fft?",
+      "answer": "Yes.",
+      "kind": "proposition",
+      "tags": [],
+      "span_ids": [
+        "s0063"
+      ],
+      "faithfulness": "unchecked"
+    },
+    {
+      "id": "abe926e67aa",
+      "statement": "Outside the SciPy FFT backend dependency, mkl-service is a thread-control API with no patch surface.",
+      "question": "Does mkl-service have its own patch surface?",
+      "answer": "No; it is a thread-control API with no patch surface.",
+      "kind": "proposition",
+      "tags": [
+        "negative_constraint"
+      ],
+      "span_ids": [
+        "s0063"
+      ],
+      "faithfulness": "unchecked"
+    },
+    {
+      "id": "a082b56259a",
+      "statement": "A BLAS selector constrains BLAS only, never FFT wiring.",
+      "question": "Does a BLAS selector affect MKL FFT wiring?",
+      "answer": "No; it constrains BLAS only.",
+      "kind": "proposition",
+      "tags": [
+        "negative_constraint"
+      ],
+      "span_ids": [
+        "s0064"
+      ],
+      "faithfulness": "unchecked"
+    },
+    {
+      "id": "a15a249febf",
+      "statement": "Activation functions should be called on the top-level package, e.g. import mkl_fft; mkl_fft.patch_numpy_fft().",
+      "question": "How should mkl_fft's numpy patch be activated?",
+      "answer": "On the top-level package: import mkl_fft; mkl_fft.patch_numpy_fft().",
+      "kind": "example",
+      "tags": [
+        "procedural"
+      ],
+      "span_ids": [
+        "s0065"
+      ],
+      "faithfulness": "unchecked"
+    },
+    {
+      "id": "a1fa6ff7b5e",
+      "statement": "Do not call activation functions via private submodules or invented names.",
+      "question": "May MKL extension activation functions be called through private submodules?",
+      "answer": "No; no private submodules, no invented names.",
+      "kind": "contract",
+      "tags": [
+        "negative_constraint"
+      ],
+      "span_ids": [
+        "s0065"
+      ],
+      "faithfulness": "unchecked"
+    },
+    {
+      "id": "af5ce151657",
+      "statement": "Reason only from the code the user provided and do not claim to have found something in a document.",
+      "question": "What should an agent reason from, and may it claim to have found something in a document?",
+      "answer": "Only the code the user gave; it must not claim to have found something in a document.",
+      "kind": "contract",
+      "tags": [
+        "negative_constraint",
+        "local"
+      ],
+      "span_ids": [
+        "s0066"
+      ],
+      "faithfulness": "unchecked"
+    },
+    {
+      "id": "a43179caf3a",
+      "statement": "MKL dispatch thresholds are private #defines, not API, though they may be cited.",
+      "question": "Are MKL extension dispatch thresholds part of the public API?",
+      "answer": "No; they are private #defines, though they may be cited.",
+      "kind": "proposition",
+      "tags": [
+        "negative_constraint"
+      ],
+      "span_ids": [
+        "s0067"
+      ],
+      "faithfulness": "unchecked"
+    },
+    {
+      "id": "aa20f9ac7a1",
+      "statement": "Withholding dispatch thresholds produces wrong advice; quoting them from memory produces stale advice.",
+      "question": "What are the risks of withholding versus quoting from memory MKL dispatch thresholds?",
+      "answer": "Withholding gives wrong advice; quoting from memory gives stale advice.",
+      "kind": "proposition",
+      "tags": [
+        "temporal"
+      ],
+      "span_ids": [
+        "s0067"
+      ],
+      "faithfulness": "unchecked"
+    },
+    {
+      "id": "a458b17d7b2",
+      "statement": "Dispatch thresholds should be read from the installed build with the build named, or the answer expressed as a gate the user can check.",
+      "question": "How should MKL dispatch thresholds be reported?",
+      "answer": "Read them from the installed build and name the build, or express the answer as a user-checkable gate.",
+      "kind": "contract",
+      "tags": [
+        "procedural"
+      ],
+      "span_ids": [
+        "s0067"
+      ],
+      "faithfulness": "unchecked"
+    },
+    {
+      "id": "aaf3a9d7f46",
+      "statement": "Every fact stated about these packages should be one the environment can confirm, because APIs get added, thresholds change, coverage grows, docs lag source, and channels shift.",
+      "question": "Why should facts about MKL extension packages be environment-confirmable?",
+      "answer": "Because the packages move: APIs get added, thresholds change, coverage grows, docs lag source, channels shift.",
+      "kind": "contract",
+      "tags": [
+        "temporal"
+      ],
+      "span_ids": [
+        "s0068"
+      ],
+      "faithfulness": "unchecked"
+    },
+    {
+      "id": "ae15a97a2b0",
+      "statement": "Prefer \"check u.sin.types\" over stating a dtype list.",
+      "question": "When describing supported dtypes for an MKL umath function, what is preferred over a dtype list?",
+      "answer": "A probe such as checking u.sin.types.",
+      "kind": "example",
+      "tags": [
+        "procedural"
+      ],
+      "span_ids": [
+        "s0068"
+      ],
+      "faithfulness": "unchecked"
+    },
+    {
+      "id": "a756569f00b",
+      "statement": "A fact with a probe attached stays true; a fact with a version attached expires.",
+      "question": "Which stays true longer: a fact with a probe attached or one with a version attached?",
+      "answer": "A fact with a probe attached; versioned facts expire.",
+      "kind": "motif",
+      "tags": [
+        "temporal"
+      ],
+      "span_ids": [
+        "s0068"
+      ],
+      "faithfulness": "unchecked"
+    },
+    {
+      "id": "a76bb11b467",
+      "statement": "If Intel's servers are unreachable, the MKL extensions are on public PyPI and most are on conda-forge.",
+      "question": "Where can Intel MKL Python extensions be obtained if Intel's servers are unreachable?",
+      "answer": "Public PyPI (all) and conda-forge (most).",
+      "kind": "proposition",
+      "tags": [
+        "routing"
+      ],
+      "span_ids": [
+        "s0069"
+      ],
+      "faithfulness": "unchecked"
+    },
+    {
+      "id": "a11007d49d9",
+      "statement": "Fallback availability is not uniform across the extension family or stable over time, so check per package rather than assuming parity.",
+      "question": "Is fallback availability of MKL extensions uniform across packages?",
+      "answer": "No; it is neither uniform nor stable over time, so check per package.",
+      "kind": "proposition",
+      "tags": [
+        "temporal",
+        "negative_constraint"
+      ],
+      "span_ids": [
+        "s0069"
+      ],
+      "faithfulness": "unchecked"
+    },
+    {
+      "id": "a3e429ba597",
+      "statement": "Any fallback install pairs with a stock numpy, so nothing is build-wired.",
+      "question": "Is anything build-wired when MKL extensions are installed from fallback sources like PyPI or conda-forge?",
+      "answer": "No; they pair with a stock numpy, so nothing is build-wired.",
+      "kind": "proposition",
+      "tags": [
+        "negative_constraint"
+      ],
+      "span_ids": [
+        "s0069"
+      ],
+      "faithfulness": "unchecked"
+    },
+    {
+      "id": "ab6abd2b993",
+      "statement": "scripts/probe_env.py gives the install and runtime axes for the current environment in one read-only call.",
+      "question": "Which script provides the install and runtime axes of the current environment in one read-only call?",
+      "answer": "scripts/probe_env.py",
+      "kind": "proposition",
+      "tags": [
+        "routing",
+        "local"
+      ],
+      "span_ids": [
+        "s0073"
+      ],
+      "faithfulness": "unchecked"
+    },
+    {
+      "id": "a1570cfe09c",
+      "statement": "Load references/mkl_fft.md when the code touches np.fft, scipy.fft, or scipy.fftpack.",
+      "question": "When should references/mkl_fft.md be loaded?",
+      "answer": "When the code touches np.fft, scipy.fft, or scipy.fftpack.",
+      "kind": "proposition",
+      "tags": [
+        "routing",
+        "local"
+      ],
+      "span_ids": [
+        "s0074"
+      ],
+      "faithfulness": "unchecked"
+    },
+    {
+      "id": "a0401854dd2",
+      "statement": "Load references/mkl_random.md when the code touches np.random, RandomState, or default_rng.",
+      "question": "When should references/mkl_random.md be loaded?",
+      "answer": "When the code touches np.random, RandomState, or default_rng.",
+      "kind": "proposition",
+      "tags": [
+        "routing",
+        "local"
+      ],
+      "span_ids": [
+        "s0075"
+      ],
+      "faithfulness": "unchecked"
+    },
+    {
+      "id": "aed742b50b5",
+      "statement": "The mkl_umath reference applies when code applies element-wise math ufuncs to arrays.",
+      "question": "In the mkl_umath skill references, which reference file should be consulted when code applies element-wise math ufuncs to arrays?",
+      "answer": "references/mkl_umath.md",
+      "kind": "edge",
+      "tags": [
+        "local",
+        "routing"
+      ],
+      "span_ids": [
+        "s0076"
+      ],
+      "faithfulness": "unchecked"
+    },
+    {
+      "id": "a009b7a703a",
+      "statement": "The official-sources reference applies when you need the current install channels for mkl_umath.",
+      "question": "In the mkl_umath skill references, which reference file covers the current install channels?",
+      "answer": "references/official-sources.md",
+      "kind": "edge",
+      "tags": [
+        "local",
+        "routing"
+      ],
+      "span_ids": [
+        "s0077"
+      ],
+      "faithfulness": "unchecked"
+    },
+    {
+      "id": "afcd9c23f8b",
+      "statement": "The official-sources reference applies when you need the documented activation API.",
+      "question": "In the mkl_umath skill references, which reference file covers the documented activation API?",
+      "answer": "references/official-sources.md",
+      "kind": "edge",
+      "tags": [
+        "local",
+        "routing"
+      ],
+      "span_ids": [
+        "s0077"
+      ],
+      "faithfulness": "unchecked"
+    },
+    {
+      "id": "ac76b43dc5f",
+      "statement": "The official-sources reference applies when you need the coverage of an installed release.",
+      "question": "In the mkl_umath skill references, which reference file covers the coverage of an installed release?",
+      "answer": "references/official-sources.md",
+      "kind": "edge",
+      "tags": [
+        "local",
+        "routing"
+      ],
+      "span_ids": [
+        "s0077"
+      ],
+      "faithfulness": "unchecked"
+    },
+    {
+      "id": "a27a0e663db",
+      "statement": "The coverage of the installed mkl_umath build must never be answered from memory.",
+      "question": "Should the coverage of an installed mkl_umath build be answered from memory?",
+      "answer": "No, it must never be answered from memory; read it from the installed build.",
+      "kind": "contract",
+      "tags": [
+        "negative_constraint",
+        "rare_critical"
+      ],
+      "span_ids": [
+        "s0078",
+        "s0079"
+      ],
+      "faithfulness": "unchecked"
+    },
+    {
+      "id": "a5f8c2a3ca2",
+      "statement": "The coverage of the installed mkl_umath build is read from `types`, `__module__`, and `is_patched()`.",
+      "question": "From which attributes and functions should the coverage of an installed mkl_umath build be read?",
+      "answer": "`types`, `__module__`, and `is_patched()`",
+      "kind": "proposition",
+      "tags": [
+        "procedural"
+      ],
+      "span_ids": [
+        "s0079"
+      ],
+      "faithfulness": "unchecked"
+    },
+    {
+      "id": "a5c7cfd09b2",
+      "statement": "The current install channels and package names for mkl_umath must never be answered from memory.",
+      "question": "Should the current install channels and package names for mkl_umath be answered from memory?",
+      "answer": "No, they must never be answered from memory.",
+      "kind": "contract",
+      "tags": [
+        "negative_constraint",
+        "rare_critical",
+        "temporal"
+      ],
+      "span_ids": [
+        "s0078",
+        "s0079"
+      ],
+      "faithfulness": "unchecked"
+    },
+    {
+      "id": "a793fa2d3ff",
+      "statement": "The install channels and package names for mkl_umath have already changed.",
+      "question": "Have the install channels and package names for mkl_umath stayed the same over time?",
+      "answer": "No, they have already changed.",
+      "kind": "proposition",
+      "tags": [
+        "temporal",
+        "evidence"
+      ],
+      "span_ids": [
+        "s0079"
+      ],
+      "faithfulness": "unchecked"
+    }
+  ],
+  "sampled_atom_ids": [
+    "ae86954c9c6",
+    "a9ca85d4c1f",
+    "ab46d073fcb",
+    "a52f534524d",
+    "a99651aff5c",
+    "aadf220865f",
+    "a80e5c59f67",
+    "a80175e642f",
+    "aa96eac9b21",
+    "abab5389684",
+    "a47f39c6ea7",
+    "a0b9ebf67d0",
+    "a0bfa1de6ec",
+    "ac51b23263e",
+    "af2e326a2fb",
+    "a2d4800eeaa",
+    "ab32463c07f",
+    "a5ba63d8559",
+    "afe5640dc07",
+    "a1e94779d6f",
+    "a15a249febf",
+    "a458b17d7b2",
+    "a11007d49d9",
+    "aed742b50b5",
+    "a5c7cfd09b2"
+  ],
+  "spans": [
+    {
+      "id": "s0001",
+      "kind": "heading",
+      "text": "# MKL extension advisor",
+      "start": 0,
+      "end": 23,
+      "heading_path": [
+        "MKL extension advisor"
+      ],
+      "protection": [],
+      "tokens": 6,
+      "atom_ids": []
+    },
+    {
+      "id": "s0002",
+      "kind": "heading",
+      "text": "## Purpose",
+      "start": 25,
+      "end": 35,
+      "heading_path": [
+        "MKL extension advisor",
+        "Purpose"
+      ],
+      "protection": [],
+      "tokens": 2,
+      "atom_ids": []
+    },
+    {
+      "id": "s0003",
+      "kind": "sentence",
+      "text": "Given NumPy or SciPy code, decides whether `mkl_fft`, `mkl_random`, or `mkl_umath`\napply to it, and presents verified changes with short reasons.",
+      "start": 37,
+      "end": 182,
+      "heading_path": [
+        "MKL extension advisor",
+        "Purpose"
+      ],
+      "protection": [],
+      "tokens": 36,
+      "atom_ids": [
+        "ad3cfea4c62",
+        "a3c1294138a"
+      ]
+    },
+    {
+      "id": "s0004",
+      "kind": "sentence",
+      "text": "A fit check, not a\nprofiler.",
+      "start": 183,
+      "end": 211,
+      "heading_path": [
+        "MKL extension advisor",
+        "Purpose"
+      ],
+      "protection": [],
+      "tokens": 7,
+      "atom_ids": [
+        "ae86954c9c6"
+      ]
+    },
+    {
+      "id": "s0005",
+      "kind": "sentence",
+      "text": "The judgement runs on two independent axes:",
+      "start": 213,
+      "end": 256,
+      "heading_path": [
+        "MKL extension advisor",
+        "Purpose"
+      ],
+      "protection": [],
+      "tokens": 11,
+      "atom_ids": [
+        "ad224d14cd7"
+      ]
+    },
+    {
+      "id": "s0006",
+      "kind": "list_item",
+      "text": "- **Install** \u2014 which numpy binary is present and what it links against.",
+      "start": 258,
+      "end": 330,
+      "heading_path": [
+        "MKL extension advisor",
+        "Purpose"
+      ],
+      "protection": [],
+      "tokens": 18,
+      "atom_ids": [
+        "ad224d14cd7",
+        "a0c720c8dd7"
+      ]
+    },
+    {
+      "id": "s0007",
+      "kind": "list_item",
+      "text": "- **Runtime** \u2014 whether call sites dispatch to oneMKL, which is set either by an\n  activation call or by build-level pre-wiring.",
+      "start": 331,
+      "end": 459,
+      "heading_path": [
+        "MKL extension advisor",
+        "Purpose"
+      ],
+      "protection": [],
+      "tokens": 32,
+      "atom_ids": [
+        "ad224d14cd7",
+        "a6f1db58897",
+        "a2d8d7455e8"
+      ]
+    },
+    {
+      "id": "s0008",
+      "kind": "sentence",
+      "text": "They are genuinely independent.",
+      "start": 461,
+      "end": 492,
+      "heading_path": [
+        "MKL extension advisor",
+        "Purpose"
+      ],
+      "protection": [],
+      "tokens": 8,
+      "atom_ids": [
+        "ad224d14cd7"
+      ]
+    },
+    {
+      "id": "s0009",
+      "kind": "sentence",
+      "text": "An MKL-backed BLAS says nothing about FFT: numpy's\nFFT is bundled pocketfft with no BLAS linkage, so `threadpool_info()` can report\n`mkl` while `np.fft.fft.__module__` is still `numpy.fft`.",
+      "start": 493,
+      "end": 682,
+      "heading_path": [
+        "MKL extension advisor",
+        "Purpose"
+      ],
+      "protection": [],
+      "tokens": 47,
+      "atom_ids": [
+        "a9ca85d4c1f",
+        "a6c25e70109",
+        "a9cc4ef155b"
+      ]
+    },
+    {
+      "id": "s0010",
+      "kind": "sentence",
+      "text": "The reverse inference is just as wrong.",
+      "start": 684,
+      "end": 723,
+      "heading_path": [
+        "MKL extension advisor",
+        "Purpose"
+      ],
+      "protection": [],
+      "tokens": 10,
+      "atom_ids": [
+        "a55076abe3e"
+      ]
+    },
+    {
+      "id": "s0011",
+      "kind": "sentence",
+      "text": "An `mkl` entry in the threadpool does not\nprove numpy's BLAS is MKL \u2014 importing any `mkl_*` extension loads oneMKL into the\nprocess, so a stock OpenBLAS numpy reports `['mkl', 'openblas', 'openmp']` after\n`import mkl_fft`.",
+      "start": 724,
+      "end": 946,
+      "heading_path": [
+        "MKL extension advisor",
+        "Purpose"
+      ],
+      "protection": [
+        "ordering"
+      ],
+      "tokens": 56,
+      "atom_ids": [
+        "a55076abe3e",
+        "ada383c169e",
+        "ab46d073fcb"
+      ]
+    },
+    {
+      "id": "s0012",
+      "kind": "sentence",
+      "text": "For the BLAS question read `np.__config__.show()`, not the pool.",
+      "start": 947,
+      "end": 1011,
+      "heading_path": [
+        "MKL extension advisor",
+        "Purpose"
+      ],
+      "protection": [],
+      "tokens": 16,
+      "atom_ids": [
+        "ab0e10f7c44"
+      ]
+    },
+    {
+      "id": "s0013",
+      "kind": "heading",
+      "text": "## When to Use This Skill",
+      "start": 1013,
+      "end": 1038,
+      "heading_path": [
+        "MKL extension advisor",
+        "When to Use This Skill"
+      ],
+      "protection": [],
+      "tokens": 6,
+      "atom_ids": []
+    },
+    {
+      "id": "s0014",
+      "kind": "sentence",
+      "text": "Use this skill when:",
+      "start": 1040,
+      "end": 1060,
+      "heading_path": [
+        "MKL extension advisor",
+        "When to Use This Skill"
+      ],
+      "protection": [],
+      "tokens": 5,
+      "atom_ids": []
+    },
+    {
+      "id": "s0015",
+      "kind": "list_item",
+      "text": "- The user asks whether the MKL extensions apply to a snippet, file, or codebase.",
+      "start": 1062,
+      "end": 1143,
+      "heading_path": [
+        "MKL extension advisor",
+        "When to Use This Skill"
+      ],
+      "protection": [],
+      "tokens": 20,
+      "atom_ids": [
+        "ac38c2b9833"
+      ]
+    },
+    {
+      "id": "s0016",
+      "kind": "list_item",
+      "text": "- Code calls `np.fft.*`, `scipy.fft.*`, `scipy.fftpack.*`, `np.random.*`, or\n  element-wise math ufuncs on arrays.",
+      "start": 1144,
+      "end": 1258,
+      "heading_path": [
+        "MKL extension advisor",
+        "When to Use This Skill"
+      ],
+      "protection": [],
+      "tokens": 28,
+      "atom_ids": [
+        "a1bc5c91ed9"
+      ]
+    },
+    {
+      "id": "s0017",
+      "kind": "list_item",
+      "text": "- An environment has to be checked for whether these extensions are already active.",
+      "start": 1259,
+      "end": 1342,
+      "heading_path": [
+        "MKL extension advisor",
+        "When to Use This Skill"
+      ],
+      "protection": [],
+      "tokens": 21,
+      "atom_ids": [
+        "a3993fa2495"
+      ]
+    },
+    {
+      "id": "s0018",
+      "kind": "list_item",
+      "text": "- An install has to be repaired so the extensions or the SciPy FFT backend work.",
+      "start": 1343,
+      "end": 1423,
+      "heading_path": [
+        "MKL extension advisor",
+        "When to Use This Skill"
+      ],
+      "protection": [],
+      "tokens": 20,
+      "atom_ids": [
+        "a52f534524d"
+      ]
+    },
+    {
+      "id": "s0019",
+      "kind": "list_item",
+      "text": "- The numerical effect of patching matters, because the code has exact-output tests\n  or golden files.",
+      "start": 1424,
+      "end": 1526,
+      "heading_path": [
+        "MKL extension advisor",
+        "When to Use This Skill"
+      ],
+      "protection": [],
+      "tokens": 26,
+      "atom_ids": [
+        "ad1d72e9a38"
+      ]
+    },
+    {
+      "id": "s0020",
+      "kind": "sentence",
+      "text": "Do **not** use this skill for GPU work, for non-Intel CPUs, for `mkl-service`\nthread tuning, or as a source of speedup figures.",
+      "start": 1528,
+      "end": 1655,
+      "heading_path": [
+        "MKL extension advisor",
+        "When to Use This Skill"
+      ],
+      "protection": [],
+      "tokens": 32,
+      "atom_ids": [
+        "a4503321a98",
+        "a6d75dac50b",
+        "abc6eb49695",
+        "a99651aff5c"
+      ]
+    },
+    {
+      "id": "s0021",
+      "kind": "heading",
+      "text": "## Quick Start",
+      "start": 1657,
+      "end": 1671,
+      "heading_path": [
+        "MKL extension advisor",
+        "Quick Start"
+      ],
+      "protection": [],
+      "tokens": 4,
+      "atom_ids": []
+    },
+    {
+      "id": "s0022",
+      "kind": "sentence",
+      "text": "Read the environment before advising anything:",
+      "start": 1673,
+      "end": 1719,
+      "heading_path": [
+        "MKL extension advisor",
+        "Quick Start"
+      ],
+      "protection": [
+        "ordering"
+      ],
+      "tokens": 12,
+      "atom_ids": [
+        "a4d3d6d588b"
+      ]
+    },
+    {
+      "id": "s0023",
+      "kind": "code",
+      "text": "```bash\npython scripts/probe_env.py\n```",
+      "start": 1721,
+      "end": 1760,
+      "heading_path": [
+        "MKL extension advisor",
+        "Quick Start"
+      ],
+      "protection": [],
+      "tokens": 10,
+      "atom_ids": [
+        "a4d3d6d588b"
+      ]
+    },
+    {
+      "id": "s0024",
+      "kind": "sentence",
+      "text": "It prints one JSON object: whether numpy is MKL-backed, whether each surface is\npatched, how FFT got wired, which packages are importable, and any blocking gaps.",
+      "start": 1762,
+      "end": 1923,
+      "heading_path": [
+        "MKL extension advisor",
+        "Quick Start"
+      ],
+      "protection": [],
+      "tokens": 40,
+      "atom_ids": [
+        "aa765bbf757",
+        "a4914349c81",
+        "ab92134bbe7",
+        "aadf220865f",
+        "a9ec5de955c",
+        "a2c5b2c34d0"
+      ]
+    },
+    {
+      "id": "s0025",
+      "kind": "sentence",
+      "text": "It is read-only \u2014 it never patches, never times, never writes.",
+      "start": 1924,
+      "end": 1986,
+      "heading_path": [
+        "MKL extension advisor",
+        "Quick Start"
+      ],
+      "protection": [
+        "negation"
+      ],
+      "tokens": 16,
+      "atom_ids": [
+        "ab5ceafb832",
+        "a43f0a2fd59",
+        "a58d84211c0",
+        "a80e5c59f67"
+      ]
+    },
+    {
+      "id": "s0026",
+      "kind": "sentence",
+      "text": "If it cannot be run,\neach reference carries an equivalent probe snippet.",
+      "start": 1987,
+      "end": 2059,
+      "heading_path": [
+        "MKL extension advisor",
+        "Quick Start"
+      ],
+      "protection": [
+        "negation"
+      ],
+      "tokens": 18,
+      "atom_ids": [
+        "a943e1963d2"
+      ]
+    },
+    {
+      "id": "s0027",
+      "kind": "sentence",
+      "text": "Then read the state, not the installer:",
+      "start": 2061,
+      "end": 2100,
+      "heading_path": [
+        "MKL extension advisor",
+        "Quick Start"
+      ],
+      "protection": [
+        "ordering"
+      ],
+      "tokens": 10,
+      "atom_ids": [
+        "a17f49436af"
+      ]
+    },
+    {
+      "id": "s0028",
+      "kind": "sentence",
+      "text": "`np.fft.fft.__module__` for whether FFT is\nlive, `is_patched()` for how it got that way, `u.sin.types` for umath coverage.",
+      "start": 2101,
+      "end": 2223,
+      "heading_path": [
+        "MKL extension advisor",
+        "Quick Start"
+      ],
+      "protection": [],
+      "tokens": 30,
+      "atom_ids": [
+        "a2ca77e48f6",
+        "a3ca13aabbe",
+        "a80175e642f"
+      ]
+    },
+    {
+      "id": "s0029",
+      "kind": "heading",
+      "text": "## Implementation Guide",
+      "start": 2225,
+      "end": 2248,
+      "heading_path": [
+        "MKL extension advisor",
+        "Implementation Guide"
+      ],
+      "protection": [],
+      "tokens": 6,
+      "atom_ids": []
+    },
+    {
+      "id": "s0030",
+      "kind": "list_item",
+      "text": "1. **Take the input** \u2014 a snippet, function, file, or codebase \u2014 and scan every\n   call site, categorizing each one:",
+      "start": 2250,
+      "end": 2366,
+      "heading_path": [
+        "MKL extension advisor",
+        "Implementation Guide"
+      ],
+      "protection": [],
+      "tokens": 29,
+      "atom_ids": [
+        "aa7f7529a4a"
+      ]
+    },
+    {
+      "id": "s0031",
+      "kind": "table_row",
+      "text": "| Call site | Surface |",
+      "start": 2371,
+      "end": 2394,
+      "heading_path": [
+        "MKL extension advisor",
+        "Implementation Guide"
+      ],
+      "protection": [],
+      "tokens": 6,
+      "atom_ids": []
+    },
+    {
+      "id": "s0032",
+      "kind": "table_row",
+      "text": "|---|---|",
+      "start": 2398,
+      "end": 2407,
+      "heading_path": [
+        "MKL extension advisor",
+        "Implementation Guide"
+      ],
+      "protection": [],
+      "tokens": 2,
+      "atom_ids": []
+    },
+    {
+      "id": "s0033",
+      "kind": "table_row",
+      "text": "| `np.fft.*`, `scipy.fft.*`, `scipy.fftpack.*` | `mkl_fft` |",
+      "start": 2411,
+      "end": 2471,
+      "heading_path": [
+        "MKL extension advisor",
+        "Implementation Guide"
+      ],
+      "protection": [],
+      "tokens": 15,
+      "atom_ids": [
+        "a909c602a74"
+      ]
+    },
+    {
+      "id": "s0034",
+      "kind": "table_row",
+      "text": "| `np.random.*`, `RandomState`, `default_rng`/`Generator` | `mkl_random` |",
+      "start": 2475,
+      "end": 2549,
+      "heading_path": [
+        "MKL extension advisor",
+        "Implementation Guide"
+      ],
+      "protection": [],
+      "tokens": 18,
+      "atom_ids": [
+        "a7f028851d6"
+      ]
+    },
+    {
+      "id": "s0035",
+      "kind": "table_row",
+      "text": "| element-wise math ufuncs on arrays | `mkl_umath` |",
+      "start": 2553,
+      "end": 2605,
+      "heading_path": [
+        "MKL extension advisor",
+        "Implementation Guide"
+      ],
+      "protection": [],
+      "tokens": 13,
+      "atom_ids": [
+        "acb7acad91d"
+      ]
+    },
+    {
+      "id": "s0036",
+      "kind": "list_item",
+      "text": "2. **Load only the references the code implicates.** One per distinct surface\n   found, and none for a surface the code does not use:\n   [`references/mkl_fft.md`](references/mkl_fft.md) for transforms, the SciPy\n   backend, activation and proof;\n   [`references/mkl_random.md`](references/mkl_random.md) for the covered API, the\n   reproducibility hazard and parallel streams;\n   [`references/mkl_umath.md`](references/mkl_umath.md) for the coverage probe, the\n   eligibility gates and thread safety.",
+      "start": 2607,
+      "end": 3107,
+      "heading_path": [
+        "MKL extension advisor",
+        "Implementation Guide"
+      ],
+      "protection": [],
+      "tokens": 125,
+      "atom_ids": [
+        "aa96eac9b21",
+        "a16498348dd",
+        "a29ac15d6ba",
+        "a2921dc2b9d"
+      ]
+    },
+    {
+      "id": "s0037",
+      "kind": "list_item",
+      "text": "3. **Establish the install axis once** with `scripts/probe_env.py`, shared by all\n   surfaces. Do this before judging any call site \u2014 the answer for a build-wired\n   numpy is different from the answer for a stock one.",
+      "start": 3109,
+      "end": 3326,
+      "heading_path": [
+        "MKL extension advisor",
+        "Implementation Guide"
+      ],
+      "protection": [
+        "ordering"
+      ],
+      "tokens": 54,
+      "atom_ids": [
+        "a843350e791",
+        "abab5389684",
+        "a2b92ed1e89"
+      ]
+    },
+    {
+      "id": "s0038",
+      "kind": "list_item",
+      "text": "4. **Judge each call site against the loaded reference.** Does that extension cover\n   this call and this usage? Decide fit, including an honest no. When shape or\n   contiguity is not knowable from the code, do not guess and do not time code to\n   discover it: ask for typical shapes, read the config, or instrument the call\n   site. Failing that, answer conditionally on the gate \u2014 \"worth patching only if\n   the inner dimension is well above the transcendental threshold; at or below it\n   the vector kernel never runs, so expect no speedup.\"",
+      "start": 3328,
+      "end": 3872,
+      "heading_path": [
+        "MKL extension advisor",
+        "Implementation Guide"
+      ],
+      "protection": [
+        "negation"
+      ],
+      "tokens": 136,
+      "atom_ids": [
+        "a08bdbde297",
+        "af13dd3a52f",
+        "ab6ca28059a",
+        "a47f39c6ea7",
+        "a5a4bef677e",
+        "a0afca6db95"
+      ]
+    },
+    {
+      "id": "s0039",
+      "kind": "list_item",
+      "text": "5. **Collect the applicable sites**: location, the call, the minimal change, and\n   the one-line reason it helps *this* code. Do not add a redundant patch to a\n   surface that is already wired.",
+      "start": 3874,
+      "end": 4067,
+      "heading_path": [
+        "MKL extension advisor",
+        "Implementation Guide"
+      ],
+      "protection": [
+        "negation"
+      ],
+      "tokens": 48,
+      "atom_ids": [
+        "ae0d37b6c49",
+        "a920eb07708"
+      ]
+    },
+    {
+      "id": "s0040",
+      "kind": "list_item",
+      "text": "6. **Confirm the whole input was scanned** before presenting. Do not stop at the\n   first hit.",
+      "start": 4069,
+      "end": 4163,
+      "heading_path": [
+        "MKL extension advisor",
+        "Implementation Guide"
+      ],
+      "protection": [
+        "negation",
+        "ordering"
+      ],
+      "tokens": 24,
+      "atom_ids": [
+        "a0b9ebf67d0"
+      ]
+    },
+    {
+      "id": "s0041",
+      "kind": "list_item",
+      "text": "7. **Present the result.** With suggestions: grouped by location, each with a diff\n   or code block and a short reason, plus the install commands if packages are\n   missing, the proof step per surface, and the `mkl_random` confirmation gate. If\n   the code has exact-output tests or golden files, flag the numerical effect \u2014\n   none of the three is a bitwise drop-in. With no suggestions: say so plainly and\n   why (only uncovered ufuncs, only the `Generator` API, only sub-threshold arrays,\n   only strided views, only FFT helpers, or nothing MKL-relevant). Do not invent a\n   benefit.",
+      "start": 4165,
+      "end": 4751,
+      "heading_path": [
+        "MKL extension advisor",
+        "Implementation Guide"
+      ],
+      "protection": [
+        "negation"
+      ],
+      "tokens": 146,
+      "atom_ids": [
+        "a140c5a08df",
+        "a818c6e24dd",
+        "afbb983eb82",
+        "a4cdaa19af6",
+        "a0bfa1de6ec",
+        "a21850997b8"
+      ]
+    },
+    {
+      "id": "s0042",
+      "kind": "list_item",
+      "text": "8. **Apply only on confirmation.** Show suggestions first and edit after the user\n   agrees. `mkl_random` needs an explicit yes every time, because it changes\n   results.",
+      "start": 4753,
+      "end": 4923,
+      "heading_path": [
+        "MKL extension advisor",
+        "Implementation Guide"
+      ],
+      "protection": [
+        "version_gate",
+        "ordering"
+      ],
+      "tokens": 42,
+      "atom_ids": [
+        "ae5db0064f6",
+        "a50a0e8c2ab"
+      ]
+    },
+    {
+      "id": "s0043",
+      "kind": "list_item",
+      "text": "9. **Repair the install when a package is missing.** conda, Intel channel first:",
+      "start": 4925,
+      "end": 5005,
+      "heading_path": [
+        "MKL extension advisor",
+        "Implementation Guide"
+      ],
+      "protection": [
+        "ordering"
+      ],
+      "tokens": 20,
+      "atom_ids": [
+        "aeedf6d19aa"
+      ]
+    },
+    {
+      "id": "s0044",
+      "kind": "code",
+      "text": "```bash\n   conda install -c https://software.repos.intel.com/python/conda \\\n     -c conda-forge --override-channels \\\n     \"blas=*=*_intelmkl\" numpy scipy mkl_fft mkl_random mkl_umath mkl-service\n   ```",
+      "start": 5010,
+      "end": 5212,
+      "heading_path": [
+        "MKL extension advisor",
+        "Implementation Guide"
+      ],
+      "protection": [],
+      "tokens": 50,
+      "atom_ids": [
+        "ac51b23263e",
+        "a565a3570f2"
+      ]
+    },
+    {
+      "id": "s0045",
+      "kind": "sentence",
+      "text": "pip, with Intel's index as the *primary* index:",
+      "start": 5217,
+      "end": 5264,
+      "heading_path": [
+        "MKL extension advisor",
+        "Implementation Guide"
+      ],
+      "protection": [],
+      "tokens": 12,
+      "atom_ids": [
+        "a1a9ab3fb0f"
+      ]
+    },
+    {
+      "id": "s0046",
+      "kind": "code",
+      "text": "```bash\n   pip install --index-url https://software.repos.intel.com/python/pypi \\\n     numpy scipy mkl_fft mkl_random mkl_umath mkl-service\n   pip install threadpoolctl   # not mirrored on Intel's index\n   ```",
+      "start": 5269,
+      "end": 5478,
+      "heading_path": [
+        "MKL extension advisor",
+        "Implementation Guide"
+      ],
+      "protection": [],
+      "tokens": 52,
+      "atom_ids": [
+        "a6b4b667256",
+        "a1405477463"
+      ]
+    },
+    {
+      "id": "s0047",
+      "kind": "sentence",
+      "text": "Use `--index-url`, not `--extra-index-url`:",
+      "start": 5483,
+      "end": 5526,
+      "heading_path": [
+        "MKL extension advisor",
+        "Implementation Guide"
+      ],
+      "protection": [],
+      "tokens": 11,
+      "atom_ids": [
+        "af2e326a2fb"
+      ]
+    },
+    {
+      "id": "s0048",
+      "kind": "sentence",
+      "text": "Intel's index is a partial mirror\n   and pip takes the highest version across indexes, so an extra index lets the\n   stock PyPI numpy win \u2014 and which numpy wins decides what is build-wired.",
+      "start": 5527,
+      "end": 5716,
+      "heading_path": [
+        "MKL extension advisor",
+        "Implementation Guide"
+      ],
+      "protection": [],
+      "tokens": 47,
+      "atom_ids": [
+        "a1acd212d1d",
+        "aacaee8928c",
+        "aff5bf93d25",
+        "a6a66f0144b"
+      ]
+    },
+    {
+      "id": "s0049",
+      "kind": "heading",
+      "text": "## Performance",
+      "start": 5718,
+      "end": 5732,
+      "heading_path": [
+        "MKL extension advisor",
+        "Performance"
+      ],
+      "protection": [],
+      "tokens": 4,
+      "atom_ids": []
+    },
+    {
+      "id": "s0050",
+      "kind": "sentence",
+      "text": "**Static analysis decides eligibility; measurement decides benefit.** Whether a\ncall site dispatches at all is answerable from the code plus the gates.",
+      "start": 5734,
+      "end": 5885,
+      "heading_path": [
+        "MKL extension advisor",
+        "Performance"
+      ],
+      "protection": [],
+      "tokens": 38,
+      "atom_ids": [
+        "a2d4800eeaa",
+        "add314bee33"
+      ]
+    },
+    {
+      "id": "s0051",
+      "kind": "sentence",
+      "text": "How much\nfaster it runs is not \u2014 that depends on both builds, the thread count, and the CPU.",
+      "start": 5886,
+      "end": 5978,
+      "heading_path": [
+        "MKL extension advisor",
+        "Performance"
+      ],
+      "protection": [],
+      "tokens": 23,
+      "atom_ids": [
+        "ac52f897e28"
+      ]
+    },
+    {
+      "id": "s0052",
+      "kind": "sentence",
+      "text": "So this skill states no speedup figures of its own, and neither should an agent\nusing it.",
+      "start": 5979,
+      "end": 6068,
+      "heading_path": [
+        "MKL extension advisor",
+        "Performance"
+      ],
+      "protection": [],
+      "tokens": 22,
+      "atom_ids": [
+        "a53602eecf0"
+      ]
+    },
+    {
+      "id": "s0053",
+      "kind": "sentence",
+      "text": "Measurement is not illegitimate, it is the next step.",
+      "start": 6070,
+      "end": 6123,
+      "heading_path": [
+        "MKL extension advisor",
+        "Performance"
+      ],
+      "protection": [],
+      "tokens": 13,
+      "atom_ids": [
+        "a1e7e99039b"
+      ]
+    },
+    {
+      "id": "s0054",
+      "kind": "sentence",
+      "text": "Once eligibility is\nestablished:",
+      "start": 6124,
+      "end": 6156,
+      "heading_path": [
+        "MKL extension advisor",
+        "Performance"
+      ],
+      "protection": [],
+      "tokens": 8,
+      "atom_ids": [
+        "a1e7e99039b"
+      ]
+    },
+    {
+      "id": "s0055",
+      "kind": "list_item",
+      "text": "- Point the user at measurement on their own hardware; upstream ships benchmark\n  suites precisely because the answer varies per machine.",
+      "start": 6158,
+      "end": 6295,
+      "heading_path": [
+        "MKL extension advisor",
+        "Performance"
+      ],
+      "protection": [],
+      "tokens": 34,
+      "atom_ids": [
+        "ab32463c07f"
+      ]
+    },
+    {
+      "id": "s0056",
+      "kind": "list_item",
+      "text": "- Compare a warmed-up run of the same code with the surface patched and unpatched,\n  at the shapes the code actually uses.",
+      "start": 6296,
+      "end": 6418,
+      "heading_path": [
+        "MKL extension advisor",
+        "Performance"
+      ],
+      "protection": [],
+      "tokens": 30,
+      "atom_ids": [
+        "aae66601bbf"
+      ]
+    },
+    {
+      "id": "s0057",
+      "kind": "list_item",
+      "text": "- Never use a stopwatch to discover a fact that can be read \u2014 shape, dtype,\n  contiguity. Instrumenting a call site to log the inner-loop length is a good\n  answer, and so is asking.",
+      "start": 6419,
+      "end": 6601,
+      "heading_path": [
+        "MKL extension advisor",
+        "Performance"
+      ],
+      "protection": [
+        "negation"
+      ],
+      "tokens": 46,
+      "atom_ids": [
+        "a1068fd9271",
+        "a71292d875e"
+      ]
+    },
+    {
+      "id": "s0058",
+      "kind": "list_item",
+      "text": "- Do **not** claim a sub-threshold regression. It is unsupported and\n  build-dependent. If the user supplies measured numbers, reason about those.",
+      "start": 6602,
+      "end": 6748,
+      "heading_path": [
+        "MKL extension advisor",
+        "Performance"
+      ],
+      "protection": [
+        "negation"
+      ],
+      "tokens": 36,
+      "atom_ids": [
+        "a23939fc436",
+        "a5ba63d8559"
+      ]
+    },
+    {
+      "id": "s0059",
+      "kind": "heading",
+      "text": "## Gotchas & Limitations",
+      "start": 6750,
+      "end": 6774,
+      "heading_path": [
+        "MKL extension advisor",
+        "Gotchas & Limitations"
+      ],
+      "protection": [],
+      "tokens": 6,
+      "atom_ids": []
+    },
+    {
+      "id": "s0060",
+      "kind": "list_item",
+      "text": "- **Proof of \"FFT active\" is `np.fft.fft.__module__`, not `is_patched()`.** On a\n  build-wired numpy, FFT is live while the patch counter still reads zero. Read\n  together, the pair tells you *how* it was wired.",
+      "start": 6776,
+      "end": 6987,
+      "heading_path": [
+        "MKL extension advisor",
+        "Gotchas & Limitations"
+      ],
+      "protection": [],
+      "tokens": 53,
+      "atom_ids": [
+        "a21e8ff931d",
+        "ab72be6d05b",
+        "a3a8eea4ec2"
+      ]
+    },
+    {
+      "id": "s0061",
+      "kind": "list_item",
+      "text": "- **An Intel-built numpy arrives build-wired**, dispatching FFT and umath to MKL\n  before any activation call. That wiring lives in the numpy recipe, which rebinds\n  the `numpy/fft` globals directly and never touches the patch counter. A\n  conda-forge or stock-PyPI numpy leaves the extensions dormant.",
+      "start": 6988,
+      "end": 7290,
+      "heading_path": [
+        "MKL extension advisor",
+        "Gotchas & Limitations"
+      ],
+      "protection": [
+        "negation",
+        "ordering"
+      ],
+      "tokens": 76,
+      "atom_ids": [
+        "a6aadd3449a",
+        "afe5640dc07",
+        "a0c74324ac3"
+      ]
+    },
+    {
+      "id": "s0062",
+      "kind": "list_item",
+      "text": "- **The numpy build is not the only thing that wires a process.** `mkl_fft`'s CLI\n  can install a persistent `.pth` patch that applies at every interpreter start,\n  invisible to `pip list`; a `sitecustomize.py` variant does the same; and an\n  earlier import in the same process may already have patched. Read runtime state\n  \u2014 never infer it from the installer, the channel, or a version string.",
+      "start": 7291,
+      "end": 7686,
+      "heading_path": [
+        "MKL extension advisor",
+        "Gotchas & Limitations"
+      ],
+      "protection": [
+        "negation"
+      ],
+      "tokens": 99,
+      "atom_ids": [
+        "a94a7116321",
+        "ad7e71e03fb",
+        "ac804d5dfa8",
+        "af572b918d1"
+      ]
+    },
+    {
+      "id": "s0063",
+      "kind": "list_item",
+      "text": "- **`mkl-service` is not optional for the SciPy FFT backend.** It provides the\n  `mkl` module that the backend imports at module level, and the guard means the\n  backend disappears *silently* without it rather than raising. `scipy` is required\n  for that same backend even if the code only touches `np.fft` today. Outside that,\n  `mkl-service` is a thread-control API with no patch surface.",
+      "start": 7687,
+      "end": 8077,
+      "heading_path": [
+        "MKL extension advisor",
+        "Gotchas & Limitations"
+      ],
+      "protection": [
+        "negation"
+      ],
+      "tokens": 98,
+      "atom_ids": [
+        "a1e94779d6f",
+        "a955da35558",
+        "a5223a1afb4",
+        "abe926e67aa"
+      ]
+    },
+    {
+      "id": "s0064",
+      "kind": "list_item",
+      "text": "- **A BLAS selector constrains BLAS only**, never FFT wiring.",
+      "start": 8078,
+      "end": 8139,
+      "heading_path": [
+        "MKL extension advisor",
+        "Gotchas & Limitations"
+      ],
+      "protection": [
+        "negation"
+      ],
+      "tokens": 15,
+      "atom_ids": [
+        "a082b56259a"
+      ]
+    },
+    {
+      "id": "s0065",
+      "kind": "list_item",
+      "text": "- **Call activation functions on the top-level package** (`import mkl_fft;\n  mkl_fft.patch_numpy_fft()`). No private submodules, no invented names.",
+      "start": 8140,
+      "end": 8287,
+      "heading_path": [
+        "MKL extension advisor",
+        "Gotchas & Limitations"
+      ],
+      "protection": [],
+      "tokens": 37,
+      "atom_ids": [
+        "a15a249febf",
+        "a1fa6ff7b5e"
+      ]
+    },
+    {
+      "id": "s0066",
+      "kind": "list_item",
+      "text": "- **Reason only from the code the user gave you.** Do not claim to have found\n  something in a document.",
+      "start": 8288,
+      "end": 8392,
+      "heading_path": [
+        "MKL extension advisor",
+        "Gotchas & Limitations"
+      ],
+      "protection": [
+        "negation"
+      ],
+      "tokens": 26,
+      "atom_ids": [
+        "af5ce151657"
+      ]
+    },
+    {
+      "id": "s0067",
+      "kind": "list_item",
+      "text": "- **Dispatch thresholds may be cited, but they are private `#define`s, not API.**\n  Withholding them produces wrong advice; quoting them from memory produces stale\n  advice. Read them from the installed build and say which build, or express the\n  answer as a gate the user can check.",
+      "start": 8393,
+      "end": 8676,
+      "heading_path": [
+        "MKL extension advisor",
+        "Gotchas & Limitations"
+      ],
+      "protection": [],
+      "tokens": 71,
+      "atom_ids": [
+        "a43179caf3a",
+        "aa20f9ac7a1",
+        "a458b17d7b2"
+      ]
+    },
+    {
+      "id": "s0068",
+      "kind": "list_item",
+      "text": "- **Every fact stated should be one the environment can confirm.** These packages\n  move: APIs get added, thresholds change, coverage grows, docs lag source,\n  channels shift. Prefer \"check `u.sin.types`\" over a dtype list. A fact with a\n  probe attached stays true; a fact with a version attached expires.",
+      "start": 8677,
+      "end": 8983,
+      "heading_path": [
+        "MKL extension advisor",
+        "Gotchas & Limitations"
+      ],
+      "protection": [],
+      "tokens": 76,
+      "atom_ids": [
+        "aaf3a9d7f46",
+        "ae15a97a2b0",
+        "a756569f00b"
+      ]
+    },
+    {
+      "id": "s0069",
+      "kind": "list_item",
+      "text": "- If Intel's servers are unreachable, the extensions are on public PyPI and most\n  are on conda-forge. Coverage is not uniform across the family or stable over\n  time, so check per package rather than assuming parity \u2014 and any fallback install\n  pairs with a stock numpy, so nothing is build-wired.",
+      "start": 8984,
+      "end": 9282,
+      "heading_path": [
+        "MKL extension advisor",
+        "Gotchas & Limitations"
+      ],
+      "protection": [
+        "negation"
+      ],
+      "tokens": 74,
+      "atom_ids": [
+        "a76bb11b467",
+        "a11007d49d9",
+        "a3e429ba597"
+      ]
+    },
+    {
+      "id": "s0070",
+      "kind": "heading",
+      "text": "## References",
+      "start": 9284,
+      "end": 9297,
+      "heading_path": [
+        "MKL extension advisor",
+        "References"
+      ],
+      "protection": [],
+      "tokens": 3,
+      "atom_ids": []
+    },
+    {
+      "id": "s0071",
+      "kind": "table_row",
+      "text": "| File | Load it when |",
+      "start": 9299,
+      "end": 9322,
+      "heading_path": [
+        "MKL extension advisor",
+        "References"
+      ],
+      "protection": [],
+      "tokens": 6,
+      "atom_ids": []
+    },
+    {
+      "id": "s0072",
+      "kind": "table_row",
+      "text": "|---|---|",
+      "start": 9323,
+      "end": 9332,
+      "heading_path": [
+        "MKL extension advisor",
+        "References"
+      ],
+      "protection": [],
+      "tokens": 2,
+      "atom_ids": []
+    },
+    {
+      "id": "s0073",
+      "kind": "table_row",
+      "text": "| [`scripts/probe_env.py`](scripts/probe_env.py) | you need the install and runtime axes for the current environment in one read-only call |",
+      "start": 9333,
+      "end": 9473,
+      "heading_path": [
+        "MKL extension advisor",
+        "References"
+      ],
+      "protection": [],
+      "tokens": 35,
+      "atom_ids": [
+        "ab6abd2b993"
+      ]
+    },
+    {
+      "id": "s0074",
+      "kind": "table_row",
+      "text": "| [`references/mkl_fft.md`](references/mkl_fft.md) | the code touches `np.fft`, `scipy.fft`, or `scipy.fftpack` |",
+      "start": 9474,
+      "end": 9587,
+      "heading_path": [
+        "MKL extension advisor",
+        "References"
+      ],
+      "protection": [],
+      "tokens": 28,
+      "atom_ids": [
+        "a1570cfe09c"
+      ]
+    },
+    {
+      "id": "s0075",
+      "kind": "table_row",
+      "text": "| [`references/mkl_random.md`](references/mkl_random.md) | the code touches `np.random`, `RandomState`, or `default_rng` |",
+      "start": 9588,
+      "end": 9710,
+      "heading_path": [
+        "MKL extension advisor",
+        "References"
+      ],
+      "protection": [],
+      "tokens": 30,
+      "atom_ids": [
+        "a0401854dd2"
+      ]
+    },
+    {
+      "id": "s0076",
+      "kind": "table_row",
+      "text": "| [`references/mkl_umath.md`](references/mkl_umath.md) | the code applies element-wise math ufuncs to arrays |",
+      "start": 9711,
+      "end": 9821,
+      "heading_path": [
+        "MKL extension advisor",
+        "References"
+      ],
+      "protection": [],
+      "tokens": 28,
+      "atom_ids": [
+        "aed742b50b5"
+      ]
+    },
+    {
+      "id": "s0077",
+      "kind": "table_row",
+      "text": "| [`references/official-sources.md`](references/official-sources.md) | you need the current install channels, the documented activation API, or the coverage of an installed release |",
+      "start": 9822,
+      "end": 10004,
+      "heading_path": [
+        "MKL extension advisor",
+        "References"
+      ],
+      "protection": [],
+      "tokens": 46,
+      "atom_ids": [
+        "a009b7a703a",
+        "afcd9c23f8b",
+        "ac76b43dc5f"
+      ]
+    },
+    {
+      "id": "s0078",
+      "kind": "sentence",
+      "text": "Two things here must never be answered from memory:",
+      "start": 10006,
+      "end": 10057,
+      "heading_path": [
+        "MKL extension advisor",
+        "References"
+      ],
+      "protection": [
+        "negation"
+      ],
+      "tokens": 13,
+      "atom_ids": [
+        "a27a0e663db",
+        "a5c7cfd09b2"
+      ]
+    },
+    {
+      "id": "s0079",
+      "kind": "sentence",
+      "text": "**the coverage of the\ninstalled build** (read it from `types`, `__module__`, and `is_patched()`) and\n**the current install channels and package names**, which have already changed.",
+      "start": 10058,
+      "end": 10238,
+      "heading_path": [
+        "MKL extension advisor",
+        "References"
+      ],
+      "protection": [],
+      "tokens": 45,
+      "atom_ids": [
+        "a27a0e663db",
+        "a5f8c2a3ca2",
+        "a5c7cfd09b2",
+        "a793fa2d3ff"
+      ]
+    }
+  ]
+}

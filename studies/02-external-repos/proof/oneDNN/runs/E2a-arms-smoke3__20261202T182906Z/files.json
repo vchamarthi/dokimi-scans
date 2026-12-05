@@ -1,0 +1,27 @@
+[
+ {
+  "path": "arms.json",
+  "bytes": 101142,
+  "sha256": "27e8571291c513ab64ee1a18c5fe7149315396bb7876d9c1d0d410dd8e889f1c"
+ },
+ {
+  "path": "arms.md",
+  "bytes": 1516,
+  "sha256": "c8b2270f56fdff6975002196520754f03152afb8cf25dd13dd470f33af276a58"
+ },
+ {
+  "path": "meta.json",
+  "bytes": 3500,
+  "sha256": "a654b727906375d839d99e41cbfedfe6fe97ef544f143117afbeba719704bac7"
+ },
+ {
+  "path": "stderr.log",
+  "bytes": 566,
+  "sha256": "deb91013c046382b7dd5aa903817f986ac6d4d9b7219c37c6af18c8028c29b47"
+ },
+ {
+  "path": "stdout.log",
+  "bytes": 747,
+  "sha256": "c4fdacd5af3773d26099651a8340da06a341819900cfb6e3eb0461181c58a10f"
+ }
+]

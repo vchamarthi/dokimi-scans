@@ -1,0 +1,134 @@
+[
+  {
+    "source": "repo scan",
+    "code": "scan-warning",
+    "location": "README.md",
+    "proof": "The tracked tree does not have this optional guidance pattern. No rule requires vendors to publish all supported formats.",
+    "reported": "guidance glob matches no file: **/CLAUDE.md",
+    "verdict": "info",
+    "source_links": [
+      "https://github.com/microsoft/typescript-skills/blob/479d4dd7022e9a3a1567591f71ad22f5b0f7fa80/README.md"
+    ]
+  },
+  {
+    "source": "repo scan",
+    "code": "scan-warning",
+    "location": "README.md",
+    "proof": "The tracked tree does not have this optional guidance pattern. No rule requires vendors to publish all supported formats.",
+    "reported": "guidance glob matches no file: .github/copilot-instructions.md",
+    "verdict": "info",
+    "source_links": [
+      "https://github.com/microsoft/typescript-skills/blob/479d4dd7022e9a3a1567591f71ad22f5b0f7fa80/README.md"
+    ]
+  },
+  {
+    "source": "repo scan",
+    "code": "scan-warning",
+    "location": "README.md",
+    "proof": "The tracked tree does not have this optional guidance pattern. No rule requires vendors to publish all supported formats.",
+    "reported": "guidance glob matches no file: .github/instructions/*.md",
+    "verdict": "info",
+    "source_links": [
+      "https://github.com/microsoft/typescript-skills/blob/479d4dd7022e9a3a1567591f71ad22f5b0f7fa80/README.md"
+    ]
+  },
+  {
+    "source": "repo inspect",
+    "code": "checks.typecheck.missing",
+    "location": "package.json:10",
+    "proof": "The development scripts run Node on JavaScript modules and declare formatting, test and validation commands. No TypeScript check is declared.",
+    "reported": "node code, no type-check script or config found",
+    "verdict": "info",
+    "source_links": [
+      "https://github.com/microsoft/typescript-skills/blob/479d4dd7022e9a3a1567591f71ad22f5b0f7fa80/package.json#L10"
+    ]
+  },
+  {
+    "source": "catalog check",
+    "code": "path-escapes-skill",
+    "location": "plugins/typescript/skills/typescript-build-references/SKILL.md:56",
+    "proof": "The guide explicitly prohibits including parent directories in the user\u2019s project. The bare parent-directory notation names no bundled resource.",
+    "reported": "'../' points outside the skill directory; it breaks when the skill is installed alone",
+    "verdict": "false",
+    "source_links": [
+      "https://github.com/microsoft/typescript-skills/blob/479d4dd7022e9a3a1567591f71ad22f5b0f7fa80/plugins/typescript/skills/typescript-build-references/SKILL.md#L56"
+    ]
+  },
+  {
+    "source": "catalog check",
+    "code": "install-unpinned",
+    "location": "plugins/typescript/skills/typescript-build-references/SKILL.md:22",
+    "proof": "The guide fetches a workspace-reference checker with npx --yes and supplies no package version.",
+    "reported": "1 install name no version (npx @monorepo-utils/workspaces-to-typescript-project-references); pin each as `pkg==1.2.3` (pip) or `pkg@1.2.3` (npm)",
+    "verdict": "real",
+    "source_links": [
+      "https://github.com/microsoft/typescript-skills/blob/479d4dd7022e9a3a1567591f71ad22f5b0f7fa80/plugins/typescript/skills/typescript-build-references/SKILL.md#L22"
+    ]
+  },
+  {
+    "source": "catalog check",
+    "code": "install-unpinned",
+    "location": "plugins/typescript/skills/typescript-project-setup/SKILL.md:10",
+    "proof": "The instructions request the latest TypeScript and install @types/node without a version. New setups can receive different releases.",
+    "reported": "2 installs name no version (npm typescript, npm @types/node); pin each as `pkg==1.2.3` (pip) or `pkg@1.2.3` (npm)",
+    "verdict": "real",
+    "source_links": [
+      "https://github.com/microsoft/typescript-skills/blob/479d4dd7022e9a3a1567591f71ad22f5b0f7fa80/plugins/typescript/skills/typescript-project-setup/SKILL.md#L10"
+    ]
+  },
+  {
+    "source": "catalog check",
+    "code": "description-no-when",
+    "location": "plugins/typescript/skills/typescript-project-setup/SKILL.md:3",
+    "proof": "\u201cHow to set up a new TypeScript project\u201d identifies a specific user task in its entirety. A literal \u201cwhen\u201d adds no targeting information.",
+    "reported": "description has no 'when' clause (e.g. 'use when ...'); the model chooses the skill from the description alone",
+    "verdict": "false",
+    "source_links": [
+      "https://github.com/microsoft/typescript-skills/blob/479d4dd7022e9a3a1567591f71ad22f5b0f7fa80/plugins/typescript/skills/typescript-project-setup/SKILL.md#L3"
+    ]
+  },
+  {
+    "source": "catalog check",
+    "code": "body-too-large",
+    "location": "plugins/typescript/skills/typescript-publish-types/SKILL.md:1",
+    "proof": "The default size estimate exceeds 5,000 tokens. The rule measures length. No task tested whether moving the detail helps.",
+    "reported": "SKILL.md body is 420 lines and about 6157 tokens (characters / 4); the limit is 500 lines or 5000 tokens. Move the detail into bundled files.",
+    "verdict": "info",
+    "source_links": [
+      "https://github.com/microsoft/typescript-skills/blob/479d4dd7022e9a3a1567591f71ad22f5b0f7fa80/plugins/typescript/skills/typescript-publish-types/SKILL.md#L1"
+    ]
+  },
+  {
+    "source": "catalog check",
+    "code": "install-unpinned",
+    "location": "plugins/typescript/skills/typescript-publish-types/SKILL.md:264",
+    "proof": "Both publication checkers are invoked through npx --yes without a package version.",
+    "reported": "2 installs name no version (npx publint, npx @arethetypeswrong/cli); pin each as `pkg==1.2.3` (pip) or `pkg@1.2.3` (npm)",
+    "verdict": "real",
+    "source_links": [
+      "https://github.com/microsoft/typescript-skills/blob/479d4dd7022e9a3a1567591f71ad22f5b0f7fa80/plugins/typescript/skills/typescript-publish-types/SKILL.md#L264"
+    ]
+  },
+  {
+    "source": "catalog check",
+    "code": "install-unpinned",
+    "location": "plugins/typescript/skills/typescript-strict/SKILL.md:13",
+    "proof": "The text explicitly prohibits the bare interactive npx command that the warning recommends pinning. It asks the reader to find the local compiler without fetching.",
+    "reported": "1 install name no version (npx tsc); pin each as `pkg==1.2.3` (pip) or `pkg@1.2.3` (npm)",
+    "verdict": "false",
+    "source_links": [
+      "https://github.com/microsoft/typescript-skills/blob/479d4dd7022e9a3a1567591f71ad22f5b0f7fa80/plugins/typescript/skills/typescript-strict/SKILL.md#L13"
+    ]
+  },
+  {
+    "source": "catalog check",
+    "code": "install-unpinned",
+    "location": "plugins/typescript/skills/typescript-update/SKILL.md:36",
+    "proof": "The migration instructions fetch patch-package using npx -y without a version. The aggregate also names tsc, which line 83 checks after the documented frozen install.",
+    "reported": "5 installs name no version (npx tsc6, npx patch-package, npx tsc, ...); pin each as `pkg==1.2.3` (pip) or `pkg@1.2.3` (npm)",
+    "verdict": "real",
+    "source_links": [
+      "https://github.com/microsoft/typescript-skills/blob/479d4dd7022e9a3a1567591f71ad22f5b0f7fa80/plugins/typescript/skills/typescript-update/SKILL.md#L36"
+    ]
+  }
+]

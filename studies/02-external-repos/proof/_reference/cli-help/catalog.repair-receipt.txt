@@ -1,0 +1,11 @@
+usage: dokimi catalog repair-receipt [-h] [--out OUT] BEFORE AFTER EDITED
+
+positional arguments:
+  BEFORE      The report taken before the edit
+  AFTER       The report taken after the edit
+  EDITED      The path of the file the edit changed, recorded in the receipt
+              as given
+
+options:
+  -h, --help  show this help message and exit
+  --out OUT   Write the receipt as JSON to this file

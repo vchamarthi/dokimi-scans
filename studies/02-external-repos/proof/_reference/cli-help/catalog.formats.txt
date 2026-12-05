@@ -1,0 +1,6 @@
+usage: dokimi catalog formats [-h] --root ROOT [--json]
+
+options:
+  -h, --help   show this help message and exit
+  --root ROOT  Local checkout to scan
+  --json       Print cli_output.v1 on stdout (the packages under data)

@@ -1,0 +1,4 @@
+{"kind": "read", "path": "dev/make/REACH_PROBE.txt", "rc": 0, "t": 0.0, "v": 2}
+{"cache_read": 1670, "cache_write": 6214, "input": 2, "kind": "turn", "output": 17, "prompt_tokens": 7886, "t": 0.0, "turn": 0, "v": 2}
+{"cache_read": 7884, "cache_write": 1921, "input": 2, "kind": "turn", "output": 3, "prompt_tokens": 9807, "t": 3.072, "turn": 1, "v": 2}
+{"cache_read": 0, "cache_write": 0, "input": 0, "kind": "usage_remainder", "output": 600, "t": null, "v": 2}

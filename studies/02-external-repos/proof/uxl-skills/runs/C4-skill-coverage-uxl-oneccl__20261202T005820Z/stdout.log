@@ -1,0 +1,51 @@
+## Skill coverage: uxl-oneccl (candidate checks)
+
+20 of 31 requirements named by a check; 11 candidate checks (uncovered). candidate checks: LLM-estimated, not a verified coverage score.
+
+| Id | Section | Requirement | Checks |
+|---|---|---|---|
+| trig-01 | triggers | Activate for oneCCL work such as collective operation selection, C++ or NCCL-like C API usage, and SYCL mode. | oneccl-api-choice |
+| trig-02 | triggers | Activate for PyTorch DDP or Horovod integration issues involving oneCCL, including rank, communicator setup, and process launch. | - |
+| trig-03 | triggers | Activate for oneCCL plugin selection, worker thread affinity, and async wait semantics questions. | oneccl-async-wait |
+| trig-04 | triggers | Activate for distributed training hangs, datatype/count mismatches, and performance troubleshooting involving oneCCL. | oneccl-hang-triage |
+| mh-01 | must_hold | First identify the API surface: C++ API, NCCL-like C API, PyTorch DDP, Horovod, or framework wrapper. | oneccl-api-choice |
+| mh-02 | must_hold | Capture rank count, nodes, devices, launcher, environment variables, plugin, transport, tensor datatype/count, and whether operations are in-place. | oneccl-hang-triage |
+| mh-03 | must_hold | For hangs, collect per-rank logs and the exact launch command before changing code. | oneccl-hang-triage |
+| mh-04 | must_hold | Check current oneCCL docs or releases when using new C API, GPU support, or plugin behavior. | oneccl-api-choice |
+| mh-05 | must_hold | Match the chosen collective to the semantic need among allreduce, allgather, alltoall, reduce-scatter, broadcast, point-to-point, or grouped calls. | - |
+| mh-06 | must_hold | Verify every rank enters the same collective sequence with compatible buffers, counts, datatypes, reductions, roots, and communicators. | oneccl-hang-triage |
+| mh-07 | must_hold | For variable-count collectives, represent every zero-count peer as an explicit null/empty segment and never form one-past device pointers. | oneccl-zero-count-alltoallv |
+| mh-08 | must_hold | Apply the zero-count null-segment rule also to temporary segments allocated by in-place paths. | oneccl-zero-count-alltoallv |
+| mh-09 | must_hold | Preserve async semantics: wait or otherwise prove completion before consuming collective results. | oneccl-async-wait |
+| mh-10 | must_hold | Start with a minimal example and a single collective before layering framework integration. | - |
+| mh-11 | must_hold | Tune worker count, affinity, plugin, and transport only after correctness and launch symmetry are confirmed. | - |
+| mh-12 | must_hold | Apply environment variables consistently across all ranks and record CCL_PLUGIN and related worker settings. | oneccl-hang-triage |
+| mh-13 | must_hold | Inspect both framework (Python) logs and oneCCL logs, since wrappers can hide collectives. | - |
+| mh-14 | must_hold | Hang triage: confirm process count and rank mapping, same collective order on every rank, and matching buffer sizes, datatypes, roots, reductions. | oneccl-hang-triage |
+| mh-15 | must_hold | Hang triage: confirm the required plugin and device runtime are visible to every rank. | oneccl-hang-triage |
+| mh-16 | must_hold | Hang triage: reduce to two ranks and one small tensor, then add logging around collective entry, submission, and wait completion. | oneccl-hang-triage |
+| sc-01 | success_criteria | Deliverable states the API path and collective sequence. | - |
+| sc-02 | success_criteria | Deliverable states rank count, launcher, plugin, and relevant environment. | - |
+| sc-03 | success_criteria | Deliverable states buffer, datatype, and count assumptions. | - |
+| sc-04 | success_criteria | Deliverable includes a minimal validation command. | oneccl-async-wait |
+| sc-05 | success_criteria | Deliverable separates any tuning advice from correctness fixes. | - |
+| sc-06 | success_criteria | Consult the references/official-sources.md file for current C API status, plugins, launch examples, and integration notes. | oneccl-api-choice |
+| fm-01 | failure_modes | A single rank taking a different branch can deadlock the job; the agent must check for rank-divergent control flow. | - |
+| fm-02 | failure_modes | Treating an async collective as complete without waiting on the request or synchronizing. | oneccl-async-wait |
+| fm-03 | failure_modes | Inconsistent environment variable settings across ranks causing divergent behavior. | - |
+| fm-04 | failure_modes | Ignoring plugin selection effects on behavior by failing to record the plugin. | oneccl-hang-triage |
+| fm-05 | failure_modes | Forming one-past device pointers for zero-count peers in variable-count collectives. | oneccl-zero-count-alltoallv |
+
+Candidate checks (no check names the requirement):
+- trig-02 [triggers] Activate for PyTorch DDP or Horovod integration issues involving oneCCL, including rank, communicator setup, and process launch.
+- mh-05 [must_hold] Match the chosen collective to the semantic need among allreduce, allgather, alltoall, reduce-scatter, broadcast, point-to-point, or grouped calls.
+- mh-10 [must_hold] Start with a minimal example and a single collective before layering framework integration.
+- mh-11 [must_hold] Tune worker count, affinity, plugin, and transport only after correctness and launch symmetry are confirmed.
+- mh-13 [must_hold] Inspect both framework (Python) logs and oneCCL logs, since wrappers can hide collectives.
+- sc-01 [success_criteria] Deliverable states the API path and collective sequence.
+- sc-02 [success_criteria] Deliverable states rank count, launcher, plugin, and relevant environment.
+- sc-03 [success_criteria] Deliverable states buffer, datatype, and count assumptions.
+- sc-05 [success_criteria] Deliverable separates any tuning advice from correctness fixes.
+- fm-01 [failure_modes] A single rank taking a different branch can deadlock the job; the agent must check for rank-divergent control flow.
+- fm-03 [failure_modes] Inconsistent environment variable settings across ranks causing divergent behavior.
+

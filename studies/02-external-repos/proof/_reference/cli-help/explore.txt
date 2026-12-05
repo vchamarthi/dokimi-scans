@@ -1,0 +1,8 @@
+usage: dokimi explore [-h] {run} ...
+
+positional arguments:
+  {run}
+    run       Run exploration tasks through arms [paid]
+
+options:
+  -h, --help  show this help message and exit

@@ -1,0 +1,31 @@
+claude-code 2.1.333  model=haiku  cost=$0.0243
+  [0] cwd=.
+  [1] cwd=.github
+  [2] cwd=benchmarks
+  [3] cwd=conda-recipe
+  [4] cwd=docs
+  [5] cwd=mkl_random
+  [6] cwd=mkl_random/interfaces
+  [7] cwd=mkl_random/src
+  [8] cwd=mkl_random/tests
+  [9] read=.github
+  [10] read=benchmarks
+  [11] read=conda-recipe
+  [12] read=docs
+  [13] read=mkl_random
+  [14] read=mkl_random/interfaces
+  [15] read=mkl_random/src
+  [16] read=mkl_random/tests
+                                  0  1  2  3  4  5  6  7  8  9 10 11 12 13 14 15 16
+.github/AGENTS.md                 .  L  .  .  .  .  .  .  .  L  .  .  .  .  .  .  .
+.github/copilot-instructions.md   .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .
+AGENTS.md                         T  L  L  L  L  L  L  L  L  L  L  L  L  L  L  L  L
+benchmarks/AGENTS.md              .  .  L  .  .  .  .  .  .  .  L  .  .  .  .  .  .
+conda-recipe/AGENTS.md            .  .  .  L  .  .  .  .  .  .  .  L  .  .  .  .  .
+docs/AGENTS.md                    .  .  .  .  L  .  .  .  .  .  .  .  L  .  .  .  .
+mkl_random/AGENTS.md              .  .  .  .  .  L  L  L  L  .  .  .  .  L  L  L  L
+mkl_random/interfaces/AGENTS.md   .  .  .  .  .  .  L  .  .  .  .  .  .  .  L  .  .
+mkl_random/src/AGENTS.md          .  .  .  .  .  .  .  L  .  .  .  .  .  .  .  L  .
+mkl_random/tests/AGENTS.md        .  .  .  .  .  .  .  .  L  .  .  .  .  .  .  .  L
+L loaded  T truncated  F fetched (after a tool read)  . not loaded  E error
+wrote <lab>/mkl_random/runs/B1-reach-claude-haiku__20261201T221824Z/out/reach.json

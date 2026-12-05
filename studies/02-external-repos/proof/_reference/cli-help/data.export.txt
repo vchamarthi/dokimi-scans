@@ -1,0 +1,11 @@
+usage: dokimi data export [-h] --kind {questions,answers,eval,arms,task_runs}
+                          --input INPUT --out-dir OUT_DIR
+                          [--format {jsonl,parquet,hf}] [--no-validate]
+
+options:
+  -h, --help            show this help message and exit
+  --kind {questions,answers,eval,arms,task_runs}
+  --input INPUT         Path to the artifact JSON
+  --out-dir OUT_DIR     Output directory
+  --format {jsonl,parquet,hf}
+  --no-validate         Skip schema validation of the input artifact

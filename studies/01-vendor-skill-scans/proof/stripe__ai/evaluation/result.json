@@ -1,0 +1,80 @@
+{
+  "schema_version": "result.v1",
+  "run_id": "20261202T220131Z-455222e9",
+  "dokimi_version": "0.2.0",
+  "plan_digest": "sha256:d50c500af449f0e42fd5719a2e9b28da201abb4efe095549a9cb029fac299378",
+  "cells": [
+    {
+      "cell_id": "c-ca51761438dc781d",
+      "status": "pass",
+      "model": null,
+      "detail": "Deterministic checks only; task outcomes and skill utility were not measured."
+    },
+    {
+      "cell_id": "c-70074cee94a1f9fe",
+      "status": "fail",
+      "model": null,
+      "detail": "Deterministic checks only; task outcomes and skill utility were not measured."
+    },
+    {
+      "cell_id": "c-bd838606b97ad8eb",
+      "status": "fail",
+      "model": null,
+      "detail": "Deterministic checks only; task outcomes and skill utility were not measured."
+    },
+    {
+      "cell_id": "c-176e1e8e9c18db8c",
+      "status": "fail",
+      "model": null,
+      "detail": "Deterministic checks only; task outcomes and skill utility were not measured."
+    },
+    {
+      "cell_id": "c-c75fbd7d15de3ebd",
+      "status": "fail",
+      "model": null,
+      "detail": "Deterministic checks only; task outcomes and skill utility were not measured."
+    },
+    {
+      "cell_id": "c-55ab200b615a45a5",
+      "status": "fail",
+      "model": null,
+      "detail": "Deterministic checks only; task outcomes and skill utility were not measured."
+    },
+    {
+      "cell_id": "c-f3652f0ff93f41ab",
+      "status": "fail",
+      "model": null,
+      "detail": "Deterministic checks only; task outcomes and skill utility were not measured."
+    },
+    {
+      "cell_id": "c-ddd8dd937f9152eb",
+      "status": "fail",
+      "model": null,
+      "detail": "Deterministic checks only; task outcomes and skill utility were not measured."
+    },
+    {
+      "cell_id": "c-b890fb02aa9f198c",
+      "status": "fail",
+      "model": null,
+      "detail": "Deterministic checks only; task outcomes and skill utility were not measured."
+    },
+    {
+      "cell_id": "c-80e478e928067b37",
+      "status": "fail",
+      "model": null,
+      "detail": "Deterministic checks only; task outcomes and skill utility were not measured."
+    },
+    {
+      "cell_id": "c-72eab122e7b1e3cc",
+      "status": "fail",
+      "model": null,
+      "detail": "Deterministic checks only; task outcomes and skill utility were not measured."
+    },
+    {
+      "cell_id": "c-ce35d25a6f76c337",
+      "status": "fail",
+      "model": null,
+      "detail": "Deterministic checks only; task outcomes and skill utility were not measured."
+    }
+  ]
+}

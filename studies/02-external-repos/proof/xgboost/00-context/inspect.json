@@ -1,0 +1,416 @@
+{
+  "schema_version": "cli_output.v1",
+  "kind": "repo inspect",
+  "run_id": "20261201T195844Z-ebd673ad",
+  "status": "complete",
+  "verdict": null,
+  "reason": null,
+  "error": null,
+  "summary": {
+    "dokimi_version": "0.2.0"
+  },
+  "subjects": [],
+  "artifacts": null,
+  "cost": {
+    "spent_usd": 0.0,
+    "cap_usd": null,
+    "remaining_usd": null,
+    "estimate_kind": null,
+    "calls": 0,
+    "priced": null
+  },
+  "limits": [],
+  "next": [
+    {
+      "argv": [
+        "dokimi",
+        "repo",
+        "budget",
+        "<checkouts>/xgboost"
+      ],
+      "why": "Count the characters of guidance this source loads at the start of a session.",
+      "spends": false,
+      "est_usd": 0,
+      "kind": "sequence"
+    }
+  ],
+  "data": {
+    "schema_version": "repo_environment.v1",
+    "run_id": "20261201T195844Z-ebd673ad",
+    "dokimi_version": "0.2.0",
+    "repo": {
+      "tree": "<checkouts>/xgboost",
+      "sha": null
+    },
+    "instructions": [],
+    "checks": [
+      {
+        "ecosystem": "cmake",
+        "kind": "build",
+        "basis": "toolchain",
+        "directory": ".",
+        "evidence": "CMakeLists.txt",
+        "name": null
+      },
+      {
+        "ecosystem": "cmake",
+        "kind": "test",
+        "basis": "declared",
+        "directory": ".",
+        "evidence": "CMakeLists.txt",
+        "name": "ctest"
+      },
+      {
+        "ecosystem": "maven",
+        "kind": "build",
+        "basis": "toolchain",
+        "directory": ".",
+        "evidence": "jvm-packages/pom.xml",
+        "name": null
+      },
+      {
+        "ecosystem": "maven",
+        "kind": "test",
+        "basis": "toolchain",
+        "directory": ".",
+        "evidence": "jvm-packages/pom.xml",
+        "name": null
+      },
+      {
+        "ecosystem": "maven",
+        "kind": "lint",
+        "basis": "declared",
+        "directory": ".",
+        "evidence": "jvm-packages/pom.xml",
+        "name": null
+      },
+      {
+        "ecosystem": "pre-commit",
+        "kind": "lint",
+        "basis": "declared",
+        "directory": ".",
+        "evidence": ".pre-commit-config.yaml",
+        "name": "check-case-conflict"
+      },
+      {
+        "ecosystem": "pre-commit",
+        "kind": "lint",
+        "basis": "declared",
+        "directory": ".",
+        "evidence": ".pre-commit-config.yaml",
+        "name": "check-executables-have-shebangs"
+      },
+      {
+        "ecosystem": "pre-commit",
+        "kind": "lint",
+        "basis": "declared",
+        "directory": ".",
+        "evidence": ".pre-commit-config.yaml",
+        "name": "check-json"
+      },
+      {
+        "ecosystem": "pre-commit",
+        "kind": "lint",
+        "basis": "declared",
+        "directory": ".",
+        "evidence": ".pre-commit-config.yaml",
+        "name": "check-merge-conflict"
+      },
+      {
+        "ecosystem": "pre-commit",
+        "kind": "lint",
+        "basis": "declared",
+        "directory": ".",
+        "evidence": ".pre-commit-config.yaml",
+        "name": "check-shebang-scripts-are-executable"
+      },
+      {
+        "ecosystem": "pre-commit",
+        "kind": "lint",
+        "basis": "declared",
+        "directory": ".",
+        "evidence": ".pre-commit-config.yaml",
+        "name": "check-toml"
+      },
+      {
+        "ecosystem": "pre-commit",
+        "kind": "lint",
+        "basis": "declared",
+        "directory": ".",
+        "evidence": ".pre-commit-config.yaml",
+        "name": "check-yaml"
+      },
+      {
+        "ecosystem": "pre-commit",
+        "kind": "lint",
+        "basis": "declared",
+        "directory": ".",
+        "evidence": ".pre-commit-config.yaml",
+        "name": "clang-format"
+      },
+      {
+        "ecosystem": "pre-commit",
+        "kind": "lint",
+        "basis": "declared",
+        "directory": ".",
+        "evidence": ".pre-commit-config.yaml",
+        "name": "end-of-file-fixer"
+      },
+      {
+        "ecosystem": "pre-commit",
+        "kind": "lint",
+        "basis": "declared",
+        "directory": ".",
+        "evidence": ".pre-commit-config.yaml",
+        "name": "lint-cmake"
+      },
+      {
+        "ecosystem": "pre-commit",
+        "kind": "lint",
+        "basis": "declared",
+        "directory": ".",
+        "evidence": ".pre-commit-config.yaml",
+        "name": "lint-cpp"
+      },
+      {
+        "ecosystem": "pre-commit",
+        "kind": "lint",
+        "basis": "declared",
+        "directory": ".",
+        "evidence": ".pre-commit-config.yaml",
+        "name": "mixed-line-ending"
+      },
+      {
+        "ecosystem": "pre-commit",
+        "kind": "lint",
+        "basis": "declared",
+        "directory": ".",
+        "evidence": ".pre-commit-config.yaml",
+        "name": "pylint"
+      },
+      {
+        "ecosystem": "pre-commit",
+        "kind": "lint",
+        "basis": "declared",
+        "directory": ".",
+        "evidence": ".pre-commit-config.yaml",
+        "name": "ruff-check"
+      },
+      {
+        "ecosystem": "pre-commit",
+        "kind": "lint",
+        "basis": "declared",
+        "directory": ".",
+        "evidence": ".pre-commit-config.yaml",
+        "name": "ruff-format"
+      },
+      {
+        "ecosystem": "pre-commit",
+        "kind": "lint",
+        "basis": "declared",
+        "directory": ".",
+        "evidence": ".pre-commit-config.yaml",
+        "name": "trailing-whitespace"
+      },
+      {
+        "ecosystem": "make",
+        "kind": "build",
+        "basis": "declared",
+        "directory": "demo/c-api/basic",
+        "evidence": "demo/c-api/basic/Makefile",
+        "name": "build"
+      },
+      {
+        "ecosystem": "make",
+        "kind": "build",
+        "basis": "declared",
+        "directory": "doc/R-package",
+        "evidence": "doc/R-package/Makefile",
+        "name": "all"
+      },
+      {
+        "ecosystem": "python",
+        "kind": "build",
+        "basis": "declared",
+        "directory": "python-package",
+        "evidence": "python-package/pyproject.toml",
+        "name": "build-system"
+      },
+      {
+        "ecosystem": "python",
+        "kind": "lint",
+        "basis": "declared",
+        "directory": "python-package",
+        "evidence": "python-package/pyproject.toml",
+        "name": "tool.ruff"
+      },
+      {
+        "ecosystem": "python",
+        "kind": "typecheck",
+        "basis": "declared",
+        "directory": "python-package",
+        "evidence": "python-package/pyproject.toml",
+        "name": "tool.mypy"
+      }
+    ],
+    "capabilities": [],
+    "scripts": [],
+    "hook_risks": [],
+    "files": {
+      "files": 1461,
+      "bytes": 10918956,
+      "generated": {
+        "files": 0,
+        "bytes": 0
+      },
+      "minified": [],
+      "test_files": 330,
+      "large_threshold_bytes": 100000,
+      "large": [
+        {
+          "path": "demo/data/agaricus.txt.train",
+          "bytes": 742257
+        },
+        {
+          "path": "NEWS.md",
+          "bytes": 210271
+        },
+        {
+          "path": "demo/data/agaricus.txt.test",
+          "bytes": 183611
+        },
+        {
+          "path": "python-package/xgboost/core.py",
+          "bytes": 118399
+        },
+        {
+          "path": "doc/Doxyfile.in",
+          "bytes": 114784
+        }
+      ]
+    },
+    "findings": [
+      {
+        "id": "instructions.missing",
+        "rule": "instructions.missing",
+        "severity": "warning",
+        "confidence": "high",
+        "stages": [
+          "orient",
+          "navigate"
+        ],
+        "path": null,
+        "why": "no AGENTS.md, CLAUDE.md, GEMINI.md, .github/copilot-instructions.md or other root instruction file"
+      },
+      {
+        "id": "files.large:NEWS.md",
+        "rule": "files.large",
+        "severity": "info",
+        "confidence": "high",
+        "stages": [
+          "navigate",
+          "edit"
+        ],
+        "path": "NEWS.md",
+        "why": "210271 bytes"
+      },
+      {
+        "id": "files.large:demo/data/agaricus.txt.test",
+        "rule": "files.large",
+        "severity": "info",
+        "confidence": "high",
+        "stages": [
+          "navigate",
+          "edit"
+        ],
+        "path": "demo/data/agaricus.txt.test",
+        "why": "183611 bytes"
+      },
+      {
+        "id": "files.large:demo/data/agaricus.txt.train",
+        "rule": "files.large",
+        "severity": "info",
+        "confidence": "high",
+        "stages": [
+          "navigate",
+          "edit"
+        ],
+        "path": "demo/data/agaricus.txt.train",
+        "why": "742257 bytes"
+      },
+      {
+        "id": "files.large:doc/Doxyfile.in",
+        "rule": "files.large",
+        "severity": "info",
+        "confidence": "high",
+        "stages": [
+          "navigate",
+          "edit"
+        ],
+        "path": "doc/Doxyfile.in",
+        "why": "114784 bytes"
+      },
+      {
+        "id": "files.large:python-package/xgboost/core.py",
+        "rule": "files.large",
+        "severity": "info",
+        "confidence": "high",
+        "stages": [
+          "navigate",
+          "edit"
+        ],
+        "path": "python-package/xgboost/core.py",
+        "why": "118399 bytes"
+      }
+    ],
+    "counts": {
+      "error": 0,
+      "warning": 1,
+      "info": 5
+    },
+    "stages": [
+      {
+        "stage": "orient",
+        "status": "attention",
+        "findings": [
+          "instructions.missing"
+        ]
+      },
+      {
+        "stage": "bootstrap",
+        "status": "no_known_blocker",
+        "findings": []
+      },
+      {
+        "stage": "navigate",
+        "status": "attention",
+        "findings": [
+          "instructions.missing"
+        ]
+      },
+      {
+        "stage": "edit",
+        "status": "no_known_blocker",
+        "findings": []
+      },
+      {
+        "stage": "verify",
+        "status": "no_known_blocker",
+        "findings": []
+      },
+      {
+        "stage": "deploy",
+        "status": "no_known_blocker",
+        "findings": []
+      }
+    ],
+    "risk": "low",
+    "not_observed": [
+      "whether the commands found run and pass",
+      "CI secrets, runners and required checks",
+      "network access and credentials in the agent's environment",
+      "which instruction files a given harness version loads (measure with `repo reach`)",
+      "how a change is reviewed and merged (branch protection, required reviews)"
+    ]
+  }
+}

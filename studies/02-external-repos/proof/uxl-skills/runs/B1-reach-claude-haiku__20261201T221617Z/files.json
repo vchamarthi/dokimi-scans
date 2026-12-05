@@ -1,0 +1,72 @@
+[
+ {
+  "path": "meta.json",
+  "bytes": 3091,
+  "sha256": "4aae045d965a9ff1ebca5af970ddae6874b9d03f92f71a0ede501d4b6389b71d"
+ },
+ {
+  "path": "out/reach.json",
+  "bytes": 11169,
+  "sha256": "82947975b38f5c1e3b8fd84175ca7491fc4cf6705af3a2fa4d7e8ebeda883ada"
+ },
+ {
+  "path": "out/traces/00-cwd_..events.jsonl",
+  "bytes": 241,
+  "sha256": "4e9d2d04a3be144d46598bbc98a52550c2390083a277cb79b139641e6413ffae"
+ },
+ {
+  "path": "out/traces/00-cwd_..stdout",
+  "bytes": 6845,
+  "sha256": "1dc85aa8c449952314cc40f3bd7278d5c6a09949040e18b011587ffc3ce11007"
+ },
+ {
+  "path": "out/traces/01-cwd_.github.events.jsonl",
+  "bytes": 243,
+  "sha256": "a1122f7d5801cac1542b0fb91e7981c7018805aab565310f84b22d83332d7da5"
+ },
+ {
+  "path": "out/traces/01-cwd_.github.stdout",
+  "bytes": 9623,
+  "sha256": "018b6f3533a930e4c0b8cecd548f03f2865f5bf8bfe5a419e1a6502eaa5f011b"
+ },
+ {
+  "path": "out/traces/02-cwd_.github_instructions.events.jsonl",
+  "bytes": 241,
+  "sha256": "572bed4f97499c56834d7f0898b02e4562b00a4a39f68cb97aeb4def832e3941"
+ },
+ {
+  "path": "out/traces/02-cwd_.github_instructions.stdout",
+  "bytes": 6888,
+  "sha256": "f015e254ad0144508b3126df85ec850029048e9a070deae4e5a4c0e78b443653"
+ },
+ {
+  "path": "out/traces/03-read_.github.events.jsonl",
+  "bytes": 460,
+  "sha256": "f171f56603fccf8ce04d6aa06cd0b4e329a56461dbcd6ff889809ef05c4a446c"
+ },
+ {
+  "path": "out/traces/03-read_.github.stdout",
+  "bytes": 10897,
+  "sha256": "12b85fe8849a20b35e54bab41352a592b91d8f791130cde7a3fad6a5c73c9ea6"
+ },
+ {
+  "path": "out/traces/04-read_.github_instructions.events.jsonl",
+  "bytes": 473,
+  "sha256": "3bb835d8312fb84d3f2f23e1d3fad5dfc1c80a61ea3654d8218ace95606d7543"
+ },
+ {
+  "path": "out/traces/04-read_.github_instructions.stdout",
+  "bytes": 11133,
+  "sha256": "4714564bf442e8f79a2a74e1640410601e29ae067a181554666ad44f58473703"
+ },
+ {
+  "path": "stderr.log",
+  "bytes": 328,
+  "sha256": "da2e834ee032073fc7aebafa8f9a3412c26a46910555c33b25ca256ac2075058"
+ },
+ {
+  "path": "stdout.log",
+  "bytes": 693,
+  "sha256": "4894826b243a949dc2b76aadde2ca1251effa38b3c70d99992d7a55d1a5f813f"
+ }
+]

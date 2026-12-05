@@ -1,0 +1,128 @@
+{
+  "schema_version": "cli_output.v1",
+  "kind": "catalog formats",
+  "run_id": "20261202T220118Z-143d0f32",
+  "status": "complete",
+  "verdict": null,
+  "reason": null,
+  "error": null,
+  "summary": {
+    "dokimi_version": "0.2.0"
+  },
+  "subjects": [],
+  "artifacts": null,
+  "cost": {
+    "spent_usd": 0.0,
+    "cap_usd": null,
+    "remaining_usd": null,
+    "estimate_kind": null,
+    "calls": 0,
+    "priced": null
+  },
+  "limits": [],
+  "next": [],
+  "data": {
+    "root": "/tmp/task5/microsoft__typescript-skills",
+    "summary": {
+      "claude-plugin": {
+        "n": 1,
+        "loadable": 0,
+        "with_problems": 0,
+        "selected_by": {
+          "install": 1
+        },
+        "hosts": {}
+      },
+      "agent-skill": {
+        "n": 6,
+        "loadable": 6,
+        "with_problems": 0,
+        "selected_by": {
+          "description": 6
+        },
+        "hosts": {}
+      }
+    },
+    "packages": [
+      {
+        "path": "plugins/typescript/.claude-plugin/plugin.json",
+        "format": "claude-plugin",
+        "name": "typescript",
+        "selected_by": "install",
+        "loadable": false,
+        "host": null,
+        "description_chars": 99,
+        "problems": [],
+        "details": {
+          "skills": 6
+        }
+      },
+      {
+        "path": "plugins/typescript/skills/typescript-build-references/SKILL.md",
+        "format": "agent-skill",
+        "name": "typescript-build-references",
+        "selected_by": "description",
+        "loadable": true,
+        "host": null,
+        "description_chars": 426,
+        "problems": [],
+        "details": {}
+      },
+      {
+        "path": "plugins/typescript/skills/typescript-project-setup/SKILL.md",
+        "format": "agent-skill",
+        "name": "typescript-project-setup",
+        "selected_by": "description",
+        "loadable": true,
+        "host": null,
+        "description_chars": 38,
+        "problems": [],
+        "details": {}
+      },
+      {
+        "path": "plugins/typescript/skills/typescript-publish-types/SKILL.md",
+        "format": "agent-skill",
+        "name": "typescript-publish-types",
+        "selected_by": "description",
+        "loadable": true,
+        "host": null,
+        "description_chars": 274,
+        "problems": [],
+        "details": {}
+      },
+      {
+        "path": "plugins/typescript/skills/typescript-report-issue/SKILL.md",
+        "format": "agent-skill",
+        "name": "typescript-report-issue",
+        "selected_by": "description",
+        "loadable": true,
+        "host": null,
+        "description_chars": 57,
+        "problems": [],
+        "details": {}
+      },
+      {
+        "path": "plugins/typescript/skills/typescript-strict/SKILL.md",
+        "format": "agent-skill",
+        "name": "typescript-strict",
+        "selected_by": "description",
+        "loadable": true,
+        "host": null,
+        "description_chars": 309,
+        "problems": [],
+        "details": {}
+      },
+      {
+        "path": "plugins/typescript/skills/typescript-update/SKILL.md",
+        "format": "agent-skill",
+        "name": "typescript-update",
+        "selected_by": "description",
+        "loadable": true,
+        "host": null,
+        "description_chars": 153,
+        "problems": [],
+        "details": {}
+      }
+    ]
+  }
+}

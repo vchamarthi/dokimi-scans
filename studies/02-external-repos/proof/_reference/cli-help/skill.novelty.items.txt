@@ -1,0 +1,12 @@
+usage: dokimi skill novelty items [-h] --probes PROBES [PROBES ...]
+                                  [--arm ARM] [--out OUT]
+
+options:
+  -h, --help            show this help message and exit
+  --probes PROBES [PROBES ...]
+                        probes.json files from `skill novelty probe`, one per
+                        model. Point-biserial discrimination needs at least
+                        three, since the models are the respondents
+  --arm ARM             Arm to score discrimination and check probe-kind
+                        agreement in (default: the artifact arm)
+  --out OUT

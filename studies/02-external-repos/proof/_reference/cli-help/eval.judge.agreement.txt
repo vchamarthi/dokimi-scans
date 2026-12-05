@@ -1,0 +1,44 @@
+usage: dokimi eval judge agreement [-h] --answers ANSWERS [--judges JUDGES]
+                                   [--checklist CHECKLIST]
+                                   [--pairwise PAIRWISE] [--validity VALIDITY]
+                                   [--require-validated]
+                                   [--questions QUESTIONS] [--grounded]
+                                   [--both] [--no-stored] [--product PRODUCT]
+                                   [--baseline-arm BASELINE_ARM]
+                                   [--judge-temperature JUDGE_TEMPERATURE]
+                                   [--concurrency CONCURRENCY] [--strict]
+                                   [--out OUTPUT]
+
+options:
+  -h, --help            show this help message and exit
+  --answers ANSWERS     Arms output JSON (arms run --out)
+  --judges JUDGES       Comma-separated provider/model judges to re-score
+                        with, e.g. amazon-bedrock/us.anthropic.claude-
+                        haiku-5-5,amazon-bedrock/openai.gpt-oss-120b-1:0
+  --checklist CHECKLIST
+                        An `eval score checklist` JSON to include as a
+                        coverage measure (repeatable)
+  --pairwise PAIRWISE   An `eval score pairwise` JSON to include as a measure
+                        (repeatable)
+  --validity VALIDITY   An `eval judge validate` JSON; that judge's measures
+                        are marked PASS/FAIL and a FAILed judge does not vote
+                        in the verdict (repeatable)
+  --require-validated   Only judges that PASSED a --validity gate vote in the
+                        verdict
+  --questions QUESTIONS
+                        Questions JSON; needed for --grounded
+  --grounded            Re-score against each question's expected_topics as
+                        ground truth
+  --both                With --grounded, keep the ungrounded score as a
+                        measure too
+  --no-stored           Leave out the scores the arms run itself recorded
+  --product PRODUCT     Library name (default: read from answers file)
+  --baseline-arm BASELINE_ARM
+  --judge-temperature JUDGE_TEMPERATURE
+                        Judge sampling temperature, recorded as
+                        judge_temperature in the output
+  --concurrency CONCURRENCY
+  --strict              Exit 4 when an arm is JUDGE-DEPENDENT; exit 3 when an
+                        arm is NOT MEASURED or no arm was compared
+  --out OUTPUT          Output JSON (default: <answers>_crossjudge.json);
+                        Markdown written next to it

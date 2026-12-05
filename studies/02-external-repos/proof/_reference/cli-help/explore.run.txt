@@ -1,0 +1,26 @@
+usage: dokimi explore run [-h] [--tasks TASKS] [--all]
+                          [--tasks-root TASKS_ROOT] [--repo-root REPO_ROOT]
+                          [--arm ARM] [--baseline-arm BASELINE_ARM]
+                          [--model MODEL] [--out-dir OUTPUT_DIR]
+                          [--out OUT_JSON] [--out-md OUT_MD]
+
+options:
+  -h, --help            show this help message and exit
+  --tasks TASKS         Comma-separated task ids
+  --all                 Run every discovered task
+  --tasks-root TASKS_ROOT
+                        Directory of exploration task YAML files (default:
+                        data/explore_tasks of a source checkout; an installed
+                        package has none and needs this flag)
+  --repo-root REPO_ROOT
+                        Tree a task is scored against when its YAML omits
+                        repo_root: (default: the dokimi source checkout, which
+                        is only right for the self-dogfooding tasks bundled
+                        there; an installed package needs this flag)
+  --arm ARM             Arm: oracle, empty, command:<template>; repeatable or
+                        comma-separated (default: oracle,empty)
+  --baseline-arm BASELINE_ARM
+  --model MODEL
+  --out-dir OUTPUT_DIR
+  --out OUT_JSON
+  --out-md OUT_MD       Also render a Markdown report

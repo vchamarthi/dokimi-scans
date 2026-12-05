@@ -1,0 +1,17 @@
+[
+ {
+  "path": "meta.json",
+  "bytes": 3181,
+  "sha256": "12fa707169d5866ed292668fcd37ee78c2681dc22695ad26c7957938e004f983"
+ },
+ {
+  "path": "stderr.log",
+  "bytes": 156,
+  "sha256": "7cb94514c9512267624c78f45f44ca295492996271e83d8b71672a477edf035b"
+ },
+ {
+  "path": "stdout.log",
+  "bytes": 0,
+  "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+ }
+]

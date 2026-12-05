@@ -1,0 +1,176 @@
+{
+  "schema_version": "cli_output.v1",
+  "kind": "catalog check",
+  "run_id": "20261202T220127Z-5f22c1ae",
+  "status": "complete",
+  "verdict": "pass",
+  "reason": null,
+  "error": null,
+  "summary": {
+    "dokimi_version": "0.2.0",
+    "skills": {
+      "ok": 1,
+      "warn": 1,
+      "error": 0,
+      "skipped": 0
+    },
+    "tasks": 0
+  },
+  "subjects": [
+    {
+      "subject": "supabase",
+      "verdict": "pass",
+      "findings": []
+    },
+    {
+      "subject": "supabase-postgres-best-practices",
+      "verdict": "pass",
+      "findings": [
+        {
+          "level": "warn",
+          "code": "bundle-file-unreferenced",
+          "message": "29 of 31 bundled scripts and documents are never named in SKILL.md or a document it names (references/advanced-full-text-search.md, references/advanced-jsonb-indexing.md, references/conn-idle-timeout.md, ...); no document names them. Name each one where it is used, or remove it",
+          "file": "skills/supabase-postgres-best-practices/SKILL.md"
+        }
+      ]
+    }
+  ],
+  "artifacts": null,
+  "cost": {
+    "spent_usd": 0.0,
+    "cap_usd": null,
+    "remaining_usd": null,
+    "estimate_kind": null,
+    "calls": 0,
+    "priced": null
+  },
+  "limits": [],
+  "next": [],
+  "data": {
+    "root": "/tmp/task5/supabase__agent-skills",
+    "skills": [
+      {
+        "name": "supabase",
+        "manifest_status": null,
+        "path": "/tmp/task5/supabase__agent-skills/skills/supabase",
+        "relpath": "skills/supabase",
+        "nested_in": null,
+        "state": "ok",
+        "error": null,
+        "disable_model_invocation": false,
+        "content_sha256": "697e0e949f97621c6fc1784169eb3ccbf673747d6bb8299a52962d3d84d93dc6",
+        "skill_sha256": "69cbff7220789071548178026b3ae58349314222fc92644cf6b250713fec061e",
+        "dokimi_version": "0.2.0",
+        "duplicate_of": null,
+        "listing_chars": 798,
+        "listing": {
+          "description": "Use when doing ANY task involving Supabase. Triggers: Supabase products (Database, Auth, Edge Functions, Realtime, Storage, Vectors, Cron, Queues); client libraries and SSR integrations (supabase-js, @supabase/ssr) in Next.js, React, SvelteKit, Astro, Remix; auth issues (login, logout, sessions, JWT, cookies, getSession, getUser, getClaims, RLS); Supabase CLI or MCP server; schema changes, migrations, declarative schemas, security audits, Postgres extensions (pg_graphql, pg_cron, pg_vector); debugging and troubleshooting errors or unexpected behavior on Supabase projects (HTTP errors, Postgres errors, RLS surprises, permission denied, schema cache issues, timeouts, Edge Function crashes, Realtime drops, Storage failures) and reading or querying logs (Logs Explorer, ClickHouse).",
+          "source": "frontmatter",
+          "description_chars": 788,
+          "listing_chars": 796
+        },
+        "listing_name": "supabase",
+        "ignored": [],
+        "findings": []
+      },
+      {
+        "name": "supabase-postgres-best-practices",
+        "manifest_status": null,
+        "path": "/tmp/task5/supabase__agent-skills/skills/supabase-postgres-best-practices",
+        "relpath": "skills/supabase-postgres-best-practices",
+        "nested_in": null,
+        "state": "warn",
+        "error": null,
+        "disable_model_invocation": false,
+        "content_sha256": "ad65e776f45e761bafc609d3f506c77c1032225aa65e0c4c02f241b8071e5855",
+        "skill_sha256": "46faf7d5c1a79e55f03ff7316f11d9cbf734be68f7beafe0d095ee3c16d122fd",
+        "dokimi_version": "0.2.0",
+        "duplicate_of": null,
+        "listing_chars": 868,
+        "listing": {
+          "description": "Postgres best practices maintained by Supabase, for Postgres running anywhere. Load this skill BEFORE writing or changing anything that lives in a Postgres database: creating or altering tables and columns (including choosing column types), schema design, migrations and declarative schema files, RLS policies and the tests that verify them, indexes, triggers, database functions, queues and scheduled jobs (pg_cron, pgmq), vector/semantic search (pgvector), and restoring dumps (pg_restore) or importing data. Also load it when diagnosing slow queries, high CPU, timeouts, EXPLAIN plans, connection exhaustion, locking, bloat, or rows visible to the wrong user or tenant. This is not just a performance guide \u2014 schema, migration, security, and SQL authoring tasks need these rules too, even for a one-column change or a single query.",
+          "source": "frontmatter",
+          "description_chars": 834,
+          "listing_chars": 866
+        },
+        "listing_name": "supabase-postgres-best-practices",
+        "ignored": [],
+        "findings": [
+          {
+            "level": "warn",
+            "code": "bundle-file-unreferenced",
+            "message": "29 of 31 bundled scripts and documents are never named in SKILL.md or a document it names (references/advanced-full-text-search.md, references/advanced-jsonb-indexing.md, references/conn-idle-timeout.md, ...); no document names them. Name each one where it is used, or remove it"
+          }
+        ]
+      }
+    ],
+    "tasks": [],
+    "rates": {
+      "repos": 1,
+      "skills": 2,
+      "states": {
+        "ok": {
+          "skills": 1,
+          "rate": 0.5,
+          "repo_rate": 0.5
+        },
+        "warn": {
+          "skills": 1,
+          "rate": 0.5,
+          "repo_rate": 0.5
+        },
+        "error": {
+          "skills": 0,
+          "rate": 0.0,
+          "repo_rate": 0.0
+        },
+        "skipped": {
+          "skills": 0,
+          "rate": 0.0,
+          "repo_rate": 0.0
+        },
+        "not_checked": {
+          "skills": 0,
+          "rate": 0.0,
+          "repo_rate": 0.0
+        }
+      },
+      "codes": {
+        "bundle-file-unreferenced": {
+          "skills": 1,
+          "rate": 0.5,
+          "repo_rate": 0.5
+        }
+      }
+    },
+    "listing": {
+      "chars": 1666
+    },
+    "granularity": {
+      "hints_only": true,
+      "skills": 2,
+      "thresholds": {
+        "description_cosine_strong": 0.4,
+        "description_cosine_min": 0.2,
+        "trigger_vocab_jaccard_min": 0.15,
+        "trigger_jaccard_min": 0.6,
+        "trigger_min_words": 3,
+        "body_shingle_words": 8,
+        "body_jaccard_min": 0.15,
+        "section_min_words": 40,
+        "section_jaccard_min": 0.5,
+        "section_link_cosine": 0.1,
+        "code_min_lines": 3,
+        "code_shingle_tokens": 4,
+        "code_jaccard_min": 0.6,
+        "long_body_chars": 12000,
+        "disjoint_when_min": 3,
+        "split_min_signals": 2,
+        "merge_min_signals": 1
+      },
+      "merge": [],
+      "split": [],
+      "next": null
+    }
+  }
+}

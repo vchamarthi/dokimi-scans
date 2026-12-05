@@ -1,0 +1,3334 @@
+{
+  "schema_version": "cli_output.v1",
+  "kind": "repo scan",
+  "run_id": "20261201T195626Z-11f9fc6d",
+  "status": "complete",
+  "verdict": null,
+  "reason": null,
+  "error": null,
+  "summary": {
+    "dokimi_version": "0.2.0",
+    "claims": {
+      "ok": 299,
+      "unresolved": 7,
+      "fail": 0,
+      "total": 306
+    },
+    "files": 9,
+    "adapters": "cmake, pytest, pre-commit"
+  },
+  "subjects": [
+    {
+      "subject": ".github/AGENTS.md",
+      "verdict": null,
+      "findings": [
+        {
+          "level": "warn",
+          "code": "scan-warning",
+          "message": "guidance glob matches no file: **/CLAUDE.md",
+          "file": null,
+          "line": null
+        },
+        {
+          "level": "warn",
+          "code": "scan-warning",
+          "message": "guidance glob matches no file: .github/copilot-instructions.md",
+          "file": null,
+          "line": null
+        },
+        {
+          "level": "warn",
+          "code": "scan-warning",
+          "message": "guidance glob matches no file: .github/instructions/*.md",
+          "file": null,
+          "line": null
+        }
+      ]
+    },
+    {
+      "subject": "AGENTS.md",
+      "verdict": null,
+      "findings": []
+    },
+    {
+      "subject": "benchmarks/AGENTS.md",
+      "verdict": null,
+      "findings": []
+    },
+    {
+      "subject": "doc/AGENTS.md",
+      "verdict": null,
+      "findings": []
+    },
+    {
+      "subject": "dpnp/AGENTS.md",
+      "verdict": null,
+      "findings": []
+    },
+    {
+      "subject": "dpnp/backend/AGENTS.md",
+      "verdict": null,
+      "findings": []
+    },
+    {
+      "subject": "dpnp/libtensor/AGENTS.md",
+      "verdict": null,
+      "findings": []
+    },
+    {
+      "subject": "dpnp/tensor/AGENTS.md",
+      "verdict": null,
+      "findings": []
+    },
+    {
+      "subject": "dpnp/tests/AGENTS.md",
+      "verdict": null,
+      "findings": []
+    }
+  ],
+  "artifacts": null,
+  "cost": {
+    "spent_usd": 0.0,
+    "cap_usd": null,
+    "remaining_usd": null,
+    "estimate_kind": null,
+    "calls": 0,
+    "priced": null
+  },
+  "limits": [],
+  "next": [
+    {
+      "argv": [
+        "dokimi",
+        "repo",
+        "budget",
+        "<checkouts>/dpnp"
+      ],
+      "why": "Count the characters of guidance this source loads at the start of a session.",
+      "spends": false,
+      "est_usd": 0,
+      "kind": "sequence"
+    }
+  ],
+  "data": {
+    "schema_version": "repo_readiness.v1",
+    "run_id": "20261201T195626Z-11f9fc6d",
+    "dokimi_version": "0.2.0",
+    "repo": {
+      "id": "dpnp",
+      "tree": "<checkouts>/dpnp",
+      "sha": null,
+      "manifest": "<default>"
+    },
+    "files": [
+      ".github/AGENTS.md",
+      "AGENTS.md",
+      "benchmarks/AGENTS.md",
+      "doc/AGENTS.md",
+      "dpnp/AGENTS.md",
+      "dpnp/backend/AGENTS.md",
+      "dpnp/libtensor/AGENTS.md",
+      "dpnp/tensor/AGENTS.md",
+      "dpnp/tests/AGENTS.md"
+    ],
+    "adapters": [
+      "cmake",
+      "pytest",
+      "pre-commit"
+    ],
+    "adapters_detected": true,
+    "counts": {
+      "ok": 299,
+      "unresolved": 7,
+      "fail": 0,
+      "total": 306
+    },
+    "by_source": {
+      "framework": {
+        "ok": 299,
+        "unresolved": 7,
+        "fail": 0,
+        "total": 306
+      },
+      "repository": null
+    },
+    "by_kind": {
+      "identifier": {
+        "ok": 80,
+        "unresolved": 0,
+        "fail": 0,
+        "total": 80
+      },
+      "link": {
+        "ok": 8,
+        "unresolved": 0,
+        "fail": 0,
+        "total": 8
+      },
+      "path": {
+        "ok": 199,
+        "unresolved": 7,
+        "fail": 0,
+        "total": 206
+      },
+      "pytest_module": {
+        "ok": 3,
+        "unresolved": 0,
+        "fail": 0,
+        "total": 3
+      },
+      "pytest_path": {
+        "ok": 3,
+        "unresolved": 0,
+        "fail": 0,
+        "total": 3
+      },
+      "python_versions": {
+        "ok": 1,
+        "unresolved": 0,
+        "fail": 0,
+        "total": 1
+      },
+      "script_path": {
+        "ok": 5,
+        "unresolved": 0,
+        "fail": 0,
+        "total": 5
+      }
+    },
+    "by_file": {
+      ".github/AGENTS.md": {
+        "ok": 26,
+        "unresolved": 0,
+        "fail": 0,
+        "total": 26
+      },
+      "AGENTS.md": {
+        "ok": 55,
+        "unresolved": 4,
+        "fail": 0,
+        "total": 59
+      },
+      "benchmarks/AGENTS.md": {
+        "ok": 6,
+        "unresolved": 0,
+        "fail": 0,
+        "total": 6
+      },
+      "doc/AGENTS.md": {
+        "ok": 21,
+        "unresolved": 2,
+        "fail": 0,
+        "total": 23
+      },
+      "dpnp/AGENTS.md": {
+        "ok": 52,
+        "unresolved": 0,
+        "fail": 0,
+        "total": 52
+      },
+      "dpnp/backend/AGENTS.md": {
+        "ok": 10,
+        "unresolved": 0,
+        "fail": 0,
+        "total": 10
+      },
+      "dpnp/libtensor/AGENTS.md": {
+        "ok": 63,
+        "unresolved": 0,
+        "fail": 0,
+        "total": 63
+      },
+      "dpnp/tensor/AGENTS.md": {
+        "ok": 28,
+        "unresolved": 1,
+        "fail": 0,
+        "total": 29
+      },
+      "dpnp/tests/AGENTS.md": {
+        "ok": 38,
+        "unresolved": 0,
+        "fail": 0,
+        "total": 38
+      }
+    },
+    "static": null,
+    "typecheck": null,
+    "warnings": [
+      "guidance glob matches no file: **/CLAUDE.md",
+      "guidance glob matches no file: .github/copilot-instructions.md",
+      "guidance glob matches no file: .github/instructions/*.md"
+    ],
+    "incomplete": false,
+    "incomplete_reasons": [],
+    "scan_config": {
+      "source": null,
+      "identifiers": "unresolved",
+      "identifiers_demoted": 0,
+      "ignore": [],
+      "errors": []
+    },
+    "claims": [
+      {
+        "file": ".github/AGENTS.md",
+        "line": 4,
+        "kind": "path",
+        "claim": "zizmor.yml",
+        "status": "ok_basename",
+        "why": "bare name; 1 match(es), e.g. .github/workflows/zizmor.yml",
+        "ctx": "These keep zizmor (`zizmor.yml`, fails on medium or higher findings) and the OpenSSF Scorecard clean.",
+        "source": "framework"
+      },
+      {
+        "file": ".github/AGENTS.md",
+        "line": 7,
+        "kind": "path",
+        "claim": "actions/checkout",
+        "status": "ok",
+        "why": "used by .github/workflows/build-sphinx.yml",
+        "ctx": "- Every `actions/checkout` sets `persist-credentials: false`.",
+        "source": "framework"
+      },
+      {
+        "file": ".github/AGENTS.md",
+        "line": 11,
+        "kind": "path",
+        "claim": ".github/actions/setup-miniconda",
+        "status": "ok",
+        "why": ".github/actions/setup-miniconda",
+        "ctx": "- Set up conda with the local `.github/actions/setup-miniconda` action, which retries a failed setup once, instead of calling `conda-incubator/setup-miniconda` directly; a job that checks dpnp out int",
+        "source": "framework"
+      },
+      {
+        "file": ".github/AGENTS.md",
+        "line": 11,
+        "kind": "path",
+        "claim": "conda-incubator/setup-miniconda",
+        "status": "ok",
+        "why": "used by .github/actions/setup-miniconda/action.yml",
+        "ctx": "- Set up conda with the local `.github/actions/setup-miniconda` action, which retries a failed setup once, instead of calling `conda-incubator/setup-miniconda` directly; a job that checks dpnp out int",
+        "source": "framework"
+      },
+      {
+        "file": ".github/AGENTS.md",
+        "line": 11,
+        "kind": "path",
+        "claim": "./source/.github/actions/setup-miniconda",
+        "status": "ok",
+        "why": "used by .github/workflows/conda-build-test.yml",
+        "ctx": "- Set up conda with the local `.github/actions/setup-miniconda` action, which retries a failed setup once, instead of calling `conda-incubator/setup-miniconda` directly; a job that checks dpnp out int",
+        "source": "framework"
+      },
+      {
+        "file": ".github/AGENTS.md",
+        "line": 12,
+        "kind": "path",
+        "claim": "workflows/array-api-skips.txt",
+        "status": "ok",
+        "why": ".github/workflows/array-api-skips.txt",
+        "ctx": "- `workflows/array-api-skips.txt` lists array-api-tests node IDs skipped by the conformance job; precede each with a comment naming the upstream issue.",
+        "source": "framework"
+      },
+      {
+        "file": ".github/AGENTS.md",
+        "line": 13,
+        "kind": "path",
+        "claim": "bump-sycl-deps.yml",
+        "status": "ok_basename",
+        "why": "bare name; 1 match(es), e.g. .github/workflows/bump-sycl-deps.yml",
+        "ctx": "- `bump-sycl-deps.yml` rewrites the `DRIVER_PATH`, `OCLCPUEXP_FN`, `TBB_URL`, `TBB_INSTALL_DIR` and `TBB_FN` pins in `.github/sycl-build-deps.env` with `sed`, and `os-llvm-sycl-build.yml` reads exactl",
+        "source": "framework"
+      },
+      {
+        "file": ".github/AGENTS.md",
+        "line": 13,
+        "kind": "identifier",
+        "claim": "DRIVER_PATH",
+        "status": "ok",
+        "why": "`DRIVER_PATH` found in tracked non-doc files",
+        "ctx": "- `bump-sycl-deps.yml` rewrites the `DRIVER_PATH`, `OCLCPUEXP_FN`, `TBB_URL`, `TBB_INSTALL_DIR` and `TBB_FN` pins in `.github/sycl-build-deps.env` with `sed`, and `os-llvm-sycl-build.yml` reads exactl",
+        "source": "framework"
+      },
+      {
+        "file": ".github/AGENTS.md",
+        "line": 13,
+        "kind": "identifier",
+        "claim": "OCLCPUEXP_FN",
+        "status": "ok",
+        "why": "`OCLCPUEXP_FN` found in tracked non-doc files",
+        "ctx": "- `bump-sycl-deps.yml` rewrites the `DRIVER_PATH`, `OCLCPUEXP_FN`, `TBB_URL`, `TBB_INSTALL_DIR` and `TBB_FN` pins in `.github/sycl-build-deps.env` with `sed`, and `os-llvm-sycl-build.yml` reads exactl",
+        "source": "framework"
+      },
+      {
+        "file": ".github/AGENTS.md",
+        "line": 13,
+        "kind": "identifier",
+        "claim": "TBB_URL",
+        "status": "ok",
+        "why": "`TBB_URL` found in tracked non-doc files",
+        "ctx": "- `bump-sycl-deps.yml` rewrites the `DRIVER_PATH`, `OCLCPUEXP_FN`, `TBB_URL`, `TBB_INSTALL_DIR` and `TBB_FN` pins in `.github/sycl-build-deps.env` with `sed`, and `os-llvm-sycl-build.yml` reads exactl",
+        "source": "framework"
+      },
+      {
+        "file": ".github/AGENTS.md",
+        "line": 13,
+        "kind": "identifier",
+        "claim": "TBB_INSTALL_DIR",
+        "status": "ok",
+        "why": "`TBB_INSTALL_DIR` found in tracked non-doc files",
+        "ctx": "- `bump-sycl-deps.yml` rewrites the `DRIVER_PATH`, `OCLCPUEXP_FN`, `TBB_URL`, `TBB_INSTALL_DIR` and `TBB_FN` pins in `.github/sycl-build-deps.env` with `sed`, and `os-llvm-sycl-build.yml` reads exactl",
+        "source": "framework"
+      },
+      {
+        "file": ".github/AGENTS.md",
+        "line": 13,
+        "kind": "identifier",
+        "claim": "TBB_FN",
+        "status": "ok",
+        "why": "`TBB_FN` found in tracked non-doc files",
+        "ctx": "- `bump-sycl-deps.yml` rewrites the `DRIVER_PATH`, `OCLCPUEXP_FN`, `TBB_URL`, `TBB_INSTALL_DIR` and `TBB_FN` pins in `.github/sycl-build-deps.env` with `sed`, and `os-llvm-sycl-build.yml` reads exactl",
+        "source": "framework"
+      },
+      {
+        "file": ".github/AGENTS.md",
+        "line": 13,
+        "kind": "path",
+        "claim": ".github/sycl-build-deps.env",
+        "status": "ok",
+        "why": ".github/sycl-build-deps.env",
+        "ctx": "- `bump-sycl-deps.yml` rewrites the `DRIVER_PATH`, `OCLCPUEXP_FN`, `TBB_URL`, `TBB_INSTALL_DIR` and `TBB_FN` pins in `.github/sycl-build-deps.env` with `sed`, and `os-llvm-sycl-build.yml` reads exactl",
+        "source": "framework"
+      },
+      {
+        "file": ".github/AGENTS.md",
+        "line": 13,
+        "kind": "path",
+        "claim": "os-llvm-sycl-build.yml",
+        "status": "ok_basename",
+        "why": "bare name; 1 match(es), e.g. .github/workflows/os-llvm-sycl-build.yml",
+        "ctx": "- `bump-sycl-deps.yml` rewrites the `DRIVER_PATH`, `OCLCPUEXP_FN`, `TBB_URL`, `TBB_INSTALL_DIR` and `TBB_FN` pins in `.github/sycl-build-deps.env` with `sed`, and `os-llvm-sycl-build.yml` reads exactl",
+        "source": "framework"
+      },
+      {
+        "file": ".github/AGENTS.md",
+        "line": 14,
+        "kind": "path",
+        "claim": "build-sphinx.yml",
+        "status": "ok_basename",
+        "why": "bare name; 1 match(es), e.g. .github/workflows/build-sphinx.yml",
+        "ctx": "- Every write to `gh-pages` (`build-sphinx.yml`, `prune-pr-docs.yml`) goes through `.github/scripts/update_gh_pages.sh`, which retries a push rejected by a concurrent writer; don't push to `gh-pages` ",
+        "source": "framework"
+      },
+      {
+        "file": ".github/AGENTS.md",
+        "line": 14,
+        "kind": "path",
+        "claim": "prune-pr-docs.yml",
+        "status": "ok_basename",
+        "why": "bare name; 1 match(es), e.g. .github/workflows/prune-pr-docs.yml",
+        "ctx": "- Every write to `gh-pages` (`build-sphinx.yml`, `prune-pr-docs.yml`) goes through `.github/scripts/update_gh_pages.sh`, which retries a push rejected by a concurrent writer; don't push to `gh-pages` ",
+        "source": "framework"
+      },
+      {
+        "file": ".github/AGENTS.md",
+        "line": 14,
+        "kind": "path",
+        "claim": ".github/scripts/update_gh_pages.sh",
+        "status": "ok",
+        "why": ".github/scripts/update_gh_pages.sh",
+        "ctx": "- Every write to `gh-pages` (`build-sphinx.yml`, `prune-pr-docs.yml`) goes through `.github/scripts/update_gh_pages.sh`, which retries a push rejected by a concurrent writer; don't push to `gh-pages` ",
+        "source": "framework"
+      },
+      {
+        "file": ".github/AGENTS.md",
+        "line": 15,
+        "kind": "path",
+        "claim": "dependabot.yml",
+        "status": "ok",
+        "why": ".github/dependabot.yml",
+        "ctx": "- Dependabot (`dependabot.yml`) bumps actions, `environments/` pins and pre-commit hooks weekly with a 7-day cooldown. After a `dpctl` release it opens a PR that raises the `dpctl` floor in `environme",
+        "source": "framework"
+      },
+      {
+        "file": ".github/AGENTS.md",
+        "line": 15,
+        "kind": "path",
+        "claim": "environments/",
+        "status": "ok",
+        "why": "environments",
+        "ctx": "- Dependabot (`dependabot.yml`) bumps actions, `environments/` pins and pre-commit hooks weekly with a 7-day cooldown. After a `dpctl` release it opens a PR that raises the `dpctl` floor in `environme",
+        "source": "framework"
+      },
+      {
+        "file": ".github/AGENTS.md",
+        "line": 15,
+        "kind": "path",
+        "claim": "environments/dpctl_pkg.txt",
+        "status": "ok",
+        "why": "environments/dpctl_pkg.txt",
+        "ctx": "- Dependabot (`dependabot.yml`) bumps actions, `environments/` pins and pre-commit hooks weekly with a 7-day cooldown. After a `dpctl` release it opens a PR that raises the `dpctl` floor in `environme",
+        "source": "framework"
+      },
+      {
+        "file": ".github/AGENTS.md",
+        "line": 15,
+        "kind": "path",
+        "claim": "pyproject.toml",
+        "status": "ok",
+        "why": "pyproject.toml",
+        "ctx": "- Dependabot (`dependabot.yml`) bumps actions, `environments/` pins and pre-commit hooks weekly with a 7-day cooldown. After a `dpctl` release it opens a PR that raises the `dpctl` floor in `environme",
+        "source": "framework"
+      },
+      {
+        "file": ".github/AGENTS.md",
+        "line": 15,
+        "kind": "path",
+        "claim": "environments/dpctl_pkg.{txt,yml}",
+        "status": "ok",
+        "why": "glob environments/dpctl_pkg.* -> e.g. environments/dpctl_pkg.txt",
+        "ctx": "- Dependabot (`dependabot.yml`) bumps actions, `environments/` pins and pre-commit hooks weekly with a 7-day cooldown. After a `dpctl` release it opens a PR that raises the `dpctl` floor in `environme",
+        "source": "framework"
+      },
+      {
+        "file": ".github/AGENTS.md",
+        "line": 15,
+        "kind": "path",
+        "claim": "conda-recipe/meta.yaml",
+        "status": "ok",
+        "why": "conda-recipe/meta.yaml",
+        "ctx": "- Dependabot (`dependabot.yml`) bumps actions, `environments/` pins and pre-commit hooks weekly with a 7-day cooldown. After a `dpctl` release it opens a PR that raises the `dpctl` floor in `environme",
+        "source": "framework"
+      },
+      {
+        "file": ".github/AGENTS.md",
+        "line": 15,
+        "kind": "path",
+        "claim": "conda-recipe/rattler_recipe.yaml",
+        "status": "ok",
+        "why": "conda-recipe/rattler_recipe.yaml",
+        "ctx": "- Dependabot (`dependabot.yml`) bumps actions, `environments/` pins and pre-commit hooks weekly with a 7-day cooldown. After a `dpctl` release it opens a PR that raises the `dpctl` floor in `environme",
+        "source": "framework"
+      },
+      {
+        "file": ".github/AGENTS.md",
+        "line": 15,
+        "kind": "path",
+        "claim": "pyproject.toml",
+        "status": "ok",
+        "why": "pyproject.toml",
+        "ctx": "- Dependabot (`dependabot.yml`) bumps actions, `environments/` pins and pre-commit hooks weekly with a 7-day cooldown. After a `dpctl` release it opens a PR that raises the `dpctl` floor in `environme",
+        "source": "framework"
+      },
+      {
+        "file": ".github/AGENTS.md",
+        "line": 15,
+        "kind": "path",
+        "claim": "conda-recipe-cf/meta.yaml",
+        "status": "ok",
+        "why": "conda-recipe-cf/meta.yaml",
+        "ctx": "- Dependabot (`dependabot.yml`) bumps actions, `environments/` pins and pre-commit hooks weekly with a 7-day cooldown. After a `dpctl` release it opens a PR that raises the `dpctl` floor in `environme",
+        "source": "framework"
+      },
+      {
+        "file": "AGENTS.md",
+        "line": 3,
+        "kind": "path",
+        "claim": "doc/reference/array_api.rst",
+        "status": "ok",
+        "why": "doc/reference/array_api.rst",
+        "ctx": "dpnp is a NumPy-compatible array library for SYCL devices. Its main namespace, `dpnp.fft` and `dpnp.linalg` also conform to the Python Array API standard (2025.12, `doc/reference/array_api.rst`). The ",
+        "source": "framework"
+      },
+      {
+        "file": "AGENTS.md",
+        "line": 3,
+        "kind": "path",
+        "claim": "dpnp/",
+        "status": "ok",
+        "why": "dpnp",
+        "ctx": "dpnp is a NumPy-compatible array library for SYCL devices. Its main namespace, `dpnp.fft` and `dpnp.linalg` also conform to the Python Array API standard (2025.12, `doc/reference/array_api.rst`). The ",
+        "source": "framework"
+      },
+      {
+        "file": "AGENTS.md",
+        "line": 3,
+        "kind": "path",
+        "claim": "dpnp/tensor/",
+        "status": "ok",
+        "why": "dpnp/tensor",
+        "ctx": "dpnp is a NumPy-compatible array library for SYCL devices. Its main namespace, `dpnp.fft` and `dpnp.linalg` also conform to the Python Array API standard (2025.12, `doc/reference/array_api.rst`). The ",
+        "source": "framework"
+      },
+      {
+        "file": "AGENTS.md",
+        "line": 3,
+        "kind": "path",
+        "claim": "dpnp/libtensor/",
+        "status": "ok",
+        "why": "dpnp/libtensor",
+        "ctx": "dpnp is a NumPy-compatible array library for SYCL devices. Its main namespace, `dpnp.fft` and `dpnp.linalg` also conform to the Python Array API standard (2025.12, `doc/reference/array_api.rst`). The ",
+        "source": "framework"
+      },
+      {
+        "file": "AGENTS.md",
+        "line": 7,
+        "kind": "path",
+        "claim": "AGENTS.md",
+        "status": "ok",
+        "why": "AGENTS.md",
+        "ctx": "These come from recurring maintainer review comments. Directory-specific rules are in the nearest `AGENTS.md`.",
+        "source": "framework"
+      },
+      {
+        "file": "AGENTS.md",
+        "line": 11,
+        "kind": "path",
+        "claim": "dpnp/tests/helper.py",
+        "status": "ok",
+        "why": "dpnp/tests/helper.py",
+        "ctx": "- Code and tests must work on devices without fp64 support (e.g. Iris Xe). Don't hardcode float64/complex128; use `dpnp.default_float_type()` or the dtype helpers in `dpnp/tests/helper.py`.",
+        "source": "framework"
+      },
+      {
+        "file": "AGENTS.md",
+        "line": 12,
+        "kind": "identifier",
+        "claim": "get_usm_allocations",
+        "status": "ok",
+        "why": "`get_usm_allocations` found in tracked non-doc files",
+        "ctx": "- Compute follows data: allocate results and temporaries on the inputs' SYCL queue with their coerced USM type, and raise when inputs computed together are on different queues (`get_usm_allocations` r",
+        "source": "framework"
+      },
+      {
+        "file": "AGENTS.md",
+        "line": 12,
+        "kind": "identifier",
+        "claim": "ValueError",
+        "status": "ok",
+        "why": "`ValueError` found in tracked non-doc files",
+        "ctx": "- Compute follows data: allocate results and temporaries on the inputs' SYCL queue with their coerced USM type, and raise when inputs computed together are on different queues (`get_usm_allocations` r",
+        "source": "framework"
+      },
+      {
+        "file": "AGENTS.md",
+        "line": 12,
+        "kind": "identifier",
+        "claim": "ExecutionPlacementError",
+        "status": "ok",
+        "why": "`ExecutionPlacementError` found in tracked non-doc files",
+        "ctx": "- Compute follows data: allocate results and temporaries on the inputs' SYCL queue with their coerced USM type, and raise when inputs computed together are on different queues (`get_usm_allocations` r",
+        "source": "framework"
+      },
+      {
+        "file": "AGENTS.md",
+        "line": 14,
+        "kind": "identifier",
+        "claim": "usm_ndarray",
+        "status": "ok",
+        "why": "`usm_ndarray` found in tracked non-doc files",
+        "ctx": "- Accept both `dpnp.ndarray` and `usm_ndarray`; validate and unwrap with `dpnp.check_supported_arrays_type` and `dpnp.get_usm_ndarray`, not ad-hoc `isinstance` or method calls.",
+        "source": "framework"
+      },
+      {
+        "file": "AGENTS.md",
+        "line": 15,
+        "kind": "path",
+        "claim": "CHANGELOG.md",
+        "status": "ok",
+        "why": "CHANGELOG.md",
+        "ctx": "- Every user-visible change, including build, recipe and C-API changes, gets a one-line `CHANGELOG.md` entry (format below).",
+        "source": "framework"
+      },
+      {
+        "file": "AGENTS.md",
+        "line": 16,
+        "kind": "path",
+        "claim": "dpnp/__init__.py",
+        "status": "ok",
+        "why": "dpnp/__init__.py",
+        "ctx": "- A new public function needs an export in `dpnp/__init__.py` (or in its subpackage's `__init__.py`), a numpydoc docstring, an entry in `doc/reference/*.rst`, tests (including `test_sycl_queue.py` and",
+        "source": "framework"
+      },
+      {
+        "file": "AGENTS.md",
+        "line": 16,
+        "kind": "path",
+        "claim": "__init__.py",
+        "status": "ok_basename",
+        "why": "bare name; 53 match(es), e.g. benchmarks/benchmarks/__init__.py",
+        "ctx": "- A new public function needs an export in `dpnp/__init__.py` (or in its subpackage's `__init__.py`), a numpydoc docstring, an entry in `doc/reference/*.rst`, tests (including `test_sycl_queue.py` and",
+        "source": "framework"
+      },
+      {
+        "file": "AGENTS.md",
+        "line": 16,
+        "kind": "path",
+        "claim": "doc/reference/*.rst",
+        "status": "ok",
+        "why": "glob doc/reference/*.rst -> e.g. doc/reference/_deprecated.rst",
+        "ctx": "- A new public function needs an export in `dpnp/__init__.py` (or in its subpackage's `__init__.py`), a numpydoc docstring, an entry in `doc/reference/*.rst`, tests (including `test_sycl_queue.py` and",
+        "source": "framework"
+      },
+      {
+        "file": "AGENTS.md",
+        "line": 16,
+        "kind": "path",
+        "claim": "test_sycl_queue.py",
+        "status": "ok_basename",
+        "why": "bare name; 1 match(es), e.g. dpnp/tests/test_sycl_queue.py",
+        "ctx": "- A new public function needs an export in `dpnp/__init__.py` (or in its subpackage's `__init__.py`), a numpydoc docstring, an entry in `doc/reference/*.rst`, tests (including `test_sycl_queue.py` and",
+        "source": "framework"
+      },
+      {
+        "file": "AGENTS.md",
+        "line": 16,
+        "kind": "path",
+        "claim": "test_usm_type.py",
+        "status": "ok_basename",
+        "why": "bare name; 1 match(es), e.g. dpnp/tests/test_usm_type.py",
+        "ctx": "- A new public function needs an export in `dpnp/__init__.py` (or in its subpackage's `__init__.py`), a numpydoc docstring, an entry in `doc/reference/*.rst`, tests (including `test_sycl_queue.py` and",
+        "source": "framework"
+      },
+      {
+        "file": "AGENTS.md",
+        "line": 17,
+        "kind": "identifier",
+        "claim": "DeprecationWarning",
+        "status": "ok",
+        "why": "`DeprecationWarning` found in tracked non-doc files",
+        "ctx": "- Deprecate before removing: keep the old API for at least one release with a `DeprecationWarning`, and add a `Deprecated` changelog entry and a test for the warning. Removing something NumPy itself h",
+        "source": "framework"
+      },
+      {
+        "file": "AGENTS.md",
+        "line": 18,
+        "kind": "identifier",
+        "claim": "TODO",
+        "status": "ok",
+        "why": "`TODO` found in tracked non-doc files",
+        "ctx": "- A removal, rename or version bump also updates every other place that names or relies on the old thing: grep the whole repository, workflows and recipes included. A site kept on purpose gets a `TODO",
+        "source": "framework"
+      },
+      {
+        "file": "AGENTS.md",
+        "line": 18,
+        "kind": "path",
+        "claim": "AGENTS.md",
+        "status": "ok",
+        "why": "AGENTS.md",
+        "ctx": "- A removal, rename or version bump also updates every other place that names or relies on the old thing: grep the whole repository, workflows and recipes included. A site kept on purpose gets a `TODO",
+        "source": "framework"
+      },
+      {
+        "file": "AGENTS.md",
+        "line": 18,
+        "kind": "path",
+        "claim": "CHANGELOG.md",
+        "status": "ok",
+        "why": "CHANGELOG.md",
+        "ctx": "- A removal, rename or version bump also updates every other place that names or relies on the old thing: grep the whole repository, workflows and recipes included. A site kept on purpose gets a `TODO",
+        "source": "framework"
+      },
+      {
+        "file": "AGENTS.md",
+        "line": 20,
+        "kind": "path",
+        "claim": "dpnp/tests/third_party/",
+        "status": "ok",
+        "why": "dpnp/tests/third_party",
+        "ctx": "- A workaround, skip or xfail gets a comment with the full issue URL so it can be reverted later. In `dpnp/tests/third_party/`, a skip for an unsupported feature needs only its reason string.",
+        "source": "framework"
+      },
+      {
+        "file": "AGENTS.md",
+        "line": 23,
+        "kind": "path",
+        "claim": "dpnp/tests/",
+        "status": "ok",
+        "why": "dpnp/tests",
+        "ctx": "- New files carry the BSD-3 license header from a neighbouring file with the current year; never change the year in existing files. Test files directly in `dpnp/tests/` and under `dpnp/tests/third_par",
+        "source": "framework"
+      },
+      {
+        "file": "AGENTS.md",
+        "line": 23,
+        "kind": "path",
+        "claim": "dpnp/tests/third_party/",
+        "status": "ok",
+        "why": "dpnp/tests/third_party",
+        "ctx": "- New files carry the BSD-3 license header from a neighbouring file with the current year; never change the year in existing files. Test files directly in `dpnp/tests/` and under `dpnp/tests/third_par",
+        "source": "framework"
+      },
+      {
+        "file": "AGENTS.md",
+        "line": 24,
+        "kind": "path",
+        "claim": "dpnp/_version.py",
+        "status": "ok",
+        "why": "dpnp/_version.py",
+        "ctx": "- Don't edit generated files: `dpnp/_version.py`, `dpnp/include/dpnp/tensor/_usmarray*.h`, `dpnp/resources/cmake/`, `doc/reference/generated/`, `doc/reference/*.inc`.",
+        "source": "framework"
+      },
+      {
+        "file": "AGENTS.md",
+        "line": 24,
+        "kind": "path",
+        "claim": "dpnp/include/dpnp/tensor/_usmarray*.h",
+        "status": "unresolved",
+        "why": "glob dpnp/include/dpnp/tensor/_usmarray*.h matches nothing in the tree; a build may create it; .gitignore:37 (`dpnp/include/dpnp/tensor/*.h`) ignores it, so it is likely generated rather than tracked",
+        "ctx": "- Don't edit generated files: `dpnp/_version.py`, `dpnp/include/dpnp/tensor/_usmarray*.h`, `dpnp/resources/cmake/`, `doc/reference/generated/`, `doc/reference/*.inc`.",
+        "source": "framework"
+      },
+      {
+        "file": "AGENTS.md",
+        "line": 24,
+        "kind": "path",
+        "claim": "dpnp/resources/cmake/",
+        "status": "unresolved",
+        "why": "tried dpnp/resources/cmake; .gitignore:34 (`dpnp/resources/cmake`) ignores it, so it is likely generated rather than tracked",
+        "ctx": "- Don't edit generated files: `dpnp/_version.py`, `dpnp/include/dpnp/tensor/_usmarray*.h`, `dpnp/resources/cmake/`, `doc/reference/generated/`, `doc/reference/*.inc`.",
+        "source": "framework"
+      },
+      {
+        "file": "AGENTS.md",
+        "line": 24,
+        "kind": "path",
+        "claim": "doc/reference/generated/",
+        "status": "unresolved",
+        "why": "doc/reference/ exists but doc/reference/generated does not; .gitignore:15 (`doc/reference/generated/`) ignores it, so it is likely generated rather than tracked",
+        "ctx": "- Don't edit generated files: `dpnp/_version.py`, `dpnp/include/dpnp/tensor/_usmarray*.h`, `dpnp/resources/cmake/`, `doc/reference/generated/`, `doc/reference/*.inc`.",
+        "source": "framework"
+      },
+      {
+        "file": "AGENTS.md",
+        "line": 24,
+        "kind": "path",
+        "claim": "doc/reference/*.inc",
+        "status": "unresolved",
+        "why": "doc/reference/ exists but nothing in it matches *.inc; .gitignore:16 (`doc/reference/*.inc`) ignores it, so it is likely generated rather than tracked",
+        "ctx": "- Don't edit generated files: `dpnp/_version.py`, `dpnp/include/dpnp/tensor/_usmarray*.h`, `dpnp/resources/cmake/`, `doc/reference/generated/`, `doc/reference/*.inc`.",
+        "source": "framework"
+      },
+      {
+        "file": "AGENTS.md",
+        "line": 30,
+        "kind": "script_path",
+        "claim": "scripts/build_locally.py",
+        "status": "ok",
+        "why": "scripts/build_locally.py",
+        "ctx": "python scripts/build_locally.py",
+        "source": "framework"
+      },
+      {
+        "file": "AGENTS.md",
+        "line": 34,
+        "kind": "path",
+        "claim": "environments/build_with_oneapi.yml",
+        "status": "ok",
+        "why": "environments/build_with_oneapi.yml",
+        "ctx": "The build needs the packages in `environments/build_with_oneapi.yml`, `environments/oneapi_pkgs.yml` and `environments/dpctl_pkg.yml`. The `no-commit-to-branch` hook fails on `master` and `maintenance",
+        "source": "framework"
+      },
+      {
+        "file": "AGENTS.md",
+        "line": 34,
+        "kind": "path",
+        "claim": "environments/oneapi_pkgs.yml",
+        "status": "ok",
+        "why": "environments/oneapi_pkgs.yml",
+        "ctx": "The build needs the packages in `environments/build_with_oneapi.yml`, `environments/oneapi_pkgs.yml` and `environments/dpctl_pkg.yml`. The `no-commit-to-branch` hook fails on `master` and `maintenance",
+        "source": "framework"
+      },
+      {
+        "file": "AGENTS.md",
+        "line": 34,
+        "kind": "path",
+        "claim": "environments/dpctl_pkg.yml",
+        "status": "ok",
+        "why": "environments/dpctl_pkg.yml",
+        "ctx": "The build needs the packages in `environments/build_with_oneapi.yml`, `environments/oneapi_pkgs.yml` and `environments/dpctl_pkg.yml`. The `no-commit-to-branch` hook fails on `master` and `maintenance",
+        "source": "framework"
+      },
+      {
+        "file": "AGENTS.md",
+        "line": 34,
+        "kind": "path",
+        "claim": "maintenance/*",
+        "status": "ok",
+        "why": "branch pattern of no-commit-to-branch (.pre-commit-config.yaml:17)",
+        "ctx": "The build needs the packages in `environments/build_with_oneapi.yml`, `environments/oneapi_pkgs.yml` and `environments/dpctl_pkg.yml`. The `no-commit-to-branch` hook fails on `master` and `maintenance",
+        "source": "framework"
+      },
+      {
+        "file": "AGENTS.md",
+        "line": 34,
+        "kind": "path",
+        "claim": "dpnp/tests/AGENTS.md",
+        "status": "ok",
+        "why": "dpnp/tests/AGENTS.md",
+        "ctx": "The build needs the packages in `environments/build_with_oneapi.yml`, `environments/oneapi_pkgs.yml` and `environments/dpctl_pkg.yml`. The `no-commit-to-branch` hook fails on `master` and `maintenance",
+        "source": "framework"
+      },
+      {
+        "file": "AGENTS.md",
+        "line": 34,
+        "kind": "path",
+        "claim": "dpnp/libtensor/AGENTS.md",
+        "status": "ok",
+        "why": "dpnp/libtensor/AGENTS.md",
+        "ctx": "The build needs the packages in `environments/build_with_oneapi.yml`, `environments/oneapi_pkgs.yml` and `environments/dpctl_pkg.yml`. The `no-commit-to-branch` hook fails on `master` and `maintenance",
+        "source": "framework"
+      },
+      {
+        "file": "AGENTS.md",
+        "line": 48,
+        "kind": "path",
+        "claim": ".github/workflows/pre-commit.yml",
+        "status": "ok",
+        "why": ".github/workflows/pre-commit.yml",
+        "ctx": "| pre-commit (`Check`) | `.github/workflows/pre-commit.yml` | yes |",
+        "source": "framework"
+      },
+      {
+        "file": "AGENTS.md",
+        "line": 49,
+        "kind": "path",
+        "claim": "conda-package.yml",
+        "status": "ok_basename",
+        "why": "bare name; 1 match(es), e.g. .github/workflows/conda-package.yml",
+        "ctx": "| conda build and tests, Linux and Windows, py3.13-3.15 and 3.14t (`Test (...)`) | `conda-package.yml` | yes |",
+        "source": "framework"
+      },
+      {
+        "file": "AGENTS.md",
+        "line": 49,
+        "kind": "python_versions",
+        "claim": "py3.13-3.15 and 3.14t",
+        "status": "ok",
+        "why": "the jobs of .github/workflows/conda-package.yml run 3.13, 3.14, 3.14t, 3.15",
+        "ctx": "| conda build and tests, Linux and Windows, py3.13-3.15 and 3.14t (`Test (...)`) | `conda-package.yml` | yes |",
+        "source": "framework"
+      },
+      {
+        "file": "AGENTS.md",
+        "line": 51,
+        "kind": "path",
+        "claim": "conda-package.yml",
+        "status": "ok_basename",
+        "why": "bare name; 1 match(es), e.g. .github/workflows/conda-package.yml",
+        "ctx": "| Array API conformance of `dpnp`, not yet `dpnp.tensor` (array-api-tests; never fails, results posted as a PR comment on non-fork PRs) | `conda-package.yml` | no |",
+        "source": "framework"
+      },
+      {
+        "file": "AGENTS.md",
+        "line": 52,
+        "kind": "path",
+        "claim": "conda-package.yml",
+        "status": "ok_basename",
+        "why": "bare name; 1 match(es), e.g. .github/workflows/conda-package.yml",
+        "ctx": "| pybind11 examples | `conda-package.yml` | no |",
+        "source": "framework"
+      },
+      {
+        "file": "AGENTS.md",
+        "line": 53,
+        "kind": "path",
+        "claim": "conda-package-cf.yml",
+        "status": "ok_basename",
+        "why": "bare name; 1 match(es), e.g. .github/workflows/conda-package-cf.yml",
+        "ctx": "| conda-forge build and tests | `conda-package-cf.yml`, matrix in `conda-build-test.yml` | no |",
+        "source": "framework"
+      },
+      {
+        "file": "AGENTS.md",
+        "line": 53,
+        "kind": "path",
+        "claim": "conda-build-test.yml",
+        "status": "ok_basename",
+        "why": "bare name; 1 match(es), e.g. .github/workflows/conda-build-test.yml",
+        "ctx": "| conda-forge build and tests | `conda-package-cf.yml`, matrix in `conda-build-test.yml` | no |",
+        "source": "framework"
+      },
+      {
+        "file": "AGENTS.md",
+        "line": 54,
+        "kind": "path",
+        "claim": "check-onemath.yaml",
+        "status": "ok_basename",
+        "why": "bare name; 1 match(es), e.g. .github/workflows/check-onemath.yaml",
+        "ctx": "| oneMath build, open-source LLVM SYCL build | `check-onemath.yaml`, `os-llvm-sycl-build.yml` | no |",
+        "source": "framework"
+      },
+      {
+        "file": "AGENTS.md",
+        "line": 54,
+        "kind": "path",
+        "claim": "os-llvm-sycl-build.yml",
+        "status": "ok_basename",
+        "why": "bare name; 1 match(es), e.g. .github/workflows/os-llvm-sycl-build.yml",
+        "ctx": "| oneMath build, open-source LLVM SYCL build | `check-onemath.yaml`, `os-llvm-sycl-build.yml` | no |",
+        "source": "framework"
+      },
+      {
+        "file": "AGENTS.md",
+        "line": 55,
+        "kind": "path",
+        "claim": "build-sphinx.yml",
+        "status": "ok_basename",
+        "why": "bare name; 1 match(es), e.g. .github/workflows/build-sphinx.yml",
+        "ctx": "| Sphinx docs (`make spelling`, `make html`) | `build-sphinx.yml` | no |",
+        "source": "framework"
+      },
+      {
+        "file": "AGENTS.md",
+        "line": 56,
+        "kind": "path",
+        "claim": "generate_coverage.yaml",
+        "status": "ok_basename",
+        "why": "bare name; 1 match(es), e.g. .github/workflows/generate_coverage.yaml",
+        "ctx": "| Coverage (Coveralls), zizmor | `generate_coverage.yaml`, `zizmor.yml` | no |",
+        "source": "framework"
+      },
+      {
+        "file": "AGENTS.md",
+        "line": 56,
+        "kind": "path",
+        "claim": "zizmor.yml",
+        "status": "ok_basename",
+        "why": "bare name; 1 match(es), e.g. .github/workflows/zizmor.yml",
+        "ctx": "| Coverage (Coveralls), zizmor | `generate_coverage.yaml`, `zizmor.yml` | no |",
+        "source": "framework"
+      },
+      {
+        "file": "AGENTS.md",
+        "line": 66,
+        "kind": "path",
+        "claim": "AGENTS.md",
+        "status": "ok",
+        "why": "AGENTS.md",
+        "ctx": "Read the `AGENTS.md` nearest the files you change. When editing these files, every command, path and name must match the repository; delete what can't be verified rather than soften it.",
+        "source": "framework"
+      },
+      {
+        "file": "AGENTS.md",
+        "line": 68,
+        "kind": "link",
+        "claim": "dpnp/AGENTS.md",
+        "status": "ok",
+        "why": "resolves to dpnp/AGENTS.md",
+        "ctx": "- [dpnp/AGENTS.md](dpnp/AGENTS.md): Python layer, adding a function, docstrings",
+        "source": "framework"
+      },
+      {
+        "file": "AGENTS.md",
+        "line": 69,
+        "kind": "link",
+        "claim": "dpnp/tests/AGENTS.md",
+        "status": "ok",
+        "why": "resolves to dpnp/tests/AGENTS.md",
+        "ctx": "- [dpnp/tests/AGENTS.md](dpnp/tests/AGENTS.md): test helpers, fp64, CuPy tests, running the suite",
+        "source": "framework"
+      },
+      {
+        "file": "AGENTS.md",
+        "line": 70,
+        "kind": "link",
+        "claim": "dpnp/libtensor/AGENTS.md",
+        "status": "ok",
+        "why": "resolves to dpnp/libtensor/AGENTS.md",
+        "ctx": "- [dpnp/libtensor/AGENTS.md](dpnp/libtensor/AGENTS.md): libtensor kernels, pybind11 SYCL modules and extensions, C++ rules, build options",
+        "source": "framework"
+      },
+      {
+        "file": "AGENTS.md",
+        "line": 71,
+        "kind": "link",
+        "claim": "dpnp/backend/AGENTS.md",
+        "status": "ok",
+        "why": "resolves to dpnp/backend/AGENTS.md",
+        "ctx": "- [dpnp/backend/AGENTS.md](dpnp/backend/AGENTS.md): legacy `dpnp_backend_c`",
+        "source": "framework"
+      },
+      {
+        "file": "AGENTS.md",
+        "line": 71,
+        "kind": "identifier",
+        "claim": "dpnp_backend_c",
+        "status": "ok",
+        "why": "`dpnp_backend_c` found in tracked non-doc files",
+        "ctx": "- [dpnp/backend/AGENTS.md](dpnp/backend/AGENTS.md): legacy `dpnp_backend_c`",
+        "source": "framework"
+      },
+      {
+        "file": "AGENTS.md",
+        "line": 72,
+        "kind": "link",
+        "claim": "dpnp/tensor/AGENTS.md",
+        "status": "ok",
+        "why": "resolves to dpnp/tensor/AGENTS.md",
+        "ctx": "- [dpnp/tensor/AGENTS.md](dpnp/tensor/AGENTS.md): `dpnp.tensor`",
+        "source": "framework"
+      },
+      {
+        "file": "AGENTS.md",
+        "line": 73,
+        "kind": "link",
+        "claim": "doc/AGENTS.md",
+        "status": "ok",
+        "why": "resolves to doc/AGENTS.md",
+        "ctx": "- [doc/AGENTS.md](doc/AGENTS.md): Sphinx docs",
+        "source": "framework"
+      },
+      {
+        "file": "AGENTS.md",
+        "line": 74,
+        "kind": "link",
+        "claim": "benchmarks/AGENTS.md",
+        "status": "ok",
+        "why": "resolves to benchmarks/AGENTS.md",
+        "ctx": "- [benchmarks/AGENTS.md](benchmarks/AGENTS.md): ASV benchmarks",
+        "source": "framework"
+      },
+      {
+        "file": "AGENTS.md",
+        "line": 75,
+        "kind": "link",
+        "claim": ".github/AGENTS.md",
+        "status": "ok",
+        "why": "resolves to .github/AGENTS.md",
+        "ctx": "- [.github/AGENTS.md](.github/AGENTS.md): workflow hardening rules",
+        "source": "framework"
+      },
+      {
+        "file": "AGENTS.md",
+        "line": 79,
+        "kind": "path",
+        "claim": "doc/quick_start_guide.rst",
+        "status": "ok",
+        "why": "doc/quick_start_guide.rst",
+        "ctx": "- `doc/quick_start_guide.rst`: build from source, CUDA/HIP targets",
+        "source": "framework"
+      },
+      {
+        "file": "AGENTS.md",
+        "line": 80,
+        "kind": "path",
+        "claim": ".github/pull_request_template.md",
+        "status": "ok",
+        "why": ".github/pull_request_template.md",
+        "ctx": "- `.github/pull_request_template.md`: the PR checklist",
+        "source": "framework"
+      },
+      {
+        "file": "benchmarks/AGENTS.md",
+        "line": 3,
+        "kind": "path",
+        "claim": "README.md",
+        "status": "ok",
+        "why": "README.md",
+        "ctx": "ASV suite that times dpnp only; `README.md` has the full setup.",
+        "source": "framework"
+      },
+      {
+        "file": "benchmarks/AGENTS.md",
+        "line": 7,
+        "kind": "identifier",
+        "claim": "SkipNotImplemented",
+        "status": "ok",
+        "why": "`SkipNotImplemented` found in tracked non-doc files",
+        "ctx": "- Keep `params` static and their values plain strings, numbers or tuples; skip unsupported devices in `setup` with `SkipNotImplemented`.",
+        "source": "framework"
+      },
+      {
+        "file": "benchmarks/AGENTS.md",
+        "line": 9,
+        "kind": "path",
+        "claim": "benchmarks/benchmarks/_utils.py",
+        "status": "ok",
+        "why": "benchmarks/benchmarks/_utils.py",
+        "ctx": "- Parameter axes shared by two or more modules live in `benchmarks/benchmarks/_utils.py`.",
+        "source": "framework"
+      },
+      {
+        "file": "benchmarks/AGENTS.md",
+        "line": 10,
+        "kind": "path",
+        "claim": "requirements.txt",
+        "status": "ok",
+        "why": "benchmarks/requirements.txt",
+        "ctx": "- A new non-ASV dependency goes in both `requirements.txt` (what CI installs) and the `benchmark` extra in `pyproject.toml`; ASV itself is only in the extra.",
+        "source": "framework"
+      },
+      {
+        "file": "benchmarks/AGENTS.md",
+        "line": 10,
+        "kind": "path",
+        "claim": "pyproject.toml",
+        "status": "ok",
+        "why": "pyproject.toml",
+        "ctx": "- A new non-ASV dependency goes in both `requirements.txt` (what CI installs) and the `benchmark` extra in `pyproject.toml`; ASV itself is only in the extra.",
+        "source": "framework"
+      },
+      {
+        "file": "benchmarks/AGENTS.md",
+        "line": 13,
+        "kind": "path",
+        "claim": "benchmarks/",
+        "status": "ok",
+        "why": "benchmarks",
+        "ctx": "From `benchmarks/`, against an environment that already has dpnp:",
+        "source": "framework"
+      },
+      {
+        "file": "doc/AGENTS.md",
+        "line": 4,
+        "kind": "path",
+        "claim": "conf.py",
+        "status": "ok",
+        "why": "doc/conf.py",
+        "ctx": "- `conf.py`: Sphinx config (numpydoc, autosummary, furo). It registers the dpnp `Limitations` docstring section, documents the `DPNP*Func` wrapper objects as functions, and regenerates `reference/comp",
+        "source": "framework"
+      },
+      {
+        "file": "doc/AGENTS.md",
+        "line": 4,
+        "kind": "path",
+        "claim": "reference/comparison_table.rst.inc",
+        "status": "unresolved",
+        "why": "doc/reference/ exists but doc/reference/comparison_table.rst.inc does not; .gitignore:16 (`doc/reference/*.inc`) ignores it, so it is likely generated rather than tracked",
+        "ctx": "- `conf.py`: Sphinx config (numpydoc, autosummary, furo). It registers the dpnp `Limitations` docstring section, documents the `DPNP*Func` wrapper objects as functions, and regenerates `reference/comp",
+        "source": "framework"
+      },
+      {
+        "file": "doc/AGENTS.md",
+        "line": 4,
+        "kind": "path",
+        "claim": "comparison_generator.py",
+        "status": "ok",
+        "why": "doc/comparison_generator.py",
+        "ctx": "- `conf.py`: Sphinx config (numpydoc, autosummary, furo). It registers the dpnp `Limitations` docstring section, documents the `DPNP*Func` wrapper objects as functions, and regenerates `reference/comp",
+        "source": "framework"
+      },
+      {
+        "file": "doc/AGENTS.md",
+        "line": 5,
+        "kind": "path",
+        "claim": "reference/<category>.rst",
+        "status": "ok",
+        "why": "glob doc/reference/*.rst -> e.g. doc/reference/_deprecated.rst",
+        "ctx": "- `reference/<category>.rst`: `.. autosummary::` lists under `.. currentmodule::` (`dpnp` or the subpackage); stubs are generated into `reference/generated/`",
+        "source": "framework"
+      },
+      {
+        "file": "doc/AGENTS.md",
+        "line": 5,
+        "kind": "path",
+        "claim": "reference/generated/",
+        "status": "unresolved",
+        "why": "doc/reference/ exists but doc/reference/generated does not; .gitignore:15 (`doc/reference/generated/`) ignores it, so it is likely generated rather than tracked",
+        "ctx": "- `reference/<category>.rst`: `.. autosummary::` lists under `.. currentmodule::` (`dpnp` or the subpackage); stubs are generated into `reference/generated/`",
+        "source": "framework"
+      },
+      {
+        "file": "doc/AGENTS.md",
+        "line": 6,
+        "kind": "path",
+        "claim": "known_words.txt",
+        "status": "ok",
+        "why": "doc/known_words.txt",
+        "ctx": "- `known_words.txt`: spelling allow-list",
+        "source": "framework"
+      },
+      {
+        "file": "doc/AGENTS.md",
+        "line": 7,
+        "kind": "path",
+        "claim": "quick_start_guide.rst",
+        "status": "ok",
+        "why": "doc/quick_start_guide.rst",
+        "ctx": "- `quick_start_guide.rst`: install and build-from-source instructions",
+        "source": "framework"
+      },
+      {
+        "file": "doc/AGENTS.md",
+        "line": 10,
+        "kind": "path",
+        "claim": "reference/<category>.rst",
+        "status": "ok",
+        "why": "glob doc/reference/*.rst -> e.g. doc/reference/_deprecated.rst",
+        "ctx": "- A new public function goes in the autosummary block of the matching `reference/<category>.rst`; ufuncs also go in `reference/ufunc.rst`, `ndarray` members in `reference/ndarray.rst`. These pages alr",
+        "source": "framework"
+      },
+      {
+        "file": "doc/AGENTS.md",
+        "line": 10,
+        "kind": "path",
+        "claim": "reference/ufunc.rst",
+        "status": "ok",
+        "why": "doc/reference/ufunc.rst",
+        "ctx": "- A new public function goes in the autosummary block of the matching `reference/<category>.rst`; ufuncs also go in `reference/ufunc.rst`, `ndarray` members in `reference/ndarray.rst`. These pages alr",
+        "source": "framework"
+      },
+      {
+        "file": "doc/AGENTS.md",
+        "line": 10,
+        "kind": "path",
+        "claim": "reference/ndarray.rst",
+        "status": "ok",
+        "why": "doc/reference/ndarray.rst",
+        "ctx": "- A new public function goes in the autosummary block of the matching `reference/<category>.rst`; ufuncs also go in `reference/ufunc.rst`, `ndarray` members in `reference/ndarray.rst`. These pages alr",
+        "source": "framework"
+      },
+      {
+        "file": "doc/AGENTS.md",
+        "line": 11,
+        "kind": "path",
+        "claim": "reference/<name>.rst",
+        "status": "ok",
+        "why": "glob doc/reference/*.rst -> e.g. doc/reference/_deprecated.rst",
+        "ctx": "- A new namespace needs its own `reference/<name>.rst` and a toctree entry: in `reference/routines.rst` for NumPy namespaces (model: `reference/fft.rst`), in `reference/scipy.rst` for SciPy ones (mode",
+        "source": "framework"
+      },
+      {
+        "file": "doc/AGENTS.md",
+        "line": 11,
+        "kind": "path",
+        "claim": "reference/routines.rst",
+        "status": "ok",
+        "why": "doc/reference/routines.rst",
+        "ctx": "- A new namespace needs its own `reference/<name>.rst` and a toctree entry: in `reference/routines.rst` for NumPy namespaces (model: `reference/fft.rst`), in `reference/scipy.rst` for SciPy ones (mode",
+        "source": "framework"
+      },
+      {
+        "file": "doc/AGENTS.md",
+        "line": 11,
+        "kind": "path",
+        "claim": "reference/fft.rst",
+        "status": "ok",
+        "why": "doc/reference/fft.rst",
+        "ctx": "- A new namespace needs its own `reference/<name>.rst` and a toctree entry: in `reference/routines.rst` for NumPy namespaces (model: `reference/fft.rst`), in `reference/scipy.rst` for SciPy ones (mode",
+        "source": "framework"
+      },
+      {
+        "file": "doc/AGENTS.md",
+        "line": 11,
+        "kind": "path",
+        "claim": "reference/scipy.rst",
+        "status": "ok",
+        "why": "doc/reference/scipy.rst",
+        "ctx": "- A new namespace needs its own `reference/<name>.rst` and a toctree entry: in `reference/routines.rst` for NumPy namespaces (model: `reference/fft.rst`), in `reference/scipy.rst` for SciPy ones (mode",
+        "source": "framework"
+      },
+      {
+        "file": "doc/AGENTS.md",
+        "line": 11,
+        "kind": "path",
+        "claim": "reference/scipy_linalg.rst",
+        "status": "ok",
+        "why": "doc/reference/scipy_linalg.rst",
+        "ctx": "- A new namespace needs its own `reference/<name>.rst` and a toctree entry: in `reference/routines.rst` for NumPy namespaces (model: `reference/fft.rst`), in `reference/scipy.rst` for SciPy ones (mode",
+        "source": "framework"
+      },
+      {
+        "file": "doc/AGENTS.md",
+        "line": 13,
+        "kind": "path",
+        "claim": "reference/_deprecated.rst",
+        "status": "ok",
+        "why": "doc/reference/_deprecated.rst",
+        "ctx": "- Move a deprecated function from its reference page to `reference/_deprecated.rst` (an orphan page that keeps its stub) and remove cross-links to it.",
+        "source": "framework"
+      },
+      {
+        "file": "doc/AGENTS.md",
+        "line": 14,
+        "kind": "path",
+        "claim": "conf.py",
+        "status": "ok",
+        "why": "doc/conf.py",
+        "ctx": "- A new wrapper base class (not a subclass of the existing `DPNP*Func` classes) must be added to `conf.py` and `_can_document_member`, or autodoc skips its instances.",
+        "source": "framework"
+      },
+      {
+        "file": "doc/AGENTS.md",
+        "line": 15,
+        "kind": "path",
+        "claim": "quick_start_guide.rst",
+        "status": "ok",
+        "why": "doc/quick_start_guide.rst",
+        "ctx": "- Update `quick_start_guide.rst` (and `README.md`) when build options or supported Python versions change, and `reference/array_api.rst` when the Array API version or the conforming namespaces change.",
+        "source": "framework"
+      },
+      {
+        "file": "doc/AGENTS.md",
+        "line": 15,
+        "kind": "path",
+        "claim": "README.md",
+        "status": "ok",
+        "why": "README.md",
+        "ctx": "- Update `quick_start_guide.rst` (and `README.md`) when build options or supported Python versions change, and `reference/array_api.rst` when the Array API version or the conforming namespaces change.",
+        "source": "framework"
+      },
+      {
+        "file": "doc/AGENTS.md",
+        "line": 15,
+        "kind": "path",
+        "claim": "reference/array_api.rst",
+        "status": "ok",
+        "why": "doc/reference/array_api.rst",
+        "ctx": "- Update `quick_start_guide.rst` (and `README.md`) when build options or supported Python versions change, and `reference/array_api.rst` when the Array API version or the conforming namespaces change.",
+        "source": "framework"
+      },
+      {
+        "file": "doc/AGENTS.md",
+        "line": 16,
+        "kind": "path",
+        "claim": "known_words.txt",
+        "status": "ok",
+        "why": "doc/known_words.txt",
+        "ctx": "- Add new legitimate words to `known_words.txt`.",
+        "source": "framework"
+      },
+      {
+        "file": "doc/AGENTS.md",
+        "line": 25,
+        "kind": "path",
+        "claim": "environments/building_docs.yml",
+        "status": "ok",
+        "why": "environments/building_docs.yml",
+        "ctx": "This needs an importable dpnp build and the packages in `environments/building_docs.yml` (including CuPy, for the comparison table). CI (`build-sphinx.yml`) publishes builds of PRs from IntelPython/dp",
+        "source": "framework"
+      },
+      {
+        "file": "doc/AGENTS.md",
+        "line": 25,
+        "kind": "path",
+        "claim": "build-sphinx.yml",
+        "status": "ok_basename",
+        "why": "bare name; 1 match(es), e.g. .github/workflows/build-sphinx.yml",
+        "ctx": "This needs an importable dpnp build and the packages in `environments/building_docs.yml` (including CuPy, for the comparison table). CI (`build-sphinx.yml`) publishes builds of PRs from IntelPython/dp",
+        "source": "framework"
+      },
+      {
+        "file": "dpnp/AGENTS.md",
+        "line": 5,
+        "kind": "path",
+        "claim": "dpnp_array.py",
+        "status": "ok",
+        "why": "dpnp/dpnp_array.py",
+        "ctx": "- `dpnp_array.py`: `dpnp.ndarray`, a wrapper over `dpnp.tensor.usm_ndarray`; `get_array()` unwraps, `_create_from_usm_ndarray()` wraps",
+        "source": "framework"
+      },
+      {
+        "file": "dpnp/AGENTS.md",
+        "line": 6,
+        "kind": "path",
+        "claim": "dpnp_algo/dpnp_elementwise_common.py",
+        "status": "ok",
+        "why": "dpnp/dpnp_algo/dpnp_elementwise_common.py",
+        "ctx": "- `dpnp_algo/dpnp_elementwise_common.py`: ufunc wrapper classes (`DPNPUnaryFunc`, `DPNPBinaryFunc`, two-output and specialised variants)",
+        "source": "framework"
+      },
+      {
+        "file": "dpnp/AGENTS.md",
+        "line": 6,
+        "kind": "identifier",
+        "claim": "DPNPUnaryFunc",
+        "status": "ok",
+        "why": "`DPNPUnaryFunc` found in tracked non-doc files",
+        "ctx": "- `dpnp_algo/dpnp_elementwise_common.py`: ufunc wrapper classes (`DPNPUnaryFunc`, `DPNPBinaryFunc`, two-output and specialised variants)",
+        "source": "framework"
+      },
+      {
+        "file": "dpnp/AGENTS.md",
+        "line": 6,
+        "kind": "identifier",
+        "claim": "DPNPBinaryFunc",
+        "status": "ok",
+        "why": "`DPNPBinaryFunc` found in tracked non-doc files",
+        "ctx": "- `dpnp_algo/dpnp_elementwise_common.py`: ufunc wrapper classes (`DPNPUnaryFunc`, `DPNPBinaryFunc`, two-output and specialised variants)",
+        "source": "framework"
+      },
+      {
+        "file": "dpnp/AGENTS.md",
+        "line": 7,
+        "kind": "path",
+        "claim": "dpnp_utils/",
+        "status": "ok",
+        "why": "dpnp/dpnp_utils",
+        "ctx": "- `dpnp_utils/`: shared helpers (`get_usm_allocations`, `map_dtype_to_device`, reduction wrappers)",
+        "source": "framework"
+      },
+      {
+        "file": "dpnp/AGENTS.md",
+        "line": 7,
+        "kind": "identifier",
+        "claim": "get_usm_allocations",
+        "status": "ok",
+        "why": "`get_usm_allocations` found in tracked non-doc files",
+        "ctx": "- `dpnp_utils/`: shared helpers (`get_usm_allocations`, `map_dtype_to_device`, reduction wrappers)",
+        "source": "framework"
+      },
+      {
+        "file": "dpnp/AGENTS.md",
+        "line": 7,
+        "kind": "identifier",
+        "claim": "map_dtype_to_device",
+        "status": "ok",
+        "why": "`map_dtype_to_device` found in tracked non-doc files",
+        "ctx": "- `dpnp_utils/`: shared helpers (`get_usm_allocations`, `map_dtype_to_device`, reduction wrappers)",
+        "source": "framework"
+      },
+      {
+        "file": "dpnp/AGENTS.md",
+        "line": 8,
+        "kind": "path",
+        "claim": "linalg/",
+        "status": "ok",
+        "why": "dpnp/linalg",
+        "ctx": "- `linalg/`, `fft/`, `random/`, `scipy/`, `lib/`: subpackages, each exporting through its own `__init__.py`",
+        "source": "framework"
+      },
+      {
+        "file": "dpnp/AGENTS.md",
+        "line": 8,
+        "kind": "path",
+        "claim": "fft/",
+        "status": "ok",
+        "why": "dpnp/fft",
+        "ctx": "- `linalg/`, `fft/`, `random/`, `scipy/`, `lib/`: subpackages, each exporting through its own `__init__.py`",
+        "source": "framework"
+      },
+      {
+        "file": "dpnp/AGENTS.md",
+        "line": 8,
+        "kind": "path",
+        "claim": "random/",
+        "status": "ok",
+        "why": "dpnp/random",
+        "ctx": "- `linalg/`, `fft/`, `random/`, `scipy/`, `lib/`: subpackages, each exporting through its own `__init__.py`",
+        "source": "framework"
+      },
+      {
+        "file": "dpnp/AGENTS.md",
+        "line": 8,
+        "kind": "path",
+        "claim": "scipy/",
+        "status": "ok",
+        "why": "dpnp/scipy",
+        "ctx": "- `linalg/`, `fft/`, `random/`, `scipy/`, `lib/`: subpackages, each exporting through its own `__init__.py`",
+        "source": "framework"
+      },
+      {
+        "file": "dpnp/AGENTS.md",
+        "line": 8,
+        "kind": "path",
+        "claim": "lib/",
+        "status": "ok",
+        "why": "dpnp/lib",
+        "ctx": "- `linalg/`, `fft/`, `random/`, `scipy/`, `lib/`: subpackages, each exporting through its own `__init__.py`",
+        "source": "framework"
+      },
+      {
+        "file": "dpnp/AGENTS.md",
+        "line": 8,
+        "kind": "path",
+        "claim": "__init__.py",
+        "status": "ok",
+        "why": "dpnp/__init__.py",
+        "ctx": "- `linalg/`, `fft/`, `random/`, `scipy/`, `lib/`: subpackages, each exporting through its own `__init__.py`",
+        "source": "framework"
+      },
+      {
+        "file": "dpnp/AGENTS.md",
+        "line": 9,
+        "kind": "path",
+        "claim": "random/",
+        "status": "ok",
+        "why": "dpnp/random",
+        "ctx": "- `random/`: `_bit_generator.py` (`BitGenerator`, `Philox4x3210`; `SeedSequence` is NumPy's) and `_generator.py` (`Generator`, which implements every distribution). The kernels are in `dpnp.libtensor.",
+        "source": "framework"
+      },
+      {
+        "file": "dpnp/AGENTS.md",
+        "line": 9,
+        "kind": "path",
+        "claim": "_bit_generator.py",
+        "status": "ok_basename",
+        "why": "bare name; 1 match(es), e.g. dpnp/random/_bit_generator.py",
+        "ctx": "- `random/`: `_bit_generator.py` (`BitGenerator`, `Philox4x3210`; `SeedSequence` is NumPy's) and `_generator.py` (`Generator`, which implements every distribution). The kernels are in `dpnp.libtensor.",
+        "source": "framework"
+      },
+      {
+        "file": "dpnp/AGENTS.md",
+        "line": 9,
+        "kind": "identifier",
+        "claim": "BitGenerator",
+        "status": "ok",
+        "why": "`BitGenerator` found in tracked non-doc files",
+        "ctx": "- `random/`: `_bit_generator.py` (`BitGenerator`, `Philox4x3210`; `SeedSequence` is NumPy's) and `_generator.py` (`Generator`, which implements every distribution). The kernels are in `dpnp.libtensor.",
+        "source": "framework"
+      },
+      {
+        "file": "dpnp/AGENTS.md",
+        "line": 9,
+        "kind": "identifier",
+        "claim": "SeedSequence",
+        "status": "ok",
+        "why": "`SeedSequence` found in tracked non-doc files",
+        "ctx": "- `random/`: `_bit_generator.py` (`BitGenerator`, `Philox4x3210`; `SeedSequence` is NumPy's) and `_generator.py` (`Generator`, which implements every distribution). The kernels are in `dpnp.libtensor.",
+        "source": "framework"
+      },
+      {
+        "file": "dpnp/AGENTS.md",
+        "line": 9,
+        "kind": "path",
+        "claim": "_generator.py",
+        "status": "ok_basename",
+        "why": "bare name; 1 match(es), e.g. dpnp/random/_generator.py",
+        "ctx": "- `random/`: `_bit_generator.py` (`BitGenerator`, `Philox4x3210`; `SeedSequence` is NumPy's) and `_generator.py` (`Generator`, which implements every distribution). The kernels are in `dpnp.libtensor.",
+        "source": "framework"
+      },
+      {
+        "file": "dpnp/AGENTS.md",
+        "line": 10,
+        "kind": "identifier",
+        "claim": "dpnp_algo",
+        "status": "ok",
+        "why": "`dpnp_algo` found in tracked non-doc files",
+        "ctx": "- Legacy, don't extend: the Cython `dpnp_algo` path and `dpnp_backend_c` (still used by `dpnp.random`), and the NumPy fallback `call_origin`. New kernels go into `dpnp/libtensor` (see `dpnp/libtensor/",
+        "source": "framework"
+      },
+      {
+        "file": "dpnp/AGENTS.md",
+        "line": 10,
+        "kind": "identifier",
+        "claim": "dpnp_backend_c",
+        "status": "ok",
+        "why": "`dpnp_backend_c` found in tracked non-doc files",
+        "ctx": "- Legacy, don't extend: the Cython `dpnp_algo` path and `dpnp_backend_c` (still used by `dpnp.random`), and the NumPy fallback `call_origin`. New kernels go into `dpnp/libtensor` (see `dpnp/libtensor/",
+        "source": "framework"
+      },
+      {
+        "file": "dpnp/AGENTS.md",
+        "line": 10,
+        "kind": "identifier",
+        "claim": "call_origin",
+        "status": "ok",
+        "why": "`call_origin` found in tracked non-doc files",
+        "ctx": "- Legacy, don't extend: the Cython `dpnp_algo` path and `dpnp_backend_c` (still used by `dpnp.random`), and the NumPy fallback `call_origin`. New kernels go into `dpnp/libtensor` (see `dpnp/libtensor/",
+        "source": "framework"
+      },
+      {
+        "file": "dpnp/AGENTS.md",
+        "line": 10,
+        "kind": "path",
+        "claim": "dpnp/libtensor",
+        "status": "ok",
+        "why": "dpnp/libtensor",
+        "ctx": "- Legacy, don't extend: the Cython `dpnp_algo` path and `dpnp_backend_c` (still used by `dpnp.random`), and the NumPy fallback `call_origin`. New kernels go into `dpnp/libtensor` (see `dpnp/libtensor/",
+        "source": "framework"
+      },
+      {
+        "file": "dpnp/AGENTS.md",
+        "line": 10,
+        "kind": "path",
+        "claim": "dpnp/libtensor/AGENTS.md",
+        "status": "ok",
+        "why": "dpnp/libtensor/AGENTS.md",
+        "ctx": "- Legacy, don't extend: the Cython `dpnp_algo` path and `dpnp_backend_c` (still used by `dpnp.random`), and the NumPy fallback `call_origin`. New kernels go into `dpnp/libtensor` (see `dpnp/libtensor/",
+        "source": "framework"
+      },
+      {
+        "file": "dpnp/AGENTS.md",
+        "line": 13,
+        "kind": "path",
+        "claim": "dpnp_iface_*.py",
+        "status": "ok",
+        "why": "glob dpnp/dpnp_iface_*.py -> e.g. dpnp/dpnp_iface_arraycreation.py",
+        "ctx": "1. Implement it in the matching `dpnp_iface_*.py` or subpackage module. Iface modules have no `__all__`.",
+        "source": "framework"
+      },
+      {
+        "file": "dpnp/AGENTS.md",
+        "line": 14,
+        "kind": "path",
+        "claim": "dpnp/__init__.py",
+        "status": "ok",
+        "why": "dpnp/__init__.py",
+        "ctx": "2. Export it in `dpnp/__init__.py` in two places, both under its NumPy routine category: the `from .dpnp_iface_<category> import (...)` block and the `__all__ += [...]` block. Functions in `linalg`, `",
+        "source": "framework"
+      },
+      {
+        "file": "dpnp/AGENTS.md",
+        "line": 14,
+        "kind": "path",
+        "claim": "__init__.py",
+        "status": "ok",
+        "why": "dpnp/__init__.py",
+        "ctx": "2. Export it in `dpnp/__init__.py` in two places, both under its NumPy routine category: the `from .dpnp_iface_<category> import (...)` block and the `__all__ += [...]` block. Functions in `linalg`, `",
+        "source": "framework"
+      },
+      {
+        "file": "dpnp/AGENTS.md",
+        "line": 14,
+        "kind": "path",
+        "claim": "setup.py",
+        "status": "ok",
+        "why": "setup.py",
+        "ctx": "2. Export it in `dpnp/__init__.py` in two places, both under its NumPy routine category: the `from .dpnp_iface_<category> import (...)` block and the `__all__ += [...]` block. Functions in `linalg`, `",
+        "source": "framework"
+      },
+      {
+        "file": "dpnp/AGENTS.md",
+        "line": 15,
+        "kind": "path",
+        "claim": "doc/reference/",
+        "status": "ok",
+        "why": "doc/reference",
+        "ctx": "3. Add it to `doc/reference/` (see `doc/AGENTS.md`), tests (see `dpnp/tests/AGENTS.md`) and `CHANGELOG.md`.",
+        "source": "framework"
+      },
+      {
+        "file": "dpnp/AGENTS.md",
+        "line": 15,
+        "kind": "path",
+        "claim": "doc/AGENTS.md",
+        "status": "ok",
+        "why": "doc/AGENTS.md",
+        "ctx": "3. Add it to `doc/reference/` (see `doc/AGENTS.md`), tests (see `dpnp/tests/AGENTS.md`) and `CHANGELOG.md`.",
+        "source": "framework"
+      },
+      {
+        "file": "dpnp/AGENTS.md",
+        "line": 15,
+        "kind": "path",
+        "claim": "dpnp/tests/AGENTS.md",
+        "status": "ok",
+        "why": "dpnp/tests/AGENTS.md",
+        "ctx": "3. Add it to `doc/reference/` (see `doc/AGENTS.md`), tests (see `dpnp/tests/AGENTS.md`) and `CHANGELOG.md`.",
+        "source": "framework"
+      },
+      {
+        "file": "dpnp/AGENTS.md",
+        "line": 15,
+        "kind": "path",
+        "claim": "CHANGELOG.md",
+        "status": "ok",
+        "why": "CHANGELOG.md",
+        "ctx": "3. Add it to `doc/reference/` (see `doc/AGENTS.md`), tests (see `dpnp/tests/AGENTS.md`) and `CHANGELOG.md`.",
+        "source": "framework"
+      },
+      {
+        "file": "dpnp/AGENTS.md",
+        "line": 18,
+        "kind": "identifier",
+        "claim": "mkl_fn_to_call",
+        "status": "ok",
+        "why": "`mkl_fn_to_call` found in tracked non-doc files",
+        "ctx": "- Ufuncs are module-level wrapper instances, e.g. `cbrt = DPNPUnaryFunc(\"cbrt\", ti._cbrt_result_type, ti._cbrt, _CBRT_DOCSTRING, mkl_fn_to_call=..., mkl_impl_fn=...)`. The first argument is the public",
+        "source": "framework"
+      },
+      {
+        "file": "dpnp/AGENTS.md",
+        "line": 20,
+        "kind": "identifier",
+        "claim": "ValueError",
+        "status": "ok",
+        "why": "`ValueError` found in tracked non-doc files",
+        "ctx": "- Get the result queue and USM type with `get_usm_allocations([...])` (raises `ValueError` on mixed queues) or `dpt.get_execution_queue(...)` (returns `None`; raise `ExecutionPlacementError`). Creatio",
+        "source": "framework"
+      },
+      {
+        "file": "dpnp/AGENTS.md",
+        "line": 20,
+        "kind": "identifier",
+        "claim": "ExecutionPlacementError",
+        "status": "ok",
+        "why": "`ExecutionPlacementError` found in tracked non-doc files",
+        "ctx": "- Get the result queue and USM type with `get_usm_allocations([...])` (raises `ValueError` on mixed queues) or `dpt.get_execution_queue(...)` (returns `None`; raise `ExecutionPlacementError`). Creatio",
+        "source": "framework"
+      },
+      {
+        "file": "dpnp/AGENTS.md",
+        "line": 20,
+        "kind": "identifier",
+        "claim": "usm_type",
+        "status": "ok",
+        "why": "`usm_type` found in tracked non-doc files",
+        "ctx": "- Get the result queue and USM type with `get_usm_allocations([...])` (raises `ValueError` on mixed queues) or `dpt.get_execution_queue(...)` (returns `None`; raise `ExecutionPlacementError`). Creatio",
+        "source": "framework"
+      },
+      {
+        "file": "dpnp/AGENTS.md",
+        "line": 20,
+        "kind": "identifier",
+        "claim": "sycl_queue",
+        "status": "ok",
+        "why": "`sycl_queue` found in tracked non-doc files",
+        "ctx": "- Get the result queue and USM type with `get_usm_allocations([...])` (raises `ValueError` on mixed queues) or `dpt.get_execution_queue(...)` (returns `None`; raise `ExecutionPlacementError`). Creatio",
+        "source": "framework"
+      },
+      {
+        "file": "dpnp/AGENTS.md",
+        "line": 24,
+        "kind": "identifier",
+        "claim": "ExecutionPlacementError",
+        "status": "ok",
+        "why": "`ExecutionPlacementError` found in tracked non-doc files",
+        "ctx": "- A `dpnp.random` distribution is a `Generator` method: it calls `self._check_queues(...)` on its array parameters (raises `ExecutionPlacementError`), checks host parameters as NumPy does, and draws t",
+        "source": "framework"
+      },
+      {
+        "file": "dpnp/AGENTS.md",
+        "line": 25,
+        "kind": "identifier",
+        "claim": "NotImplementedError",
+        "status": "ok",
+        "why": "`NotImplementedError` found in tracked non-doc files",
+        "ctx": "- Unsupported NumPy keywords raise `NotImplementedError` (`dpnp.check_limitations`) and are listed under `Limitations` in the docstring.",
+        "source": "framework"
+      },
+      {
+        "file": "dpnp/AGENTS.md",
+        "line": 26,
+        "kind": "path",
+        "claim": "dpnp/tensor/_array_api.py",
+        "status": "ok",
+        "why": "dpnp/tensor/_array_api.py",
+        "ctx": "- The Array API spec version is set in three places that change together: `__array_api_version__` in `dpnp/tensor/_array_api.py`, `ARRAY_API_TESTS_VERSION` in `.github/workflows/conda-package.yml` and",
+        "source": "framework"
+      },
+      {
+        "file": "dpnp/AGENTS.md",
+        "line": 26,
+        "kind": "identifier",
+        "claim": "ARRAY_API_TESTS_VERSION",
+        "status": "ok",
+        "why": "`ARRAY_API_TESTS_VERSION` found in tracked non-doc files",
+        "ctx": "- The Array API spec version is set in three places that change together: `__array_api_version__` in `dpnp/tensor/_array_api.py`, `ARRAY_API_TESTS_VERSION` in `.github/workflows/conda-package.yml` and",
+        "source": "framework"
+      },
+      {
+        "file": "dpnp/AGENTS.md",
+        "line": 26,
+        "kind": "path",
+        "claim": ".github/workflows/conda-package.yml",
+        "status": "ok",
+        "why": ".github/workflows/conda-package.yml",
+        "ctx": "- The Array API spec version is set in three places that change together: `__array_api_version__` in `dpnp/tensor/_array_api.py`, `ARRAY_API_TESTS_VERSION` in `.github/workflows/conda-package.yml` and",
+        "source": "framework"
+      },
+      {
+        "file": "dpnp/AGENTS.md",
+        "line": 26,
+        "kind": "path",
+        "claim": "doc/reference/array_api.rst",
+        "status": "ok",
+        "why": "doc/reference/array_api.rst",
+        "ctx": "- The Array API spec version is set in three places that change together: `__array_api_version__` in `dpnp/tensor/_array_api.py`, `ARRAY_API_TESTS_VERSION` in `.github/workflows/conda-package.yml` and",
+        "source": "framework"
+      },
+      {
+        "file": "dpnp/AGENTS.md",
+        "line": 26,
+        "kind": "path",
+        "claim": "dpnp/tests/test_ndarray.py",
+        "status": "ok",
+        "why": "dpnp/tests/test_ndarray.py",
+        "ctx": "- The Array API spec version is set in three places that change together: `__array_api_version__` in `dpnp/tensor/_array_api.py`, `ARRAY_API_TESTS_VERSION` in `.github/workflows/conda-package.yml` and",
+        "source": "framework"
+      },
+      {
+        "file": "dpnp/AGENTS.md",
+        "line": 26,
+        "kind": "path",
+        "claim": "dpnp_array_api_info.py",
+        "status": "ok",
+        "why": "dpnp/dpnp_array_api_info.py",
+        "ctx": "- The Array API spec version is set in three places that change together: `__array_api_version__` in `dpnp/tensor/_array_api.py`, `ARRAY_API_TESTS_VERSION` in `.github/workflows/conda-package.yml` and",
+        "source": "framework"
+      },
+      {
+        "file": "dpnp/AGENTS.md",
+        "line": 27,
+        "kind": "identifier",
+        "claim": "SyclQueue",
+        "status": "ok",
+        "why": "`SyclQueue` found in tracked non-doc files",
+        "ctx": "- `dpnp.tensor` replaces `dpctl.tensor`, which no longer exists here; `SyclQueue`, `SyclDevice`, `dpctl.memory` and `SequentialOrderManager` still come from `dpctl`.",
+        "source": "framework"
+      },
+      {
+        "file": "dpnp/AGENTS.md",
+        "line": 27,
+        "kind": "identifier",
+        "claim": "SyclDevice",
+        "status": "ok",
+        "why": "`SyclDevice` found in tracked non-doc files",
+        "ctx": "- `dpnp.tensor` replaces `dpctl.tensor`, which no longer exists here; `SyclQueue`, `SyclDevice`, `dpctl.memory` and `SequentialOrderManager` still come from `dpctl`.",
+        "source": "framework"
+      },
+      {
+        "file": "dpnp/AGENTS.md",
+        "line": 27,
+        "kind": "identifier",
+        "claim": "SequentialOrderManager",
+        "status": "ok",
+        "why": "`SequentialOrderManager` found in tracked non-doc files",
+        "ctx": "- `dpnp.tensor` replaces `dpctl.tensor`, which no longer exists here; `SyclQueue`, `SyclDevice`, `dpctl.memory` and `SequentialOrderManager` still come from `dpctl`.",
+        "source": "framework"
+      },
+      {
+        "file": "dpnp/AGENTS.md",
+        "line": 30,
+        "kind": "path",
+        "claim": "doc/conf.py",
+        "status": "ok",
+        "why": "doc/conf.py",
+        "ctx": "numpydoc, rendered by `doc/conf.py`. `doc/docstring_template.py` shows the layout; model a new docstring on an existing function.",
+        "source": "framework"
+      },
+      {
+        "file": "dpnp/AGENTS.md",
+        "line": 30,
+        "kind": "path",
+        "claim": "doc/docstring_template.py",
+        "status": "ok",
+        "why": "doc/docstring_template.py",
+        "ctx": "numpydoc, rendered by `doc/conf.py`. `doc/docstring_template.py` shows the layout; model a new docstring on an existing function.",
+        "source": "framework"
+      },
+      {
+        "file": "dpnp/AGENTS.md",
+        "line": 31,
+        "kind": "path",
+        "claim": "doc/conf.py",
+        "status": "ok",
+        "why": "doc/conf.py",
+        "ctx": "- Sections in the order `doc/conf.py` renders them: summary, ``For full documentation refer to :obj:`numpy.<name>`.``, Parameters, Returns, Raises, Warns, Warnings, Limitations, See Also, Notes, Refer",
+        "source": "framework"
+      },
+      {
+        "file": "dpnp/AGENTS.md",
+        "line": 35,
+        "kind": "identifier",
+        "claim": "usm_type",
+        "status": "ok",
+        "why": "`usm_type` found in tracked non-doc files",
+        "ctx": "- Copy the `device` / `usm_type` / `sycl_queue` parameter text from an existing creation function such as `dpnp.empty`.",
+        "source": "framework"
+      },
+      {
+        "file": "dpnp/AGENTS.md",
+        "line": 35,
+        "kind": "identifier",
+        "claim": "sycl_queue",
+        "status": "ok",
+        "why": "`sycl_queue` found in tracked non-doc files",
+        "ctx": "- Copy the `device` / `usm_type` / `sycl_queue` parameter text from an existing creation function such as `dpnp.empty`.",
+        "source": "framework"
+      },
+      {
+        "file": "dpnp/backend/AGENTS.md",
+        "line": 3,
+        "kind": "path",
+        "claim": "dpnp/libtensor",
+        "status": "ok",
+        "why": "dpnp/libtensor",
+        "ctx": "Legacy, don't extend: new kernels and bindings go into `dpnp/libtensor` (see `dpnp/libtensor/AGENTS.md`, which also holds the C++ rules and build options).",
+        "source": "framework"
+      },
+      {
+        "file": "dpnp/backend/AGENTS.md",
+        "line": 3,
+        "kind": "path",
+        "claim": "dpnp/libtensor/AGENTS.md",
+        "status": "ok",
+        "why": "dpnp/libtensor/AGENTS.md",
+        "ctx": "Legacy, don't extend: new kernels and bindings go into `dpnp/libtensor` (see `dpnp/libtensor/AGENTS.md`, which also holds the C++ rules and build options).",
+        "source": "framework"
+      },
+      {
+        "file": "dpnp/backend/AGENTS.md",
+        "line": 6,
+        "kind": "path",
+        "claim": "src/",
+        "status": "ok",
+        "why": "dpnp/backend/src",
+        "ctx": "- `src/`, `include/` and `kernels/dpnp_krnl_*.cpp` build `dpnp_backend_c` (still used by `dpnp.random`); `tests/` (GTest, `-DDPNP_BACKEND_TESTS=ON`) and `examples/` are not built in CI",
+        "source": "framework"
+      },
+      {
+        "file": "dpnp/backend/AGENTS.md",
+        "line": 6,
+        "kind": "path",
+        "claim": "include/",
+        "status": "ok",
+        "why": "dpnp/backend/include",
+        "ctx": "- `src/`, `include/` and `kernels/dpnp_krnl_*.cpp` build `dpnp_backend_c` (still used by `dpnp.random`); `tests/` (GTest, `-DDPNP_BACKEND_TESTS=ON`) and `examples/` are not built in CI",
+        "source": "framework"
+      },
+      {
+        "file": "dpnp/backend/AGENTS.md",
+        "line": 6,
+        "kind": "path",
+        "claim": "kernels/dpnp_krnl_*.cpp",
+        "status": "ok",
+        "why": "glob dpnp/backend/kernels/dpnp_krnl_*.cpp -> e.g. dpnp/backend/kernels/dpnp_krnl_arraycreation.cpp",
+        "ctx": "- `src/`, `include/` and `kernels/dpnp_krnl_*.cpp` build `dpnp_backend_c` (still used by `dpnp.random`); `tests/` (GTest, `-DDPNP_BACKEND_TESTS=ON`) and `examples/` are not built in CI",
+        "source": "framework"
+      },
+      {
+        "file": "dpnp/backend/AGENTS.md",
+        "line": 6,
+        "kind": "identifier",
+        "claim": "dpnp_backend_c",
+        "status": "ok",
+        "why": "`dpnp_backend_c` found in tracked non-doc files",
+        "ctx": "- `src/`, `include/` and `kernels/dpnp_krnl_*.cpp` build `dpnp_backend_c` (still used by `dpnp.random`); `tests/` (GTest, `-DDPNP_BACKEND_TESTS=ON`) and `examples/` are not built in CI",
+        "source": "framework"
+      },
+      {
+        "file": "dpnp/backend/AGENTS.md",
+        "line": 6,
+        "kind": "path",
+        "claim": "tests/",
+        "status": "ok",
+        "why": "dpnp/backend/tests",
+        "ctx": "- `src/`, `include/` and `kernels/dpnp_krnl_*.cpp` build `dpnp_backend_c` (still used by `dpnp.random`); `tests/` (GTest, `-DDPNP_BACKEND_TESTS=ON`) and `examples/` are not built in CI",
+        "source": "framework"
+      },
+      {
+        "file": "dpnp/backend/AGENTS.md",
+        "line": 6,
+        "kind": "path",
+        "claim": "examples/",
+        "status": "ok",
+        "why": "examples",
+        "ctx": "- `src/`, `include/` and `kernels/dpnp_krnl_*.cpp` build `dpnp_backend_c` (still used by `dpnp.random`); `tests/` (GTest, `-DDPNP_BACKEND_TESTS=ON`) and `examples/` are not built in CI",
+        "source": "framework"
+      },
+      {
+        "file": "dpnp/backend/AGENTS.md",
+        "line": 7,
+        "kind": "path",
+        "claim": "cmake/Modules/",
+        "status": "ok",
+        "why": "dpnp/backend/cmake/Modules",
+        "ctx": "- `cmake/Modules/`: vendored `IntelSYCL`, `MKL`, `TBB` and `oneDPL` config modules, used by the whole build",
+        "source": "framework"
+      },
+      {
+        "file": "dpnp/backend/AGENTS.md",
+        "line": 7,
+        "kind": "identifier",
+        "claim": "IntelSYCL",
+        "status": "ok",
+        "why": "`IntelSYCL` found in tracked non-doc files",
+        "ctx": "- `cmake/Modules/`: vendored `IntelSYCL`, `MKL`, `TBB` and `oneDPL` config modules, used by the whole build",
+        "source": "framework"
+      },
+      {
+        "file": "dpnp/libtensor/AGENTS.md",
+        "line": 4,
+        "kind": "path",
+        "claim": "include/kernels/",
+        "status": "ok",
+        "why": "dpnp/libtensor/include/kernels",
+        "ctx": "- `include/kernels/`: header-only SYCL kernels in namespaces under `dpnp::tensor::kernels`; `include/utils/`: type dispatch, type, offset and memory-overlap helpers (`type_dispatch.hpp`, `type_dispatc",
+        "source": "framework"
+      },
+      {
+        "file": "dpnp/libtensor/AGENTS.md",
+        "line": 4,
+        "kind": "identifier",
+        "claim": "dpnp::tensor::kernels",
+        "status": "ok",
+        "why": "`kernels` found in tracked non-doc files",
+        "ctx": "- `include/kernels/`: header-only SYCL kernels in namespaces under `dpnp::tensor::kernels`; `include/utils/`: type dispatch, type, offset and memory-overlap helpers (`type_dispatch.hpp`, `type_dispatc",
+        "source": "framework"
+      },
+      {
+        "file": "dpnp/libtensor/AGENTS.md",
+        "line": 4,
+        "kind": "path",
+        "claim": "include/utils/",
+        "status": "ok",
+        "why": "dpnp/libtensor/include/utils",
+        "ctx": "- `include/kernels/`: header-only SYCL kernels in namespaces under `dpnp::tensor::kernels`; `include/utils/`: type dispatch, type, offset and memory-overlap helpers (`type_dispatch.hpp`, `type_dispatc",
+        "source": "framework"
+      },
+      {
+        "file": "dpnp/libtensor/AGENTS.md",
+        "line": 4,
+        "kind": "path",
+        "claim": "type_dispatch.hpp",
+        "status": "ok_basename",
+        "why": "bare name; 1 match(es), e.g. dpnp/libtensor/include/utils/type_dispatch.hpp",
+        "ctx": "- `include/kernels/`: header-only SYCL kernels in namespaces under `dpnp::tensor::kernels`; `include/utils/`: type dispatch, type, offset and memory-overlap helpers (`type_dispatch.hpp`, `type_dispatc",
+        "source": "framework"
+      },
+      {
+        "file": "dpnp/libtensor/AGENTS.md",
+        "line": 4,
+        "kind": "path",
+        "claim": "type_dispatch_building.hpp",
+        "status": "ok_basename",
+        "why": "bare name; 1 match(es), e.g. dpnp/libtensor/include/utils/type_dispatch_building.hpp",
+        "ctx": "- `include/kernels/`: header-only SYCL kernels in namespaces under `dpnp::tensor::kernels`; `include/utils/`: type dispatch, type, offset and memory-overlap helpers (`type_dispatch.hpp`, `type_dispatc",
+        "source": "framework"
+      },
+      {
+        "file": "dpnp/libtensor/AGENTS.md",
+        "line": 4,
+        "kind": "path",
+        "claim": "type_utils.hpp",
+        "status": "ok_basename",
+        "why": "bare name; 1 match(es), e.g. dpnp/libtensor/include/utils/type_utils.hpp",
+        "ctx": "- `include/kernels/`: header-only SYCL kernels in namespaces under `dpnp::tensor::kernels`; `include/utils/`: type dispatch, type, offset and memory-overlap helpers (`type_dispatch.hpp`, `type_dispatc",
+        "source": "framework"
+      },
+      {
+        "file": "dpnp/libtensor/AGENTS.md",
+        "line": 4,
+        "kind": "path",
+        "claim": "memory_overlap.hpp",
+        "status": "ok_basename",
+        "why": "bare name; 1 match(es), e.g. dpnp/libtensor/include/utils/memory_overlap.hpp",
+        "ctx": "- `include/kernels/`: header-only SYCL kernels in namespaces under `dpnp::tensor::kernels`; `include/utils/`: type dispatch, type, offset and memory-overlap helpers (`type_dispatch.hpp`, `type_dispatc",
+        "source": "framework"
+      },
+      {
+        "file": "dpnp/libtensor/AGENTS.md",
+        "line": 4,
+        "kind": "path",
+        "claim": "include/ext/",
+        "status": "ok",
+        "why": "dpnp/libtensor/include/ext",
+        "ctx": "- `include/kernels/`: header-only SYCL kernels in namespaces under `dpnp::tensor::kernels`; `include/utils/`: type dispatch, type, offset and memory-overlap helpers (`type_dispatch.hpp`, `type_dispatc",
+        "source": "framework"
+      },
+      {
+        "file": "dpnp/libtensor/AGENTS.md",
+        "line": 4,
+        "kind": "identifier",
+        "claim": "init_dispatch_vector",
+        "status": "ok",
+        "why": "`init_dispatch_vector` found in tracked non-doc files",
+        "ctx": "- `include/kernels/`: header-only SYCL kernels in namespaces under `dpnp::tensor::kernels`; `include/utils/`: type dispatch, type, offset and memory-overlap helpers (`type_dispatch.hpp`, `type_dispatc",
+        "source": "framework"
+      },
+      {
+        "file": "dpnp/libtensor/AGENTS.md",
+        "line": 4,
+        "kind": "identifier",
+        "claim": "init_dispatch_table",
+        "status": "ok",
+        "why": "`init_dispatch_table` found in tracked non-doc files",
+        "ctx": "- `include/kernels/`: header-only SYCL kernels in namespaces under `dpnp::tensor::kernels`; `include/utils/`: type dispatch, type, offset and memory-overlap helpers (`type_dispatch.hpp`, `type_dispatc",
+        "source": "framework"
+      },
+      {
+        "file": "dpnp/libtensor/AGENTS.md",
+        "line": 4,
+        "kind": "identifier",
+        "claim": "DispatchTable",
+        "status": "ok",
+        "why": "`DispatchTable` found in tracked non-doc files",
+        "ctx": "- `include/kernels/`: header-only SYCL kernels in namespaces under `dpnp::tensor::kernels`; `include/utils/`: type dispatch, type, offset and memory-overlap helpers (`type_dispatch.hpp`, `type_dispatc",
+        "source": "framework"
+      },
+      {
+        "file": "dpnp/libtensor/AGENTS.md",
+        "line": 4,
+        "kind": "path",
+        "claim": "validation_utils.hpp",
+        "status": "ok_basename",
+        "why": "bare name; 1 match(es), e.g. dpnp/libtensor/include/ext/validation_utils.hpp",
+        "ctx": "- `include/kernels/`: header-only SYCL kernels in namespaces under `dpnp::tensor::kernels`; `include/utils/`: type dispatch, type, offset and memory-overlap helpers (`type_dispatch.hpp`, `type_dispatc",
+        "source": "framework"
+      },
+      {
+        "file": "dpnp/libtensor/AGENTS.md",
+        "line": 4,
+        "kind": "path",
+        "claim": "include/",
+        "status": "ok",
+        "why": "dpnp/libtensor/include",
+        "ctx": "- `include/kernels/`: header-only SYCL kernels in namespaces under `dpnp::tensor::kernels`; `include/utils/`: type dispatch, type, offset and memory-overlap helpers (`type_dispatch.hpp`, `type_dispatc",
+        "source": "framework"
+      },
+      {
+        "file": "dpnp/libtensor/AGENTS.md",
+        "line": 5,
+        "kind": "path",
+        "claim": "source/",
+        "status": "ok",
+        "why": "dpnp/libtensor/source",
+        "ctx": "- `source/`: bindings built by `source/CMakeLists.txt` into `_tensor_impl`, `_tensor_elementwise_impl`, `_tensor_reductions_impl`, `_tensor_sorting_impl`, `_tensor_accumulation_impl`, `_tensor_linalg_",
+        "source": "framework"
+      },
+      {
+        "file": "dpnp/libtensor/AGENTS.md",
+        "line": 5,
+        "kind": "path",
+        "claim": "source/CMakeLists.txt",
+        "status": "ok",
+        "why": "dpnp/libtensor/source/CMakeLists.txt",
+        "ctx": "- `source/`: bindings built by `source/CMakeLists.txt` into `_tensor_impl`, `_tensor_elementwise_impl`, `_tensor_reductions_impl`, `_tensor_sorting_impl`, `_tensor_accumulation_impl`, `_tensor_linalg_",
+        "source": "framework"
+      },
+      {
+        "file": "dpnp/libtensor/AGENTS.md",
+        "line": 6,
+        "kind": "path",
+        "claim": "extensions/{blas,fft,lapack,rng,sparse,vm}/",
+        "status": "ok",
+        "why": "glob dpnp/libtensor/extensions/* -> e.g. dpnp/libtensor/extensions/blas",
+        "ctx": "- `extensions/{blas,fft,lapack,rng,sparse,vm}/`: oneMKL/oneMath extensions, one module `_<name>_impl` per directory.",
+        "source": "framework"
+      },
+      {
+        "file": "dpnp/libtensor/AGENTS.md",
+        "line": 7,
+        "kind": "path",
+        "claim": "dpnp/libtensor",
+        "status": "ok",
+        "why": "dpnp/libtensor",
+        "ctx": "- Every module installs into `dpnp/libtensor` and is imported as `dpnp.libtensor._<name>_impl`. A new kernel goes into `source/` and an existing module; only code that needs oneMKL gets a new extensio",
+        "source": "framework"
+      },
+      {
+        "file": "dpnp/libtensor/AGENTS.md",
+        "line": 7,
+        "kind": "path",
+        "claim": "source/",
+        "status": "ok",
+        "why": "dpnp/libtensor/source",
+        "ctx": "- Every module installs into `dpnp/libtensor` and is imported as `dpnp.libtensor._<name>_impl`. A new kernel goes into `source/` and an existing module; only code that needs oneMKL gets a new extensio",
+        "source": "framework"
+      },
+      {
+        "file": "dpnp/libtensor/AGENTS.md",
+        "line": 10,
+        "kind": "path",
+        "claim": "include/kernels/elementwise_functions/<name>.hpp",
+        "status": "ok",
+        "why": "glob dpnp/libtensor/include/kernels/elementwise_functions/*.hpp -> e.g. dpnp/libtensor/include/kernels/elementwise_functions/abs.hpp",
+        "ctx": "1. Functor in `include/kernels/elementwise_functions/<name>.hpp`, in namespace `dpnp::tensor::kernels::<name>`.",
+        "source": "framework"
+      },
+      {
+        "file": "dpnp/libtensor/AGENTS.md",
+        "line": 11,
+        "kind": "path",
+        "claim": "source/elementwise_functions/<name>.{hpp,cpp}",
+        "status": "ok",
+        "why": "glob dpnp/libtensor/source/elementwise_functions/*.* -> e.g. dpnp/libtensor/source/elementwise_functions/abs.cpp",
+        "ctx": "2. Binding in `source/elementwise_functions/<name>.{hpp,cpp}`: output-type map built from `td_ns::TypeMapResultEntry<...>` ending in `td_ns::DefaultResultEntry<void>`, `MACRO_POPULATE_DISPATCH_VECTORS",
+        "source": "framework"
+      },
+      {
+        "file": "dpnp/libtensor/AGENTS.md",
+        "line": 11,
+        "kind": "identifier",
+        "claim": "MACRO_POPULATE_DISPATCH_TABLES",
+        "status": "ok",
+        "why": "`MACRO_POPULATE_DISPATCH_TABLES` found in tracked non-doc files",
+        "ctx": "2. Binding in `source/elementwise_functions/<name>.{hpp,cpp}`: output-type map built from `td_ns::TypeMapResultEntry<...>` ending in `td_ns::DefaultResultEntry<void>`, `MACRO_POPULATE_DISPATCH_VECTORS",
+        "source": "framework"
+      },
+      {
+        "file": "dpnp/libtensor/AGENTS.md",
+        "line": 11,
+        "kind": "path",
+        "claim": "populate.hpp",
+        "status": "ok_basename",
+        "why": "bare name; 1 match(es), e.g. dpnp/libtensor/source/elementwise_functions/populate.hpp",
+        "ctx": "2. Binding in `source/elementwise_functions/<name>.{hpp,cpp}`: output-type map built from `td_ns::TypeMapResultEntry<...>` ending in `td_ns::DefaultResultEntry<void>`, `MACRO_POPULATE_DISPATCH_VECTORS",
+        "source": "framework"
+      },
+      {
+        "file": "dpnp/libtensor/AGENTS.md",
+        "line": 12,
+        "kind": "path",
+        "claim": "source/elementwise_functions/elementwise_common.cpp",
+        "status": "ok",
+        "why": "dpnp/libtensor/source/elementwise_functions/elementwise_common.cpp",
+        "ctx": "3. Register `init_<name>(m)` in `source/elementwise_functions/elementwise_common.cpp` and add the source to `_dpnp_elementwise_sources` in `source/CMakeLists.txt`, which compiles it with `-fno-approx-",
+        "source": "framework"
+      },
+      {
+        "file": "dpnp/libtensor/AGENTS.md",
+        "line": 12,
+        "kind": "path",
+        "claim": "source/CMakeLists.txt",
+        "status": "ok",
+        "why": "dpnp/libtensor/source/CMakeLists.txt",
+        "ctx": "3. Register `init_<name>(m)` in `source/elementwise_functions/elementwise_common.cpp` and add the source to `_dpnp_elementwise_sources` in `source/CMakeLists.txt`, which compiles it with `-fno-approx-",
+        "source": "framework"
+      },
+      {
+        "file": "dpnp/libtensor/AGENTS.md",
+        "line": 13,
+        "kind": "path",
+        "claim": "dpnp/AGENTS.md",
+        "status": "ok",
+        "why": "dpnp/AGENTS.md",
+        "ctx": "4. Wrap it in Python (see `dpnp/AGENTS.md`).",
+        "source": "framework"
+      },
+      {
+        "file": "dpnp/libtensor/AGENTS.md",
+        "line": 15,
+        "kind": "path",
+        "claim": "CMakeLists.txt",
+        "status": "ok",
+        "why": "CMakeLists.txt",
+        "ctx": "A new extension's `CMakeLists.txt` lists its sources and calls `build_dpnp_pybind11_ext(<module> SOURCES ... [INCLUDE_DIRS ...] [LARGE_RANGES])` from `dpnp/CMakeLists.txt`, which sets the options all ",
+        "source": "framework"
+      },
+      {
+        "file": "dpnp/libtensor/AGENTS.md",
+        "line": 15,
+        "kind": "path",
+        "claim": "dpnp/CMakeLists.txt",
+        "status": "ok",
+        "why": "dpnp/CMakeLists.txt",
+        "ctx": "A new extension's `CMakeLists.txt` lists its sources and calls `build_dpnp_pybind11_ext(<module> SOURCES ... [INCLUDE_DIRS ...] [LARGE_RANGES])` from `dpnp/CMakeLists.txt`, which sets the options all ",
+        "source": "framework"
+      },
+      {
+        "file": "dpnp/libtensor/AGENTS.md",
+        "line": 15,
+        "kind": "path",
+        "claim": "dpnp/libtensor",
+        "status": "ok",
+        "why": "dpnp/libtensor",
+        "ctx": "A new extension's `CMakeLists.txt` lists its sources and calls `build_dpnp_pybind11_ext(<module> SOURCES ... [INCLUDE_DIRS ...] [LARGE_RANGES])` from `dpnp/CMakeLists.txt`, which sets the options all ",
+        "source": "framework"
+      },
+      {
+        "file": "dpnp/libtensor/AGENTS.md",
+        "line": 15,
+        "kind": "identifier",
+        "claim": "add_subdirectory",
+        "status": "ok",
+        "why": "`add_subdirectory` found in tracked non-doc files",
+        "ctx": "A new extension's `CMakeLists.txt` lists its sources and calls `build_dpnp_pybind11_ext(<module> SOURCES ... [INCLUDE_DIRS ...] [LARGE_RANGES])` from `dpnp/CMakeLists.txt`, which sets the options all ",
+        "source": "framework"
+      },
+      {
+        "file": "dpnp/libtensor/AGENTS.md",
+        "line": 15,
+        "kind": "path",
+        "claim": "dpnp/CMakeLists.txt",
+        "status": "ok",
+        "why": "dpnp/CMakeLists.txt",
+        "ctx": "A new extension's `CMakeLists.txt` lists its sources and calls `build_dpnp_pybind11_ext(<module> SOURCES ... [INCLUDE_DIRS ...] [LARGE_RANGES])` from `dpnp/CMakeLists.txt`, which sets the options all ",
+        "source": "framework"
+      },
+      {
+        "file": "dpnp/libtensor/AGENTS.md",
+        "line": 18,
+        "kind": "identifier",
+        "claim": "std::int64_t",
+        "status": "ok",
+        "why": "`int64_t` found in tracked non-doc files",
+        "ctx": "- C++20. Include what you use (`<cstdint>`, `<vector>`, ...), use `std::`-qualified fixed-width types (`std::int64_t`, `std::size_t`), make by-value parameters and locals `const` (`constexpr` where po",
+        "source": "framework"
+      },
+      {
+        "file": "dpnp/libtensor/AGENTS.md",
+        "line": 18,
+        "kind": "identifier",
+        "claim": "std::size_t",
+        "status": "ok",
+        "why": "`size_t` found in tracked non-doc files",
+        "ctx": "- C++20. Include what you use (`<cstdint>`, `<vector>`, ...), use `std::`-qualified fixed-width types (`std::int64_t`, `std::size_t`), make by-value parameters and locals `const` (`constexpr` where po",
+        "source": "framework"
+      },
+      {
+        "file": "dpnp/libtensor/AGENTS.md",
+        "line": 19,
+        "kind": "path",
+        "claim": "include/",
+        "status": "ok",
+        "why": "dpnp/libtensor/include",
+        "ctx": "- Headers use `#pragma once`. New files in `include/` and `source/` add a `/// \\file` block after the license header.",
+        "source": "framework"
+      },
+      {
+        "file": "dpnp/libtensor/AGENTS.md",
+        "line": 19,
+        "kind": "path",
+        "claim": "source/",
+        "status": "ok",
+        "why": "dpnp/libtensor/source",
+        "ctx": "- Headers use `#pragma once`. New files in `include/` and `source/` add a `/// \\file` block after the license header.",
+        "source": "framework"
+      },
+      {
+        "file": "dpnp/libtensor/AGENTS.md",
+        "line": 20,
+        "kind": "identifier",
+        "claim": "dpnp::utils::keep_args_alive",
+        "status": "ok",
+        "why": "`keep_args_alive` found in tracked non-doc files",
+        "ctx": "- Python-facing functions take `sycl::queue &exec_q` and `const std::vector<sycl::event> &depends`, and return `std::pair<sycl::event, sycl::event>` (keep-alive host-task event, compute event). Keep a",
+        "source": "framework"
+      },
+      {
+        "file": "dpnp/libtensor/AGENTS.md",
+        "line": 21,
+        "kind": "identifier",
+        "claim": "check_queue",
+        "status": "ok",
+        "why": "`check_queue` found in tracked non-doc files",
+        "ctx": "- Validate inputs before launching: queue compatibility, contiguity, writability, memory overlap (including the same logical tensor), dtype and ndim. Reuse the helpers neighbouring files use: `check_q",
+        "source": "framework"
+      },
+      {
+        "file": "dpnp/libtensor/AGENTS.md",
+        "line": 21,
+        "kind": "identifier",
+        "claim": "check_c_contig",
+        "status": "ok",
+        "why": "`check_c_contig` found in tracked non-doc files",
+        "ctx": "- Validate inputs before launching: queue compatibility, contiguity, writability, memory overlap (including the same logical tensor), dtype and ndim. Reuse the helpers neighbouring files use: `check_q",
+        "source": "framework"
+      },
+      {
+        "file": "dpnp/libtensor/AGENTS.md",
+        "line": 21,
+        "kind": "identifier",
+        "claim": "check_no_overlap",
+        "status": "ok",
+        "why": "`check_no_overlap` found in tracked non-doc files",
+        "ctx": "- Validate inputs before launching: queue compatibility, contiguity, writability, memory overlap (including the same logical tensor), dtype and ndim. Reuse the helpers neighbouring files use: `check_q",
+        "source": "framework"
+      },
+      {
+        "file": "dpnp/libtensor/AGENTS.md",
+        "line": 21,
+        "kind": "identifier",
+        "claim": "check_writable",
+        "status": "ok",
+        "why": "`check_writable` found in tracked non-doc files",
+        "ctx": "- Validate inputs before launching: queue compatibility, contiguity, writability, memory overlap (including the same logical tensor), dtype and ndim. Reuse the helpers neighbouring files use: `check_q",
+        "source": "framework"
+      },
+      {
+        "file": "dpnp/libtensor/AGENTS.md",
+        "line": 21,
+        "kind": "path",
+        "claim": "include/ext/validation_utils.hpp",
+        "status": "ok",
+        "why": "dpnp/libtensor/include/ext/validation_utils.hpp",
+        "ctx": "- Validate inputs before launching: queue compatibility, contiguity, writability, memory overlap (including the same logical tensor), dtype and ndim. Reuse the helpers neighbouring files use: `check_q",
+        "source": "framework"
+      },
+      {
+        "file": "dpnp/libtensor/AGENTS.md",
+        "line": 21,
+        "kind": "identifier",
+        "claim": "dpnp::utils::queues_are_compatible",
+        "status": "ok",
+        "why": "`queues_are_compatible` found in tracked non-doc files",
+        "ctx": "- Validate inputs before launching: queue compatibility, contiguity, writability, memory overlap (including the same logical tensor), dtype and ndim. Reuse the helpers neighbouring files use: `check_q",
+        "source": "framework"
+      },
+      {
+        "file": "dpnp/libtensor/AGENTS.md",
+        "line": 21,
+        "kind": "identifier",
+        "claim": "dpnp::tensor::overlap::MemoryOverlap",
+        "status": "ok",
+        "why": "`MemoryOverlap` found in tracked non-doc files",
+        "ctx": "- Validate inputs before launching: queue compatibility, contiguity, writability, memory overlap (including the same logical tensor), dtype and ndim. Reuse the helpers neighbouring files use: `check_q",
+        "source": "framework"
+      },
+      {
+        "file": "dpnp/libtensor/AGENTS.md",
+        "line": 21,
+        "kind": "identifier",
+        "claim": "dpnp::tensor::validation::CheckWritable",
+        "status": "ok",
+        "why": "`CheckWritable` found in tracked non-doc files",
+        "ctx": "- Validate inputs before launching: queue compatibility, contiguity, writability, memory overlap (including the same logical tensor), dtype and ndim. Reuse the helpers neighbouring files use: `check_q",
+        "source": "framework"
+      },
+      {
+        "file": "dpnp/libtensor/AGENTS.md",
+        "line": 22,
+        "kind": "identifier",
+        "claim": "py::value_error",
+        "status": "ok",
+        "why": "`value_error` found in tracked non-doc files",
+        "ctx": "- Throw `py::value_error` for bad arguments and `std::runtime_error` for internal failures; catch oneMKL and SYCL exceptions and rethrow them.",
+        "source": "framework"
+      },
+      {
+        "file": "dpnp/libtensor/AGENTS.md",
+        "line": 22,
+        "kind": "identifier",
+        "claim": "std::runtime_error",
+        "status": "ok",
+        "why": "`runtime_error` found in tracked non-doc files",
+        "ctx": "- Throw `py::value_error` for bad arguments and `std::runtime_error` for internal failures; catch oneMKL and SYCL exceptions and rethrow them.",
+        "source": "framework"
+      },
+      {
+        "file": "dpnp/libtensor/AGENTS.md",
+        "line": 24,
+        "kind": "identifier",
+        "claim": "USE_ONEMATH",
+        "status": "ok",
+        "why": "`USE_ONEMATH` found in tracked non-doc files",
+        "ctx": "- `blas`, `fft`, `lapack` and `sparse` build against either oneMKL or oneMath (`USE_ONEMATH`); `vm` has kernels only with oneMKL: with oneMath it builds empty and `_is_available()` returns `False`; `r",
+        "source": "framework"
+      },
+      {
+        "file": "dpnp/libtensor/AGENTS.md",
+        "line": 24,
+        "kind": "identifier",
+        "claim": "USE_ONEMATH",
+        "status": "ok",
+        "why": "`USE_ONEMATH` found in tracked non-doc files",
+        "ctx": "- `blas`, `fft`, `lapack` and `sparse` build against either oneMKL or oneMath (`USE_ONEMATH`); `vm` has kernels only with oneMKL: with oneMath it builds empty and `_is_available()` returns `False`; `r",
+        "source": "framework"
+      },
+      {
+        "file": "dpnp/libtensor/AGENTS.md",
+        "line": 25,
+        "kind": "identifier",
+        "claim": "py::gil_scoped_release",
+        "status": "ok",
+        "why": "`gil_scoped_release` found in tracked non-doc files",
+        "ctx": "- Release the GIL around blocking oneMKL calls (`py::gil_scoped_release`).",
+        "source": "framework"
+      },
+      {
+        "file": "dpnp/libtensor/AGENTS.md",
+        "line": 26,
+        "kind": "path",
+        "claim": "extensions/rng/kernels/sample.hpp",
+        "status": "ok",
+        "why": "dpnp/libtensor/extensions/rng/kernels/sample.hpp",
+        "ctx": "- `rng` draws depend only on the engine state and the number of elements, never on the device or the layout chosen for it (`extensions/rng/kernels/sample.hpp`): raw bits and uniform floats are bit-ide",
+        "source": "framework"
+      },
+      {
+        "file": "dpnp/libtensor/AGENTS.md",
+        "line": 26,
+        "kind": "identifier",
+        "claim": "items_per_work_item",
+        "status": "ok",
+        "why": "`items_per_work_item` found in tracked non-doc files",
+        "ctx": "- `rng` draws depend only on the engine state and the number of elements, never on the device or the layout chosen for it (`extensions/rng/kernels/sample.hpp`): raw bits and uniform floats are bit-ide",
+        "source": "framework"
+      },
+      {
+        "file": "dpnp/libtensor/AGENTS.md",
+        "line": 26,
+        "kind": "path",
+        "claim": "kernels/engines.hpp",
+        "status": "ok_suffix",
+        "why": "below a directory the text does not name; 1 match(es), e.g. dpnp/libtensor/extensions/rng/kernels/engines.hpp",
+        "ctx": "- `rng` draws depend only on the engine state and the number of elements, never on the device or the layout chosen for it (`extensions/rng/kernels/sample.hpp`): raw bits and uniform floats are bit-ide",
+        "source": "framework"
+      },
+      {
+        "file": "dpnp/libtensor/AGENTS.md",
+        "line": 27,
+        "kind": "identifier",
+        "claim": "INT_MAX",
+        "status": "ok",
+        "why": "`INT_MAX` found in tracked non-doc files",
+        "ctx": "- An extension whose kernels may be launched over more than `INT_MAX` work-items passes `LARGE_RANGES` to `build_dpnp_pybind11_ext`, which adds `-fno-sycl-id-queries-fit-in-int` at compile and link ti",
+        "source": "framework"
+      },
+      {
+        "file": "dpnp/libtensor/AGENTS.md",
+        "line": 27,
+        "kind": "identifier",
+        "claim": "LARGE_RANGES",
+        "status": "ok",
+        "why": "`LARGE_RANGES` found in tracked non-doc files",
+        "ctx": "- An extension whose kernels may be launched over more than `INT_MAX` work-items passes `LARGE_RANGES` to `build_dpnp_pybind11_ext`, which adds `-fno-sycl-id-queries-fit-in-int` at compile and link ti",
+        "source": "framework"
+      },
+      {
+        "file": "dpnp/libtensor/AGENTS.md",
+        "line": 27,
+        "kind": "path",
+        "claim": "source/CMakeLists.txt",
+        "status": "ok",
+        "why": "dpnp/libtensor/source/CMakeLists.txt",
+        "ctx": "- An extension whose kernels may be launched over more than `INT_MAX` work-items passes `LARGE_RANGES` to `build_dpnp_pybind11_ext`, which adds `-fno-sycl-id-queries-fit-in-int` at compile and link ti",
+        "source": "framework"
+      },
+      {
+        "file": "dpnp/libtensor/AGENTS.md",
+        "line": 27,
+        "kind": "identifier",
+        "claim": "dpnp_backend_c",
+        "status": "ok",
+        "why": "`dpnp_backend_c` found in tracked non-doc files",
+        "ctx": "- An extension whose kernels may be launched over more than `INT_MAX` work-items passes `LARGE_RANGES` to `build_dpnp_pybind11_ext`, which adds `-fno-sycl-id-queries-fit-in-int` at compile and link ti",
+        "source": "framework"
+      },
+      {
+        "file": "dpnp/libtensor/AGENTS.md",
+        "line": 27,
+        "kind": "identifier",
+        "claim": "target_compile_options",
+        "status": "ok",
+        "why": "`target_compile_options` found in tracked non-doc files",
+        "ctx": "- An extension whose kernels may be launched over more than `INT_MAX` work-items passes `LARGE_RANGES` to `build_dpnp_pybind11_ext`, which adds `-fno-sycl-id-queries-fit-in-int` at compile and link ti",
+        "source": "framework"
+      },
+      {
+        "file": "dpnp/libtensor/AGENTS.md",
+        "line": 27,
+        "kind": "identifier",
+        "claim": "target_link_options",
+        "status": "ok",
+        "why": "`target_link_options` found in tracked non-doc files",
+        "ctx": "- An extension whose kernels may be launched over more than `INT_MAX` work-items passes `LARGE_RANGES` to `build_dpnp_pybind11_ext`, which adds `-fno-sycl-id-queries-fit-in-int` at compile and link ti",
+        "source": "framework"
+      },
+      {
+        "file": "dpnp/libtensor/AGENTS.md",
+        "line": 28,
+        "kind": "path",
+        "claim": ".clang-format",
+        "status": "ok",
+        "why": ".clang-format",
+        "ctx": "- clang-format 23 formats C++ (`.clang-format`: LLVM base, 4-space indent, 80 columns); gersemi formats CMake at 88 columns, except `dpnp/backend/cmake/Modules/`.",
+        "source": "framework"
+      },
+      {
+        "file": "dpnp/libtensor/AGENTS.md",
+        "line": 28,
+        "kind": "path",
+        "claim": "dpnp/backend/cmake/Modules/",
+        "status": "ok",
+        "why": "dpnp/backend/cmake/Modules",
+        "ctx": "- clang-format 23 formats C++ (`.clang-format`: LLVM base, 4-space indent, 80 columns); gersemi formats CMake at 88 columns, except `dpnp/backend/cmake/Modules/`.",
+        "source": "framework"
+      },
+      {
+        "file": "dpnp/libtensor/AGENTS.md",
+        "line": 32,
+        "kind": "script_path",
+        "claim": "scripts/build_locally.py",
+        "status": "ok",
+        "why": "scripts/build_locally.py",
+        "ctx": "python scripts/build_locally.py",
+        "source": "framework"
+      },
+      {
+        "file": "dpnp/libtensor/AGENTS.md",
+        "line": 33,
+        "kind": "script_path",
+        "claim": "scripts/build_locally.py",
+        "status": "ok",
+        "why": "scripts/build_locally.py",
+        "ctx": "python scripts/build_locally.py --clean --debug",
+        "source": "framework"
+      },
+      {
+        "file": "dpnp/libtensor/AGENTS.md",
+        "line": 34,
+        "kind": "script_path",
+        "claim": "scripts/build_locally.py",
+        "status": "ok",
+        "why": "scripts/build_locally.py",
+        "ctx": "python scripts/build_locally.py --onemath",
+        "source": "framework"
+      },
+      {
+        "file": "dpnp/libtensor/AGENTS.md",
+        "line": 35,
+        "kind": "script_path",
+        "claim": "scripts/build_locally.py",
+        "status": "ok",
+        "why": "scripts/build_locally.py",
+        "ctx": "python scripts/build_locally.py --target-cuda",
+        "source": "framework"
+      },
+      {
+        "file": "dpnp/tensor/AGENTS.md",
+        "line": 4,
+        "kind": "identifier",
+        "claim": "usm_ndarray",
+        "status": "ok",
+        "why": "`usm_ndarray` found in tracked non-doc files",
+        "ctx": "`dpnp.tensor` is the Array API namespace with `usm_ndarray`, migrated from `dpctl.tensor` in 0.20.0. `dpnp.ndarray` and most dpnp functions are built on it.",
+        "source": "framework"
+      },
+      {
+        "file": "dpnp/tensor/AGENTS.md",
+        "line": 7,
+        "kind": "path",
+        "claim": "*.py",
+        "status": "ok",
+        "why": "glob *.py -> e.g. benchmarks/benchmarks/__init__.py",
+        "ctx": "- `*.py`: Array API functions; `_elementwise_funcs.py` holds the elementwise function objects",
+        "source": "framework"
+      },
+      {
+        "file": "dpnp/tensor/AGENTS.md",
+        "line": 7,
+        "kind": "path",
+        "claim": "_elementwise_funcs.py",
+        "status": "ok",
+        "why": "dpnp/tensor/_elementwise_funcs.py",
+        "ctx": "- `*.py`: Array API functions; `_elementwise_funcs.py` holds the elementwise function objects",
+        "source": "framework"
+      },
+      {
+        "file": "dpnp/tensor/AGENTS.md",
+        "line": 8,
+        "kind": "path",
+        "claim": "*.pyx",
+        "status": "ok",
+        "why": "glob *.pyx -> e.g. dpnp/dpnp_algo/dpnp_algo.pyx",
+        "ctx": "- `*.pyx`: Cython modules, all built by glob (`*.pxd`: their declarations, plus `cdef inline` helpers such as `Flags._create` in `_flags.pxd`). `_usmarray.pyx` defines `usm_ndarray`; the `public` and ",
+        "source": "framework"
+      },
+      {
+        "file": "dpnp/tensor/AGENTS.md",
+        "line": 8,
+        "kind": "path",
+        "claim": "*.pxd",
+        "status": "ok",
+        "why": "glob *.pxd -> e.g. dpnp/dpnp_algo/__init__.pxd",
+        "ctx": "- `*.pyx`: Cython modules, all built by glob (`*.pxd`: their declarations, plus `cdef inline` helpers such as `Flags._create` in `_flags.pxd`). `_usmarray.pyx` defines `usm_ndarray`; the `public` and ",
+        "source": "framework"
+      },
+      {
+        "file": "dpnp/tensor/AGENTS.md",
+        "line": 8,
+        "kind": "path",
+        "claim": "_flags.pxd",
+        "status": "ok",
+        "why": "dpnp/tensor/_flags.pxd",
+        "ctx": "- `*.pyx`: Cython modules, all built by glob (`*.pxd`: their declarations, plus `cdef inline` helpers such as `Flags._create` in `_flags.pxd`). `_usmarray.pyx` defines `usm_ndarray`; the `public` and ",
+        "source": "framework"
+      },
+      {
+        "file": "dpnp/tensor/AGENTS.md",
+        "line": 8,
+        "kind": "path",
+        "claim": "_usmarray.pyx",
+        "status": "ok",
+        "why": "dpnp/tensor/_usmarray.pyx",
+        "ctx": "- `*.pyx`: Cython modules, all built by glob (`*.pxd`: their declarations, plus `cdef inline` helpers such as `Flags._create` in `_flags.pxd`). `_usmarray.pyx` defines `usm_ndarray`; the `public` and ",
+        "source": "framework"
+      },
+      {
+        "file": "dpnp/tensor/AGENTS.md",
+        "line": 8,
+        "kind": "identifier",
+        "claim": "usm_ndarray",
+        "status": "ok",
+        "why": "`usm_ndarray` found in tracked non-doc files",
+        "ctx": "- `*.pyx`: Cython modules, all built by glob (`*.pxd`: their declarations, plus `cdef inline` helpers such as `Flags._create` in `_flags.pxd`). `_usmarray.pyx` defines `usm_ndarray`; the `public` and ",
+        "source": "framework"
+      },
+      {
+        "file": "dpnp/tensor/AGENTS.md",
+        "line": 8,
+        "kind": "path",
+        "claim": "_usmarray.pxd",
+        "status": "ok",
+        "why": "dpnp/tensor/_usmarray.pxd",
+        "ctx": "- `*.pyx`: Cython modules, all built by glob (`*.pxd`: their declarations, plus `cdef inline` helpers such as `Flags._create` in `_flags.pxd`). `_usmarray.pyx` defines `usm_ndarray`; the `public` and ",
+        "source": "framework"
+      },
+      {
+        "file": "dpnp/tensor/AGENTS.md",
+        "line": 8,
+        "kind": "path",
+        "claim": "dpnp/include/dpnp/tensor/_usmarray*.h",
+        "status": "unresolved",
+        "why": "glob dpnp/include/dpnp/tensor/_usmarray*.h matches nothing in the tree; a build may create it; .gitignore:37 (`dpnp/include/dpnp/tensor/*.h`) ignores it, so it is likely generated rather than tracked",
+        "ctx": "- `*.pyx`: Cython modules, all built by glob (`*.pxd`: their declarations, plus `cdef inline` helpers such as `Flags._create` in `_flags.pxd`). `_usmarray.pyx` defines `usm_ndarray`; the `public` and ",
+        "source": "framework"
+      },
+      {
+        "file": "dpnp/tensor/AGENTS.md",
+        "line": 9,
+        "kind": "path",
+        "claim": "dpnp/libtensor/",
+        "status": "ok",
+        "why": "dpnp/libtensor",
+        "ctx": "- C++ kernels and bindings (`_tensor_impl`, `_tensor_elementwise_impl`, `_tensor_reductions_impl`, `_tensor_sorting_impl`, `_tensor_accumulation_impl`, `_tensor_linalg_impl`) are in `dpnp/libtensor/` ",
+        "source": "framework"
+      },
+      {
+        "file": "dpnp/tensor/AGENTS.md",
+        "line": 9,
+        "kind": "path",
+        "claim": "dpnp/libtensor/AGENTS.md",
+        "status": "ok",
+        "why": "dpnp/libtensor/AGENTS.md",
+        "ctx": "- C++ kernels and bindings (`_tensor_impl`, `_tensor_elementwise_impl`, `_tensor_reductions_impl`, `_tensor_sorting_impl`, `_tensor_accumulation_impl`, `_tensor_linalg_impl`) are in `dpnp/libtensor/` ",
+        "source": "framework"
+      },
+      {
+        "file": "dpnp/tensor/AGENTS.md",
+        "line": 10,
+        "kind": "path",
+        "claim": "dpnp/tests/tensor/",
+        "status": "ok",
+        "why": "dpnp/tests/tensor",
+        "ctx": "- Tests: `dpnp/tests/tensor/`",
+        "source": "framework"
+      },
+      {
+        "file": "dpnp/tensor/AGENTS.md",
+        "line": 14,
+        "kind": "path",
+        "claim": "dpnp/tests/test_*.py",
+        "status": "ok",
+        "why": "glob dpnp/tests/test_*.py -> e.g. dpnp/tests/test_absolute.py",
+        "ctx": "- A libtensor change also changes `dpnp`: run `dpnp.tests.tensor` and the affected `dpnp/tests/test_*.py`.",
+        "source": "framework"
+      },
+      {
+        "file": "dpnp/tensor/AGENTS.md",
+        "line": 15,
+        "kind": "path",
+        "claim": "dpnp/libtensor/AGENTS.md",
+        "status": "ok",
+        "why": "dpnp/libtensor/AGENTS.md",
+        "ctx": "- C++ rules are in `dpnp/libtensor/AGENTS.md`.",
+        "source": "framework"
+      },
+      {
+        "file": "dpnp/tensor/AGENTS.md",
+        "line": 16,
+        "kind": "identifier",
+        "claim": "CYTHON_TRACE",
+        "status": "ok",
+        "why": "`CYTHON_TRACE` found in tracked non-doc files",
+        "ctx": "- A new `.pyx` copies the `# cython:` header of the others, including `linetrace=True` (the coverage build defines `CYTHON_TRACE` and `Cython.Coverage` reads the traces) and `freethreading_compatible ",
+        "source": "framework"
+      },
+      {
+        "file": "dpnp/tensor/AGENTS.md",
+        "line": 16,
+        "kind": "identifier",
+        "claim": "freethreading_compatible",
+        "status": "ok",
+        "why": "`freethreading_compatible` found in tracked non-doc files",
+        "ctx": "- A new `.pyx` copies the `# cython:` header of the others, including `linetrace=True` (the coverage build defines `CYTHON_TRACE` and `Cython.Coverage` reads the traces) and `freethreading_compatible ",
+        "source": "framework"
+      },
+      {
+        "file": "dpnp/tensor/AGENTS.md",
+        "line": 17,
+        "kind": "path",
+        "claim": "dpnp/libtensor/include/kernels/elementwise_functions/<name>.hpp",
+        "status": "ok",
+        "why": "glob dpnp/libtensor/include/kernels/elementwise_functions/*.hpp -> e.g. dpnp/libtensor/include/kernels/elementwise_functions/abs.hpp",
+        "ctx": "- New elementwise function: kernel in `dpnp/libtensor/include/kernels/elementwise_functions/<name>.hpp`; `populate_<name>_dispatch_vectors` (unary) or `populate_<name>_dispatch_tables` (binary) and `i",
+        "source": "framework"
+      },
+      {
+        "file": "dpnp/tensor/AGENTS.md",
+        "line": 17,
+        "kind": "path",
+        "claim": "true_divide.cpp",
+        "status": "ok_basename",
+        "why": "bare name; 1 match(es), e.g. dpnp/libtensor/source/elementwise_functions/true_divide.cpp",
+        "ctx": "- New elementwise function: kernel in `dpnp/libtensor/include/kernels/elementwise_functions/<name>.hpp`; `populate_<name>_dispatch_vectors` (unary) or `populate_<name>_dispatch_tables` (binary) and `i",
+        "source": "framework"
+      },
+      {
+        "file": "dpnp/tensor/AGENTS.md",
+        "line": 17,
+        "kind": "identifier",
+        "claim": "init_divide",
+        "status": "ok",
+        "why": "`init_divide` found in tracked non-doc files",
+        "ctx": "- New elementwise function: kernel in `dpnp/libtensor/include/kernels/elementwise_functions/<name>.hpp`; `populate_<name>_dispatch_vectors` (unary) or `populate_<name>_dispatch_tables` (binary) and `i",
+        "source": "framework"
+      },
+      {
+        "file": "dpnp/tensor/AGENTS.md",
+        "line": 17,
+        "kind": "path",
+        "claim": "dpnp/libtensor/source/elementwise_functions/<name>.cpp",
+        "status": "ok",
+        "why": "glob dpnp/libtensor/source/elementwise_functions/*.cpp -> e.g. dpnp/libtensor/source/elementwise_functions/abs.cpp",
+        "ctx": "- New elementwise function: kernel in `dpnp/libtensor/include/kernels/elementwise_functions/<name>.hpp`; `populate_<name>_dispatch_vectors` (unary) or `populate_<name>_dispatch_tables` (binary) and `i",
+        "source": "framework"
+      },
+      {
+        "file": "dpnp/tensor/AGENTS.md",
+        "line": 17,
+        "kind": "path",
+        "claim": "dpnp/libtensor/source/elementwise_functions/elementwise_common.cpp",
+        "status": "ok",
+        "why": "dpnp/libtensor/source/elementwise_functions/elementwise_common.cpp",
+        "ctx": "- New elementwise function: kernel in `dpnp/libtensor/include/kernels/elementwise_functions/<name>.hpp`; `populate_<name>_dispatch_vectors` (unary) or `populate_<name>_dispatch_tables` (binary) and `i",
+        "source": "framework"
+      },
+      {
+        "file": "dpnp/tensor/AGENTS.md",
+        "line": 17,
+        "kind": "path",
+        "claim": "dpnp/libtensor/source/CMakeLists.txt",
+        "status": "ok",
+        "why": "dpnp/libtensor/source/CMakeLists.txt",
+        "ctx": "- New elementwise function: kernel in `dpnp/libtensor/include/kernels/elementwise_functions/<name>.hpp`; `populate_<name>_dispatch_vectors` (unary) or `populate_<name>_dispatch_tables` (binary) and `i",
+        "source": "framework"
+      },
+      {
+        "file": "dpnp/tensor/AGENTS.md",
+        "line": 17,
+        "kind": "path",
+        "claim": "_elementwise_funcs.py",
+        "status": "ok",
+        "why": "dpnp/tensor/_elementwise_funcs.py",
+        "ctx": "- New elementwise function: kernel in `dpnp/libtensor/include/kernels/elementwise_functions/<name>.hpp`; `populate_<name>_dispatch_vectors` (unary) or `populate_<name>_dispatch_tables` (binary) and `i",
+        "source": "framework"
+      },
+      {
+        "file": "dpnp/tensor/AGENTS.md",
+        "line": 17,
+        "kind": "path",
+        "claim": "__init__.py",
+        "status": "ok",
+        "why": "dpnp/tensor/__init__.py",
+        "ctx": "- New elementwise function: kernel in `dpnp/libtensor/include/kernels/elementwise_functions/<name>.hpp`; `populate_<name>_dispatch_vectors` (unary) or `populate_<name>_dispatch_tables` (binary) and `i",
+        "source": "framework"
+      },
+      {
+        "file": "dpnp/tensor/AGENTS.md",
+        "line": 18,
+        "kind": "path",
+        "claim": "dpnp/tests/tensor/",
+        "status": "ok",
+        "why": "dpnp/tests/tensor",
+        "ctx": "- Tests in `dpnp/tests/tensor/` get a queue with `get_queue_or_skip()` and skip unsupported dtypes with `skip_if_dtype_not_supported(dt, q)` (`dpnp/tests/tensor/helper/`).",
+        "source": "framework"
+      },
+      {
+        "file": "dpnp/tensor/AGENTS.md",
+        "line": 18,
+        "kind": "path",
+        "claim": "dpnp/tests/tensor/helper/",
+        "status": "ok",
+        "why": "dpnp/tests/tensor/helper",
+        "ctx": "- Tests in `dpnp/tests/tensor/` get a queue with `get_queue_or_skip()` and skip unsupported dtypes with `skip_if_dtype_not_supported(dt, q)` (`dpnp/tests/tensor/helper/`).",
+        "source": "framework"
+      },
+      {
+        "file": "dpnp/tensor/AGENTS.md",
+        "line": 22,
+        "kind": "pytest_module",
+        "claim": "dpnp.tests.tensor",
+        "status": "ok",
+        "why": "dpnp/tests/tensor/__init__.py",
+        "ctx": "python -m pytest -n auto -ra --pyargs dpnp.tests.tensor",
+        "source": "framework"
+      },
+      {
+        "file": "dpnp/tensor/AGENTS.md",
+        "line": 24,
+        "kind": "path",
+        "claim": "conda-package.yml",
+        "status": "ok_basename",
+        "why": "bare name; 1 match(es), e.g. .github/workflows/conda-package.yml",
+        "ctx": "The Array API conformance job in `conda-package.yml` tests only `dpnp` (`ARRAY_API_TESTS_MODULE: 'dpnp'`); a check for `dpnp.tensor` itself is not added yet, so verify spec compliance of `dpnp.tensor`",
+        "source": "framework"
+      },
+      {
+        "file": "dpnp/tests/AGENTS.md",
+        "line": 4,
+        "kind": "path",
+        "claim": "test_ndarray.py",
+        "status": "ok",
+        "why": "dpnp/tests/test_ndarray.py",
+        "ctx": "- `test_<area>.py`: one file per dpnp module, comparing dpnp with NumPy; `ndarray` methods and attributes go in `test_ndarray.py`",
+        "source": "framework"
+      },
+      {
+        "file": "dpnp/tests/AGENTS.md",
+        "line": 5,
+        "kind": "path",
+        "claim": "test_sycl_queue.py",
+        "status": "ok",
+        "why": "dpnp/tests/test_sycl_queue.py",
+        "ctx": "- `test_sycl_queue.py`, `test_usm_type.py`: compute-follows-data, i.e. the result's queue and USM type follow the inputs",
+        "source": "framework"
+      },
+      {
+        "file": "dpnp/tests/AGENTS.md",
+        "line": 5,
+        "kind": "path",
+        "claim": "test_usm_type.py",
+        "status": "ok",
+        "why": "dpnp/tests/test_usm_type.py",
+        "ctx": "- `test_sycl_queue.py`, `test_usm_type.py`: compute-follows-data, i.e. the result's queue and USM type follow the inputs",
+        "source": "framework"
+      },
+      {
+        "file": "dpnp/tests/AGENTS.md",
+        "line": 6,
+        "kind": "path",
+        "claim": "test_strides.py",
+        "status": "ok",
+        "why": "dpnp/tests/test_strides.py",
+        "ctx": "- `test_strides.py`: strided and negative-stride inputs; `test_umath.py` runs every loop of every `numpy.ufunc` on the device's dtypes against dpnp, automatically",
+        "source": "framework"
+      },
+      {
+        "file": "dpnp/tests/AGENTS.md",
+        "line": 6,
+        "kind": "path",
+        "claim": "test_umath.py",
+        "status": "ok",
+        "why": "dpnp/tests/test_umath.py",
+        "ctx": "- `test_strides.py`: strided and negative-stride inputs; `test_umath.py` runs every loop of every `numpy.ufunc` on the device's dtypes against dpnp, automatically",
+        "source": "framework"
+      },
+      {
+        "file": "dpnp/tests/AGENTS.md",
+        "line": 7,
+        "kind": "path",
+        "claim": "third_party/cupy/",
+        "status": "ok",
+        "why": "dpnp/tests/third_party/cupy",
+        "ctx": "- `third_party/cupy/`, `third_party/cupyx/`: CuPy's tests ported with `import dpnp as cupy`; `numpy_cupy_*` decorators run each test with `xp=dpnp` and `xp=numpy`",
+        "source": "framework"
+      },
+      {
+        "file": "dpnp/tests/AGENTS.md",
+        "line": 7,
+        "kind": "path",
+        "claim": "third_party/cupyx/",
+        "status": "ok",
+        "why": "dpnp/tests/third_party/cupyx",
+        "ctx": "- `third_party/cupy/`, `third_party/cupyx/`: CuPy's tests ported with `import dpnp as cupy`; `numpy_cupy_*` decorators run each test with `xp=dpnp` and `xp=numpy`",
+        "source": "framework"
+      },
+      {
+        "file": "dpnp/tests/AGENTS.md",
+        "line": 8,
+        "kind": "path",
+        "claim": "tensor/",
+        "status": "ok",
+        "why": "dpnp/tests/tensor",
+        "ctx": "- `tensor/`: `dpnp.tensor` tests (see `dpnp/tensor/AGENTS.md`)",
+        "source": "framework"
+      },
+      {
+        "file": "dpnp/tests/AGENTS.md",
+        "line": 8,
+        "kind": "path",
+        "claim": "dpnp/tensor/AGENTS.md",
+        "status": "ok",
+        "why": "dpnp/tensor/AGENTS.md",
+        "ctx": "- `tensor/`: `dpnp.tensor` tests (see `dpnp/tensor/AGENTS.md`)",
+        "source": "framework"
+      },
+      {
+        "file": "dpnp/tests/AGENTS.md",
+        "line": 9,
+        "kind": "path",
+        "claim": "conftest.py",
+        "status": "ok",
+        "why": "dpnp/tests/conftest.py",
+        "ctx": "- `skipped_tests.tbl` (non-GPU default device), `skipped_tests_gpu.tbl` (GPU, or `DPNP_QUEUE_GPU=1`), plus `skipped_tests_cuda.tbl` on CUDA: one exact node ID per line, chosen by `conftest.py`; there ",
+        "source": "framework"
+      },
+      {
+        "file": "dpnp/tests/AGENTS.md",
+        "line": 10,
+        "kind": "path",
+        "claim": "tests_perf/",
+        "status": "ok",
+        "why": "dpnp/tests/tests_perf",
+        "ctx": "- `tests_perf/` is not collected unless its path is given explicitly",
+        "source": "framework"
+      },
+      {
+        "file": "dpnp/tests/AGENTS.md",
+        "line": 13,
+        "kind": "identifier",
+        "claim": "generate_random_numpy_array",
+        "status": "ok",
+        "why": "`generate_random_numpy_array` found in tracked non-doc files",
+        "ctx": "- Compare with `assert_dtype_allclose(result, expected)` and build inputs with `generate_random_numpy_array` (seeded) from `helper.py`. Don't hand-write dtype lists or use unseeded `numpy.random`.",
+        "source": "framework"
+      },
+      {
+        "file": "dpnp/tests/AGENTS.md",
+        "line": 13,
+        "kind": "path",
+        "claim": "helper.py",
+        "status": "ok",
+        "why": "dpnp/tests/helper.py",
+        "ctx": "- Compare with `assert_dtype_allclose(result, expected)` and build inputs with `generate_random_numpy_array` (seeded) from `helper.py`. Don't hand-write dtype lists or use unseeded `numpy.random`.",
+        "source": "framework"
+      },
+      {
+        "file": "dpnp/tests/AGENTS.md",
+        "line": 16,
+        "kind": "identifier",
+        "claim": "DPNP_TEST_ALL_INT_TYPES",
+        "status": "ok",
+        "why": "`DPNP_TEST_ALL_INT_TYPES` found in tracked non-doc files",
+        "ctx": "- `get_all_dtypes()` includes `None`; pass `no_none=True` unless the default dtype is under test. `get_integer_dtypes()` returns only int32/int64 unless `DPNP_TEST_ALL_INT_TYPES` is set.",
+        "source": "framework"
+      },
+      {
+        "file": "dpnp/tests/AGENTS.md",
+        "line": 17,
+        "kind": "path",
+        "claim": "dpnp/tests/__init__.py",
+        "status": "ok",
+        "why": "dpnp/tests/__init__.py",
+        "ctx": "- `dpnp/tests/__init__.py` replaces `numpy.testing.assert_allclose`, `assert_almost_equal`, `assert_array_almost_equal`, `assert_array_equal` and `assert_equal` with wrappers that accept dpnp arrays a",
+        "source": "framework"
+      },
+      {
+        "file": "dpnp/tests/AGENTS.md",
+        "line": 17,
+        "kind": "identifier",
+        "claim": "assert_almost_equal",
+        "status": "ok",
+        "why": "`assert_almost_equal` found in tracked non-doc files",
+        "ctx": "- `dpnp/tests/__init__.py` replaces `numpy.testing.assert_allclose`, `assert_almost_equal`, `assert_array_almost_equal`, `assert_array_equal` and `assert_equal` with wrappers that accept dpnp arrays a",
+        "source": "framework"
+      },
+      {
+        "file": "dpnp/tests/AGENTS.md",
+        "line": 17,
+        "kind": "identifier",
+        "claim": "assert_array_almost_equal",
+        "status": "ok",
+        "why": "`assert_array_almost_equal` found in tracked non-doc files",
+        "ctx": "- `dpnp/tests/__init__.py` replaces `numpy.testing.assert_allclose`, `assert_almost_equal`, `assert_array_almost_equal`, `assert_array_equal` and `assert_equal` with wrappers that accept dpnp arrays a",
+        "source": "framework"
+      },
+      {
+        "file": "dpnp/tests/AGENTS.md",
+        "line": 17,
+        "kind": "identifier",
+        "claim": "assert_array_equal",
+        "status": "ok",
+        "why": "`assert_array_equal` found in tracked non-doc files",
+        "ctx": "- `dpnp/tests/__init__.py` replaces `numpy.testing.assert_allclose`, `assert_almost_equal`, `assert_array_almost_equal`, `assert_array_equal` and `assert_equal` with wrappers that accept dpnp arrays a",
+        "source": "framework"
+      },
+      {
+        "file": "dpnp/tests/AGENTS.md",
+        "line": 17,
+        "kind": "identifier",
+        "claim": "assert_equal",
+        "status": "ok",
+        "why": "`assert_equal` found in tracked non-doc files",
+        "ctx": "- `dpnp/tests/__init__.py` replaces `numpy.testing.assert_allclose`, `assert_almost_equal`, `assert_array_almost_equal`, `assert_array_equal` and `assert_equal` with wrappers that accept dpnp arrays a",
+        "source": "framework"
+      },
+      {
+        "file": "dpnp/tests/AGENTS.md",
+        "line": 22,
+        "kind": "path",
+        "claim": "test_sycl_queue.py",
+        "status": "ok",
+        "why": "dpnp/tests/test_sycl_queue.py",
+        "ctx": "- A new function is added to the matching parametrized lists in `test_sycl_queue.py` and `test_usm_type.py` (`test_1in_1out`, `test_2in_1out`, ...); elementwise ones also to `test_strides.py`.",
+        "source": "framework"
+      },
+      {
+        "file": "dpnp/tests/AGENTS.md",
+        "line": 22,
+        "kind": "path",
+        "claim": "test_usm_type.py",
+        "status": "ok",
+        "why": "dpnp/tests/test_usm_type.py",
+        "ctx": "- A new function is added to the matching parametrized lists in `test_sycl_queue.py` and `test_usm_type.py` (`test_1in_1out`, `test_2in_1out`, ...); elementwise ones also to `test_strides.py`.",
+        "source": "framework"
+      },
+      {
+        "file": "dpnp/tests/AGENTS.md",
+        "line": 22,
+        "kind": "path",
+        "claim": "test_strides.py",
+        "status": "ok",
+        "why": "dpnp/tests/test_strides.py",
+        "ctx": "- A new function is added to the matching parametrized lists in `test_sycl_queue.py` and `test_usm_type.py` (`test_1in_1out`, `test_2in_1out`, ...); elementwise ones also to `test_strides.py`.",
+        "source": "framework"
+      },
+      {
+        "file": "dpnp/tests/AGENTS.md",
+        "line": 23,
+        "kind": "identifier",
+        "claim": "test_moments",
+        "status": "ok",
+        "why": "`test_moments` found in tracked non-doc files",
+        "ctx": "- `dpnp.random.Generator` values differ from NumPy's; test the samplers statistically, as the `test_moments` tests do. Restore any NumPy global random state a test changes, even when NumPy raises.",
+        "source": "framework"
+      },
+      {
+        "file": "dpnp/tests/AGENTS.md",
+        "line": 24,
+        "kind": "identifier",
+        "claim": "USMAllocationError",
+        "status": "ok",
+        "why": "`USMAllocationError` found in tracked non-doc files",
+        "ctx": "- A test that may exceed the device's maximum allocation size skips on `USMAllocationError` (from `dpnp.exceptions`), not `MemoryError`, which it does not derive from.",
+        "source": "framework"
+      },
+      {
+        "file": "dpnp/tests/AGENTS.md",
+        "line": 24,
+        "kind": "identifier",
+        "claim": "MemoryError",
+        "status": "ok",
+        "why": "`MemoryError` found in tracked non-doc files",
+        "ctx": "- A test that may exceed the device's maximum allocation size skips on `USMAllocationError` (from `dpnp.exceptions`), not `MemoryError`, which it does not derive from.",
+        "source": "framework"
+      },
+      {
+        "file": "dpnp/tests/AGENTS.md",
+        "line": 25,
+        "kind": "identifier",
+        "claim": "multi_gpu",
+        "status": "ok",
+        "why": "`multi_gpu` found in tracked non-doc files",
+        "ctx": "- Markers are strict and only `slow` and `multi_gpu` are registered. Tests that need huge allocations are `@pytest.mark.slow`; they never run in CI by design.",
+        "source": "framework"
+      },
+      {
+        "file": "dpnp/tests/AGENTS.md",
+        "line": 26,
+        "kind": "path",
+        "claim": "dpnp/",
+        "status": "ok",
+        "why": "dpnp",
+        "ctx": "- Skip lists are for device- or backend-specific failures only; use the full parametrized node ID relative to `dpnp/` (`tests/test_x.py::TestY::test_z[param]`; `conftest.py` matches it exactly, so a `",
+        "source": "framework"
+      },
+      {
+        "file": "dpnp/tests/AGENTS.md",
+        "line": 26,
+        "kind": "path",
+        "claim": "conftest.py",
+        "status": "ok",
+        "why": "dpnp/tests/conftest.py",
+        "ctx": "- Skip lists are for device- or backend-specific failures only; use the full parametrized node ID relative to `dpnp/` (`tests/test_x.py::TestY::test_z[param]`; `conftest.py` matches it exactly, so a `",
+        "source": "framework"
+      },
+      {
+        "file": "dpnp/tests/AGENTS.md",
+        "line": 26,
+        "kind": "path",
+        "claim": "dpnp/tests/...",
+        "status": "ok",
+        "why": "dpnp/tests",
+        "ctx": "- Skip lists are for device- or backend-specific failures only; use the full parametrized node ID relative to `dpnp/` (`tests/test_x.py::TestY::test_z[param]`; `conftest.py` matches it exactly, so a `",
+        "source": "framework"
+      },
+      {
+        "file": "dpnp/tests/AGENTS.md",
+        "line": 27,
+        "kind": "identifier",
+        "claim": "package_data",
+        "status": "ok",
+        "why": "`package_data` found in tracked non-doc files",
+        "ctx": "- The conda CI jobs run the installed package (`--pyargs dpnp.tests`), so a new test directory or data file needs a matching glob in `package_data` in `setup.py`, or they silently skip it. The oneMath",
+        "source": "framework"
+      },
+      {
+        "file": "dpnp/tests/AGENTS.md",
+        "line": 27,
+        "kind": "path",
+        "claim": "setup.py",
+        "status": "ok",
+        "why": "setup.py",
+        "ctx": "- The conda CI jobs run the installed package (`--pyargs dpnp.tests`), so a new test directory or data file needs a matching glob in `package_data` in `setup.py`, or they silently skip it. The oneMath",
+        "source": "framework"
+      },
+      {
+        "file": "dpnp/tests/AGENTS.md",
+        "line": 30,
+        "kind": "path",
+        "claim": "test_*.py",
+        "status": "ok",
+        "why": "glob dpnp/tests/test_*.py -> e.g. dpnp/tests/test_absolute.py",
+        "ctx": "- They check parity with CuPy and mirror upstream: no dpnp-only tests (those go in `test_*.py`), and code that doesn't apply is commented out, not deleted.",
+        "source": "framework"
+      },
+      {
+        "file": "dpnp/tests/AGENTS.md",
+        "line": 36,
+        "kind": "pytest_path",
+        "claim": "dpnp/tests/test_mathematical.py",
+        "status": "ok",
+        "why": "dpnp/tests/test_mathematical.py",
+        "ctx": "python -m pytest -ra dpnp/tests/test_mathematical.py",
+        "source": "framework"
+      },
+      {
+        "file": "dpnp/tests/AGENTS.md",
+        "line": 37,
+        "kind": "pytest_module",
+        "claim": "dpnp.tests",
+        "status": "ok",
+        "why": "dpnp/tests/__init__.py",
+        "ctx": "SKIP_TENSOR_TESTS=1 python -m pytest -n auto -ra --pyargs dpnp.tests",
+        "source": "framework"
+      },
+      {
+        "file": "dpnp/tests/AGENTS.md",
+        "line": 38,
+        "kind": "pytest_module",
+        "claim": "dpnp.tests.tensor",
+        "status": "ok",
+        "why": "dpnp/tests/tensor/__init__.py",
+        "ctx": "python -m pytest -n auto -ra --pyargs dpnp.tests.tensor",
+        "source": "framework"
+      },
+      {
+        "file": "dpnp/tests/AGENTS.md",
+        "line": 39,
+        "kind": "pytest_path",
+        "claim": "dpnp/tests/test_fft_gil.py",
+        "status": "ok",
+        "why": "dpnp/tests/test_fft_gil.py",
+        "ctx": "python -m pytest -ra -m slow dpnp/tests/test_fft_gil.py",
+        "source": "framework"
+      },
+      {
+        "file": "dpnp/tests/AGENTS.md",
+        "line": 40,
+        "kind": "pytest_path",
+        "claim": "dpnp/tests/test_fft_gil.py",
+        "status": "ok",
+        "why": "dpnp/tests/test_fft_gil.py",
+        "ctx": "python -m pytest -ra -m \"slow or not slow\" dpnp/tests/test_fft_gil.py",
+        "source": "framework"
+      },
+      {
+        "file": "dpnp/tests/AGENTS.md",
+        "line": 42,
+        "kind": "path",
+        "claim": "config.py",
+        "status": "ok",
+        "why": "dpnp/tests/config.py",
+        "ctx": "- Env flags in `config.py` are off when unset, empty, `0`, `false`, `no` or `off`; any other value turns them on.",
+        "source": "framework"
+      }
+    ]
+  }
+}

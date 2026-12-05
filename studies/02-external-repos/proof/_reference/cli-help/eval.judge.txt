@@ -1,0 +1,13 @@
+usage: dokimi eval judge [-h] {validate,wording,agreement} ...
+
+positional arguments:
+  {validate,wording,agreement}
+    validate            Measure judge discriminative validity on deterministic
+                        degradations (exits 1 on FAIL) [paid]
+    wording             Judge-validity under rewrites of the judge prompt,
+                        paired against the original on the same pairs [paid]
+    agreement           Each arm's delta under several judges and axes,
+                        labelled CONSISTENT / JUDGE-DEPENDENT / ... [paid]
+
+options:
+  -h, --help            show this help message and exit

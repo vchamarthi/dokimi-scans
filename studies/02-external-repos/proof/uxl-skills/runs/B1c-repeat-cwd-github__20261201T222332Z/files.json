@@ -1,0 +1,42 @@
+[
+ {
+  "path": "meta.json",
+  "bytes": 3347,
+  "sha256": "d7ae1917242e6a9d094cc03ae64e1542a4a96edb88c669b2685aad77219f0985"
+ },
+ {
+  "path": "out/reach.json",
+  "bytes": 6414,
+  "sha256": "24cb357438835f90a6d71a4a779a08b9c7365637495eeff1d5e54f24f6ec7321"
+ },
+ {
+  "path": "out/traces/00-cwd_.github.events.jsonl",
+  "bytes": 241,
+  "sha256": "7561f5dbf58c0c80e9505e5334d814c0cc980b940a2ba4e850c878597cfab70b"
+ },
+ {
+  "path": "out/traces/00-cwd_.github.stdout",
+  "bytes": 6863,
+  "sha256": "43c91b389050ee4d0f46d9d131319a7e4e18ca56227149e46f0f40661c8a4de6"
+ },
+ {
+  "path": "out/traces/01-cwd_.github_instructions.events.jsonl",
+  "bytes": 243,
+  "sha256": "fb6ecb320b2ac0a1cd0ec9f76b32de5bb8f05528abd9381468792ff1562a647c"
+ },
+ {
+  "path": "out/traces/01-cwd_.github_instructions.stdout",
+  "bytes": 9459,
+  "sha256": "9056f24276ebd8cfb108e5aaf24a4734646242a546c69b420d2bace2814be128"
+ },
+ {
+  "path": "stderr.log",
+  "bytes": 379,
+  "sha256": "acf3f211847f4421a56a5711a0c92307ff8e6769adf35a416626b98820de460b"
+ },
+ {
+  "path": "stdout.log",
+  "bytes": 585,
+  "sha256": "b77a46fce23b1987579480da84a7346b74780f983ac06e5b9028b5b8b66b076f"
+ }
+]

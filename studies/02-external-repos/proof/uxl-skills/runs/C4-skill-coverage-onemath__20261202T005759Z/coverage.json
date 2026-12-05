@@ -1,0 +1,496 @@
+{
+  "schema_version": "skill_coverage.v1",
+  "run_id": "20261202T005800Z-f49c932f",
+  "dokimi_version": "0.2.0",
+  "skill": {
+    "path": "<checkouts>/uxl-skills/skills/uxl-onemath/SKILL.md",
+    "name": "uxl-onemath",
+    "sha256": "b361d948a0925ec186f6bf4fd6ba1b623584c808cb9cb8364595516e45c61da5"
+  },
+  "evals_root": "<checkouts>/uxl-skills/skills/uxl-onemath",
+  "method": "llm_static_map",
+  "label": "candidate checks: LLM-estimated, not a verified coverage score",
+  "model": {
+    "model": "sonnet",
+    "provider": "claude-cli"
+  },
+  "requirements": [
+    {
+      "id": "trig-01",
+      "section": "triggers",
+      "text": "Activate for oneAPI Math Library (oneMath) work involving BLAS, LAPACK, RNG, DFT, or sparse BLAS domain selection.",
+      "covered": false,
+      "checks": [],
+      "units": []
+    },
+    {
+      "id": "trig-02",
+      "section": "triggers",
+      "text": "Activate for SYCL queue handling, runtime dispatch, compile-time backend selectors, or device API guidance in oneMath.",
+      "covered": true,
+      "checks": [
+        "onemath-dispatch-choice",
+        "onemath-rng-device-api"
+      ],
+      "units": [
+        "onemath-dispatch-choice",
+        "onemath-rng-device-api"
+      ]
+    },
+    {
+      "id": "trig-03",
+      "section": "triggers",
+      "text": "Activate for oneMath backend setup on Intel, NVIDIA, AMD, Arm, Netlib, generic SYCL, or portFFT.",
+      "covered": true,
+      "checks": [
+        "onemath-new-backend-plan"
+      ],
+      "units": [
+        "onemath-new-backend-plan"
+      ]
+    },
+    {
+      "id": "trig-04",
+      "section": "triggers",
+      "text": "Activate for CMake, linking, or portability troubleshooting involving oneMath.",
+      "covered": true,
+      "checks": [
+        "onemath-build-failure"
+      ],
+      "units": [
+        "onemath-build-failure"
+      ]
+    },
+    {
+      "id": "oos-01",
+      "section": "out_of_scope",
+      "text": "Defer compiler, target, device discovery, or runtime loader failures to the cross-cutting uxl-sycl-build-debug skill.",
+      "covered": false,
+      "checks": [],
+      "units": []
+    },
+    {
+      "id": "mh-01",
+      "section": "must_hold",
+      "text": "First identify the domain: BLAS, LAPACK, RNG, DFT, or sparse BLAS.",
+      "covered": false,
+      "checks": [],
+      "units": []
+    },
+    {
+      "id": "mh-02",
+      "section": "must_hold",
+      "text": "Identify the hardware target and compiler before choosing a design.",
+      "covered": true,
+      "checks": [
+        "onemath-build-failure"
+      ],
+      "units": [
+        "onemath-build-failure"
+      ]
+    },
+    {
+      "id": "mh-03",
+      "section": "must_hold",
+      "text": "Choose among host API runtime dispatch, host API compile-time dispatch, or the RNG device API.",
+      "covered": true,
+      "checks": [
+        "onemath-dispatch-choice",
+        "onemath-rng-device-api"
+      ],
+      "units": [
+        "onemath-dispatch-choice",
+        "onemath-rng-device-api"
+      ]
+    },
+    {
+      "id": "mh-04",
+      "section": "must_hold",
+      "text": "Check the current support matrix before making exact backend or OS compatibility claims.",
+      "covered": false,
+      "checks": [],
+      "units": []
+    },
+    {
+      "id": "mh-05",
+      "section": "must_hold",
+      "text": "Read local CMake files and existing examples before editing build files.",
+      "covered": false,
+      "checks": [],
+      "units": []
+    },
+    {
+      "id": "mh-06",
+      "section": "must_hold",
+      "text": "For build, link, or backend-extension tasks, load the relevant reference file before acting.",
+      "covered": false,
+      "checks": [],
+      "units": []
+    },
+    {
+      "id": "mh-07",
+      "section": "must_hold",
+      "text": "Use runtime dispatch when the app should link once and load backends dynamically by device vendor.",
+      "covered": true,
+      "checks": [
+        "onemath-dispatch-choice"
+      ],
+      "units": [
+        "onemath-dispatch-choice"
+      ]
+    },
+    {
+      "id": "mh-08",
+      "section": "must_hold",
+      "text": "Use compile-time dispatch when the backend is known at build time, static linking is needed, or explicit backend_selector control is wanted.",
+      "covered": true,
+      "checks": [
+        "onemath-dispatch-choice"
+      ],
+      "units": [
+        "onemath-dispatch-choice"
+      ]
+    },
+    {
+      "id": "mh-09",
+      "section": "must_hold",
+      "text": "Use the RNG device API only when random generation occurs inside a SYCL kernel and the API supports it.",
+      "covered": true,
+      "checks": [
+        "onemath-rng-device-api"
+      ],
+      "units": [
+        "onemath-rng-device-api"
+      ]
+    },
+    {
+      "id": "mh-10",
+      "section": "must_hold",
+      "text": "Define the math contract first: operation, layout, precision, dimensions, leading dimensions, batch shape, RNG engine/distribution, or transform placement.",
+      "covered": false,
+      "checks": [],
+      "units": []
+    },
+    {
+      "id": "mh-11",
+      "section": "must_hold",
+      "text": "Select a backend that is supported for the requested domain and hardware.",
+      "covered": false,
+      "checks": [],
+      "units": []
+    },
+    {
+      "id": "mh-12",
+      "section": "must_hold",
+      "text": "Keep SYCL queue ownership explicit; do not silently create queues when surrounding code already owns execution and dependencies.",
+      "covered": false,
+      "checks": [],
+      "units": []
+    },
+    {
+      "id": "mh-13",
+      "section": "must_hold",
+      "text": "Preserve event dependencies for asynchronous calls.",
+      "covered": false,
+      "checks": [],
+      "units": []
+    },
+    {
+      "id": "mh-14",
+      "section": "must_hold",
+      "text": "Update build logic with the exact libraries required by the selected dispatch mode, including backend wrapper libraries for compile-time dispatch.",
+      "covered": true,
+      "checks": [
+        "onemath-build-failure"
+      ],
+      "units": [
+        "onemath-build-failure"
+      ]
+    },
+    {
+      "id": "mh-15",
+      "section": "must_hold",
+      "text": "Validate with small known-answer inputs first, then representative problem sizes.",
+      "covered": false,
+      "checks": [],
+      "units": []
+    },
+    {
+      "id": "mh-16",
+      "section": "must_hold",
+      "text": "Prefer oneapi/math.hpp for new work while preserving supported compatibility includes.",
+      "covered": false,
+      "checks": [],
+      "units": []
+    },
+    {
+      "id": "mh-17",
+      "section": "must_hold",
+      "text": "When includes fail, reproduce against the installed include tree and repair packaging or include paths rather than silently changing consumer code.",
+      "covered": false,
+      "checks": [],
+      "units": []
+    },
+    {
+      "id": "mh-18",
+      "section": "must_hold",
+      "text": "Name oneMath and Intel oneMKL precisely, treating oneMKL as one backend/product.",
+      "covered": true,
+      "checks": [
+        "onemath-dispatch-choice"
+      ],
+      "units": [
+        "onemath-dispatch-choice"
+      ]
+    },
+    {
+      "id": "mh-19",
+      "section": "must_hold",
+      "text": "Treat leading dimensions, matrix layout, and batch strides as correctness concerns.",
+      "covered": false,
+      "checks": [],
+      "units": []
+    },
+    {
+      "id": "mh-20",
+      "section": "must_hold",
+      "text": "State that runtime dispatch assumes dynamic backend libraries are available at runtime.",
+      "covered": true,
+      "checks": [
+        "onemath-runtime-library-missing"
+      ],
+      "units": [
+        "onemath-runtime-library-missing"
+      ]
+    },
+    {
+      "id": "sc-01",
+      "section": "success_criteria",
+      "text": "Deliverable states the domain and routine family.",
+      "covered": false,
+      "checks": [],
+      "units": []
+    },
+    {
+      "id": "sc-02",
+      "section": "success_criteria",
+      "text": "Deliverable states the chosen usage model and backend.",
+      "covered": true,
+      "checks": [
+        "onemath-dispatch-choice"
+      ],
+      "units": [
+        "onemath-dispatch-choice"
+      ]
+    },
+    {
+      "id": "sc-03",
+      "section": "success_criteria",
+      "text": "Deliverable states compiler, link, and runtime assumptions.",
+      "covered": true,
+      "checks": [
+        "onemath-dispatch-choice"
+      ],
+      "units": [
+        "onemath-dispatch-choice"
+      ]
+    },
+    {
+      "id": "sc-04",
+      "section": "success_criteria",
+      "text": "Deliverable includes a correctness test and a performance validation plan.",
+      "covered": false,
+      "checks": [],
+      "units": []
+    },
+    {
+      "id": "sc-05",
+      "section": "success_criteria",
+      "text": "Deliverable lists any unsupported or unverified backend combinations.",
+      "covered": false,
+      "checks": [],
+      "units": []
+    },
+    {
+      "id": "fm-01",
+      "section": "failure_modes",
+      "text": "Do not conflate oneMath with Intel oneMKL.",
+      "covered": true,
+      "checks": [
+        "onemath-dispatch-choice"
+      ],
+      "units": [
+        "onemath-dispatch-choice"
+      ]
+    },
+    {
+      "id": "fm-02",
+      "section": "failure_modes",
+      "text": "Do not make backend compatibility claims without checking current docs, since support varies by domain, compiler, OS, and hardware.",
+      "covered": false,
+      "checks": [],
+      "units": []
+    },
+    {
+      "id": "fm-03",
+      "section": "failure_modes",
+      "text": "Do not claim small examples prove acceleration; they validate correctness only.",
+      "covered": false,
+      "checks": [],
+      "units": []
+    },
+    {
+      "id": "fm-04",
+      "section": "failure_modes",
+      "text": "Do not omit explicit backend wrapper libraries when using compile-time dispatch.",
+      "covered": false,
+      "checks": [],
+      "units": []
+    }
+  ],
+  "candidate_checks": [
+    {
+      "id": "trig-01",
+      "section": "triggers",
+      "text": "Activate for oneAPI Math Library (oneMath) work involving BLAS, LAPACK, RNG, DFT, or sparse BLAS domain selection."
+    },
+    {
+      "id": "oos-01",
+      "section": "out_of_scope",
+      "text": "Defer compiler, target, device discovery, or runtime loader failures to the cross-cutting uxl-sycl-build-debug skill."
+    },
+    {
+      "id": "mh-01",
+      "section": "must_hold",
+      "text": "First identify the domain: BLAS, LAPACK, RNG, DFT, or sparse BLAS."
+    },
+    {
+      "id": "mh-04",
+      "section": "must_hold",
+      "text": "Check the current support matrix before making exact backend or OS compatibility claims."
+    },
+    {
+      "id": "mh-05",
+      "section": "must_hold",
+      "text": "Read local CMake files and existing examples before editing build files."
+    },
+    {
+      "id": "mh-06",
+      "section": "must_hold",
+      "text": "For build, link, or backend-extension tasks, load the relevant reference file before acting."
+    },
+    {
+      "id": "mh-10",
+      "section": "must_hold",
+      "text": "Define the math contract first: operation, layout, precision, dimensions, leading dimensions, batch shape, RNG engine/distribution, or transform placement."
+    },
+    {
+      "id": "mh-11",
+      "section": "must_hold",
+      "text": "Select a backend that is supported for the requested domain and hardware."
+    },
+    {
+      "id": "mh-12",
+      "section": "must_hold",
+      "text": "Keep SYCL queue ownership explicit; do not silently create queues when surrounding code already owns execution and dependencies."
+    },
+    {
+      "id": "mh-13",
+      "section": "must_hold",
+      "text": "Preserve event dependencies for asynchronous calls."
+    },
+    {
+      "id": "mh-15",
+      "section": "must_hold",
+      "text": "Validate with small known-answer inputs first, then representative problem sizes."
+    },
+    {
+      "id": "mh-16",
+      "section": "must_hold",
+      "text": "Prefer oneapi/math.hpp for new work while preserving supported compatibility includes."
+    },
+    {
+      "id": "mh-17",
+      "section": "must_hold",
+      "text": "When includes fail, reproduce against the installed include tree and repair packaging or include paths rather than silently changing consumer code."
+    },
+    {
+      "id": "mh-19",
+      "section": "must_hold",
+      "text": "Treat leading dimensions, matrix layout, and batch strides as correctness concerns."
+    },
+    {
+      "id": "sc-01",
+      "section": "success_criteria",
+      "text": "Deliverable states the domain and routine family."
+    },
+    {
+      "id": "sc-04",
+      "section": "success_criteria",
+      "text": "Deliverable includes a correctness test and a performance validation plan."
+    },
+    {
+      "id": "sc-05",
+      "section": "success_criteria",
+      "text": "Deliverable lists any unsupported or unverified backend combinations."
+    },
+    {
+      "id": "fm-02",
+      "section": "failure_modes",
+      "text": "Do not make backend compatibility claims without checking current docs, since support varies by domain, compiler, OS, and hardware."
+    },
+    {
+      "id": "fm-03",
+      "section": "failure_modes",
+      "text": "Do not claim small examples prove acceleration; they validate correctness only."
+    },
+    {
+      "id": "fm-04",
+      "section": "failure_modes",
+      "text": "Do not omit explicit backend wrapper libraries when using compile-time dispatch."
+    }
+  ],
+  "summary": {
+    "requirements": 34,
+    "covered": 14,
+    "candidate_checks": 20,
+    "by_section": {
+      "triggers": {
+        "covered": 3,
+        "total": 4
+      },
+      "out_of_scope": {
+        "covered": 0,
+        "total": 1
+      },
+      "must_hold": {
+        "covered": 8,
+        "total": 20
+      },
+      "success_criteria": {
+        "covered": 2,
+        "total": 5
+      },
+      "failure_modes": {
+        "covered": 1,
+        "total": 4
+      }
+    },
+    "checks": 5,
+    "requirements_dropped": 0,
+    "requirements_unusable": 0,
+    "check_names_dropped": 0
+  },
+  "cost": {
+    "model": "sonnet",
+    "provider": "claude-cli",
+    "role": "coverage",
+    "llm_calls": 2,
+    "input_tokens": 5701,
+    "output_tokens": 2063,
+    "cache_read_tokens": 2261,
+    "cache_write_tokens": 3436,
+    "replayed_calls": 0,
+    "usd": null
+  }
+}

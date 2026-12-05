@@ -1,0 +1,1990 @@
+{
+  "schema_version": "cli_output.v1",
+  "kind": "catalog eval",
+  "run_id": "20261202T223701Z-0fdc9e37",
+  "status": "complete",
+  "verdict": "fail",
+  "reason": "66 skill(s) fail, 0 shared finding(s)",
+  "error": null,
+  "summary": {
+    "dokimi_version": "0.2.0",
+    "tier": "static",
+    "skills": 77,
+    "evaluation": {
+      "no_tasks": 77
+    }
+  },
+  "subjects": [
+    {
+      "subject": "connect-recommend",
+      "verdict": "pass",
+      "findings": [
+        {
+          "level": "warn",
+          "code": "body-too-large",
+          "message": "SKILL.md body is 343 lines and about 5389 tokens (characters / 4); the limit is 500 lines or 5000 tokens. Move the detail into bundled files.",
+          "file": "/tmp/task5/stripe__ai/providers/agent-plugins/plugin/skills/connect-recommend/SKILL.md"
+        },
+        {
+          "level": "warn",
+          "code": "duplicate",
+          "message": "SKILL.md is identical to skills/connect-recommend; the same skill is counted twice",
+          "file": "/tmp/task5/stripe__ai/providers/agent-plugins/plugin/skills/connect-recommend/SKILL.md"
+        }
+      ]
+    },
+    {
+      "subject": "connect-recommend",
+      "verdict": "fail",
+      "findings": [
+        {
+          "level": "warn",
+          "code": "body-too-large",
+          "message": "SKILL.md body is 343 lines and about 5389 tokens (characters / 4); the limit is 500 lines or 5000 tokens. Move the detail into bundled files.",
+          "file": "/tmp/task5/stripe__ai/providers/antigravity/plugin/skills/connect-recommend/SKILL.md"
+        },
+        {
+          "level": "warn",
+          "code": "duplicate",
+          "message": "SKILL.md is identical to skills/connect-recommend; the same skill is counted twice",
+          "file": "/tmp/task5/stripe__ai/providers/antigravity/plugin/skills/connect-recommend/SKILL.md"
+        },
+        {
+          "level": "error",
+          "code": "duplicate-skill",
+          "message": "duplicate skill identity",
+          "file": "/tmp/task5/stripe__ai/providers/antigravity/plugin/skills/connect-recommend/SKILL.md"
+        }
+      ]
+    },
+    {
+      "subject": "connect-recommend",
+      "verdict": "fail",
+      "findings": [
+        {
+          "level": "warn",
+          "code": "body-too-large",
+          "message": "SKILL.md body is 343 lines and about 5389 tokens (characters / 4); the limit is 500 lines or 5000 tokens. Move the detail into bundled files.",
+          "file": "/tmp/task5/stripe__ai/providers/claude/plugin/skills/connect-recommend/SKILL.md"
+        },
+        {
+          "level": "warn",
+          "code": "duplicate",
+          "message": "SKILL.md is identical to skills/connect-recommend; the same skill is counted twice",
+          "file": "/tmp/task5/stripe__ai/providers/claude/plugin/skills/connect-recommend/SKILL.md"
+        },
+        {
+          "level": "error",
+          "code": "duplicate-skill",
+          "message": "duplicate skill identity",
+          "file": "/tmp/task5/stripe__ai/providers/claude/plugin/skills/connect-recommend/SKILL.md"
+        }
+      ]
+    },
+    {
+      "subject": "connect-recommend",
+      "verdict": "fail",
+      "findings": [
+        {
+          "level": "warn",
+          "code": "body-too-large",
+          "message": "SKILL.md body is 343 lines and about 5389 tokens (characters / 4); the limit is 500 lines or 5000 tokens. Move the detail into bundled files.",
+          "file": "/tmp/task5/stripe__ai/providers/cursor/plugin/skills/connect-recommend/SKILL.md"
+        },
+        {
+          "level": "warn",
+          "code": "duplicate",
+          "message": "SKILL.md is identical to skills/connect-recommend; the same skill is counted twice",
+          "file": "/tmp/task5/stripe__ai/providers/cursor/plugin/skills/connect-recommend/SKILL.md"
+        },
+        {
+          "level": "error",
+          "code": "duplicate-skill",
+          "message": "duplicate skill identity",
+          "file": "/tmp/task5/stripe__ai/providers/cursor/plugin/skills/connect-recommend/SKILL.md"
+        }
+      ]
+    },
+    {
+      "subject": "connect-recommend",
+      "verdict": "fail",
+      "findings": [
+        {
+          "level": "warn",
+          "code": "body-too-large",
+          "message": "SKILL.md body is 343 lines and about 5389 tokens (characters / 4); the limit is 500 lines or 5000 tokens. Move the detail into bundled files.",
+          "file": "/tmp/task5/stripe__ai/providers/gemini/plugin/skills/connect-recommend/SKILL.md"
+        },
+        {
+          "level": "warn",
+          "code": "duplicate",
+          "message": "SKILL.md is identical to skills/connect-recommend; the same skill is counted twice",
+          "file": "/tmp/task5/stripe__ai/providers/gemini/plugin/skills/connect-recommend/SKILL.md"
+        },
+        {
+          "level": "error",
+          "code": "duplicate-skill",
+          "message": "duplicate skill identity",
+          "file": "/tmp/task5/stripe__ai/providers/gemini/plugin/skills/connect-recommend/SKILL.md"
+        }
+      ]
+    },
+    {
+      "subject": "connect-recommend",
+      "verdict": "fail",
+      "findings": [
+        {
+          "level": "warn",
+          "code": "body-too-large",
+          "message": "SKILL.md body is 343 lines and about 5389 tokens (characters / 4); the limit is 500 lines or 5000 tokens. Move the detail into bundled files.",
+          "file": "/tmp/task5/stripe__ai/providers/grok/plugin/skills/connect-recommend/SKILL.md"
+        },
+        {
+          "level": "warn",
+          "code": "duplicate",
+          "message": "SKILL.md is identical to skills/connect-recommend; the same skill is counted twice",
+          "file": "/tmp/task5/stripe__ai/providers/grok/plugin/skills/connect-recommend/SKILL.md"
+        },
+        {
+          "level": "error",
+          "code": "duplicate-skill",
+          "message": "duplicate skill identity",
+          "file": "/tmp/task5/stripe__ai/providers/grok/plugin/skills/connect-recommend/SKILL.md"
+        }
+      ]
+    },
+    {
+      "subject": "connect-recommend",
+      "verdict": "fail",
+      "findings": [
+        {
+          "level": "warn",
+          "code": "body-too-large",
+          "message": "SKILL.md body is 343 lines and about 5389 tokens (characters / 4); the limit is 500 lines or 5000 tokens. Move the detail into bundled files.",
+          "file": "/tmp/task5/stripe__ai/skills/connect-recommend/SKILL.md"
+        },
+        {
+          "level": "error",
+          "code": "duplicate-skill",
+          "message": "duplicate skill identity",
+          "file": "/tmp/task5/stripe__ai/skills/connect-recommend/SKILL.md"
+        }
+      ]
+    },
+    {
+      "subject": "connect-required-verification-information",
+      "verdict": "pass",
+      "findings": [
+        {
+          "level": "warn",
+          "code": "body-too-large",
+          "message": "SKILL.md body is 405 lines and about 7063 tokens (characters / 4); the limit is 500 lines or 5000 tokens. Move the detail into bundled files.",
+          "file": "/tmp/task5/stripe__ai/providers/agent-plugins/plugin/skills/connect-required-verification-information/SKILL.md"
+        },
+        {
+          "level": "warn",
+          "code": "duplicate",
+          "message": "SKILL.md is identical to skills/connect-required-verification-information; the same skill is counted twice",
+          "file": "/tmp/task5/stripe__ai/providers/agent-plugins/plugin/skills/connect-required-verification-information/SKILL.md"
+        }
+      ]
+    },
+    {
+      "subject": "connect-required-verification-information",
+      "verdict": "fail",
+      "findings": [
+        {
+          "level": "warn",
+          "code": "body-too-large",
+          "message": "SKILL.md body is 405 lines and about 7063 tokens (characters / 4); the limit is 500 lines or 5000 tokens. Move the detail into bundled files.",
+          "file": "/tmp/task5/stripe__ai/providers/antigravity/plugin/skills/connect-required-verification-information/SKILL.md"
+        },
+        {
+          "level": "warn",
+          "code": "duplicate",
+          "message": "SKILL.md is identical to skills/connect-required-verification-information; the same skill is counted twice",
+          "file": "/tmp/task5/stripe__ai/providers/antigravity/plugin/skills/connect-required-verification-information/SKILL.md"
+        },
+        {
+          "level": "error",
+          "code": "duplicate-skill",
+          "message": "duplicate skill identity",
+          "file": "/tmp/task5/stripe__ai/providers/antigravity/plugin/skills/connect-required-verification-information/SKILL.md"
+        }
+      ]
+    },
+    {
+      "subject": "connect-required-verification-information",
+      "verdict": "fail",
+      "findings": [
+        {
+          "level": "warn",
+          "code": "body-too-large",
+          "message": "SKILL.md body is 405 lines and about 7063 tokens (characters / 4); the limit is 500 lines or 5000 tokens. Move the detail into bundled files.",
+          "file": "/tmp/task5/stripe__ai/providers/claude/plugin/skills/connect-required-verification-information/SKILL.md"
+        },
+        {
+          "level": "warn",
+          "code": "duplicate",
+          "message": "SKILL.md is identical to skills/connect-required-verification-information; the same skill is counted twice",
+          "file": "/tmp/task5/stripe__ai/providers/claude/plugin/skills/connect-required-verification-information/SKILL.md"
+        },
+        {
+          "level": "error",
+          "code": "duplicate-skill",
+          "message": "duplicate skill identity",
+          "file": "/tmp/task5/stripe__ai/providers/claude/plugin/skills/connect-required-verification-information/SKILL.md"
+        }
+      ]
+    },
+    {
+      "subject": "connect-required-verification-information",
+      "verdict": "fail",
+      "findings": [
+        {
+          "level": "warn",
+          "code": "body-too-large",
+          "message": "SKILL.md body is 405 lines and about 7063 tokens (characters / 4); the limit is 500 lines or 5000 tokens. Move the detail into bundled files.",
+          "file": "/tmp/task5/stripe__ai/providers/cursor/plugin/skills/connect-required-verification-information/SKILL.md"
+        },
+        {
+          "level": "warn",
+          "code": "duplicate",
+          "message": "SKILL.md is identical to skills/connect-required-verification-information; the same skill is counted twice",
+          "file": "/tmp/task5/stripe__ai/providers/cursor/plugin/skills/connect-required-verification-information/SKILL.md"
+        },
+        {
+          "level": "error",
+          "code": "duplicate-skill",
+          "message": "duplicate skill identity",
+          "file": "/tmp/task5/stripe__ai/providers/cursor/plugin/skills/connect-required-verification-information/SKILL.md"
+        }
+      ]
+    },
+    {
+      "subject": "connect-required-verification-information",
+      "verdict": "fail",
+      "findings": [
+        {
+          "level": "warn",
+          "code": "body-too-large",
+          "message": "SKILL.md body is 405 lines and about 7063 tokens (characters / 4); the limit is 500 lines or 5000 tokens. Move the detail into bundled files.",
+          "file": "/tmp/task5/stripe__ai/providers/gemini/plugin/skills/connect-required-verification-information/SKILL.md"
+        },
+        {
+          "level": "warn",
+          "code": "duplicate",
+          "message": "SKILL.md is identical to skills/connect-required-verification-information; the same skill is counted twice",
+          "file": "/tmp/task5/stripe__ai/providers/gemini/plugin/skills/connect-required-verification-information/SKILL.md"
+        },
+        {
+          "level": "error",
+          "code": "duplicate-skill",
+          "message": "duplicate skill identity",
+          "file": "/tmp/task5/stripe__ai/providers/gemini/plugin/skills/connect-required-verification-information/SKILL.md"
+        }
+      ]
+    },
+    {
+      "subject": "connect-required-verification-information",
+      "verdict": "fail",
+      "findings": [
+        {
+          "level": "warn",
+          "code": "body-too-large",
+          "message": "SKILL.md body is 405 lines and about 7063 tokens (characters / 4); the limit is 500 lines or 5000 tokens. Move the detail into bundled files.",
+          "file": "/tmp/task5/stripe__ai/providers/grok/plugin/skills/connect-required-verification-information/SKILL.md"
+        },
+        {
+          "level": "warn",
+          "code": "duplicate",
+          "message": "SKILL.md is identical to skills/connect-required-verification-information; the same skill is counted twice",
+          "file": "/tmp/task5/stripe__ai/providers/grok/plugin/skills/connect-required-verification-information/SKILL.md"
+        },
+        {
+          "level": "error",
+          "code": "duplicate-skill",
+          "message": "duplicate skill identity",
+          "file": "/tmp/task5/stripe__ai/providers/grok/plugin/skills/connect-required-verification-information/SKILL.md"
+        }
+      ]
+    },
+    {
+      "subject": "connect-required-verification-information",
+      "verdict": "fail",
+      "findings": [
+        {
+          "level": "warn",
+          "code": "body-too-large",
+          "message": "SKILL.md body is 405 lines and about 7063 tokens (characters / 4); the limit is 500 lines or 5000 tokens. Move the detail into bundled files.",
+          "file": "/tmp/task5/stripe__ai/skills/connect-required-verification-information/SKILL.md"
+        },
+        {
+          "level": "error",
+          "code": "duplicate-skill",
+          "message": "duplicate skill identity",
+          "file": "/tmp/task5/stripe__ai/skills/connect-required-verification-information/SKILL.md"
+        }
+      ]
+    },
+    {
+      "subject": "metronome",
+      "verdict": "pass",
+      "findings": [
+        {
+          "level": "warn",
+          "code": "duplicate",
+          "message": "SKILL.md is identical to skills/metronome; the same skill is counted twice",
+          "file": "/tmp/task5/stripe__ai/providers/agent-plugins/plugin/skills/metronome/SKILL.md"
+        }
+      ]
+    },
+    {
+      "subject": "metronome",
+      "verdict": "fail",
+      "findings": [
+        {
+          "level": "warn",
+          "code": "duplicate",
+          "message": "SKILL.md is identical to skills/metronome; the same skill is counted twice",
+          "file": "/tmp/task5/stripe__ai/providers/antigravity/plugin/skills/metronome/SKILL.md"
+        },
+        {
+          "level": "error",
+          "code": "duplicate-skill",
+          "message": "duplicate skill identity",
+          "file": "/tmp/task5/stripe__ai/providers/antigravity/plugin/skills/metronome/SKILL.md"
+        }
+      ]
+    },
+    {
+      "subject": "metronome",
+      "verdict": "fail",
+      "findings": [
+        {
+          "level": "warn",
+          "code": "duplicate",
+          "message": "SKILL.md is identical to skills/metronome; the same skill is counted twice",
+          "file": "/tmp/task5/stripe__ai/providers/claude/plugin/skills/metronome/SKILL.md"
+        },
+        {
+          "level": "error",
+          "code": "duplicate-skill",
+          "message": "duplicate skill identity",
+          "file": "/tmp/task5/stripe__ai/providers/claude/plugin/skills/metronome/SKILL.md"
+        }
+      ]
+    },
+    {
+      "subject": "metronome",
+      "verdict": "fail",
+      "findings": [
+        {
+          "level": "warn",
+          "code": "duplicate",
+          "message": "SKILL.md is identical to skills/metronome; the same skill is counted twice",
+          "file": "/tmp/task5/stripe__ai/providers/cursor/plugin/skills/metronome/SKILL.md"
+        },
+        {
+          "level": "error",
+          "code": "duplicate-skill",
+          "message": "duplicate skill identity",
+          "file": "/tmp/task5/stripe__ai/providers/cursor/plugin/skills/metronome/SKILL.md"
+        }
+      ]
+    },
+    {
+      "subject": "metronome",
+      "verdict": "fail",
+      "findings": [
+        {
+          "level": "warn",
+          "code": "duplicate",
+          "message": "SKILL.md is identical to skills/metronome; the same skill is counted twice",
+          "file": "/tmp/task5/stripe__ai/providers/gemini/plugin/skills/metronome/SKILL.md"
+        },
+        {
+          "level": "error",
+          "code": "duplicate-skill",
+          "message": "duplicate skill identity",
+          "file": "/tmp/task5/stripe__ai/providers/gemini/plugin/skills/metronome/SKILL.md"
+        }
+      ]
+    },
+    {
+      "subject": "metronome",
+      "verdict": "fail",
+      "findings": [
+        {
+          "level": "warn",
+          "code": "duplicate",
+          "message": "SKILL.md is identical to skills/metronome; the same skill is counted twice",
+          "file": "/tmp/task5/stripe__ai/providers/grok/plugin/skills/metronome/SKILL.md"
+        },
+        {
+          "level": "error",
+          "code": "duplicate-skill",
+          "message": "duplicate skill identity",
+          "file": "/tmp/task5/stripe__ai/providers/grok/plugin/skills/metronome/SKILL.md"
+        }
+      ]
+    },
+    {
+      "subject": "metronome",
+      "verdict": "fail",
+      "findings": [
+        {
+          "level": "error",
+          "code": "duplicate-skill",
+          "message": "duplicate skill identity",
+          "file": "/tmp/task5/stripe__ai/skills/metronome/SKILL.md"
+        }
+      ]
+    },
+    {
+      "subject": "stripe-apps",
+      "verdict": "pass",
+      "findings": [
+        {
+          "level": "warn",
+          "code": "duplicate",
+          "message": "SKILL.md is identical to skills/stripe-apps; the same skill is counted twice",
+          "file": "/tmp/task5/stripe__ai/providers/agent-plugins/plugin/skills/stripe-apps/SKILL.md"
+        }
+      ]
+    },
+    {
+      "subject": "stripe-apps",
+      "verdict": "fail",
+      "findings": [
+        {
+          "level": "warn",
+          "code": "duplicate",
+          "message": "SKILL.md is identical to skills/stripe-apps; the same skill is counted twice",
+          "file": "/tmp/task5/stripe__ai/providers/antigravity/plugin/skills/stripe-apps/SKILL.md"
+        },
+        {
+          "level": "error",
+          "code": "duplicate-skill",
+          "message": "duplicate skill identity",
+          "file": "/tmp/task5/stripe__ai/providers/antigravity/plugin/skills/stripe-apps/SKILL.md"
+        }
+      ]
+    },
+    {
+      "subject": "stripe-apps",
+      "verdict": "fail",
+      "findings": [
+        {
+          "level": "warn",
+          "code": "duplicate",
+          "message": "SKILL.md is identical to skills/stripe-apps; the same skill is counted twice",
+          "file": "/tmp/task5/stripe__ai/providers/claude/plugin/skills/stripe-apps/SKILL.md"
+        },
+        {
+          "level": "error",
+          "code": "duplicate-skill",
+          "message": "duplicate skill identity",
+          "file": "/tmp/task5/stripe__ai/providers/claude/plugin/skills/stripe-apps/SKILL.md"
+        }
+      ]
+    },
+    {
+      "subject": "stripe-apps",
+      "verdict": "fail",
+      "findings": [
+        {
+          "level": "warn",
+          "code": "duplicate",
+          "message": "SKILL.md is identical to skills/stripe-apps; the same skill is counted twice",
+          "file": "/tmp/task5/stripe__ai/providers/cursor/plugin/skills/stripe-apps/SKILL.md"
+        },
+        {
+          "level": "error",
+          "code": "duplicate-skill",
+          "message": "duplicate skill identity",
+          "file": "/tmp/task5/stripe__ai/providers/cursor/plugin/skills/stripe-apps/SKILL.md"
+        }
+      ]
+    },
+    {
+      "subject": "stripe-apps",
+      "verdict": "fail",
+      "findings": [
+        {
+          "level": "warn",
+          "code": "duplicate",
+          "message": "SKILL.md is identical to skills/stripe-apps; the same skill is counted twice",
+          "file": "/tmp/task5/stripe__ai/providers/gemini/plugin/skills/stripe-apps/SKILL.md"
+        },
+        {
+          "level": "error",
+          "code": "duplicate-skill",
+          "message": "duplicate skill identity",
+          "file": "/tmp/task5/stripe__ai/providers/gemini/plugin/skills/stripe-apps/SKILL.md"
+        }
+      ]
+    },
+    {
+      "subject": "stripe-apps",
+      "verdict": "fail",
+      "findings": [
+        {
+          "level": "warn",
+          "code": "duplicate",
+          "message": "SKILL.md is identical to skills/stripe-apps; the same skill is counted twice",
+          "file": "/tmp/task5/stripe__ai/providers/grok/plugin/skills/stripe-apps/SKILL.md"
+        },
+        {
+          "level": "error",
+          "code": "duplicate-skill",
+          "message": "duplicate skill identity",
+          "file": "/tmp/task5/stripe__ai/providers/grok/plugin/skills/stripe-apps/SKILL.md"
+        }
+      ]
+    },
+    {
+      "subject": "stripe-apps",
+      "verdict": "fail",
+      "findings": [
+        {
+          "level": "error",
+          "code": "duplicate-skill",
+          "message": "duplicate skill identity",
+          "file": "/tmp/task5/stripe__ai/skills/stripe-apps/SKILL.md"
+        }
+      ]
+    },
+    {
+      "subject": "stripe-best-practices",
+      "verdict": "pass",
+      "findings": [
+        {
+          "level": "warn",
+          "code": "duplicate",
+          "message": "SKILL.md is identical to skills/stripe-best-practices; the same skill is counted twice",
+          "file": "/tmp/task5/stripe__ai/providers/agent-plugins/plugin/skills/stripe-best-practices/SKILL.md"
+        }
+      ]
+    },
+    {
+      "subject": "stripe-best-practices",
+      "verdict": "fail",
+      "findings": [
+        {
+          "level": "warn",
+          "code": "duplicate",
+          "message": "SKILL.md is identical to skills/stripe-best-practices; the same skill is counted twice",
+          "file": "/tmp/task5/stripe__ai/providers/antigravity/plugin/skills/stripe-best-practices/SKILL.md"
+        },
+        {
+          "level": "error",
+          "code": "duplicate-skill",
+          "message": "duplicate skill identity",
+          "file": "/tmp/task5/stripe__ai/providers/antigravity/plugin/skills/stripe-best-practices/SKILL.md"
+        }
+      ]
+    },
+    {
+      "subject": "stripe-best-practices",
+      "verdict": "fail",
+      "findings": [
+        {
+          "level": "warn",
+          "code": "duplicate",
+          "message": "SKILL.md is identical to skills/stripe-best-practices; the same skill is counted twice",
+          "file": "/tmp/task5/stripe__ai/providers/claude/plugin/skills/stripe-best-practices/SKILL.md"
+        },
+        {
+          "level": "error",
+          "code": "duplicate-skill",
+          "message": "duplicate skill identity",
+          "file": "/tmp/task5/stripe__ai/providers/claude/plugin/skills/stripe-best-practices/SKILL.md"
+        }
+      ]
+    },
+    {
+      "subject": "stripe-best-practices",
+      "verdict": "fail",
+      "findings": [
+        {
+          "level": "warn",
+          "code": "duplicate",
+          "message": "SKILL.md is identical to skills/stripe-best-practices; the same skill is counted twice",
+          "file": "/tmp/task5/stripe__ai/providers/cursor/plugin/skills/stripe-best-practices/SKILL.md"
+        },
+        {
+          "level": "error",
+          "code": "duplicate-skill",
+          "message": "duplicate skill identity",
+          "file": "/tmp/task5/stripe__ai/providers/cursor/plugin/skills/stripe-best-practices/SKILL.md"
+        }
+      ]
+    },
+    {
+      "subject": "stripe-best-practices",
+      "verdict": "fail",
+      "findings": [
+        {
+          "level": "warn",
+          "code": "duplicate",
+          "message": "SKILL.md is identical to skills/stripe-best-practices; the same skill is counted twice",
+          "file": "/tmp/task5/stripe__ai/providers/gemini/plugin/skills/stripe-best-practices/SKILL.md"
+        },
+        {
+          "level": "error",
+          "code": "duplicate-skill",
+          "message": "duplicate skill identity",
+          "file": "/tmp/task5/stripe__ai/providers/gemini/plugin/skills/stripe-best-practices/SKILL.md"
+        }
+      ]
+    },
+    {
+      "subject": "stripe-best-practices",
+      "verdict": "fail",
+      "findings": [
+        {
+          "level": "warn",
+          "code": "duplicate",
+          "message": "SKILL.md is identical to skills/stripe-best-practices; the same skill is counted twice",
+          "file": "/tmp/task5/stripe__ai/providers/grok/plugin/skills/stripe-best-practices/SKILL.md"
+        },
+        {
+          "level": "error",
+          "code": "duplicate-skill",
+          "message": "duplicate skill identity",
+          "file": "/tmp/task5/stripe__ai/providers/grok/plugin/skills/stripe-best-practices/SKILL.md"
+        }
+      ]
+    },
+    {
+      "subject": "stripe-best-practices",
+      "verdict": "fail",
+      "findings": [
+        {
+          "level": "error",
+          "code": "duplicate-skill",
+          "message": "duplicate skill identity",
+          "file": "/tmp/task5/stripe__ai/skills/stripe-best-practices/SKILL.md"
+        }
+      ]
+    },
+    {
+      "subject": "stripe-bfcm-dashboard",
+      "verdict": "pass",
+      "findings": [
+        {
+          "level": "warn",
+          "code": "duplicate",
+          "message": "SKILL.md is identical to skills/stripe-bfcm-dashboard; the same skill is counted twice",
+          "file": "/tmp/task5/stripe__ai/providers/agent-plugins/plugin/skills/stripe-bfcm-dashboard/SKILL.md"
+        },
+        {
+          "level": "warn",
+          "code": "install-unpinned",
+          "message": "1 install name no version (npm @stripe/charts); pin each as `pkg==1.2.3` (pip) or `pkg@1.2.3` (npm)",
+          "file": "/tmp/task5/stripe__ai/providers/agent-plugins/plugin/skills/stripe-bfcm-dashboard/SKILL.md"
+        }
+      ]
+    },
+    {
+      "subject": "stripe-bfcm-dashboard",
+      "verdict": "fail",
+      "findings": [
+        {
+          "level": "warn",
+          "code": "duplicate",
+          "message": "SKILL.md is identical to skills/stripe-bfcm-dashboard; the same skill is counted twice",
+          "file": "/tmp/task5/stripe__ai/providers/antigravity/plugin/skills/stripe-bfcm-dashboard/SKILL.md"
+        },
+        {
+          "level": "error",
+          "code": "duplicate-skill",
+          "message": "duplicate skill identity",
+          "file": "/tmp/task5/stripe__ai/providers/antigravity/plugin/skills/stripe-bfcm-dashboard/SKILL.md"
+        },
+        {
+          "level": "warn",
+          "code": "install-unpinned",
+          "message": "1 install name no version (npm @stripe/charts); pin each as `pkg==1.2.3` (pip) or `pkg@1.2.3` (npm)",
+          "file": "/tmp/task5/stripe__ai/providers/antigravity/plugin/skills/stripe-bfcm-dashboard/SKILL.md"
+        }
+      ]
+    },
+    {
+      "subject": "stripe-bfcm-dashboard",
+      "verdict": "fail",
+      "findings": [
+        {
+          "level": "warn",
+          "code": "duplicate",
+          "message": "SKILL.md is identical to skills/stripe-bfcm-dashboard; the same skill is counted twice",
+          "file": "/tmp/task5/stripe__ai/providers/claude/plugin/skills/stripe-bfcm-dashboard/SKILL.md"
+        },
+        {
+          "level": "error",
+          "code": "duplicate-skill",
+          "message": "duplicate skill identity",
+          "file": "/tmp/task5/stripe__ai/providers/claude/plugin/skills/stripe-bfcm-dashboard/SKILL.md"
+        },
+        {
+          "level": "warn",
+          "code": "install-unpinned",
+          "message": "1 install name no version (npm @stripe/charts); pin each as `pkg==1.2.3` (pip) or `pkg@1.2.3` (npm)",
+          "file": "/tmp/task5/stripe__ai/providers/claude/plugin/skills/stripe-bfcm-dashboard/SKILL.md"
+        }
+      ]
+    },
+    {
+      "subject": "stripe-bfcm-dashboard",
+      "verdict": "fail",
+      "findings": [
+        {
+          "level": "warn",
+          "code": "duplicate",
+          "message": "SKILL.md is identical to skills/stripe-bfcm-dashboard; the same skill is counted twice",
+          "file": "/tmp/task5/stripe__ai/providers/cursor/plugin/skills/stripe-bfcm-dashboard/SKILL.md"
+        },
+        {
+          "level": "error",
+          "code": "duplicate-skill",
+          "message": "duplicate skill identity",
+          "file": "/tmp/task5/stripe__ai/providers/cursor/plugin/skills/stripe-bfcm-dashboard/SKILL.md"
+        },
+        {
+          "level": "warn",
+          "code": "install-unpinned",
+          "message": "1 install name no version (npm @stripe/charts); pin each as `pkg==1.2.3` (pip) or `pkg@1.2.3` (npm)",
+          "file": "/tmp/task5/stripe__ai/providers/cursor/plugin/skills/stripe-bfcm-dashboard/SKILL.md"
+        }
+      ]
+    },
+    {
+      "subject": "stripe-bfcm-dashboard",
+      "verdict": "fail",
+      "findings": [
+        {
+          "level": "warn",
+          "code": "duplicate",
+          "message": "SKILL.md is identical to skills/stripe-bfcm-dashboard; the same skill is counted twice",
+          "file": "/tmp/task5/stripe__ai/providers/gemini/plugin/skills/stripe-bfcm-dashboard/SKILL.md"
+        },
+        {
+          "level": "error",
+          "code": "duplicate-skill",
+          "message": "duplicate skill identity",
+          "file": "/tmp/task5/stripe__ai/providers/gemini/plugin/skills/stripe-bfcm-dashboard/SKILL.md"
+        },
+        {
+          "level": "warn",
+          "code": "install-unpinned",
+          "message": "1 install name no version (npm @stripe/charts); pin each as `pkg==1.2.3` (pip) or `pkg@1.2.3` (npm)",
+          "file": "/tmp/task5/stripe__ai/providers/gemini/plugin/skills/stripe-bfcm-dashboard/SKILL.md"
+        }
+      ]
+    },
+    {
+      "subject": "stripe-bfcm-dashboard",
+      "verdict": "fail",
+      "findings": [
+        {
+          "level": "warn",
+          "code": "duplicate",
+          "message": "SKILL.md is identical to skills/stripe-bfcm-dashboard; the same skill is counted twice",
+          "file": "/tmp/task5/stripe__ai/providers/grok/plugin/skills/stripe-bfcm-dashboard/SKILL.md"
+        },
+        {
+          "level": "error",
+          "code": "duplicate-skill",
+          "message": "duplicate skill identity",
+          "file": "/tmp/task5/stripe__ai/providers/grok/plugin/skills/stripe-bfcm-dashboard/SKILL.md"
+        },
+        {
+          "level": "warn",
+          "code": "install-unpinned",
+          "message": "1 install name no version (npm @stripe/charts); pin each as `pkg==1.2.3` (pip) or `pkg@1.2.3` (npm)",
+          "file": "/tmp/task5/stripe__ai/providers/grok/plugin/skills/stripe-bfcm-dashboard/SKILL.md"
+        }
+      ]
+    },
+    {
+      "subject": "stripe-bfcm-dashboard",
+      "verdict": "fail",
+      "findings": [
+        {
+          "level": "error",
+          "code": "duplicate-skill",
+          "message": "duplicate skill identity",
+          "file": "/tmp/task5/stripe__ai/skills/stripe-bfcm-dashboard/SKILL.md"
+        },
+        {
+          "level": "warn",
+          "code": "install-unpinned",
+          "message": "1 install name no version (npm @stripe/charts); pin each as `pkg==1.2.3` (pip) or `pkg@1.2.3` (npm)",
+          "file": "/tmp/task5/stripe__ai/skills/stripe-bfcm-dashboard/SKILL.md"
+        }
+      ]
+    },
+    {
+      "subject": "stripe-directory",
+      "verdict": "pass",
+      "findings": [
+        {
+          "level": "warn",
+          "code": "description-no-when",
+          "message": "no recognized trigger phrase (e.g. 'use when ...'); check whether the description makes clear when to choose this skill",
+          "file": "/tmp/task5/stripe__ai/providers/agent-plugins/plugin/skills/stripe-directory/SKILL.md"
+        },
+        {
+          "level": "warn",
+          "code": "duplicate",
+          "message": "SKILL.md is identical to skills/stripe-directory; the same skill is counted twice",
+          "file": "/tmp/task5/stripe__ai/providers/agent-plugins/plugin/skills/stripe-directory/SKILL.md"
+        },
+        {
+          "level": "warn",
+          "code": "pipe-to-shell",
+          "message": "a download is piped into a shell or interpreter in SKILL.md (line 55); save the file, read it, then run it",
+          "file": "/tmp/task5/stripe__ai/providers/agent-plugins/plugin/skills/stripe-directory/SKILL.md"
+        }
+      ]
+    },
+    {
+      "subject": "stripe-directory",
+      "verdict": "fail",
+      "findings": [
+        {
+          "level": "warn",
+          "code": "description-no-when",
+          "message": "no recognized trigger phrase (e.g. 'use when ...'); check whether the description makes clear when to choose this skill",
+          "file": "/tmp/task5/stripe__ai/providers/antigravity/plugin/skills/stripe-directory/SKILL.md"
+        },
+        {
+          "level": "warn",
+          "code": "duplicate",
+          "message": "SKILL.md is identical to skills/stripe-directory; the same skill is counted twice",
+          "file": "/tmp/task5/stripe__ai/providers/antigravity/plugin/skills/stripe-directory/SKILL.md"
+        },
+        {
+          "level": "error",
+          "code": "duplicate-skill",
+          "message": "duplicate skill identity",
+          "file": "/tmp/task5/stripe__ai/providers/antigravity/plugin/skills/stripe-directory/SKILL.md"
+        },
+        {
+          "level": "warn",
+          "code": "pipe-to-shell",
+          "message": "a download is piped into a shell or interpreter in SKILL.md (line 55); save the file, read it, then run it",
+          "file": "/tmp/task5/stripe__ai/providers/antigravity/plugin/skills/stripe-directory/SKILL.md"
+        }
+      ]
+    },
+    {
+      "subject": "stripe-directory",
+      "verdict": "fail",
+      "findings": [
+        {
+          "level": "warn",
+          "code": "description-no-when",
+          "message": "no recognized trigger phrase (e.g. 'use when ...'); check whether the description makes clear when to choose this skill",
+          "file": "/tmp/task5/stripe__ai/providers/claude/plugin/skills/stripe-directory/SKILL.md"
+        },
+        {
+          "level": "warn",
+          "code": "duplicate",
+          "message": "SKILL.md is identical to skills/stripe-directory; the same skill is counted twice",
+          "file": "/tmp/task5/stripe__ai/providers/claude/plugin/skills/stripe-directory/SKILL.md"
+        },
+        {
+          "level": "error",
+          "code": "duplicate-skill",
+          "message": "duplicate skill identity",
+          "file": "/tmp/task5/stripe__ai/providers/claude/plugin/skills/stripe-directory/SKILL.md"
+        },
+        {
+          "level": "warn",
+          "code": "pipe-to-shell",
+          "message": "a download is piped into a shell or interpreter in SKILL.md (line 55); save the file, read it, then run it",
+          "file": "/tmp/task5/stripe__ai/providers/claude/plugin/skills/stripe-directory/SKILL.md"
+        }
+      ]
+    },
+    {
+      "subject": "stripe-directory",
+      "verdict": "fail",
+      "findings": [
+        {
+          "level": "warn",
+          "code": "description-no-when",
+          "message": "no recognized trigger phrase (e.g. 'use when ...'); check whether the description makes clear when to choose this skill",
+          "file": "/tmp/task5/stripe__ai/providers/cursor/plugin/skills/stripe-directory/SKILL.md"
+        },
+        {
+          "level": "warn",
+          "code": "duplicate",
+          "message": "SKILL.md is identical to skills/stripe-directory; the same skill is counted twice",
+          "file": "/tmp/task5/stripe__ai/providers/cursor/plugin/skills/stripe-directory/SKILL.md"
+        },
+        {
+          "level": "error",
+          "code": "duplicate-skill",
+          "message": "duplicate skill identity",
+          "file": "/tmp/task5/stripe__ai/providers/cursor/plugin/skills/stripe-directory/SKILL.md"
+        },
+        {
+          "level": "warn",
+          "code": "pipe-to-shell",
+          "message": "a download is piped into a shell or interpreter in SKILL.md (line 55); save the file, read it, then run it",
+          "file": "/tmp/task5/stripe__ai/providers/cursor/plugin/skills/stripe-directory/SKILL.md"
+        }
+      ]
+    },
+    {
+      "subject": "stripe-directory",
+      "verdict": "fail",
+      "findings": [
+        {
+          "level": "warn",
+          "code": "description-no-when",
+          "message": "no recognized trigger phrase (e.g. 'use when ...'); check whether the description makes clear when to choose this skill",
+          "file": "/tmp/task5/stripe__ai/providers/gemini/plugin/skills/stripe-directory/SKILL.md"
+        },
+        {
+          "level": "warn",
+          "code": "duplicate",
+          "message": "SKILL.md is identical to skills/stripe-directory; the same skill is counted twice",
+          "file": "/tmp/task5/stripe__ai/providers/gemini/plugin/skills/stripe-directory/SKILL.md"
+        },
+        {
+          "level": "error",
+          "code": "duplicate-skill",
+          "message": "duplicate skill identity",
+          "file": "/tmp/task5/stripe__ai/providers/gemini/plugin/skills/stripe-directory/SKILL.md"
+        },
+        {
+          "level": "warn",
+          "code": "pipe-to-shell",
+          "message": "a download is piped into a shell or interpreter in SKILL.md (line 55); save the file, read it, then run it",
+          "file": "/tmp/task5/stripe__ai/providers/gemini/plugin/skills/stripe-directory/SKILL.md"
+        }
+      ]
+    },
+    {
+      "subject": "stripe-directory",
+      "verdict": "fail",
+      "findings": [
+        {
+          "level": "warn",
+          "code": "description-no-when",
+          "message": "no recognized trigger phrase (e.g. 'use when ...'); check whether the description makes clear when to choose this skill",
+          "file": "/tmp/task5/stripe__ai/providers/grok/plugin/skills/stripe-directory/SKILL.md"
+        },
+        {
+          "level": "warn",
+          "code": "duplicate",
+          "message": "SKILL.md is identical to skills/stripe-directory; the same skill is counted twice",
+          "file": "/tmp/task5/stripe__ai/providers/grok/plugin/skills/stripe-directory/SKILL.md"
+        },
+        {
+          "level": "error",
+          "code": "duplicate-skill",
+          "message": "duplicate skill identity",
+          "file": "/tmp/task5/stripe__ai/providers/grok/plugin/skills/stripe-directory/SKILL.md"
+        },
+        {
+          "level": "warn",
+          "code": "pipe-to-shell",
+          "message": "a download is piped into a shell or interpreter in SKILL.md (line 55); save the file, read it, then run it",
+          "file": "/tmp/task5/stripe__ai/providers/grok/plugin/skills/stripe-directory/SKILL.md"
+        }
+      ]
+    },
+    {
+      "subject": "stripe-directory",
+      "verdict": "fail",
+      "findings": [
+        {
+          "level": "warn",
+          "code": "description-no-when",
+          "message": "no recognized trigger phrase (e.g. 'use when ...'); check whether the description makes clear when to choose this skill",
+          "file": "/tmp/task5/stripe__ai/skills/stripe-directory/SKILL.md"
+        },
+        {
+          "level": "error",
+          "code": "duplicate-skill",
+          "message": "duplicate skill identity",
+          "file": "/tmp/task5/stripe__ai/skills/stripe-directory/SKILL.md"
+        },
+        {
+          "level": "warn",
+          "code": "pipe-to-shell",
+          "message": "a download is piped into a shell or interpreter in SKILL.md (line 55); save the file, read it, then run it",
+          "file": "/tmp/task5/stripe__ai/skills/stripe-directory/SKILL.md"
+        }
+      ]
+    },
+    {
+      "subject": "stripe-docs",
+      "verdict": "pass",
+      "findings": [
+        {
+          "level": "warn",
+          "code": "duplicate",
+          "message": "SKILL.md is identical to skills/stripe-docs; the same skill is counted twice",
+          "file": "/tmp/task5/stripe__ai/providers/agent-plugins/plugin/skills/stripe-docs/SKILL.md"
+        }
+      ]
+    },
+    {
+      "subject": "stripe-docs",
+      "verdict": "fail",
+      "findings": [
+        {
+          "level": "warn",
+          "code": "duplicate",
+          "message": "SKILL.md is identical to skills/stripe-docs; the same skill is counted twice",
+          "file": "/tmp/task5/stripe__ai/providers/antigravity/plugin/skills/stripe-docs/SKILL.md"
+        },
+        {
+          "level": "error",
+          "code": "duplicate-skill",
+          "message": "duplicate skill identity",
+          "file": "/tmp/task5/stripe__ai/providers/antigravity/plugin/skills/stripe-docs/SKILL.md"
+        }
+      ]
+    },
+    {
+      "subject": "stripe-docs",
+      "verdict": "fail",
+      "findings": [
+        {
+          "level": "warn",
+          "code": "duplicate",
+          "message": "SKILL.md is identical to skills/stripe-docs; the same skill is counted twice",
+          "file": "/tmp/task5/stripe__ai/providers/claude/plugin/skills/stripe-docs/SKILL.md"
+        },
+        {
+          "level": "error",
+          "code": "duplicate-skill",
+          "message": "duplicate skill identity",
+          "file": "/tmp/task5/stripe__ai/providers/claude/plugin/skills/stripe-docs/SKILL.md"
+        }
+      ]
+    },
+    {
+      "subject": "stripe-docs",
+      "verdict": "fail",
+      "findings": [
+        {
+          "level": "warn",
+          "code": "duplicate",
+          "message": "SKILL.md is identical to skills/stripe-docs; the same skill is counted twice",
+          "file": "/tmp/task5/stripe__ai/providers/cursor/plugin/skills/stripe-docs/SKILL.md"
+        },
+        {
+          "level": "error",
+          "code": "duplicate-skill",
+          "message": "duplicate skill identity",
+          "file": "/tmp/task5/stripe__ai/providers/cursor/plugin/skills/stripe-docs/SKILL.md"
+        }
+      ]
+    },
+    {
+      "subject": "stripe-docs",
+      "verdict": "fail",
+      "findings": [
+        {
+          "level": "warn",
+          "code": "duplicate",
+          "message": "SKILL.md is identical to skills/stripe-docs; the same skill is counted twice",
+          "file": "/tmp/task5/stripe__ai/providers/gemini/plugin/skills/stripe-docs/SKILL.md"
+        },
+        {
+          "level": "error",
+          "code": "duplicate-skill",
+          "message": "duplicate skill identity",
+          "file": "/tmp/task5/stripe__ai/providers/gemini/plugin/skills/stripe-docs/SKILL.md"
+        }
+      ]
+    },
+    {
+      "subject": "stripe-docs",
+      "verdict": "fail",
+      "findings": [
+        {
+          "level": "warn",
+          "code": "duplicate",
+          "message": "SKILL.md is identical to skills/stripe-docs; the same skill is counted twice",
+          "file": "/tmp/task5/stripe__ai/providers/grok/plugin/skills/stripe-docs/SKILL.md"
+        },
+        {
+          "level": "error",
+          "code": "duplicate-skill",
+          "message": "duplicate skill identity",
+          "file": "/tmp/task5/stripe__ai/providers/grok/plugin/skills/stripe-docs/SKILL.md"
+        }
+      ]
+    },
+    {
+      "subject": "stripe-docs",
+      "verdict": "fail",
+      "findings": [
+        {
+          "level": "error",
+          "code": "duplicate-skill",
+          "message": "duplicate skill identity",
+          "file": "/tmp/task5/stripe__ai/skills/stripe-docs/SKILL.md"
+        }
+      ]
+    },
+    {
+      "subject": "stripe-implementation-planner",
+      "verdict": "pass",
+      "findings": [
+        {
+          "level": "warn",
+          "code": "duplicate",
+          "message": "SKILL.md is identical to skills/stripe-implementation-planner; the same skill is counted twice",
+          "file": "/tmp/task5/stripe__ai/providers/agent-plugins/plugin/skills/stripe-implementation-planner/SKILL.md"
+        },
+        {
+          "level": "warn",
+          "code": "install-unpinned",
+          "message": "1 install name no version (npm @stripe/cli); pin each as `pkg==1.2.3` (pip) or `pkg@1.2.3` (npm)",
+          "file": "/tmp/task5/stripe__ai/providers/agent-plugins/plugin/skills/stripe-implementation-planner/SKILL.md"
+        }
+      ]
+    },
+    {
+      "subject": "stripe-implementation-planner",
+      "verdict": "fail",
+      "findings": [
+        {
+          "level": "warn",
+          "code": "duplicate",
+          "message": "SKILL.md is identical to skills/stripe-implementation-planner; the same skill is counted twice",
+          "file": "/tmp/task5/stripe__ai/providers/antigravity/plugin/skills/stripe-implementation-planner/SKILL.md"
+        },
+        {
+          "level": "error",
+          "code": "duplicate-skill",
+          "message": "duplicate skill identity",
+          "file": "/tmp/task5/stripe__ai/providers/antigravity/plugin/skills/stripe-implementation-planner/SKILL.md"
+        },
+        {
+          "level": "warn",
+          "code": "install-unpinned",
+          "message": "1 install name no version (npm @stripe/cli); pin each as `pkg==1.2.3` (pip) or `pkg@1.2.3` (npm)",
+          "file": "/tmp/task5/stripe__ai/providers/antigravity/plugin/skills/stripe-implementation-planner/SKILL.md"
+        }
+      ]
+    },
+    {
+      "subject": "stripe-implementation-planner",
+      "verdict": "fail",
+      "findings": [
+        {
+          "level": "warn",
+          "code": "duplicate",
+          "message": "SKILL.md is identical to skills/stripe-implementation-planner; the same skill is counted twice",
+          "file": "/tmp/task5/stripe__ai/providers/claude/plugin/skills/stripe-implementation-planner/SKILL.md"
+        },
+        {
+          "level": "error",
+          "code": "duplicate-skill",
+          "message": "duplicate skill identity",
+          "file": "/tmp/task5/stripe__ai/providers/claude/plugin/skills/stripe-implementation-planner/SKILL.md"
+        },
+        {
+          "level": "warn",
+          "code": "install-unpinned",
+          "message": "1 install name no version (npm @stripe/cli); pin each as `pkg==1.2.3` (pip) or `pkg@1.2.3` (npm)",
+          "file": "/tmp/task5/stripe__ai/providers/claude/plugin/skills/stripe-implementation-planner/SKILL.md"
+        }
+      ]
+    },
+    {
+      "subject": "stripe-implementation-planner",
+      "verdict": "fail",
+      "findings": [
+        {
+          "level": "warn",
+          "code": "duplicate",
+          "message": "SKILL.md is identical to skills/stripe-implementation-planner; the same skill is counted twice",
+          "file": "/tmp/task5/stripe__ai/providers/cursor/plugin/skills/stripe-implementation-planner/SKILL.md"
+        },
+        {
+          "level": "error",
+          "code": "duplicate-skill",
+          "message": "duplicate skill identity",
+          "file": "/tmp/task5/stripe__ai/providers/cursor/plugin/skills/stripe-implementation-planner/SKILL.md"
+        },
+        {
+          "level": "warn",
+          "code": "install-unpinned",
+          "message": "1 install name no version (npm @stripe/cli); pin each as `pkg==1.2.3` (pip) or `pkg@1.2.3` (npm)",
+          "file": "/tmp/task5/stripe__ai/providers/cursor/plugin/skills/stripe-implementation-planner/SKILL.md"
+        }
+      ]
+    },
+    {
+      "subject": "stripe-implementation-planner",
+      "verdict": "fail",
+      "findings": [
+        {
+          "level": "warn",
+          "code": "duplicate",
+          "message": "SKILL.md is identical to skills/stripe-implementation-planner; the same skill is counted twice",
+          "file": "/tmp/task5/stripe__ai/providers/gemini/plugin/skills/stripe-implementation-planner/SKILL.md"
+        },
+        {
+          "level": "error",
+          "code": "duplicate-skill",
+          "message": "duplicate skill identity",
+          "file": "/tmp/task5/stripe__ai/providers/gemini/plugin/skills/stripe-implementation-planner/SKILL.md"
+        },
+        {
+          "level": "warn",
+          "code": "install-unpinned",
+          "message": "1 install name no version (npm @stripe/cli); pin each as `pkg==1.2.3` (pip) or `pkg@1.2.3` (npm)",
+          "file": "/tmp/task5/stripe__ai/providers/gemini/plugin/skills/stripe-implementation-planner/SKILL.md"
+        }
+      ]
+    },
+    {
+      "subject": "stripe-implementation-planner",
+      "verdict": "fail",
+      "findings": [
+        {
+          "level": "warn",
+          "code": "duplicate",
+          "message": "SKILL.md is identical to skills/stripe-implementation-planner; the same skill is counted twice",
+          "file": "/tmp/task5/stripe__ai/providers/grok/plugin/skills/stripe-implementation-planner/SKILL.md"
+        },
+        {
+          "level": "error",
+          "code": "duplicate-skill",
+          "message": "duplicate skill identity",
+          "file": "/tmp/task5/stripe__ai/providers/grok/plugin/skills/stripe-implementation-planner/SKILL.md"
+        },
+        {
+          "level": "warn",
+          "code": "install-unpinned",
+          "message": "1 install name no version (npm @stripe/cli); pin each as `pkg==1.2.3` (pip) or `pkg@1.2.3` (npm)",
+          "file": "/tmp/task5/stripe__ai/providers/grok/plugin/skills/stripe-implementation-planner/SKILL.md"
+        }
+      ]
+    },
+    {
+      "subject": "stripe-implementation-planner",
+      "verdict": "fail",
+      "findings": [
+        {
+          "level": "error",
+          "code": "duplicate-skill",
+          "message": "duplicate skill identity",
+          "file": "/tmp/task5/stripe__ai/skills/stripe-implementation-planner/SKILL.md"
+        },
+        {
+          "level": "warn",
+          "code": "install-unpinned",
+          "message": "1 install name no version (npm @stripe/cli); pin each as `pkg==1.2.3` (pip) or `pkg@1.2.3` (npm)",
+          "file": "/tmp/task5/stripe__ai/skills/stripe-implementation-planner/SKILL.md"
+        }
+      ]
+    },
+    {
+      "subject": "stripe-pay",
+      "verdict": "pass",
+      "findings": [
+        {
+          "level": "warn",
+          "code": "duplicate",
+          "message": "SKILL.md is identical to skills/stripe-pay; the same skill is counted twice",
+          "file": "/tmp/task5/stripe__ai/providers/agent-plugins/plugin/skills/stripe-pay/SKILL.md"
+        }
+      ]
+    },
+    {
+      "subject": "stripe-pay",
+      "verdict": "fail",
+      "findings": [
+        {
+          "level": "warn",
+          "code": "duplicate",
+          "message": "SKILL.md is identical to skills/stripe-pay; the same skill is counted twice",
+          "file": "/tmp/task5/stripe__ai/providers/antigravity/plugin/skills/stripe-pay/SKILL.md"
+        },
+        {
+          "level": "error",
+          "code": "duplicate-skill",
+          "message": "duplicate skill identity",
+          "file": "/tmp/task5/stripe__ai/providers/antigravity/plugin/skills/stripe-pay/SKILL.md"
+        }
+      ]
+    },
+    {
+      "subject": "stripe-pay",
+      "verdict": "fail",
+      "findings": [
+        {
+          "level": "warn",
+          "code": "duplicate",
+          "message": "SKILL.md is identical to skills/stripe-pay; the same skill is counted twice",
+          "file": "/tmp/task5/stripe__ai/providers/claude/plugin/skills/stripe-pay/SKILL.md"
+        },
+        {
+          "level": "error",
+          "code": "duplicate-skill",
+          "message": "duplicate skill identity",
+          "file": "/tmp/task5/stripe__ai/providers/claude/plugin/skills/stripe-pay/SKILL.md"
+        }
+      ]
+    },
+    {
+      "subject": "stripe-pay",
+      "verdict": "fail",
+      "findings": [
+        {
+          "level": "warn",
+          "code": "duplicate",
+          "message": "SKILL.md is identical to skills/stripe-pay; the same skill is counted twice",
+          "file": "/tmp/task5/stripe__ai/providers/cursor/plugin/skills/stripe-pay/SKILL.md"
+        },
+        {
+          "level": "error",
+          "code": "duplicate-skill",
+          "message": "duplicate skill identity",
+          "file": "/tmp/task5/stripe__ai/providers/cursor/plugin/skills/stripe-pay/SKILL.md"
+        }
+      ]
+    },
+    {
+      "subject": "stripe-pay",
+      "verdict": "fail",
+      "findings": [
+        {
+          "level": "warn",
+          "code": "duplicate",
+          "message": "SKILL.md is identical to skills/stripe-pay; the same skill is counted twice",
+          "file": "/tmp/task5/stripe__ai/providers/gemini/plugin/skills/stripe-pay/SKILL.md"
+        },
+        {
+          "level": "error",
+          "code": "duplicate-skill",
+          "message": "duplicate skill identity",
+          "file": "/tmp/task5/stripe__ai/providers/gemini/plugin/skills/stripe-pay/SKILL.md"
+        }
+      ]
+    },
+    {
+      "subject": "stripe-pay",
+      "verdict": "fail",
+      "findings": [
+        {
+          "level": "warn",
+          "code": "duplicate",
+          "message": "SKILL.md is identical to skills/stripe-pay; the same skill is counted twice",
+          "file": "/tmp/task5/stripe__ai/providers/grok/plugin/skills/stripe-pay/SKILL.md"
+        },
+        {
+          "level": "error",
+          "code": "duplicate-skill",
+          "message": "duplicate skill identity",
+          "file": "/tmp/task5/stripe__ai/providers/grok/plugin/skills/stripe-pay/SKILL.md"
+        }
+      ]
+    },
+    {
+      "subject": "stripe-pay",
+      "verdict": "fail",
+      "findings": [
+        {
+          "level": "error",
+          "code": "duplicate-skill",
+          "message": "duplicate skill identity",
+          "file": "/tmp/task5/stripe__ai/skills/stripe-pay/SKILL.md"
+        }
+      ]
+    },
+    {
+      "subject": "stripe-projects",
+      "verdict": "pass",
+      "findings": [
+        {
+          "level": "warn",
+          "code": "duplicate",
+          "message": "SKILL.md is identical to skills/stripe-projects; the same skill is counted twice",
+          "file": "/tmp/task5/stripe__ai/providers/agent-plugins/plugin/skills/stripe-projects/SKILL.md"
+        },
+        {
+          "level": "warn",
+          "code": "pipe-to-shell",
+          "message": "a download is piped into a shell or interpreter in SKILL.md (line 65); save the file, read it, then run it",
+          "file": "/tmp/task5/stripe__ai/providers/agent-plugins/plugin/skills/stripe-projects/SKILL.md"
+        }
+      ]
+    },
+    {
+      "subject": "stripe-projects",
+      "verdict": "fail",
+      "findings": [
+        {
+          "level": "warn",
+          "code": "duplicate",
+          "message": "SKILL.md is identical to skills/stripe-projects; the same skill is counted twice",
+          "file": "/tmp/task5/stripe__ai/providers/antigravity/plugin/skills/stripe-projects/SKILL.md"
+        },
+        {
+          "level": "error",
+          "code": "duplicate-skill",
+          "message": "duplicate skill identity",
+          "file": "/tmp/task5/stripe__ai/providers/antigravity/plugin/skills/stripe-projects/SKILL.md"
+        },
+        {
+          "level": "warn",
+          "code": "pipe-to-shell",
+          "message": "a download is piped into a shell or interpreter in SKILL.md (line 65); save the file, read it, then run it",
+          "file": "/tmp/task5/stripe__ai/providers/antigravity/plugin/skills/stripe-projects/SKILL.md"
+        }
+      ]
+    },
+    {
+      "subject": "stripe-projects",
+      "verdict": "fail",
+      "findings": [
+        {
+          "level": "warn",
+          "code": "duplicate",
+          "message": "SKILL.md is identical to skills/stripe-projects; the same skill is counted twice",
+          "file": "/tmp/task5/stripe__ai/providers/claude/plugin/skills/stripe-projects/SKILL.md"
+        },
+        {
+          "level": "error",
+          "code": "duplicate-skill",
+          "message": "duplicate skill identity",
+          "file": "/tmp/task5/stripe__ai/providers/claude/plugin/skills/stripe-projects/SKILL.md"
+        },
+        {
+          "level": "warn",
+          "code": "pipe-to-shell",
+          "message": "a download is piped into a shell or interpreter in SKILL.md (line 65); save the file, read it, then run it",
+          "file": "/tmp/task5/stripe__ai/providers/claude/plugin/skills/stripe-projects/SKILL.md"
+        }
+      ]
+    },
+    {
+      "subject": "stripe-projects",
+      "verdict": "fail",
+      "findings": [
+        {
+          "level": "warn",
+          "code": "duplicate",
+          "message": "SKILL.md is identical to skills/stripe-projects; the same skill is counted twice",
+          "file": "/tmp/task5/stripe__ai/providers/cursor/plugin/skills/stripe-projects/SKILL.md"
+        },
+        {
+          "level": "error",
+          "code": "duplicate-skill",
+          "message": "duplicate skill identity",
+          "file": "/tmp/task5/stripe__ai/providers/cursor/plugin/skills/stripe-projects/SKILL.md"
+        },
+        {
+          "level": "warn",
+          "code": "pipe-to-shell",
+          "message": "a download is piped into a shell or interpreter in SKILL.md (line 65); save the file, read it, then run it",
+          "file": "/tmp/task5/stripe__ai/providers/cursor/plugin/skills/stripe-projects/SKILL.md"
+        }
+      ]
+    },
+    {
+      "subject": "stripe-projects",
+      "verdict": "fail",
+      "findings": [
+        {
+          "level": "warn",
+          "code": "duplicate",
+          "message": "SKILL.md is identical to skills/stripe-projects; the same skill is counted twice",
+          "file": "/tmp/task5/stripe__ai/providers/gemini/plugin/skills/stripe-projects/SKILL.md"
+        },
+        {
+          "level": "error",
+          "code": "duplicate-skill",
+          "message": "duplicate skill identity",
+          "file": "/tmp/task5/stripe__ai/providers/gemini/plugin/skills/stripe-projects/SKILL.md"
+        },
+        {
+          "level": "warn",
+          "code": "pipe-to-shell",
+          "message": "a download is piped into a shell or interpreter in SKILL.md (line 65); save the file, read it, then run it",
+          "file": "/tmp/task5/stripe__ai/providers/gemini/plugin/skills/stripe-projects/SKILL.md"
+        }
+      ]
+    },
+    {
+      "subject": "stripe-projects",
+      "verdict": "fail",
+      "findings": [
+        {
+          "level": "warn",
+          "code": "duplicate",
+          "message": "SKILL.md is identical to skills/stripe-projects; the same skill is counted twice",
+          "file": "/tmp/task5/stripe__ai/providers/grok/plugin/skills/stripe-projects/SKILL.md"
+        },
+        {
+          "level": "error",
+          "code": "duplicate-skill",
+          "message": "duplicate skill identity",
+          "file": "/tmp/task5/stripe__ai/providers/grok/plugin/skills/stripe-projects/SKILL.md"
+        },
+        {
+          "level": "warn",
+          "code": "pipe-to-shell",
+          "message": "a download is piped into a shell or interpreter in SKILL.md (line 65); save the file, read it, then run it",
+          "file": "/tmp/task5/stripe__ai/providers/grok/plugin/skills/stripe-projects/SKILL.md"
+        }
+      ]
+    },
+    {
+      "subject": "stripe-projects",
+      "verdict": "fail",
+      "findings": [
+        {
+          "level": "error",
+          "code": "duplicate-skill",
+          "message": "duplicate skill identity",
+          "file": "/tmp/task5/stripe__ai/skills/stripe-projects/SKILL.md"
+        },
+        {
+          "level": "warn",
+          "code": "pipe-to-shell",
+          "message": "a download is piped into a shell or interpreter in SKILL.md (line 65); save the file, read it, then run it",
+          "file": "/tmp/task5/stripe__ai/skills/stripe-projects/SKILL.md"
+        }
+      ]
+    }
+  ],
+  "artifacts": {
+    "out_dir": "/tmp/evidence/stripe__ai/evaluation",
+    "files": [
+      "/tmp/evidence/stripe__ai/evaluation/catalog.json",
+      "/tmp/evidence/stripe__ai/evaluation/plan.json",
+      "/tmp/evidence/stripe__ai/evaluation/result.json",
+      "/tmp/evidence/stripe__ai/evaluation/report.md"
+    ]
+  },
+  "cost": {
+    "spent_usd": 0.0,
+    "cap_usd": null,
+    "remaining_usd": null,
+    "estimate_kind": null,
+    "calls": 0,
+    "priced": null
+  },
+  "limits": [],
+  "next": [],
+  "data": {
+    "evaluation": {
+      "connect-recommend": "no_tasks",
+      "connect-required-verification-information": "no_tasks",
+      "metronome": "no_tasks",
+      "stripe-apps": "no_tasks",
+      "stripe-best-practices": "no_tasks",
+      "stripe-bfcm-dashboard": "no_tasks",
+      "stripe-directory": "no_tasks",
+      "stripe-docs": "no_tasks",
+      "stripe-implementation-planner": "no_tasks",
+      "stripe-pay": "no_tasks",
+      "stripe-projects": "no_tasks"
+    },
+    "evaluation_rows": [
+      {
+        "name": "connect-recommend",
+        "path": "providers/agent-plugins/plugin/skills/connect-recommend",
+        "evaluation": "no_tasks"
+      },
+      {
+        "name": "connect-recommend",
+        "path": "providers/antigravity/plugin/skills/connect-recommend",
+        "evaluation": "no_tasks"
+      },
+      {
+        "name": "connect-recommend",
+        "path": "providers/claude/plugin/skills/connect-recommend",
+        "evaluation": "no_tasks"
+      },
+      {
+        "name": "connect-recommend",
+        "path": "providers/cursor/plugin/skills/connect-recommend",
+        "evaluation": "no_tasks"
+      },
+      {
+        "name": "connect-recommend",
+        "path": "providers/gemini/plugin/skills/connect-recommend",
+        "evaluation": "no_tasks"
+      },
+      {
+        "name": "connect-recommend",
+        "path": "providers/grok/plugin/skills/connect-recommend",
+        "evaluation": "no_tasks"
+      },
+      {
+        "name": "connect-recommend",
+        "path": "skills/connect-recommend",
+        "evaluation": "no_tasks"
+      },
+      {
+        "name": "connect-required-verification-information",
+        "path": "providers/agent-plugins/plugin/skills/connect-required-verification-information",
+        "evaluation": "no_tasks"
+      },
+      {
+        "name": "connect-required-verification-information",
+        "path": "providers/antigravity/plugin/skills/connect-required-verification-information",
+        "evaluation": "no_tasks"
+      },
+      {
+        "name": "connect-required-verification-information",
+        "path": "providers/claude/plugin/skills/connect-required-verification-information",
+        "evaluation": "no_tasks"
+      },
+      {
+        "name": "connect-required-verification-information",
+        "path": "providers/cursor/plugin/skills/connect-required-verification-information",
+        "evaluation": "no_tasks"
+      },
+      {
+        "name": "connect-required-verification-information",
+        "path": "providers/gemini/plugin/skills/connect-required-verification-information",
+        "evaluation": "no_tasks"
+      },
+      {
+        "name": "connect-required-verification-information",
+        "path": "providers/grok/plugin/skills/connect-required-verification-information",
+        "evaluation": "no_tasks"
+      },
+      {
+        "name": "connect-required-verification-information",
+        "path": "skills/connect-required-verification-information",
+        "evaluation": "no_tasks"
+      },
+      {
+        "name": "metronome",
+        "path": "providers/agent-plugins/plugin/skills/metronome",
+        "evaluation": "no_tasks"
+      },
+      {
+        "name": "metronome",
+        "path": "providers/antigravity/plugin/skills/metronome",
+        "evaluation": "no_tasks"
+      },
+      {
+        "name": "metronome",
+        "path": "providers/claude/plugin/skills/metronome",
+        "evaluation": "no_tasks"
+      },
+      {
+        "name": "metronome",
+        "path": "providers/cursor/plugin/skills/metronome",
+        "evaluation": "no_tasks"
+      },
+      {
+        "name": "metronome",
+        "path": "providers/gemini/plugin/skills/metronome",
+        "evaluation": "no_tasks"
+      },
+      {
+        "name": "metronome",
+        "path": "providers/grok/plugin/skills/metronome",
+        "evaluation": "no_tasks"
+      },
+      {
+        "name": "metronome",
+        "path": "skills/metronome",
+        "evaluation": "no_tasks"
+      },
+      {
+        "name": "stripe-apps",
+        "path": "providers/agent-plugins/plugin/skills/stripe-apps",
+        "evaluation": "no_tasks"
+      },
+      {
+        "name": "stripe-apps",
+        "path": "providers/antigravity/plugin/skills/stripe-apps",
+        "evaluation": "no_tasks"
+      },
+      {
+        "name": "stripe-apps",
+        "path": "providers/claude/plugin/skills/stripe-apps",
+        "evaluation": "no_tasks"
+      },
+      {
+        "name": "stripe-apps",
+        "path": "providers/cursor/plugin/skills/stripe-apps",
+        "evaluation": "no_tasks"
+      },
+      {
+        "name": "stripe-apps",
+        "path": "providers/gemini/plugin/skills/stripe-apps",
+        "evaluation": "no_tasks"
+      },
+      {
+        "name": "stripe-apps",
+        "path": "providers/grok/plugin/skills/stripe-apps",
+        "evaluation": "no_tasks"
+      },
+      {
+        "name": "stripe-apps",
+        "path": "skills/stripe-apps",
+        "evaluation": "no_tasks"
+      },
+      {
+        "name": "stripe-best-practices",
+        "path": "providers/agent-plugins/plugin/skills/stripe-best-practices",
+        "evaluation": "no_tasks"
+      },
+      {
+        "name": "stripe-best-practices",
+        "path": "providers/antigravity/plugin/skills/stripe-best-practices",
+        "evaluation": "no_tasks"
+      },
+      {
+        "name": "stripe-best-practices",
+        "path": "providers/claude/plugin/skills/stripe-best-practices",
+        "evaluation": "no_tasks"
+      },
+      {
+        "name": "stripe-best-practices",
+        "path": "providers/cursor/plugin/skills/stripe-best-practices",
+        "evaluation": "no_tasks"
+      },
+      {
+        "name": "stripe-best-practices",
+        "path": "providers/gemini/plugin/skills/stripe-best-practices",
+        "evaluation": "no_tasks"
+      },
+      {
+        "name": "stripe-best-practices",
+        "path": "providers/grok/plugin/skills/stripe-best-practices",
+        "evaluation": "no_tasks"
+      },
+      {
+        "name": "stripe-best-practices",
+        "path": "skills/stripe-best-practices",
+        "evaluation": "no_tasks"
+      },
+      {
+        "name": "stripe-bfcm-dashboard",
+        "path": "providers/agent-plugins/plugin/skills/stripe-bfcm-dashboard",
+        "evaluation": "no_tasks"
+      },
+      {
+        "name": "stripe-bfcm-dashboard",
+        "path": "providers/antigravity/plugin/skills/stripe-bfcm-dashboard",
+        "evaluation": "no_tasks"
+      },
+      {
+        "name": "stripe-bfcm-dashboard",
+        "path": "providers/claude/plugin/skills/stripe-bfcm-dashboard",
+        "evaluation": "no_tasks"
+      },
+      {
+        "name": "stripe-bfcm-dashboard",
+        "path": "providers/cursor/plugin/skills/stripe-bfcm-dashboard",
+        "evaluation": "no_tasks"
+      },
+      {
+        "name": "stripe-bfcm-dashboard",
+        "path": "providers/gemini/plugin/skills/stripe-bfcm-dashboard",
+        "evaluation": "no_tasks"
+      },
+      {
+        "name": "stripe-bfcm-dashboard",
+        "path": "providers/grok/plugin/skills/stripe-bfcm-dashboard",
+        "evaluation": "no_tasks"
+      },
+      {
+        "name": "stripe-bfcm-dashboard",
+        "path": "skills/stripe-bfcm-dashboard",
+        "evaluation": "no_tasks"
+      },
+      {
+        "name": "stripe-directory",
+        "path": "providers/agent-plugins/plugin/skills/stripe-directory",
+        "evaluation": "no_tasks"
+      },
+      {
+        "name": "stripe-directory",
+        "path": "providers/antigravity/plugin/skills/stripe-directory",
+        "evaluation": "no_tasks"
+      },
+      {
+        "name": "stripe-directory",
+        "path": "providers/claude/plugin/skills/stripe-directory",
+        "evaluation": "no_tasks"
+      },
+      {
+        "name": "stripe-directory",
+        "path": "providers/cursor/plugin/skills/stripe-directory",
+        "evaluation": "no_tasks"
+      },
+      {
+        "name": "stripe-directory",
+        "path": "providers/gemini/plugin/skills/stripe-directory",
+        "evaluation": "no_tasks"
+      },
+      {
+        "name": "stripe-directory",
+        "path": "providers/grok/plugin/skills/stripe-directory",
+        "evaluation": "no_tasks"
+      },
+      {
+        "name": "stripe-directory",
+        "path": "skills/stripe-directory",
+        "evaluation": "no_tasks"
+      },
+      {
+        "name": "stripe-docs",
+        "path": "providers/agent-plugins/plugin/skills/stripe-docs",
+        "evaluation": "no_tasks"
+      },
+      {
+        "name": "stripe-docs",
+        "path": "providers/antigravity/plugin/skills/stripe-docs",
+        "evaluation": "no_tasks"
+      },
+      {
+        "name": "stripe-docs",
+        "path": "providers/claude/plugin/skills/stripe-docs",
+        "evaluation": "no_tasks"
+      },
+      {
+        "name": "stripe-docs",
+        "path": "providers/cursor/plugin/skills/stripe-docs",
+        "evaluation": "no_tasks"
+      },
+      {
+        "name": "stripe-docs",
+        "path": "providers/gemini/plugin/skills/stripe-docs",
+        "evaluation": "no_tasks"
+      },
+      {
+        "name": "stripe-docs",
+        "path": "providers/grok/plugin/skills/stripe-docs",
+        "evaluation": "no_tasks"
+      },
+      {
+        "name": "stripe-docs",
+        "path": "skills/stripe-docs",
+        "evaluation": "no_tasks"
+      },
+      {
+        "name": "stripe-implementation-planner",
+        "path": "providers/agent-plugins/plugin/skills/stripe-implementation-planner",
+        "evaluation": "no_tasks"
+      },
+      {
+        "name": "stripe-implementation-planner",
+        "path": "providers/antigravity/plugin/skills/stripe-implementation-planner",
+        "evaluation": "no_tasks"
+      },
+      {
+        "name": "stripe-implementation-planner",
+        "path": "providers/claude/plugin/skills/stripe-implementation-planner",
+        "evaluation": "no_tasks"
+      },
+      {
+        "name": "stripe-implementation-planner",
+        "path": "providers/cursor/plugin/skills/stripe-implementation-planner",
+        "evaluation": "no_tasks"
+      },
+      {
+        "name": "stripe-implementation-planner",
+        "path": "providers/gemini/plugin/skills/stripe-implementation-planner",
+        "evaluation": "no_tasks"
+      },
+      {
+        "name": "stripe-implementation-planner",
+        "path": "providers/grok/plugin/skills/stripe-implementation-planner",
+        "evaluation": "no_tasks"
+      },
+      {
+        "name": "stripe-implementation-planner",
+        "path": "skills/stripe-implementation-planner",
+        "evaluation": "no_tasks"
+      },
+      {
+        "name": "stripe-pay",
+        "path": "providers/agent-plugins/plugin/skills/stripe-pay",
+        "evaluation": "no_tasks"
+      },
+      {
+        "name": "stripe-pay",
+        "path": "providers/antigravity/plugin/skills/stripe-pay",
+        "evaluation": "no_tasks"
+      },
+      {
+        "name": "stripe-pay",
+        "path": "providers/claude/plugin/skills/stripe-pay",
+        "evaluation": "no_tasks"
+      },
+      {
+        "name": "stripe-pay",
+        "path": "providers/cursor/plugin/skills/stripe-pay",
+        "evaluation": "no_tasks"
+      },
+      {
+        "name": "stripe-pay",
+        "path": "providers/gemini/plugin/skills/stripe-pay",
+        "evaluation": "no_tasks"
+      },
+      {
+        "name": "stripe-pay",
+        "path": "providers/grok/plugin/skills/stripe-pay",
+        "evaluation": "no_tasks"
+      },
+      {
+        "name": "stripe-pay",
+        "path": "skills/stripe-pay",
+        "evaluation": "no_tasks"
+      },
+      {
+        "name": "stripe-projects",
+        "path": "providers/agent-plugins/plugin/skills/stripe-projects",
+        "evaluation": "no_tasks"
+      },
+      {
+        "name": "stripe-projects",
+        "path": "providers/antigravity/plugin/skills/stripe-projects",
+        "evaluation": "no_tasks"
+      },
+      {
+        "name": "stripe-projects",
+        "path": "providers/claude/plugin/skills/stripe-projects",
+        "evaluation": "no_tasks"
+      },
+      {
+        "name": "stripe-projects",
+        "path": "providers/cursor/plugin/skills/stripe-projects",
+        "evaluation": "no_tasks"
+      },
+      {
+        "name": "stripe-projects",
+        "path": "providers/gemini/plugin/skills/stripe-projects",
+        "evaluation": "no_tasks"
+      },
+      {
+        "name": "stripe-projects",
+        "path": "providers/grok/plugin/skills/stripe-projects",
+        "evaluation": "no_tasks"
+      },
+      {
+        "name": "stripe-projects",
+        "path": "skills/stripe-projects",
+        "evaluation": "no_tasks"
+      }
+    ],
+    "shared_findings": [],
+    "plan_digest": "sha256:aaeba591fd8ccccf5ac0f590edb5859e0113e940d4cdf765fb3696087fd32460"
+  }
+}

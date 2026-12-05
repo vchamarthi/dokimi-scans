@@ -1,0 +1,2 @@
+{"cache_read": 649, "cache_write": 4849, "input": 2, "kind": "turn", "output": 1, "prompt_tokens": 5500, "t": 0.0, "turn": 0, "v": 2}
+{"cache_read": 0, "cache_write": 0, "input": 0, "kind": "usage_remainder", "output": 29, "t": null, "v": 2}

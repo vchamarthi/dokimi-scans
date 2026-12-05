@@ -1,0 +1,80 @@
+{
+  "schema_version": "cli_output.v1",
+  "kind": "repo budget",
+  "run_id": "20261202T223710Z-e54ff1a7",
+  "status": "complete",
+  "verdict": null,
+  "reason": null,
+  "error": null,
+  "summary": {
+    "dokimi_version": "0.2.0"
+  },
+  "subjects": [],
+  "artifacts": null,
+  "cost": {
+    "spent_usd": 0.0,
+    "cap_usd": null,
+    "remaining_usd": null,
+    "estimate_kind": null,
+    "calls": 0,
+    "priced": null
+  },
+  "limits": [],
+  "next": [],
+  "data": {
+    "schema_version": "repo_budget.v1",
+    "run_id": "20261202T223710Z-e54ff1a7",
+    "dokimi_version": "0.2.0",
+    "tree": "/tmp/task5/vercel-labs__agent-skills",
+    "entries": [
+      {
+        "path": "CLAUDE.md",
+        "kind": "guidance",
+        "when": "start",
+        "chars": 3355
+      },
+      {
+        "path": "skills/composition-patterns/AGENTS.md",
+        "kind": "guidance",
+        "when": "off",
+        "chars": 22604
+      },
+      {
+        "path": "skills/react-best-practices/AGENTS.md",
+        "kind": "guidance",
+        "when": "off",
+        "chars": 108212
+      },
+      {
+        "path": "skills/react-native-skills/AGENTS.md",
+        "kind": "guidance",
+        "when": "off",
+        "chars": 73669
+      },
+      {
+        "path": "skills/react-view-transitions/AGENTS.md",
+        "kind": "guidance",
+        "when": "off",
+        "chars": 58888
+      },
+      {
+        "path": "skills/vercel-optimize/AGENTS.md",
+        "kind": "guidance",
+        "when": "off",
+        "chars": 1964
+      }
+    ],
+    "totals": {
+      "start": 3355,
+      "lazy": 0,
+      "on demand": 0,
+      "off": 265337
+    },
+    "skills": 0,
+    "duplicate_skills": [],
+    "mcp_servers": [],
+    "warnings": [
+      "CLAUDE.md turns AGENTS.md loading off and no CLAUDE.md imports these, so Claude Code reads none of skills/composition-patterns/AGENTS.md, skills/react-best-practices/AGENTS.md, skills/react-native-skills/AGENTS.md, skills/react-view-transitions/AGENTS.md, skills/vercel-optimize/AGENTS.md unless the agent opens them (import each with `@AGENTS.md` from a CLAUDE.md beside it; `repo reach` measures it)"
+    ]
+  }
+}

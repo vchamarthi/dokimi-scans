@@ -1,0 +1,50 @@
+usage: dokimi [-h] [--version]
+              {docs,evaluate,baseline,report,answers,eval,benchmark,dashboard,arms,subjects,tasks,catalog,explore,skill,repo,tools,memory,trace,runs,delivery,backends,data} ...
+
+The loop:
+  evaluate    Run full evaluation pipeline (one command) [paid]
+  baseline    Save and compare eval baselines [free]
+  report      Generate analysis reports [free]
+  answers     Answer generation [paid]
+  benchmark   Run context benchmark for one or more registered targets [paid]
+  dashboard   Generate dashboard from evaluation results [free]
+  arms        Compare context-augmentation treatments (docs, MCP, skills,
+              agent profiles) [paid]
+  subjects    Run evaluation subjects (artifact + suite) into scorecards
+              [paid]
+  tasks       Run executable coding tasks through Codex, Claude Code, or
+              terminal-bench harnesses [paid]
+  explore     Run exploration-only localization tasks (ExploreBench) [paid]
+
+Subjects:
+  delivery    Evaluate a shipped product from a consumer workspace [paid]
+  catalog     Scan an external skill/task catalog (e.g. a local
+              uxlfoundation/skills or intel/skills checkout) [paid]
+  docs        Static docs checks: the benchmark spec and saved snapshots
+              [free]
+  skill       Measure one skill: its content novelty and how it can be
+              shortened [paid]
+  repo        Repositories as evaluation subjects: validate repo-eval.yaml, L0
+              scan, fetch sources, reach probe, budget, agent runs and their
+              report [paid]
+  memory      An agent's memory store (Claude Code auto memory) as a subject.
+              No LLM call. [free]
+
+Evals:
+  eval        Build and check eval sets, score answers, calibrate judges
+              [paid]
+
+Analysis and data:
+  tools       How a model chooses among the tools it is offered [paid]
+  trace       What an agent's context window held during a run, read from its
+              trace. No LLM call. [free]
+  runs        The artifacts under the runs root: results/, or DOKIMI_RUNS_DIR
+              [free]
+  backends    Coding-agent CLIs usable as --provider (claude-cli, codex-cli,
+              copilot-cli): installed, version, signed in. No model call.
+              [free]
+  data        Schemas, dataset export, and imports of other formats [free]
+
+options:
+  -h, --help  show this help message and exit
+  --version   show program's version number and exit

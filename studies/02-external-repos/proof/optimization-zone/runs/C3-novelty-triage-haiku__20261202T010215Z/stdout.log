@@ -1,0 +1,7 @@
+OK Saved novelty artifact: <lab>/optimization-zone/runs/C3-novelty-triage-haiku__20261202T010215Z/out/novelty.json
+OK Saved novelty report:   <lab>/optimization-zone/runs/C3-novelty-triage-haiku__20261202T010215Z/out/novelty.md
+OK Saved annotated view:   <lab>/optimization-zone/runs/C3-novelty-triage-haiku__20261202T010215Z/out/annotated.md
+OK Saved atom verdicts:    <lab>/optimization-zone/runs/C3-novelty-triage-haiku__20261202T010215Z/out/novelty.atom_verdicts.json
+OK Saved atoms:            <lab>/optimization-zone/runs/C3-novelty-triage-haiku__20261202T010215Z/out/novelty.atoms.json
+added: 0.24 (lenient) / 0.72 (strict), already knew: 0.76, degraded: 0.0, dead tokens: 0.1678
+coverage: 66% of the artifact's readable words went into the input (entry point only); the cap probed 25 of the input's 64 atoms, spread over all of it (a stride of 2.56 atoms in document order)

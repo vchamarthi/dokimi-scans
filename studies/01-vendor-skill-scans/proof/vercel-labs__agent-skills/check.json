@@ -1,0 +1,599 @@
+{
+  "schema_version": "cli_output.v1",
+  "kind": "catalog check",
+  "run_id": "20261202T220130Z-8a0d9a1c",
+  "status": "complete",
+  "verdict": "fail",
+  "reason": "4 subject(s) fail under --strict",
+  "error": null,
+  "summary": {
+    "dokimi_version": "0.2.0",
+    "skills": {
+      "ok": 2,
+      "warn": 3,
+      "error": 4,
+      "skipped": 0
+    },
+    "tasks": 0
+  },
+  "subjects": [
+    {
+      "subject": "vercel-composition-patterns",
+      "verdict": "fail",
+      "findings": [
+        {
+          "level": "error",
+          "code": "name-mismatch",
+          "message": "name 'vercel-composition-patterns' is not the directory name 'composition-patterns'; rename the directory to 'vercel-composition-patterns' or set name to 'composition-patterns'",
+          "file": "skills/composition-patterns/SKILL.md",
+          "line": 2
+        },
+        {
+          "level": "warn",
+          "code": "bundle-file-unreferenced",
+          "message": "6 of 8 bundled scripts and documents are never named in SKILL.md or a document it names (rules/architecture-compound-components.md, rules/patterns-children-over-render-props.md, rules/patterns-explicit-variants.md, ...); no document names them. Name each one where it is used, or remove it",
+          "file": "skills/composition-patterns/SKILL.md"
+        }
+      ]
+    },
+    {
+      "subject": "deploy-to-vercel",
+      "verdict": "pass",
+      "findings": [
+        {
+          "level": "warn",
+          "code": "install-unpinned",
+          "message": "2 installs name no version (npm vercel, npx vercel); pin each as `pkg==1.2.3` (pip) or `pkg@1.2.3` (npm)",
+          "file": "skills/deploy-to-vercel/SKILL.md"
+        }
+      ]
+    },
+    {
+      "subject": "vercel-react-best-practices",
+      "verdict": "fail",
+      "findings": [
+        {
+          "level": "error",
+          "code": "name-mismatch",
+          "message": "name 'vercel-react-best-practices' is not the directory name 'react-best-practices'; rename the directory to 'vercel-react-best-practices' or set name to 'react-best-practices'",
+          "file": "skills/react-best-practices/SKILL.md",
+          "line": 2
+        },
+        {
+          "level": "warn",
+          "code": "install-unpinned",
+          "message": "1 install name no version (npx svgo); pin each as `pkg==1.2.3` (pip) or `pkg@1.2.3` (npm)",
+          "file": "skills/react-best-practices/SKILL.md"
+        },
+        {
+          "level": "warn",
+          "code": "bundle-file-unreferenced",
+          "message": "65 of 70 bundled scripts and documents are never named in SKILL.md or a document it names (rules/advanced-effect-event-deps.md, rules/advanced-event-handler-refs.md, rules/advanced-init-once.md, ...); no document names them. Name each one where it is used, or remove it",
+          "file": "skills/react-best-practices/SKILL.md"
+        }
+      ]
+    },
+    {
+      "subject": "vercel-react-native-skills",
+      "verdict": "fail",
+      "findings": [
+        {
+          "level": "error",
+          "code": "name-mismatch",
+          "message": "name 'vercel-react-native-skills' is not the directory name 'react-native-skills'; rename the directory to 'vercel-react-native-skills' or set name to 'react-native-skills'",
+          "file": "skills/react-native-skills/SKILL.md",
+          "line": 2
+        },
+        {
+          "level": "warn",
+          "code": "install-unpinned",
+          "message": "1 install name no version (npx expo); pin each as `pkg==1.2.3` (pip) or `pkg@1.2.3` (npm)",
+          "file": "skills/react-native-skills/SKILL.md"
+        },
+        {
+          "level": "warn",
+          "code": "bundle-file-unreferenced",
+          "message": "34 of 36 bundled scripts and documents are never named in SKILL.md or a document it names (rules/animation-derived-value.md, rules/animation-gesture-detector-press.md, rules/design-system-compound-components.md, ...); no document names them. Name each one where it is used, or remove it",
+          "file": "skills/react-native-skills/SKILL.md"
+        }
+      ]
+    },
+    {
+      "subject": "vercel-react-view-transitions",
+      "verdict": "fail",
+      "findings": [
+        {
+          "level": "error",
+          "code": "name-mismatch",
+          "message": "name 'vercel-react-view-transitions' is not the directory name 'react-view-transitions'; rename the directory to 'vercel-react-view-transitions' or set name to 'react-view-transitions'",
+          "file": "skills/react-view-transitions/SKILL.md",
+          "line": 2
+        },
+        {
+          "level": "warn",
+          "code": "install-unpinned",
+          "message": "1 install name no version (npx skills); pin each as `pkg==1.2.3` (pip) or `pkg@1.2.3` (npm)",
+          "file": "skills/react-view-transitions/SKILL.md"
+        }
+      ]
+    },
+    {
+      "subject": "vercel-cli-with-tokens",
+      "verdict": "pass",
+      "findings": [
+        {
+          "level": "warn",
+          "code": "install-unpinned",
+          "message": "1 install name no version (npm vercel); pin each as `pkg==1.2.3` (pip) or `pkg@1.2.3` (npm)",
+          "file": "skills/vercel-cli-with-tokens/SKILL.md"
+        }
+      ]
+    },
+    {
+      "subject": "vercel-optimize",
+      "verdict": "pass",
+      "findings": [
+        {
+          "level": "warn",
+          "code": "install-unpinned",
+          "message": "2 installs name no version (npx skills, npm vercel); pin each as `pkg==1.2.3` (pip) or `pkg@1.2.3` (npm)",
+          "file": "skills/vercel-optimize/SKILL.md"
+        },
+        {
+          "level": "warn",
+          "code": "bundle-file-unreferenced",
+          "message": "70 of 148 bundled scripts and documents are never named in SKILL.md or a document it names (lib/auth-route.mjs, lib/cost-coverage.mjs, lib/dedup-recs.mjs, ...); no document names them. Name each one where it is used, or remove it",
+          "file": "skills/vercel-optimize/SKILL.md"
+        }
+      ]
+    },
+    {
+      "subject": "web-design-guidelines",
+      "verdict": "pass",
+      "findings": []
+    },
+    {
+      "subject": "writing-guidelines",
+      "verdict": "pass",
+      "findings": []
+    }
+  ],
+  "artifacts": null,
+  "cost": {
+    "spent_usd": 0.0,
+    "cap_usd": null,
+    "remaining_usd": null,
+    "estimate_kind": null,
+    "calls": 0,
+    "priced": null
+  },
+  "limits": [],
+  "next": [],
+  "data": {
+    "root": "/tmp/task5/vercel-labs__agent-skills",
+    "skills": [
+      {
+        "name": "vercel-composition-patterns",
+        "manifest_status": null,
+        "path": "/tmp/task5/vercel-labs__agent-skills/skills/composition-patterns",
+        "relpath": "skills/composition-patterns",
+        "nested_in": null,
+        "state": "error",
+        "error": null,
+        "disable_model_invocation": false,
+        "content_sha256": "e38e0eaa609316b10423a9a138ed95e35099accd3f735585295c8a8f165c28a3",
+        "skill_sha256": "0212f453f8f1a72544b1694bf2882ccc98f6dbb44acef98f29e92f03a291cdd6",
+        "dokimi_version": "0.2.0",
+        "duplicate_of": null,
+        "listing_chars": null,
+        "listing": {
+          "description": "React composition patterns that scale. Use when refactoring components with boolean prop proliferation, building flexible component libraries, or designing reusable APIs. Triggers on tasks involving compound components, render props, context providers, or component architecture. Includes React 19 API changes.",
+          "source": "frontmatter",
+          "description_chars": 310,
+          "listing_chars": 337
+        },
+        "listing_name": "vercel-composition-patterns",
+        "ignored": [],
+        "findings": [
+          {
+            "level": "error",
+            "code": "name-mismatch",
+            "message": "name 'vercel-composition-patterns' is not the directory name 'composition-patterns'; rename the directory to 'vercel-composition-patterns' or set name to 'composition-patterns'",
+            "line": 2
+          },
+          {
+            "level": "warn",
+            "code": "bundle-file-unreferenced",
+            "message": "6 of 8 bundled scripts and documents are never named in SKILL.md or a document it names (rules/architecture-compound-components.md, rules/patterns-children-over-render-props.md, rules/patterns-explicit-variants.md, ...); no document names them. Name each one where it is used, or remove it"
+          }
+        ]
+      },
+      {
+        "name": "deploy-to-vercel",
+        "manifest_status": null,
+        "path": "/tmp/task5/vercel-labs__agent-skills/skills/deploy-to-vercel",
+        "relpath": "skills/deploy-to-vercel",
+        "nested_in": null,
+        "state": "warn",
+        "error": null,
+        "disable_model_invocation": false,
+        "content_sha256": "418ca2a60d35c551e6cb645f4e82c1b704a8335486ffe74b1b3d0617a17504e5",
+        "skill_sha256": "5d7623d24ecbcc482400cee8adbfa9622262879ee91de8b8a8610c0ce93b585a",
+        "dokimi_version": "0.2.0",
+        "duplicate_of": null,
+        "listing_chars": 212,
+        "listing": {
+          "description": "Deploy applications and websites to Vercel. Use when the user requests deployment actions like \"deploy my app\", \"deploy and give me the link\", \"push this live\", or \"create a preview deployment\".",
+          "source": "frontmatter",
+          "description_chars": 194,
+          "listing_chars": 210
+        },
+        "listing_name": "deploy-to-vercel",
+        "ignored": [],
+        "findings": [
+          {
+            "level": "warn",
+            "code": "install-unpinned",
+            "message": "2 installs name no version (npm vercel, npx vercel); pin each as `pkg==1.2.3` (pip) or `pkg@1.2.3` (npm)"
+          }
+        ]
+      },
+      {
+        "name": "vercel-react-best-practices",
+        "manifest_status": null,
+        "path": "/tmp/task5/vercel-labs__agent-skills/skills/react-best-practices",
+        "relpath": "skills/react-best-practices",
+        "nested_in": null,
+        "state": "error",
+        "error": null,
+        "disable_model_invocation": false,
+        "content_sha256": "71ed7794962fa6e803ee83030517b5b93a9f70fbfeb431ec4535c5480a8d8355",
+        "skill_sha256": "c054c4a5ea683294f146e942ca5401057c8aeb01f355094a13389515f8ba3906",
+        "dokimi_version": "0.2.0",
+        "duplicate_of": null,
+        "listing_chars": null,
+        "listing": {
+          "description": "React and Next.js performance optimization guidelines from Vercel Engineering. This skill should be used when writing, reviewing, or refactoring React/Next.js code to ensure optimal performance patterns. Triggers on tasks involving React components, Next.js pages, data fetching, bundle optimization, or performance improvements.",
+          "source": "frontmatter",
+          "description_chars": 329,
+          "listing_chars": 356
+        },
+        "listing_name": "vercel-react-best-practices",
+        "ignored": [],
+        "findings": [
+          {
+            "level": "error",
+            "code": "name-mismatch",
+            "message": "name 'vercel-react-best-practices' is not the directory name 'react-best-practices'; rename the directory to 'vercel-react-best-practices' or set name to 'react-best-practices'",
+            "line": 2
+          },
+          {
+            "level": "warn",
+            "code": "install-unpinned",
+            "message": "1 install name no version (npx svgo); pin each as `pkg==1.2.3` (pip) or `pkg@1.2.3` (npm)"
+          },
+          {
+            "level": "warn",
+            "code": "bundle-file-unreferenced",
+            "message": "65 of 70 bundled scripts and documents are never named in SKILL.md or a document it names (rules/advanced-effect-event-deps.md, rules/advanced-event-handler-refs.md, rules/advanced-init-once.md, ...); no document names them. Name each one where it is used, or remove it"
+          }
+        ]
+      },
+      {
+        "name": "vercel-react-native-skills",
+        "manifest_status": null,
+        "path": "/tmp/task5/vercel-labs__agent-skills/skills/react-native-skills",
+        "relpath": "skills/react-native-skills",
+        "nested_in": null,
+        "state": "error",
+        "error": null,
+        "disable_model_invocation": false,
+        "content_sha256": "4012750a5ccbe064ca04af3835d5d1b011979d2d09d9b6df1c8128fac58e0a66",
+        "skill_sha256": "5b7b223d7fd76cb14934125acd41c20d93c675bddcb61ab121ba1ada6922bca4",
+        "dokimi_version": "0.2.0",
+        "duplicate_of": null,
+        "listing_chars": null,
+        "listing": {
+          "description": "React Native and Expo best practices for building performant mobile apps. Use when building React Native components, optimizing list performance, implementing animations, or working with native modules. Triggers on tasks involving React Native, Expo, mobile performance, or native platform APIs.",
+          "source": "frontmatter",
+          "description_chars": 295,
+          "listing_chars": 321
+        },
+        "listing_name": "vercel-react-native-skills",
+        "ignored": [],
+        "findings": [
+          {
+            "level": "error",
+            "code": "name-mismatch",
+            "message": "name 'vercel-react-native-skills' is not the directory name 'react-native-skills'; rename the directory to 'vercel-react-native-skills' or set name to 'react-native-skills'",
+            "line": 2
+          },
+          {
+            "level": "warn",
+            "code": "install-unpinned",
+            "message": "1 install name no version (npx expo); pin each as `pkg==1.2.3` (pip) or `pkg@1.2.3` (npm)"
+          },
+          {
+            "level": "warn",
+            "code": "bundle-file-unreferenced",
+            "message": "34 of 36 bundled scripts and documents are never named in SKILL.md or a document it names (rules/animation-derived-value.md, rules/animation-gesture-detector-press.md, rules/design-system-compound-components.md, ...); no document names them. Name each one where it is used, or remove it"
+          }
+        ]
+      },
+      {
+        "name": "vercel-react-view-transitions",
+        "manifest_status": null,
+        "path": "/tmp/task5/vercel-labs__agent-skills/skills/react-view-transitions",
+        "relpath": "skills/react-view-transitions",
+        "nested_in": null,
+        "state": "error",
+        "error": null,
+        "disable_model_invocation": false,
+        "content_sha256": "693acbddd1d2dcf774286867efbc9a5c09dce2da6f21f8e12618187a92f2106a",
+        "skill_sha256": "db471df72804e43a2ff04c83f8c9ac9512437a202893d10f37c7e1e97f98ba28",
+        "dokimi_version": "0.2.0",
+        "duplicate_of": null,
+        "listing_chars": null,
+        "listing": {
+          "description": "Guide for implementing smooth, native-feeling animations using React's View Transition API (`<ViewTransition>` component, `addTransitionType`, and CSS view transition pseudo-elements). Use this skill whenever the user wants to add page transitions, animate route changes, create shared element animations, animate enter/exit of components, animate list reorder, implement directional (forward/back) navigation animations, or integrate view transitions in Next.js. Also use when the user mentions view transitions, `startViewTransition`, `ViewTransition`, transition types, or asks about animating between UI states in React without third-party animation libraries.",
+          "source": "frontmatter",
+          "description_chars": 664,
+          "listing_chars": 693
+        },
+        "listing_name": "vercel-react-view-transitions",
+        "ignored": [],
+        "findings": [
+          {
+            "level": "error",
+            "code": "name-mismatch",
+            "message": "name 'vercel-react-view-transitions' is not the directory name 'react-view-transitions'; rename the directory to 'vercel-react-view-transitions' or set name to 'react-view-transitions'",
+            "line": 2
+          },
+          {
+            "level": "warn",
+            "code": "install-unpinned",
+            "message": "1 install name no version (npx skills); pin each as `pkg==1.2.3` (pip) or `pkg@1.2.3` (npm)"
+          }
+        ]
+      },
+      {
+        "name": "vercel-cli-with-tokens",
+        "manifest_status": null,
+        "path": "/tmp/task5/vercel-labs__agent-skills/skills/vercel-cli-with-tokens",
+        "relpath": "skills/vercel-cli-with-tokens",
+        "nested_in": null,
+        "state": "warn",
+        "error": null,
+        "disable_model_invocation": false,
+        "content_sha256": "c06bea99e75eab07fde4fae26069baa002f82f39b53f07981704c2901551dd4c",
+        "skill_sha256": "b30b93e74d2d0552293f6c11126dce4f5e7ac0c51eaf486f21fdefa244a22626",
+        "dokimi_version": "0.2.0",
+        "duplicate_of": null,
+        "listing_chars": 260,
+        "listing": {
+          "description": "Deploy and manage projects on Vercel using token-based authentication. Use when working with Vercel CLI using access tokens rather than interactive login \u2014 e.g. \"deploy to vercel\", \"set up vercel\", \"add environment variables to vercel\".",
+          "source": "frontmatter",
+          "description_chars": 236,
+          "listing_chars": 258
+        },
+        "listing_name": "vercel-cli-with-tokens",
+        "ignored": [],
+        "findings": [
+          {
+            "level": "warn",
+            "code": "install-unpinned",
+            "message": "1 install name no version (npm vercel); pin each as `pkg==1.2.3` (pip) or `pkg@1.2.3` (npm)"
+          }
+        ]
+      },
+      {
+        "name": "vercel-optimize",
+        "manifest_status": null,
+        "path": "/tmp/task5/vercel-labs__agent-skills/skills/vercel-optimize",
+        "relpath": "skills/vercel-optimize",
+        "nested_in": null,
+        "state": "warn",
+        "error": null,
+        "disable_model_invocation": false,
+        "content_sha256": "95ae2683b30d892d165af92a350c5628b68106f395a59b448857b654e306ed91",
+        "skill_sha256": "702d9247bdd2aeae33608cac24555e03bf474279b896b0d81940908ef812cff5",
+        "dokimi_version": "0.2.0",
+        "duplicate_of": null,
+        "listing_chars": 583,
+        "listing": {
+          "description": "Use for Vercel cost and performance optimization on deployed projects, especially Next.js, SvelteKit, Nuxt, and limited Astro apps. Collect Vercel metrics, usage, project config, and code scan results first; investigate only metric-backed candidates; produce ranked recommendations grounded in verified files and version-aware Vercel/framework docs. Trigger for Vercel bill reduction, slow or expensive routes, caching opportunities, Function Invocations, Build Minutes, Fast Data Transfer, Core Web Vitals, Bot Management, Fluid compute, or cost breakdown requests.",
+          "source": "frontmatter",
+          "description_chars": 566,
+          "listing_chars": 581
+        },
+        "listing_name": "vercel-optimize",
+        "ignored": [],
+        "findings": [
+          {
+            "level": "warn",
+            "code": "install-unpinned",
+            "message": "2 installs name no version (npx skills, npm vercel); pin each as `pkg==1.2.3` (pip) or `pkg@1.2.3` (npm)"
+          },
+          {
+            "level": "warn",
+            "code": "bundle-file-unreferenced",
+            "message": "70 of 148 bundled scripts and documents are never named in SKILL.md or a document it names (lib/auth-route.mjs, lib/cost-coverage.mjs, lib/dedup-recs.mjs, ...); no document names them. Name each one where it is used, or remove it"
+          }
+        ]
+      },
+      {
+        "name": "web-design-guidelines",
+        "manifest_status": null,
+        "path": "/tmp/task5/vercel-labs__agent-skills/skills/web-design-guidelines",
+        "relpath": "skills/web-design-guidelines",
+        "nested_in": null,
+        "state": "ok",
+        "error": null,
+        "disable_model_invocation": false,
+        "content_sha256": "360b1240acfffa95e76373db9f837a1f28aba8f6d4c361e3d588be0eaefaa070",
+        "skill_sha256": "34721a8aadf70a4040f734b860b4c3bd6d5ba5024643545f030bf610e5e66daf",
+        "dokimi_version": "0.2.0",
+        "duplicate_of": null,
+        "listing_chars": 207,
+        "listing": {
+          "description": "Review UI code for Web Interface Guidelines compliance. Use when asked to \"review my UI\", \"check accessibility\", \"audit design\", \"review UX\", or \"check my site against best practices\".",
+          "source": "frontmatter",
+          "description_chars": 184,
+          "listing_chars": 205
+        },
+        "listing_name": "web-design-guidelines",
+        "ignored": [],
+        "findings": []
+      },
+      {
+        "name": "writing-guidelines",
+        "manifest_status": null,
+        "path": "/tmp/task5/vercel-labs__agent-skills/skills/writing-guidelines",
+        "relpath": "skills/writing-guidelines",
+        "nested_in": null,
+        "state": "ok",
+        "error": null,
+        "disable_model_invocation": false,
+        "content_sha256": "89a5f581193289b80af58b980090aeed535047c8df2b55ccbaae0de40283a99d",
+        "skill_sha256": "59709d1344a50d54863a64c6fcadc970bb1bb94bc94bfb48917ea7025cb99fe4",
+        "dokimi_version": "0.2.0",
+        "duplicate_of": null,
+        "listing_chars": 227,
+        "listing": {
+          "description": "Review docs/prose for Writing Guidelines compliance. Use when asked to \"review my docs\", \"check writing style\", \"audit prose\", \"review docs voice and tone\", or \"check this page against the writing handbook\".",
+          "source": "frontmatter",
+          "description_chars": 207,
+          "listing_chars": 225
+        },
+        "listing_name": "writing-guidelines",
+        "ignored": [],
+        "findings": []
+      }
+    ],
+    "tasks": [],
+    "rates": {
+      "repos": 1,
+      "skills": 9,
+      "states": {
+        "ok": {
+          "skills": 2,
+          "rate": 0.2222,
+          "repo_rate": 0.2222
+        },
+        "warn": {
+          "skills": 3,
+          "rate": 0.3333,
+          "repo_rate": 0.3333
+        },
+        "error": {
+          "skills": 4,
+          "rate": 0.4444,
+          "repo_rate": 0.4444
+        },
+        "skipped": {
+          "skills": 0,
+          "rate": 0.0,
+          "repo_rate": 0.0
+        },
+        "not_checked": {
+          "skills": 0,
+          "rate": 0.0,
+          "repo_rate": 0.0
+        }
+      },
+      "codes": {
+        "bundle-file-unreferenced": {
+          "skills": 4,
+          "rate": 0.4444,
+          "repo_rate": 0.4444
+        },
+        "install-unpinned": {
+          "skills": 6,
+          "rate": 0.6667,
+          "repo_rate": 0.6667
+        },
+        "name-mismatch": {
+          "skills": 4,
+          "rate": 0.4444,
+          "repo_rate": 0.4444
+        }
+      }
+    },
+    "listing": {
+      "chars": 1489
+    },
+    "granularity": {
+      "hints_only": true,
+      "skills": 5,
+      "thresholds": {
+        "description_cosine_strong": 0.4,
+        "description_cosine_min": 0.2,
+        "trigger_vocab_jaccard_min": 0.15,
+        "trigger_jaccard_min": 0.6,
+        "trigger_min_words": 3,
+        "body_shingle_words": 8,
+        "body_jaccard_min": 0.15,
+        "section_min_words": 40,
+        "section_jaccard_min": 0.5,
+        "section_link_cosine": 0.1,
+        "code_min_lines": 3,
+        "code_shingle_tokens": 4,
+        "code_jaccard_min": 0.6,
+        "long_body_chars": 12000,
+        "disjoint_when_min": 3,
+        "split_min_signals": 2,
+        "merge_min_signals": 1
+      },
+      "merge": [
+        {
+          "a": "web-design-guidelines",
+          "b": "writing-guidelines",
+          "signals": [
+            "description-overlap"
+          ],
+          "description_cosine": 0.425,
+          "trigger_jaccard": 0.286,
+          "shared_clauses": [],
+          "body_jaccard": 0.0,
+          "duplicated_sections": [],
+          "duplicated_code_blocks": 0
+        },
+        {
+          "a": "deploy-to-vercel",
+          "b": "vercel-cli-with-tokens",
+          "signals": [
+            "code-duplicate"
+          ],
+          "description_cosine": 0.182,
+          "trigger_jaccard": 0.037,
+          "shared_clauses": [],
+          "body_jaccard": 0.0,
+          "duplicated_sections": [],
+          "duplicated_code_blocks": 1
+        }
+      ],
+      "split": [],
+      "next": {
+        "status": "planned",
+        "paid": true,
+        "argv": [
+          "dokimi",
+          "catalog",
+          "granularity",
+          "--root",
+          "/tmp/task5/vercel-labs__agent-skills",
+          "--from-check",
+          "--model",
+          "haiku",
+          "--reps",
+          "3",
+          "--max-usd",
+          "14"
+        ],
+        "command": "dokimi catalog granularity --root /tmp/task5/vercel-labs__agent-skills --from-check --model haiku --reps 3 --max-usd 14",
+        "est_usd": 7.0,
+        "estimate": "rough: scaled from the #424 PR family (4 skills, about $7)"
+      }
+    }
+  }
+}

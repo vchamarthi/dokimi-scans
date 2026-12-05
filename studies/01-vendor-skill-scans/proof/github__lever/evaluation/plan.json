@@ -1,0 +1,249 @@
+{
+  "schema_version": "plan.v1",
+  "run_id": "20261202T220120Z-268f1361",
+  "dokimi_version": "0.2.0",
+  "subjects": [
+    {
+      "id": "skill/automate-it",
+      "kind": "skill",
+      "sha": "a0acf31d730d90248c30237225442bdd991f17b2",
+      "fingerprint": "5f0f64b88ba8b5a6e7001364a5adafc9edc4325da558e16059f979704de4b709"
+    },
+    {
+      "id": "skill/autonomous-delivery",
+      "kind": "skill",
+      "sha": "a0acf31d730d90248c30237225442bdd991f17b2",
+      "fingerprint": "f9eb392e1f251b4baef1ed7b9ad2b38db956e904eb589e63ddda4d0a5f948a04"
+    },
+    {
+      "id": "skill/autonomy-dial",
+      "kind": "skill",
+      "sha": "a0acf31d730d90248c30237225442bdd991f17b2",
+      "fingerprint": "86151ca7b2faf231a1c11214c6328e48d8da84e63569031298548a3488007c2d"
+    },
+    {
+      "id": "skill/brief",
+      "kind": "skill",
+      "sha": "a0acf31d730d90248c30237225442bdd991f17b2",
+      "fingerprint": "9d05ed73fc5726476597336274173ce54d32ee5d5f0f442d55721880fd70ce55"
+    },
+    {
+      "id": "skill/cross-model-review",
+      "kind": "skill",
+      "sha": "a0acf31d730d90248c30237225442bdd991f17b2",
+      "fingerprint": "5a2d43163325b6a2e59ec060981cdcaeaf29ee0f1c672460610b5f8263cd0cb9"
+    },
+    {
+      "id": "skill/experiment-arms",
+      "kind": "skill",
+      "sha": "a0acf31d730d90248c30237225442bdd991f17b2",
+      "fingerprint": "270f75e24cd19842098ce932e2fa7175e885e6faf2f831cc65e481289efeecd8"
+    },
+    {
+      "id": "skill/find-the-loop",
+      "kind": "skill",
+      "sha": "a0acf31d730d90248c30237225442bdd991f17b2",
+      "fingerprint": "11e7daca90bcd84493e6b6526f82fd87b810ba78db59139401a969906116e650"
+    },
+    {
+      "id": "skill/keep-the-pool-full",
+      "kind": "skill",
+      "sha": "a0acf31d730d90248c30237225442bdd991f17b2",
+      "fingerprint": "7401ada2baeb38cf6c89db9f3da649313e3fad071d59b26c358f1abe35da5b5e"
+    },
+    {
+      "id": "skill/landing-plan",
+      "kind": "skill",
+      "sha": "a0acf31d730d90248c30237225442bdd991f17b2",
+      "fingerprint": "5521615ce7a6b7986eda1d3b6335fbc7c5d08b2634938bec077bcf3e93f88aaa"
+    },
+    {
+      "id": "skill/lever",
+      "kind": "skill",
+      "sha": "a0acf31d730d90248c30237225442bdd991f17b2",
+      "fingerprint": "0be847177c6493036e78d98637f0bedd91792198854263be59dbc36ef2e9f763"
+    },
+    {
+      "id": "skill/pr-shepherd",
+      "kind": "skill",
+      "sha": "a0acf31d730d90248c30237225442bdd991f17b2",
+      "fingerprint": "fe25a315a528a4f4a802c871b1cc927708b247029e17cfdafaa2b0f22f9208cf"
+    },
+    {
+      "id": "skill/progress-contract",
+      "kind": "skill",
+      "sha": "a0acf31d730d90248c30237225442bdd991f17b2",
+      "fingerprint": "7292073a6846232a126549973867bf9b0be2a18e8daec31a3db4a7395bed53bf"
+    },
+    {
+      "id": "skill/prompt-mirror",
+      "kind": "skill",
+      "sha": "a0acf31d730d90248c30237225442bdd991f17b2",
+      "fingerprint": "f71c77ad6717d51ce3f04b273f864afb91d88ab9bc7334446f04a277f749a1e6"
+    },
+    {
+      "id": "skill/refactor-pipeline",
+      "kind": "skill",
+      "sha": "a0acf31d730d90248c30237225442bdd991f17b2",
+      "fingerprint": "d20499fa49edda8aa3d47eed4f64d17168e6770461aaa89b2b177e8e4873fa1d"
+    },
+    {
+      "id": "skill/run-health-review",
+      "kind": "skill",
+      "sha": "a0acf31d730d90248c30237225442bdd991f17b2",
+      "fingerprint": "755be5cfd8d100fdf9d702530b8936318db860c97c958232694b5d4ef96185c6"
+    },
+    {
+      "id": "skill/steer-once",
+      "kind": "skill",
+      "sha": "a0acf31d730d90248c30237225442bdd991f17b2",
+      "fingerprint": "d5c008d219c1c5a47d235ae4f56ac3454c1e77a688cd2f4a6d704115716c20a6"
+    }
+  ],
+  "suites": [
+    {
+      "id": "catalog-static",
+      "hash": "cd0733104bb3e8b0b7456bf31b1ec76562dacb5ab6c1f7003e74d1299e5aef84",
+      "reasons": [
+        "deterministic catalog integrity and selected skill checks"
+      ]
+    }
+  ],
+  "models": [
+    null
+  ],
+  "harnesses": [
+    "catalog-static"
+  ],
+  "grader": {
+    "id": "catalog-static",
+    "digest": "sha256:a10aa835f10272cd08ca2e6d118ed31503b00770494c4a37c867476d8c02241a"
+  },
+  "varied_variable": "none-static-checks",
+  "cells": [
+    {
+      "cell_id": "c-ca51761438dc781d",
+      "arm": "catalog-static",
+      "model": null,
+      "task": "catalog-integrity",
+      "rep": 1
+    },
+    {
+      "cell_id": "c-0673970c2ec125e6",
+      "arm": "catalog-static",
+      "model": null,
+      "task": "skill/automate-it",
+      "rep": 1
+    },
+    {
+      "cell_id": "c-00443ffe10de5088",
+      "arm": "catalog-static",
+      "model": null,
+      "task": "skill/autonomous-delivery",
+      "rep": 1
+    },
+    {
+      "cell_id": "c-7e73840eb414aa4a",
+      "arm": "catalog-static",
+      "model": null,
+      "task": "skill/autonomy-dial",
+      "rep": 1
+    },
+    {
+      "cell_id": "c-da35710cd12c2070",
+      "arm": "catalog-static",
+      "model": null,
+      "task": "skill/brief",
+      "rep": 1
+    },
+    {
+      "cell_id": "c-fcf10e5a055d74e5",
+      "arm": "catalog-static",
+      "model": null,
+      "task": "skill/cross-model-review",
+      "rep": 1
+    },
+    {
+      "cell_id": "c-b1c56e4c89d364ab",
+      "arm": "catalog-static",
+      "model": null,
+      "task": "skill/experiment-arms",
+      "rep": 1
+    },
+    {
+      "cell_id": "c-55983c4e69fdc672",
+      "arm": "catalog-static",
+      "model": null,
+      "task": "skill/find-the-loop",
+      "rep": 1
+    },
+    {
+      "cell_id": "c-7ec2d9baa57e0d74",
+      "arm": "catalog-static",
+      "model": null,
+      "task": "skill/keep-the-pool-full",
+      "rep": 1
+    },
+    {
+      "cell_id": "c-cdc8b01f3217a7e3",
+      "arm": "catalog-static",
+      "model": null,
+      "task": "skill/landing-plan",
+      "rep": 1
+    },
+    {
+      "cell_id": "c-97e519a6a44f7ecb",
+      "arm": "catalog-static",
+      "model": null,
+      "task": "skill/lever",
+      "rep": 1
+    },
+    {
+      "cell_id": "c-b52d15f0cb33bb8d",
+      "arm": "catalog-static",
+      "model": null,
+      "task": "skill/pr-shepherd",
+      "rep": 1
+    },
+    {
+      "cell_id": "c-93178648be1fd24c",
+      "arm": "catalog-static",
+      "model": null,
+      "task": "skill/progress-contract",
+      "rep": 1
+    },
+    {
+      "cell_id": "c-a4d274c8ba5d985c",
+      "arm": "catalog-static",
+      "model": null,
+      "task": "skill/prompt-mirror",
+      "rep": 1
+    },
+    {
+      "cell_id": "c-d0530bd583c49912",
+      "arm": "catalog-static",
+      "model": null,
+      "task": "skill/refactor-pipeline",
+      "rep": 1
+    },
+    {
+      "cell_id": "c-bfbbc72814ae7d61",
+      "arm": "catalog-static",
+      "model": null,
+      "task": "skill/run-health-review",
+      "rep": 1
+    },
+    {
+      "cell_id": "c-3660539c43f3e543",
+      "arm": "catalog-static",
+      "model": null,
+      "task": "skill/steer-once",
+      "rep": 1
+    }
+  ],
+  "budget": {
+    "cells": 17,
+    "agent_calls": 0,
+    "cost_usd": 0
+  }
+}

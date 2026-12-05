@@ -1,0 +1,1001 @@
+{
+  "schema_version": "cli_output.v1",
+  "kind": "catalog eval",
+  "run_id": "20261202T220120Z-268f1361",
+  "status": "complete",
+  "verdict": "pass",
+  "reason": null,
+  "error": null,
+  "summary": {
+    "dokimi_version": "0.2.0",
+    "tier": "static",
+    "skills": 16,
+    "evaluation": {
+      "no_tasks": 16
+    }
+  },
+  "subjects": [
+    {
+      "subject": "automate-it",
+      "verdict": "pass",
+      "findings": [
+        {
+          "level": "warn",
+          "code": "link-escapes-skill",
+          "message": "link '../../automations/README.md' points outside the skill directory; it breaks when the skill is installed alone",
+          "file": "/tmp/task5/github__lever/skills/automate-it/SKILL.md",
+          "line": 67
+        },
+        {
+          "level": "warn",
+          "code": "link-escapes-skill",
+          "message": "link '../../automations/improver/README.md' points outside the skill directory; it breaks when the skill is installed alone",
+          "file": "/tmp/task5/github__lever/skills/automate-it/SKILL.md",
+          "line": 40
+        },
+        {
+          "level": "warn",
+          "code": "link-escapes-skill",
+          "message": "link '../../docs/autonomy.md' points outside the skill directory; it breaks when the skill is installed alone",
+          "file": "/tmp/task5/github__lever/skills/automate-it/SKILL.md",
+          "line": 39
+        }
+      ]
+    },
+    {
+      "subject": "autonomous-delivery",
+      "verdict": "pass",
+      "findings": [
+        {
+          "level": "warn",
+          "code": "body-too-large",
+          "message": "SKILL.md body is 267 lines and about 6435 tokens (characters / 4); the limit is 500 lines or 5000 tokens. Move the detail into bundled files.",
+          "file": "/tmp/task5/github__lever/skills/autonomous-delivery/SKILL.md"
+        },
+        {
+          "level": "warn",
+          "code": "link-escapes-skill",
+          "message": "link '../../docs/autonomy.md' points outside the skill directory; it breaks when the skill is installed alone",
+          "file": "/tmp/task5/github__lever/skills/autonomous-delivery/SKILL.md",
+          "line": 57
+        },
+        {
+          "level": "warn",
+          "code": "link-escapes-skill",
+          "message": "link '../../docs/modes.md' points outside the skill directory; it breaks when the skill is installed alone",
+          "file": "/tmp/task5/github__lever/skills/autonomous-delivery/SKILL.md",
+          "line": 9
+        },
+        {
+          "level": "warn",
+          "code": "link-escapes-skill",
+          "message": "link '../../docs/spend.md' points outside the skill directory; it breaks when the skill is installed alone",
+          "file": "/tmp/task5/github__lever/skills/autonomous-delivery/SKILL.md",
+          "line": 44
+        },
+        {
+          "level": "warn",
+          "code": "link-escapes-skill",
+          "message": "link '../../docs/tracking.md' points outside the skill directory; it breaks when the skill is installed alone",
+          "file": "/tmp/task5/github__lever/skills/autonomous-delivery/SKILL.md",
+          "line": 75
+        },
+        {
+          "level": "warn",
+          "code": "link-escapes-skill",
+          "message": "link '../../templates/brief.md' points outside the skill directory; it breaks when the skill is installed alone",
+          "file": "/tmp/task5/github__lever/skills/autonomous-delivery/SKILL.md",
+          "line": 79
+        },
+        {
+          "level": "warn",
+          "code": "link-escapes-skill",
+          "message": "link '../../templates/handoff.md' points outside the skill directory; it breaks when the skill is installed alone",
+          "file": "/tmp/task5/github__lever/skills/autonomous-delivery/SKILL.md",
+          "line": 187
+        },
+        {
+          "level": "warn",
+          "code": "link-escapes-skill",
+          "message": "link '../../templates/ledger.md' points outside the skill directory; it breaks when the skill is installed alone",
+          "file": "/tmp/task5/github__lever/skills/autonomous-delivery/SKILL.md",
+          "line": 39
+        },
+        {
+          "level": "warn",
+          "code": "link-escapes-skill",
+          "message": "link '../../templates/status-digest.md' points outside the skill directory; it breaks when the skill is installed alone",
+          "file": "/tmp/task5/github__lever/skills/autonomous-delivery/SKILL.md",
+          "line": 178
+        },
+        {
+          "level": "warn",
+          "code": "link-escapes-skill",
+          "message": "link '../automate-it/SKILL.md' points outside the skill directory; it breaks when the skill is installed alone",
+          "file": "/tmp/task5/github__lever/skills/autonomous-delivery/SKILL.md",
+          "line": 201
+        },
+        {
+          "level": "warn",
+          "code": "link-escapes-skill",
+          "message": "link '../brief/SKILL.md' points outside the skill directory; it breaks when the skill is installed alone",
+          "file": "/tmp/task5/github__lever/skills/autonomous-delivery/SKILL.md",
+          "line": 26
+        },
+        {
+          "level": "warn",
+          "code": "link-escapes-skill",
+          "message": "link '../cross-model-review/SKILL.md' points outside the skill directory; it breaks when the skill is installed alone",
+          "file": "/tmp/task5/github__lever/skills/autonomous-delivery/SKILL.md",
+          "line": 151
+        },
+        {
+          "level": "warn",
+          "code": "link-escapes-skill",
+          "message": "link '../experiment-arms/SKILL.md' points outside the skill directory; it breaks when the skill is installed alone",
+          "file": "/tmp/task5/github__lever/skills/autonomous-delivery/SKILL.md",
+          "line": 196
+        },
+        {
+          "level": "warn",
+          "code": "link-escapes-skill",
+          "message": "link '../find-the-loop/SKILL.md' points outside the skill directory; it breaks when the skill is installed alone",
+          "file": "/tmp/task5/github__lever/skills/autonomous-delivery/SKILL.md",
+          "line": 9
+        },
+        {
+          "level": "warn",
+          "code": "link-escapes-skill",
+          "message": "link '../keep-the-pool-full/SKILL.md' points outside the skill directory; it breaks when the skill is installed alone",
+          "file": "/tmp/task5/github__lever/skills/autonomous-delivery/SKILL.md",
+          "line": 144
+        },
+        {
+          "level": "warn",
+          "code": "link-escapes-skill",
+          "message": "link '../landing-plan/SKILL.md' points outside the skill directory; it breaks when the skill is installed alone",
+          "file": "/tmp/task5/github__lever/skills/autonomous-delivery/SKILL.md",
+          "line": 68
+        },
+        {
+          "level": "warn",
+          "code": "link-escapes-skill",
+          "message": "link '../pr-shepherd/SKILL.md' points outside the skill directory; it breaks when the skill is installed alone",
+          "file": "/tmp/task5/github__lever/skills/autonomous-delivery/SKILL.md",
+          "line": 25
+        },
+        {
+          "level": "warn",
+          "code": "link-escapes-skill",
+          "message": "link '../progress-contract/SKILL.md' points outside the skill directory; it breaks when the skill is installed alone",
+          "file": "/tmp/task5/github__lever/skills/autonomous-delivery/SKILL.md",
+          "line": 178
+        },
+        {
+          "level": "warn",
+          "code": "link-escapes-skill",
+          "message": "link '../steer-once/SKILL.md' points outside the skill directory; it breaks when the skill is installed alone",
+          "file": "/tmp/task5/github__lever/skills/autonomous-delivery/SKILL.md",
+          "line": 195
+        },
+        {
+          "level": "warn",
+          "code": "path-missing",
+          "message": "'templates/brief.md' (in 'templates/brief.md') names no file in the skill directory (it exists from the catalog root: the skill works only from a checkout of its repository); add the file or fix the path",
+          "file": "/tmp/task5/github__lever/skills/autonomous-delivery/SKILL.md",
+          "line": 79
+        },
+        {
+          "level": "warn",
+          "code": "path-missing",
+          "message": "'templates/handoff.md' (in 'templates/handoff.md') names no file in the skill directory (it exists from the catalog root: the skill works only from a checkout of its repository); add the file or fix the path",
+          "file": "/tmp/task5/github__lever/skills/autonomous-delivery/SKILL.md",
+          "line": 187
+        },
+        {
+          "level": "warn",
+          "code": "path-missing",
+          "message": "'templates/ledger.md' (in 'templates/ledger.md') names no file in the skill directory (it exists from the catalog root: the skill works only from a checkout of its repository); add the file or fix the path",
+          "file": "/tmp/task5/github__lever/skills/autonomous-delivery/SKILL.md",
+          "line": 39
+        },
+        {
+          "level": "warn",
+          "code": "path-missing",
+          "message": "'templates/status-digest.md' (in 'templates/status-digest.md') names no file in the skill directory (it exists from the catalog root: the skill works only from a checkout of its repository); add the file or fix the path",
+          "file": "/tmp/task5/github__lever/skills/autonomous-delivery/SKILL.md",
+          "line": 178
+        }
+      ]
+    },
+    {
+      "subject": "autonomy-dial",
+      "verdict": "pass",
+      "findings": [
+        {
+          "level": "warn",
+          "code": "link-escapes-skill",
+          "message": "link '../../config/autonomy.example.yml' points outside the skill directory; it breaks when the skill is installed alone",
+          "file": "/tmp/task5/github__lever/skills/autonomy-dial/SKILL.md",
+          "line": 44
+        },
+        {
+          "level": "warn",
+          "code": "link-escapes-skill",
+          "message": "link '../../config/personal.example.yml' points outside the skill directory; it breaks when the skill is installed alone",
+          "file": "/tmp/task5/github__lever/skills/autonomy-dial/SKILL.md",
+          "line": 45
+        },
+        {
+          "level": "warn",
+          "code": "link-escapes-skill",
+          "message": "link '../../docs/autonomy.md' points outside the skill directory; it breaks when the skill is installed alone",
+          "file": "/tmp/task5/github__lever/skills/autonomy-dial/SKILL.md",
+          "line": 9
+        },
+        {
+          "level": "warn",
+          "code": "path-missing",
+          "message": "'templates/handoff.md' (in 'templates/handoff.md') names no file in the skill directory (it exists from the catalog root: the skill works only from a checkout of its repository); add the file or fix the path",
+          "file": "/tmp/task5/github__lever/skills/autonomy-dial/SKILL.md",
+          "line": 84
+        }
+      ]
+    },
+    {
+      "subject": "brief",
+      "verdict": "pass",
+      "findings": [
+        {
+          "level": "warn",
+          "code": "link-escapes-skill",
+          "message": "link '../../docs/autonomy.md' points outside the skill directory; it breaks when the skill is installed alone",
+          "file": "/tmp/task5/github__lever/skills/brief/SKILL.md",
+          "line": 28
+        },
+        {
+          "level": "warn",
+          "code": "link-escapes-skill",
+          "message": "link '../../docs/spend.md' points outside the skill directory; it breaks when the skill is installed alone",
+          "file": "/tmp/task5/github__lever/skills/brief/SKILL.md",
+          "line": 27
+        },
+        {
+          "level": "warn",
+          "code": "link-escapes-skill",
+          "message": "link '../../docs/tracking.md' points outside the skill directory; it breaks when the skill is installed alone",
+          "file": "/tmp/task5/github__lever/skills/brief/SKILL.md",
+          "line": 41
+        },
+        {
+          "level": "warn",
+          "code": "link-escapes-skill",
+          "message": "link '../../templates/brief.md' points outside the skill directory; it breaks when the skill is installed alone",
+          "file": "/tmp/task5/github__lever/skills/brief/SKILL.md",
+          "line": 9
+        },
+        {
+          "level": "warn",
+          "code": "link-escapes-skill",
+          "message": "link '../../templates/status-digest.md' points outside the skill directory; it breaks when the skill is installed alone",
+          "file": "/tmp/task5/github__lever/skills/brief/SKILL.md",
+          "line": 39
+        },
+        {
+          "level": "warn",
+          "code": "link-escapes-skill",
+          "message": "link '../progress-contract/SKILL.md#evidence-levels' points outside the skill directory; it breaks when the skill is installed alone",
+          "file": "/tmp/task5/github__lever/skills/brief/SKILL.md",
+          "line": 24
+        },
+        {
+          "level": "warn",
+          "code": "path-missing",
+          "message": "'templates/brief.md' (in 'templates/brief.md') names no file in the skill directory (it exists from the catalog root: the skill works only from a checkout of its repository); add the file or fix the path",
+          "file": "/tmp/task5/github__lever/skills/brief/SKILL.md",
+          "line": 9
+        },
+        {
+          "level": "warn",
+          "code": "path-missing",
+          "message": "'templates/status-digest.md' (in 'templates/status-digest.md') names no file in the skill directory (it exists from the catalog root: the skill works only from a checkout of its repository); add the file or fix the path",
+          "file": "/tmp/task5/github__lever/skills/brief/SKILL.md",
+          "line": 39
+        }
+      ]
+    },
+    {
+      "subject": "cross-model-review",
+      "verdict": "pass",
+      "findings": [
+        {
+          "level": "warn",
+          "code": "link-escapes-skill",
+          "message": "link '../../docs/autonomy.md' points outside the skill directory; it breaks when the skill is installed alone",
+          "file": "/tmp/task5/github__lever/skills/cross-model-review/SKILL.md",
+          "line": 25
+        },
+        {
+          "level": "warn",
+          "code": "link-escapes-skill",
+          "message": "link '../automate-it/SKILL.md' points outside the skill directory; it breaks when the skill is installed alone",
+          "file": "/tmp/task5/github__lever/skills/cross-model-review/SKILL.md",
+          "line": 61
+        }
+      ]
+    },
+    {
+      "subject": "experiment-arms",
+      "verdict": "pass",
+      "findings": [
+        {
+          "level": "warn",
+          "code": "description-no-when",
+          "message": "description has no 'when' clause (e.g. 'use when ...'); the model chooses the skill from the description alone",
+          "file": "/tmp/task5/github__lever/skills/experiment-arms/SKILL.md"
+        },
+        {
+          "level": "warn",
+          "code": "link-escapes-skill",
+          "message": "link '../../docs/autonomy.md' points outside the skill directory; it breaks when the skill is installed alone",
+          "file": "/tmp/task5/github__lever/skills/experiment-arms/SKILL.md",
+          "line": 49
+        },
+        {
+          "level": "warn",
+          "code": "link-escapes-skill",
+          "message": "link '../../templates/ledger.md' points outside the skill directory; it breaks when the skill is installed alone",
+          "file": "/tmp/task5/github__lever/skills/experiment-arms/SKILL.md",
+          "line": 47
+        },
+        {
+          "level": "warn",
+          "code": "link-escapes-skill",
+          "message": "link '../../templates/loop-card.md' points outside the skill directory; it breaks when the skill is installed alone",
+          "file": "/tmp/task5/github__lever/skills/experiment-arms/SKILL.md",
+          "line": 11
+        },
+        {
+          "level": "warn",
+          "code": "link-escapes-skill",
+          "message": "link '../../templates/status-digest.md' points outside the skill directory; it breaks when the skill is installed alone",
+          "file": "/tmp/task5/github__lever/skills/experiment-arms/SKILL.md",
+          "line": 53
+        },
+        {
+          "level": "warn",
+          "code": "path-missing",
+          "message": "'templates/ledger.md' (in 'templates/ledger.md') names no file in the skill directory (it exists from the catalog root: the skill works only from a checkout of its repository); add the file or fix the path",
+          "file": "/tmp/task5/github__lever/skills/experiment-arms/SKILL.md",
+          "line": 47
+        },
+        {
+          "level": "warn",
+          "code": "path-missing",
+          "message": "'templates/loop-card.md' (in 'templates/loop-card.md') names no file in the skill directory (it exists from the catalog root: the skill works only from a checkout of its repository); add the file or fix the path",
+          "file": "/tmp/task5/github__lever/skills/experiment-arms/SKILL.md",
+          "line": 11
+        },
+        {
+          "level": "warn",
+          "code": "path-missing",
+          "message": "'templates/status-digest.md' (in 'templates/status-digest.md') names no file in the skill directory (it exists from the catalog root: the skill works only from a checkout of its repository); add the file or fix the path",
+          "file": "/tmp/task5/github__lever/skills/experiment-arms/SKILL.md",
+          "line": 53
+        },
+        {
+          "level": "note",
+          "code": "script-lint",
+          "message": "bundled-script lint: ruff 22 (S607 x11, S603 x10, S311 x1)",
+          "file": "/tmp/task5/github__lever/skills/experiment-arms/SKILL.md"
+        }
+      ]
+    },
+    {
+      "subject": "find-the-loop",
+      "verdict": "pass",
+      "findings": [
+        {
+          "level": "warn",
+          "code": "link-escapes-skill",
+          "message": "link '../../docs/autonomy.md' points outside the skill directory; it breaks when the skill is installed alone",
+          "file": "/tmp/task5/github__lever/skills/find-the-loop/SKILL.md",
+          "line": 51
+        },
+        {
+          "level": "warn",
+          "code": "link-escapes-skill",
+          "message": "link '../../docs/modes.md' points outside the skill directory; it breaks when the skill is installed alone",
+          "file": "/tmp/task5/github__lever/skills/find-the-loop/SKILL.md",
+          "line": 31
+        },
+        {
+          "level": "warn",
+          "code": "link-escapes-skill",
+          "message": "link '../../templates/ledger.md' points outside the skill directory; it breaks when the skill is installed alone",
+          "file": "/tmp/task5/github__lever/skills/find-the-loop/SKILL.md",
+          "line": 52
+        },
+        {
+          "level": "warn",
+          "code": "link-escapes-skill",
+          "message": "link '../../templates/loop-card.md' points outside the skill directory; it breaks when the skill is installed alone",
+          "file": "/tmp/task5/github__lever/skills/find-the-loop/SKILL.md",
+          "line": 18
+        },
+        {
+          "level": "warn",
+          "code": "path-missing",
+          "message": "'templates/ledger.md' (in 'templates/ledger.md') names no file in the skill directory (it exists from the catalog root: the skill works only from a checkout of its repository); add the file or fix the path",
+          "file": "/tmp/task5/github__lever/skills/find-the-loop/SKILL.md",
+          "line": 52
+        },
+        {
+          "level": "warn",
+          "code": "path-missing",
+          "message": "'templates/loop-card.md' (in 'templates/loop-card.md') names no file in the skill directory (it exists from the catalog root: the skill works only from a checkout of its repository); add the file or fix the path",
+          "file": "/tmp/task5/github__lever/skills/find-the-loop/SKILL.md",
+          "line": 18
+        }
+      ]
+    },
+    {
+      "subject": "keep-the-pool-full",
+      "verdict": "pass",
+      "findings": [
+        {
+          "level": "warn",
+          "code": "description-no-when",
+          "message": "description has no 'when' clause (e.g. 'use when ...'); the model chooses the skill from the description alone",
+          "file": "/tmp/task5/github__lever/skills/keep-the-pool-full/SKILL.md"
+        },
+        {
+          "level": "warn",
+          "code": "link-escapes-skill",
+          "message": "link '../../docs/autonomy.md' points outside the skill directory; it breaks when the skill is installed alone",
+          "file": "/tmp/task5/github__lever/skills/keep-the-pool-full/SKILL.md",
+          "line": 60
+        }
+      ]
+    },
+    {
+      "subject": "landing-plan",
+      "verdict": "pass",
+      "findings": [
+        {
+          "level": "warn",
+          "code": "description-no-when",
+          "message": "description has no 'when' clause (e.g. 'use when ...'); the model chooses the skill from the description alone",
+          "file": "/tmp/task5/github__lever/skills/landing-plan/SKILL.md"
+        },
+        {
+          "level": "warn",
+          "code": "link-escapes-skill",
+          "message": "link '../../docs/autonomy.md' points outside the skill directory; it breaks when the skill is installed alone",
+          "file": "/tmp/task5/github__lever/skills/landing-plan/SKILL.md",
+          "line": 21
+        },
+        {
+          "level": "warn",
+          "code": "link-escapes-skill",
+          "message": "link '../../templates/handoff.md' points outside the skill directory; it breaks when the skill is installed alone",
+          "file": "/tmp/task5/github__lever/skills/landing-plan/SKILL.md",
+          "line": 43
+        },
+        {
+          "level": "warn",
+          "code": "link-escapes-skill",
+          "message": "link '../../templates/ledger.md' points outside the skill directory; it breaks when the skill is installed alone",
+          "file": "/tmp/task5/github__lever/skills/landing-plan/SKILL.md",
+          "line": 75
+        },
+        {
+          "level": "warn",
+          "code": "link-escapes-skill",
+          "message": "link '../experiment-arms/SKILL.md' points outside the skill directory; it breaks when the skill is installed alone",
+          "file": "/tmp/task5/github__lever/skills/landing-plan/SKILL.md",
+          "line": 15
+        },
+        {
+          "level": "warn",
+          "code": "link-escapes-skill",
+          "message": "link '../pr-shepherd/SKILL.md' points outside the skill directory; it breaks when the skill is installed alone",
+          "file": "/tmp/task5/github__lever/skills/landing-plan/SKILL.md",
+          "line": 19
+        },
+        {
+          "level": "warn",
+          "code": "path-missing",
+          "message": "'templates/handoff.md' (in 'templates/handoff.md') names no file in the skill directory (it exists from the catalog root: the skill works only from a checkout of its repository); add the file or fix the path",
+          "file": "/tmp/task5/github__lever/skills/landing-plan/SKILL.md",
+          "line": 43
+        },
+        {
+          "level": "note",
+          "code": "script-lint",
+          "message": "bundled-script lint: ruff 6 (S603 x3, S607 x3)",
+          "file": "/tmp/task5/github__lever/skills/landing-plan/SKILL.md"
+        }
+      ]
+    },
+    {
+      "subject": "lever",
+      "verdict": "pass",
+      "findings": [
+        {
+          "level": "warn",
+          "code": "link-escapes-skill",
+          "message": "link '../../config/autonomy.example.yml' points outside the skill directory; it breaks when the skill is installed alone",
+          "file": "/tmp/task5/github__lever/skills/lever/SKILL.md",
+          "line": 92
+        },
+        {
+          "level": "warn",
+          "code": "link-escapes-skill",
+          "message": "link '../../config/personal.example.yml' points outside the skill directory; it breaks when the skill is installed alone",
+          "file": "/tmp/task5/github__lever/skills/lever/SKILL.md",
+          "line": 88
+        },
+        {
+          "level": "warn",
+          "code": "link-escapes-skill",
+          "message": "link '../../docs/examples.md' points outside the skill directory; it breaks when the skill is installed alone",
+          "file": "/tmp/task5/github__lever/skills/lever/SKILL.md",
+          "line": 125
+        },
+        {
+          "level": "warn",
+          "code": "link-escapes-skill",
+          "message": "link '../../docs/spend.md' points outside the skill directory; it breaks when the skill is installed alone",
+          "file": "/tmp/task5/github__lever/skills/lever/SKILL.md",
+          "line": 59
+        },
+        {
+          "level": "warn",
+          "code": "link-escapes-skill",
+          "message": "link '../../docs/tracking.md' points outside the skill directory; it breaks when the skill is installed alone",
+          "file": "/tmp/task5/github__lever/skills/lever/SKILL.md",
+          "line": 111
+        },
+        {
+          "level": "warn",
+          "code": "link-escapes-skill",
+          "message": "link '../automate-it/' points outside the skill directory; it breaks when the skill is installed alone",
+          "file": "/tmp/task5/github__lever/skills/lever/SKILL.md",
+          "line": 54
+        },
+        {
+          "level": "warn",
+          "code": "link-escapes-skill",
+          "message": "link '../autonomous-delivery/' points outside the skill directory; it breaks when the skill is installed alone",
+          "file": "/tmp/task5/github__lever/skills/lever/SKILL.md",
+          "line": 45
+        },
+        {
+          "level": "warn",
+          "code": "link-escapes-skill",
+          "message": "link '../autonomy-dial/' points outside the skill directory; it breaks when the skill is installed alone",
+          "file": "/tmp/task5/github__lever/skills/lever/SKILL.md",
+          "line": 58
+        },
+        {
+          "level": "warn",
+          "code": "link-escapes-skill",
+          "message": "link '../brief/' points outside the skill directory; it breaks when the skill is installed alone",
+          "file": "/tmp/task5/github__lever/skills/lever/SKILL.md",
+          "line": 44
+        },
+        {
+          "level": "warn",
+          "code": "link-escapes-skill",
+          "message": "link '../cross-model-review/' points outside the skill directory; it breaks when the skill is installed alone",
+          "file": "/tmp/task5/github__lever/skills/lever/SKILL.md",
+          "line": 53
+        },
+        {
+          "level": "warn",
+          "code": "link-escapes-skill",
+          "message": "link '../experiment-arms/' points outside the skill directory; it breaks when the skill is installed alone",
+          "file": "/tmp/task5/github__lever/skills/lever/SKILL.md",
+          "line": 52
+        },
+        {
+          "level": "warn",
+          "code": "link-escapes-skill",
+          "message": "link '../find-the-loop/' points outside the skill directory; it breaks when the skill is installed alone",
+          "file": "/tmp/task5/github__lever/skills/lever/SKILL.md",
+          "line": 51
+        },
+        {
+          "level": "warn",
+          "code": "link-escapes-skill",
+          "message": "link '../keep-the-pool-full/' points outside the skill directory; it breaks when the skill is installed alone",
+          "file": "/tmp/task5/github__lever/skills/lever/SKILL.md",
+          "line": 47
+        },
+        {
+          "level": "warn",
+          "code": "link-escapes-skill",
+          "message": "link '../landing-plan/' points outside the skill directory; it breaks when the skill is installed alone",
+          "file": "/tmp/task5/github__lever/skills/lever/SKILL.md",
+          "line": 49
+        },
+        {
+          "level": "warn",
+          "code": "link-escapes-skill",
+          "message": "link '../pr-shepherd/' points outside the skill directory; it breaks when the skill is installed alone",
+          "file": "/tmp/task5/github__lever/skills/lever/SKILL.md",
+          "line": 48
+        },
+        {
+          "level": "warn",
+          "code": "link-escapes-skill",
+          "message": "link '../progress-contract/' points outside the skill directory; it breaks when the skill is installed alone",
+          "file": "/tmp/task5/github__lever/skills/lever/SKILL.md",
+          "line": 50
+        },
+        {
+          "level": "warn",
+          "code": "link-escapes-skill",
+          "message": "link '../prompt-mirror/' points outside the skill directory; it breaks when the skill is installed alone",
+          "file": "/tmp/task5/github__lever/skills/lever/SKILL.md",
+          "line": 56
+        },
+        {
+          "level": "warn",
+          "code": "link-escapes-skill",
+          "message": "link '../refactor-pipeline/' points outside the skill directory; it breaks when the skill is installed alone",
+          "file": "/tmp/task5/github__lever/skills/lever/SKILL.md",
+          "line": 46
+        },
+        {
+          "level": "warn",
+          "code": "link-escapes-skill",
+          "message": "link '../run-health-review/' points outside the skill directory; it breaks when the skill is installed alone",
+          "file": "/tmp/task5/github__lever/skills/lever/SKILL.md",
+          "line": 55
+        },
+        {
+          "level": "warn",
+          "code": "link-escapes-skill",
+          "message": "link '../steer-once/' points outside the skill directory; it breaks when the skill is installed alone",
+          "file": "/tmp/task5/github__lever/skills/lever/SKILL.md",
+          "line": 57
+        }
+      ]
+    },
+    {
+      "subject": "pr-shepherd",
+      "verdict": "pass",
+      "findings": [
+        {
+          "level": "warn",
+          "code": "link-escapes-skill",
+          "message": "link '../../automations/pr-shepherd/' points outside the skill directory; it breaks when the skill is installed alone",
+          "file": "/tmp/task5/github__lever/skills/pr-shepherd/SKILL.md",
+          "line": 11
+        },
+        {
+          "level": "warn",
+          "code": "link-escapes-skill",
+          "message": "link '../../docs/autonomy.md' points outside the skill directory; it breaks when the skill is installed alone",
+          "file": "/tmp/task5/github__lever/skills/pr-shepherd/SKILL.md",
+          "line": 26
+        },
+        {
+          "level": "warn",
+          "code": "link-escapes-skill",
+          "message": "link '../../templates/handoff.md' points outside the skill directory; it breaks when the skill is installed alone",
+          "file": "/tmp/task5/github__lever/skills/pr-shepherd/SKILL.md",
+          "line": 51
+        },
+        {
+          "level": "warn",
+          "code": "link-escapes-skill",
+          "message": "link '../../templates/ledger.md' points outside the skill directory; it breaks when the skill is installed alone",
+          "file": "/tmp/task5/github__lever/skills/pr-shepherd/SKILL.md",
+          "line": 77
+        },
+        {
+          "level": "warn",
+          "code": "link-escapes-skill",
+          "message": "link '../autonomous-delivery/SKILL.md' points outside the skill directory; it breaks when the skill is installed alone",
+          "file": "/tmp/task5/github__lever/skills/pr-shepherd/SKILL.md",
+          "line": 17
+        },
+        {
+          "level": "warn",
+          "code": "link-escapes-skill",
+          "message": "link '../autonomy-dial/SKILL.md' points outside the skill directory; it breaks when the skill is installed alone",
+          "file": "/tmp/task5/github__lever/skills/pr-shepherd/SKILL.md",
+          "line": 26
+        },
+        {
+          "level": "warn",
+          "code": "link-escapes-skill",
+          "message": "link '../landing-plan/SKILL.md' points outside the skill directory; it breaks when the skill is installed alone",
+          "file": "/tmp/task5/github__lever/skills/pr-shepherd/SKILL.md",
+          "line": 20
+        },
+        {
+          "level": "warn",
+          "code": "link-escapes-skill",
+          "message": "link '../progress-contract/SKILL.md' points outside the skill directory; it breaks when the skill is installed alone",
+          "file": "/tmp/task5/github__lever/skills/pr-shepherd/SKILL.md",
+          "line": 80
+        },
+        {
+          "level": "warn",
+          "code": "path-missing",
+          "message": "'templates/handoff.md' (in 'templates/handoff.md') names no file in the skill directory (it exists from the catalog root: the skill works only from a checkout of its repository); add the file or fix the path",
+          "file": "/tmp/task5/github__lever/skills/pr-shepherd/SKILL.md",
+          "line": 51
+        },
+        {
+          "level": "warn",
+          "code": "path-missing",
+          "message": "'templates/ledger.md' (in 'templates/ledger.md') names no file in the skill directory (it exists from the catalog root: the skill works only from a checkout of its repository); add the file or fix the path",
+          "file": "/tmp/task5/github__lever/skills/pr-shepherd/SKILL.md",
+          "line": 77
+        }
+      ]
+    },
+    {
+      "subject": "progress-contract",
+      "verdict": "pass",
+      "findings": [
+        {
+          "level": "warn",
+          "code": "link-escapes-skill",
+          "message": "link '../../docs/tracking.md' points outside the skill directory; it breaks when the skill is installed alone",
+          "file": "/tmp/task5/github__lever/skills/progress-contract/SKILL.md",
+          "line": 36
+        },
+        {
+          "level": "warn",
+          "code": "link-escapes-skill",
+          "message": "link '../../templates/status-digest.md' points outside the skill directory; it breaks when the skill is installed alone",
+          "file": "/tmp/task5/github__lever/skills/progress-contract/SKILL.md",
+          "line": 9
+        },
+        {
+          "level": "warn",
+          "code": "link-escapes-skill",
+          "message": "link '../autonomous-delivery/SKILL.md' points outside the skill directory; it breaks when the skill is installed alone",
+          "file": "/tmp/task5/github__lever/skills/progress-contract/SKILL.md",
+          "line": 62
+        },
+        {
+          "level": "warn",
+          "code": "path-missing",
+          "message": "'templates/status-digest.md' (in 'templates/status-digest.md') names no file in the skill directory (it exists from the catalog root: the skill works only from a checkout of its repository); add the file or fix the path",
+          "file": "/tmp/task5/github__lever/skills/progress-contract/SKILL.md",
+          "line": 9
+        }
+      ]
+    },
+    {
+      "subject": "prompt-mirror",
+      "verdict": "pass",
+      "findings": [
+        {
+          "level": "warn",
+          "code": "description-no-when",
+          "message": "description has no 'when' clause (e.g. 'use when ...'); the model chooses the skill from the description alone",
+          "file": "/tmp/task5/github__lever/skills/prompt-mirror/SKILL.md"
+        },
+        {
+          "level": "warn",
+          "code": "link-escapes-skill",
+          "message": "link '../automate-it/SKILL.md' points outside the skill directory; it breaks when the skill is installed alone",
+          "file": "/tmp/task5/github__lever/skills/prompt-mirror/SKILL.md",
+          "line": 79
+        },
+        {
+          "level": "warn",
+          "code": "link-escapes-skill",
+          "message": "link '../brief/SKILL.md' points outside the skill directory; it breaks when the skill is installed alone",
+          "file": "/tmp/task5/github__lever/skills/prompt-mirror/SKILL.md",
+          "line": 79
+        },
+        {
+          "level": "warn",
+          "code": "link-escapes-skill",
+          "message": "link '../find-the-loop/SKILL.md' points outside the skill directory; it breaks when the skill is installed alone",
+          "file": "/tmp/task5/github__lever/skills/prompt-mirror/SKILL.md",
+          "line": 79
+        },
+        {
+          "level": "warn",
+          "code": "link-escapes-skill",
+          "message": "link '../progress-contract/SKILL.md' points outside the skill directory; it breaks when the skill is installed alone",
+          "file": "/tmp/task5/github__lever/skills/prompt-mirror/SKILL.md",
+          "line": 79
+        },
+        {
+          "level": "warn",
+          "code": "link-escapes-skill",
+          "message": "link '../steer-once/SKILL.md' points outside the skill directory; it breaks when the skill is installed alone",
+          "file": "/tmp/task5/github__lever/skills/prompt-mirror/SKILL.md",
+          "line": 9
+        },
+        {
+          "level": "note",
+          "code": "script-lint",
+          "message": "bundled-script lint: ruff 1 (S608 x1)",
+          "file": "/tmp/task5/github__lever/skills/prompt-mirror/SKILL.md"
+        }
+      ]
+    },
+    {
+      "subject": "refactor-pipeline",
+      "verdict": "pass",
+      "findings": [
+        {
+          "level": "warn",
+          "code": "description-no-when",
+          "message": "description has no 'when' clause (e.g. 'use when ...'); the model chooses the skill from the description alone",
+          "file": "/tmp/task5/github__lever/skills/refactor-pipeline/SKILL.md"
+        },
+        {
+          "level": "warn",
+          "code": "link-escapes-skill",
+          "message": "link '../../docs/autonomy.md' points outside the skill directory; it breaks when the skill is installed alone",
+          "file": "/tmp/task5/github__lever/skills/refactor-pipeline/SKILL.md",
+          "line": 82
+        },
+        {
+          "level": "warn",
+          "code": "link-escapes-skill",
+          "message": "link '../automate-it/SKILL.md' points outside the skill directory; it breaks when the skill is installed alone",
+          "file": "/tmp/task5/github__lever/skills/refactor-pipeline/SKILL.md",
+          "line": 92
+        },
+        {
+          "level": "warn",
+          "code": "link-escapes-skill",
+          "message": "link '../autonomous-delivery/SKILL.md' points outside the skill directory; it breaks when the skill is installed alone",
+          "file": "/tmp/task5/github__lever/skills/refactor-pipeline/SKILL.md",
+          "line": 30
+        },
+        {
+          "level": "warn",
+          "code": "link-escapes-skill",
+          "message": "link '../brief/SKILL.md' points outside the skill directory; it breaks when the skill is installed alone",
+          "file": "/tmp/task5/github__lever/skills/refactor-pipeline/SKILL.md",
+          "line": 30
+        },
+        {
+          "level": "warn",
+          "code": "link-escapes-skill",
+          "message": "link '../experiment-arms/SKILL.md' points outside the skill directory; it breaks when the skill is installed alone",
+          "file": "/tmp/task5/github__lever/skills/refactor-pipeline/SKILL.md",
+          "line": 31
+        },
+        {
+          "level": "warn",
+          "code": "link-escapes-skill",
+          "message": "link '../find-the-loop/SKILL.md' points outside the skill directory; it breaks when the skill is installed alone",
+          "file": "/tmp/task5/github__lever/skills/refactor-pipeline/SKILL.md",
+          "line": 31
+        },
+        {
+          "level": "warn",
+          "code": "link-escapes-skill",
+          "message": "link '../pr-shepherd/SKILL.md' points outside the skill directory; it breaks when the skill is installed alone",
+          "file": "/tmp/task5/github__lever/skills/refactor-pipeline/SKILL.md",
+          "line": 32
+        },
+        {
+          "level": "warn",
+          "code": "link-escapes-skill",
+          "message": "link '../steer-once/SKILL.md' points outside the skill directory; it breaks when the skill is installed alone",
+          "file": "/tmp/task5/github__lever/skills/refactor-pipeline/SKILL.md",
+          "line": 83
+        }
+      ]
+    },
+    {
+      "subject": "run-health-review",
+      "verdict": "pass",
+      "findings": [
+        {
+          "level": "warn",
+          "code": "link-escapes-skill",
+          "message": "link '../../automations/automation-health/README.md' points outside the skill directory; it breaks when the skill is installed alone",
+          "file": "/tmp/task5/github__lever/skills/run-health-review/SKILL.md",
+          "line": 95
+        },
+        {
+          "level": "warn",
+          "code": "link-escapes-skill",
+          "message": "link '../../docs/autonomy.md' points outside the skill directory; it breaks when the skill is installed alone",
+          "file": "/tmp/task5/github__lever/skills/run-health-review/SKILL.md",
+          "line": 85
+        }
+      ]
+    },
+    {
+      "subject": "steer-once",
+      "verdict": "pass",
+      "findings": [
+        {
+          "level": "warn",
+          "code": "link-escapes-skill",
+          "message": "link '../../docs/autonomy.md' points outside the skill directory; it breaks when the skill is installed alone",
+          "file": "/tmp/task5/github__lever/skills/steer-once/SKILL.md",
+          "line": 37
+        },
+        {
+          "level": "warn",
+          "code": "link-escapes-skill",
+          "message": "link '../../templates/ledger.md' points outside the skill directory; it breaks when the skill is installed alone",
+          "file": "/tmp/task5/github__lever/skills/steer-once/SKILL.md",
+          "line": 114
+        },
+        {
+          "level": "warn",
+          "code": "link-escapes-skill",
+          "message": "link '../automate-it/SKILL.md' points outside the skill directory; it breaks when the skill is installed alone",
+          "file": "/tmp/task5/github__lever/skills/steer-once/SKILL.md",
+          "line": 68
+        },
+        {
+          "level": "warn",
+          "code": "link-escapes-skill",
+          "message": "link '../prompt-mirror/SKILL.md' points outside the skill directory; it breaks when the skill is installed alone",
+          "file": "/tmp/task5/github__lever/skills/steer-once/SKILL.md",
+          "line": 29
+        },
+        {
+          "level": "warn",
+          "code": "path-missing",
+          "message": "'templates/ledger.md' (in 'templates/ledger.md') names no file in the skill directory (it exists from the catalog root: the skill works only from a checkout of its repository); add the file or fix the path",
+          "file": "/tmp/task5/github__lever/skills/steer-once/SKILL.md",
+          "line": 114
+        }
+      ]
+    }
+  ],
+  "artifacts": {
+    "out_dir": "/tmp/evidence/baseline/github__lever/evaluation",
+    "files": [
+      "/tmp/evidence/baseline/github__lever/evaluation/catalog.json",
+      "/tmp/evidence/baseline/github__lever/evaluation/plan.json",
+      "/tmp/evidence/baseline/github__lever/evaluation/result.json",
+      "/tmp/evidence/baseline/github__lever/evaluation/report.md"
+    ]
+  },
+  "cost": {
+    "spent_usd": 0.0,
+    "cap_usd": null,
+    "remaining_usd": null,
+    "estimate_kind": null,
+    "calls": 0,
+    "priced": null
+  },
+  "limits": [],
+  "next": [],
+  "data": {
+    "evaluation": {
+      "automate-it": "no_tasks",
+      "autonomous-delivery": "no_tasks",
+      "autonomy-dial": "no_tasks",
+      "brief": "no_tasks",
+      "cross-model-review": "no_tasks",
+      "experiment-arms": "no_tasks",
+      "find-the-loop": "no_tasks",
+      "keep-the-pool-full": "no_tasks",
+      "landing-plan": "no_tasks",
+      "lever": "no_tasks",
+      "pr-shepherd": "no_tasks",
+      "progress-contract": "no_tasks",
+      "prompt-mirror": "no_tasks",
+      "refactor-pipeline": "no_tasks",
+      "run-health-review": "no_tasks",
+      "steer-once": "no_tasks"
+    },
+    "shared_findings": [],
+    "plan_digest": "sha256:0aa4f4774b9750cfca14f4c73c131918e009985c00b83f6c7777742ddcf33d9a"
+  }
+}

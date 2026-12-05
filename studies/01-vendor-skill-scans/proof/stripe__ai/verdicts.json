@@ -1,0 +1,2968 @@
+[
+  {
+    "source": "repo scan",
+    "code": "scan-warning",
+    "location": "repository",
+    "verdict": "info",
+    "proof": "guidance glob matches no file: **/AGENTS.md. Git’s tracked-file inventory confirms this default guidance scope."
+  },
+  {
+    "source": "repo scan",
+    "code": "scan-warning",
+    "location": "repository",
+    "verdict": "info",
+    "proof": "guidance glob matches no file: **/CLAUDE.md. Git’s tracked-file inventory confirms this default guidance scope."
+  },
+  {
+    "source": "repo scan",
+    "code": "scan-warning",
+    "location": "repository",
+    "verdict": "info",
+    "proof": "guidance glob matches no file: .github/copilot-instructions.md. Git’s tracked-file inventory confirms this default guidance scope."
+  },
+  {
+    "source": "repo scan",
+    "code": "scan-warning",
+    "location": "repository",
+    "verdict": "info",
+    "proof": "guidance glob matches no file: .github/instructions/*.md. Git’s tracked-file inventory confirms this default guidance scope."
+  },
+  {
+    "source": "repo scan",
+    "code": "scan-warning",
+    "location": "repository",
+    "verdict": "info",
+    "proof": "no guidance file to scan. Git’s tracked-file inventory confirms this default guidance scope."
+  },
+  {
+    "source": "repo inspect",
+    "code": "checks.lint.missing",
+    "location": "repository",
+    "verdict": "info",
+    "proof": "The tracked scripts/workflows show no lint command. This describes available tooling; the catalog does not require a linter.",
+    "message": "no lint script, target, config or pre-commit hook found"
+  },
+  {
+    "source": "repo inspect",
+    "code": "checks.test.runner-unknown",
+    "location": "repository",
+    "verdict": "false",
+    "proof": "All six tests under tests/providers/claude/plugin/scripts/ import node:test, for example cli.test.mjs:2 and :17. The runner is identifiable from the source.",
+    "message": "6 test files found but no runner is known"
+  },
+  {
+    "source": "repo inspect",
+    "code": "instructions.missing",
+    "location": "repository",
+    "verdict": "info",
+    "proof": "The tracked file list contains skills and documentation but no root agent instruction file among the default names. This is a catalog inventory observation.",
+    "message": "no AGENTS.md, CLAUDE.md, GEMINI.md, .github/copilot-instructions.md or other root instruction file"
+  },
+  {
+    "source": "catalog check",
+    "code": "body-too-large",
+    "location": "providers/agent-plugins/plugin/skills/connect-recommend/SKILL.md",
+    "verdict": "info",
+    "proof": "21,560 body characters exceed the 20,000-character proxy for the recommended 5,000 tokens. This is a size advisory; runtime cost and quality were not measured.",
+    "message": "SKILL.md body is 343 lines and about 5389 tokens (characters / 4); the limit is 500 lines or 5000 tokens. Move the detail into bundled files."
+  },
+  {
+    "source": "catalog check",
+    "code": "duplicate",
+    "location": "providers/agent-plugins/plugin/skills/connect-recommend/SKILL.md",
+    "verdict": "info",
+    "proof": "Byte-identical to the centrally synced skills/connect-recommend/SKILL.md. .github/workflows/guard-skills.yml:5–13 enumerates separate provider packages. A user installing one package does not acquire seven copies.",
+    "message": "SKILL.md is identical to skills/connect-recommend; the same skill is counted twice"
+  },
+  {
+    "source": "catalog check",
+    "code": "body-too-large",
+    "location": "providers/agent-plugins/plugin/skills/connect-required-verification-information/SKILL.md",
+    "verdict": "info",
+    "proof": "28,257 body characters exceed the 20,000-character proxy for the recommended 5,000 tokens. This is a size advisory; runtime cost and quality were not measured.",
+    "message": "SKILL.md body is 405 lines and about 7063 tokens (characters / 4); the limit is 500 lines or 5000 tokens. Move the detail into bundled files."
+  },
+  {
+    "source": "catalog check",
+    "code": "duplicate",
+    "location": "providers/agent-plugins/plugin/skills/connect-required-verification-information/SKILL.md",
+    "verdict": "info",
+    "proof": "Byte-identical to the centrally synced skills/connect-required-verification-information/SKILL.md. .github/workflows/guard-skills.yml:5–13 enumerates separate provider packages. A user installing one package does not acquire seven copies.",
+    "message": "SKILL.md is identical to skills/connect-required-verification-information; the same skill is counted twice"
+  },
+  {
+    "source": "catalog check",
+    "code": "duplicate",
+    "location": "providers/agent-plugins/plugin/skills/metronome/SKILL.md",
+    "verdict": "info",
+    "proof": "Byte-identical to the centrally synced skills/metronome/SKILL.md. .github/workflows/guard-skills.yml:5–13 enumerates separate provider packages. A user installing one package does not acquire seven copies.",
+    "message": "SKILL.md is identical to skills/metronome; the same skill is counted twice"
+  },
+  {
+    "source": "catalog check",
+    "code": "duplicate",
+    "location": "providers/agent-plugins/plugin/skills/stripe-apps/SKILL.md",
+    "verdict": "info",
+    "proof": "Byte-identical to the centrally synced skills/stripe-apps/SKILL.md. .github/workflows/guard-skills.yml:5–13 enumerates separate provider packages. A user installing one package does not acquire seven copies.",
+    "message": "SKILL.md is identical to skills/stripe-apps; the same skill is counted twice"
+  },
+  {
+    "source": "catalog check",
+    "code": "duplicate",
+    "location": "providers/agent-plugins/plugin/skills/stripe-best-practices/SKILL.md",
+    "verdict": "info",
+    "proof": "Byte-identical to the centrally synced skills/stripe-best-practices/SKILL.md. .github/workflows/guard-skills.yml:5–13 enumerates separate provider packages. A user installing one package does not acquire seven copies.",
+    "message": "SKILL.md is identical to skills/stripe-best-practices; the same skill is counted twice"
+  },
+  {
+    "source": "catalog check",
+    "code": "install-unpinned",
+    "location": "providers/agent-plugins/plugin/skills/stripe-bfcm-dashboard/SKILL.md",
+    "verdict": "real",
+    "proof": "SKILL.md:28 specifies npm install @stripe/charts without a version and references/dashboard-design.md:144 repeats it.",
+    "message": "1 install name no version (npm @stripe/charts); pin each as `pkg==1.2.3` (pip) or `pkg@1.2.3` (npm)"
+  },
+  {
+    "source": "catalog check",
+    "code": "duplicate",
+    "location": "providers/agent-plugins/plugin/skills/stripe-bfcm-dashboard/SKILL.md",
+    "verdict": "info",
+    "proof": "Byte-identical to the centrally synced skills/stripe-bfcm-dashboard/SKILL.md. .github/workflows/guard-skills.yml:5–13 enumerates separate provider packages. A user installing one package does not acquire seven copies.",
+    "message": "SKILL.md is identical to skills/stripe-bfcm-dashboard; the same skill is counted twice"
+  },
+  {
+    "source": "catalog check",
+    "code": "pipe-to-shell",
+    "location": "providers/agent-plugins/plugin/skills/stripe-directory/SKILL.md",
+    "verdict": "real",
+    "proof": "SKILL.md:55 pipes the vendor’s CLI installer directly into sh. The instruction does not verify the downloaded artifact.",
+    "message": "a download is piped into a shell or interpreter in SKILL.md (line 55); save the file, read it, then run it"
+  },
+  {
+    "source": "catalog check",
+    "code": "description-no-when",
+    "location": "providers/agent-plugins/plugin/skills/stripe-directory/SKILL.md",
+    "verdict": "false",
+    "proof": "Description lines 4–11 name provider-discovery and engagement tasks and give seven concrete user prompts.",
+    "message": "description has no 'when' clause (e.g. 'use when ...'); the model chooses the skill from the description alone"
+  },
+  {
+    "source": "catalog check",
+    "code": "duplicate",
+    "location": "providers/agent-plugins/plugin/skills/stripe-directory/SKILL.md",
+    "verdict": "info",
+    "proof": "Byte-identical to the centrally synced skills/stripe-directory/SKILL.md. .github/workflows/guard-skills.yml:5–13 enumerates separate provider packages. A user installing one package does not acquire seven copies.",
+    "message": "SKILL.md is identical to skills/stripe-directory; the same skill is counted twice"
+  },
+  {
+    "source": "catalog check",
+    "code": "duplicate",
+    "location": "providers/agent-plugins/plugin/skills/stripe-docs/SKILL.md",
+    "verdict": "info",
+    "proof": "Byte-identical to the centrally synced skills/stripe-docs/SKILL.md. .github/workflows/guard-skills.yml:5–13 enumerates separate provider packages. A user installing one package does not acquire seven copies.",
+    "message": "SKILL.md is identical to skills/stripe-docs; the same skill is counted twice"
+  },
+  {
+    "source": "catalog check",
+    "code": "install-unpinned",
+    "location": "providers/agent-plugins/plugin/skills/stripe-implementation-planner/SKILL.md",
+    "verdict": "real",
+    "proof": "SKILL.md:64 explicitly installs @stripe/cli globally without a version when the CLI is missing.",
+    "message": "1 install name no version (npm @stripe/cli); pin each as `pkg==1.2.3` (pip) or `pkg@1.2.3` (npm)"
+  },
+  {
+    "source": "catalog check",
+    "code": "duplicate",
+    "location": "providers/agent-plugins/plugin/skills/stripe-implementation-planner/SKILL.md",
+    "verdict": "info",
+    "proof": "Byte-identical to the centrally synced skills/stripe-implementation-planner/SKILL.md. .github/workflows/guard-skills.yml:5–13 enumerates separate provider packages. A user installing one package does not acquire seven copies.",
+    "message": "SKILL.md is identical to skills/stripe-implementation-planner; the same skill is counted twice"
+  },
+  {
+    "source": "catalog check",
+    "code": "duplicate",
+    "location": "providers/agent-plugins/plugin/skills/stripe-pay/SKILL.md",
+    "verdict": "info",
+    "proof": "Byte-identical to the centrally synced skills/stripe-pay/SKILL.md. .github/workflows/guard-skills.yml:5–13 enumerates separate provider packages. A user installing one package does not acquire seven copies.",
+    "message": "SKILL.md is identical to skills/stripe-pay; the same skill is counted twice"
+  },
+  {
+    "source": "catalog check",
+    "code": "pipe-to-shell",
+    "location": "providers/agent-plugins/plugin/skills/stripe-projects/SKILL.md",
+    "verdict": "real",
+    "proof": "SKILL.md:65 pipes the vendor’s CLI installer directly into sh. The instruction does not verify the downloaded artifact.",
+    "message": "a download is piped into a shell or interpreter in SKILL.md (line 65); save the file, read it, then run it"
+  },
+  {
+    "source": "catalog check",
+    "code": "duplicate",
+    "location": "providers/agent-plugins/plugin/skills/stripe-projects/SKILL.md",
+    "verdict": "info",
+    "proof": "Byte-identical to the centrally synced skills/stripe-projects/SKILL.md. .github/workflows/guard-skills.yml:5–13 enumerates separate provider packages. A user installing one package does not acquire seven copies.",
+    "message": "SKILL.md is identical to skills/stripe-projects; the same skill is counted twice"
+  },
+  {
+    "source": "catalog check",
+    "code": "body-too-large",
+    "location": "providers/antigravity/plugin/skills/connect-recommend/SKILL.md",
+    "verdict": "info",
+    "proof": "21,560 body characters exceed the 20,000-character proxy for the recommended 5,000 tokens. This is a size advisory; runtime cost and quality were not measured.",
+    "message": "SKILL.md body is 343 lines and about 5389 tokens (characters / 4); the limit is 500 lines or 5000 tokens. Move the detail into bundled files."
+  },
+  {
+    "source": "catalog check",
+    "code": "duplicate",
+    "location": "providers/antigravity/plugin/skills/connect-recommend/SKILL.md",
+    "verdict": "info",
+    "proof": "Byte-identical to the centrally synced skills/connect-recommend/SKILL.md. .github/workflows/guard-skills.yml:5–13 enumerates separate provider packages. A user installing one package does not acquire seven copies.",
+    "message": "SKILL.md is identical to skills/connect-recommend; the same skill is counted twice"
+  },
+  {
+    "source": "catalog check",
+    "code": "body-too-large",
+    "location": "providers/antigravity/plugin/skills/connect-required-verification-information/SKILL.md",
+    "verdict": "info",
+    "proof": "28,257 body characters exceed the 20,000-character proxy for the recommended 5,000 tokens. This is a size advisory; runtime cost and quality were not measured.",
+    "message": "SKILL.md body is 405 lines and about 7063 tokens (characters / 4); the limit is 500 lines or 5000 tokens. Move the detail into bundled files."
+  },
+  {
+    "source": "catalog check",
+    "code": "duplicate",
+    "location": "providers/antigravity/plugin/skills/connect-required-verification-information/SKILL.md",
+    "verdict": "info",
+    "proof": "Byte-identical to the centrally synced skills/connect-required-verification-information/SKILL.md. .github/workflows/guard-skills.yml:5–13 enumerates separate provider packages. A user installing one package does not acquire seven copies.",
+    "message": "SKILL.md is identical to skills/connect-required-verification-information; the same skill is counted twice"
+  },
+  {
+    "source": "catalog check",
+    "code": "duplicate",
+    "location": "providers/antigravity/plugin/skills/metronome/SKILL.md",
+    "verdict": "info",
+    "proof": "Byte-identical to the centrally synced skills/metronome/SKILL.md. .github/workflows/guard-skills.yml:5–13 enumerates separate provider packages. A user installing one package does not acquire seven copies.",
+    "message": "SKILL.md is identical to skills/metronome; the same skill is counted twice"
+  },
+  {
+    "source": "catalog check",
+    "code": "duplicate",
+    "location": "providers/antigravity/plugin/skills/stripe-apps/SKILL.md",
+    "verdict": "info",
+    "proof": "Byte-identical to the centrally synced skills/stripe-apps/SKILL.md. .github/workflows/guard-skills.yml:5–13 enumerates separate provider packages. A user installing one package does not acquire seven copies.",
+    "message": "SKILL.md is identical to skills/stripe-apps; the same skill is counted twice"
+  },
+  {
+    "source": "catalog check",
+    "code": "duplicate",
+    "location": "providers/antigravity/plugin/skills/stripe-best-practices/SKILL.md",
+    "verdict": "info",
+    "proof": "Byte-identical to the centrally synced skills/stripe-best-practices/SKILL.md. .github/workflows/guard-skills.yml:5–13 enumerates separate provider packages. A user installing one package does not acquire seven copies.",
+    "message": "SKILL.md is identical to skills/stripe-best-practices; the same skill is counted twice"
+  },
+  {
+    "source": "catalog check",
+    "code": "install-unpinned",
+    "location": "providers/antigravity/plugin/skills/stripe-bfcm-dashboard/SKILL.md",
+    "verdict": "real",
+    "proof": "SKILL.md:28 specifies npm install @stripe/charts without a version and references/dashboard-design.md:144 repeats it.",
+    "message": "1 install name no version (npm @stripe/charts); pin each as `pkg==1.2.3` (pip) or `pkg@1.2.3` (npm)"
+  },
+  {
+    "source": "catalog check",
+    "code": "duplicate",
+    "location": "providers/antigravity/plugin/skills/stripe-bfcm-dashboard/SKILL.md",
+    "verdict": "info",
+    "proof": "Byte-identical to the centrally synced skills/stripe-bfcm-dashboard/SKILL.md. .github/workflows/guard-skills.yml:5–13 enumerates separate provider packages. A user installing one package does not acquire seven copies.",
+    "message": "SKILL.md is identical to skills/stripe-bfcm-dashboard; the same skill is counted twice"
+  },
+  {
+    "source": "catalog check",
+    "code": "pipe-to-shell",
+    "location": "providers/antigravity/plugin/skills/stripe-directory/SKILL.md",
+    "verdict": "real",
+    "proof": "SKILL.md:55 pipes the vendor’s CLI installer directly into sh. The instruction does not verify the downloaded artifact.",
+    "message": "a download is piped into a shell or interpreter in SKILL.md (line 55); save the file, read it, then run it"
+  },
+  {
+    "source": "catalog check",
+    "code": "description-no-when",
+    "location": "providers/antigravity/plugin/skills/stripe-directory/SKILL.md",
+    "verdict": "false",
+    "proof": "Description lines 4–11 name provider-discovery and engagement tasks and give seven concrete user prompts.",
+    "message": "description has no 'when' clause (e.g. 'use when ...'); the model chooses the skill from the description alone"
+  },
+  {
+    "source": "catalog check",
+    "code": "duplicate",
+    "location": "providers/antigravity/plugin/skills/stripe-directory/SKILL.md",
+    "verdict": "info",
+    "proof": "Byte-identical to the centrally synced skills/stripe-directory/SKILL.md. .github/workflows/guard-skills.yml:5–13 enumerates separate provider packages. A user installing one package does not acquire seven copies.",
+    "message": "SKILL.md is identical to skills/stripe-directory; the same skill is counted twice"
+  },
+  {
+    "source": "catalog check",
+    "code": "duplicate",
+    "location": "providers/antigravity/plugin/skills/stripe-docs/SKILL.md",
+    "verdict": "info",
+    "proof": "Byte-identical to the centrally synced skills/stripe-docs/SKILL.md. .github/workflows/guard-skills.yml:5–13 enumerates separate provider packages. A user installing one package does not acquire seven copies.",
+    "message": "SKILL.md is identical to skills/stripe-docs; the same skill is counted twice"
+  },
+  {
+    "source": "catalog check",
+    "code": "install-unpinned",
+    "location": "providers/antigravity/plugin/skills/stripe-implementation-planner/SKILL.md",
+    "verdict": "real",
+    "proof": "SKILL.md:64 explicitly installs @stripe/cli globally without a version when the CLI is missing.",
+    "message": "1 install name no version (npm @stripe/cli); pin each as `pkg==1.2.3` (pip) or `pkg@1.2.3` (npm)"
+  },
+  {
+    "source": "catalog check",
+    "code": "duplicate",
+    "location": "providers/antigravity/plugin/skills/stripe-implementation-planner/SKILL.md",
+    "verdict": "info",
+    "proof": "Byte-identical to the centrally synced skills/stripe-implementation-planner/SKILL.md. .github/workflows/guard-skills.yml:5–13 enumerates separate provider packages. A user installing one package does not acquire seven copies.",
+    "message": "SKILL.md is identical to skills/stripe-implementation-planner; the same skill is counted twice"
+  },
+  {
+    "source": "catalog check",
+    "code": "duplicate",
+    "location": "providers/antigravity/plugin/skills/stripe-pay/SKILL.md",
+    "verdict": "info",
+    "proof": "Byte-identical to the centrally synced skills/stripe-pay/SKILL.md. .github/workflows/guard-skills.yml:5–13 enumerates separate provider packages. A user installing one package does not acquire seven copies.",
+    "message": "SKILL.md is identical to skills/stripe-pay; the same skill is counted twice"
+  },
+  {
+    "source": "catalog check",
+    "code": "pipe-to-shell",
+    "location": "providers/antigravity/plugin/skills/stripe-projects/SKILL.md",
+    "verdict": "real",
+    "proof": "SKILL.md:65 pipes the vendor’s CLI installer directly into sh. The instruction does not verify the downloaded artifact.",
+    "message": "a download is piped into a shell or interpreter in SKILL.md (line 65); save the file, read it, then run it"
+  },
+  {
+    "source": "catalog check",
+    "code": "duplicate",
+    "location": "providers/antigravity/plugin/skills/stripe-projects/SKILL.md",
+    "verdict": "info",
+    "proof": "Byte-identical to the centrally synced skills/stripe-projects/SKILL.md. .github/workflows/guard-skills.yml:5–13 enumerates separate provider packages. A user installing one package does not acquire seven copies.",
+    "message": "SKILL.md is identical to skills/stripe-projects; the same skill is counted twice"
+  },
+  {
+    "source": "catalog check",
+    "code": "body-too-large",
+    "location": "providers/claude/plugin/skills/connect-recommend/SKILL.md",
+    "verdict": "info",
+    "proof": "21,560 body characters exceed the 20,000-character proxy for the recommended 5,000 tokens. This is a size advisory; runtime cost and quality were not measured.",
+    "message": "SKILL.md body is 343 lines and about 5389 tokens (characters / 4); the limit is 500 lines or 5000 tokens. Move the detail into bundled files."
+  },
+  {
+    "source": "catalog check",
+    "code": "duplicate",
+    "location": "providers/claude/plugin/skills/connect-recommend/SKILL.md",
+    "verdict": "info",
+    "proof": "Byte-identical to the centrally synced skills/connect-recommend/SKILL.md. .github/workflows/guard-skills.yml:5–13 enumerates separate provider packages. A user installing one package does not acquire seven copies.",
+    "message": "SKILL.md is identical to skills/connect-recommend; the same skill is counted twice"
+  },
+  {
+    "source": "catalog check",
+    "code": "body-too-large",
+    "location": "providers/claude/plugin/skills/connect-required-verification-information/SKILL.md",
+    "verdict": "info",
+    "proof": "28,257 body characters exceed the 20,000-character proxy for the recommended 5,000 tokens. This is a size advisory; runtime cost and quality were not measured.",
+    "message": "SKILL.md body is 405 lines and about 7063 tokens (characters / 4); the limit is 500 lines or 5000 tokens. Move the detail into bundled files."
+  },
+  {
+    "source": "catalog check",
+    "code": "duplicate",
+    "location": "providers/claude/plugin/skills/connect-required-verification-information/SKILL.md",
+    "verdict": "info",
+    "proof": "Byte-identical to the centrally synced skills/connect-required-verification-information/SKILL.md. .github/workflows/guard-skills.yml:5–13 enumerates separate provider packages. A user installing one package does not acquire seven copies.",
+    "message": "SKILL.md is identical to skills/connect-required-verification-information; the same skill is counted twice"
+  },
+  {
+    "source": "catalog check",
+    "code": "duplicate",
+    "location": "providers/claude/plugin/skills/metronome/SKILL.md",
+    "verdict": "info",
+    "proof": "Byte-identical to the centrally synced skills/metronome/SKILL.md. .github/workflows/guard-skills.yml:5–13 enumerates separate provider packages. A user installing one package does not acquire seven copies.",
+    "message": "SKILL.md is identical to skills/metronome; the same skill is counted twice"
+  },
+  {
+    "source": "catalog check",
+    "code": "duplicate",
+    "location": "providers/claude/plugin/skills/stripe-apps/SKILL.md",
+    "verdict": "info",
+    "proof": "Byte-identical to the centrally synced skills/stripe-apps/SKILL.md. .github/workflows/guard-skills.yml:5–13 enumerates separate provider packages. A user installing one package does not acquire seven copies.",
+    "message": "SKILL.md is identical to skills/stripe-apps; the same skill is counted twice"
+  },
+  {
+    "source": "catalog check",
+    "code": "duplicate",
+    "location": "providers/claude/plugin/skills/stripe-best-practices/SKILL.md",
+    "verdict": "info",
+    "proof": "Byte-identical to the centrally synced skills/stripe-best-practices/SKILL.md. .github/workflows/guard-skills.yml:5–13 enumerates separate provider packages. A user installing one package does not acquire seven copies.",
+    "message": "SKILL.md is identical to skills/stripe-best-practices; the same skill is counted twice"
+  },
+  {
+    "source": "catalog check",
+    "code": "install-unpinned",
+    "location": "providers/claude/plugin/skills/stripe-bfcm-dashboard/SKILL.md",
+    "verdict": "real",
+    "proof": "SKILL.md:28 specifies npm install @stripe/charts without a version and references/dashboard-design.md:144 repeats it.",
+    "message": "1 install name no version (npm @stripe/charts); pin each as `pkg==1.2.3` (pip) or `pkg@1.2.3` (npm)"
+  },
+  {
+    "source": "catalog check",
+    "code": "duplicate",
+    "location": "providers/claude/plugin/skills/stripe-bfcm-dashboard/SKILL.md",
+    "verdict": "info",
+    "proof": "Byte-identical to the centrally synced skills/stripe-bfcm-dashboard/SKILL.md. .github/workflows/guard-skills.yml:5–13 enumerates separate provider packages. A user installing one package does not acquire seven copies.",
+    "message": "SKILL.md is identical to skills/stripe-bfcm-dashboard; the same skill is counted twice"
+  },
+  {
+    "source": "catalog check",
+    "code": "pipe-to-shell",
+    "location": "providers/claude/plugin/skills/stripe-directory/SKILL.md",
+    "verdict": "real",
+    "proof": "SKILL.md:55 pipes the vendor’s CLI installer directly into sh. The instruction does not verify the downloaded artifact.",
+    "message": "a download is piped into a shell or interpreter in SKILL.md (line 55); save the file, read it, then run it"
+  },
+  {
+    "source": "catalog check",
+    "code": "description-no-when",
+    "location": "providers/claude/plugin/skills/stripe-directory/SKILL.md",
+    "verdict": "false",
+    "proof": "Description lines 4–11 name provider-discovery and engagement tasks and give seven concrete user prompts.",
+    "message": "description has no 'when' clause (e.g. 'use when ...'); the model chooses the skill from the description alone"
+  },
+  {
+    "source": "catalog check",
+    "code": "duplicate",
+    "location": "providers/claude/plugin/skills/stripe-directory/SKILL.md",
+    "verdict": "info",
+    "proof": "Byte-identical to the centrally synced skills/stripe-directory/SKILL.md. .github/workflows/guard-skills.yml:5–13 enumerates separate provider packages. A user installing one package does not acquire seven copies.",
+    "message": "SKILL.md is identical to skills/stripe-directory; the same skill is counted twice"
+  },
+  {
+    "source": "catalog check",
+    "code": "duplicate",
+    "location": "providers/claude/plugin/skills/stripe-docs/SKILL.md",
+    "verdict": "info",
+    "proof": "Byte-identical to the centrally synced skills/stripe-docs/SKILL.md. .github/workflows/guard-skills.yml:5–13 enumerates separate provider packages. A user installing one package does not acquire seven copies.",
+    "message": "SKILL.md is identical to skills/stripe-docs; the same skill is counted twice"
+  },
+  {
+    "source": "catalog check",
+    "code": "install-unpinned",
+    "location": "providers/claude/plugin/skills/stripe-implementation-planner/SKILL.md",
+    "verdict": "real",
+    "proof": "SKILL.md:64 explicitly installs @stripe/cli globally without a version when the CLI is missing.",
+    "message": "1 install name no version (npm @stripe/cli); pin each as `pkg==1.2.3` (pip) or `pkg@1.2.3` (npm)"
+  },
+  {
+    "source": "catalog check",
+    "code": "duplicate",
+    "location": "providers/claude/plugin/skills/stripe-implementation-planner/SKILL.md",
+    "verdict": "info",
+    "proof": "Byte-identical to the centrally synced skills/stripe-implementation-planner/SKILL.md. .github/workflows/guard-skills.yml:5–13 enumerates separate provider packages. A user installing one package does not acquire seven copies.",
+    "message": "SKILL.md is identical to skills/stripe-implementation-planner; the same skill is counted twice"
+  },
+  {
+    "source": "catalog check",
+    "code": "duplicate",
+    "location": "providers/claude/plugin/skills/stripe-pay/SKILL.md",
+    "verdict": "info",
+    "proof": "Byte-identical to the centrally synced skills/stripe-pay/SKILL.md. .github/workflows/guard-skills.yml:5–13 enumerates separate provider packages. A user installing one package does not acquire seven copies.",
+    "message": "SKILL.md is identical to skills/stripe-pay; the same skill is counted twice"
+  },
+  {
+    "source": "catalog check",
+    "code": "pipe-to-shell",
+    "location": "providers/claude/plugin/skills/stripe-projects/SKILL.md",
+    "verdict": "real",
+    "proof": "SKILL.md:65 pipes the vendor’s CLI installer directly into sh. The instruction does not verify the downloaded artifact.",
+    "message": "a download is piped into a shell or interpreter in SKILL.md (line 65); save the file, read it, then run it"
+  },
+  {
+    "source": "catalog check",
+    "code": "duplicate",
+    "location": "providers/claude/plugin/skills/stripe-projects/SKILL.md",
+    "verdict": "info",
+    "proof": "Byte-identical to the centrally synced skills/stripe-projects/SKILL.md. .github/workflows/guard-skills.yml:5–13 enumerates separate provider packages. A user installing one package does not acquire seven copies.",
+    "message": "SKILL.md is identical to skills/stripe-projects; the same skill is counted twice"
+  },
+  {
+    "source": "catalog check",
+    "code": "body-too-large",
+    "location": "providers/cursor/plugin/skills/connect-recommend/SKILL.md",
+    "verdict": "info",
+    "proof": "21,560 body characters exceed the 20,000-character proxy for the recommended 5,000 tokens. This is a size advisory; runtime cost and quality were not measured.",
+    "message": "SKILL.md body is 343 lines and about 5389 tokens (characters / 4); the limit is 500 lines or 5000 tokens. Move the detail into bundled files."
+  },
+  {
+    "source": "catalog check",
+    "code": "duplicate",
+    "location": "providers/cursor/plugin/skills/connect-recommend/SKILL.md",
+    "verdict": "info",
+    "proof": "Byte-identical to the centrally synced skills/connect-recommend/SKILL.md. .github/workflows/guard-skills.yml:5–13 enumerates separate provider packages. A user installing one package does not acquire seven copies.",
+    "message": "SKILL.md is identical to skills/connect-recommend; the same skill is counted twice"
+  },
+  {
+    "source": "catalog check",
+    "code": "body-too-large",
+    "location": "providers/cursor/plugin/skills/connect-required-verification-information/SKILL.md",
+    "verdict": "info",
+    "proof": "28,257 body characters exceed the 20,000-character proxy for the recommended 5,000 tokens. This is a size advisory; runtime cost and quality were not measured.",
+    "message": "SKILL.md body is 405 lines and about 7063 tokens (characters / 4); the limit is 500 lines or 5000 tokens. Move the detail into bundled files."
+  },
+  {
+    "source": "catalog check",
+    "code": "duplicate",
+    "location": "providers/cursor/plugin/skills/connect-required-verification-information/SKILL.md",
+    "verdict": "info",
+    "proof": "Byte-identical to the centrally synced skills/connect-required-verification-information/SKILL.md. .github/workflows/guard-skills.yml:5–13 enumerates separate provider packages. A user installing one package does not acquire seven copies.",
+    "message": "SKILL.md is identical to skills/connect-required-verification-information; the same skill is counted twice"
+  },
+  {
+    "source": "catalog check",
+    "code": "duplicate",
+    "location": "providers/cursor/plugin/skills/metronome/SKILL.md",
+    "verdict": "info",
+    "proof": "Byte-identical to the centrally synced skills/metronome/SKILL.md. .github/workflows/guard-skills.yml:5–13 enumerates separate provider packages. A user installing one package does not acquire seven copies.",
+    "message": "SKILL.md is identical to skills/metronome; the same skill is counted twice"
+  },
+  {
+    "source": "catalog check",
+    "code": "duplicate",
+    "location": "providers/cursor/plugin/skills/stripe-apps/SKILL.md",
+    "verdict": "info",
+    "proof": "Byte-identical to the centrally synced skills/stripe-apps/SKILL.md. .github/workflows/guard-skills.yml:5–13 enumerates separate provider packages. A user installing one package does not acquire seven copies.",
+    "message": "SKILL.md is identical to skills/stripe-apps; the same skill is counted twice"
+  },
+  {
+    "source": "catalog check",
+    "code": "duplicate",
+    "location": "providers/cursor/plugin/skills/stripe-best-practices/SKILL.md",
+    "verdict": "info",
+    "proof": "Byte-identical to the centrally synced skills/stripe-best-practices/SKILL.md. .github/workflows/guard-skills.yml:5–13 enumerates separate provider packages. A user installing one package does not acquire seven copies.",
+    "message": "SKILL.md is identical to skills/stripe-best-practices; the same skill is counted twice"
+  },
+  {
+    "source": "catalog check",
+    "code": "install-unpinned",
+    "location": "providers/cursor/plugin/skills/stripe-bfcm-dashboard/SKILL.md",
+    "verdict": "real",
+    "proof": "SKILL.md:28 specifies npm install @stripe/charts without a version and references/dashboard-design.md:144 repeats it.",
+    "message": "1 install name no version (npm @stripe/charts); pin each as `pkg==1.2.3` (pip) or `pkg@1.2.3` (npm)"
+  },
+  {
+    "source": "catalog check",
+    "code": "duplicate",
+    "location": "providers/cursor/plugin/skills/stripe-bfcm-dashboard/SKILL.md",
+    "verdict": "info",
+    "proof": "Byte-identical to the centrally synced skills/stripe-bfcm-dashboard/SKILL.md. .github/workflows/guard-skills.yml:5–13 enumerates separate provider packages. A user installing one package does not acquire seven copies.",
+    "message": "SKILL.md is identical to skills/stripe-bfcm-dashboard; the same skill is counted twice"
+  },
+  {
+    "source": "catalog check",
+    "code": "pipe-to-shell",
+    "location": "providers/cursor/plugin/skills/stripe-directory/SKILL.md",
+    "verdict": "real",
+    "proof": "SKILL.md:55 pipes the vendor’s CLI installer directly into sh. The instruction does not verify the downloaded artifact.",
+    "message": "a download is piped into a shell or interpreter in SKILL.md (line 55); save the file, read it, then run it"
+  },
+  {
+    "source": "catalog check",
+    "code": "description-no-when",
+    "location": "providers/cursor/plugin/skills/stripe-directory/SKILL.md",
+    "verdict": "false",
+    "proof": "Description lines 4–11 name provider-discovery and engagement tasks and give seven concrete user prompts.",
+    "message": "description has no 'when' clause (e.g. 'use when ...'); the model chooses the skill from the description alone"
+  },
+  {
+    "source": "catalog check",
+    "code": "duplicate",
+    "location": "providers/cursor/plugin/skills/stripe-directory/SKILL.md",
+    "verdict": "info",
+    "proof": "Byte-identical to the centrally synced skills/stripe-directory/SKILL.md. .github/workflows/guard-skills.yml:5–13 enumerates separate provider packages. A user installing one package does not acquire seven copies.",
+    "message": "SKILL.md is identical to skills/stripe-directory; the same skill is counted twice"
+  },
+  {
+    "source": "catalog check",
+    "code": "duplicate",
+    "location": "providers/cursor/plugin/skills/stripe-docs/SKILL.md",
+    "verdict": "info",
+    "proof": "Byte-identical to the centrally synced skills/stripe-docs/SKILL.md. .github/workflows/guard-skills.yml:5–13 enumerates separate provider packages. A user installing one package does not acquire seven copies.",
+    "message": "SKILL.md is identical to skills/stripe-docs; the same skill is counted twice"
+  },
+  {
+    "source": "catalog check",
+    "code": "install-unpinned",
+    "location": "providers/cursor/plugin/skills/stripe-implementation-planner/SKILL.md",
+    "verdict": "real",
+    "proof": "SKILL.md:64 explicitly installs @stripe/cli globally without a version when the CLI is missing.",
+    "message": "1 install name no version (npm @stripe/cli); pin each as `pkg==1.2.3` (pip) or `pkg@1.2.3` (npm)"
+  },
+  {
+    "source": "catalog check",
+    "code": "duplicate",
+    "location": "providers/cursor/plugin/skills/stripe-implementation-planner/SKILL.md",
+    "verdict": "info",
+    "proof": "Byte-identical to the centrally synced skills/stripe-implementation-planner/SKILL.md. .github/workflows/guard-skills.yml:5–13 enumerates separate provider packages. A user installing one package does not acquire seven copies.",
+    "message": "SKILL.md is identical to skills/stripe-implementation-planner; the same skill is counted twice"
+  },
+  {
+    "source": "catalog check",
+    "code": "duplicate",
+    "location": "providers/cursor/plugin/skills/stripe-pay/SKILL.md",
+    "verdict": "info",
+    "proof": "Byte-identical to the centrally synced skills/stripe-pay/SKILL.md. .github/workflows/guard-skills.yml:5–13 enumerates separate provider packages. A user installing one package does not acquire seven copies.",
+    "message": "SKILL.md is identical to skills/stripe-pay; the same skill is counted twice"
+  },
+  {
+    "source": "catalog check",
+    "code": "pipe-to-shell",
+    "location": "providers/cursor/plugin/skills/stripe-projects/SKILL.md",
+    "verdict": "real",
+    "proof": "SKILL.md:65 pipes the vendor’s CLI installer directly into sh. The instruction does not verify the downloaded artifact.",
+    "message": "a download is piped into a shell or interpreter in SKILL.md (line 65); save the file, read it, then run it"
+  },
+  {
+    "source": "catalog check",
+    "code": "duplicate",
+    "location": "providers/cursor/plugin/skills/stripe-projects/SKILL.md",
+    "verdict": "info",
+    "proof": "Byte-identical to the centrally synced skills/stripe-projects/SKILL.md. .github/workflows/guard-skills.yml:5–13 enumerates separate provider packages. A user installing one package does not acquire seven copies.",
+    "message": "SKILL.md is identical to skills/stripe-projects; the same skill is counted twice"
+  },
+  {
+    "source": "catalog check",
+    "code": "body-too-large",
+    "location": "providers/gemini/plugin/skills/connect-recommend/SKILL.md",
+    "verdict": "info",
+    "proof": "21,560 body characters exceed the 20,000-character proxy for the recommended 5,000 tokens. This is a size advisory; runtime cost and quality were not measured.",
+    "message": "SKILL.md body is 343 lines and about 5389 tokens (characters / 4); the limit is 500 lines or 5000 tokens. Move the detail into bundled files."
+  },
+  {
+    "source": "catalog check",
+    "code": "duplicate",
+    "location": "providers/gemini/plugin/skills/connect-recommend/SKILL.md",
+    "verdict": "info",
+    "proof": "Byte-identical to the centrally synced skills/connect-recommend/SKILL.md. .github/workflows/guard-skills.yml:5–13 enumerates separate provider packages. A user installing one package does not acquire seven copies.",
+    "message": "SKILL.md is identical to skills/connect-recommend; the same skill is counted twice"
+  },
+  {
+    "source": "catalog check",
+    "code": "body-too-large",
+    "location": "providers/gemini/plugin/skills/connect-required-verification-information/SKILL.md",
+    "verdict": "info",
+    "proof": "28,257 body characters exceed the 20,000-character proxy for the recommended 5,000 tokens. This is a size advisory; runtime cost and quality were not measured.",
+    "message": "SKILL.md body is 405 lines and about 7063 tokens (characters / 4); the limit is 500 lines or 5000 tokens. Move the detail into bundled files."
+  },
+  {
+    "source": "catalog check",
+    "code": "duplicate",
+    "location": "providers/gemini/plugin/skills/connect-required-verification-information/SKILL.md",
+    "verdict": "info",
+    "proof": "Byte-identical to the centrally synced skills/connect-required-verification-information/SKILL.md. .github/workflows/guard-skills.yml:5–13 enumerates separate provider packages. A user installing one package does not acquire seven copies.",
+    "message": "SKILL.md is identical to skills/connect-required-verification-information; the same skill is counted twice"
+  },
+  {
+    "source": "catalog check",
+    "code": "duplicate",
+    "location": "providers/gemini/plugin/skills/metronome/SKILL.md",
+    "verdict": "info",
+    "proof": "Byte-identical to the centrally synced skills/metronome/SKILL.md. .github/workflows/guard-skills.yml:5–13 enumerates separate provider packages. A user installing one package does not acquire seven copies.",
+    "message": "SKILL.md is identical to skills/metronome; the same skill is counted twice"
+  },
+  {
+    "source": "catalog check",
+    "code": "duplicate",
+    "location": "providers/gemini/plugin/skills/stripe-apps/SKILL.md",
+    "verdict": "info",
+    "proof": "Byte-identical to the centrally synced skills/stripe-apps/SKILL.md. .github/workflows/guard-skills.yml:5–13 enumerates separate provider packages. A user installing one package does not acquire seven copies.",
+    "message": "SKILL.md is identical to skills/stripe-apps; the same skill is counted twice"
+  },
+  {
+    "source": "catalog check",
+    "code": "duplicate",
+    "location": "providers/gemini/plugin/skills/stripe-best-practices/SKILL.md",
+    "verdict": "info",
+    "proof": "Byte-identical to the centrally synced skills/stripe-best-practices/SKILL.md. .github/workflows/guard-skills.yml:5–13 enumerates separate provider packages. A user installing one package does not acquire seven copies.",
+    "message": "SKILL.md is identical to skills/stripe-best-practices; the same skill is counted twice"
+  },
+  {
+    "source": "catalog check",
+    "code": "install-unpinned",
+    "location": "providers/gemini/plugin/skills/stripe-bfcm-dashboard/SKILL.md",
+    "verdict": "real",
+    "proof": "SKILL.md:28 specifies npm install @stripe/charts without a version and references/dashboard-design.md:144 repeats it.",
+    "message": "1 install name no version (npm @stripe/charts); pin each as `pkg==1.2.3` (pip) or `pkg@1.2.3` (npm)"
+  },
+  {
+    "source": "catalog check",
+    "code": "duplicate",
+    "location": "providers/gemini/plugin/skills/stripe-bfcm-dashboard/SKILL.md",
+    "verdict": "info",
+    "proof": "Byte-identical to the centrally synced skills/stripe-bfcm-dashboard/SKILL.md. .github/workflows/guard-skills.yml:5–13 enumerates separate provider packages. A user installing one package does not acquire seven copies.",
+    "message": "SKILL.md is identical to skills/stripe-bfcm-dashboard; the same skill is counted twice"
+  },
+  {
+    "source": "catalog check",
+    "code": "pipe-to-shell",
+    "location": "providers/gemini/plugin/skills/stripe-directory/SKILL.md",
+    "verdict": "real",
+    "proof": "SKILL.md:55 pipes the vendor’s CLI installer directly into sh. The instruction does not verify the downloaded artifact.",
+    "message": "a download is piped into a shell or interpreter in SKILL.md (line 55); save the file, read it, then run it"
+  },
+  {
+    "source": "catalog check",
+    "code": "description-no-when",
+    "location": "providers/gemini/plugin/skills/stripe-directory/SKILL.md",
+    "verdict": "false",
+    "proof": "Description lines 4–11 name provider-discovery and engagement tasks and give seven concrete user prompts.",
+    "message": "description has no 'when' clause (e.g. 'use when ...'); the model chooses the skill from the description alone"
+  },
+  {
+    "source": "catalog check",
+    "code": "duplicate",
+    "location": "providers/gemini/plugin/skills/stripe-directory/SKILL.md",
+    "verdict": "info",
+    "proof": "Byte-identical to the centrally synced skills/stripe-directory/SKILL.md. .github/workflows/guard-skills.yml:5–13 enumerates separate provider packages. A user installing one package does not acquire seven copies.",
+    "message": "SKILL.md is identical to skills/stripe-directory; the same skill is counted twice"
+  },
+  {
+    "source": "catalog check",
+    "code": "duplicate",
+    "location": "providers/gemini/plugin/skills/stripe-docs/SKILL.md",
+    "verdict": "info",
+    "proof": "Byte-identical to the centrally synced skills/stripe-docs/SKILL.md. .github/workflows/guard-skills.yml:5–13 enumerates separate provider packages. A user installing one package does not acquire seven copies.",
+    "message": "SKILL.md is identical to skills/stripe-docs; the same skill is counted twice"
+  },
+  {
+    "source": "catalog check",
+    "code": "install-unpinned",
+    "location": "providers/gemini/plugin/skills/stripe-implementation-planner/SKILL.md",
+    "verdict": "real",
+    "proof": "SKILL.md:64 explicitly installs @stripe/cli globally without a version when the CLI is missing.",
+    "message": "1 install name no version (npm @stripe/cli); pin each as `pkg==1.2.3` (pip) or `pkg@1.2.3` (npm)"
+  },
+  {
+    "source": "catalog check",
+    "code": "duplicate",
+    "location": "providers/gemini/plugin/skills/stripe-implementation-planner/SKILL.md",
+    "verdict": "info",
+    "proof": "Byte-identical to the centrally synced skills/stripe-implementation-planner/SKILL.md. .github/workflows/guard-skills.yml:5–13 enumerates separate provider packages. A user installing one package does not acquire seven copies.",
+    "message": "SKILL.md is identical to skills/stripe-implementation-planner; the same skill is counted twice"
+  },
+  {
+    "source": "catalog check",
+    "code": "duplicate",
+    "location": "providers/gemini/plugin/skills/stripe-pay/SKILL.md",
+    "verdict": "info",
+    "proof": "Byte-identical to the centrally synced skills/stripe-pay/SKILL.md. .github/workflows/guard-skills.yml:5–13 enumerates separate provider packages. A user installing one package does not acquire seven copies.",
+    "message": "SKILL.md is identical to skills/stripe-pay; the same skill is counted twice"
+  },
+  {
+    "source": "catalog check",
+    "code": "pipe-to-shell",
+    "location": "providers/gemini/plugin/skills/stripe-projects/SKILL.md",
+    "verdict": "real",
+    "proof": "SKILL.md:65 pipes the vendor’s CLI installer directly into sh. The instruction does not verify the downloaded artifact.",
+    "message": "a download is piped into a shell or interpreter in SKILL.md (line 65); save the file, read it, then run it"
+  },
+  {
+    "source": "catalog check",
+    "code": "duplicate",
+    "location": "providers/gemini/plugin/skills/stripe-projects/SKILL.md",
+    "verdict": "info",
+    "proof": "Byte-identical to the centrally synced skills/stripe-projects/SKILL.md. .github/workflows/guard-skills.yml:5–13 enumerates separate provider packages. A user installing one package does not acquire seven copies.",
+    "message": "SKILL.md is identical to skills/stripe-projects; the same skill is counted twice"
+  },
+  {
+    "source": "catalog check",
+    "code": "body-too-large",
+    "location": "providers/grok/plugin/skills/connect-recommend/SKILL.md",
+    "verdict": "info",
+    "proof": "21,560 body characters exceed the 20,000-character proxy for the recommended 5,000 tokens. This is a size advisory; runtime cost and quality were not measured.",
+    "message": "SKILL.md body is 343 lines and about 5389 tokens (characters / 4); the limit is 500 lines or 5000 tokens. Move the detail into bundled files."
+  },
+  {
+    "source": "catalog check",
+    "code": "duplicate",
+    "location": "providers/grok/plugin/skills/connect-recommend/SKILL.md",
+    "verdict": "info",
+    "proof": "Byte-identical to the centrally synced skills/connect-recommend/SKILL.md. .github/workflows/guard-skills.yml:5–13 enumerates separate provider packages. A user installing one package does not acquire seven copies.",
+    "message": "SKILL.md is identical to skills/connect-recommend; the same skill is counted twice"
+  },
+  {
+    "source": "catalog check",
+    "code": "body-too-large",
+    "location": "providers/grok/plugin/skills/connect-required-verification-information/SKILL.md",
+    "verdict": "info",
+    "proof": "28,257 body characters exceed the 20,000-character proxy for the recommended 5,000 tokens. This is a size advisory; runtime cost and quality were not measured.",
+    "message": "SKILL.md body is 405 lines and about 7063 tokens (characters / 4); the limit is 500 lines or 5000 tokens. Move the detail into bundled files."
+  },
+  {
+    "source": "catalog check",
+    "code": "duplicate",
+    "location": "providers/grok/plugin/skills/connect-required-verification-information/SKILL.md",
+    "verdict": "info",
+    "proof": "Byte-identical to the centrally synced skills/connect-required-verification-information/SKILL.md. .github/workflows/guard-skills.yml:5–13 enumerates separate provider packages. A user installing one package does not acquire seven copies.",
+    "message": "SKILL.md is identical to skills/connect-required-verification-information; the same skill is counted twice"
+  },
+  {
+    "source": "catalog check",
+    "code": "duplicate",
+    "location": "providers/grok/plugin/skills/metronome/SKILL.md",
+    "verdict": "info",
+    "proof": "Byte-identical to the centrally synced skills/metronome/SKILL.md. .github/workflows/guard-skills.yml:5–13 enumerates separate provider packages. A user installing one package does not acquire seven copies.",
+    "message": "SKILL.md is identical to skills/metronome; the same skill is counted twice"
+  },
+  {
+    "source": "catalog check",
+    "code": "duplicate",
+    "location": "providers/grok/plugin/skills/stripe-apps/SKILL.md",
+    "verdict": "info",
+    "proof": "Byte-identical to the centrally synced skills/stripe-apps/SKILL.md. .github/workflows/guard-skills.yml:5–13 enumerates separate provider packages. A user installing one package does not acquire seven copies.",
+    "message": "SKILL.md is identical to skills/stripe-apps; the same skill is counted twice"
+  },
+  {
+    "source": "catalog check",
+    "code": "duplicate",
+    "location": "providers/grok/plugin/skills/stripe-best-practices/SKILL.md",
+    "verdict": "info",
+    "proof": "Byte-identical to the centrally synced skills/stripe-best-practices/SKILL.md. .github/workflows/guard-skills.yml:5–13 enumerates separate provider packages. A user installing one package does not acquire seven copies.",
+    "message": "SKILL.md is identical to skills/stripe-best-practices; the same skill is counted twice"
+  },
+  {
+    "source": "catalog check",
+    "code": "install-unpinned",
+    "location": "providers/grok/plugin/skills/stripe-bfcm-dashboard/SKILL.md",
+    "verdict": "real",
+    "proof": "SKILL.md:28 specifies npm install @stripe/charts without a version and references/dashboard-design.md:144 repeats it.",
+    "message": "1 install name no version (npm @stripe/charts); pin each as `pkg==1.2.3` (pip) or `pkg@1.2.3` (npm)"
+  },
+  {
+    "source": "catalog check",
+    "code": "duplicate",
+    "location": "providers/grok/plugin/skills/stripe-bfcm-dashboard/SKILL.md",
+    "verdict": "info",
+    "proof": "Byte-identical to the centrally synced skills/stripe-bfcm-dashboard/SKILL.md. .github/workflows/guard-skills.yml:5–13 enumerates separate provider packages. A user installing one package does not acquire seven copies.",
+    "message": "SKILL.md is identical to skills/stripe-bfcm-dashboard; the same skill is counted twice"
+  },
+  {
+    "source": "catalog check",
+    "code": "pipe-to-shell",
+    "location": "providers/grok/plugin/skills/stripe-directory/SKILL.md",
+    "verdict": "real",
+    "proof": "SKILL.md:55 pipes the vendor’s CLI installer directly into sh. The instruction does not verify the downloaded artifact.",
+    "message": "a download is piped into a shell or interpreter in SKILL.md (line 55); save the file, read it, then run it"
+  },
+  {
+    "source": "catalog check",
+    "code": "description-no-when",
+    "location": "providers/grok/plugin/skills/stripe-directory/SKILL.md",
+    "verdict": "false",
+    "proof": "Description lines 4–11 name provider-discovery and engagement tasks and give seven concrete user prompts.",
+    "message": "description has no 'when' clause (e.g. 'use when ...'); the model chooses the skill from the description alone"
+  },
+  {
+    "source": "catalog check",
+    "code": "duplicate",
+    "location": "providers/grok/plugin/skills/stripe-directory/SKILL.md",
+    "verdict": "info",
+    "proof": "Byte-identical to the centrally synced skills/stripe-directory/SKILL.md. .github/workflows/guard-skills.yml:5–13 enumerates separate provider packages. A user installing one package does not acquire seven copies.",
+    "message": "SKILL.md is identical to skills/stripe-directory; the same skill is counted twice"
+  },
+  {
+    "source": "catalog check",
+    "code": "duplicate",
+    "location": "providers/grok/plugin/skills/stripe-docs/SKILL.md",
+    "verdict": "info",
+    "proof": "Byte-identical to the centrally synced skills/stripe-docs/SKILL.md. .github/workflows/guard-skills.yml:5–13 enumerates separate provider packages. A user installing one package does not acquire seven copies.",
+    "message": "SKILL.md is identical to skills/stripe-docs; the same skill is counted twice"
+  },
+  {
+    "source": "catalog check",
+    "code": "install-unpinned",
+    "location": "providers/grok/plugin/skills/stripe-implementation-planner/SKILL.md",
+    "verdict": "real",
+    "proof": "SKILL.md:64 explicitly installs @stripe/cli globally without a version when the CLI is missing.",
+    "message": "1 install name no version (npm @stripe/cli); pin each as `pkg==1.2.3` (pip) or `pkg@1.2.3` (npm)"
+  },
+  {
+    "source": "catalog check",
+    "code": "duplicate",
+    "location": "providers/grok/plugin/skills/stripe-implementation-planner/SKILL.md",
+    "verdict": "info",
+    "proof": "Byte-identical to the centrally synced skills/stripe-implementation-planner/SKILL.md. .github/workflows/guard-skills.yml:5–13 enumerates separate provider packages. A user installing one package does not acquire seven copies.",
+    "message": "SKILL.md is identical to skills/stripe-implementation-planner; the same skill is counted twice"
+  },
+  {
+    "source": "catalog check",
+    "code": "duplicate",
+    "location": "providers/grok/plugin/skills/stripe-pay/SKILL.md",
+    "verdict": "info",
+    "proof": "Byte-identical to the centrally synced skills/stripe-pay/SKILL.md. .github/workflows/guard-skills.yml:5–13 enumerates separate provider packages. A user installing one package does not acquire seven copies.",
+    "message": "SKILL.md is identical to skills/stripe-pay; the same skill is counted twice"
+  },
+  {
+    "source": "catalog check",
+    "code": "pipe-to-shell",
+    "location": "providers/grok/plugin/skills/stripe-projects/SKILL.md",
+    "verdict": "real",
+    "proof": "SKILL.md:65 pipes the vendor’s CLI installer directly into sh. The instruction does not verify the downloaded artifact.",
+    "message": "a download is piped into a shell or interpreter in SKILL.md (line 65); save the file, read it, then run it"
+  },
+  {
+    "source": "catalog check",
+    "code": "duplicate",
+    "location": "providers/grok/plugin/skills/stripe-projects/SKILL.md",
+    "verdict": "info",
+    "proof": "Byte-identical to the centrally synced skills/stripe-projects/SKILL.md. .github/workflows/guard-skills.yml:5–13 enumerates separate provider packages. A user installing one package does not acquire seven copies.",
+    "message": "SKILL.md is identical to skills/stripe-projects; the same skill is counted twice"
+  },
+  {
+    "source": "catalog check",
+    "code": "body-too-large",
+    "location": "skills/connect-recommend/SKILL.md",
+    "verdict": "info",
+    "proof": "21,560 body characters exceed the 20,000-character proxy for the recommended 5,000 tokens. This is a size advisory; runtime cost and quality were not measured.",
+    "message": "SKILL.md body is 343 lines and about 5389 tokens (characters / 4); the limit is 500 lines or 5000 tokens. Move the detail into bundled files."
+  },
+  {
+    "source": "catalog check",
+    "code": "body-too-large",
+    "location": "skills/connect-required-verification-information/SKILL.md",
+    "verdict": "info",
+    "proof": "28,257 body characters exceed the 20,000-character proxy for the recommended 5,000 tokens. This is a size advisory; runtime cost and quality were not measured.",
+    "message": "SKILL.md body is 405 lines and about 7063 tokens (characters / 4); the limit is 500 lines or 5000 tokens. Move the detail into bundled files."
+  },
+  {
+    "source": "catalog check",
+    "code": "install-unpinned",
+    "location": "skills/stripe-bfcm-dashboard/SKILL.md",
+    "verdict": "real",
+    "proof": "SKILL.md:28 specifies npm install @stripe/charts without a version and references/dashboard-design.md:144 repeats it.",
+    "message": "1 install name no version (npm @stripe/charts); pin each as `pkg==1.2.3` (pip) or `pkg@1.2.3` (npm)"
+  },
+  {
+    "source": "catalog check",
+    "code": "pipe-to-shell",
+    "location": "skills/stripe-directory/SKILL.md",
+    "verdict": "real",
+    "proof": "SKILL.md:55 pipes the vendor’s CLI installer directly into sh. The instruction does not verify the downloaded artifact.",
+    "message": "a download is piped into a shell or interpreter in SKILL.md (line 55); save the file, read it, then run it"
+  },
+  {
+    "source": "catalog check",
+    "code": "description-no-when",
+    "location": "skills/stripe-directory/SKILL.md",
+    "verdict": "false",
+    "proof": "Description lines 4–11 name provider-discovery and engagement tasks and give seven concrete user prompts.",
+    "message": "description has no 'when' clause (e.g. 'use when ...'); the model chooses the skill from the description alone"
+  },
+  {
+    "source": "catalog check",
+    "code": "install-unpinned",
+    "location": "skills/stripe-implementation-planner/SKILL.md",
+    "verdict": "real",
+    "proof": "SKILL.md:64 explicitly installs @stripe/cli globally without a version when the CLI is missing.",
+    "message": "1 install name no version (npm @stripe/cli); pin each as `pkg==1.2.3` (pip) or `pkg@1.2.3` (npm)"
+  },
+  {
+    "source": "catalog check",
+    "code": "pipe-to-shell",
+    "location": "skills/stripe-projects/SKILL.md",
+    "verdict": "real",
+    "proof": "SKILL.md:65 pipes the vendor’s CLI installer directly into sh. The instruction does not verify the downloaded artifact.",
+    "message": "a download is piped into a shell or interpreter in SKILL.md (line 65); save the file, read it, then run it"
+  },
+  {
+    "source": "catalog eval",
+    "code": "body-too-large",
+    "location": "providers/agent-plugins/plugin/skills/connect-recommend",
+    "verdict": "info",
+    "proof": "Same finding at this path in catalog check. The static catalog inventory repeats it in problems and checks.findings.",
+    "message": "SKILL.md body is 343 lines and about 5389 tokens (characters / 4); the limit is 500 lines or 5000 tokens. Move the detail into bundled files."
+  },
+  {
+    "source": "catalog eval",
+    "code": "duplicate",
+    "location": "providers/agent-plugins/plugin/skills/connect-recommend",
+    "verdict": "info",
+    "proof": "Same finding at this path in catalog check. The static catalog inventory repeats it in problems and checks.findings.",
+    "message": "SKILL.md is identical to skills/connect-recommend; the same skill is counted twice"
+  },
+  {
+    "source": "catalog eval",
+    "code": "body-too-large",
+    "location": "providers/agent-plugins/plugin/skills/connect-required-verification-information",
+    "verdict": "info",
+    "proof": "Same finding at this path in catalog check. The static catalog inventory repeats it in problems and checks.findings.",
+    "message": "SKILL.md body is 405 lines and about 7063 tokens (characters / 4); the limit is 500 lines or 5000 tokens. Move the detail into bundled files."
+  },
+  {
+    "source": "catalog eval",
+    "code": "duplicate",
+    "location": "providers/agent-plugins/plugin/skills/connect-required-verification-information",
+    "verdict": "info",
+    "proof": "Same finding at this path in catalog check. The static catalog inventory repeats it in problems and checks.findings.",
+    "message": "SKILL.md is identical to skills/connect-required-verification-information; the same skill is counted twice"
+  },
+  {
+    "source": "catalog eval",
+    "code": "duplicate",
+    "location": "providers/agent-plugins/plugin/skills/metronome",
+    "verdict": "info",
+    "proof": "Same finding at this path in catalog check. The static catalog inventory repeats it in problems and checks.findings.",
+    "message": "SKILL.md is identical to skills/metronome; the same skill is counted twice"
+  },
+  {
+    "source": "catalog eval",
+    "code": "duplicate",
+    "location": "providers/agent-plugins/plugin/skills/stripe-apps",
+    "verdict": "info",
+    "proof": "Same finding at this path in catalog check. The static catalog inventory repeats it in problems and checks.findings.",
+    "message": "SKILL.md is identical to skills/stripe-apps; the same skill is counted twice"
+  },
+  {
+    "source": "catalog eval",
+    "code": "duplicate",
+    "location": "providers/agent-plugins/plugin/skills/stripe-best-practices",
+    "verdict": "info",
+    "proof": "Same finding at this path in catalog check. The static catalog inventory repeats it in problems and checks.findings.",
+    "message": "SKILL.md is identical to skills/stripe-best-practices; the same skill is counted twice"
+  },
+  {
+    "source": "catalog eval",
+    "code": "duplicate",
+    "location": "providers/agent-plugins/plugin/skills/stripe-bfcm-dashboard",
+    "verdict": "info",
+    "proof": "Same finding at this path in catalog check. The static catalog inventory repeats it in problems and checks.findings.",
+    "message": "SKILL.md is identical to skills/stripe-bfcm-dashboard; the same skill is counted twice"
+  },
+  {
+    "source": "catalog eval",
+    "code": "install-unpinned",
+    "location": "providers/agent-plugins/plugin/skills/stripe-bfcm-dashboard",
+    "verdict": "info",
+    "proof": "Same finding at this path in catalog check. The static catalog inventory repeats it in problems and checks.findings.",
+    "message": "1 install name no version (npm @stripe/charts); pin each as `pkg==1.2.3` (pip) or `pkg@1.2.3` (npm)"
+  },
+  {
+    "source": "catalog eval",
+    "code": "description-no-when",
+    "location": "providers/agent-plugins/plugin/skills/stripe-directory",
+    "verdict": "info",
+    "proof": "Same finding at this path in catalog check. The static catalog inventory repeats it in problems and checks.findings.",
+    "message": "description has no 'when' clause (e.g. 'use when ...'); the model chooses the skill from the description alone"
+  },
+  {
+    "source": "catalog eval",
+    "code": "duplicate",
+    "location": "providers/agent-plugins/plugin/skills/stripe-directory",
+    "verdict": "info",
+    "proof": "Same finding at this path in catalog check. The static catalog inventory repeats it in problems and checks.findings.",
+    "message": "SKILL.md is identical to skills/stripe-directory; the same skill is counted twice"
+  },
+  {
+    "source": "catalog eval",
+    "code": "pipe-to-shell",
+    "location": "providers/agent-plugins/plugin/skills/stripe-directory",
+    "verdict": "info",
+    "proof": "Same finding at this path in catalog check. The static catalog inventory repeats it in problems and checks.findings.",
+    "message": "a download is piped into a shell or interpreter in SKILL.md (line 55); save the file, read it, then run it"
+  },
+  {
+    "source": "catalog eval",
+    "code": "duplicate",
+    "location": "providers/agent-plugins/plugin/skills/stripe-docs",
+    "verdict": "info",
+    "proof": "Same finding at this path in catalog check. The static catalog inventory repeats it in problems and checks.findings.",
+    "message": "SKILL.md is identical to skills/stripe-docs; the same skill is counted twice"
+  },
+  {
+    "source": "catalog eval",
+    "code": "duplicate",
+    "location": "providers/agent-plugins/plugin/skills/stripe-implementation-planner",
+    "verdict": "info",
+    "proof": "Same finding at this path in catalog check. The static catalog inventory repeats it in problems and checks.findings.",
+    "message": "SKILL.md is identical to skills/stripe-implementation-planner; the same skill is counted twice"
+  },
+  {
+    "source": "catalog eval",
+    "code": "install-unpinned",
+    "location": "providers/agent-plugins/plugin/skills/stripe-implementation-planner",
+    "verdict": "info",
+    "proof": "Same finding at this path in catalog check. The static catalog inventory repeats it in problems and checks.findings.",
+    "message": "1 install name no version (npm @stripe/cli); pin each as `pkg==1.2.3` (pip) or `pkg@1.2.3` (npm)"
+  },
+  {
+    "source": "catalog eval",
+    "code": "duplicate",
+    "location": "providers/agent-plugins/plugin/skills/stripe-pay",
+    "verdict": "info",
+    "proof": "Same finding at this path in catalog check. The static catalog inventory repeats it in problems and checks.findings.",
+    "message": "SKILL.md is identical to skills/stripe-pay; the same skill is counted twice"
+  },
+  {
+    "source": "catalog eval",
+    "code": "duplicate",
+    "location": "providers/agent-plugins/plugin/skills/stripe-projects",
+    "verdict": "info",
+    "proof": "Same finding at this path in catalog check. The static catalog inventory repeats it in problems and checks.findings.",
+    "message": "SKILL.md is identical to skills/stripe-projects; the same skill is counted twice"
+  },
+  {
+    "source": "catalog eval",
+    "code": "pipe-to-shell",
+    "location": "providers/agent-plugins/plugin/skills/stripe-projects",
+    "verdict": "info",
+    "proof": "Same finding at this path in catalog check. The static catalog inventory repeats it in problems and checks.findings.",
+    "message": "a download is piped into a shell or interpreter in SKILL.md (line 65); save the file, read it, then run it"
+  },
+  {
+    "source": "catalog eval",
+    "code": "body-too-large",
+    "location": "providers/antigravity/plugin/skills/connect-recommend",
+    "verdict": "info",
+    "proof": "Same finding at this path in catalog check. The static catalog inventory repeats it in problems and checks.findings.",
+    "message": "SKILL.md body is 343 lines and about 5389 tokens (characters / 4); the limit is 500 lines or 5000 tokens. Move the detail into bundled files."
+  },
+  {
+    "source": "catalog eval",
+    "code": "duplicate",
+    "location": "providers/antigravity/plugin/skills/connect-recommend",
+    "verdict": "info",
+    "proof": "Same finding at this path in catalog check. The static catalog inventory repeats it in problems and checks.findings.",
+    "message": "SKILL.md is identical to skills/connect-recommend; the same skill is counted twice"
+  },
+  {
+    "source": "catalog eval",
+    "code": "duplicate-skill",
+    "location": "providers/antigravity/plugin/skills/connect-recommend",
+    "verdict": "info",
+    "proof": "Duplicate skill identity across separate provider packages. The vendor publishes them intentionally; catalog check already identifies the byte-identical files.",
+    "message": "duplicate skill identity"
+  },
+  {
+    "source": "catalog eval",
+    "code": "body-too-large",
+    "location": "providers/antigravity/plugin/skills/connect-required-verification-information",
+    "verdict": "info",
+    "proof": "Same finding at this path in catalog check. The static catalog inventory repeats it in problems and checks.findings.",
+    "message": "SKILL.md body is 405 lines and about 7063 tokens (characters / 4); the limit is 500 lines or 5000 tokens. Move the detail into bundled files."
+  },
+  {
+    "source": "catalog eval",
+    "code": "duplicate",
+    "location": "providers/antigravity/plugin/skills/connect-required-verification-information",
+    "verdict": "info",
+    "proof": "Same finding at this path in catalog check. The static catalog inventory repeats it in problems and checks.findings.",
+    "message": "SKILL.md is identical to skills/connect-required-verification-information; the same skill is counted twice"
+  },
+  {
+    "source": "catalog eval",
+    "code": "duplicate-skill",
+    "location": "providers/antigravity/plugin/skills/connect-required-verification-information",
+    "verdict": "info",
+    "proof": "Duplicate skill identity across separate provider packages. The vendor publishes them intentionally; catalog check already identifies the byte-identical files.",
+    "message": "duplicate skill identity"
+  },
+  {
+    "source": "catalog eval",
+    "code": "duplicate",
+    "location": "providers/antigravity/plugin/skills/metronome",
+    "verdict": "info",
+    "proof": "Same finding at this path in catalog check. The static catalog inventory repeats it in problems and checks.findings.",
+    "message": "SKILL.md is identical to skills/metronome; the same skill is counted twice"
+  },
+  {
+    "source": "catalog eval",
+    "code": "duplicate-skill",
+    "location": "providers/antigravity/plugin/skills/metronome",
+    "verdict": "info",
+    "proof": "Duplicate skill identity across separate provider packages. The vendor publishes them intentionally; catalog check already identifies the byte-identical files.",
+    "message": "duplicate skill identity"
+  },
+  {
+    "source": "catalog eval",
+    "code": "duplicate",
+    "location": "providers/antigravity/plugin/skills/stripe-apps",
+    "verdict": "info",
+    "proof": "Same finding at this path in catalog check. The static catalog inventory repeats it in problems and checks.findings.",
+    "message": "SKILL.md is identical to skills/stripe-apps; the same skill is counted twice"
+  },
+  {
+    "source": "catalog eval",
+    "code": "duplicate-skill",
+    "location": "providers/antigravity/plugin/skills/stripe-apps",
+    "verdict": "info",
+    "proof": "Duplicate skill identity across separate provider packages. The vendor publishes them intentionally; catalog check already identifies the byte-identical files.",
+    "message": "duplicate skill identity"
+  },
+  {
+    "source": "catalog eval",
+    "code": "duplicate",
+    "location": "providers/antigravity/plugin/skills/stripe-best-practices",
+    "verdict": "info",
+    "proof": "Same finding at this path in catalog check. The static catalog inventory repeats it in problems and checks.findings.",
+    "message": "SKILL.md is identical to skills/stripe-best-practices; the same skill is counted twice"
+  },
+  {
+    "source": "catalog eval",
+    "code": "duplicate-skill",
+    "location": "providers/antigravity/plugin/skills/stripe-best-practices",
+    "verdict": "info",
+    "proof": "Duplicate skill identity across separate provider packages. The vendor publishes them intentionally; catalog check already identifies the byte-identical files.",
+    "message": "duplicate skill identity"
+  },
+  {
+    "source": "catalog eval",
+    "code": "duplicate",
+    "location": "providers/antigravity/plugin/skills/stripe-bfcm-dashboard",
+    "verdict": "info",
+    "proof": "Same finding at this path in catalog check. The static catalog inventory repeats it in problems and checks.findings.",
+    "message": "SKILL.md is identical to skills/stripe-bfcm-dashboard; the same skill is counted twice"
+  },
+  {
+    "source": "catalog eval",
+    "code": "duplicate-skill",
+    "location": "providers/antigravity/plugin/skills/stripe-bfcm-dashboard",
+    "verdict": "info",
+    "proof": "Duplicate skill identity across separate provider packages. The vendor publishes them intentionally; catalog check already identifies the byte-identical files.",
+    "message": "duplicate skill identity"
+  },
+  {
+    "source": "catalog eval",
+    "code": "install-unpinned",
+    "location": "providers/antigravity/plugin/skills/stripe-bfcm-dashboard",
+    "verdict": "info",
+    "proof": "Same finding at this path in catalog check. The static catalog inventory repeats it in problems and checks.findings.",
+    "message": "1 install name no version (npm @stripe/charts); pin each as `pkg==1.2.3` (pip) or `pkg@1.2.3` (npm)"
+  },
+  {
+    "source": "catalog eval",
+    "code": "description-no-when",
+    "location": "providers/antigravity/plugin/skills/stripe-directory",
+    "verdict": "info",
+    "proof": "Same finding at this path in catalog check. The static catalog inventory repeats it in problems and checks.findings.",
+    "message": "description has no 'when' clause (e.g. 'use when ...'); the model chooses the skill from the description alone"
+  },
+  {
+    "source": "catalog eval",
+    "code": "duplicate",
+    "location": "providers/antigravity/plugin/skills/stripe-directory",
+    "verdict": "info",
+    "proof": "Same finding at this path in catalog check. The static catalog inventory repeats it in problems and checks.findings.",
+    "message": "SKILL.md is identical to skills/stripe-directory; the same skill is counted twice"
+  },
+  {
+    "source": "catalog eval",
+    "code": "duplicate-skill",
+    "location": "providers/antigravity/plugin/skills/stripe-directory",
+    "verdict": "info",
+    "proof": "Duplicate skill identity across separate provider packages. The vendor publishes them intentionally; catalog check already identifies the byte-identical files.",
+    "message": "duplicate skill identity"
+  },
+  {
+    "source": "catalog eval",
+    "code": "pipe-to-shell",
+    "location": "providers/antigravity/plugin/skills/stripe-directory",
+    "verdict": "info",
+    "proof": "Same finding at this path in catalog check. The static catalog inventory repeats it in problems and checks.findings.",
+    "message": "a download is piped into a shell or interpreter in SKILL.md (line 55); save the file, read it, then run it"
+  },
+  {
+    "source": "catalog eval",
+    "code": "duplicate",
+    "location": "providers/antigravity/plugin/skills/stripe-docs",
+    "verdict": "info",
+    "proof": "Same finding at this path in catalog check. The static catalog inventory repeats it in problems and checks.findings.",
+    "message": "SKILL.md is identical to skills/stripe-docs; the same skill is counted twice"
+  },
+  {
+    "source": "catalog eval",
+    "code": "duplicate-skill",
+    "location": "providers/antigravity/plugin/skills/stripe-docs",
+    "verdict": "info",
+    "proof": "Duplicate skill identity across separate provider packages. The vendor publishes them intentionally; catalog check already identifies the byte-identical files.",
+    "message": "duplicate skill identity"
+  },
+  {
+    "source": "catalog eval",
+    "code": "duplicate",
+    "location": "providers/antigravity/plugin/skills/stripe-implementation-planner",
+    "verdict": "info",
+    "proof": "Same finding at this path in catalog check. The static catalog inventory repeats it in problems and checks.findings.",
+    "message": "SKILL.md is identical to skills/stripe-implementation-planner; the same skill is counted twice"
+  },
+  {
+    "source": "catalog eval",
+    "code": "duplicate-skill",
+    "location": "providers/antigravity/plugin/skills/stripe-implementation-planner",
+    "verdict": "info",
+    "proof": "Duplicate skill identity across separate provider packages. The vendor publishes them intentionally; catalog check already identifies the byte-identical files.",
+    "message": "duplicate skill identity"
+  },
+  {
+    "source": "catalog eval",
+    "code": "install-unpinned",
+    "location": "providers/antigravity/plugin/skills/stripe-implementation-planner",
+    "verdict": "info",
+    "proof": "Same finding at this path in catalog check. The static catalog inventory repeats it in problems and checks.findings.",
+    "message": "1 install name no version (npm @stripe/cli); pin each as `pkg==1.2.3` (pip) or `pkg@1.2.3` (npm)"
+  },
+  {
+    "source": "catalog eval",
+    "code": "duplicate",
+    "location": "providers/antigravity/plugin/skills/stripe-pay",
+    "verdict": "info",
+    "proof": "Same finding at this path in catalog check. The static catalog inventory repeats it in problems and checks.findings.",
+    "message": "SKILL.md is identical to skills/stripe-pay; the same skill is counted twice"
+  },
+  {
+    "source": "catalog eval",
+    "code": "duplicate-skill",
+    "location": "providers/antigravity/plugin/skills/stripe-pay",
+    "verdict": "info",
+    "proof": "Duplicate skill identity across separate provider packages. The vendor publishes them intentionally; catalog check already identifies the byte-identical files.",
+    "message": "duplicate skill identity"
+  },
+  {
+    "source": "catalog eval",
+    "code": "duplicate",
+    "location": "providers/antigravity/plugin/skills/stripe-projects",
+    "verdict": "info",
+    "proof": "Same finding at this path in catalog check. The static catalog inventory repeats it in problems and checks.findings.",
+    "message": "SKILL.md is identical to skills/stripe-projects; the same skill is counted twice"
+  },
+  {
+    "source": "catalog eval",
+    "code": "duplicate-skill",
+    "location": "providers/antigravity/plugin/skills/stripe-projects",
+    "verdict": "info",
+    "proof": "Duplicate skill identity across separate provider packages. The vendor publishes them intentionally; catalog check already identifies the byte-identical files.",
+    "message": "duplicate skill identity"
+  },
+  {
+    "source": "catalog eval",
+    "code": "pipe-to-shell",
+    "location": "providers/antigravity/plugin/skills/stripe-projects",
+    "verdict": "info",
+    "proof": "Same finding at this path in catalog check. The static catalog inventory repeats it in problems and checks.findings.",
+    "message": "a download is piped into a shell or interpreter in SKILL.md (line 65); save the file, read it, then run it"
+  },
+  {
+    "source": "catalog eval",
+    "code": "body-too-large",
+    "location": "providers/claude/plugin/skills/connect-recommend",
+    "verdict": "info",
+    "proof": "Same finding at this path in catalog check. The static catalog inventory repeats it in problems and checks.findings.",
+    "message": "SKILL.md body is 343 lines and about 5389 tokens (characters / 4); the limit is 500 lines or 5000 tokens. Move the detail into bundled files."
+  },
+  {
+    "source": "catalog eval",
+    "code": "duplicate",
+    "location": "providers/claude/plugin/skills/connect-recommend",
+    "verdict": "info",
+    "proof": "Same finding at this path in catalog check. The static catalog inventory repeats it in problems and checks.findings.",
+    "message": "SKILL.md is identical to skills/connect-recommend; the same skill is counted twice"
+  },
+  {
+    "source": "catalog eval",
+    "code": "duplicate-skill",
+    "location": "providers/claude/plugin/skills/connect-recommend",
+    "verdict": "info",
+    "proof": "Duplicate skill identity across separate provider packages. The vendor publishes them intentionally; catalog check already identifies the byte-identical files.",
+    "message": "duplicate skill identity"
+  },
+  {
+    "source": "catalog eval",
+    "code": "body-too-large",
+    "location": "providers/claude/plugin/skills/connect-required-verification-information",
+    "verdict": "info",
+    "proof": "Same finding at this path in catalog check. The static catalog inventory repeats it in problems and checks.findings.",
+    "message": "SKILL.md body is 405 lines and about 7063 tokens (characters / 4); the limit is 500 lines or 5000 tokens. Move the detail into bundled files."
+  },
+  {
+    "source": "catalog eval",
+    "code": "duplicate",
+    "location": "providers/claude/plugin/skills/connect-required-verification-information",
+    "verdict": "info",
+    "proof": "Same finding at this path in catalog check. The static catalog inventory repeats it in problems and checks.findings.",
+    "message": "SKILL.md is identical to skills/connect-required-verification-information; the same skill is counted twice"
+  },
+  {
+    "source": "catalog eval",
+    "code": "duplicate-skill",
+    "location": "providers/claude/plugin/skills/connect-required-verification-information",
+    "verdict": "info",
+    "proof": "Duplicate skill identity across separate provider packages. The vendor publishes them intentionally; catalog check already identifies the byte-identical files.",
+    "message": "duplicate skill identity"
+  },
+  {
+    "source": "catalog eval",
+    "code": "duplicate",
+    "location": "providers/claude/plugin/skills/metronome",
+    "verdict": "info",
+    "proof": "Same finding at this path in catalog check. The static catalog inventory repeats it in problems and checks.findings.",
+    "message": "SKILL.md is identical to skills/metronome; the same skill is counted twice"
+  },
+  {
+    "source": "catalog eval",
+    "code": "duplicate-skill",
+    "location": "providers/claude/plugin/skills/metronome",
+    "verdict": "info",
+    "proof": "Duplicate skill identity across separate provider packages. The vendor publishes them intentionally; catalog check already identifies the byte-identical files.",
+    "message": "duplicate skill identity"
+  },
+  {
+    "source": "catalog eval",
+    "code": "duplicate",
+    "location": "providers/claude/plugin/skills/stripe-apps",
+    "verdict": "info",
+    "proof": "Same finding at this path in catalog check. The static catalog inventory repeats it in problems and checks.findings.",
+    "message": "SKILL.md is identical to skills/stripe-apps; the same skill is counted twice"
+  },
+  {
+    "source": "catalog eval",
+    "code": "duplicate-skill",
+    "location": "providers/claude/plugin/skills/stripe-apps",
+    "verdict": "info",
+    "proof": "Duplicate skill identity across separate provider packages. The vendor publishes them intentionally; catalog check already identifies the byte-identical files.",
+    "message": "duplicate skill identity"
+  },
+  {
+    "source": "catalog eval",
+    "code": "duplicate",
+    "location": "providers/claude/plugin/skills/stripe-best-practices",
+    "verdict": "info",
+    "proof": "Same finding at this path in catalog check. The static catalog inventory repeats it in problems and checks.findings.",
+    "message": "SKILL.md is identical to skills/stripe-best-practices; the same skill is counted twice"
+  },
+  {
+    "source": "catalog eval",
+    "code": "duplicate-skill",
+    "location": "providers/claude/plugin/skills/stripe-best-practices",
+    "verdict": "info",
+    "proof": "Duplicate skill identity across separate provider packages. The vendor publishes them intentionally; catalog check already identifies the byte-identical files.",
+    "message": "duplicate skill identity"
+  },
+  {
+    "source": "catalog eval",
+    "code": "duplicate",
+    "location": "providers/claude/plugin/skills/stripe-bfcm-dashboard",
+    "verdict": "info",
+    "proof": "Same finding at this path in catalog check. The static catalog inventory repeats it in problems and checks.findings.",
+    "message": "SKILL.md is identical to skills/stripe-bfcm-dashboard; the same skill is counted twice"
+  },
+  {
+    "source": "catalog eval",
+    "code": "duplicate-skill",
+    "location": "providers/claude/plugin/skills/stripe-bfcm-dashboard",
+    "verdict": "info",
+    "proof": "Duplicate skill identity across separate provider packages. The vendor publishes them intentionally; catalog check already identifies the byte-identical files.",
+    "message": "duplicate skill identity"
+  },
+  {
+    "source": "catalog eval",
+    "code": "install-unpinned",
+    "location": "providers/claude/plugin/skills/stripe-bfcm-dashboard",
+    "verdict": "info",
+    "proof": "Same finding at this path in catalog check. The static catalog inventory repeats it in problems and checks.findings.",
+    "message": "1 install name no version (npm @stripe/charts); pin each as `pkg==1.2.3` (pip) or `pkg@1.2.3` (npm)"
+  },
+  {
+    "source": "catalog eval",
+    "code": "description-no-when",
+    "location": "providers/claude/plugin/skills/stripe-directory",
+    "verdict": "info",
+    "proof": "Same finding at this path in catalog check. The static catalog inventory repeats it in problems and checks.findings.",
+    "message": "description has no 'when' clause (e.g. 'use when ...'); the model chooses the skill from the description alone"
+  },
+  {
+    "source": "catalog eval",
+    "code": "duplicate",
+    "location": "providers/claude/plugin/skills/stripe-directory",
+    "verdict": "info",
+    "proof": "Same finding at this path in catalog check. The static catalog inventory repeats it in problems and checks.findings.",
+    "message": "SKILL.md is identical to skills/stripe-directory; the same skill is counted twice"
+  },
+  {
+    "source": "catalog eval",
+    "code": "duplicate-skill",
+    "location": "providers/claude/plugin/skills/stripe-directory",
+    "verdict": "info",
+    "proof": "Duplicate skill identity across separate provider packages. The vendor publishes them intentionally; catalog check already identifies the byte-identical files.",
+    "message": "duplicate skill identity"
+  },
+  {
+    "source": "catalog eval",
+    "code": "pipe-to-shell",
+    "location": "providers/claude/plugin/skills/stripe-directory",
+    "verdict": "info",
+    "proof": "Same finding at this path in catalog check. The static catalog inventory repeats it in problems and checks.findings.",
+    "message": "a download is piped into a shell or interpreter in SKILL.md (line 55); save the file, read it, then run it"
+  },
+  {
+    "source": "catalog eval",
+    "code": "duplicate",
+    "location": "providers/claude/plugin/skills/stripe-docs",
+    "verdict": "info",
+    "proof": "Same finding at this path in catalog check. The static catalog inventory repeats it in problems and checks.findings.",
+    "message": "SKILL.md is identical to skills/stripe-docs; the same skill is counted twice"
+  },
+  {
+    "source": "catalog eval",
+    "code": "duplicate-skill",
+    "location": "providers/claude/plugin/skills/stripe-docs",
+    "verdict": "info",
+    "proof": "Duplicate skill identity across separate provider packages. The vendor publishes them intentionally; catalog check already identifies the byte-identical files.",
+    "message": "duplicate skill identity"
+  },
+  {
+    "source": "catalog eval",
+    "code": "duplicate",
+    "location": "providers/claude/plugin/skills/stripe-implementation-planner",
+    "verdict": "info",
+    "proof": "Same finding at this path in catalog check. The static catalog inventory repeats it in problems and checks.findings.",
+    "message": "SKILL.md is identical to skills/stripe-implementation-planner; the same skill is counted twice"
+  },
+  {
+    "source": "catalog eval",
+    "code": "duplicate-skill",
+    "location": "providers/claude/plugin/skills/stripe-implementation-planner",
+    "verdict": "info",
+    "proof": "Duplicate skill identity across separate provider packages. The vendor publishes them intentionally; catalog check already identifies the byte-identical files.",
+    "message": "duplicate skill identity"
+  },
+  {
+    "source": "catalog eval",
+    "code": "install-unpinned",
+    "location": "providers/claude/plugin/skills/stripe-implementation-planner",
+    "verdict": "info",
+    "proof": "Same finding at this path in catalog check. The static catalog inventory repeats it in problems and checks.findings.",
+    "message": "1 install name no version (npm @stripe/cli); pin each as `pkg==1.2.3` (pip) or `pkg@1.2.3` (npm)"
+  },
+  {
+    "source": "catalog eval",
+    "code": "duplicate",
+    "location": "providers/claude/plugin/skills/stripe-pay",
+    "verdict": "info",
+    "proof": "Same finding at this path in catalog check. The static catalog inventory repeats it in problems and checks.findings.",
+    "message": "SKILL.md is identical to skills/stripe-pay; the same skill is counted twice"
+  },
+  {
+    "source": "catalog eval",
+    "code": "duplicate-skill",
+    "location": "providers/claude/plugin/skills/stripe-pay",
+    "verdict": "info",
+    "proof": "Duplicate skill identity across separate provider packages. The vendor publishes them intentionally; catalog check already identifies the byte-identical files.",
+    "message": "duplicate skill identity"
+  },
+  {
+    "source": "catalog eval",
+    "code": "duplicate",
+    "location": "providers/claude/plugin/skills/stripe-projects",
+    "verdict": "info",
+    "proof": "Same finding at this path in catalog check. The static catalog inventory repeats it in problems and checks.findings.",
+    "message": "SKILL.md is identical to skills/stripe-projects; the same skill is counted twice"
+  },
+  {
+    "source": "catalog eval",
+    "code": "duplicate-skill",
+    "location": "providers/claude/plugin/skills/stripe-projects",
+    "verdict": "info",
+    "proof": "Duplicate skill identity across separate provider packages. The vendor publishes them intentionally; catalog check already identifies the byte-identical files.",
+    "message": "duplicate skill identity"
+  },
+  {
+    "source": "catalog eval",
+    "code": "pipe-to-shell",
+    "location": "providers/claude/plugin/skills/stripe-projects",
+    "verdict": "info",
+    "proof": "Same finding at this path in catalog check. The static catalog inventory repeats it in problems and checks.findings.",
+    "message": "a download is piped into a shell or interpreter in SKILL.md (line 65); save the file, read it, then run it"
+  },
+  {
+    "source": "catalog eval",
+    "code": "body-too-large",
+    "location": "providers/cursor/plugin/skills/connect-recommend",
+    "verdict": "info",
+    "proof": "Same finding at this path in catalog check. The static catalog inventory repeats it in problems and checks.findings.",
+    "message": "SKILL.md body is 343 lines and about 5389 tokens (characters / 4); the limit is 500 lines or 5000 tokens. Move the detail into bundled files."
+  },
+  {
+    "source": "catalog eval",
+    "code": "duplicate",
+    "location": "providers/cursor/plugin/skills/connect-recommend",
+    "verdict": "info",
+    "proof": "Same finding at this path in catalog check. The static catalog inventory repeats it in problems and checks.findings.",
+    "message": "SKILL.md is identical to skills/connect-recommend; the same skill is counted twice"
+  },
+  {
+    "source": "catalog eval",
+    "code": "duplicate-skill",
+    "location": "providers/cursor/plugin/skills/connect-recommend",
+    "verdict": "info",
+    "proof": "Duplicate skill identity across separate provider packages. The vendor publishes them intentionally; catalog check already identifies the byte-identical files.",
+    "message": "duplicate skill identity"
+  },
+  {
+    "source": "catalog eval",
+    "code": "body-too-large",
+    "location": "providers/cursor/plugin/skills/connect-required-verification-information",
+    "verdict": "info",
+    "proof": "Same finding at this path in catalog check. The static catalog inventory repeats it in problems and checks.findings.",
+    "message": "SKILL.md body is 405 lines and about 7063 tokens (characters / 4); the limit is 500 lines or 5000 tokens. Move the detail into bundled files."
+  },
+  {
+    "source": "catalog eval",
+    "code": "duplicate",
+    "location": "providers/cursor/plugin/skills/connect-required-verification-information",
+    "verdict": "info",
+    "proof": "Same finding at this path in catalog check. The static catalog inventory repeats it in problems and checks.findings.",
+    "message": "SKILL.md is identical to skills/connect-required-verification-information; the same skill is counted twice"
+  },
+  {
+    "source": "catalog eval",
+    "code": "duplicate-skill",
+    "location": "providers/cursor/plugin/skills/connect-required-verification-information",
+    "verdict": "info",
+    "proof": "Duplicate skill identity across separate provider packages. The vendor publishes them intentionally; catalog check already identifies the byte-identical files.",
+    "message": "duplicate skill identity"
+  },
+  {
+    "source": "catalog eval",
+    "code": "duplicate",
+    "location": "providers/cursor/plugin/skills/metronome",
+    "verdict": "info",
+    "proof": "Same finding at this path in catalog check. The static catalog inventory repeats it in problems and checks.findings.",
+    "message": "SKILL.md is identical to skills/metronome; the same skill is counted twice"
+  },
+  {
+    "source": "catalog eval",
+    "code": "duplicate-skill",
+    "location": "providers/cursor/plugin/skills/metronome",
+    "verdict": "info",
+    "proof": "Duplicate skill identity across separate provider packages. The vendor publishes them intentionally; catalog check already identifies the byte-identical files.",
+    "message": "duplicate skill identity"
+  },
+  {
+    "source": "catalog eval",
+    "code": "duplicate",
+    "location": "providers/cursor/plugin/skills/stripe-apps",
+    "verdict": "info",
+    "proof": "Same finding at this path in catalog check. The static catalog inventory repeats it in problems and checks.findings.",
+    "message": "SKILL.md is identical to skills/stripe-apps; the same skill is counted twice"
+  },
+  {
+    "source": "catalog eval",
+    "code": "duplicate-skill",
+    "location": "providers/cursor/plugin/skills/stripe-apps",
+    "verdict": "info",
+    "proof": "Duplicate skill identity across separate provider packages. The vendor publishes them intentionally; catalog check already identifies the byte-identical files.",
+    "message": "duplicate skill identity"
+  },
+  {
+    "source": "catalog eval",
+    "code": "duplicate",
+    "location": "providers/cursor/plugin/skills/stripe-best-practices",
+    "verdict": "info",
+    "proof": "Same finding at this path in catalog check. The static catalog inventory repeats it in problems and checks.findings.",
+    "message": "SKILL.md is identical to skills/stripe-best-practices; the same skill is counted twice"
+  },
+  {
+    "source": "catalog eval",
+    "code": "duplicate-skill",
+    "location": "providers/cursor/plugin/skills/stripe-best-practices",
+    "verdict": "info",
+    "proof": "Duplicate skill identity across separate provider packages. The vendor publishes them intentionally; catalog check already identifies the byte-identical files.",
+    "message": "duplicate skill identity"
+  },
+  {
+    "source": "catalog eval",
+    "code": "duplicate",
+    "location": "providers/cursor/plugin/skills/stripe-bfcm-dashboard",
+    "verdict": "info",
+    "proof": "Same finding at this path in catalog check. The static catalog inventory repeats it in problems and checks.findings.",
+    "message": "SKILL.md is identical to skills/stripe-bfcm-dashboard; the same skill is counted twice"
+  },
+  {
+    "source": "catalog eval",
+    "code": "duplicate-skill",
+    "location": "providers/cursor/plugin/skills/stripe-bfcm-dashboard",
+    "verdict": "info",
+    "proof": "Duplicate skill identity across separate provider packages. The vendor publishes them intentionally; catalog check already identifies the byte-identical files.",
+    "message": "duplicate skill identity"
+  },
+  {
+    "source": "catalog eval",
+    "code": "install-unpinned",
+    "location": "providers/cursor/plugin/skills/stripe-bfcm-dashboard",
+    "verdict": "info",
+    "proof": "Same finding at this path in catalog check. The static catalog inventory repeats it in problems and checks.findings.",
+    "message": "1 install name no version (npm @stripe/charts); pin each as `pkg==1.2.3` (pip) or `pkg@1.2.3` (npm)"
+  },
+  {
+    "source": "catalog eval",
+    "code": "description-no-when",
+    "location": "providers/cursor/plugin/skills/stripe-directory",
+    "verdict": "info",
+    "proof": "Same finding at this path in catalog check. The static catalog inventory repeats it in problems and checks.findings.",
+    "message": "description has no 'when' clause (e.g. 'use when ...'); the model chooses the skill from the description alone"
+  },
+  {
+    "source": "catalog eval",
+    "code": "duplicate",
+    "location": "providers/cursor/plugin/skills/stripe-directory",
+    "verdict": "info",
+    "proof": "Same finding at this path in catalog check. The static catalog inventory repeats it in problems and checks.findings.",
+    "message": "SKILL.md is identical to skills/stripe-directory; the same skill is counted twice"
+  },
+  {
+    "source": "catalog eval",
+    "code": "duplicate-skill",
+    "location": "providers/cursor/plugin/skills/stripe-directory",
+    "verdict": "info",
+    "proof": "Duplicate skill identity across separate provider packages. The vendor publishes them intentionally; catalog check already identifies the byte-identical files.",
+    "message": "duplicate skill identity"
+  },
+  {
+    "source": "catalog eval",
+    "code": "pipe-to-shell",
+    "location": "providers/cursor/plugin/skills/stripe-directory",
+    "verdict": "info",
+    "proof": "Same finding at this path in catalog check. The static catalog inventory repeats it in problems and checks.findings.",
+    "message": "a download is piped into a shell or interpreter in SKILL.md (line 55); save the file, read it, then run it"
+  },
+  {
+    "source": "catalog eval",
+    "code": "duplicate",
+    "location": "providers/cursor/plugin/skills/stripe-docs",
+    "verdict": "info",
+    "proof": "Same finding at this path in catalog check. The static catalog inventory repeats it in problems and checks.findings.",
+    "message": "SKILL.md is identical to skills/stripe-docs; the same skill is counted twice"
+  },
+  {
+    "source": "catalog eval",
+    "code": "duplicate-skill",
+    "location": "providers/cursor/plugin/skills/stripe-docs",
+    "verdict": "info",
+    "proof": "Duplicate skill identity across separate provider packages. The vendor publishes them intentionally; catalog check already identifies the byte-identical files.",
+    "message": "duplicate skill identity"
+  },
+  {
+    "source": "catalog eval",
+    "code": "duplicate",
+    "location": "providers/cursor/plugin/skills/stripe-implementation-planner",
+    "verdict": "info",
+    "proof": "Same finding at this path in catalog check. The static catalog inventory repeats it in problems and checks.findings.",
+    "message": "SKILL.md is identical to skills/stripe-implementation-planner; the same skill is counted twice"
+  },
+  {
+    "source": "catalog eval",
+    "code": "duplicate-skill",
+    "location": "providers/cursor/plugin/skills/stripe-implementation-planner",
+    "verdict": "info",
+    "proof": "Duplicate skill identity across separate provider packages. The vendor publishes them intentionally; catalog check already identifies the byte-identical files.",
+    "message": "duplicate skill identity"
+  },
+  {
+    "source": "catalog eval",
+    "code": "install-unpinned",
+    "location": "providers/cursor/plugin/skills/stripe-implementation-planner",
+    "verdict": "info",
+    "proof": "Same finding at this path in catalog check. The static catalog inventory repeats it in problems and checks.findings.",
+    "message": "1 install name no version (npm @stripe/cli); pin each as `pkg==1.2.3` (pip) or `pkg@1.2.3` (npm)"
+  },
+  {
+    "source": "catalog eval",
+    "code": "duplicate",
+    "location": "providers/cursor/plugin/skills/stripe-pay",
+    "verdict": "info",
+    "proof": "Same finding at this path in catalog check. The static catalog inventory repeats it in problems and checks.findings.",
+    "message": "SKILL.md is identical to skills/stripe-pay; the same skill is counted twice"
+  },
+  {
+    "source": "catalog eval",
+    "code": "duplicate-skill",
+    "location": "providers/cursor/plugin/skills/stripe-pay",
+    "verdict": "info",
+    "proof": "Duplicate skill identity across separate provider packages. The vendor publishes them intentionally; catalog check already identifies the byte-identical files.",
+    "message": "duplicate skill identity"
+  },
+  {
+    "source": "catalog eval",
+    "code": "duplicate",
+    "location": "providers/cursor/plugin/skills/stripe-projects",
+    "verdict": "info",
+    "proof": "Same finding at this path in catalog check. The static catalog inventory repeats it in problems and checks.findings.",
+    "message": "SKILL.md is identical to skills/stripe-projects; the same skill is counted twice"
+  },
+  {
+    "source": "catalog eval",
+    "code": "duplicate-skill",
+    "location": "providers/cursor/plugin/skills/stripe-projects",
+    "verdict": "info",
+    "proof": "Duplicate skill identity across separate provider packages. The vendor publishes them intentionally; catalog check already identifies the byte-identical files.",
+    "message": "duplicate skill identity"
+  },
+  {
+    "source": "catalog eval",
+    "code": "pipe-to-shell",
+    "location": "providers/cursor/plugin/skills/stripe-projects",
+    "verdict": "info",
+    "proof": "Same finding at this path in catalog check. The static catalog inventory repeats it in problems and checks.findings.",
+    "message": "a download is piped into a shell or interpreter in SKILL.md (line 65); save the file, read it, then run it"
+  },
+  {
+    "source": "catalog eval",
+    "code": "body-too-large",
+    "location": "providers/gemini/plugin/skills/connect-recommend",
+    "verdict": "info",
+    "proof": "Same finding at this path in catalog check. The static catalog inventory repeats it in problems and checks.findings.",
+    "message": "SKILL.md body is 343 lines and about 5389 tokens (characters / 4); the limit is 500 lines or 5000 tokens. Move the detail into bundled files."
+  },
+  {
+    "source": "catalog eval",
+    "code": "duplicate",
+    "location": "providers/gemini/plugin/skills/connect-recommend",
+    "verdict": "info",
+    "proof": "Same finding at this path in catalog check. The static catalog inventory repeats it in problems and checks.findings.",
+    "message": "SKILL.md is identical to skills/connect-recommend; the same skill is counted twice"
+  },
+  {
+    "source": "catalog eval",
+    "code": "duplicate-skill",
+    "location": "providers/gemini/plugin/skills/connect-recommend",
+    "verdict": "info",
+    "proof": "Duplicate skill identity across separate provider packages. The vendor publishes them intentionally; catalog check already identifies the byte-identical files.",
+    "message": "duplicate skill identity"
+  },
+  {
+    "source": "catalog eval",
+    "code": "body-too-large",
+    "location": "providers/gemini/plugin/skills/connect-required-verification-information",
+    "verdict": "info",
+    "proof": "Same finding at this path in catalog check. The static catalog inventory repeats it in problems and checks.findings.",
+    "message": "SKILL.md body is 405 lines and about 7063 tokens (characters / 4); the limit is 500 lines or 5000 tokens. Move the detail into bundled files."
+  },
+  {
+    "source": "catalog eval",
+    "code": "duplicate",
+    "location": "providers/gemini/plugin/skills/connect-required-verification-information",
+    "verdict": "info",
+    "proof": "Same finding at this path in catalog check. The static catalog inventory repeats it in problems and checks.findings.",
+    "message": "SKILL.md is identical to skills/connect-required-verification-information; the same skill is counted twice"
+  },
+  {
+    "source": "catalog eval",
+    "code": "duplicate-skill",
+    "location": "providers/gemini/plugin/skills/connect-required-verification-information",
+    "verdict": "info",
+    "proof": "Duplicate skill identity across separate provider packages. The vendor publishes them intentionally; catalog check already identifies the byte-identical files.",
+    "message": "duplicate skill identity"
+  },
+  {
+    "source": "catalog eval",
+    "code": "duplicate",
+    "location": "providers/gemini/plugin/skills/metronome",
+    "verdict": "info",
+    "proof": "Same finding at this path in catalog check. The static catalog inventory repeats it in problems and checks.findings.",
+    "message": "SKILL.md is identical to skills/metronome; the same skill is counted twice"
+  },
+  {
+    "source": "catalog eval",
+    "code": "duplicate-skill",
+    "location": "providers/gemini/plugin/skills/metronome",
+    "verdict": "info",
+    "proof": "Duplicate skill identity across separate provider packages. The vendor publishes them intentionally; catalog check already identifies the byte-identical files.",
+    "message": "duplicate skill identity"
+  },
+  {
+    "source": "catalog eval",
+    "code": "duplicate",
+    "location": "providers/gemini/plugin/skills/stripe-apps",
+    "verdict": "info",
+    "proof": "Same finding at this path in catalog check. The static catalog inventory repeats it in problems and checks.findings.",
+    "message": "SKILL.md is identical to skills/stripe-apps; the same skill is counted twice"
+  },
+  {
+    "source": "catalog eval",
+    "code": "duplicate-skill",
+    "location": "providers/gemini/plugin/skills/stripe-apps",
+    "verdict": "info",
+    "proof": "Duplicate skill identity across separate provider packages. The vendor publishes them intentionally; catalog check already identifies the byte-identical files.",
+    "message": "duplicate skill identity"
+  },
+  {
+    "source": "catalog eval",
+    "code": "duplicate",
+    "location": "providers/gemini/plugin/skills/stripe-best-practices",
+    "verdict": "info",
+    "proof": "Same finding at this path in catalog check. The static catalog inventory repeats it in problems and checks.findings.",
+    "message": "SKILL.md is identical to skills/stripe-best-practices; the same skill is counted twice"
+  },
+  {
+    "source": "catalog eval",
+    "code": "duplicate-skill",
+    "location": "providers/gemini/plugin/skills/stripe-best-practices",
+    "verdict": "info",
+    "proof": "Duplicate skill identity across separate provider packages. The vendor publishes them intentionally; catalog check already identifies the byte-identical files.",
+    "message": "duplicate skill identity"
+  },
+  {
+    "source": "catalog eval",
+    "code": "duplicate",
+    "location": "providers/gemini/plugin/skills/stripe-bfcm-dashboard",
+    "verdict": "info",
+    "proof": "Same finding at this path in catalog check. The static catalog inventory repeats it in problems and checks.findings.",
+    "message": "SKILL.md is identical to skills/stripe-bfcm-dashboard; the same skill is counted twice"
+  },
+  {
+    "source": "catalog eval",
+    "code": "duplicate-skill",
+    "location": "providers/gemini/plugin/skills/stripe-bfcm-dashboard",
+    "verdict": "info",
+    "proof": "Duplicate skill identity across separate provider packages. The vendor publishes them intentionally; catalog check already identifies the byte-identical files.",
+    "message": "duplicate skill identity"
+  },
+  {
+    "source": "catalog eval",
+    "code": "install-unpinned",
+    "location": "providers/gemini/plugin/skills/stripe-bfcm-dashboard",
+    "verdict": "info",
+    "proof": "Same finding at this path in catalog check. The static catalog inventory repeats it in problems and checks.findings.",
+    "message": "1 install name no version (npm @stripe/charts); pin each as `pkg==1.2.3` (pip) or `pkg@1.2.3` (npm)"
+  },
+  {
+    "source": "catalog eval",
+    "code": "description-no-when",
+    "location": "providers/gemini/plugin/skills/stripe-directory",
+    "verdict": "info",
+    "proof": "Same finding at this path in catalog check. The static catalog inventory repeats it in problems and checks.findings.",
+    "message": "description has no 'when' clause (e.g. 'use when ...'); the model chooses the skill from the description alone"
+  },
+  {
+    "source": "catalog eval",
+    "code": "duplicate",
+    "location": "providers/gemini/plugin/skills/stripe-directory",
+    "verdict": "info",
+    "proof": "Same finding at this path in catalog check. The static catalog inventory repeats it in problems and checks.findings.",
+    "message": "SKILL.md is identical to skills/stripe-directory; the same skill is counted twice"
+  },
+  {
+    "source": "catalog eval",
+    "code": "duplicate-skill",
+    "location": "providers/gemini/plugin/skills/stripe-directory",
+    "verdict": "info",
+    "proof": "Duplicate skill identity across separate provider packages. The vendor publishes them intentionally; catalog check already identifies the byte-identical files.",
+    "message": "duplicate skill identity"
+  },
+  {
+    "source": "catalog eval",
+    "code": "pipe-to-shell",
+    "location": "providers/gemini/plugin/skills/stripe-directory",
+    "verdict": "info",
+    "proof": "Same finding at this path in catalog check. The static catalog inventory repeats it in problems and checks.findings.",
+    "message": "a download is piped into a shell or interpreter in SKILL.md (line 55); save the file, read it, then run it"
+  },
+  {
+    "source": "catalog eval",
+    "code": "duplicate",
+    "location": "providers/gemini/plugin/skills/stripe-docs",
+    "verdict": "info",
+    "proof": "Same finding at this path in catalog check. The static catalog inventory repeats it in problems and checks.findings.",
+    "message": "SKILL.md is identical to skills/stripe-docs; the same skill is counted twice"
+  },
+  {
+    "source": "catalog eval",
+    "code": "duplicate-skill",
+    "location": "providers/gemini/plugin/skills/stripe-docs",
+    "verdict": "info",
+    "proof": "Duplicate skill identity across separate provider packages. The vendor publishes them intentionally; catalog check already identifies the byte-identical files.",
+    "message": "duplicate skill identity"
+  },
+  {
+    "source": "catalog eval",
+    "code": "duplicate",
+    "location": "providers/gemini/plugin/skills/stripe-implementation-planner",
+    "verdict": "info",
+    "proof": "Same finding at this path in catalog check. The static catalog inventory repeats it in problems and checks.findings.",
+    "message": "SKILL.md is identical to skills/stripe-implementation-planner; the same skill is counted twice"
+  },
+  {
+    "source": "catalog eval",
+    "code": "duplicate-skill",
+    "location": "providers/gemini/plugin/skills/stripe-implementation-planner",
+    "verdict": "info",
+    "proof": "Duplicate skill identity across separate provider packages. The vendor publishes them intentionally; catalog check already identifies the byte-identical files.",
+    "message": "duplicate skill identity"
+  },
+  {
+    "source": "catalog eval",
+    "code": "install-unpinned",
+    "location": "providers/gemini/plugin/skills/stripe-implementation-planner",
+    "verdict": "info",
+    "proof": "Same finding at this path in catalog check. The static catalog inventory repeats it in problems and checks.findings.",
+    "message": "1 install name no version (npm @stripe/cli); pin each as `pkg==1.2.3` (pip) or `pkg@1.2.3` (npm)"
+  },
+  {
+    "source": "catalog eval",
+    "code": "duplicate",
+    "location": "providers/gemini/plugin/skills/stripe-pay",
+    "verdict": "info",
+    "proof": "Same finding at this path in catalog check. The static catalog inventory repeats it in problems and checks.findings.",
+    "message": "SKILL.md is identical to skills/stripe-pay; the same skill is counted twice"
+  },
+  {
+    "source": "catalog eval",
+    "code": "duplicate-skill",
+    "location": "providers/gemini/plugin/skills/stripe-pay",
+    "verdict": "info",
+    "proof": "Duplicate skill identity across separate provider packages. The vendor publishes them intentionally; catalog check already identifies the byte-identical files.",
+    "message": "duplicate skill identity"
+  },
+  {
+    "source": "catalog eval",
+    "code": "duplicate",
+    "location": "providers/gemini/plugin/skills/stripe-projects",
+    "verdict": "info",
+    "proof": "Same finding at this path in catalog check. The static catalog inventory repeats it in problems and checks.findings.",
+    "message": "SKILL.md is identical to skills/stripe-projects; the same skill is counted twice"
+  },
+  {
+    "source": "catalog eval",
+    "code": "duplicate-skill",
+    "location": "providers/gemini/plugin/skills/stripe-projects",
+    "verdict": "info",
+    "proof": "Duplicate skill identity across separate provider packages. The vendor publishes them intentionally; catalog check already identifies the byte-identical files.",
+    "message": "duplicate skill identity"
+  },
+  {
+    "source": "catalog eval",
+    "code": "pipe-to-shell",
+    "location": "providers/gemini/plugin/skills/stripe-projects",
+    "verdict": "info",
+    "proof": "Same finding at this path in catalog check. The static catalog inventory repeats it in problems and checks.findings.",
+    "message": "a download is piped into a shell or interpreter in SKILL.md (line 65); save the file, read it, then run it"
+  },
+  {
+    "source": "catalog eval",
+    "code": "body-too-large",
+    "location": "providers/grok/plugin/skills/connect-recommend",
+    "verdict": "info",
+    "proof": "Same finding at this path in catalog check. The static catalog inventory repeats it in problems and checks.findings.",
+    "message": "SKILL.md body is 343 lines and about 5389 tokens (characters / 4); the limit is 500 lines or 5000 tokens. Move the detail into bundled files."
+  },
+  {
+    "source": "catalog eval",
+    "code": "duplicate",
+    "location": "providers/grok/plugin/skills/connect-recommend",
+    "verdict": "info",
+    "proof": "Same finding at this path in catalog check. The static catalog inventory repeats it in problems and checks.findings.",
+    "message": "SKILL.md is identical to skills/connect-recommend; the same skill is counted twice"
+  },
+  {
+    "source": "catalog eval",
+    "code": "duplicate-skill",
+    "location": "providers/grok/plugin/skills/connect-recommend",
+    "verdict": "info",
+    "proof": "Duplicate skill identity across separate provider packages. The vendor publishes them intentionally; catalog check already identifies the byte-identical files.",
+    "message": "duplicate skill identity"
+  },
+  {
+    "source": "catalog eval",
+    "code": "body-too-large",
+    "location": "providers/grok/plugin/skills/connect-required-verification-information",
+    "verdict": "info",
+    "proof": "Same finding at this path in catalog check. The static catalog inventory repeats it in problems and checks.findings.",
+    "message": "SKILL.md body is 405 lines and about 7063 tokens (characters / 4); the limit is 500 lines or 5000 tokens. Move the detail into bundled files."
+  },
+  {
+    "source": "catalog eval",
+    "code": "duplicate",
+    "location": "providers/grok/plugin/skills/connect-required-verification-information",
+    "verdict": "info",
+    "proof": "Same finding at this path in catalog check. The static catalog inventory repeats it in problems and checks.findings.",
+    "message": "SKILL.md is identical to skills/connect-required-verification-information; the same skill is counted twice"
+  },
+  {
+    "source": "catalog eval",
+    "code": "duplicate-skill",
+    "location": "providers/grok/plugin/skills/connect-required-verification-information",
+    "verdict": "info",
+    "proof": "Duplicate skill identity across separate provider packages. The vendor publishes them intentionally; catalog check already identifies the byte-identical files.",
+    "message": "duplicate skill identity"
+  },
+  {
+    "source": "catalog eval",
+    "code": "duplicate",
+    "location": "providers/grok/plugin/skills/metronome",
+    "verdict": "info",
+    "proof": "Same finding at this path in catalog check. The static catalog inventory repeats it in problems and checks.findings.",
+    "message": "SKILL.md is identical to skills/metronome; the same skill is counted twice"
+  },
+  {
+    "source": "catalog eval",
+    "code": "duplicate-skill",
+    "location": "providers/grok/plugin/skills/metronome",
+    "verdict": "info",
+    "proof": "Duplicate skill identity across separate provider packages. The vendor publishes them intentionally; catalog check already identifies the byte-identical files.",
+    "message": "duplicate skill identity"
+  },
+  {
+    "source": "catalog eval",
+    "code": "duplicate",
+    "location": "providers/grok/plugin/skills/stripe-apps",
+    "verdict": "info",
+    "proof": "Same finding at this path in catalog check. The static catalog inventory repeats it in problems and checks.findings.",
+    "message": "SKILL.md is identical to skills/stripe-apps; the same skill is counted twice"
+  },
+  {
+    "source": "catalog eval",
+    "code": "duplicate-skill",
+    "location": "providers/grok/plugin/skills/stripe-apps",
+    "verdict": "info",
+    "proof": "Duplicate skill identity across separate provider packages. The vendor publishes them intentionally; catalog check already identifies the byte-identical files.",
+    "message": "duplicate skill identity"
+  },
+  {
+    "source": "catalog eval",
+    "code": "duplicate",
+    "location": "providers/grok/plugin/skills/stripe-best-practices",
+    "verdict": "info",
+    "proof": "Same finding at this path in catalog check. The static catalog inventory repeats it in problems and checks.findings.",
+    "message": "SKILL.md is identical to skills/stripe-best-practices; the same skill is counted twice"
+  },
+  {
+    "source": "catalog eval",
+    "code": "duplicate-skill",
+    "location": "providers/grok/plugin/skills/stripe-best-practices",
+    "verdict": "info",
+    "proof": "Duplicate skill identity across separate provider packages. The vendor publishes them intentionally; catalog check already identifies the byte-identical files.",
+    "message": "duplicate skill identity"
+  },
+  {
+    "source": "catalog eval",
+    "code": "duplicate",
+    "location": "providers/grok/plugin/skills/stripe-bfcm-dashboard",
+    "verdict": "info",
+    "proof": "Same finding at this path in catalog check. The static catalog inventory repeats it in problems and checks.findings.",
+    "message": "SKILL.md is identical to skills/stripe-bfcm-dashboard; the same skill is counted twice"
+  },
+  {
+    "source": "catalog eval",
+    "code": "duplicate-skill",
+    "location": "providers/grok/plugin/skills/stripe-bfcm-dashboard",
+    "verdict": "info",
+    "proof": "Duplicate skill identity across separate provider packages. The vendor publishes them intentionally; catalog check already identifies the byte-identical files.",
+    "message": "duplicate skill identity"
+  },
+  {
+    "source": "catalog eval",
+    "code": "install-unpinned",
+    "location": "providers/grok/plugin/skills/stripe-bfcm-dashboard",
+    "verdict": "info",
+    "proof": "Same finding at this path in catalog check. The static catalog inventory repeats it in problems and checks.findings.",
+    "message": "1 install name no version (npm @stripe/charts); pin each as `pkg==1.2.3` (pip) or `pkg@1.2.3` (npm)"
+  },
+  {
+    "source": "catalog eval",
+    "code": "description-no-when",
+    "location": "providers/grok/plugin/skills/stripe-directory",
+    "verdict": "info",
+    "proof": "Same finding at this path in catalog check. The static catalog inventory repeats it in problems and checks.findings.",
+    "message": "description has no 'when' clause (e.g. 'use when ...'); the model chooses the skill from the description alone"
+  },
+  {
+    "source": "catalog eval",
+    "code": "duplicate",
+    "location": "providers/grok/plugin/skills/stripe-directory",
+    "verdict": "info",
+    "proof": "Same finding at this path in catalog check. The static catalog inventory repeats it in problems and checks.findings.",
+    "message": "SKILL.md is identical to skills/stripe-directory; the same skill is counted twice"
+  },
+  {
+    "source": "catalog eval",
+    "code": "duplicate-skill",
+    "location": "providers/grok/plugin/skills/stripe-directory",
+    "verdict": "info",
+    "proof": "Duplicate skill identity across separate provider packages. The vendor publishes them intentionally; catalog check already identifies the byte-identical files.",
+    "message": "duplicate skill identity"
+  },
+  {
+    "source": "catalog eval",
+    "code": "pipe-to-shell",
+    "location": "providers/grok/plugin/skills/stripe-directory",
+    "verdict": "info",
+    "proof": "Same finding at this path in catalog check. The static catalog inventory repeats it in problems and checks.findings.",
+    "message": "a download is piped into a shell or interpreter in SKILL.md (line 55); save the file, read it, then run it"
+  },
+  {
+    "source": "catalog eval",
+    "code": "duplicate",
+    "location": "providers/grok/plugin/skills/stripe-docs",
+    "verdict": "info",
+    "proof": "Same finding at this path in catalog check. The static catalog inventory repeats it in problems and checks.findings.",
+    "message": "SKILL.md is identical to skills/stripe-docs; the same skill is counted twice"
+  },
+  {
+    "source": "catalog eval",
+    "code": "duplicate-skill",
+    "location": "providers/grok/plugin/skills/stripe-docs",
+    "verdict": "info",
+    "proof": "Duplicate skill identity across separate provider packages. The vendor publishes them intentionally; catalog check already identifies the byte-identical files.",
+    "message": "duplicate skill identity"
+  },
+  {
+    "source": "catalog eval",
+    "code": "duplicate",
+    "location": "providers/grok/plugin/skills/stripe-implementation-planner",
+    "verdict": "info",
+    "proof": "Same finding at this path in catalog check. The static catalog inventory repeats it in problems and checks.findings.",
+    "message": "SKILL.md is identical to skills/stripe-implementation-planner; the same skill is counted twice"
+  },
+  {
+    "source": "catalog eval",
+    "code": "duplicate-skill",
+    "location": "providers/grok/plugin/skills/stripe-implementation-planner",
+    "verdict": "info",
+    "proof": "Duplicate skill identity across separate provider packages. The vendor publishes them intentionally; catalog check already identifies the byte-identical files.",
+    "message": "duplicate skill identity"
+  },
+  {
+    "source": "catalog eval",
+    "code": "install-unpinned",
+    "location": "providers/grok/plugin/skills/stripe-implementation-planner",
+    "verdict": "info",
+    "proof": "Same finding at this path in catalog check. The static catalog inventory repeats it in problems and checks.findings.",
+    "message": "1 install name no version (npm @stripe/cli); pin each as `pkg==1.2.3` (pip) or `pkg@1.2.3` (npm)"
+  },
+  {
+    "source": "catalog eval",
+    "code": "duplicate",
+    "location": "providers/grok/plugin/skills/stripe-pay",
+    "verdict": "info",
+    "proof": "Same finding at this path in catalog check. The static catalog inventory repeats it in problems and checks.findings.",
+    "message": "SKILL.md is identical to skills/stripe-pay; the same skill is counted twice"
+  },
+  {
+    "source": "catalog eval",
+    "code": "duplicate-skill",
+    "location": "providers/grok/plugin/skills/stripe-pay",
+    "verdict": "info",
+    "proof": "Duplicate skill identity across separate provider packages. The vendor publishes them intentionally; catalog check already identifies the byte-identical files.",
+    "message": "duplicate skill identity"
+  },
+  {
+    "source": "catalog eval",
+    "code": "duplicate",
+    "location": "providers/grok/plugin/skills/stripe-projects",
+    "verdict": "info",
+    "proof": "Same finding at this path in catalog check. The static catalog inventory repeats it in problems and checks.findings.",
+    "message": "SKILL.md is identical to skills/stripe-projects; the same skill is counted twice"
+  },
+  {
+    "source": "catalog eval",
+    "code": "duplicate-skill",
+    "location": "providers/grok/plugin/skills/stripe-projects",
+    "verdict": "info",
+    "proof": "Duplicate skill identity across separate provider packages. The vendor publishes them intentionally; catalog check already identifies the byte-identical files.",
+    "message": "duplicate skill identity"
+  },
+  {
+    "source": "catalog eval",
+    "code": "pipe-to-shell",
+    "location": "providers/grok/plugin/skills/stripe-projects",
+    "verdict": "info",
+    "proof": "Same finding at this path in catalog check. The static catalog inventory repeats it in problems and checks.findings.",
+    "message": "a download is piped into a shell or interpreter in SKILL.md (line 65); save the file, read it, then run it"
+  },
+  {
+    "source": "catalog eval",
+    "code": "body-too-large",
+    "location": "skills/connect-recommend",
+    "verdict": "info",
+    "proof": "Same finding at this path in catalog check. The static catalog inventory repeats it in problems and checks.findings.",
+    "message": "SKILL.md body is 343 lines and about 5389 tokens (characters / 4); the limit is 500 lines or 5000 tokens. Move the detail into bundled files."
+  },
+  {
+    "source": "catalog eval",
+    "code": "duplicate-skill",
+    "location": "skills/connect-recommend",
+    "verdict": "info",
+    "proof": "Duplicate skill identity across separate provider packages. The vendor publishes them intentionally; catalog check already identifies the byte-identical files.",
+    "message": "duplicate skill identity"
+  },
+  {
+    "source": "catalog eval",
+    "code": "body-too-large",
+    "location": "skills/connect-required-verification-information",
+    "verdict": "info",
+    "proof": "Same finding at this path in catalog check. The static catalog inventory repeats it in problems and checks.findings.",
+    "message": "SKILL.md body is 405 lines and about 7063 tokens (characters / 4); the limit is 500 lines or 5000 tokens. Move the detail into bundled files."
+  },
+  {
+    "source": "catalog eval",
+    "code": "duplicate-skill",
+    "location": "skills/connect-required-verification-information",
+    "verdict": "info",
+    "proof": "Duplicate skill identity across separate provider packages. The vendor publishes them intentionally; catalog check already identifies the byte-identical files.",
+    "message": "duplicate skill identity"
+  },
+  {
+    "source": "catalog eval",
+    "code": "duplicate-skill",
+    "location": "skills/metronome",
+    "verdict": "info",
+    "proof": "Duplicate skill identity across separate provider packages. The vendor publishes them intentionally; catalog check already identifies the byte-identical files.",
+    "message": "duplicate skill identity"
+  },
+  {
+    "source": "catalog eval",
+    "code": "duplicate-skill",
+    "location": "skills/stripe-apps",
+    "verdict": "info",
+    "proof": "Duplicate skill identity across separate provider packages. The vendor publishes them intentionally; catalog check already identifies the byte-identical files.",
+    "message": "duplicate skill identity"
+  },
+  {
+    "source": "catalog eval",
+    "code": "duplicate-skill",
+    "location": "skills/stripe-best-practices",
+    "verdict": "info",
+    "proof": "Duplicate skill identity across separate provider packages. The vendor publishes them intentionally; catalog check already identifies the byte-identical files.",
+    "message": "duplicate skill identity"
+  },
+  {
+    "source": "catalog eval",
+    "code": "duplicate-skill",
+    "location": "skills/stripe-bfcm-dashboard",
+    "verdict": "info",
+    "proof": "Duplicate skill identity across separate provider packages. The vendor publishes them intentionally; catalog check already identifies the byte-identical files.",
+    "message": "duplicate skill identity"
+  },
+  {
+    "source": "catalog eval",
+    "code": "install-unpinned",
+    "location": "skills/stripe-bfcm-dashboard",
+    "verdict": "info",
+    "proof": "Same finding at this path in catalog check. The static catalog inventory repeats it in problems and checks.findings.",
+    "message": "1 install name no version (npm @stripe/charts); pin each as `pkg==1.2.3` (pip) or `pkg@1.2.3` (npm)"
+  },
+  {
+    "source": "catalog eval",
+    "code": "description-no-when",
+    "location": "skills/stripe-directory",
+    "verdict": "info",
+    "proof": "Same finding at this path in catalog check. The static catalog inventory repeats it in problems and checks.findings.",
+    "message": "description has no 'when' clause (e.g. 'use when ...'); the model chooses the skill from the description alone"
+  },
+  {
+    "source": "catalog eval",
+    "code": "duplicate-skill",
+    "location": "skills/stripe-directory",
+    "verdict": "info",
+    "proof": "Duplicate skill identity across separate provider packages. The vendor publishes them intentionally; catalog check already identifies the byte-identical files.",
+    "message": "duplicate skill identity"
+  },
+  {
+    "source": "catalog eval",
+    "code": "pipe-to-shell",
+    "location": "skills/stripe-directory",
+    "verdict": "info",
+    "proof": "Same finding at this path in catalog check. The static catalog inventory repeats it in problems and checks.findings.",
+    "message": "a download is piped into a shell or interpreter in SKILL.md (line 55); save the file, read it, then run it"
+  },
+  {
+    "source": "catalog eval",
+    "code": "duplicate-skill",
+    "location": "skills/stripe-docs",
+    "verdict": "info",
+    "proof": "Duplicate skill identity across separate provider packages. The vendor publishes them intentionally; catalog check already identifies the byte-identical files.",
+    "message": "duplicate skill identity"
+  },
+  {
+    "source": "catalog eval",
+    "code": "duplicate-skill",
+    "location": "skills/stripe-implementation-planner",
+    "verdict": "info",
+    "proof": "Duplicate skill identity across separate provider packages. The vendor publishes them intentionally; catalog check already identifies the byte-identical files.",
+    "message": "duplicate skill identity"
+  },
+  {
+    "source": "catalog eval",
+    "code": "install-unpinned",
+    "location": "skills/stripe-implementation-planner",
+    "verdict": "info",
+    "proof": "Same finding at this path in catalog check. The static catalog inventory repeats it in problems and checks.findings.",
+    "message": "1 install name no version (npm @stripe/cli); pin each as `pkg==1.2.3` (pip) or `pkg@1.2.3` (npm)"
+  },
+  {
+    "source": "catalog eval",
+    "code": "duplicate-skill",
+    "location": "skills/stripe-pay",
+    "verdict": "info",
+    "proof": "Duplicate skill identity across separate provider packages. The vendor publishes them intentionally; catalog check already identifies the byte-identical files.",
+    "message": "duplicate skill identity"
+  },
+  {
+    "source": "catalog eval",
+    "code": "duplicate-skill",
+    "location": "skills/stripe-projects",
+    "verdict": "info",
+    "proof": "Duplicate skill identity across separate provider packages. The vendor publishes them intentionally; catalog check already identifies the byte-identical files.",
+    "message": "duplicate skill identity"
+  },
+  {
+    "source": "catalog eval",
+    "code": "pipe-to-shell",
+    "location": "skills/stripe-projects",
+    "verdict": "info",
+    "proof": "Same finding at this path in catalog check. The static catalog inventory repeats it in problems and checks.findings.",
+    "message": "a download is piped into a shell or interpreter in SKILL.md (line 65); save the file, read it, then run it"
+  },
+  {
+    "source": "catalog eval",
+    "code": "no_tasks",
+    "location": "providers/agent-plugins/plugin/skills/connect-recommend",
+    "verdict": "info",
+    "proof": "The static inventory found no loadable executable tasks owned by this skill through the expected metadata. This does not exclude vendor-specific tests."
+  },
+  {
+    "source": "catalog eval",
+    "code": "no_tasks",
+    "location": "providers/antigravity/plugin/skills/connect-recommend",
+    "verdict": "info",
+    "proof": "The static inventory found no loadable executable tasks owned by this skill through the expected metadata. This does not exclude vendor-specific tests."
+  },
+  {
+    "source": "catalog eval",
+    "code": "no_tasks",
+    "location": "providers/claude/plugin/skills/connect-recommend",
+    "verdict": "info",
+    "proof": "The static inventory found no loadable executable tasks owned by this skill through the expected metadata. This does not exclude vendor-specific tests."
+  },
+  {
+    "source": "catalog eval",
+    "code": "no_tasks",
+    "location": "providers/cursor/plugin/skills/connect-recommend",
+    "verdict": "info",
+    "proof": "The static inventory found no loadable executable tasks owned by this skill through the expected metadata. This does not exclude vendor-specific tests."
+  },
+  {
+    "source": "catalog eval",
+    "code": "no_tasks",
+    "location": "providers/gemini/plugin/skills/connect-recommend",
+    "verdict": "info",
+    "proof": "The static inventory found no loadable executable tasks owned by this skill through the expected metadata. This does not exclude vendor-specific tests."
+  },
+  {
+    "source": "catalog eval",
+    "code": "no_tasks",
+    "location": "providers/grok/plugin/skills/connect-recommend",
+    "verdict": "info",
+    "proof": "The static inventory found no loadable executable tasks owned by this skill through the expected metadata. This does not exclude vendor-specific tests."
+  },
+  {
+    "source": "catalog eval",
+    "code": "no_tasks",
+    "location": "skills/connect-recommend",
+    "verdict": "info",
+    "proof": "The static inventory found no loadable executable tasks owned by this skill through the expected metadata. This does not exclude vendor-specific tests."
+  },
+  {
+    "source": "catalog eval",
+    "code": "no_tasks",
+    "location": "providers/agent-plugins/plugin/skills/connect-required-verification-information",
+    "verdict": "info",
+    "proof": "The static inventory found no loadable executable tasks owned by this skill through the expected metadata. This does not exclude vendor-specific tests."
+  },
+  {
+    "source": "catalog eval",
+    "code": "no_tasks",
+    "location": "providers/antigravity/plugin/skills/connect-required-verification-information",
+    "verdict": "info",
+    "proof": "The static inventory found no loadable executable tasks owned by this skill through the expected metadata. This does not exclude vendor-specific tests."
+  },
+  {
+    "source": "catalog eval",
+    "code": "no_tasks",
+    "location": "providers/claude/plugin/skills/connect-required-verification-information",
+    "verdict": "info",
+    "proof": "The static inventory found no loadable executable tasks owned by this skill through the expected metadata. This does not exclude vendor-specific tests."
+  },
+  {
+    "source": "catalog eval",
+    "code": "no_tasks",
+    "location": "providers/cursor/plugin/skills/connect-required-verification-information",
+    "verdict": "info",
+    "proof": "The static inventory found no loadable executable tasks owned by this skill through the expected metadata. This does not exclude vendor-specific tests."
+  },
+  {
+    "source": "catalog eval",
+    "code": "no_tasks",
+    "location": "providers/gemini/plugin/skills/connect-required-verification-information",
+    "verdict": "info",
+    "proof": "The static inventory found no loadable executable tasks owned by this skill through the expected metadata. This does not exclude vendor-specific tests."
+  },
+  {
+    "source": "catalog eval",
+    "code": "no_tasks",
+    "location": "providers/grok/plugin/skills/connect-required-verification-information",
+    "verdict": "info",
+    "proof": "The static inventory found no loadable executable tasks owned by this skill through the expected metadata. This does not exclude vendor-specific tests."
+  },
+  {
+    "source": "catalog eval",
+    "code": "no_tasks",
+    "location": "skills/connect-required-verification-information",
+    "verdict": "info",
+    "proof": "The static inventory found no loadable executable tasks owned by this skill through the expected metadata. This does not exclude vendor-specific tests."
+  },
+  {
+    "source": "catalog eval",
+    "code": "no_tasks",
+    "location": "providers/agent-plugins/plugin/skills/metronome",
+    "verdict": "info",
+    "proof": "The static inventory found no loadable executable tasks owned by this skill through the expected metadata. This does not exclude vendor-specific tests."
+  },
+  {
+    "source": "catalog eval",
+    "code": "no_tasks",
+    "location": "providers/antigravity/plugin/skills/metronome",
+    "verdict": "info",
+    "proof": "The static inventory found no loadable executable tasks owned by this skill through the expected metadata. This does not exclude vendor-specific tests."
+  },
+  {
+    "source": "catalog eval",
+    "code": "no_tasks",
+    "location": "providers/claude/plugin/skills/metronome",
+    "verdict": "info",
+    "proof": "The static inventory found no loadable executable tasks owned by this skill through the expected metadata. This does not exclude vendor-specific tests."
+  },
+  {
+    "source": "catalog eval",
+    "code": "no_tasks",
+    "location": "providers/cursor/plugin/skills/metronome",
+    "verdict": "info",
+    "proof": "The static inventory found no loadable executable tasks owned by this skill through the expected metadata. This does not exclude vendor-specific tests."
+  },
+  {
+    "source": "catalog eval",
+    "code": "no_tasks",
+    "location": "providers/gemini/plugin/skills/metronome",
+    "verdict": "info",
+    "proof": "The static inventory found no loadable executable tasks owned by this skill through the expected metadata. This does not exclude vendor-specific tests."
+  },
+  {
+    "source": "catalog eval",
+    "code": "no_tasks",
+    "location": "providers/grok/plugin/skills/metronome",
+    "verdict": "info",
+    "proof": "The static inventory found no loadable executable tasks owned by this skill through the expected metadata. This does not exclude vendor-specific tests."
+  },
+  {
+    "source": "catalog eval",
+    "code": "no_tasks",
+    "location": "skills/metronome",
+    "verdict": "info",
+    "proof": "The static inventory found no loadable executable tasks owned by this skill through the expected metadata. This does not exclude vendor-specific tests."
+  },
+  {
+    "source": "catalog eval",
+    "code": "no_tasks",
+    "location": "providers/agent-plugins/plugin/skills/stripe-apps",
+    "verdict": "info",
+    "proof": "The static inventory found no loadable executable tasks owned by this skill through the expected metadata. This does not exclude vendor-specific tests."
+  },
+  {
+    "source": "catalog eval",
+    "code": "no_tasks",
+    "location": "providers/antigravity/plugin/skills/stripe-apps",
+    "verdict": "info",
+    "proof": "The static inventory found no loadable executable tasks owned by this skill through the expected metadata. This does not exclude vendor-specific tests."
+  },
+  {
+    "source": "catalog eval",
+    "code": "no_tasks",
+    "location": "providers/claude/plugin/skills/stripe-apps",
+    "verdict": "info",
+    "proof": "The static inventory found no loadable executable tasks owned by this skill through the expected metadata. This does not exclude vendor-specific tests."
+  },
+  {
+    "source": "catalog eval",
+    "code": "no_tasks",
+    "location": "providers/cursor/plugin/skills/stripe-apps",
+    "verdict": "info",
+    "proof": "The static inventory found no loadable executable tasks owned by this skill through the expected metadata. This does not exclude vendor-specific tests."
+  },
+  {
+    "source": "catalog eval",
+    "code": "no_tasks",
+    "location": "providers/gemini/plugin/skills/stripe-apps",
+    "verdict": "info",
+    "proof": "The static inventory found no loadable executable tasks owned by this skill through the expected metadata. This does not exclude vendor-specific tests."
+  },
+  {
+    "source": "catalog eval",
+    "code": "no_tasks",
+    "location": "providers/grok/plugin/skills/stripe-apps",
+    "verdict": "info",
+    "proof": "The static inventory found no loadable executable tasks owned by this skill through the expected metadata. This does not exclude vendor-specific tests."
+  },
+  {
+    "source": "catalog eval",
+    "code": "no_tasks",
+    "location": "skills/stripe-apps",
+    "verdict": "info",
+    "proof": "The static inventory found no loadable executable tasks owned by this skill through the expected metadata. This does not exclude vendor-specific tests."
+  },
+  {
+    "source": "catalog eval",
+    "code": "no_tasks",
+    "location": "providers/agent-plugins/plugin/skills/stripe-best-practices",
+    "verdict": "info",
+    "proof": "The static inventory found no loadable executable tasks owned by this skill through the expected metadata. This does not exclude vendor-specific tests."
+  },
+  {
+    "source": "catalog eval",
+    "code": "no_tasks",
+    "location": "providers/antigravity/plugin/skills/stripe-best-practices",
+    "verdict": "info",
+    "proof": "The static inventory found no loadable executable tasks owned by this skill through the expected metadata. This does not exclude vendor-specific tests."
+  },
+  {
+    "source": "catalog eval",
+    "code": "no_tasks",
+    "location": "providers/claude/plugin/skills/stripe-best-practices",
+    "verdict": "info",
+    "proof": "The static inventory found no loadable executable tasks owned by this skill through the expected metadata. This does not exclude vendor-specific tests."
+  },
+  {
+    "source": "catalog eval",
+    "code": "no_tasks",
+    "location": "providers/cursor/plugin/skills/stripe-best-practices",
+    "verdict": "info",
+    "proof": "The static inventory found no loadable executable tasks owned by this skill through the expected metadata. This does not exclude vendor-specific tests."
+  },
+  {
+    "source": "catalog eval",
+    "code": "no_tasks",
+    "location": "providers/gemini/plugin/skills/stripe-best-practices",
+    "verdict": "info",
+    "proof": "The static inventory found no loadable executable tasks owned by this skill through the expected metadata. This does not exclude vendor-specific tests."
+  },
+  {
+    "source": "catalog eval",
+    "code": "no_tasks",
+    "location": "providers/grok/plugin/skills/stripe-best-practices",
+    "verdict": "info",
+    "proof": "The static inventory found no loadable executable tasks owned by this skill through the expected metadata. This does not exclude vendor-specific tests."
+  },
+  {
+    "source": "catalog eval",
+    "code": "no_tasks",
+    "location": "skills/stripe-best-practices",
+    "verdict": "info",
+    "proof": "The static inventory found no loadable executable tasks owned by this skill through the expected metadata. This does not exclude vendor-specific tests."
+  },
+  {
+    "source": "catalog eval",
+    "code": "no_tasks",
+    "location": "providers/agent-plugins/plugin/skills/stripe-bfcm-dashboard",
+    "verdict": "info",
+    "proof": "The static inventory found no loadable executable tasks owned by this skill through the expected metadata. This does not exclude vendor-specific tests."
+  },
+  {
+    "source": "catalog eval",
+    "code": "no_tasks",
+    "location": "providers/antigravity/plugin/skills/stripe-bfcm-dashboard",
+    "verdict": "info",
+    "proof": "The static inventory found no loadable executable tasks owned by this skill through the expected metadata. This does not exclude vendor-specific tests."
+  },
+  {
+    "source": "catalog eval",
+    "code": "no_tasks",
+    "location": "providers/claude/plugin/skills/stripe-bfcm-dashboard",
+    "verdict": "info",
+    "proof": "The static inventory found no loadable executable tasks owned by this skill through the expected metadata. This does not exclude vendor-specific tests."
+  },
+  {
+    "source": "catalog eval",
+    "code": "no_tasks",
+    "location": "providers/cursor/plugin/skills/stripe-bfcm-dashboard",
+    "verdict": "info",
+    "proof": "The static inventory found no loadable executable tasks owned by this skill through the expected metadata. This does not exclude vendor-specific tests."
+  },
+  {
+    "source": "catalog eval",
+    "code": "no_tasks",
+    "location": "providers/gemini/plugin/skills/stripe-bfcm-dashboard",
+    "verdict": "info",
+    "proof": "The static inventory found no loadable executable tasks owned by this skill through the expected metadata. This does not exclude vendor-specific tests."
+  },
+  {
+    "source": "catalog eval",
+    "code": "no_tasks",
+    "location": "providers/grok/plugin/skills/stripe-bfcm-dashboard",
+    "verdict": "info",
+    "proof": "The static inventory found no loadable executable tasks owned by this skill through the expected metadata. This does not exclude vendor-specific tests."
+  },
+  {
+    "source": "catalog eval",
+    "code": "no_tasks",
+    "location": "skills/stripe-bfcm-dashboard",
+    "verdict": "info",
+    "proof": "The static inventory found no loadable executable tasks owned by this skill through the expected metadata. This does not exclude vendor-specific tests."
+  },
+  {
+    "source": "catalog eval",
+    "code": "no_tasks",
+    "location": "providers/agent-plugins/plugin/skills/stripe-directory",
+    "verdict": "info",
+    "proof": "The static inventory found no loadable executable tasks owned by this skill through the expected metadata. This does not exclude vendor-specific tests."
+  },
+  {
+    "source": "catalog eval",
+    "code": "no_tasks",
+    "location": "providers/antigravity/plugin/skills/stripe-directory",
+    "verdict": "info",
+    "proof": "The static inventory found no loadable executable tasks owned by this skill through the expected metadata. This does not exclude vendor-specific tests."
+  },
+  {
+    "source": "catalog eval",
+    "code": "no_tasks",
+    "location": "providers/claude/plugin/skills/stripe-directory",
+    "verdict": "info",
+    "proof": "The static inventory found no loadable executable tasks owned by this skill through the expected metadata. This does not exclude vendor-specific tests."
+  },
+  {
+    "source": "catalog eval",
+    "code": "no_tasks",
+    "location": "providers/cursor/plugin/skills/stripe-directory",
+    "verdict": "info",
+    "proof": "The static inventory found no loadable executable tasks owned by this skill through the expected metadata. This does not exclude vendor-specific tests."
+  },
+  {
+    "source": "catalog eval",
+    "code": "no_tasks",
+    "location": "providers/gemini/plugin/skills/stripe-directory",
+    "verdict": "info",
+    "proof": "The static inventory found no loadable executable tasks owned by this skill through the expected metadata. This does not exclude vendor-specific tests."
+  },
+  {
+    "source": "catalog eval",
+    "code": "no_tasks",
+    "location": "providers/grok/plugin/skills/stripe-directory",
+    "verdict": "info",
+    "proof": "The static inventory found no loadable executable tasks owned by this skill through the expected metadata. This does not exclude vendor-specific tests."
+  },
+  {
+    "source": "catalog eval",
+    "code": "no_tasks",
+    "location": "skills/stripe-directory",
+    "verdict": "info",
+    "proof": "The static inventory found no loadable executable tasks owned by this skill through the expected metadata. This does not exclude vendor-specific tests."
+  },
+  {
+    "source": "catalog eval",
+    "code": "no_tasks",
+    "location": "providers/agent-plugins/plugin/skills/stripe-docs",
+    "verdict": "info",
+    "proof": "The static inventory found no loadable executable tasks owned by this skill through the expected metadata. This does not exclude vendor-specific tests."
+  },
+  {
+    "source": "catalog eval",
+    "code": "no_tasks",
+    "location": "providers/antigravity/plugin/skills/stripe-docs",
+    "verdict": "info",
+    "proof": "The static inventory found no loadable executable tasks owned by this skill through the expected metadata. This does not exclude vendor-specific tests."
+  },
+  {
+    "source": "catalog eval",
+    "code": "no_tasks",
+    "location": "providers/claude/plugin/skills/stripe-docs",
+    "verdict": "info",
+    "proof": "The static inventory found no loadable executable tasks owned by this skill through the expected metadata. This does not exclude vendor-specific tests."
+  },
+  {
+    "source": "catalog eval",
+    "code": "no_tasks",
+    "location": "providers/cursor/plugin/skills/stripe-docs",
+    "verdict": "info",
+    "proof": "The static inventory found no loadable executable tasks owned by this skill through the expected metadata. This does not exclude vendor-specific tests."
+  },
+  {
+    "source": "catalog eval",
+    "code": "no_tasks",
+    "location": "providers/gemini/plugin/skills/stripe-docs",
+    "verdict": "info",
+    "proof": "The static inventory found no loadable executable tasks owned by this skill through the expected metadata. This does not exclude vendor-specific tests."
+  },
+  {
+    "source": "catalog eval",
+    "code": "no_tasks",
+    "location": "providers/grok/plugin/skills/stripe-docs",
+    "verdict": "info",
+    "proof": "The static inventory found no loadable executable tasks owned by this skill through the expected metadata. This does not exclude vendor-specific tests."
+  },
+  {
+    "source": "catalog eval",
+    "code": "no_tasks",
+    "location": "skills/stripe-docs",
+    "verdict": "info",
+    "proof": "The static inventory found no loadable executable tasks owned by this skill through the expected metadata. This does not exclude vendor-specific tests."
+  },
+  {
+    "source": "catalog eval",
+    "code": "no_tasks",
+    "location": "providers/agent-plugins/plugin/skills/stripe-implementation-planner",
+    "verdict": "info",
+    "proof": "The static inventory found no loadable executable tasks owned by this skill through the expected metadata. This does not exclude vendor-specific tests."
+  },
+  {
+    "source": "catalog eval",
+    "code": "no_tasks",
+    "location": "providers/antigravity/plugin/skills/stripe-implementation-planner",
+    "verdict": "info",
+    "proof": "The static inventory found no loadable executable tasks owned by this skill through the expected metadata. This does not exclude vendor-specific tests."
+  },
+  {
+    "source": "catalog eval",
+    "code": "no_tasks",
+    "location": "providers/claude/plugin/skills/stripe-implementation-planner",
+    "verdict": "info",
+    "proof": "The static inventory found no loadable executable tasks owned by this skill through the expected metadata. This does not exclude vendor-specific tests."
+  },
+  {
+    "source": "catalog eval",
+    "code": "no_tasks",
+    "location": "providers/cursor/plugin/skills/stripe-implementation-planner",
+    "verdict": "info",
+    "proof": "The static inventory found no loadable executable tasks owned by this skill through the expected metadata. This does not exclude vendor-specific tests."
+  },
+  {
+    "source": "catalog eval",
+    "code": "no_tasks",
+    "location": "providers/gemini/plugin/skills/stripe-implementation-planner",
+    "verdict": "info",
+    "proof": "The static inventory found no loadable executable tasks owned by this skill through the expected metadata. This does not exclude vendor-specific tests."
+  },
+  {
+    "source": "catalog eval",
+    "code": "no_tasks",
+    "location": "providers/grok/plugin/skills/stripe-implementation-planner",
+    "verdict": "info",
+    "proof": "The static inventory found no loadable executable tasks owned by this skill through the expected metadata. This does not exclude vendor-specific tests."
+  },
+  {
+    "source": "catalog eval",
+    "code": "no_tasks",
+    "location": "skills/stripe-implementation-planner",
+    "verdict": "info",
+    "proof": "The static inventory found no loadable executable tasks owned by this skill through the expected metadata. This does not exclude vendor-specific tests."
+  },
+  {
+    "source": "catalog eval",
+    "code": "no_tasks",
+    "location": "providers/agent-plugins/plugin/skills/stripe-pay",
+    "verdict": "info",
+    "proof": "The static inventory found no loadable executable tasks owned by this skill through the expected metadata. This does not exclude vendor-specific tests."
+  },
+  {
+    "source": "catalog eval",
+    "code": "no_tasks",
+    "location": "providers/antigravity/plugin/skills/stripe-pay",
+    "verdict": "info",
+    "proof": "The static inventory found no loadable executable tasks owned by this skill through the expected metadata. This does not exclude vendor-specific tests."
+  },
+  {
+    "source": "catalog eval",
+    "code": "no_tasks",
+    "location": "providers/claude/plugin/skills/stripe-pay",
+    "verdict": "info",
+    "proof": "The static inventory found no loadable executable tasks owned by this skill through the expected metadata. This does not exclude vendor-specific tests."
+  },
+  {
+    "source": "catalog eval",
+    "code": "no_tasks",
+    "location": "providers/cursor/plugin/skills/stripe-pay",
+    "verdict": "info",
+    "proof": "The static inventory found no loadable executable tasks owned by this skill through the expected metadata. This does not exclude vendor-specific tests."
+  },
+  {
+    "source": "catalog eval",
+    "code": "no_tasks",
+    "location": "providers/gemini/plugin/skills/stripe-pay",
+    "verdict": "info",
+    "proof": "The static inventory found no loadable executable tasks owned by this skill through the expected metadata. This does not exclude vendor-specific tests."
+  },
+  {
+    "source": "catalog eval",
+    "code": "no_tasks",
+    "location": "providers/grok/plugin/skills/stripe-pay",
+    "verdict": "info",
+    "proof": "The static inventory found no loadable executable tasks owned by this skill through the expected metadata. This does not exclude vendor-specific tests."
+  },
+  {
+    "source": "catalog eval",
+    "code": "no_tasks",
+    "location": "skills/stripe-pay",
+    "verdict": "info",
+    "proof": "The static inventory found no loadable executable tasks owned by this skill through the expected metadata. This does not exclude vendor-specific tests."
+  },
+  {
+    "source": "catalog eval",
+    "code": "no_tasks",
+    "location": "providers/agent-plugins/plugin/skills/stripe-projects",
+    "verdict": "info",
+    "proof": "The static inventory found no loadable executable tasks owned by this skill through the expected metadata. This does not exclude vendor-specific tests."
+  },
+  {
+    "source": "catalog eval",
+    "code": "no_tasks",
+    "location": "providers/antigravity/plugin/skills/stripe-projects",
+    "verdict": "info",
+    "proof": "The static inventory found no loadable executable tasks owned by this skill through the expected metadata. This does not exclude vendor-specific tests."
+  },
+  {
+    "source": "catalog eval",
+    "code": "no_tasks",
+    "location": "providers/claude/plugin/skills/stripe-projects",
+    "verdict": "info",
+    "proof": "The static inventory found no loadable executable tasks owned by this skill through the expected metadata. This does not exclude vendor-specific tests."
+  },
+  {
+    "source": "catalog eval",
+    "code": "no_tasks",
+    "location": "providers/cursor/plugin/skills/stripe-projects",
+    "verdict": "info",
+    "proof": "The static inventory found no loadable executable tasks owned by this skill through the expected metadata. This does not exclude vendor-specific tests."
+  },
+  {
+    "source": "catalog eval",
+    "code": "no_tasks",
+    "location": "providers/gemini/plugin/skills/stripe-projects",
+    "verdict": "info",
+    "proof": "The static inventory found no loadable executable tasks owned by this skill through the expected metadata. This does not exclude vendor-specific tests."
+  },
+  {
+    "source": "catalog eval",
+    "code": "no_tasks",
+    "location": "providers/grok/plugin/skills/stripe-projects",
+    "verdict": "info",
+    "proof": "The static inventory found no loadable executable tasks owned by this skill through the expected metadata. This does not exclude vendor-specific tests."
+  },
+  {
+    "source": "catalog eval",
+    "code": "no_tasks",
+    "location": "skills/stripe-projects",
+    "verdict": "info",
+    "proof": "The static inventory found no loadable executable tasks owned by this skill through the expected metadata. This does not exclude vendor-specific tests."
+  }
+]

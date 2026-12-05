@@ -1,0 +1,14 @@
+usage: dokimi repo hits sheet [-h] --out FILE [--per-arm N] [--seed N]
+                              batch_dir
+
+positional arguments:
+  batch_dir    <out>/<batch> of `repo run`
+
+options:
+  -h, --help   show this help message and exit
+  --out FILE   The sheet to write; refused (exit 2) when FILE holds a sheet
+               with a label set or cannot be read
+  --per-arm N  Pairs per arm and answer model, all of theirs when they have
+               fewer (default 25)
+  --seed N     Seed of the draw: the same seed gives the same sheet (default
+               0)

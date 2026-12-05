@@ -1,0 +1,20 @@
+usage: dokimi report opportunities [-h] [--repository REPOSITORY]
+                                   [--format {markdown,json}] [--top-n TOP_N]
+                                   [--out OUT]
+                                   PATH [PATH ...]
+
+positional arguments:
+  PATH                  novelty, repo_static.v1, catalog_eval.v1 (catalog eval
+                        --out-dir) or judge_validity.v1 JSON, or an llms.txt
+                        file
+
+options:
+  -h, --help            show this help message and exit
+  --repository REPOSITORY
+                        Override repo_static identity (default: embedded repo
+                        or input path)
+  --format {markdown,json}
+                        markdown table (PR comment, terminal) or an
+                        opportunities.v1 document
+  --top-n TOP_N         Rows in the markdown table (default 10)
+  --out OUT             Write to this file instead of stdout

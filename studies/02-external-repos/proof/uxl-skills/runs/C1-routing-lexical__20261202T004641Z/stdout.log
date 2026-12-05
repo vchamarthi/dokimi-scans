@@ -1,0 +1,7 @@
+OK Saved all-vs-all routing: <lab>/uxl-skills/runs/C1-routing-lexical__20261202T004641Z/routing.json
+all-vs-all: 8 skills in the field, 33 queries over 8 skills with queries
+lexical: uxl-onednn picked for 2 of 29 sibling queries (from uxl-oneccl, uxl-sycl-build-debug)
+lexical: uxl-onedpl picked for 2 of 29 sibling queries (from uxl-onemath, uxl-performance-validation)
+lexical: uxl-onemath picked for 2 of 28 sibling queries (from uxl-performance-validation, uxl-sycl-build-debug)
+lexical: uxl-performance-validation picked for 2 of 29 sibling queries (from uxl-oneccl, uxl-onetbb)
+lexical: uxl-oneccl picked for 1 of 29 sibling queries (from uxl-onetbb)

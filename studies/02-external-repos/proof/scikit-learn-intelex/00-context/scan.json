@@ -1,0 +1,2527 @@
+{
+  "schema_version": "cli_output.v1",
+  "kind": "repo scan",
+  "run_id": "20261201T195637Z-e4db9b1d",
+  "status": "complete",
+  "verdict": null,
+  "reason": null,
+  "error": null,
+  "summary": {
+    "dokimi_version": "0.2.0",
+    "claims": {
+      "ok": 220,
+      "unresolved": 6,
+      "fail": 0,
+      "total": 226
+    },
+    "files": 10,
+    "adapters": "pytest, pre-commit"
+  },
+  "subjects": [
+    {
+      "subject": ".ci/AGENTS.md",
+      "verdict": null,
+      "findings": [
+        {
+          "level": "warn",
+          "code": "scan-warning",
+          "message": "guidance glob matches no file: **/CLAUDE.md",
+          "file": null,
+          "line": null
+        },
+        {
+          "level": "warn",
+          "code": "scan-warning",
+          "message": "guidance glob matches no file: .github/copilot-instructions.md",
+          "file": null,
+          "line": null
+        },
+        {
+          "level": "warn",
+          "code": "scan-warning",
+          "message": "guidance glob matches no file: .github/instructions/*.md",
+          "file": null,
+          "line": null
+        }
+      ]
+    },
+    {
+      "subject": "AGENTS.md",
+      "verdict": null,
+      "findings": []
+    },
+    {
+      "subject": "daal4py/AGENTS.md",
+      "verdict": null,
+      "findings": []
+    },
+    {
+      "subject": "doc/AGENTS.md",
+      "verdict": null,
+      "findings": []
+    },
+    {
+      "subject": "examples/AGENTS.md",
+      "verdict": null,
+      "findings": []
+    },
+    {
+      "subject": "onedal/AGENTS.md",
+      "verdict": null,
+      "findings": []
+    },
+    {
+      "subject": "onedal/datatypes/AGENTS.md",
+      "verdict": null,
+      "findings": []
+    },
+    {
+      "subject": "sklearnex/AGENTS.md",
+      "verdict": null,
+      "findings": []
+    },
+    {
+      "subject": "src/AGENTS.md",
+      "verdict": null,
+      "findings": []
+    },
+    {
+      "subject": "tests/AGENTS.md",
+      "verdict": null,
+      "findings": []
+    }
+  ],
+  "artifacts": null,
+  "cost": {
+    "spent_usd": 0.0,
+    "cap_usd": null,
+    "remaining_usd": null,
+    "estimate_kind": null,
+    "calls": 0,
+    "priced": null
+  },
+  "limits": [],
+  "next": [
+    {
+      "argv": [
+        "dokimi",
+        "repo",
+        "budget",
+        "<checkouts>/scikit-learn-intelex"
+      ],
+      "why": "Count the characters of guidance this source loads at the start of a session.",
+      "spends": false,
+      "est_usd": 0,
+      "kind": "sequence"
+    }
+  ],
+  "data": {
+    "schema_version": "repo_readiness.v1",
+    "run_id": "20261201T195637Z-e4db9b1d",
+    "dokimi_version": "0.2.0",
+    "repo": {
+      "id": "scikit-learn-intelex",
+      "tree": "<checkouts>/scikit-learn-intelex",
+      "sha": null,
+      "manifest": "<default>"
+    },
+    "files": [
+      ".ci/AGENTS.md",
+      "AGENTS.md",
+      "daal4py/AGENTS.md",
+      "doc/AGENTS.md",
+      "examples/AGENTS.md",
+      "onedal/AGENTS.md",
+      "onedal/datatypes/AGENTS.md",
+      "sklearnex/AGENTS.md",
+      "src/AGENTS.md",
+      "tests/AGENTS.md"
+    ],
+    "adapters": [
+      "pytest",
+      "pre-commit"
+    ],
+    "adapters_detected": true,
+    "counts": {
+      "ok": 220,
+      "unresolved": 6,
+      "fail": 0,
+      "total": 226
+    },
+    "by_source": {
+      "framework": {
+        "ok": 220,
+        "unresolved": 6,
+        "fail": 0,
+        "total": 226
+      },
+      "repository": null
+    },
+    "by_kind": {
+      "identifier": {
+        "ok": 44,
+        "unresolved": 1,
+        "fail": 0,
+        "total": 45
+      },
+      "path": {
+        "ok": 148,
+        "unresolved": 5,
+        "fail": 0,
+        "total": 153
+      },
+      "pytest_path": {
+        "ok": 20,
+        "unresolved": 0,
+        "fail": 0,
+        "total": 20
+      },
+      "script_path": {
+        "ok": 8,
+        "unresolved": 0,
+        "fail": 0,
+        "total": 8
+      }
+    },
+    "by_file": {
+      ".ci/AGENTS.md": {
+        "ok": 14,
+        "unresolved": 0,
+        "fail": 0,
+        "total": 14
+      },
+      "AGENTS.md": {
+        "ok": 46,
+        "unresolved": 2,
+        "fail": 0,
+        "total": 48
+      },
+      "daal4py/AGENTS.md": {
+        "ok": 28,
+        "unresolved": 2,
+        "fail": 0,
+        "total": 30
+      },
+      "doc/AGENTS.md": {
+        "ok": 10,
+        "unresolved": 0,
+        "fail": 0,
+        "total": 10
+      },
+      "examples/AGENTS.md": {
+        "ok": 5,
+        "unresolved": 0,
+        "fail": 0,
+        "total": 5
+      },
+      "onedal/AGENTS.md": {
+        "ok": 16,
+        "unresolved": 0,
+        "fail": 0,
+        "total": 16
+      },
+      "onedal/datatypes/AGENTS.md": {
+        "ok": 23,
+        "unresolved": 0,
+        "fail": 0,
+        "total": 23
+      },
+      "sklearnex/AGENTS.md": {
+        "ok": 19,
+        "unresolved": 0,
+        "fail": 0,
+        "total": 19
+      },
+      "src/AGENTS.md": {
+        "ok": 12,
+        "unresolved": 2,
+        "fail": 0,
+        "total": 14
+      },
+      "tests/AGENTS.md": {
+        "ok": 47,
+        "unresolved": 0,
+        "fail": 0,
+        "total": 47
+      }
+    },
+    "static": null,
+    "typecheck": null,
+    "warnings": [
+      "guidance glob matches no file: **/CLAUDE.md",
+      "guidance glob matches no file: .github/copilot-instructions.md",
+      "guidance glob matches no file: .github/instructions/*.md"
+    ],
+    "incomplete": false,
+    "incomplete_reasons": [],
+    "scan_config": {
+      "source": null,
+      "identifiers": "unresolved",
+      "identifiers_demoted": 0,
+      "ignore": [],
+      "errors": []
+    },
+    "claims": [
+      {
+        "file": ".ci/AGENTS.md",
+        "line": 7,
+        "kind": "path",
+        "claim": ".ci/pipeline/ci.yml",
+        "status": "ok",
+        "why": ".ci/pipeline/ci.yml",
+        "ctx": "- `.ci/pipeline/ci.yml` - Main CI orchestrator",
+        "source": "framework"
+      },
+      {
+        "file": ".ci/AGENTS.md",
+        "line": 8,
+        "kind": "path",
+        "claim": ".ci/pipeline/build-and-test-*.yml",
+        "status": "ok",
+        "why": "glob .ci/pipeline/build-and-test-*.yml -> e.g. .ci/pipeline/build-and-test-lnx.yml",
+        "ctx": "- `.ci/pipeline/build-and-test-*.yml` - Platform-specific builds",
+        "source": "framework"
+      },
+      {
+        "file": ".ci/AGENTS.md",
+        "line": 9,
+        "kind": "path",
+        "claim": ".ci/pipeline/linting.yml",
+        "status": "ok",
+        "why": ".ci/pipeline/linting.yml",
+        "ctx": "- `.ci/pipeline/linting.yml` - Code quality enforcement",
+        "source": "framework"
+      },
+      {
+        "file": ".ci/AGENTS.md",
+        "line": 10,
+        "kind": "path",
+        "claim": ".ci/scripts/",
+        "status": "ok",
+        "why": ".ci/scripts",
+        "ctx": "- `.ci/scripts/` - Automation utilities",
+        "source": "framework"
+      },
+      {
+        "file": ".ci/AGENTS.md",
+        "line": 23,
+        "kind": "path",
+        "claim": "requirements-test.txt",
+        "status": "ok",
+        "why": "requirements-test.txt",
+        "ctx": "See `dependencies-dev` and `requirements-test.txt` for exact versions.",
+        "source": "framework"
+      },
+      {
+        "file": ".ci/AGENTS.md",
+        "line": 26,
+        "kind": "path",
+        "claim": "setup.py",
+        "status": "ok",
+        "why": "setup.py",
+        "ctx": "- **Python**: See `setup.py` for supported versions",
+        "source": "framework"
+      },
+      {
+        "file": ".ci/AGENTS.md",
+        "line": 27,
+        "kind": "identifier",
+        "claim": "install_requires",
+        "status": "ok",
+        "why": "`install_requires` found in tracked non-doc files",
+        "ctx": "- **sklearn**: `install_requires` in `setup.py` is the floor; `doc/sources/about.rst` states the support policy (the last 4 minor releases)",
+        "source": "framework"
+      },
+      {
+        "file": ".ci/AGENTS.md",
+        "line": 27,
+        "kind": "path",
+        "claim": "setup.py",
+        "status": "ok",
+        "why": "setup.py",
+        "ctx": "- **sklearn**: `install_requires` in `setup.py` is the floor; `doc/sources/about.rst` states the support policy (the last 4 minor releases)",
+        "source": "framework"
+      },
+      {
+        "file": ".ci/AGENTS.md",
+        "line": 27,
+        "kind": "path",
+        "claim": "doc/sources/about.rst",
+        "status": "ok",
+        "why": "doc/sources/about.rst",
+        "ctx": "- **sklearn**: `install_requires` in `setup.py` is the floor; `doc/sources/about.rst` states the support policy (the last 4 minor releases)",
+        "source": "framework"
+      },
+      {
+        "file": ".ci/AGENTS.md",
+        "line": 37,
+        "kind": "identifier",
+        "claim": "DALROOT",
+        "status": "ok",
+        "why": "`DALROOT` found in tracked non-doc files",
+        "ctx": "- `DALROOT` - Path to oneDAL (required)",
+        "source": "framework"
+      },
+      {
+        "file": ".ci/AGENTS.md",
+        "line": 38,
+        "kind": "identifier",
+        "claim": "MPIROOT",
+        "status": "ok",
+        "why": "`MPIROOT` found in tracked non-doc files",
+        "ctx": "- `MPIROOT` - Path to MPI for distributed computing",
+        "source": "framework"
+      },
+      {
+        "file": ".ci/AGENTS.md",
+        "line": 39,
+        "kind": "identifier",
+        "claim": "NO_DPC",
+        "status": "ok",
+        "why": "`NO_DPC` found in tracked non-doc files",
+        "ctx": "- `NO_DPC` - Disable GPU support",
+        "source": "framework"
+      },
+      {
+        "file": ".ci/AGENTS.md",
+        "line": 40,
+        "kind": "identifier",
+        "claim": "NO_DIST",
+        "status": "ok",
+        "why": "`NO_DIST` found in tracked non-doc files",
+        "ctx": "- `NO_DIST` - Disable distributed computing",
+        "source": "framework"
+      },
+      {
+        "file": ".ci/AGENTS.md",
+        "line": 41,
+        "kind": "identifier",
+        "claim": "MAKEFLAGS",
+        "status": "ok",
+        "why": "`MAKEFLAGS` found in tracked non-doc files",
+        "ctx": "- `MAKEFLAGS` - Control parallel build",
+        "source": "framework"
+      },
+      {
+        "file": "AGENTS.md",
+        "line": 15,
+        "kind": "path",
+        "claim": "sklearnex/",
+        "status": "ok",
+        "why": "sklearnex",
+        "ctx": "- Keep the layering: scikit-learn conformance goes in the `sklearnex/` estimator, oneDAL calls in `onedal/`, and the queue comes from the input data (see `sklearnex/AGENTS.md`).",
+        "source": "framework"
+      },
+      {
+        "file": "AGENTS.md",
+        "line": 15,
+        "kind": "path",
+        "claim": "onedal/",
+        "status": "ok",
+        "why": "onedal",
+        "ctx": "- Keep the layering: scikit-learn conformance goes in the `sklearnex/` estimator, oneDAL calls in `onedal/`, and the queue comes from the input data (see `sklearnex/AGENTS.md`).",
+        "source": "framework"
+      },
+      {
+        "file": "AGENTS.md",
+        "line": 15,
+        "kind": "path",
+        "claim": "sklearnex/AGENTS.md",
+        "status": "ok",
+        "why": "sklearnex/AGENTS.md",
+        "ctx": "- Keep the layering: scikit-learn conformance goes in the `sklearnex/` estimator, oneDAL calls in `onedal/`, and the queue comes from the input data (see `sklearnex/AGENTS.md`).",
+        "source": "framework"
+      },
+      {
+        "file": "AGENTS.md",
+        "line": 16,
+        "kind": "path",
+        "claim": "onedal/datatypes/AGENTS.md",
+        "status": "ok",
+        "why": "onedal/datatypes/AGENTS.md",
+        "ctx": "- Code that holds a `PyObject*` follows the ownership rules in `onedal/datatypes/AGENTS.md`.",
+        "source": "framework"
+      },
+      {
+        "file": "AGENTS.md",
+        "line": 27,
+        "kind": "path",
+        "claim": "sklearnex/",
+        "status": "ok",
+        "why": "sklearnex",
+        "ctx": "- `sklearnex/`: scikit-learn API, patching, dispatch between oneDAL and scikit-learn",
+        "source": "framework"
+      },
+      {
+        "file": "AGENTS.md",
+        "line": 28,
+        "kind": "path",
+        "claim": "daal4py/",
+        "status": "ok",
+        "why": "daal4py",
+        "ctx": "- `daal4py/`: Cython bindings generated from DAAL headers, model builders",
+        "source": "framework"
+      },
+      {
+        "file": "AGENTS.md",
+        "line": 29,
+        "kind": "path",
+        "claim": "onedal/",
+        "status": "ok",
+        "why": "onedal",
+        "ctx": "- `onedal/`: pybind11 bindings, data conversion, CPU/GPU backend selection",
+        "source": "framework"
+      },
+      {
+        "file": "AGENTS.md",
+        "line": 30,
+        "kind": "path",
+        "claim": "src/",
+        "status": "ok",
+        "why": "src",
+        "ctx": "- `src/`: C++/Cython core shared by both bindings",
+        "source": "framework"
+      },
+      {
+        "file": "AGENTS.md",
+        "line": 33,
+        "kind": "path",
+        "claim": "sklearnex/dispatcher.py",
+        "status": "ok",
+        "why": "sklearnex/dispatcher.py",
+        "ctx": "- `sklearnex/dispatcher.py`: patching and algorithm dispatch",
+        "source": "framework"
+      },
+      {
+        "file": "AGENTS.md",
+        "line": 34,
+        "kind": "path",
+        "claim": "sklearnex/_device_offload.py",
+        "status": "ok",
+        "why": "sklearnex/_device_offload.py",
+        "ctx": "- `sklearnex/_device_offload.py`: device selection and offloading",
+        "source": "framework"
+      },
+      {
+        "file": "AGENTS.md",
+        "line": 35,
+        "kind": "path",
+        "claim": "sklearnex/_config.py",
+        "status": "ok",
+        "why": "sklearnex/_config.py",
+        "ctx": "- `sklearnex/_config.py`: `config_context` options",
+        "source": "framework"
+      },
+      {
+        "file": "AGENTS.md",
+        "line": 35,
+        "kind": "identifier",
+        "claim": "config_context",
+        "status": "ok",
+        "why": "`config_context` found in tracked non-doc files",
+        "ctx": "- `sklearnex/_config.py`: `config_context` options",
+        "source": "framework"
+      },
+      {
+        "file": "AGENTS.md",
+        "line": 36,
+        "kind": "path",
+        "claim": "onedal/__init__.py",
+        "status": "ok",
+        "why": "onedal/__init__.py",
+        "ctx": "- `onedal/__init__.py`: backend selection (DPC++/host)",
+        "source": "framework"
+      },
+      {
+        "file": "AGENTS.md",
+        "line": 37,
+        "kind": "path",
+        "claim": "sklearnex/dummy/_dummy.py",
+        "status": "ok",
+        "why": "sklearnex/dummy/_dummy.py",
+        "ctx": "- `sklearnex/dummy/_dummy.py`, `onedal/dummy/`: annotated reference estimator; start here when adding a new one",
+        "source": "framework"
+      },
+      {
+        "file": "AGENTS.md",
+        "line": 37,
+        "kind": "path",
+        "claim": "onedal/dummy/",
+        "status": "ok",
+        "why": "onedal/dummy",
+        "ctx": "- `sklearnex/dummy/_dummy.py`, `onedal/dummy/`: annotated reference estimator; start here when adding a new one",
+        "source": "framework"
+      },
+      {
+        "file": "AGENTS.md",
+        "line": 41,
+        "kind": "identifier",
+        "claim": "ONEDAL_VERSION",
+        "status": "ok",
+        "why": "`ONEDAL_VERSION` found in tracked non-doc files",
+        "ctx": "- oneDAL: `ONEDAL_VERSION` check in `setup.py` (currently >= 2025.0)",
+        "source": "framework"
+      },
+      {
+        "file": "AGENTS.md",
+        "line": 41,
+        "kind": "path",
+        "claim": "setup.py",
+        "status": "ok",
+        "why": "setup.py",
+        "ctx": "- oneDAL: `ONEDAL_VERSION` check in `setup.py` (currently >= 2025.0)",
+        "source": "framework"
+      },
+      {
+        "file": "AGENTS.md",
+        "line": 42,
+        "kind": "identifier",
+        "claim": "install_requires",
+        "status": "ok",
+        "why": "`install_requires` found in tracked non-doc files",
+        "ctx": "- scikit-learn and Python: `install_requires` / `python_requires` in `setup.py`",
+        "source": "framework"
+      },
+      {
+        "file": "AGENTS.md",
+        "line": 42,
+        "kind": "identifier",
+        "claim": "python_requires",
+        "status": "ok",
+        "why": "`python_requires` found in tracked non-doc files",
+        "ctx": "- scikit-learn and Python: `install_requires` / `python_requires` in `setup.py`",
+        "source": "framework"
+      },
+      {
+        "file": "AGENTS.md",
+        "line": 42,
+        "kind": "path",
+        "claim": "setup.py",
+        "status": "ok",
+        "why": "setup.py",
+        "ctx": "- scikit-learn and Python: `install_requires` / `python_requires` in `setup.py`",
+        "source": "framework"
+      },
+      {
+        "file": "AGENTS.md",
+        "line": 43,
+        "kind": "identifier",
+        "claim": "sklearn_check_version",
+        "status": "ok",
+        "why": "`sklearn_check_version` found in tracked non-doc files",
+        "ctx": "- `sklearn_check_version` gates below the scikit-learn floor are always true and should be deleted",
+        "source": "framework"
+      },
+      {
+        "file": "AGENTS.md",
+        "line": 44,
+        "kind": "path",
+        "claim": "requirements-test.txt",
+        "status": "ok",
+        "why": "requirements-test.txt",
+        "ctx": "- Test and build dependencies: `requirements-test.txt`, `dependencies-dev`",
+        "source": "framework"
+      },
+      {
+        "file": "AGENTS.md",
+        "line": 47,
+        "kind": "path",
+        "claim": "generator/",
+        "status": "ok",
+        "why": "generator",
+        "ctx": "`generator/` generates daal4py's Cython bindings from DAAL C++ headers. Modify `generator/wrappers.py` to expose a DAAL algorithm; use direct Python implementation for sklearn compatibility layers.",
+        "source": "framework"
+      },
+      {
+        "file": "AGENTS.md",
+        "line": 47,
+        "kind": "path",
+        "claim": "generator/wrappers.py",
+        "status": "ok",
+        "why": "generator/wrappers.py",
+        "ctx": "`generator/` generates daal4py's Cython bindings from DAAL C++ headers. Modify `generator/wrappers.py` to expose a DAAL algorithm; use direct Python implementation for sklearn compatibility layers.",
+        "source": "framework"
+      },
+      {
+        "file": "AGENTS.md",
+        "line": 49,
+        "kind": "path",
+        "claim": "build/daal4py_cy.pyx",
+        "status": "unresolved",
+        "why": "tried build/daal4py_cy.pyx; .gitignore:5 (`build`) ignores it, so it is likely generated rather than tracked",
+        "ctx": "Never edit the generated `build/daal4py_cy.pyx`; change `generator/` and rebuild.",
+        "source": "framework"
+      },
+      {
+        "file": "AGENTS.md",
+        "line": 49,
+        "kind": "path",
+        "claim": "generator/",
+        "status": "ok",
+        "why": "generator",
+        "ctx": "Never edit the generated `build/daal4py_cy.pyx`; change `generator/` and rebuild.",
+        "source": "framework"
+      },
+      {
+        "file": "AGENTS.md",
+        "line": 55,
+        "kind": "script_path",
+        "claim": "setup.py",
+        "status": "ok",
+        "why": "setup.py",
+        "ctx": "python setup.py develop",
+        "source": "framework"
+      },
+      {
+        "file": "AGENTS.md",
+        "line": 57,
+        "kind": "pytest_path",
+        "claim": "sklearnex/linear_model/tests/",
+        "status": "ok",
+        "why": "sklearnex/linear_model/tests",
+        "ctx": "pytest sklearnex/linear_model/tests/",
+        "source": "framework"
+      },
+      {
+        "file": "AGENTS.md",
+        "line": 58,
+        "kind": "pytest_path",
+        "claim": "sklearnex",
+        "status": "ok",
+        "why": "sklearnex",
+        "ctx": "pytest --pyargs sklearnex",
+        "source": "framework"
+      },
+      {
+        "file": "AGENTS.md",
+        "line": 60,
+        "kind": "path",
+        "claim": "setup.py",
+        "status": "ok",
+        "why": "setup.py",
+        "ctx": "- Build switches read by `setup.py`: `NO_DIST=1` (no MPI; otherwise `MPIROOT` must be set), `NO_DPC=1` (no GPU), `NO_STREAM=1`. More variants: `doc/sources/building-from-source.rst`.",
+        "source": "framework"
+      },
+      {
+        "file": "AGENTS.md",
+        "line": 60,
+        "kind": "identifier",
+        "claim": "MPIROOT",
+        "status": "ok",
+        "why": "`MPIROOT` found in tracked non-doc files",
+        "ctx": "- Build switches read by `setup.py`: `NO_DIST=1` (no MPI; otherwise `MPIROOT` must be set), `NO_DPC=1` (no GPU), `NO_STREAM=1`. More variants: `doc/sources/building-from-source.rst`.",
+        "source": "framework"
+      },
+      {
+        "file": "AGENTS.md",
+        "line": 60,
+        "kind": "path",
+        "claim": "doc/sources/building-from-source.rst",
+        "status": "ok",
+        "why": "doc/sources/building-from-source.rst",
+        "ctx": "- Build switches read by `setup.py`: `NO_DIST=1` (no MPI; otherwise `MPIROOT` must be set), `NO_DPC=1` (no GPU), `NO_STREAM=1`. More variants: `doc/sources/building-from-source.rst`.",
+        "source": "framework"
+      },
+      {
+        "file": "AGENTS.md",
+        "line": 61,
+        "kind": "script_path",
+        "claim": "setup.py",
+        "status": "ok",
+        "why": "setup.py",
+        "ctx": "python setup.py build_ext --inplace --force",
+        "source": "framework"
+      },
+      {
+        "file": "AGENTS.md",
+        "line": 61,
+        "kind": "script_path",
+        "claim": "setup.py",
+        "status": "ok",
+        "why": "setup.py",
+        "ctx": "python setup.py build",
+        "source": "framework"
+      },
+      {
+        "file": "AGENTS.md",
+        "line": 61,
+        "kind": "identifier",
+        "claim": "PYTHONPATH",
+        "status": "unresolved",
+        "why": "`PYTHONPATH` not in tracked non-doc files; it may be read outside this tree",
+        "ctx": "- After C++/Cython changes, rebuild in place with `python setup.py build_ext --inplace --force` (daal4py) and `python setup.py build` (onedal), and set `PYTHONPATH` to the repo root.",
+        "source": "framework"
+      },
+      {
+        "file": "AGENTS.md",
+        "line": 62,
+        "kind": "path",
+        "claim": "conda-recipe/run_test.sh",
+        "status": "ok",
+        "why": "conda-recipe/run_test.sh",
+        "ctx": "- `conda-recipe/run_test.sh` is the full suite (legacy `tests/`, `daal4py`, `sklearnex`, `onedal`, global patching, then MPI). It is slow; run a module first.",
+        "source": "framework"
+      },
+      {
+        "file": "AGENTS.md",
+        "line": 62,
+        "kind": "path",
+        "claim": "tests/",
+        "status": "ok",
+        "why": "tests",
+        "ctx": "- `conda-recipe/run_test.sh` is the full suite (legacy `tests/`, `daal4py`, `sklearnex`, `onedal`, global patching, then MPI). It is slow; run a module first.",
+        "source": "framework"
+      },
+      {
+        "file": "AGENTS.md",
+        "line": 64,
+        "kind": "path",
+        "claim": "conda-recipe/run_test.sh",
+        "status": "ok",
+        "why": "conda-recipe/run_test.sh",
+        "ctx": "- MPI tests need `mpirun` and `--with-mpi`; see the MPI block in `conda-recipe/run_test.sh`.",
+        "source": "framework"
+      },
+      {
+        "file": "AGENTS.md",
+        "line": 67,
+        "kind": "path",
+        "claim": "AGENTS.md",
+        "status": "ok",
+        "why": "AGENTS.md",
+        "ctx": "Read the `AGENTS.md` nearest the files you change. When editing these files, every command, path and snippet must match the repository; delete what can't be verified rather than soften it.",
+        "source": "framework"
+      },
+      {
+        "file": "AGENTS.md",
+        "line": 68,
+        "kind": "path",
+        "claim": "sklearnex/AGENTS.md",
+        "status": "ok",
+        "why": "sklearnex/AGENTS.md",
+        "ctx": "- `sklearnex/AGENTS.md`: API patterns, device offloading",
+        "source": "framework"
+      },
+      {
+        "file": "AGENTS.md",
+        "line": 69,
+        "kind": "path",
+        "claim": "daal4py/AGENTS.md",
+        "status": "ok",
+        "why": "daal4py/AGENTS.md",
+        "ctx": "- `daal4py/AGENTS.md`: Legacy oneDAL bindings, model builders",
+        "source": "framework"
+      },
+      {
+        "file": "AGENTS.md",
+        "line": 70,
+        "kind": "path",
+        "claim": "onedal/AGENTS.md",
+        "status": "ok",
+        "why": "onedal/AGENTS.md",
+        "ctx": "- `onedal/AGENTS.md`: Pybind11 implementation, memory management",
+        "source": "framework"
+      },
+      {
+        "file": "AGENTS.md",
+        "line": 71,
+        "kind": "path",
+        "claim": "onedal/datatypes/AGENTS.md",
+        "status": "ok",
+        "why": "onedal/datatypes/AGENTS.md",
+        "ctx": "- `onedal/datatypes/AGENTS.md`: Data conversion, Python C-API reference ownership",
+        "source": "framework"
+      },
+      {
+        "file": "AGENTS.md",
+        "line": 72,
+        "kind": "path",
+        "claim": "src/AGENTS.md",
+        "status": "ok",
+        "why": "src/AGENTS.md",
+        "ctx": "- `src/AGENTS.md`: C++/Cython core, distributed computing",
+        "source": "framework"
+      },
+      {
+        "file": "AGENTS.md",
+        "line": 73,
+        "kind": "path",
+        "claim": "examples/AGENTS.md",
+        "status": "ok",
+        "why": "examples/AGENTS.md",
+        "ctx": "- `examples/AGENTS.md`: Usage patterns and example scripts",
+        "source": "framework"
+      },
+      {
+        "file": "AGENTS.md",
+        "line": 74,
+        "kind": "path",
+        "claim": "tests/AGENTS.md",
+        "status": "ok",
+        "why": "tests/AGENTS.md",
+        "ctx": "- `tests/AGENTS.md`: Testing infrastructure, validation patterns",
+        "source": "framework"
+      },
+      {
+        "file": "AGENTS.md",
+        "line": 75,
+        "kind": "path",
+        "claim": ".ci/AGENTS.md",
+        "status": "ok",
+        "why": ".ci/AGENTS.md",
+        "ctx": "- `.ci/AGENTS.md`: CI/CD pipeline and build infrastructure",
+        "source": "framework"
+      },
+      {
+        "file": "AGENTS.md",
+        "line": 76,
+        "kind": "path",
+        "claim": "doc/AGENTS.md",
+        "status": "ok",
+        "why": "doc/AGENTS.md",
+        "ctx": "- `doc/AGENTS.md`: Documentation build system",
+        "source": "framework"
+      },
+      {
+        "file": "daal4py/AGENTS.md",
+        "line": 4,
+        "kind": "identifier",
+        "claim": "NumericTable",
+        "status": "ok",
+        "why": "`NumericTable` found in tracked non-doc files",
+        "ctx": "Python interface to oneDAL's DAAL API, the legacy CPU-only part of oneDAL. DAAL algorithms and data types (`NumericTable`) are not interchangeable with the oneAPI ones used by `onedal/` (`table`). Thr",
+        "source": "framework"
+      },
+      {
+        "file": "daal4py/AGENTS.md",
+        "line": 4,
+        "kind": "path",
+        "claim": "onedal/",
+        "status": "ok",
+        "why": "onedal",
+        "ctx": "Python interface to oneDAL's DAAL API, the legacy CPU-only part of oneDAL. DAAL algorithms and data types (`NumericTable`) are not interchangeable with the oneAPI ones used by `onedal/` (`table`). Thr",
+        "source": "framework"
+      },
+      {
+        "file": "daal4py/AGENTS.md",
+        "line": 12,
+        "kind": "path",
+        "claim": "daal4py/sklearn/",
+        "status": "ok",
+        "why": "daal4py/sklearn",
+        "ctx": "Drop-in replacements for sklearn estimators in `daal4py/sklearn/`, imported directly (`from daal4py.sklearn import ...`). `patch_sklearn()` lives in `sklearnex/dispatcher.py` and does not route here.",
+        "source": "framework"
+      },
+      {
+        "file": "daal4py/AGENTS.md",
+        "line": 12,
+        "kind": "path",
+        "claim": "sklearnex/dispatcher.py",
+        "status": "ok",
+        "why": "sklearnex/dispatcher.py",
+        "ctx": "Drop-in replacements for sklearn estimators in `daal4py/sklearn/`, imported directly (`from daal4py.sklearn import ...`). `patch_sklearn()` lives in `sklearnex/dispatcher.py` and does not route here.",
+        "source": "framework"
+      },
+      {
+        "file": "daal4py/AGENTS.md",
+        "line": 15,
+        "kind": "path",
+        "claim": "daal4py/mb/",
+        "status": "ok",
+        "why": "daal4py/mb",
+        "ctx": "Convert trained models from XGBoost, LightGBM, CatBoost to oneDAL format for accelerated inference. Located in `daal4py/mb/`.",
+        "source": "framework"
+      },
+      {
+        "file": "daal4py/AGENTS.md",
+        "line": 20,
+        "kind": "path",
+        "claim": "__init__.py",
+        "status": "ok",
+        "why": "daal4py/__init__.py",
+        "ctx": "- `__init__.py`: Native API entry, algorithm loading",
+        "source": "framework"
+      },
+      {
+        "file": "daal4py/AGENTS.md",
+        "line": 21,
+        "kind": "path",
+        "claim": "sklearn/",
+        "status": "ok",
+        "why": "daal4py/sklearn",
+        "ctx": "- `sklearn/`: sklearn-compatible implementations",
+        "source": "framework"
+      },
+      {
+        "file": "daal4py/AGENTS.md",
+        "line": 22,
+        "kind": "path",
+        "claim": "mb/tree_based_builders.py",
+        "status": "ok",
+        "why": "daal4py/mb/tree_based_builders.py",
+        "ctx": "- `mb/tree_based_builders.py`: Tree model conversions",
+        "source": "framework"
+      },
+      {
+        "file": "daal4py/AGENTS.md",
+        "line": 23,
+        "kind": "path",
+        "claim": "mb/logistic_regression_builders.py",
+        "status": "ok",
+        "why": "daal4py/mb/logistic_regression_builders.py",
+        "ctx": "- `mb/logistic_regression_builders.py`: LogReg conversions",
+        "source": "framework"
+      },
+      {
+        "file": "daal4py/AGENTS.md",
+        "line": 34,
+        "kind": "path",
+        "claim": "sklearnex/dispatcher.py",
+        "status": "ok",
+        "why": "sklearnex/dispatcher.py",
+        "ctx": "Patching is `sklearnex`'s, not daal4py's: `patch_sklearn()`, `unpatch_sklearn()` and `get_patch_map()` are all in `sklearnex/dispatcher.py`. See `sklearnex/AGENTS.md`.",
+        "source": "framework"
+      },
+      {
+        "file": "daal4py/AGENTS.md",
+        "line": 34,
+        "kind": "path",
+        "claim": "sklearnex/AGENTS.md",
+        "status": "ok",
+        "why": "sklearnex/AGENTS.md",
+        "ctx": "Patching is `sklearnex`'s, not daal4py's: `patch_sklearn()`, `unpatch_sklearn()` and `get_patch_map()` are all in `sklearnex/dispatcher.py`. See `sklearnex/AGENTS.md`.",
+        "source": "framework"
+      },
+      {
+        "file": "daal4py/AGENTS.md",
+        "line": 45,
+        "kind": "identifier",
+        "claim": "CatBoostClassifier",
+        "status": "ok",
+        "why": "`CatBoostClassifier` found in tracked non-doc files",
+        "ctx": "- **CatBoost**: `CatBoostClassifier`, `CatBoostRegressor` objects",
+        "source": "framework"
+      },
+      {
+        "file": "daal4py/AGENTS.md",
+        "line": 45,
+        "kind": "identifier",
+        "claim": "CatBoostRegressor",
+        "status": "ok",
+        "why": "`CatBoostRegressor` found in tracked non-doc files",
+        "ctx": "- **CatBoost**: `CatBoostClassifier`, `CatBoostRegressor` objects",
+        "source": "framework"
+      },
+      {
+        "file": "daal4py/AGENTS.md",
+        "line": 46,
+        "kind": "path",
+        "claim": "HistGradientBoostingClassifier/Regressor",
+        "status": "unresolved",
+        "why": "tried HistGradientBoostingClassifier/Regressor, daal4py/HistGradientBoostingClassifier/Regressor",
+        "ctx": "- **TreeLite**: For sklearn `HistGradientBoostingClassifier/Regressor` conversion",
+        "source": "framework"
+      },
+      {
+        "file": "daal4py/AGENTS.md",
+        "line": 75,
+        "kind": "path",
+        "claim": "mb/gbt_convertors.py",
+        "status": "ok",
+        "why": "daal4py/mb/gbt_convertors.py",
+        "ctx": "- Tree builders: `mb/gbt_convertors.py`, `mb/tree_based_builders.py`",
+        "source": "framework"
+      },
+      {
+        "file": "daal4py/AGENTS.md",
+        "line": 75,
+        "kind": "path",
+        "claim": "mb/tree_based_builders.py",
+        "status": "ok",
+        "why": "daal4py/mb/tree_based_builders.py",
+        "ctx": "- Tree builders: `mb/gbt_convertors.py`, `mb/tree_based_builders.py`",
+        "source": "framework"
+      },
+      {
+        "file": "daal4py/AGENTS.md",
+        "line": 76,
+        "kind": "path",
+        "claim": "mb/logistic_regression_builders.py",
+        "status": "ok",
+        "why": "daal4py/mb/logistic_regression_builders.py",
+        "ctx": "- LogReg builders: `mb/logistic_regression_builders.py`",
+        "source": "framework"
+      },
+      {
+        "file": "daal4py/AGENTS.md",
+        "line": 77,
+        "kind": "path",
+        "claim": "examples/mb/model_builders_*.py",
+        "status": "ok",
+        "why": "glob examples/mb/model_builders_*.py -> e.g. examples/mb/model_builders_catboost.py",
+        "ctx": "- Examples: `examples/mb/model_builders_*.py`",
+        "source": "framework"
+      },
+      {
+        "file": "daal4py/AGENTS.md",
+        "line": 85,
+        "kind": "path",
+        "claim": "src/dist_*.h",
+        "status": "ok",
+        "why": "glob src/dist_*.h -> e.g. src/dist_custom.h",
+        "ctx": "Core logic in `src/dist_*.h` files. Python entry via mpi4py with `daalinit()` and `daalfini()`.",
+        "source": "framework"
+      },
+      {
+        "file": "daal4py/AGENTS.md",
+        "line": 134,
+        "kind": "path",
+        "claim": "daal4py/sklearn/",
+        "status": "ok",
+        "why": "daal4py/sklearn",
+        "ctx": "4. Add sklearn wrapper in `daal4py/sklearn/` if needed",
+        "source": "framework"
+      },
+      {
+        "file": "daal4py/AGENTS.md",
+        "line": 135,
+        "kind": "path",
+        "claim": "sklearnex/dispatcher.py",
+        "status": "ok",
+        "why": "sklearnex/dispatcher.py",
+        "ctx": "5. Register it in `sklearnex/dispatcher.py` if it should be patched",
+        "source": "framework"
+      },
+      {
+        "file": "daal4py/AGENTS.md",
+        "line": 138,
+        "kind": "path",
+        "claim": "generator/",
+        "status": "ok",
+        "why": "generator",
+        "ctx": "- Native API: Modify the generator (`generator/`), never the generated `build/daal4py_cy.pyx`",
+        "source": "framework"
+      },
+      {
+        "file": "daal4py/AGENTS.md",
+        "line": 138,
+        "kind": "path",
+        "claim": "build/daal4py_cy.pyx",
+        "status": "unresolved",
+        "why": "tried build/daal4py_cy.pyx, daal4py/build/daal4py_cy.pyx; .gitignore:5 (`build`) ignores it, so it is likely generated rather than tracked",
+        "ctx": "- Native API: Modify the generator (`generator/`), never the generated `build/daal4py_cy.pyx`",
+        "source": "framework"
+      },
+      {
+        "file": "daal4py/AGENTS.md",
+        "line": 139,
+        "kind": "path",
+        "claim": "daal4py/sklearn/",
+        "status": "ok",
+        "why": "daal4py/sklearn",
+        "ctx": "- sklearn API: Direct edits in `daal4py/sklearn/`",
+        "source": "framework"
+      },
+      {
+        "file": "daal4py/AGENTS.md",
+        "line": 140,
+        "kind": "path",
+        "claim": "daal4py/mb/",
+        "status": "ok",
+        "why": "daal4py/mb",
+        "ctx": "- Model builders: Edit `daal4py/mb/`",
+        "source": "framework"
+      },
+      {
+        "file": "daal4py/AGENTS.md",
+        "line": 143,
+        "kind": "path",
+        "claim": "daal4py/sklearn/",
+        "status": "ok",
+        "why": "daal4py/sklearn",
+        "ctx": "Run pytest on `daal4py/sklearn/` and `tests/` for validation. MPI tests require `mpirun -n 4`.",
+        "source": "framework"
+      },
+      {
+        "file": "daal4py/AGENTS.md",
+        "line": 143,
+        "kind": "path",
+        "claim": "tests/",
+        "status": "ok",
+        "why": "tests",
+        "ctx": "Run pytest on `daal4py/sklearn/` and `tests/` for validation. MPI tests require `mpirun -n 4`.",
+        "source": "framework"
+      },
+      {
+        "file": "daal4py/AGENTS.md",
+        "line": 173,
+        "kind": "pytest_path",
+        "claim": "daal4py",
+        "status": "ok",
+        "why": "daal4py",
+        "ctx": "pytest --pyargs daal4py",
+        "source": "framework"
+      },
+      {
+        "file": "daal4py/AGENTS.md",
+        "line": 174,
+        "kind": "pytest_path",
+        "claim": "tests/test_daal4py_examples.py",
+        "status": "ok",
+        "why": "tests/test_daal4py_examples.py",
+        "ctx": "pytest tests/test_daal4py_examples.py tests/test_model_builders.py",
+        "source": "framework"
+      },
+      {
+        "file": "daal4py/AGENTS.md",
+        "line": 174,
+        "kind": "pytest_path",
+        "claim": "tests/test_model_builders.py",
+        "status": "ok",
+        "why": "tests/test_model_builders.py",
+        "ctx": "pytest tests/test_daal4py_examples.py tests/test_model_builders.py",
+        "source": "framework"
+      },
+      {
+        "file": "doc/AGENTS.md",
+        "line": 7,
+        "kind": "path",
+        "claim": "sources/conf.py",
+        "status": "ok",
+        "why": "doc/sources/conf.py",
+        "ctx": "- `sources/conf.py`: Sphinx configuration with extensions",
+        "source": "framework"
+      },
+      {
+        "file": "doc/AGENTS.md",
+        "line": 8,
+        "kind": "path",
+        "claim": "build-doc.sh",
+        "status": "ok",
+        "why": "doc/build-doc.sh",
+        "ctx": "- `build-doc.sh`: Documentation build automation",
+        "source": "framework"
+      },
+      {
+        "file": "doc/AGENTS.md",
+        "line": 9,
+        "kind": "path",
+        "claim": "sources/algorithms.rst",
+        "status": "ok",
+        "why": "doc/sources/algorithms.rst",
+        "ctx": "- `sources/algorithms.rst`: Algorithm support matrix",
+        "source": "framework"
+      },
+      {
+        "file": "doc/AGENTS.md",
+        "line": 10,
+        "kind": "path",
+        "claim": "sources/daal4py.rst",
+        "status": "ok",
+        "why": "doc/sources/daal4py.rst",
+        "ctx": "- `sources/daal4py.rst`: API reference with autodoc",
+        "source": "framework"
+      },
+      {
+        "file": "doc/AGENTS.md",
+        "line": 35,
+        "kind": "path",
+        "claim": "README.md",
+        "status": "ok",
+        "why": "README.md",
+        "ctx": "- When a fact changes, update every place it appears, including `README.md` (the PyPI description via `setup.py`) and `doc/sources/tests.rst` for test commands.",
+        "source": "framework"
+      },
+      {
+        "file": "doc/AGENTS.md",
+        "line": 35,
+        "kind": "path",
+        "claim": "setup.py",
+        "status": "ok",
+        "why": "setup.py",
+        "ctx": "- When a fact changes, update every place it appears, including `README.md` (the PyPI description via `setup.py`) and `doc/sources/tests.rst` for test commands.",
+        "source": "framework"
+      },
+      {
+        "file": "doc/AGENTS.md",
+        "line": 35,
+        "kind": "path",
+        "claim": "doc/sources/tests.rst",
+        "status": "ok",
+        "why": "doc/sources/tests.rst",
+        "ctx": "- When a fact changes, update every place it appears, including `README.md` (the PyPI description via `setup.py`) and `doc/sources/tests.rst` for test commands.",
+        "source": "framework"
+      },
+      {
+        "file": "doc/AGENTS.md",
+        "line": 36,
+        "kind": "identifier",
+        "claim": "rst_prolog",
+        "status": "ok",
+        "why": "`rst_prolog` found in tracked non-doc files",
+        "ctx": "- Use Sphinx roles for API names (`:obj:`, `:class:`, `:func:`) and the `|sklearnex|` / `|onedal|` substitutions from `rst_prolog` in `sources/conf.py`, not raw double backticks or spelled-out product",
+        "source": "framework"
+      },
+      {
+        "file": "doc/AGENTS.md",
+        "line": 36,
+        "kind": "path",
+        "claim": "sources/conf.py",
+        "status": "ok",
+        "why": "doc/sources/conf.py",
+        "ctx": "- Use Sphinx roles for API names (`:obj:`, `:class:`, `:func:`) and the `|sklearnex|` / `|onedal|` substitutions from `rst_prolog` in `sources/conf.py`, not raw double backticks or spelled-out product",
+        "source": "framework"
+      },
+      {
+        "file": "doc/AGENTS.md",
+        "line": 37,
+        "kind": "path",
+        "claim": "AGENTS.md",
+        "status": "ok",
+        "why": "AGENTS.md",
+        "ctx": "- Keep pages user-facing. Implementation detail belongs in code comments or `AGENTS.md`.",
+        "source": "framework"
+      },
+      {
+        "file": "examples/AGENTS.md",
+        "line": 7,
+        "kind": "path",
+        "claim": "daal4py/",
+        "status": "ok",
+        "why": "daal4py",
+        "ctx": "- `daal4py/`: Native oneDAL API examples",
+        "source": "framework"
+      },
+      {
+        "file": "examples/AGENTS.md",
+        "line": 8,
+        "kind": "path",
+        "claim": "sklearnex/",
+        "status": "ok",
+        "why": "sklearnex",
+        "ctx": "- `sklearnex/`: Accelerated sklearn examples, specifically spmd and online algorithm use",
+        "source": "framework"
+      },
+      {
+        "file": "examples/AGENTS.md",
+        "line": 9,
+        "kind": "path",
+        "claim": "mb/",
+        "status": "ok",
+        "why": "examples/mb",
+        "ctx": "- `mb/`: Model builder examples (XGBoost/LightGBM/CatBoost conversion)",
+        "source": "framework"
+      },
+      {
+        "file": "examples/AGENTS.md",
+        "line": 10,
+        "kind": "path",
+        "claim": "notebooks/",
+        "status": "ok",
+        "why": "examples/notebooks",
+        "ctx": "- `notebooks/`: Jupyter tutorials with real datasets",
+        "source": "framework"
+      },
+      {
+        "file": "examples/AGENTS.md",
+        "line": 11,
+        "kind": "path",
+        "claim": "utils/",
+        "status": "ok",
+        "why": "examples/utils",
+        "ctx": "- `utils/`: Utility functions",
+        "source": "framework"
+      },
+      {
+        "file": "onedal/AGENTS.md",
+        "line": 7,
+        "kind": "path",
+        "claim": "__init__.py",
+        "status": "ok",
+        "why": "onedal/__init__.py",
+        "ctx": "- `__init__.py` - Backend selection (DPC++/Host)",
+        "source": "framework"
+      },
+      {
+        "file": "onedal/AGENTS.md",
+        "line": 8,
+        "kind": "path",
+        "claim": "_config.py",
+        "status": "ok",
+        "why": "onedal/_config.py",
+        "ctx": "- `_config.py` - Thread-local configuration",
+        "source": "framework"
+      },
+      {
+        "file": "onedal/AGENTS.md",
+        "line": 9,
+        "kind": "path",
+        "claim": "_device_offload.py",
+        "status": "ok",
+        "why": "onedal/_device_offload.py",
+        "ctx": "- `_device_offload.py` - Device dispatch utilities",
+        "source": "framework"
+      },
+      {
+        "file": "onedal/AGENTS.md",
+        "line": 10,
+        "kind": "path",
+        "claim": "common/",
+        "status": "ok",
+        "why": "onedal/common",
+        "ctx": "- `common/` - Core infrastructure and policies",
+        "source": "framework"
+      },
+      {
+        "file": "onedal/AGENTS.md",
+        "line": 11,
+        "kind": "path",
+        "claim": "datatypes/",
+        "status": "ok",
+        "why": "onedal/datatypes",
+        "ctx": "- `datatypes/` - Data conversion (NumPy, SYCL USM, DLPack)",
+        "source": "framework"
+      },
+      {
+        "file": "onedal/AGENTS.md",
+        "line": 12,
+        "kind": "path",
+        "claim": "cluster/",
+        "status": "ok",
+        "why": "onedal/cluster",
+        "ctx": "- Algorithm modules: `cluster/`, `linear_model/`, `decomposition/`, `svm/`, `ensemble/`, `basic_statistics/`, `covariance/`",
+        "source": "framework"
+      },
+      {
+        "file": "onedal/AGENTS.md",
+        "line": 12,
+        "kind": "path",
+        "claim": "linear_model/",
+        "status": "ok",
+        "why": "onedal/linear_model",
+        "ctx": "- Algorithm modules: `cluster/`, `linear_model/`, `decomposition/`, `svm/`, `ensemble/`, `basic_statistics/`, `covariance/`",
+        "source": "framework"
+      },
+      {
+        "file": "onedal/AGENTS.md",
+        "line": 12,
+        "kind": "path",
+        "claim": "decomposition/",
+        "status": "ok",
+        "why": "onedal/decomposition",
+        "ctx": "- Algorithm modules: `cluster/`, `linear_model/`, `decomposition/`, `svm/`, `ensemble/`, `basic_statistics/`, `covariance/`",
+        "source": "framework"
+      },
+      {
+        "file": "onedal/AGENTS.md",
+        "line": 12,
+        "kind": "path",
+        "claim": "svm/",
+        "status": "ok",
+        "why": "onedal/svm",
+        "ctx": "- Algorithm modules: `cluster/`, `linear_model/`, `decomposition/`, `svm/`, `ensemble/`, `basic_statistics/`, `covariance/`",
+        "source": "framework"
+      },
+      {
+        "file": "onedal/AGENTS.md",
+        "line": 12,
+        "kind": "path",
+        "claim": "ensemble/",
+        "status": "ok",
+        "why": "onedal/ensemble",
+        "ctx": "- Algorithm modules: `cluster/`, `linear_model/`, `decomposition/`, `svm/`, `ensemble/`, `basic_statistics/`, `covariance/`",
+        "source": "framework"
+      },
+      {
+        "file": "onedal/AGENTS.md",
+        "line": 12,
+        "kind": "path",
+        "claim": "basic_statistics/",
+        "status": "ok",
+        "why": "onedal/basic_statistics",
+        "ctx": "- Algorithm modules: `cluster/`, `linear_model/`, `decomposition/`, `svm/`, `ensemble/`, `basic_statistics/`, `covariance/`",
+        "source": "framework"
+      },
+      {
+        "file": "onedal/AGENTS.md",
+        "line": 12,
+        "kind": "path",
+        "claim": "covariance/",
+        "status": "ok",
+        "why": "onedal/covariance",
+        "ctx": "- Algorithm modules: `cluster/`, `linear_model/`, `decomposition/`, `svm/`, `ensemble/`, `basic_statistics/`, `covariance/`",
+        "source": "framework"
+      },
+      {
+        "file": "onedal/AGENTS.md",
+        "line": 22,
+        "kind": "path",
+        "claim": "datatypes/AGENTS.md",
+        "status": "ok",
+        "why": "onedal/datatypes/AGENTS.md",
+        "ctx": "See `datatypes/AGENTS.md` for reference-ownership rules before editing conversion code.",
+        "source": "framework"
+      },
+      {
+        "file": "onedal/AGENTS.md",
+        "line": 40,
+        "kind": "pytest_path",
+        "claim": "onedal",
+        "status": "ok",
+        "why": "onedal",
+        "ctx": "pytest --verbose onedal",
+        "source": "framework"
+      },
+      {
+        "file": "onedal/AGENTS.md",
+        "line": 41,
+        "kind": "pytest_path",
+        "claim": "onedal/datatypes/tests/",
+        "status": "ok",
+        "why": "onedal/datatypes/tests",
+        "ctx": "pytest onedal/datatypes/tests/ onedal/common/tests/",
+        "source": "framework"
+      },
+      {
+        "file": "onedal/AGENTS.md",
+        "line": 41,
+        "kind": "pytest_path",
+        "claim": "onedal/common/tests/",
+        "status": "ok",
+        "why": "onedal/common/tests",
+        "ctx": "pytest onedal/datatypes/tests/ onedal/common/tests/",
+        "source": "framework"
+      },
+      {
+        "file": "onedal/datatypes/AGENTS.md",
+        "line": 7,
+        "kind": "path",
+        "claim": "_data_conversion.py",
+        "status": "ok",
+        "why": "onedal/datatypes/_data_conversion.py",
+        "ctx": "- `_data_conversion.py`: Python entry points (`to_table`, `from_table`)",
+        "source": "framework"
+      },
+      {
+        "file": "onedal/datatypes/AGENTS.md",
+        "line": 7,
+        "kind": "identifier",
+        "claim": "to_table",
+        "status": "ok",
+        "why": "`to_table` found in tracked non-doc files",
+        "ctx": "- `_data_conversion.py`: Python entry points (`to_table`, `from_table`)",
+        "source": "framework"
+      },
+      {
+        "file": "onedal/datatypes/AGENTS.md",
+        "line": 7,
+        "kind": "identifier",
+        "claim": "from_table",
+        "status": "ok",
+        "why": "`from_table` found in tracked non-doc files",
+        "ctx": "- `_data_conversion.py`: Python entry points (`to_table`, `from_table`)",
+        "source": "framework"
+      },
+      {
+        "file": "onedal/datatypes/AGENTS.md",
+        "line": 8,
+        "kind": "path",
+        "claim": "_dlpack.py",
+        "status": "ok",
+        "why": "onedal/datatypes/_dlpack.py",
+        "ctx": "- `_dlpack.py`: DLPack helpers",
+        "source": "framework"
+      },
+      {
+        "file": "onedal/datatypes/AGENTS.md",
+        "line": 9,
+        "kind": "path",
+        "claim": "table.cpp",
+        "status": "ok",
+        "why": "onedal/datatypes/table.cpp",
+        "ctx": "- `table.cpp`: pybind11 registration",
+        "source": "framework"
+      },
+      {
+        "file": "onedal/datatypes/AGENTS.md",
+        "line": 10,
+        "kind": "path",
+        "claim": "numpy/",
+        "status": "ok",
+        "why": "onedal/datatypes/numpy",
+        "ctx": "- `numpy/`, `sycl_usm/`, `dlpack/`: per-format `data_conversion.cpp` plus dtype helpers",
+        "source": "framework"
+      },
+      {
+        "file": "onedal/datatypes/AGENTS.md",
+        "line": 10,
+        "kind": "path",
+        "claim": "sycl_usm/",
+        "status": "ok",
+        "why": "onedal/datatypes/sycl_usm",
+        "ctx": "- `numpy/`, `sycl_usm/`, `dlpack/`: per-format `data_conversion.cpp` plus dtype helpers",
+        "source": "framework"
+      },
+      {
+        "file": "onedal/datatypes/AGENTS.md",
+        "line": 10,
+        "kind": "path",
+        "claim": "dlpack/",
+        "status": "ok",
+        "why": "onedal/datatypes/dlpack",
+        "ctx": "- `numpy/`, `sycl_usm/`, `dlpack/`: per-format `data_conversion.cpp` plus dtype helpers",
+        "source": "framework"
+      },
+      {
+        "file": "onedal/datatypes/AGENTS.md",
+        "line": 10,
+        "kind": "path",
+        "claim": "data_conversion.cpp",
+        "status": "ok_basename",
+        "why": "bare name; 3 match(es), e.g. onedal/datatypes/dlpack/data_conversion.cpp",
+        "ctx": "- `numpy/`, `sycl_usm/`, `dlpack/`: per-format `data_conversion.cpp` plus dtype helpers",
+        "source": "framework"
+      },
+      {
+        "file": "onedal/datatypes/AGENTS.md",
+        "line": 11,
+        "kind": "path",
+        "claim": "tests/test_data.py",
+        "status": "ok",
+        "why": "onedal/datatypes/tests/test_data.py",
+        "ctx": "- `tests/test_data.py`: round-trip tests across formats and devices",
+        "source": "framework"
+      },
+      {
+        "file": "onedal/datatypes/AGENTS.md",
+        "line": 15,
+        "kind": "identifier",
+        "claim": "convert_to_numpy_impl",
+        "status": "ok",
+        "why": "`convert_to_numpy_impl` found in tracked non-doc files",
+        "ctx": "- Never hold a bare owned `PyObject*`. Wrap it in `py::reinterpret_steal<py::object>(...)` as soon as it is created, so every throwing path releases it. Note that `convert_to_numpy_impl`, `PyArray_New",
+        "source": "framework"
+      },
+      {
+        "file": "onedal/datatypes/AGENTS.md",
+        "line": 15,
+        "kind": "identifier",
+        "claim": "PyArray_New",
+        "status": "ok",
+        "why": "`PyArray_New` found in tracked non-doc files",
+        "ctx": "- Never hold a bare owned `PyObject*`. Wrap it in `py::reinterpret_steal<py::object>(...)` as soon as it is created, so every throwing path releases it. Note that `convert_to_numpy_impl`, `PyArray_New",
+        "source": "framework"
+      },
+      {
+        "file": "onedal/datatypes/AGENTS.md",
+        "line": 16,
+        "kind": "identifier",
+        "claim": "PyTuple_GetItem",
+        "status": "ok",
+        "why": "`PyTuple_GetItem` found in tracked non-doc files",
+        "ctx": "- Only steal references you own. Borrowed references (function arguments, `PyTuple_GetItem`) use `py::reinterpret_borrow`. `PyObject_GetAttr*` returns a new reference, so steal it; prefer `py::getattr",
+        "source": "framework"
+      },
+      {
+        "file": "onedal/datatypes/AGENTS.md",
+        "line": 16,
+        "kind": "identifier",
+        "claim": "py::reinterpret_borrow",
+        "status": "ok",
+        "why": "`reinterpret_borrow` found in tracked non-doc files",
+        "ctx": "- Only steal references you own. Borrowed references (function arguments, `PyTuple_GetItem`) use `py::reinterpret_borrow`. `PyObject_GetAttr*` returns a new reference, so steal it; prefer `py::getattr",
+        "source": "framework"
+      },
+      {
+        "file": "onedal/datatypes/AGENTS.md",
+        "line": 16,
+        "kind": "identifier",
+        "claim": "py::getattr",
+        "status": "ok",
+        "why": "`getattr` found in tracked non-doc files",
+        "ctx": "- Only steal references you own. Borrowed references (function arguments, `PyTuple_GetItem`) use `py::reinterpret_borrow`. `PyObject_GetAttr*` returns a new reference, so steal it; prefer `py::getattr",
+        "source": "framework"
+      },
+      {
+        "file": "onedal/datatypes/AGENTS.md",
+        "line": 16,
+        "kind": "identifier",
+        "claim": "py::object",
+        "status": "ok",
+        "why": "`object` found in tracked non-doc files",
+        "ctx": "- Only steal references you own. Borrowed references (function arguments, `PyTuple_GetItem`) use `py::reinterpret_borrow`. `PyObject_GetAttr*` returns a new reference, so steal it; prefer `py::getattr",
+        "source": "framework"
+      },
+      {
+        "file": "onedal/datatypes/AGENTS.md",
+        "line": 17,
+        "kind": "identifier",
+        "claim": "NULL",
+        "status": "ok",
+        "why": "`NULL` found in tracked non-doc files",
+        "ctx": "- Check `NULL` returns from the C API (`PyTuple_New`, `PyArray_New`) before using the result.",
+        "source": "framework"
+      },
+      {
+        "file": "onedal/datatypes/AGENTS.md",
+        "line": 17,
+        "kind": "identifier",
+        "claim": "PyTuple_New",
+        "status": "ok",
+        "why": "`PyTuple_New` found in tracked non-doc files",
+        "ctx": "- Check `NULL` returns from the C API (`PyTuple_New`, `PyArray_New`) before using the result.",
+        "source": "framework"
+      },
+      {
+        "file": "onedal/datatypes/AGENTS.md",
+        "line": 17,
+        "kind": "identifier",
+        "claim": "PyArray_New",
+        "status": "ok",
+        "why": "`PyArray_New` found in tracked non-doc files",
+        "ctx": "- Check `NULL` returns from the C API (`PyTuple_New`, `PyArray_New`) before using the result.",
+        "source": "framework"
+      },
+      {
+        "file": "onedal/datatypes/AGENTS.md",
+        "line": 18,
+        "kind": "identifier",
+        "claim": "dal::array::wrap",
+        "status": "ok",
+        "why": "`wrap` found in tracked non-doc files",
+        "ctx": "- `dal::array::wrap` on a `const_cast` pointer produces a non-owning array, so `need_mutable_data()` doesn't copy and the result aliases the source buffer. Whatever owns that buffer must outlive every",
+        "source": "framework"
+      },
+      {
+        "file": "onedal/datatypes/AGENTS.md",
+        "line": 18,
+        "kind": "identifier",
+        "claim": "const_cast",
+        "status": "ok",
+        "why": "`const_cast` found in tracked non-doc files",
+        "ctx": "- `dal::array::wrap` on a `const_cast` pointer produces a non-owning array, so `need_mutable_data()` doesn't copy and the result aliases the source buffer. Whatever owns that buffer must outlive every",
+        "source": "framework"
+      },
+      {
+        "file": "onedal/datatypes/AGENTS.md",
+        "line": 19,
+        "kind": "identifier",
+        "claim": "from_dlpack",
+        "status": "ok",
+        "why": "`from_dlpack` found in tracked non-doc files",
+        "ctx": "- Don't call `np.asarray()` on device arrays; it forces a host copy and breaks SYCL/array API inputs. Use `from_dlpack` with an explicit device.",
+        "source": "framework"
+      },
+      {
+        "file": "onedal/datatypes/AGENTS.md",
+        "line": 20,
+        "kind": "identifier",
+        "claim": "std::cerr",
+        "status": "ok",
+        "why": "`cerr` found in tracked non-doc files",
+        "ctx": "- Errors reach the user as Python exceptions. Throw a C++ exception that pybind11 translates; never write to `std::cerr`, which is not Python's error stream.",
+        "source": "framework"
+      },
+      {
+        "file": "sklearnex/AGENTS.md",
+        "line": 7,
+        "kind": "path",
+        "claim": "dispatcher.py",
+        "status": "ok",
+        "why": "sklearnex/dispatcher.py",
+        "ctx": "- `dispatcher.py`: Patching system and algorithm mapping",
+        "source": "framework"
+      },
+      {
+        "file": "sklearnex/AGENTS.md",
+        "line": 8,
+        "kind": "path",
+        "claim": "_config.py",
+        "status": "ok",
+        "why": "sklearnex/_config.py",
+        "ctx": "- `_config.py`: Configuration context (target_offload, fallback controls)",
+        "source": "framework"
+      },
+      {
+        "file": "sklearnex/AGENTS.md",
+        "line": 9,
+        "kind": "path",
+        "claim": "_device_offload.py",
+        "status": "ok",
+        "why": "sklearnex/_device_offload.py",
+        "ctx": "- `_device_offload.py`: Device dispatch logic",
+        "source": "framework"
+      },
+      {
+        "file": "sklearnex/AGENTS.md",
+        "line": 10,
+        "kind": "path",
+        "claim": "base.py",
+        "status": "ok",
+        "why": "sklearnex/base.py",
+        "ctx": "- `base.py`: oneDALEstimator base class",
+        "source": "framework"
+      },
+      {
+        "file": "sklearnex/AGENTS.md",
+        "line": 40,
+        "kind": "identifier",
+        "claim": "target_offload",
+        "status": "ok",
+        "why": "`target_offload` found in tracked non-doc files",
+        "ctx": "- `target_offload`: Device selection",
+        "source": "framework"
+      },
+      {
+        "file": "sklearnex/AGENTS.md",
+        "line": 47,
+        "kind": "identifier",
+        "claim": "allow_fallback_to_host",
+        "status": "ok",
+        "why": "`allow_fallback_to_host` found in tracked non-doc files",
+        "ctx": "- `allow_fallback_to_host`: `bool` (default `True`) - Enable GPU \u2192 CPU fallback",
+        "source": "framework"
+      },
+      {
+        "file": "sklearnex/AGENTS.md",
+        "line": 48,
+        "kind": "identifier",
+        "claim": "allow_sklearn_after_onedal",
+        "status": "ok",
+        "why": "`allow_sklearn_after_onedal` found in tracked non-doc files",
+        "ctx": "- `allow_sklearn_after_onedal`: `bool` (default `True`) - Enable oneDAL \u2192 sklearn fallback",
+        "source": "framework"
+      },
+      {
+        "file": "sklearnex/AGENTS.md",
+        "line": 51,
+        "kind": "identifier",
+        "claim": "array_api_dispatch",
+        "status": "ok",
+        "why": "`array_api_dispatch` found in tracked non-doc files",
+        "ctx": "- `array_api_dispatch`: `bool` - Enable Array API namespace dispatch, should be set to `True` when running GPU algorithms to run data validation without host transfers",
+        "source": "framework"
+      },
+      {
+        "file": "sklearnex/AGENTS.md",
+        "line": 75,
+        "kind": "path",
+        "claim": "sklearnex/spmd/",
+        "status": "ok",
+        "why": "sklearnex/spmd",
+        "ctx": "Located in `sklearnex/spmd/`. Same API as standard sklearnex, distributed across MPI nodes. Import from `sklearnex.spmd.*` instead of `sklearnex.*`.",
+        "source": "framework"
+      },
+      {
+        "file": "sklearnex/AGENTS.md",
+        "line": 78,
+        "kind": "path",
+        "claim": "sklearnex/preview/",
+        "status": "ok",
+        "why": "sklearnex/preview",
+        "ctx": "Experimental algorithms in `sklearnex/preview/`. Activate via `export SKLEARNEX_PREVIEW=1`.",
+        "source": "framework"
+      },
+      {
+        "file": "sklearnex/AGENTS.md",
+        "line": 98,
+        "kind": "path",
+        "claim": "spmd/",
+        "status": "ok",
+        "why": "sklearnex/spmd",
+        "ctx": "- SPMD variants in `spmd/` subdirectory for distributed execution",
+        "source": "framework"
+      },
+      {
+        "file": "sklearnex/AGENTS.md",
+        "line": 103,
+        "kind": "path",
+        "claim": "sklearnex/",
+        "status": "ok",
+        "why": "sklearnex",
+        "ctx": "- sklearn-conformance logic (parameter validation, attribute names, output formatting) belongs in the `sklearnex/` estimator, not in `onedal/`.",
+        "source": "framework"
+      },
+      {
+        "file": "sklearnex/AGENTS.md",
+        "line": 103,
+        "kind": "path",
+        "claim": "onedal/",
+        "status": "ok",
+        "why": "onedal",
+        "ctx": "- sklearn-conformance logic (parameter validation, attribute names, output formatting) belongs in the `sklearnex/` estimator, not in `onedal/`.",
+        "source": "framework"
+      },
+      {
+        "file": "sklearnex/AGENTS.md",
+        "line": 104,
+        "kind": "identifier",
+        "claim": "sklearn_check_version",
+        "status": "ok",
+        "why": "`sklearn_check_version` found in tracked non-doc files",
+        "ctx": "- Write for the newest supported sklearn first, and gate older versions with `sklearn_check_version`. Write bounds as `< 1.2`, not `<= 1.1`.",
+        "source": "framework"
+      },
+      {
+        "file": "sklearnex/AGENTS.md",
+        "line": 105,
+        "kind": "path",
+        "claim": "setup.py",
+        "status": "ok",
+        "why": "setup.py",
+        "ctx": "- When the sklearn floor in `setup.py` moves, delete the `sklearn_check_version` branches that became always true.",
+        "source": "framework"
+      },
+      {
+        "file": "sklearnex/AGENTS.md",
+        "line": 105,
+        "kind": "identifier",
+        "claim": "sklearn_check_version",
+        "status": "ok",
+        "why": "`sklearn_check_version` found in tracked non-doc files",
+        "ctx": "- When the sklearn floor in `setup.py` moves, delete the `sklearn_check_version` branches that became always true.",
+        "source": "framework"
+      },
+      {
+        "file": "sklearnex/AGENTS.md",
+        "line": 113,
+        "kind": "pytest_path",
+        "claim": "sklearnex",
+        "status": "ok",
+        "why": "sklearnex",
+        "ctx": "pytest --verbose sklearnex",
+        "source": "framework"
+      },
+      {
+        "file": "sklearnex/AGENTS.md",
+        "line": 114,
+        "kind": "pytest_path",
+        "claim": "sklearnex/tests/test_patching.py",
+        "status": "ok",
+        "why": "sklearnex/tests/test_patching.py",
+        "ctx": "pytest sklearnex/tests/test_patching.py sklearnex/tests/test_config.py",
+        "source": "framework"
+      },
+      {
+        "file": "sklearnex/AGENTS.md",
+        "line": 114,
+        "kind": "pytest_path",
+        "claim": "sklearnex/tests/test_config.py",
+        "status": "ok",
+        "why": "sklearnex/tests/test_config.py",
+        "ctx": "pytest sklearnex/tests/test_patching.py sklearnex/tests/test_config.py",
+        "source": "framework"
+      },
+      {
+        "file": "src/AGENTS.md",
+        "line": 9,
+        "kind": "path",
+        "claim": "daal4py.cpp/.h",
+        "status": "unresolved",
+        "why": "tried daal4py.cpp/.h, src/daal4py.cpp/.h",
+        "ctx": "- `daal4py.cpp/.h`: Main C++ interface and NumPy integration",
+        "source": "framework"
+      },
+      {
+        "file": "src/AGENTS.md",
+        "line": 10,
+        "kind": "path",
+        "claim": "npy4daal.h",
+        "status": "ok",
+        "why": "src/npy4daal.h",
+        "ctx": "- `npy4daal.h`: NumPy-oneDAL conversion utilities",
+        "source": "framework"
+      },
+      {
+        "file": "src/AGENTS.md",
+        "line": 13,
+        "kind": "path",
+        "claim": "gbt_model_builder.pyx",
+        "status": "ok",
+        "why": "src/gbt_model_builder.pyx",
+        "ctx": "- `gbt_model_builder.pyx`: Gradient boosting tree builder (XGBoost/LightGBM/CatBoost conversion)",
+        "source": "framework"
+      },
+      {
+        "file": "src/AGENTS.md",
+        "line": 14,
+        "kind": "path",
+        "claim": "log_reg_model_builder.pyx",
+        "status": "ok",
+        "why": "src/log_reg_model_builder.pyx",
+        "ctx": "- `log_reg_model_builder.pyx`: Logistic regression model builder",
+        "source": "framework"
+      },
+      {
+        "file": "src/AGENTS.md",
+        "line": 15,
+        "kind": "path",
+        "claim": "gettree.pyx",
+        "status": "ok",
+        "why": "src/gettree.pyx",
+        "ctx": "- `gettree.pyx`: Tree visitor patterns for sklearn compatibility",
+        "source": "framework"
+      },
+      {
+        "file": "src/AGENTS.md",
+        "line": 18,
+        "kind": "path",
+        "claim": "transceiver.h/.cpp",
+        "status": "unresolved",
+        "why": "tried transceiver.h/.cpp, src/transceiver.h/.cpp",
+        "ctx": "- `transceiver.h/.cpp`: Communication abstraction layer",
+        "source": "framework"
+      },
+      {
+        "file": "src/AGENTS.md",
+        "line": 19,
+        "kind": "path",
+        "claim": "dist_*.h",
+        "status": "ok",
+        "why": "glob src/dist_*.h -> e.g. src/dist_custom.h",
+        "ctx": "- `dist_*.h`: Distributed algorithm implementations (DBSCAN, K-Means, Linear Regression, PCA, Covariance)",
+        "source": "framework"
+      },
+      {
+        "file": "src/AGENTS.md",
+        "line": 20,
+        "kind": "path",
+        "claim": "mpi/",
+        "status": "ok",
+        "why": "src/mpi",
+        "ctx": "- `mpi/`: MPI-specific communication primitives",
+        "source": "framework"
+      },
+      {
+        "file": "src/AGENTS.md",
+        "line": 23,
+        "kind": "path",
+        "claim": "pickling.h",
+        "status": "ok",
+        "why": "src/pickling.h",
+        "ctx": "- `pickling.h`: Serialization support for model persistence",
+        "source": "framework"
+      },
+      {
+        "file": "src/AGENTS.md",
+        "line": 43,
+        "kind": "identifier",
+        "claim": "std::cerr",
+        "status": "ok",
+        "why": "`cerr` found in tracked non-doc files",
+        "ctx": "- Report errors as Python exceptions, not `std::cerr`; the existing `std::cerr` calls predate this rule",
+        "source": "framework"
+      },
+      {
+        "file": "src/AGENTS.md",
+        "line": 43,
+        "kind": "identifier",
+        "claim": "std::cerr",
+        "status": "ok",
+        "why": "`cerr` found in tracked non-doc files",
+        "ctx": "- Report errors as Python exceptions, not `std::cerr`; the existing `std::cerr` calls predate this rule",
+        "source": "framework"
+      },
+      {
+        "file": "src/AGENTS.md",
+        "line": 47,
+        "kind": "script_path",
+        "claim": "setup.py",
+        "status": "ok",
+        "why": "setup.py",
+        "ctx": "python setup.py build_ext --inplace --force",
+        "source": "framework"
+      },
+      {
+        "file": "src/AGENTS.md",
+        "line": 48,
+        "kind": "pytest_path",
+        "claim": "tests/test_model_builders.py",
+        "status": "ok",
+        "why": "tests/test_model_builders.py",
+        "ctx": "pytest tests/test_model_builders.py tests/test_daal4py_serialization.py",
+        "source": "framework"
+      },
+      {
+        "file": "src/AGENTS.md",
+        "line": 48,
+        "kind": "pytest_path",
+        "claim": "tests/test_daal4py_serialization.py",
+        "status": "ok",
+        "why": "tests/test_daal4py_serialization.py",
+        "ctx": "pytest tests/test_model_builders.py tests/test_daal4py_serialization.py",
+        "source": "framework"
+      },
+      {
+        "file": "tests/AGENTS.md",
+        "line": 7,
+        "kind": "path",
+        "claim": "test_daal4py_examples.py",
+        "status": "ok",
+        "why": "tests/test_daal4py_examples.py",
+        "ctx": "- `test_daal4py_examples.py`: Native daal4py algorithm validation",
+        "source": "framework"
+      },
+      {
+        "file": "tests/AGENTS.md",
+        "line": 8,
+        "kind": "path",
+        "claim": "test_model_builders.py",
+        "status": "ok",
+        "why": "tests/test_model_builders.py",
+        "ctx": "- `test_model_builders.py`: External framework integration (XGBoost/LightGBM/CatBoost)",
+        "source": "framework"
+      },
+      {
+        "file": "tests/AGENTS.md",
+        "line": 9,
+        "kind": "path",
+        "claim": "test_daal4py_spmd_examples.py",
+        "status": "ok",
+        "why": "tests/test_daal4py_spmd_examples.py",
+        "ctx": "- `test_daal4py_spmd_examples.py`: Distributed computing validation",
+        "source": "framework"
+      },
+      {
+        "file": "tests/AGENTS.md",
+        "line": 10,
+        "kind": "path",
+        "claim": "test_estimators.py",
+        "status": "ok",
+        "why": "tests/test_estimators.py",
+        "ctx": "- `test_estimators.py`: sklearn compatibility validation",
+        "source": "framework"
+      },
+      {
+        "file": "tests/AGENTS.md",
+        "line": 11,
+        "kind": "path",
+        "claim": "test_npy.py",
+        "status": "ok",
+        "why": "tests/test_npy.py",
+        "ctx": "- `test_npy.py`: NumPy data type validation",
+        "source": "framework"
+      },
+      {
+        "file": "tests/AGENTS.md",
+        "line": 12,
+        "kind": "path",
+        "claim": "run_examples.py",
+        "status": "ok",
+        "why": "tests/run_examples.py",
+        "ctx": "- `run_examples.py`: Cross-platform example execution",
+        "source": "framework"
+      },
+      {
+        "file": "tests/AGENTS.md",
+        "line": 13,
+        "kind": "path",
+        "claim": "helper_mpi_tests.py",
+        "status": "ok",
+        "why": "tests/helper_mpi_tests.py",
+        "ctx": "- `helper_mpi_tests.py`: MPI test coordination",
+        "source": "framework"
+      },
+      {
+        "file": "tests/AGENTS.md",
+        "line": 14,
+        "kind": "path",
+        "claim": "unittest_data/",
+        "status": "ok",
+        "why": "tests/unittest_data",
+        "ctx": "- `unittest_data/`: Reference datasets for validation",
+        "source": "framework"
+      },
+      {
+        "file": "tests/AGENTS.md",
+        "line": 17,
+        "kind": "path",
+        "claim": "onedal/",
+        "status": "ok",
+        "why": "onedal",
+        "ctx": "In addition to the integration tests above, each algorithm module in `onedal/` and `sklearnex/` has its own `tests/` subdirectory with algorithm-specific tests. For example:",
+        "source": "framework"
+      },
+      {
+        "file": "tests/AGENTS.md",
+        "line": 17,
+        "kind": "path",
+        "claim": "sklearnex/",
+        "status": "ok",
+        "why": "sklearnex",
+        "ctx": "In addition to the integration tests above, each algorithm module in `onedal/` and `sklearnex/` has its own `tests/` subdirectory with algorithm-specific tests. For example:",
+        "source": "framework"
+      },
+      {
+        "file": "tests/AGENTS.md",
+        "line": 17,
+        "kind": "path",
+        "claim": "tests/",
+        "status": "ok",
+        "why": "tests",
+        "ctx": "In addition to the integration tests above, each algorithm module in `onedal/` and `sklearnex/` has its own `tests/` subdirectory with algorithm-specific tests. For example:",
+        "source": "framework"
+      },
+      {
+        "file": "tests/AGENTS.md",
+        "line": 18,
+        "kind": "path",
+        "claim": "sklearnex/basic_statistics/tests/",
+        "status": "ok",
+        "why": "sklearnex/basic_statistics/tests",
+        "ctx": "- `sklearnex/basic_statistics/tests/`, `sklearnex/cluster/tests/`, `sklearnex/linear_model/tests/`, etc.",
+        "source": "framework"
+      },
+      {
+        "file": "tests/AGENTS.md",
+        "line": 18,
+        "kind": "path",
+        "claim": "sklearnex/cluster/tests/",
+        "status": "ok",
+        "why": "sklearnex/cluster/tests",
+        "ctx": "- `sklearnex/basic_statistics/tests/`, `sklearnex/cluster/tests/`, `sklearnex/linear_model/tests/`, etc.",
+        "source": "framework"
+      },
+      {
+        "file": "tests/AGENTS.md",
+        "line": 18,
+        "kind": "path",
+        "claim": "sklearnex/linear_model/tests/",
+        "status": "ok",
+        "why": "sklearnex/linear_model/tests",
+        "ctx": "- `sklearnex/basic_statistics/tests/`, `sklearnex/cluster/tests/`, `sklearnex/linear_model/tests/`, etc.",
+        "source": "framework"
+      },
+      {
+        "file": "tests/AGENTS.md",
+        "line": 19,
+        "kind": "path",
+        "claim": "onedal/basic_statistics/tests/",
+        "status": "ok",
+        "why": "onedal/basic_statistics/tests",
+        "ctx": "- `onedal/basic_statistics/tests/`, `onedal/cluster/tests/`, `onedal/linear_model/tests/`, etc.",
+        "source": "framework"
+      },
+      {
+        "file": "tests/AGENTS.md",
+        "line": 19,
+        "kind": "path",
+        "claim": "onedal/cluster/tests/",
+        "status": "ok",
+        "why": "onedal/cluster/tests",
+        "ctx": "- `onedal/basic_statistics/tests/`, `onedal/cluster/tests/`, `onedal/linear_model/tests/`, etc.",
+        "source": "framework"
+      },
+      {
+        "file": "tests/AGENTS.md",
+        "line": 19,
+        "kind": "path",
+        "claim": "onedal/linear_model/tests/",
+        "status": "ok",
+        "why": "onedal/linear_model/tests",
+        "ctx": "- `onedal/basic_statistics/tests/`, `onedal/cluster/tests/`, `onedal/linear_model/tests/`, etc.",
+        "source": "framework"
+      },
+      {
+        "file": "tests/AGENTS.md",
+        "line": 21,
+        "kind": "pytest_path",
+        "claim": "sklearnex",
+        "status": "ok",
+        "why": "sklearnex",
+        "ctx": "pytest --verbose sklearnex",
+        "source": "framework"
+      },
+      {
+        "file": "tests/AGENTS.md",
+        "line": 21,
+        "kind": "pytest_path",
+        "claim": "onedal",
+        "status": "ok",
+        "why": "onedal",
+        "ctx": "pytest --verbose onedal",
+        "source": "framework"
+      },
+      {
+        "file": "tests/AGENTS.md",
+        "line": 43,
+        "kind": "pytest_path",
+        "claim": "tests/",
+        "status": "ok",
+        "why": "tests",
+        "ctx": "pytest --verbose -s tests/",
+        "source": "framework"
+      },
+      {
+        "file": "tests/AGENTS.md",
+        "line": 44,
+        "kind": "pytest_path",
+        "claim": "daal4py",
+        "status": "ok",
+        "why": "daal4py",
+        "ctx": "pytest --verbose daal4py",
+        "source": "framework"
+      },
+      {
+        "file": "tests/AGENTS.md",
+        "line": 45,
+        "kind": "pytest_path",
+        "claim": "sklearnex",
+        "status": "ok",
+        "why": "sklearnex",
+        "ctx": "pytest --verbose sklearnex",
+        "source": "framework"
+      },
+      {
+        "file": "tests/AGENTS.md",
+        "line": 46,
+        "kind": "pytest_path",
+        "claim": "onedal",
+        "status": "ok",
+        "why": "onedal",
+        "ctx": "pytest --verbose onedal",
+        "source": "framework"
+      },
+      {
+        "file": "tests/AGENTS.md",
+        "line": 47,
+        "kind": "pytest_path",
+        "claim": ".ci/scripts/test_global_patch.py",
+        "status": "ok",
+        "why": ".ci/scripts/test_global_patch.py",
+        "ctx": "pytest --verbose .ci/scripts/test_global_patch.py",
+        "source": "framework"
+      },
+      {
+        "file": "tests/AGENTS.md",
+        "line": 72,
+        "kind": "script_path",
+        "claim": "setup.py",
+        "status": "ok",
+        "why": "setup.py",
+        "ctx": "python setup.py develop",
+        "source": "framework"
+      },
+      {
+        "file": "tests/AGENTS.md",
+        "line": 100,
+        "kind": "path",
+        "claim": "deselected_tests.yaml",
+        "status": "ok",
+        "why": "deselected_tests.yaml",
+        "ctx": "**Configuration**: `deselected_tests.yaml` - See this file for current test list, counts, and specific reasons.",
+        "source": "framework"
+      },
+      {
+        "file": "tests/AGENTS.md",
+        "line": 121,
+        "kind": "path",
+        "claim": "deselected_tests.yaml",
+        "status": "ok",
+        "why": "deselected_tests.yaml",
+        "ctx": "**Version-Conditional Deselection**: Tests can be deselected for specific sklearn version ranges using comparison operators in `deselected_tests.yaml`.",
+        "source": "framework"
+      },
+      {
+        "file": "tests/AGENTS.md",
+        "line": 123,
+        "kind": "path",
+        "claim": "deselected_tests.yaml",
+        "status": "ok",
+        "why": "deselected_tests.yaml",
+        "ctx": "**Impact**: Deselected tests represent a small subset of sklearn's test suite. The vast majority of algorithms work identically to sklearn. Check `deselected_tests.yaml` for specifics and see inline c",
+        "source": "framework"
+      },
+      {
+        "file": "tests/AGENTS.md",
+        "line": 129,
+        "kind": "script_path",
+        "claim": ".circleci/run_xpu_tests.py",
+        "status": "ok",
+        "why": ".circleci/run_xpu_tests.py",
+        "ctx": "python .circleci/run_xpu_tests.py -q -d cpu --reduced --deselected_yml_file deselected_tests.yaml",
+        "source": "framework"
+      },
+      {
+        "file": "tests/AGENTS.md",
+        "line": 132,
+        "kind": "script_path",
+        "claim": ".circleci/run_xpu_tests.py",
+        "status": "ok",
+        "why": ".circleci/run_xpu_tests.py",
+        "ctx": "python .circleci/run_xpu_tests.py -q -d gpu --reduced --gpu --deselected_yml_file deselected_tests.yaml",
+        "source": "framework"
+      },
+      {
+        "file": "tests/AGENTS.md",
+        "line": 135,
+        "kind": "script_path",
+        "claim": ".circleci/run_xpu_tests.py",
+        "status": "ok",
+        "why": ".circleci/run_xpu_tests.py",
+        "ctx": "python .circleci/run_xpu_tests.py -q --no-intel-optimized -d cpu --reduced --deselected_yml_file deselected_tests.yaml",
+        "source": "framework"
+      },
+      {
+        "file": "tests/AGENTS.md",
+        "line": 139,
+        "kind": "path",
+        "claim": "onedal/tests/utils/_dataframes_support.py",
+        "status": "ok",
+        "why": "onedal/tests/utils/_dataframes_support.py",
+        "ctx": "- Reuse the shared utilities before writing new ones: `get_dataframes_and_queues()` and `_convert_to_dataframe()` in `onedal/tests/utils/_dataframes_support.py`, `get_queues()` in `onedal/tests/utils/",
+        "source": "framework"
+      },
+      {
+        "file": "tests/AGENTS.md",
+        "line": 139,
+        "kind": "path",
+        "claim": "onedal/tests/utils/_device_selection.py",
+        "status": "ok",
+        "why": "onedal/tests/utils/_device_selection.py",
+        "ctx": "- Reuse the shared utilities before writing new ones: `get_dataframes_and_queues()` and `_convert_to_dataframe()` in `onedal/tests/utils/_dataframes_support.py`, `get_queues()` in `onedal/tests/utils/",
+        "source": "framework"
+      },
+      {
+        "file": "tests/AGENTS.md",
+        "line": 139,
+        "kind": "path",
+        "claim": "sklearnex/conftest.py",
+        "status": "ok",
+        "why": "sklearnex/conftest.py",
+        "ctx": "- Reuse the shared utilities before writing new ones: `get_dataframes_and_queues()` and `_convert_to_dataframe()` in `onedal/tests/utils/_dataframes_support.py`, `get_queues()` in `onedal/tests/utils/",
+        "source": "framework"
+      },
+      {
+        "file": "tests/AGENTS.md",
+        "line": 139,
+        "kind": "identifier",
+        "claim": "with_array_api",
+        "status": "ok",
+        "why": "`with_array_api` found in tracked non-doc files",
+        "ctx": "- Reuse the shared utilities before writing new ones: `get_dataframes_and_queues()` and `_convert_to_dataframe()` in `onedal/tests/utils/_dataframes_support.py`, `get_queues()` in `onedal/tests/utils/",
+        "source": "framework"
+      },
+      {
+        "file": "tests/AGENTS.md",
+        "line": 139,
+        "kind": "identifier",
+        "claim": "with_sklearnex",
+        "status": "ok",
+        "why": "`with_sklearnex` found in tracked non-doc files",
+        "ctx": "- Reuse the shared utilities before writing new ones: `get_dataframes_and_queues()` and `_convert_to_dataframe()` in `onedal/tests/utils/_dataframes_support.py`, `get_queues()` in `onedal/tests/utils/",
+        "source": "framework"
+      },
+      {
+        "file": "tests/AGENTS.md",
+        "line": 140,
+        "kind": "identifier",
+        "claim": "array_api_strict",
+        "status": "ok",
+        "why": "`array_api_strict` found in tracked non-doc files",
+        "ctx": "- A new estimator method runs over `@pytest.mark.parametrize(\"dataframe,queue\", get_dataframes_and_queues())`, which covers numpy, pandas, dpnp, torch, and `array_api_strict` when installed. It has no",
+        "source": "framework"
+      },
+      {
+        "file": "tests/AGENTS.md",
+        "line": 140,
+        "kind": "path",
+        "claim": "sklearnex/decomposition/tests/test_pca.py",
+        "status": "ok",
+        "why": "sklearnex/decomposition/tests/test_pca.py",
+        "ctx": "- A new estimator method runs over `@pytest.mark.parametrize(\"dataframe,queue\", get_dataframes_and_queues())`, which covers numpy, pandas, dpnp, torch, and `array_api_strict` when installed. It has no",
+        "source": "framework"
+      },
+      {
+        "file": "tests/AGENTS.md",
+        "line": 140,
+        "kind": "identifier",
+        "claim": "target_offload",
+        "status": "ok",
+        "why": "`target_offload` found in tracked non-doc files",
+        "ctx": "- A new estimator method runs over `@pytest.mark.parametrize(\"dataframe,queue\", get_dataframes_and_queues())`, which covers numpy, pandas, dpnp, torch, and `array_api_strict` when installed. It has no",
+        "source": "framework"
+      },
+      {
+        "file": "tests/AGENTS.md",
+        "line": 140,
+        "kind": "identifier",
+        "claim": "config_context",
+        "status": "ok",
+        "why": "`config_context` found in tracked non-doc files",
+        "ctx": "- A new estimator method runs over `@pytest.mark.parametrize(\"dataframe,queue\", get_dataframes_and_queues())`, which covers numpy, pandas, dpnp, torch, and `array_api_strict` when installed. It has no",
+        "source": "framework"
+      },
+      {
+        "file": "tests/AGENTS.md",
+        "line": 144,
+        "kind": "path",
+        "claim": "sklearnex/",
+        "status": "ok",
+        "why": "sklearnex",
+        "ctx": "- Tests inside `sklearnex/`, `onedal/`, `daal4py/`, and `tests/` are auto-discovered by `conda-recipe/run_test.sh` and `run_test.bat`. MPI tests outside the `-k spmd` sklearnex run have to be added to",
+        "source": "framework"
+      },
+      {
+        "file": "tests/AGENTS.md",
+        "line": 144,
+        "kind": "path",
+        "claim": "onedal/",
+        "status": "ok",
+        "why": "onedal",
+        "ctx": "- Tests inside `sklearnex/`, `onedal/`, `daal4py/`, and `tests/` are auto-discovered by `conda-recipe/run_test.sh` and `run_test.bat`. MPI tests outside the `-k spmd` sklearnex run have to be added to",
+        "source": "framework"
+      },
+      {
+        "file": "tests/AGENTS.md",
+        "line": 144,
+        "kind": "path",
+        "claim": "daal4py/",
+        "status": "ok",
+        "why": "daal4py",
+        "ctx": "- Tests inside `sklearnex/`, `onedal/`, `daal4py/`, and `tests/` are auto-discovered by `conda-recipe/run_test.sh` and `run_test.bat`. MPI tests outside the `-k spmd` sklearnex run have to be added to",
+        "source": "framework"
+      },
+      {
+        "file": "tests/AGENTS.md",
+        "line": 144,
+        "kind": "path",
+        "claim": "tests/",
+        "status": "ok",
+        "why": "tests",
+        "ctx": "- Tests inside `sklearnex/`, `onedal/`, `daal4py/`, and `tests/` are auto-discovered by `conda-recipe/run_test.sh` and `run_test.bat`. MPI tests outside the `-k spmd` sklearnex run have to be added to",
+        "source": "framework"
+      },
+      {
+        "file": "tests/AGENTS.md",
+        "line": 144,
+        "kind": "path",
+        "claim": "conda-recipe/run_test.sh",
+        "status": "ok",
+        "why": "conda-recipe/run_test.sh",
+        "ctx": "- Tests inside `sklearnex/`, `onedal/`, `daal4py/`, and `tests/` are auto-discovered by `conda-recipe/run_test.sh` and `run_test.bat`. MPI tests outside the `-k spmd` sklearnex run have to be added to",
+        "source": "framework"
+      },
+      {
+        "file": "tests/AGENTS.md",
+        "line": 144,
+        "kind": "path",
+        "claim": "run_test.bat",
+        "status": "ok_basename",
+        "why": "bare name; 1 match(es), e.g. conda-recipe/run_test.bat",
+        "ctx": "- Tests inside `sklearnex/`, `onedal/`, `daal4py/`, and `tests/` are auto-discovered by `conda-recipe/run_test.sh` and `run_test.bat`. MPI tests outside the `-k spmd` sklearnex run have to be added to",
+        "source": "framework"
+      },
+      {
+        "file": "tests/AGENTS.md",
+        "line": 146,
+        "kind": "path",
+        "claim": "deselected_tests.yaml",
+        "status": "ok",
+        "why": "deselected_tests.yaml",
+        "ctx": "### `deselected_tests.yaml` entries",
+        "source": "framework"
+      }
+    ]
+  }
+}

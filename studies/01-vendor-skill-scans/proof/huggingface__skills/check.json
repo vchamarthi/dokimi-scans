@@ -1,0 +1,978 @@
+{
+  "schema_version": "cli_output.v1",
+  "kind": "catalog check",
+  "run_id": "20261202T220723Z-d207b981",
+  "status": "complete",
+  "verdict": "pass",
+  "reason": null,
+  "error": null,
+  "summary": {
+    "dokimi_version": "0.2.0",
+    "skills": {
+      "ok": 8,
+      "warn": 11,
+      "error": 0,
+      "skipped": 0
+    },
+    "tasks": 0
+  },
+  "subjects": [
+    {
+      "subject": "hf-cli",
+      "verdict": "pass",
+      "findings": [
+        {
+          "level": "warn",
+          "code": "body-too-large",
+          "message": "SKILL.md body is 238 lines and about 8197 tokens (characters / 4); the limit is 500 lines or 5000 tokens. Move the detail into bundled files.",
+          "file": "skills/hf-cli/SKILL.md"
+        },
+        {
+          "level": "warn",
+          "code": "pipe-to-shell",
+          "message": "a download is piped into a shell or interpreter in SKILL.md (line 6); save the file, read it, then run it",
+          "file": "skills/hf-cli/SKILL.md"
+        }
+      ]
+    },
+    {
+      "subject": "hf-cloud-aws-context-discovery",
+      "verdict": "pass",
+      "findings": []
+    },
+    {
+      "subject": "hf-cloud-python-env-setup",
+      "verdict": "pass",
+      "findings": [
+        {
+          "level": "warn",
+          "code": "install-unpinned",
+          "message": "4 installs name no version (pip boto3, pip awscli, pip pip, ...); pin each as `pkg==1.2.3` (pip) or `pkg@1.2.3` (npm)",
+          "file": "skills/hf-cloud-python-env-setup/SKILL.md"
+        },
+        {
+          "level": "note",
+          "code": "script-lint",
+          "message": "bundled-script lint: ruff 8 (S603 x7, S607 x1)",
+          "file": "skills/hf-cloud-python-env-setup/SKILL.md"
+        }
+      ]
+    },
+    {
+      "subject": "hf-cloud-sagemaker-deployment-planner",
+      "verdict": "pass",
+      "findings": []
+    },
+    {
+      "subject": "hf-cloud-sagemaker-iam-preflight",
+      "verdict": "pass",
+      "findings": [
+        {
+          "level": "note",
+          "code": "script-lint",
+          "message": "bundled-script lint: ruff 2 (S603 x2)",
+          "file": "skills/hf-cloud-sagemaker-iam-preflight/SKILL.md"
+        }
+      ]
+    },
+    {
+      "subject": "hf-cloud-sagemaker-production-defaults",
+      "verdict": "pass",
+      "findings": [
+        {
+          "level": "warn",
+          "code": "body-too-large",
+          "message": "SKILL.md body is 414 lines and about 6674 tokens (characters / 4); the limit is 500 lines or 5000 tokens. Move the detail into bundled files.",
+          "file": "skills/hf-cloud-sagemaker-production-defaults/SKILL.md"
+        },
+        {
+          "level": "note",
+          "code": "script-lint",
+          "message": "bundled-script lint: ruff 3 (S603 x3)",
+          "file": "skills/hf-cloud-sagemaker-production-defaults/SKILL.md"
+        }
+      ]
+    },
+    {
+      "subject": "hf-cloud-serving-image-selection",
+      "verdict": "pass",
+      "findings": [
+        {
+          "level": "note",
+          "code": "script-lint",
+          "message": "bundled-script lint: ruff 5 (S603 x5)",
+          "file": "skills/hf-cloud-serving-image-selection/SKILL.md"
+        }
+      ]
+    },
+    {
+      "subject": "hf-mem",
+      "verdict": "pass",
+      "findings": []
+    },
+    {
+      "subject": "huggingface-datasets",
+      "verdict": "pass",
+      "findings": [
+        {
+          "level": "warn",
+          "code": "install-unpinned",
+          "message": "1 install name no version (npx @huggingface/hub); pin each as `pkg==1.2.3` (pip) or `pkg@1.2.3` (npm)",
+          "file": "skills/huggingface-datasets/SKILL.md"
+        }
+      ]
+    },
+    {
+      "subject": "huggingface-gradio",
+      "verdict": "pass",
+      "findings": [
+        {
+          "level": "warn",
+          "code": "install-unpinned",
+          "message": "1 install name no version (pip gradio); pin each as `pkg==1.2.3` (pip) or `pkg@1.2.3` (npm)",
+          "file": "skills/huggingface-gradio/SKILL.md"
+        }
+      ]
+    },
+    {
+      "subject": "huggingface-lora-space-builder",
+      "verdict": "pass",
+      "findings": [
+        {
+          "level": "warn",
+          "code": "body-too-large",
+          "message": "SKILL.md body is 389 lines and about 8195 tokens (characters / 4); the limit is 500 lines or 5000 tokens. Move the detail into bundled files.",
+          "file": "skills/huggingface-lora-space-builder/SKILL.md"
+        }
+      ]
+    },
+    {
+      "subject": "huggingface-papers",
+      "verdict": "pass",
+      "findings": []
+    },
+    {
+      "subject": "huggingface-spaces",
+      "verdict": "pass",
+      "findings": [
+        {
+          "level": "warn",
+          "code": "install-unpinned",
+          "message": "3 installs name no version (pip huggingface_hub, pip custom_rasterizer-0.1-cp310-cp310-linux_x86_64.whl, pip git); pin each as `pkg==1.2.3` (pip) or `pkg@1.2.3` (npm)",
+          "file": "skills/huggingface-spaces/SKILL.md"
+        }
+      ]
+    },
+    {
+      "subject": "huggingface-trackio",
+      "verdict": "pass",
+      "findings": [
+        {
+          "level": "warn",
+          "code": "install-unpinned",
+          "message": "1 install name no version (pip trackio); pin each as `pkg==1.2.3` (pip) or `pkg@1.2.3` (npm)",
+          "file": "skills/huggingface-trackio/SKILL.md"
+        }
+      ]
+    },
+    {
+      "subject": "huggingface-vision-trainer",
+      "verdict": "pass",
+      "findings": [
+        {
+          "level": "warn",
+          "code": "body-too-large",
+          "message": "SKILL.md body is 588 lines and about 7286 tokens (characters / 4); the limit is 500 lines or 5000 tokens. Move the detail into bundled files.",
+          "file": "skills/huggingface-vision-trainer/SKILL.md"
+        },
+        {
+          "level": "warn",
+          "code": "install-unpinned",
+          "message": "13 installs name no version (pip transformers, pip datasets, pip monai, ...); pin each as `pkg==1.2.3` (pip) or `pkg@1.2.3` (npm)",
+          "file": "skills/huggingface-vision-trainer/SKILL.md"
+        },
+        {
+          "level": "note",
+          "code": "script-lint",
+          "message": "bundled-script lint: ruff 1 (S310 x1)",
+          "file": "skills/huggingface-vision-trainer/SKILL.md"
+        }
+      ]
+    },
+    {
+      "subject": "huggingface-zerogpu",
+      "verdict": "pass",
+      "findings": []
+    },
+    {
+      "subject": "train-sentence-transformers",
+      "verdict": "pass",
+      "findings": [
+        {
+          "level": "warn",
+          "code": "pipe-to-shell",
+          "message": "a download is piped into a shell or interpreter in references/hf_jobs_execution.md (line 9); save the file, read it, then run it",
+          "file": "skills/train-sentence-transformers/SKILL.md"
+        },
+        {
+          "level": "warn",
+          "code": "install-unpinned",
+          "message": "6 installs name no version (pip trackio, pip duckdb, pip sentence-transformers, ...); pin each as `pkg==1.2.3` (pip) or `pkg@1.2.3` (npm)",
+          "file": "skills/train-sentence-transformers/SKILL.md"
+        },
+        {
+          "level": "note",
+          "code": "script-lint",
+          "message": "bundled-script lint: ruff 13 (S110 x13)",
+          "file": "skills/train-sentence-transformers/SKILL.md"
+        }
+      ]
+    },
+    {
+      "subject": "transformers-js",
+      "verdict": "pass",
+      "findings": [
+        {
+          "level": "warn",
+          "code": "body-too-large",
+          "message": "SKILL.md body is 680 lines and about 5994 tokens (characters / 4); the limit is 500 lines or 5000 tokens. Move the detail into bundled files.",
+          "file": "skills/transformers-js/SKILL.md"
+        },
+        {
+          "level": "warn",
+          "code": "install-unpinned",
+          "message": "2 installs name no version (npm @huggingface/transformers, npm @huggingface/tokenizers); pin each as `pkg==1.2.3` (pip) or `pkg@1.2.3` (npm)",
+          "file": "skills/transformers-js/SKILL.md"
+        },
+        {
+          "level": "warn",
+          "code": "description-no-when",
+          "message": "description has no 'when' clause (e.g. 'use when ...'); the model chooses the skill from the description alone",
+          "file": "skills/transformers-js/SKILL.md"
+        }
+      ]
+    },
+    {
+      "subject": "trl-training",
+      "verdict": "pass",
+      "findings": []
+    }
+  ],
+  "artifacts": null,
+  "cost": {
+    "spent_usd": 0.0,
+    "cap_usd": null,
+    "remaining_usd": null,
+    "estimate_kind": null,
+    "calls": 0,
+    "priced": null
+  },
+  "limits": [],
+  "next": [],
+  "data": {
+    "root": "/tmp/task5/huggingface__skills",
+    "skills": [
+      {
+        "name": "hf-cli",
+        "manifest_status": null,
+        "path": "/tmp/task5/huggingface__skills/skills/hf-cli",
+        "relpath": "skills/hf-cli",
+        "nested_in": null,
+        "state": "warn",
+        "error": null,
+        "disable_model_invocation": false,
+        "content_sha256": "a60115f0ca8fa0468e2e7878730925fc4dbf2fffdbed15391d14429a9830c4c1",
+        "skill_sha256": "40962a68e4965ec53512052855026bb7848e25c83dda6ab7e93746b110739265",
+        "dokimi_version": "0.2.0",
+        "duplicate_of": null,
+        "listing_chars": 1016,
+        "listing": {
+          "description": "Hugging Face Hub CLI (`hf`) for downloading, uploading, and managing models, datasets, spaces, buckets, repos, papers, jobs, and more on the Hugging Face Hub. Use when: handling authentication; managing local cache; managing Hugging Face Buckets; running or scheduling jobs on Hugging Face infrastructure; managing Hugging Face repos; discussions and pull requests; browsing models, datasets and spaces; reading, searching, or browsing academic papers; managing collections; querying datasets; configuring spaces; setting up webhooks; or deploying and managing HF Inference Endpoints. Make sure to use this skill whenever the user mentions 'hf', 'huggingface', 'Hugging Face', 'huggingface-cli', or 'hugging face cli', or wants to do anything related to the Hugging Face ecosystem and to AI and ML in general. Also use for cloud storage needs like training checkpoints, data pipelines, or agent traces. Use even if the user doesn't explicitly ask for a CLI command. Replaces the deprecated `huggingface-cli`.",
+          "source": "frontmatter",
+          "description_chars": 1008,
+          "listing_chars": 1014
+        },
+        "listing_name": "hf-cli",
+        "ignored": [],
+        "findings": [
+          {
+            "level": "warn",
+            "code": "body-too-large",
+            "message": "SKILL.md body is 238 lines and about 8197 tokens (characters / 4); the limit is 500 lines or 5000 tokens. Move the detail into bundled files."
+          },
+          {
+            "level": "warn",
+            "code": "pipe-to-shell",
+            "message": "a download is piped into a shell or interpreter in SKILL.md (line 6); save the file, read it, then run it"
+          }
+        ]
+      },
+      {
+        "name": "hf-cloud-aws-context-discovery",
+        "manifest_status": null,
+        "path": "/tmp/task5/huggingface__skills/skills/hf-cloud-aws-context-discovery",
+        "relpath": "skills/hf-cloud-aws-context-discovery",
+        "nested_in": null,
+        "state": "ok",
+        "error": null,
+        "disable_model_invocation": false,
+        "content_sha256": "6b59128ea1834913b01ff6752d52e529d304ee6086e2edec5c7ce451f7a14dff",
+        "skill_sha256": "f8d0b621b4d2e1a2383f8529d72bdd85a687c8598b12a9114f684d513c894b86",
+        "dokimi_version": "0.2.0",
+        "duplicate_of": null,
+        "listing_chars": 619,
+        "listing": {
+          "description": "Discover the user's local AWS context (active profile, region, account ID, caller identity) at the start of any AWS task. Use this skill before any other AWS work \u2014 deploying to SageMaker, creating resources, calling AWS APIs, or anything that touches an AWS account. Use it especially when the user has not specified a region or profile explicitly, when they say things like \"use my AWS account\", \"deploy to AWS\", \"use my profile\", or when about to make any AWS CLI or SDK call. Never guess the region or account ID \u2014 always use this skill to read it from the local configuration first.",
+          "source": "frontmatter",
+          "description_chars": 587,
+          "listing_chars": 617
+        },
+        "listing_name": "hf-cloud-aws-context-discovery",
+        "ignored": [],
+        "findings": []
+      },
+      {
+        "name": "hf-cloud-python-env-setup",
+        "manifest_status": null,
+        "path": "/tmp/task5/huggingface__skills/skills/hf-cloud-python-env-setup",
+        "relpath": "skills/hf-cloud-python-env-setup",
+        "nested_in": null,
+        "state": "warn",
+        "error": null,
+        "disable_model_invocation": false,
+        "content_sha256": "c5d108b134dc5237ec63fbbb3200717853f2c5281ab33b7a2f1576b46a4d0fe8",
+        "skill_sha256": "dc0dfb2df53a8b6f2c5d1cdc4350ef3fc5eb6453d1ed50c76660d9337cb071d2",
+        "dokimi_version": "0.2.0",
+        "duplicate_of": null,
+        "listing_chars": 608,
+        "listing": {
+          "description": "Set up an isolated Python environment for SageMaker / AWS work, with the right Python version and current boto3. Use this skill whenever Python code will be executed for a SageMaker deployment, training job, or any AWS automation \u2014 including when about to run `pip install`, when about to invoke `boto3`, when creating or activating a virtualenv, or when the user asks to \"set up the environment\". Never use system Python and never `pip install` into it. Always isolate. This skill prevents the most common failure modes: wrong Python version, dependency conflicts, and stale SDKs.",
+          "source": "frontmatter",
+          "description_chars": 581,
+          "listing_chars": 606
+        },
+        "listing_name": "hf-cloud-python-env-setup",
+        "ignored": [],
+        "findings": [
+          {
+            "level": "warn",
+            "code": "install-unpinned",
+            "message": "4 installs name no version (pip boto3, pip awscli, pip pip, ...); pin each as `pkg==1.2.3` (pip) or `pkg@1.2.3` (npm)"
+          },
+          {
+            "level": "note",
+            "code": "script-lint",
+            "message": "bundled-script lint: ruff 8 (S603 x7, S607 x1)"
+          }
+        ]
+      },
+      {
+        "name": "hf-cloud-sagemaker-deployment-planner",
+        "manifest_status": null,
+        "path": "/tmp/task5/huggingface__skills/skills/hf-cloud-sagemaker-deployment-planner",
+        "relpath": "skills/hf-cloud-sagemaker-deployment-planner",
+        "nested_in": null,
+        "state": "ok",
+        "error": null,
+        "disable_model_invocation": false,
+        "content_sha256": "2538e5f705466ef2912c07eb4311befc29940f026dfd17720242e4c976a8d8e9",
+        "skill_sha256": "54c5faaac36e6322915c713879ecdef10a8edaf559f0b443c121458b6fc9468f",
+        "dokimi_version": "0.2.0",
+        "duplicate_of": null,
+        "listing_chars": 991,
+        "listing": {
+          "description": "Plan and coordinate the deployment of a model to Amazon SageMaker AI. Use this skill whenever the user wants to deploy, host, serve, or expose a model on SageMaker or AWS \u2014 including phrases like \"deploy a model\", \"host this LLM on AWS\", \"serve this embedding model\", \"deploy a reranker\", \"deploy a text-to-image / diffusion model\", \"host this for async inference\", \"create an endpoint\", \"serve my fine-tuned model\", or any request that involves making a model available for inference on AWS. Use this even when the user is vague (e.g. \"I just want to get this running on AWS, you figure it out\"). Works for text-generation LLMs, embedding models, rerankers, classifiers, text-to-image / diffusion models \u2014 picks the right serving stack and chooses between real-time and async inference. This is the entry-point skill for SageMaker deployment work \u2014 it asks clarifying questions, picks a deployment pathway, and coordinates the other deployment skills.",
+          "source": "frontmatter",
+          "description_chars": 952,
+          "listing_chars": 989
+        },
+        "listing_name": "hf-cloud-sagemaker-deployment-planner",
+        "ignored": [],
+        "findings": []
+      },
+      {
+        "name": "hf-cloud-sagemaker-iam-preflight",
+        "manifest_status": null,
+        "path": "/tmp/task5/huggingface__skills/skills/hf-cloud-sagemaker-iam-preflight",
+        "relpath": "skills/hf-cloud-sagemaker-iam-preflight",
+        "nested_in": null,
+        "state": "ok",
+        "error": null,
+        "disable_model_invocation": false,
+        "content_sha256": "a4ff26c2af2c0ce82a4ab34c5cf5eadce5db4573ed2525745c4ee7b21f1773e4",
+        "skill_sha256": "a88e4c1899a117db547f61b431c227d4351895cf2d369349003873d82a979dd4",
+        "dokimi_version": "0.2.0",
+        "duplicate_of": null,
+        "listing_chars": 649,
+        "listing": {
+          "description": "Ensure a usable SageMaker execution role exists before deploying or training. Use this skill whenever about to create a SageMaker endpoint, model, training job, or any resource that requires an execution role. Use it especially when the user has not provided a role ARN explicitly, when scripts are about to call `iam:CreateRole`, or when an AccessDenied error mentions an IAM action. Never blindly call `iam:CreateRole` \u2014 always check for existing roles first. This skill prevents the most common SageMaker deployment failure: trying to create IAM resources from an SSO principal that has no IAM write permissions.",
+          "source": "frontmatter",
+          "description_chars": 615,
+          "listing_chars": 647
+        },
+        "listing_name": "hf-cloud-sagemaker-iam-preflight",
+        "ignored": [],
+        "findings": [
+          {
+            "level": "note",
+            "code": "script-lint",
+            "message": "bundled-script lint: ruff 2 (S603 x2)"
+          }
+        ]
+      },
+      {
+        "name": "hf-cloud-sagemaker-production-defaults",
+        "manifest_status": null,
+        "path": "/tmp/task5/huggingface__skills/skills/hf-cloud-sagemaker-production-defaults",
+        "relpath": "skills/hf-cloud-sagemaker-production-defaults",
+        "nested_in": null,
+        "state": "warn",
+        "error": null,
+        "disable_model_invocation": false,
+        "content_sha256": "6a8c1aff465e548ac4476d56831f864621af83b6a0f54544637601f3ecc44f9e",
+        "skill_sha256": "9108a127c75032d0eb9d0d6263d32ca37c6596ed53ce42c041be487b3f1248f4",
+        "dokimi_version": "0.2.0",
+        "duplicate_of": null,
+        "listing_chars": 762,
+        "listing": {
+          "description": "Create a SageMaker endpoint (real-time, real-time scale-to-zero, or async) with autoscaling, CloudWatch alarms, and tagging enabled by default. Use this skill whenever about to create a SageMaker endpoint, write deployment code that calls `create_endpoint`, or finalize a deployment after the image URI and IAM role are known. Provides deploy.py for real-time endpoints, deploy_ic.py for real-time endpoints that scale to zero instances via inference components, and deploy_async.py for async endpoints (also scale-to-zero). This is the last step in the SageMaker deployment workflow. Never generate a bare `create_endpoint` call without these defaults \u2014 endpoints without autoscaling or alarms are demos, not deployments.",
+          "source": "frontmatter",
+          "description_chars": 722,
+          "listing_chars": 760
+        },
+        "listing_name": "hf-cloud-sagemaker-production-defaults",
+        "ignored": [],
+        "findings": [
+          {
+            "level": "warn",
+            "code": "body-too-large",
+            "message": "SKILL.md body is 414 lines and about 6674 tokens (characters / 4); the limit is 500 lines or 5000 tokens. Move the detail into bundled files."
+          },
+          {
+            "level": "note",
+            "code": "script-lint",
+            "message": "bundled-script lint: ruff 3 (S603 x3)"
+          }
+        ]
+      },
+      {
+        "name": "hf-cloud-serving-image-selection",
+        "manifest_status": null,
+        "path": "/tmp/task5/huggingface__skills/skills/hf-cloud-serving-image-selection",
+        "relpath": "skills/hf-cloud-serving-image-selection",
+        "nested_in": null,
+        "state": "ok",
+        "error": null,
+        "disable_model_invocation": false,
+        "content_sha256": "6af6adfe1cdcf7bcc061ee11e1e2cf88bae9fbb08bf79d16945ce748839c1d76",
+        "skill_sha256": "cb418e356e41120203c34607d3e65fb60c72d8de09088f15867ef48d55dd85ef",
+        "dokimi_version": "0.2.0",
+        "duplicate_of": null,
+        "listing_chars": 1012,
+        "listing": {
+          "description": "Pick the right serving container for a SageMaker model deployment and find its current image URI. Use this skill whenever about to deploy a model to a SageMaker endpoint and an image URI needs to be chosen \u2014 including when the user says \"deploy this LLM\", \"host this HuggingFace model\", \"serve this fine-tuned model\", \"deploy this embedding model\", \"host a reranker\", \"serve a sentence-transformers model\", or when about to hardcode any container URI in deployment code. HuggingFace-curated Deep Learning Containers are ALWAYS preferred: HuggingFace vLLM (LLMs and generative rerankers), HuggingFace vLLM-Omni (multimodal), TEI (embeddings/cross-encoder rerankers), HF Inference Toolkit (other transformers). Generic images (AWS vLLM, DJL-LMI, SGLang) are used only when no HuggingFace image is compatible \u2014 never merely because they carry a newer version. Never hardcode a container URI from memory and never default to TGI. Prevents stale-image failures and wrong-region URIs.",
+          "source": "frontmatter",
+          "description_chars": 978,
+          "listing_chars": 1010
+        },
+        "listing_name": "hf-cloud-serving-image-selection",
+        "ignored": [],
+        "findings": [
+          {
+            "level": "note",
+            "code": "script-lint",
+            "message": "bundled-script lint: ruff 5 (S603 x5)"
+          }
+        ]
+      },
+      {
+        "name": "hf-mem",
+        "manifest_status": null,
+        "path": "/tmp/task5/huggingface__skills/skills/hf-mem",
+        "relpath": "skills/hf-mem",
+        "nested_in": null,
+        "state": "ok",
+        "error": null,
+        "disable_model_invocation": false,
+        "content_sha256": "f5e8976964d372b3c1f1fdf879317e6fdc00d04688d7ef2542ba78dd787bcbe1",
+        "skill_sha256": "c107bd656bdefbec1d4332cbabbfb18c8d646553931d2faf73349ce4b2e8e722",
+        "dokimi_version": "0.2.0",
+        "duplicate_of": null,
+        "listing_chars": 305,
+        "listing": {
+          "description": "Estimate the GPU memory needed to run a Hugging Face model (weights, KV cache and inference overhead) and whether it fits on given GPUs, without downloading it. Use when asked how much VRAM a model needs, whether it fits on a GPU, the longest context that fits, or which GGUF quantization to pick.",
+          "source": "frontmatter",
+          "description_chars": 297,
+          "listing_chars": 303
+        },
+        "listing_name": "hf-mem",
+        "ignored": [],
+        "findings": []
+      },
+      {
+        "name": "huggingface-datasets",
+        "manifest_status": null,
+        "path": "/tmp/task5/huggingface__skills/skills/huggingface-datasets",
+        "relpath": "skills/huggingface-datasets",
+        "nested_in": null,
+        "state": "warn",
+        "error": null,
+        "disable_model_invocation": false,
+        "content_sha256": "eeca50adf211ea64a288b852938f85a5183b045c720dc696b62db9aa2ea8deb2",
+        "skill_sha256": "5911d01a6e62b0cf322b8a1329bce72c9a75cdd64061d67d7e7e9360df47f647",
+        "dokimi_version": "0.2.0",
+        "duplicate_of": null,
+        "listing_chars": 211,
+        "listing": {
+          "description": "Use this skill for Hugging Face Dataset Viewer API workflows that fetch subset/split metadata, paginate rows, search text, apply filters, download parquet URLs, and read size or statistics.",
+          "source": "frontmatter",
+          "description_chars": 189,
+          "listing_chars": 209
+        },
+        "listing_name": "huggingface-datasets",
+        "ignored": [],
+        "findings": [
+          {
+            "level": "warn",
+            "code": "install-unpinned",
+            "message": "1 install name no version (npx @huggingface/hub); pin each as `pkg==1.2.3` (pip) or `pkg@1.2.3` (npm)"
+          }
+        ]
+      },
+      {
+        "name": "huggingface-gradio",
+        "manifest_status": null,
+        "path": "/tmp/task5/huggingface__skills/skills/huggingface-gradio",
+        "relpath": "skills/huggingface-gradio",
+        "nested_in": null,
+        "state": "warn",
+        "error": null,
+        "disable_model_invocation": false,
+        "content_sha256": "63012146c9ca5f40e6bd3d941b1488ac092dfdb5ee6d876476a6e474c70b6a4c",
+        "skill_sha256": "d8629b525939224e9a41e9314e64009a31c956e3f9ad1abb842a4d2f69de070c",
+        "dokimi_version": "0.2.0",
+        "duplicate_of": null,
+        "listing_chars": 201,
+        "listing": {
+          "description": "Build Gradio web UIs and demos in Python. Use when creating, modifying, debugging, or answering questions about Gradio and its capabilities, components, event listeners, or layouts.",
+          "source": "frontmatter",
+          "description_chars": 181,
+          "listing_chars": 199
+        },
+        "listing_name": "huggingface-gradio",
+        "ignored": [],
+        "findings": [
+          {
+            "level": "warn",
+            "code": "install-unpinned",
+            "message": "1 install name no version (pip gradio); pin each as `pkg==1.2.3` (pip) or `pkg@1.2.3` (npm)"
+          }
+        ]
+      },
+      {
+        "name": "huggingface-lora-space-builder",
+        "manifest_status": null,
+        "path": "/tmp/task5/huggingface__skills/skills/huggingface-lora-space-builder",
+        "relpath": "skills/huggingface-lora-space-builder",
+        "nested_in": null,
+        "state": "warn",
+        "error": null,
+        "disable_model_invocation": false,
+        "content_sha256": "7192d4a44172609eb073334e0410aff1d3b9134f82b94f1329435ca7fcfa0ad2",
+        "skill_sha256": "e05596baa348970ca3281007c37619b7ab11e50d60c82736996b0330e1877a0b",
+        "dokimi_version": "0.2.0",
+        "duplicate_of": null,
+        "listing_chars": 780,
+        "listing": {
+          "description": "Build and publish a Gradio demo on Hugging Face Spaces for a user-provided LoRA. Use when someone asks to create, generate, ship, or publish a Space, demo, Gradio app, or playground for a LoRA \u2014 including LoRAs for Qwen-Image, Qwen-Image-Edit, LTX-Video, Wan, FLUX, SDXL, or other diffusion base models. Also triggers when someone describes a LoRA they trained or hosts on the Hub and wants to share it. Covers picking the right base pipeline and `diffusers` inference recipe, designing a UI tailored to the LoRA's task and inputs (Union/multi-task control, edit, video, image, etc.), respecting model-card recommendations (trigger words, steps, guidance, LoRA scale, example inputs), and shipping to ZeroGPU hardware as a private Space by default.",
+          "source": "frontmatter",
+          "description_chars": 748,
+          "listing_chars": 778
+        },
+        "listing_name": "huggingface-lora-space-builder",
+        "ignored": [],
+        "findings": [
+          {
+            "level": "warn",
+            "code": "body-too-large",
+            "message": "SKILL.md body is 389 lines and about 8195 tokens (characters / 4); the limit is 500 lines or 5000 tokens. Move the detail into bundled files."
+          }
+        ]
+      },
+      {
+        "name": "huggingface-papers",
+        "manifest_status": null,
+        "path": "/tmp/task5/huggingface__skills/skills/huggingface-papers",
+        "relpath": "skills/huggingface-papers",
+        "nested_in": null,
+        "state": "ok",
+        "error": null,
+        "disable_model_invocation": false,
+        "content_sha256": "985c2d5c7261aba2b157811cde0c2b30134663694a4ab701280de28f941eb3b2",
+        "skill_sha256": "f43b9e8b631621f082e21ac04032fcf0da86ed3e99d61ce707a52571e5492a69",
+        "dokimi_version": "0.2.0",
+        "duplicate_of": null,
+        "listing_chars": 339,
+        "listing": {
+          "description": "Look up and read Hugging Face paper pages in markdown, and use the papers API for structured metadata such as authors, linked models/datasets/spaces, Github repo and project page. Use when the user shares a Hugging Face paper page URL, an arXiv URL or ID, or asks to summarize, explain, or analyze an AI research paper.",
+          "source": "frontmatter",
+          "description_chars": 319,
+          "listing_chars": 337
+        },
+        "listing_name": "huggingface-papers",
+        "ignored": [],
+        "findings": []
+      },
+      {
+        "name": "huggingface-spaces",
+        "manifest_status": null,
+        "path": "/tmp/task5/huggingface__skills/skills/huggingface-spaces",
+        "relpath": "skills/huggingface-spaces",
+        "nested_in": null,
+        "state": "warn",
+        "error": null,
+        "disable_model_invocation": false,
+        "content_sha256": "efa6506be823aaea03c31ef6cd06734485f7c451065aab43cfa5b5053c0df82b",
+        "skill_sha256": "1218bdc6792b60a0131d7ef770e111ea6e98662e226cc2d78aa8aa886c59a4a1",
+        "dokimi_version": "0.2.0",
+        "duplicate_of": null,
+        "listing_chars": 463,
+        "listing": {
+          "description": "Build, deploy, and maintain applications on Hugging Face Spaces \u2014 Gradio / Docker / Static SDKs, ZeroGPU and dedicated hardware, model loading, debugging, buckets, inference providers, community grants. Use whenever the user asks to create or host an app on Hugging Face, port code onto ZeroGPU, fix a Space that won't build or run, or otherwise work with `hf spaces \u2026`, `@spaces.GPU`, Space README frontmatter, or the `spaces` Python package.",
+          "source": "frontmatter",
+          "description_chars": 443,
+          "listing_chars": 461
+        },
+        "listing_name": "huggingface-spaces",
+        "ignored": [],
+        "findings": [
+          {
+            "level": "warn",
+            "code": "install-unpinned",
+            "message": "3 installs name no version (pip huggingface_hub, pip custom_rasterizer-0.1-cp310-cp310-linux_x86_64.whl, pip git); pin each as `pkg==1.2.3` (pip) or `pkg@1.2.3` (npm)"
+          }
+        ]
+      },
+      {
+        "name": "huggingface-trackio",
+        "manifest_status": null,
+        "path": "/tmp/task5/huggingface__skills/skills/huggingface-trackio",
+        "relpath": "skills/huggingface-trackio",
+        "nested_in": null,
+        "state": "warn",
+        "error": null,
+        "disable_model_invocation": false,
+        "content_sha256": "540f52974f4f77c2455a7b37ed983da0dbfb0f5af3d2c482e4736f14f1cc8724",
+        "skill_sha256": "0c3ae85e0096db85ab88782b166577822d0a788ecfe9841729b54132f32ebd86",
+        "dokimi_version": "0.2.0",
+        "duplicate_of": null,
+        "listing_chars": 335,
+        "listing": {
+          "description": "Track and visualize ML training experiments with Trackio. Use when logging metrics during training (Python API), firing alerts for training diagnostics, or retrieving/analyzing logged metrics (CLI). Supports real-time dashboard visualization, alerts with webhooks, HF Space syncing, and JSON output for automation.",
+          "source": "frontmatter",
+          "description_chars": 314,
+          "listing_chars": 333
+        },
+        "listing_name": "huggingface-trackio",
+        "ignored": [],
+        "findings": [
+          {
+            "level": "warn",
+            "code": "install-unpinned",
+            "message": "1 install name no version (pip trackio); pin each as `pkg==1.2.3` (pip) or `pkg@1.2.3` (npm)"
+          }
+        ]
+      },
+      {
+        "name": "huggingface-vision-trainer",
+        "manifest_status": null,
+        "path": "/tmp/task5/huggingface__skills/skills/huggingface-vision-trainer",
+        "relpath": "skills/huggingface-vision-trainer",
+        "nested_in": null,
+        "state": "warn",
+        "error": null,
+        "disable_model_invocation": false,
+        "content_sha256": "8eaf8c8112fafb7cd8542e18e6963ae607c37134aa4b644d2234b58f0e4988a0",
+        "skill_sha256": "d0d2a7c7bdc2d22bc3e1975fa0d954f1438179c1ae62816fe05320a37f0396b1",
+        "dokimi_version": "0.2.0",
+        "duplicate_of": null,
+        "listing_chars": 803,
+        "listing": {
+          "description": "Trains and fine-tunes vision models for object detection (D-FINE, RT-DETR v2, DETR, YOLOS), image classification (timm models \u2014 MobileNetV3, MobileViT, ResNet, ViT/DINOv3 \u2014 plus any Transformers classifier), and SAM/SAM2 segmentation using Hugging Face Transformers on Hugging Face Jobs cloud GPUs. Covers COCO-format dataset preparation, Albumentations augmentation, mAP/mAR evaluation, accuracy metrics, SAM segmentation with bbox/point prompts, DiceCE loss, hardware selection, cost estimation, Trackio monitoring, and Hub persistence. Use when users mention training object detection, image classification, SAM, SAM2, segmentation, image matting, DETR, D-FINE, RT-DETR, ViT, timm, MobileNet, ResNet, bounding box models, or fine-tuning vision models on Hugging Face Jobs.",
+          "source": "frontmatter",
+          "description_chars": 775,
+          "listing_chars": 801
+        },
+        "listing_name": "huggingface-vision-trainer",
+        "ignored": [],
+        "findings": [
+          {
+            "level": "warn",
+            "code": "body-too-large",
+            "message": "SKILL.md body is 588 lines and about 7286 tokens (characters / 4); the limit is 500 lines or 5000 tokens. Move the detail into bundled files."
+          },
+          {
+            "level": "warn",
+            "code": "install-unpinned",
+            "message": "13 installs name no version (pip transformers, pip datasets, pip monai, ...); pin each as `pkg==1.2.3` (pip) or `pkg@1.2.3` (npm)"
+          },
+          {
+            "level": "note",
+            "code": "script-lint",
+            "message": "bundled-script lint: ruff 1 (S310 x1)"
+          }
+        ]
+      },
+      {
+        "name": "huggingface-zerogpu",
+        "manifest_status": null,
+        "path": "/tmp/task5/huggingface__skills/skills/huggingface-zerogpu",
+        "relpath": "skills/huggingface-zerogpu",
+        "nested_in": null,
+        "state": "ok",
+        "error": null,
+        "disable_model_invocation": false,
+        "content_sha256": "829659aec34224970fe7ed619729fdc7849fc5dd696e2000256c3ee0b517eff7",
+        "skill_sha256": "f1fb17931b52dc51d926a662b16c4837c26af5b609796201d9f3f75319404f4f",
+        "dokimi_version": "0.2.0",
+        "duplicate_of": null,
+        "listing_chars": 890,
+        "listing": {
+          "description": "AI demos and GPU compute with Gradio Spaces and Hugging Face Spaces ZeroGPU. Use when writing or reviewing code that uses `@spaces.GPU`, configuring `python_version` or `requirements.txt` for a ZeroGPU Space, or handling ZeroGPU-specific code constraints \u2014 pickle-based process isolation, `gr.State` semantics across the worker boundary, no `torch.compile` (use AoTI instead), CUDA wheel-only builds (no `nvcc` at build or runtime), large vs xlarge sizing, and dynamic duration callables. Make sure to use this skill whenever the user mentions ZeroGPU, `@spaces.GPU`, or the `spaces` Python package, or hits ZeroGPU-specific code errors like `PicklingError` across the worker boundary, `illegal duration`, or `flash-attn` wheel-build failures \u2014 even when the user does not explicitly ask for ZeroGPU coding guidance. Trigger on `import spaces` or `@spaces.GPU` in code.",
+          "source": "frontmatter",
+          "description_chars": 869,
+          "listing_chars": 888
+        },
+        "listing_name": "huggingface-zerogpu",
+        "ignored": [],
+        "findings": []
+      },
+      {
+        "name": "train-sentence-transformers",
+        "manifest_status": null,
+        "path": "/tmp/task5/huggingface__skills/skills/train-sentence-transformers",
+        "relpath": "skills/train-sentence-transformers",
+        "nested_in": null,
+        "state": "warn",
+        "error": null,
+        "disable_model_invocation": false,
+        "content_sha256": "9bd098d81049fc245032ee4f97cf5d9de906d726731ace4a6df0bad6d9dcd182",
+        "skill_sha256": "27ae628bdefb225702861832efd5ec72b413af8d960f04bddca94d2ebcd6864f",
+        "dokimi_version": "0.2.0",
+        "duplicate_of": null,
+        "listing_chars": 677,
+        "listing": {
+          "description": "Train or fine-tune sentence-transformers models across `SentenceTransformer` (bi-encoder, dense or static embedding model for retrieval, similarity, clustering, classification, paraphrase mining, dedup, multimodal), `CrossEncoder` (reranker, pair scoring for two-stage retrieval / pair classification), `SparseEncoder` (SPLADE, sparse embedding model for learned-sparse retrieval), and `MultiVectorEncoder` (ColBERT / late-interaction, per-token embeddings scored with MaxSim). Covers loss selection, hard-negative mining, evaluators, distillation, LoRA, Matryoshka, and Hugging Face Hub publishing. Use for any sentence-transformers training task.",
+          "source": "frontmatter",
+          "description_chars": 648,
+          "listing_chars": 675
+        },
+        "listing_name": "train-sentence-transformers",
+        "ignored": [],
+        "findings": [
+          {
+            "level": "warn",
+            "code": "pipe-to-shell",
+            "message": "a download is piped into a shell or interpreter in references/hf_jobs_execution.md (line 9); save the file, read it, then run it"
+          },
+          {
+            "level": "warn",
+            "code": "install-unpinned",
+            "message": "6 installs name no version (pip trackio, pip duckdb, pip sentence-transformers, ...); pin each as `pkg==1.2.3` (pip) or `pkg@1.2.3` (npm)"
+          },
+          {
+            "level": "note",
+            "code": "script-lint",
+            "message": "bundled-script lint: ruff 13 (S110 x13)"
+          }
+        ]
+      },
+      {
+        "name": "transformers-js",
+        "manifest_status": null,
+        "path": "/tmp/task5/huggingface__skills/skills/transformers-js",
+        "relpath": "skills/transformers-js",
+        "nested_in": null,
+        "state": "warn",
+        "error": null,
+        "disable_model_invocation": false,
+        "content_sha256": "241ef15a39acbdf1d610acab683c0f76500d7c021c9c0303e6bb2c751ac3d395",
+        "skill_sha256": "6f7d6589dd47e7af8a923109cda1597440034c05c7f2984d972ce79e0a5a2d5b",
+        "dokimi_version": "0.2.0",
+        "duplicate_of": null,
+        "listing_chars": 442,
+        "listing": {
+          "description": "Use Transformers.js to run state-of-the-art machine learning models directly in JavaScript/TypeScript. Supports NLP (text classification, translation, summarization), computer vision (image classification, object detection), audio (speech recognition, audio classification), and multimodal tasks. Works in browsers and server-side runtimes (Node.js, Bun, Deno) with WebGPU/WASM using pre-trained models from Hugging Face Hub.",
+          "source": "frontmatter",
+          "description_chars": 425,
+          "listing_chars": 440
+        },
+        "listing_name": "transformers-js",
+        "ignored": [],
+        "findings": [
+          {
+            "level": "warn",
+            "code": "body-too-large",
+            "message": "SKILL.md body is 680 lines and about 5994 tokens (characters / 4); the limit is 500 lines or 5000 tokens. Move the detail into bundled files."
+          },
+          {
+            "level": "warn",
+            "code": "install-unpinned",
+            "message": "2 installs name no version (npm @huggingface/transformers, npm @huggingface/tokenizers); pin each as `pkg==1.2.3` (pip) or `pkg@1.2.3` (npm)"
+          },
+          {
+            "level": "warn",
+            "code": "description-no-when",
+            "message": "description has no 'when' clause (e.g. 'use when ...'); the model chooses the skill from the description alone"
+          }
+        ]
+      },
+      {
+        "name": "trl-training",
+        "manifest_status": null,
+        "path": "/tmp/task5/huggingface__skills/skills/trl-training",
+        "relpath": "skills/trl-training",
+        "nested_in": null,
+        "state": "ok",
+        "error": null,
+        "disable_model_invocation": false,
+        "content_sha256": "42c855bdc6171390abc7413cdb19bd4fd8dddfb31094d519a874427de08ddc2a",
+        "skill_sha256": "273fca985a4cdbd943d35aed65d1f2bace227e9740fd2b84b13ace11815e7a0c",
+        "dokimi_version": "0.2.0",
+        "duplicate_of": null,
+        "listing_chars": 210,
+        "listing": {
+          "description": "Post-train LLMs with TRL (Transformers Reinforcement Learning) \u2014 SFT, DPO, GRPO, KTO, and reward-model training. Use when writing or debugging training code with the TRL Python API or the trl CLI.",
+          "source": "frontmatter",
+          "description_chars": 196,
+          "listing_chars": 208
+        },
+        "listing_name": "trl-training",
+        "ignored": [],
+        "findings": []
+      }
+    ],
+    "tasks": [],
+    "rates": {
+      "repos": 1,
+      "skills": 19,
+      "states": {
+        "ok": {
+          "skills": 8,
+          "rate": 0.4211,
+          "repo_rate": 0.4211
+        },
+        "warn": {
+          "skills": 11,
+          "rate": 0.5789,
+          "repo_rate": 0.5789
+        },
+        "error": {
+          "skills": 0,
+          "rate": 0.0,
+          "repo_rate": 0.0
+        },
+        "skipped": {
+          "skills": 0,
+          "rate": 0.0,
+          "repo_rate": 0.0
+        },
+        "not_checked": {
+          "skills": 0,
+          "rate": 0.0,
+          "repo_rate": 0.0
+        }
+      },
+      "codes": {
+        "body-too-large": {
+          "skills": 5,
+          "rate": 0.2632,
+          "repo_rate": 0.2632
+        },
+        "description-no-when": {
+          "skills": 1,
+          "rate": 0.0526,
+          "repo_rate": 0.0526
+        },
+        "install-unpinned": {
+          "skills": 8,
+          "rate": 0.4211,
+          "repo_rate": 0.4211
+        },
+        "pipe-to-shell": {
+          "skills": 2,
+          "rate": 0.1053,
+          "repo_rate": 0.1053
+        },
+        "script-lint": {
+          "skills": 6,
+          "rate": 0.3158,
+          "repo_rate": 0.3158
+        }
+      }
+    },
+    "listing": {
+      "chars": 11313
+    },
+    "granularity": {
+      "hints_only": true,
+      "skills": 19,
+      "thresholds": {
+        "description_cosine_strong": 0.4,
+        "description_cosine_min": 0.2,
+        "trigger_vocab_jaccard_min": 0.15,
+        "trigger_jaccard_min": 0.6,
+        "trigger_min_words": 3,
+        "body_shingle_words": 8,
+        "body_jaccard_min": 0.15,
+        "section_min_words": 40,
+        "section_jaccard_min": 0.5,
+        "section_link_cosine": 0.1,
+        "code_min_lines": 3,
+        "code_shingle_tokens": 4,
+        "code_jaccard_min": 0.6,
+        "long_body_chars": 12000,
+        "disjoint_when_min": 3,
+        "split_min_signals": 2,
+        "merge_min_signals": 1
+      },
+      "merge": [
+        {
+          "a": "hf-cloud-sagemaker-deployment-planner",
+          "b": "hf-cloud-serving-image-selection",
+          "signals": [
+            "description-and-trigger-overlap"
+          ],
+          "description_cosine": 0.318,
+          "trigger_jaccard": 0.241,
+          "shared_clauses": [],
+          "body_jaccard": 0.0,
+          "duplicated_sections": [],
+          "duplicated_code_blocks": 0
+        }
+      ],
+      "split": [],
+      "next": {
+        "status": "planned",
+        "paid": true,
+        "argv": [
+          "dokimi",
+          "catalog",
+          "granularity",
+          "--root",
+          "/tmp/task5/huggingface__skills",
+          "--from-check",
+          "--model",
+          "haiku",
+          "--reps",
+          "3",
+          "--max-usd",
+          "7"
+        ],
+        "command": "dokimi catalog granularity --root /tmp/task5/huggingface__skills --from-check --model haiku --reps 3 --max-usd 7",
+        "est_usd": 3.5,
+        "estimate": "rough: scaled from the #424 PR family (4 skills, about $7)"
+      }
+    }
+  }
+}

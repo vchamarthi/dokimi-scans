@@ -1,0 +1,49 @@
+usage: dokimi skill sensitivity [-h] [--against ROOT]
+                                [--competitors COMPETITORS [COMPETITORS ...]]
+                                [--include-disabled] [--keep-copies-under DIR]
+                                [--include-invalid] --queries QUERIES
+                                --model MODEL
+                                [--provider {openai,openai-codex,anthropic,amazon-bedrock,google-vertex,openrouter,claude-cli,codex-cli,copilot-cli}]
+                                [--max-output-tokens N] [--seed SEED]
+                                [--reps N] [--dry-run] [--out OUT]
+                                [--max-usd X]
+                                SKILL
+
+positional arguments:
+  SKILL                 The skill: its directory or SKILL.md
+
+options:
+  -h, --help            show this help message and exit
+  --against ROOT        Directory of skills to take the competitors from, as
+                        for `skill routing --against`
+  --competitors COMPETITORS [COMPETITORS ...]
+                        Other artifacts the selector sees, as for `skill
+                        routing --competitors`
+  --include-disabled    Keep skills with disable-model-invocation in the
+                        field, as for `skill routing`
+  --keep-copies-under DIR
+                        Keep only the copies under DIR when a competitor's
+                        name has several, as for `skill routing`
+  --include-invalid     Keep competitors with a spec error, as for `skill
+                        routing`
+  --queries QUERIES     JSON list (or one per line) of user-shaped requests
+                        that should select this skill, written independently
+                        of it. Headings are not offered: they would set the
+                        skill's own relevance
+  --model MODEL         The model that picks from the cards (required: the
+                        sentence effect is measured through its choice)
+  --provider {openai,openai-codex,anthropic,amazon-bedrock,google-vertex,openrouter,claude-cli,codex-cli,copilot-cli}
+  --max-output-tokens N
+  --seed SEED           Seeds the card order (the same permutation in every
+                        arm) and the bootstrap
+  --reps N              Ask the model N times per query per arm; N times the
+                        calls
+  --dry-run             Print the calls and list-price expected_usd of the
+                        run, as JSON, and make no call
+  --out OUT
+  --max-usd X           Stop the run once its model calls have cost this much
+                        (USD, all roles together; calls in flight can
+                        overshoot it). A call with no known price also stops
+                        it; a reply replayed from DOKIMI_RESPONSE_CACHE counts
+                        $0, so a stopped run can be resumed under the same
+                        cap. Default: no cap

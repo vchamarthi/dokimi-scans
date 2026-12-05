@@ -1,0 +1,20 @@
+usage: dokimi eval score [-h]
+                         {pointwise,ragas,grounding,checklist,pairwise,reference,panel} ...
+
+positional arguments:
+  {pointwise,ragas,grounding,checklist,pairwise,reference,panel}
+    pointwise           Score answers using LLM-as-judge [paid]
+    ragas               Run RAGAS meta-evaluation on answers [paid]
+    grounding           Reference-free grounding/citation metrics with
+                        confidence intervals [free]
+    checklist           Required-point coverage per arm: is each
+                        expected_topic in the answer? (both polarities) [paid]
+    pairwise            Every arm vs the baseline, both answers shown together
+                        in both orders; optional escalation [paid]
+    reference           Score answers against imported grading checks
+                        (match/exact/choice/... deterministic, judge checks
+                        via the judge) [paid]
+    panel               Score answers using a multi-judge panel [paid]
+
+options:
+  -h, --help            show this help message and exit

@@ -1,0 +1,51 @@
+{
+ "uxl-oneccl": [
+  "Triage a distributed training job where allreduce hangs on four ranks.",
+  "Choose between oneCCL C++ API and NCCL-like C API for a new example.",
+  "Review code that submits async allreduce then immediately consumes the destination buffer.",
+  "Review a topology alltoallv implementation where the final peer has count zero and the code still derives its send, receive, and in-place temporary pointers from cumulative offsets."
+ ],
+ "uxl-onedal": [
+  "Decide whether an existing sklearn KMeans script should use scikit-learn-intelex or native oneDAL C++.",
+  "Review a proposal to switch a batch PCA workflow to distributed mode for speed.",
+  "Debug changed model quality after converting input arrays to oneDAL tables."
+ ],
+ "uxl-onednn": [
+  "Plan a oneDNN matmul integration for fp32 tensors on CPU, including memory descriptors, correctness validation, and when to use benchdnn.",
+  "Review a proposal to fuse convolution, bias, and ReLU before there is an unfused reference test.",
+  "Triage a oneDNN performance regression after a layout change introduced extra reorders.",
+  "Triage a fused-convolution benchdnn case that passes correctness mode but crashes in run and simulation modes."
+ ],
+ "uxl-onedpl": [
+  "Decide whether to use host execution policies or a SYCL device policy for sorting a vector.",
+  "Debug wrong results after a device algorithm writes data that is immediately read on host.",
+  "Port a std::transform plus std::reduce sequence to oneDPL on GPU.",
+  "Review a host-parallel key sort when equal-key records must retain arrival order."
+ ],
+ "uxl-onemath": [
+  "Choose between runtime dispatch and compile-time dispatch for an app that runs BLAS GEMM on CPU and NVIDIA GPU.",
+  "Diagnose a CMake build that cannot find oneMath after the user switched from icpx to clang++.",
+  "Advise whether RNG should be called from host code or inside a SYCL kernel.",
+  "Plan adding a new BLAS backend wrapper for a third-party library.",
+  "Triage an app that links ONEMATH::onemath successfully but fails at runtime when selecting an NVIDIA GPU."
+ ],
+ "uxl-onetbb": [
+  "Parallelize a CPU loop that writes to a shared histogram.",
+  "Choose a oneTBB pattern for a three-stage image pipeline with bounded I/O and CPU-heavy processing.",
+  "Diagnose slower performance after adding oneTBB inside an app that already owns a thread pool.",
+  "Repair a multi-stage flow graph where each admitted job owns a scarce scratch lease, individual stages can fail, and failures sometimes strand capacity so later jobs hang.",
+  "Investigate a cheap parallel loop that regressed with grainsize 1 and whose timings also change when the process spans NUMA nodes."
+ ],
+ "uxl-performance-validation": [
+  "Review a claim that a GPU path is faster based on one tiny input and no synchronization.",
+  "Design a benchmark report for a oneMath backend change.",
+  "Handle different floating point reduction results between CPU and GPU implementations.",
+  "Triage a oneTBB service that slows down in a Docker container configured with --cpus=2 even though the process reports eight online CPUs."
+ ],
+ "uxl-sycl-build-debug": [
+  "Diagnose a CMake configure failure after changing CMAKE_CXX_COMPILER from icpx to clang++.",
+  "Debug a sample that builds but cannot find a GPU at runtime.",
+  "Troubleshoot unresolved symbols when linking a oneMath compile-time dispatch example.",
+  "Diagnose a oneDNN CPU example that intermittently crashes when the library was built for the SYCL/TBB CPU runtime but the application also enables OpenMP. The example becomes stable when oneDNN verbose logging is enabled."
+ ]
+}

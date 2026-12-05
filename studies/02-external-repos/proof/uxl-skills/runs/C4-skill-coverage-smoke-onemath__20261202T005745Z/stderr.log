@@ -1,0 +1,1 @@
+Error: the --max-usd cap was reached: no price is known for sonnet, so --max-usd cannot be enforced; stopped after 1 calls. Drop --max-usd to run unmetered

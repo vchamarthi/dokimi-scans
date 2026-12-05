@@ -1,0 +1,27 @@
+usage: dokimi trace prefilter [-h] [--window WINDOW]
+                              [--min-sessions MIN_SESSIONS]
+                              [--rare-max RARE_MAX]
+                              [--in-use-rate IN_USE_RATE] [--json]
+                              guidance sessions [sessions ...]
+
+positional arguments:
+  guidance              The guidance file whose rules are measured (AGENTS.md,
+                        CLAUDE.md)
+  sessions              Claude Code session logs
+                        (`~/.claude/projects/<project>/*.jsonl`); a quoted
+                        glob expands
+
+options:
+  -h, --help            show this help message and exit
+  --window WINDOW       Events either side of a trigger that count as acting
+                        on it, and after it for a correction (default 10)
+  --min-sessions MIN_SESSIONS
+                        Fewer sessions than this: no candidates are ranked
+                        (default 5)
+  --rare-max RARE_MAX   A rule triggered in at most this many sessions is
+                        rare: listed, not ranked (default 3)
+  --in-use-rate IN_USE_RATE
+                        A rule triggered in at least this share of sessions is
+                        in use, not a candidate (default 0.2)
+  --json                Print cli_output.v1 on stdout (the full report under
+                        data)

@@ -1,0 +1,1418 @@
+[
+  {
+    "source": "repo scan",
+    "code": "scan-warning",
+    "location": ".",
+    "proof": "Pattern **/AGENTS.md has 0 matches in pinned checkout. Automatic discovery reports unused guidance patterns as warnings.",
+    "verdict": "info",
+    "reported": "guidance glob matches no file: **/AGENTS.md",
+    "source_links": [
+      "https://github.com/anthropics/skills/tree/6e83444ffacecd38b93d1be8381967de84a427f6"
+    ]
+  },
+  {
+    "source": "repo scan",
+    "code": "scan-warning",
+    "location": ".",
+    "proof": "Pattern **/CLAUDE.md has 0 matches in pinned checkout. Automatic discovery reports unused guidance patterns as warnings.",
+    "verdict": "info",
+    "reported": "guidance glob matches no file: **/CLAUDE.md",
+    "source_links": [
+      "https://github.com/anthropics/skills/tree/6e83444ffacecd38b93d1be8381967de84a427f6"
+    ]
+  },
+  {
+    "source": "repo scan",
+    "code": "scan-warning",
+    "location": ".",
+    "proof": "Pattern .github/copilot-instructions.md has 0 matches in pinned checkout. Automatic discovery reports unused guidance patterns as warnings.",
+    "verdict": "info",
+    "reported": "guidance glob matches no file: .github/copilot-instructions.md",
+    "source_links": [
+      "https://github.com/anthropics/skills/tree/6e83444ffacecd38b93d1be8381967de84a427f6"
+    ]
+  },
+  {
+    "source": "repo scan",
+    "code": "scan-warning",
+    "location": ".",
+    "proof": "Pattern .github/instructions/*.md has 0 matches in pinned checkout. Automatic discovery reports unused guidance patterns as warnings.",
+    "verdict": "info",
+    "reported": "guidance glob matches no file: .github/instructions/*.md",
+    "source_links": [
+      "https://github.com/anthropics/skills/tree/6e83444ffacecd38b93d1be8381967de84a427f6"
+    ]
+  },
+  {
+    "source": "repo scan",
+    "code": "scan-warning",
+    "location": ".",
+    "proof": "The default AGENTS.md, CLAUDE.md, and Copilot instruction patterns matched no guidance files. No repo scan claims were extracted.",
+    "verdict": "info",
+    "reported": "no guidance file to scan",
+    "source_links": [
+      "https://github.com/anthropics/skills/tree/6e83444ffacecd38b93d1be8381967de84a427f6"
+    ]
+  },
+  {
+    "source": "repo inspect",
+    "code": "checks.test.missing",
+    "location": ".",
+    "proof": "no test files and no way to run tests found. Compared with root files (.gitignore, README.md, THIRD_PARTY_NOTICES.md). This repository is a distribution catalog; no universal root runner was promised.",
+    "verdict": "info",
+    "reported": "no test files and no way to run tests found",
+    "source_links": [
+      "https://github.com/anthropics/skills/tree/6e83444ffacecd38b93d1be8381967de84a427f6"
+    ]
+  },
+  {
+    "source": "repo inspect",
+    "code": "checks.lint.missing",
+    "location": ".",
+    "proof": "no lint script, target, config or pre-commit hook found. Compared with root files (.gitignore, README.md, THIRD_PARTY_NOTICES.md). This repository is a distribution catalog; no universal root runner was promised.",
+    "verdict": "info",
+    "reported": "no lint script, target, config or pre-commit hook found",
+    "source_links": [
+      "https://github.com/anthropics/skills/tree/6e83444ffacecd38b93d1be8381967de84a427f6"
+    ]
+  },
+  {
+    "source": "repo inspect",
+    "code": "instructions.missing",
+    "location": ".",
+    "proof": "The root has []. Plugin marketplace content has its own instruction files. Root guidance is optional.",
+    "verdict": "info",
+    "reported": "no AGENTS.md, CLAUDE.md, GEMINI.md, .github/copilot-instructions.md or other root instruction file",
+    "source_links": [
+      "https://github.com/anthropics/skills/tree/6e83444ffacecd38b93d1be8381967de84a427f6"
+    ]
+  },
+  {
+    "source": "repo inspect",
+    "code": "files.large",
+    "location": "skills/canvas-design/canvas-fonts/ArsenalSC-Regular.ttf",
+    "proof": "Pinned file measures 165,848 bytes; binary assets and long reference files are included. Size alone does not show harm.",
+    "verdict": "info",
+    "reported": "165848 bytes",
+    "source_links": [
+      "https://github.com/anthropics/skills/blob/6e83444ffacecd38b93d1be8381967de84a427f6/skills/canvas-design/canvas-fonts/ArsenalSC-Regular.ttf"
+    ]
+  },
+  {
+    "source": "repo inspect",
+    "code": "files.large",
+    "location": "skills/canvas-design/canvas-fonts/CrimsonPro-Bold.ttf",
+    "proof": "Pinned file measures 107,352 bytes; binary assets and long reference files are included. Size alone does not show harm.",
+    "verdict": "info",
+    "reported": "107352 bytes",
+    "source_links": [
+      "https://github.com/anthropics/skills/blob/6e83444ffacecd38b93d1be8381967de84a427f6/skills/canvas-design/canvas-fonts/CrimsonPro-Bold.ttf"
+    ]
+  },
+  {
+    "source": "repo inspect",
+    "code": "files.large",
+    "location": "skills/canvas-design/canvas-fonts/CrimsonPro-Italic.ttf",
+    "proof": "Pinned file measures 108,828 bytes; binary assets and long reference files are included. Size alone does not show harm.",
+    "verdict": "info",
+    "reported": "108828 bytes",
+    "source_links": [
+      "https://github.com/anthropics/skills/blob/6e83444ffacecd38b93d1be8381967de84a427f6/skills/canvas-design/canvas-fonts/CrimsonPro-Italic.ttf"
+    ]
+  },
+  {
+    "source": "repo inspect",
+    "code": "files.large",
+    "location": "skills/canvas-design/canvas-fonts/CrimsonPro-Regular.ttf",
+    "proof": "Pinned file measures 106,696 bytes; binary assets and long reference files are included. Size alone does not show harm.",
+    "verdict": "info",
+    "reported": "106696 bytes",
+    "source_links": [
+      "https://github.com/anthropics/skills/blob/6e83444ffacecd38b93d1be8381967de84a427f6/skills/canvas-design/canvas-fonts/CrimsonPro-Regular.ttf"
+    ]
+  },
+  {
+    "source": "repo inspect",
+    "code": "files.large",
+    "location": "skills/canvas-design/canvas-fonts/IBMPlexMono-Bold.ttf",
+    "proof": "Pinned file measures 136,008 bytes; binary assets and long reference files are included. Size alone does not show harm.",
+    "verdict": "info",
+    "reported": "136008 bytes",
+    "source_links": [
+      "https://github.com/anthropics/skills/blob/6e83444ffacecd38b93d1be8381967de84a427f6/skills/canvas-design/canvas-fonts/IBMPlexMono-Bold.ttf"
+    ]
+  },
+  {
+    "source": "repo inspect",
+    "code": "files.large",
+    "location": "skills/canvas-design/canvas-fonts/IBMPlexMono-Regular.ttf",
+    "proof": "Pinned file measures 133,796 bytes; binary assets and long reference files are included. Size alone does not show harm.",
+    "verdict": "info",
+    "reported": "133796 bytes",
+    "source_links": [
+      "https://github.com/anthropics/skills/blob/6e83444ffacecd38b93d1be8381967de84a427f6/skills/canvas-design/canvas-fonts/IBMPlexMono-Regular.ttf"
+    ]
+  },
+  {
+    "source": "repo inspect",
+    "code": "files.large",
+    "location": "skills/canvas-design/canvas-fonts/IBMPlexSerif-Bold.ttf",
+    "proof": "Pinned file measures 161,000 bytes; binary assets and long reference files are included. Size alone does not show harm.",
+    "verdict": "info",
+    "reported": "161000 bytes",
+    "source_links": [
+      "https://github.com/anthropics/skills/blob/6e83444ffacecd38b93d1be8381967de84a427f6/skills/canvas-design/canvas-fonts/IBMPlexSerif-Bold.ttf"
+    ]
+  },
+  {
+    "source": "repo inspect",
+    "code": "files.large",
+    "location": "skills/canvas-design/canvas-fonts/IBMPlexSerif-BoldItalic.ttf",
+    "proof": "Pinned file measures 169,840 bytes; binary assets and long reference files are included. Size alone does not show harm.",
+    "verdict": "info",
+    "reported": "169840 bytes",
+    "source_links": [
+      "https://github.com/anthropics/skills/blob/6e83444ffacecd38b93d1be8381967de84a427f6/skills/canvas-design/canvas-fonts/IBMPlexSerif-BoldItalic.ttf"
+    ]
+  },
+  {
+    "source": "repo inspect",
+    "code": "files.large",
+    "location": "skills/canvas-design/canvas-fonts/IBMPlexSerif-Italic.ttf",
+    "proof": "Pinned file measures 170,004 bytes; binary assets and long reference files are included. Size alone does not show harm.",
+    "verdict": "info",
+    "reported": "170004 bytes",
+    "source_links": [
+      "https://github.com/anthropics/skills/blob/6e83444ffacecd38b93d1be8381967de84a427f6/skills/canvas-design/canvas-fonts/IBMPlexSerif-Italic.ttf"
+    ]
+  },
+  {
+    "source": "repo inspect",
+    "code": "files.large",
+    "location": "skills/canvas-design/canvas-fonts/IBMPlexSerif-Regular.ttf",
+    "proof": "Pinned file measures 160,380 bytes; binary assets and long reference files are included. Size alone does not show harm.",
+    "verdict": "info",
+    "reported": "160380 bytes",
+    "source_links": [
+      "https://github.com/anthropics/skills/blob/6e83444ffacecd38b93d1be8381967de84a427f6/skills/canvas-design/canvas-fonts/IBMPlexSerif-Regular.ttf"
+    ]
+  },
+  {
+    "source": "repo inspect",
+    "code": "files.large",
+    "location": "skills/canvas-design/canvas-fonts/JetBrainsMono-Bold.ttf",
+    "proof": "Pinned file measures 114,828 bytes; binary assets and long reference files are included. Size alone does not show harm.",
+    "verdict": "info",
+    "reported": "114828 bytes",
+    "source_links": [
+      "https://github.com/anthropics/skills/blob/6e83444ffacecd38b93d1be8381967de84a427f6/skills/canvas-design/canvas-fonts/JetBrainsMono-Bold.ttf"
+    ]
+  },
+  {
+    "source": "repo inspect",
+    "code": "files.large",
+    "location": "skills/canvas-design/canvas-fonts/JetBrainsMono-Regular.ttf",
+    "proof": "Pinned file measures 114,904 bytes; binary assets and long reference files are included. Size alone does not show harm.",
+    "verdict": "info",
+    "reported": "114904 bytes",
+    "source_links": [
+      "https://github.com/anthropics/skills/blob/6e83444ffacecd38b93d1be8381967de84a427f6/skills/canvas-design/canvas-fonts/JetBrainsMono-Regular.ttf"
+    ]
+  },
+  {
+    "source": "repo inspect",
+    "code": "files.large",
+    "location": "skills/canvas-design/canvas-fonts/Jura-Light.ttf",
+    "proof": "Pinned file measures 154,308 bytes; binary assets and long reference files are included. Size alone does not show harm.",
+    "verdict": "info",
+    "reported": "154308 bytes",
+    "source_links": [
+      "https://github.com/anthropics/skills/blob/6e83444ffacecd38b93d1be8381967de84a427f6/skills/canvas-design/canvas-fonts/Jura-Light.ttf"
+    ]
+  },
+  {
+    "source": "repo inspect",
+    "code": "files.large",
+    "location": "skills/canvas-design/canvas-fonts/Jura-Medium.ttf",
+    "proof": "Pinned file measures 154,488 bytes; binary assets and long reference files are included. Size alone does not show harm.",
+    "verdict": "info",
+    "reported": "154488 bytes",
+    "source_links": [
+      "https://github.com/anthropics/skills/blob/6e83444ffacecd38b93d1be8381967de84a427f6/skills/canvas-design/canvas-fonts/Jura-Medium.ttf"
+    ]
+  },
+  {
+    "source": "repo inspect",
+    "code": "files.large",
+    "location": "skills/canvas-design/canvas-fonts/LibreBaskerville-Regular.ttf",
+    "proof": "Pinned file measures 147,584 bytes; binary assets and long reference files are included. Size alone does not show harm.",
+    "verdict": "info",
+    "reported": "147584 bytes",
+    "source_links": [
+      "https://github.com/anthropics/skills/blob/6e83444ffacecd38b93d1be8381967de84a427f6/skills/canvas-design/canvas-fonts/LibreBaskerville-Regular.ttf"
+    ]
+  },
+  {
+    "source": "repo inspect",
+    "code": "files.large",
+    "location": "skills/canvas-design/canvas-fonts/Lora-Bold.ttf",
+    "proof": "Pinned file measures 133,828 bytes; binary assets and long reference files are included. Size alone does not show harm.",
+    "verdict": "info",
+    "reported": "133828 bytes",
+    "source_links": [
+      "https://github.com/anthropics/skills/blob/6e83444ffacecd38b93d1be8381967de84a427f6/skills/canvas-design/canvas-fonts/Lora-Bold.ttf"
+    ]
+  },
+  {
+    "source": "repo inspect",
+    "code": "files.large",
+    "location": "skills/canvas-design/canvas-fonts/Lora-BoldItalic.ttf",
+    "proof": "Pinned file measures 140,332 bytes; binary assets and long reference files are included. Size alone does not show harm.",
+    "verdict": "info",
+    "reported": "140332 bytes",
+    "source_links": [
+      "https://github.com/anthropics/skills/blob/6e83444ffacecd38b93d1be8381967de84a427f6/skills/canvas-design/canvas-fonts/Lora-BoldItalic.ttf"
+    ]
+  },
+  {
+    "source": "repo inspect",
+    "code": "files.large",
+    "location": "skills/canvas-design/canvas-fonts/Lora-Italic.ttf",
+    "proof": "Pinned file measures 139,328 bytes; binary assets and long reference files are included. Size alone does not show harm.",
+    "verdict": "info",
+    "reported": "139328 bytes",
+    "source_links": [
+      "https://github.com/anthropics/skills/blob/6e83444ffacecd38b93d1be8381967de84a427f6/skills/canvas-design/canvas-fonts/Lora-Italic.ttf"
+    ]
+  },
+  {
+    "source": "repo inspect",
+    "code": "files.large",
+    "location": "skills/canvas-design/canvas-fonts/Lora-Regular.ttf",
+    "proof": "Pinned file measures 133,888 bytes; binary assets and long reference files are included. Size alone does not show harm.",
+    "verdict": "info",
+    "reported": "133888 bytes",
+    "source_links": [
+      "https://github.com/anthropics/skills/blob/6e83444ffacecd38b93d1be8381967de84a427f6/skills/canvas-design/canvas-fonts/Lora-Regular.ttf"
+    ]
+  },
+  {
+    "source": "repo inspect",
+    "code": "files.large",
+    "location": "skills/canvas-design/canvas-fonts/WorkSans-Bold.ttf",
+    "proof": "Pinned file measures 191,304 bytes; binary assets and long reference files are included. Size alone does not show harm.",
+    "verdict": "info",
+    "reported": "191304 bytes",
+    "source_links": [
+      "https://github.com/anthropics/skills/blob/6e83444ffacecd38b93d1be8381967de84a427f6/skills/canvas-design/canvas-fonts/WorkSans-Bold.ttf"
+    ]
+  },
+  {
+    "source": "repo inspect",
+    "code": "files.large",
+    "location": "skills/canvas-design/canvas-fonts/WorkSans-BoldItalic.ttf",
+    "proof": "Pinned file measures 175,772 bytes; binary assets and long reference files are included. Size alone does not show harm.",
+    "verdict": "info",
+    "reported": "175772 bytes",
+    "source_links": [
+      "https://github.com/anthropics/skills/blob/6e83444ffacecd38b93d1be8381967de84a427f6/skills/canvas-design/canvas-fonts/WorkSans-BoldItalic.ttf"
+    ]
+  },
+  {
+    "source": "repo inspect",
+    "code": "files.large",
+    "location": "skills/canvas-design/canvas-fonts/WorkSans-Italic.ttf",
+    "proof": "Pinned file measures 174,280 bytes; binary assets and long reference files are included. Size alone does not show harm.",
+    "verdict": "info",
+    "reported": "174280 bytes",
+    "source_links": [
+      "https://github.com/anthropics/skills/blob/6e83444ffacecd38b93d1be8381967de84a427f6/skills/canvas-design/canvas-fonts/WorkSans-Italic.ttf"
+    ]
+  },
+  {
+    "source": "repo inspect",
+    "code": "files.large",
+    "location": "skills/canvas-design/canvas-fonts/WorkSans-Regular.ttf",
+    "proof": "Pinned file measures 188,916 bytes; binary assets and long reference files are included. Size alone does not show harm.",
+    "verdict": "info",
+    "reported": "188916 bytes",
+    "source_links": [
+      "https://github.com/anthropics/skills/blob/6e83444ffacecd38b93d1be8381967de84a427f6/skills/canvas-design/canvas-fonts/WorkSans-Regular.ttf"
+    ]
+  },
+  {
+    "source": "repo inspect",
+    "code": "files.large",
+    "location": "skills/canvas-design/canvas-fonts/YoungSerif-Regular.ttf",
+    "proof": "Pinned file measures 105,136 bytes; binary assets and long reference files are included. Size alone does not show harm.",
+    "verdict": "info",
+    "reported": "105136 bytes",
+    "source_links": [
+      "https://github.com/anthropics/skills/blob/6e83444ffacecd38b93d1be8381967de84a427f6/skills/canvas-design/canvas-fonts/YoungSerif-Regular.ttf"
+    ]
+  },
+  {
+    "source": "repo inspect",
+    "code": "files.large",
+    "location": "skills/claude-api/SKILL.md",
+    "proof": "Pinned file measures 112,918 bytes; binary assets and long reference files are included. Size alone does not show harm.",
+    "verdict": "info",
+    "reported": "112918 bytes",
+    "source_links": [
+      "https://github.com/anthropics/skills/blob/6e83444ffacecd38b93d1be8381967de84a427f6/skills/claude-api/SKILL.md"
+    ]
+  },
+  {
+    "source": "repo inspect",
+    "code": "files.large",
+    "location": "skills/claude-api/shared/model-migration.md",
+    "proof": "Pinned file measures 397,687 bytes; binary assets and long reference files are included. Size alone does not show harm.",
+    "verdict": "info",
+    "reported": "397687 bytes",
+    "source_links": [
+      "https://github.com/anthropics/skills/blob/6e83444ffacecd38b93d1be8381967de84a427f6/skills/claude-api/shared/model-migration.md"
+    ]
+  },
+  {
+    "source": "repo inspect",
+    "code": "files.large",
+    "location": "skills/docx/scripts/office/schemas/ISO-IEC29500-4_2016/dml-main.xsd",
+    "proof": "Pinned file measures 152,039 bytes; binary assets and long reference files are included. Size alone does not show harm.",
+    "verdict": "info",
+    "reported": "152039 bytes",
+    "source_links": [
+      "https://github.com/anthropics/skills/blob/6e83444ffacecd38b93d1be8381967de84a427f6/skills/docx/scripts/office/schemas/ISO-IEC29500-4_2016/dml-main.xsd"
+    ]
+  },
+  {
+    "source": "repo inspect",
+    "code": "files.large",
+    "location": "skills/docx/scripts/office/schemas/ISO-IEC29500-4_2016/sml.xsd",
+    "proof": "Pinned file measures 242,277 bytes; binary assets and long reference files are included. Size alone does not show harm.",
+    "verdict": "info",
+    "reported": "242277 bytes",
+    "source_links": [
+      "https://github.com/anthropics/skills/blob/6e83444ffacecd38b93d1be8381967de84a427f6/skills/docx/scripts/office/schemas/ISO-IEC29500-4_2016/sml.xsd"
+    ]
+  },
+  {
+    "source": "repo inspect",
+    "code": "files.large",
+    "location": "skills/docx/scripts/office/schemas/ISO-IEC29500-4_2016/wml.xsd",
+    "proof": "Pinned file measures 171,367 bytes; binary assets and long reference files are included. Size alone does not show harm.",
+    "verdict": "info",
+    "reported": "171367 bytes",
+    "source_links": [
+      "https://github.com/anthropics/skills/blob/6e83444ffacecd38b93d1be8381967de84a427f6/skills/docx/scripts/office/schemas/ISO-IEC29500-4_2016/wml.xsd"
+    ]
+  },
+  {
+    "source": "repo inspect",
+    "code": "files.large",
+    "location": "skills/pptx/scripts/office/schemas/ISO-IEC29500-4_2016/dml-main.xsd",
+    "proof": "Pinned file measures 152,039 bytes; binary assets and long reference files are included. Size alone does not show harm.",
+    "verdict": "info",
+    "reported": "152039 bytes",
+    "source_links": [
+      "https://github.com/anthropics/skills/blob/6e83444ffacecd38b93d1be8381967de84a427f6/skills/pptx/scripts/office/schemas/ISO-IEC29500-4_2016/dml-main.xsd"
+    ]
+  },
+  {
+    "source": "repo inspect",
+    "code": "files.large",
+    "location": "skills/pptx/scripts/office/schemas/ISO-IEC29500-4_2016/sml.xsd",
+    "proof": "Pinned file measures 242,277 bytes; binary assets and long reference files are included. Size alone does not show harm.",
+    "verdict": "info",
+    "reported": "242277 bytes",
+    "source_links": [
+      "https://github.com/anthropics/skills/blob/6e83444ffacecd38b93d1be8381967de84a427f6/skills/pptx/scripts/office/schemas/ISO-IEC29500-4_2016/sml.xsd"
+    ]
+  },
+  {
+    "source": "repo inspect",
+    "code": "files.large",
+    "location": "skills/pptx/scripts/office/schemas/ISO-IEC29500-4_2016/wml.xsd",
+    "proof": "Pinned file measures 171,367 bytes; binary assets and long reference files are included. Size alone does not show harm.",
+    "verdict": "info",
+    "reported": "171367 bytes",
+    "source_links": [
+      "https://github.com/anthropics/skills/blob/6e83444ffacecd38b93d1be8381967de84a427f6/skills/pptx/scripts/office/schemas/ISO-IEC29500-4_2016/wml.xsd"
+    ]
+  },
+  {
+    "source": "repo inspect",
+    "code": "files.large",
+    "location": "skills/theme-factory/theme-showcase.pdf",
+    "proof": "Pinned file measures 124,310 bytes; binary assets and long reference files are included. Size alone does not show harm.",
+    "verdict": "info",
+    "reported": "124310 bytes",
+    "source_links": [
+      "https://github.com/anthropics/skills/blob/6e83444ffacecd38b93d1be8381967de84a427f6/skills/theme-factory/theme-showcase.pdf"
+    ]
+  },
+  {
+    "source": "repo inspect",
+    "code": "files.large",
+    "location": "skills/xlsx/scripts/office/schemas/ISO-IEC29500-4_2016/dml-main.xsd",
+    "proof": "Pinned file measures 152,039 bytes; binary assets and long reference files are included. Size alone does not show harm.",
+    "verdict": "info",
+    "reported": "152039 bytes",
+    "source_links": [
+      "https://github.com/anthropics/skills/blob/6e83444ffacecd38b93d1be8381967de84a427f6/skills/xlsx/scripts/office/schemas/ISO-IEC29500-4_2016/dml-main.xsd"
+    ]
+  },
+  {
+    "source": "repo inspect",
+    "code": "files.large",
+    "location": "skills/xlsx/scripts/office/schemas/ISO-IEC29500-4_2016/sml.xsd",
+    "proof": "Pinned file measures 242,277 bytes; binary assets and long reference files are included. Size alone does not show harm.",
+    "verdict": "info",
+    "reported": "242277 bytes",
+    "source_links": [
+      "https://github.com/anthropics/skills/blob/6e83444ffacecd38b93d1be8381967de84a427f6/skills/xlsx/scripts/office/schemas/ISO-IEC29500-4_2016/sml.xsd"
+    ]
+  },
+  {
+    "source": "repo inspect",
+    "code": "files.large",
+    "location": "skills/xlsx/scripts/office/schemas/ISO-IEC29500-4_2016/wml.xsd",
+    "proof": "Pinned file measures 171,367 bytes; binary assets and long reference files are included. Size alone does not show harm.",
+    "verdict": "info",
+    "reported": "171367 bytes",
+    "source_links": [
+      "https://github.com/anthropics/skills/blob/6e83444ffacecd38b93d1be8381967de84a427f6/skills/xlsx/scripts/office/schemas/ISO-IEC29500-4_2016/wml.xsd"
+    ]
+  },
+  {
+    "source": "catalog check",
+    "code": "bundle-file-unreferenced",
+    "location": "skills/canvas-design/SKILL.md:108",
+    "proof": "The instruction explicitly directs the reader to ./canvas-fonts. The OFL.txt files ship alongside their individual font binaries as license notices. Asking the maintainer to name them individually or remove them is misleading.",
+    "verdict": "false",
+    "reported": "27 of 27 bundled scripts and documents are never named in SKILL.md or a document it names (canvas-fonts/ArsenalSC-OFL.txt, canvas-fonts/BigShoulders-OFL.txt, canvas-fonts/Boldonse-OFL.txt, ...); no document names them. Name each one where it is used, or remove it",
+    "also_reported_by": [
+      "catalog eval"
+    ],
+    "source_links": [
+      "https://github.com/anthropics/skills/blob/6e83444ffacecd38b93d1be8381967de84a427f6/skills/canvas-design/SKILL.md#L108"
+    ]
+  },
+  {
+    "source": "catalog check",
+    "code": "description-too-long",
+    "location": "skills/claude-api/SKILL.md:3",
+    "proof": "Pinned source metadata: description: |-; containing folder is claude-api. Compare Agent Skills specification frontmatter requirements (https://agentskills.io/specification).",
+    "verdict": "real",
+    "reported": "description is 1068 characters; the limit is 1024; shorten it to 1024 characters or fewer",
+    "also_reported_by": [
+      "catalog eval"
+    ],
+    "source_links": [
+      "https://github.com/anthropics/skills/blob/6e83444ffacecd38b93d1be8381967de84a427f6/skills/claude-api/SKILL.md#L3"
+    ]
+  },
+  {
+    "source": "catalog check",
+    "code": "body-too-large",
+    "location": "skills/claude-api/SKILL.md",
+    "proof": "Source body, excluding surrounding whitespace, has 626 lines and 111732 characters. A size recommendation; a decline in task quality was not measured.",
+    "verdict": "info",
+    "reported": "SKILL.md body is 626 lines and about 27933 tokens (characters / 4); the limit is 500 lines or 5000 tokens. Move the detail into bundled files.",
+    "also_reported_by": [
+      "catalog eval"
+    ],
+    "source_links": [
+      "https://github.com/anthropics/skills/blob/6e83444ffacecd38b93d1be8381967de84a427f6/skills/claude-api/SKILL.md"
+    ]
+  },
+  {
+    "source": "catalog check",
+    "code": "install-unpinned",
+    "location": "skills/claude-api/shared/claude-platform-on-aws.md:13",
+    "proof": "| Python | `pip install -U \"anthropic[aws]\"` | `from anthropic import AnthropicAWS` -> `AnthropicAWS()` | | At least one named dependency is offered without an exact release. This is a reproducibility risk for a fresh install.",
+    "verdict": "real",
+    "reported": "7 installs name no version (pip anthropic, npm @anthropic-ai/aws-sdk, npm @anthropic-ai/google-cloud-sdk, ...); pin each as `pkg==1.2.3` (pip) or `pkg@1.2.3` (npm)",
+    "also_reported_by": [
+      "catalog eval"
+    ],
+    "source_links": [
+      "https://github.com/anthropics/skills/blob/6e83444ffacecd38b93d1be8381967de84a427f6/skills/claude-api/shared/claude-platform-on-aws.md#L13"
+    ]
+  },
+  {
+    "source": "catalog check",
+    "code": "legacy-model-id",
+    "location": "skills/claude-api/SKILL.md:16",
+    "proof": "Scan the target file (or, if no target file, the prompt and project) for non-Anthropic provider markers - `import openai`, `from openai`, `langchain_openai | The surrounding discussion identifies an incoming model for classification or migration, a retired example, or previously recorded metadata. It does not recommend invoking this ID.",
+    "verdict": "info",
+    "reported": "SKILL.md line 16: model ID 'gpt-4' is retired by openai on 2026-10-23; if this text calls the model, use gpt-5.6-sol (the vendor's replacement; check it is still served)",
+    "also_reported_by": [
+      "catalog eval"
+    ],
+    "source_links": [
+      "https://github.com/anthropics/skills/blob/6e83444ffacecd38b93d1be8381967de84a427f6/skills/claude-api/SKILL.md#L16"
+    ]
+  },
+  {
+    "source": "catalog check",
+    "code": "legacy-model-id",
+    "location": "skills/claude-api/python/claude-api/sdk-upgrade.md:157",
+    "proof": "model=\"claude-2.1\", | The surrounding discussion identifies an incoming model for classification or migration, a retired example, or previously recorded metadata. It does not recommend invoking this ID.",
+    "verdict": "info",
+    "reported": "python/claude-api/sdk-upgrade.md line 157: model ID 'claude-2.1' is retired by anthropic on 2025-07-21; if this text calls the model, use claude-opus-4-8 (the vendor's replacement; check it is still served)",
+    "also_reported_by": [
+      "catalog eval"
+    ],
+    "source_links": [
+      "https://github.com/anthropics/skills/blob/6e83444ffacecd38b93d1be8381967de84a427f6/skills/claude-api/python/claude-api/sdk-upgrade.md#L157"
+    ]
+  },
+  {
+    "source": "catalog check",
+    "code": "legacy-model-id",
+    "location": "skills/claude-api/shared/model-migration.md:199",
+    "proof": "| Claude Mythos Preview (`claude-mythos-preview`) | `claude-mythos-5-2` (verified organizations) or `claude-fable-5-2` (GA) | Same tokenizer family; remove | The surrounding discussion identifies an incoming model for classification or migration, a retired example, or previously recorded metadata. It does not recommend invoking this ID.",
+    "verdict": "info",
+    "reported": "shared/model-migration.md line 199: model ID 'claude-mythos-preview' is deprecated by anthropic; if this text calls the model, use claude-mythos-5-1 (Project Glasswing) or claude-fable-5-1 (the vendor's replacement; check it is still served)",
+    "also_reported_by": [
+      "catalog eval"
+    ],
+    "source_links": [
+      "https://github.com/anthropics/skills/blob/6e83444ffacecd38b93d1be8381967de84a427f6/skills/claude-api/shared/model-migration.md#L199"
+    ]
+  },
+  {
+    "source": "catalog check",
+    "code": "legacy-model-id",
+    "location": "skills/claude-api/shared/model-migration.md:226",
+    "proof": "| `claude-sonnet-4-5-20250929`  | Nov 30, 2026  | `claude-sonnet-5-5` | | The surrounding discussion identifies an incoming model for classification or migration, a retired example, or previously recorded metadata. It does not recommend invoking this ID.",
+    "verdict": "info",
+    "reported": "shared/model-migration.md line 226: model ID 'claude-sonnet-4-5-20250929' is deprecated by anthropic, retires 2026-11-30; if this text calls the model, use claude-sonnet-5-5 (the vendor's replacement; check it is still served)",
+    "also_reported_by": [
+      "catalog eval"
+    ],
+    "source_links": [
+      "https://github.com/anthropics/skills/blob/6e83444ffacecd38b93d1be8381967de84a427f6/skills/claude-api/shared/model-migration.md#L226"
+    ]
+  },
+  {
+    "source": "catalog check",
+    "code": "legacy-model-id",
+    "location": "skills/claude-api/shared/model-migration.md:227",
+    "proof": "| `claude-opus-4-1-20250805`    | Aug 5, 2026   | `claude-opus-5-5`        | | The surrounding discussion identifies an incoming model for classification or migration, a retired example, or previously recorded metadata. It does not recommend invoking this ID.",
+    "verdict": "info",
+    "reported": "shared/model-migration.md line 227: model ID 'claude-opus-4-1-20250805' is retired by anthropic on 2026-08-05; if this text calls the model, use claude-opus-4-8 (the vendor's replacement; check it is still served)",
+    "also_reported_by": [
+      "catalog eval"
+    ],
+    "source_links": [
+      "https://github.com/anthropics/skills/blob/6e83444ffacecd38b93d1be8381967de84a427f6/skills/claude-api/shared/model-migration.md#L227"
+    ]
+  },
+  {
+    "source": "catalog check",
+    "code": "legacy-model-id",
+    "location": "skills/claude-api/shared/model-migration.md:228",
+    "proof": "| `claude-opus-4-20250514`      | Jun 15, 2026  | `claude-opus-5-5`        | | The surrounding discussion identifies an incoming model for classification or migration, a retired example, or previously recorded metadata. It does not recommend invoking this ID.",
+    "verdict": "info",
+    "reported": "shared/model-migration.md line 228: model ID 'claude-opus-4-20250514' is retired by anthropic on 2026-06-15; if this text calls the model, use claude-opus-4-8 (the vendor's replacement; check it is still served)",
+    "also_reported_by": [
+      "catalog eval"
+    ],
+    "source_links": [
+      "https://github.com/anthropics/skills/blob/6e83444ffacecd38b93d1be8381967de84a427f6/skills/claude-api/shared/model-migration.md#L228"
+    ]
+  },
+  {
+    "source": "catalog check",
+    "code": "legacy-model-id",
+    "location": "skills/claude-api/shared/model-migration.md:229",
+    "proof": "| `claude-sonnet-4-20250514`    | Jun 15, 2026  | `claude-sonnet-5-5` | | The surrounding discussion identifies an incoming model for classification or migration, a retired example, or previously recorded metadata. It does not recommend invoking this ID.",
+    "verdict": "info",
+    "reported": "shared/model-migration.md line 229: model ID 'claude-sonnet-4-20250514' is retired by anthropic on 2026-06-15; if this text calls the model, use claude-sonnet-5-5 (the vendor's replacement; check it is still served)",
+    "also_reported_by": [
+      "catalog eval"
+    ],
+    "source_links": [
+      "https://github.com/anthropics/skills/blob/6e83444ffacecd38b93d1be8381967de84a427f6/skills/claude-api/shared/model-migration.md#L229"
+    ]
+  },
+  {
+    "source": "catalog check",
+    "code": "legacy-model-id",
+    "location": "skills/claude-api/shared/model-migration.md:230",
+    "proof": "| `claude-3-haiku-20240307`     | Apr 20, 2026  | `claude-haiku-5-5`   | | The surrounding discussion identifies an incoming model for classification or migration, a retired example, or previously recorded metadata. It does not recommend invoking this ID.",
+    "verdict": "info",
+    "reported": "shared/model-migration.md line 230: model ID 'claude-3-haiku-20240307' is retired by anthropic on 2026-04-20; if this text calls the model, use claude-haiku-4-5-20251001 (the vendor's replacement; check it is still served)",
+    "also_reported_by": [
+      "catalog eval"
+    ],
+    "source_links": [
+      "https://github.com/anthropics/skills/blob/6e83444ffacecd38b93d1be8381967de84a427f6/skills/claude-api/shared/model-migration.md#L230"
+    ]
+  },
+  {
+    "source": "catalog check",
+    "code": "legacy-model-id",
+    "location": "skills/claude-api/shared/model-migration.md:231",
+    "proof": "| `claude-3-7-sonnet-20250219`  | Feb 19, 2026  | `claude-sonnet-5-5` | | The surrounding discussion identifies an incoming model for classification or migration, a retired example, or previously recorded metadata. It does not recommend invoking this ID.",
+    "verdict": "info",
+    "reported": "shared/model-migration.md line 231: model ID 'claude-3-7-sonnet-20250219' is retired by anthropic on 2026-02-19; if this text calls the model, use claude-sonnet-5-5 (the vendor's replacement; check it is still served)",
+    "also_reported_by": [
+      "catalog eval"
+    ],
+    "source_links": [
+      "https://github.com/anthropics/skills/blob/6e83444ffacecd38b93d1be8381967de84a427f6/skills/claude-api/shared/model-migration.md#L231"
+    ]
+  },
+  {
+    "source": "catalog check",
+    "code": "legacy-model-id",
+    "location": "skills/claude-api/shared/model-migration.md:232",
+    "proof": "| `claude-3-5-haiku-20241022`   | Feb 19, 2026  | `claude-haiku-5-5`   | | The surrounding discussion identifies an incoming model for classification or migration, a retired example, or previously recorded metadata. It does not recommend invoking this ID.",
+    "verdict": "info",
+    "reported": "shared/model-migration.md line 232: model ID 'claude-3-5-haiku-20241022' is retired by anthropic on 2026-02-19; if this text calls the model, use claude-haiku-4-5-20251001 (the vendor's replacement; check it is still served)",
+    "also_reported_by": [
+      "catalog eval"
+    ],
+    "source_links": [
+      "https://github.com/anthropics/skills/blob/6e83444ffacecd38b93d1be8381967de84a427f6/skills/claude-api/shared/model-migration.md#L232"
+    ]
+  },
+  {
+    "source": "catalog check",
+    "code": "legacy-model-id",
+    "location": "skills/claude-api/shared/model-migration.md:233",
+    "proof": "| `claude-3-opus-20240229`      | Jan 5, 2026   | `claude-opus-5-5`        | | The surrounding discussion identifies an incoming model for classification or migration, a retired example, or previously recorded metadata. It does not recommend invoking this ID.",
+    "verdict": "info",
+    "reported": "shared/model-migration.md line 233: model ID 'claude-3-opus-20240229' is retired by anthropic on 2026-01-05; if this text calls the model, use claude-opus-4-8 (the vendor's replacement; check it is still served)",
+    "also_reported_by": [
+      "catalog eval"
+    ],
+    "source_links": [
+      "https://github.com/anthropics/skills/blob/6e83444ffacecd38b93d1be8381967de84a427f6/skills/claude-api/shared/model-migration.md#L233"
+    ]
+  },
+  {
+    "source": "catalog check",
+    "code": "legacy-model-id",
+    "location": "skills/claude-api/shared/model-migration.md:234",
+    "proof": "| `claude-3-5-sonnet-20241022`  | Oct 28, 2025  | `claude-sonnet-5-5` | | The surrounding discussion identifies an incoming model for classification or migration, a retired example, or previously recorded metadata. It does not recommend invoking this ID.",
+    "verdict": "info",
+    "reported": "shared/model-migration.md line 234: model ID 'claude-3-5-sonnet-20241022' is retired by anthropic on 2025-10-28; if this text calls the model, use claude-sonnet-5-5 (the vendor's replacement; check it is still served)",
+    "also_reported_by": [
+      "catalog eval"
+    ],
+    "source_links": [
+      "https://github.com/anthropics/skills/blob/6e83444ffacecd38b93d1be8381967de84a427f6/skills/claude-api/shared/model-migration.md#L234"
+    ]
+  },
+  {
+    "source": "catalog check",
+    "code": "legacy-model-id",
+    "location": "skills/claude-api/shared/model-migration.md:235",
+    "proof": "| `claude-3-5-sonnet-20240620`  | Oct 28, 2025  | `claude-sonnet-5-5` | | The surrounding discussion identifies an incoming model for classification or migration, a retired example, or previously recorded metadata. It does not recommend invoking this ID.",
+    "verdict": "info",
+    "reported": "shared/model-migration.md line 235: model ID 'claude-3-5-sonnet-20240620' is retired by anthropic on 2025-10-28; if this text calls the model, use claude-sonnet-5-5 (the vendor's replacement; check it is still served)",
+    "also_reported_by": [
+      "catalog eval"
+    ],
+    "source_links": [
+      "https://github.com/anthropics/skills/blob/6e83444ffacecd38b93d1be8381967de84a427f6/skills/claude-api/shared/model-migration.md#L235"
+    ]
+  },
+  {
+    "source": "catalog check",
+    "code": "legacy-model-id",
+    "location": "skills/claude-api/shared/model-migration.md:236",
+    "proof": "| `claude-3-sonnet-20240229`    | Jul 21, 2025  | `claude-sonnet-5-5` | | The surrounding discussion identifies an incoming model for classification or migration, a retired example, or previously recorded metadata. It does not recommend invoking this ID.",
+    "verdict": "info",
+    "reported": "shared/model-migration.md line 236: model ID 'claude-3-sonnet-20240229' is retired by anthropic on 2025-07-21; if this text calls the model, use claude-sonnet-5-5 (the vendor's replacement; check it is still served)",
+    "also_reported_by": [
+      "catalog eval"
+    ],
+    "source_links": [
+      "https://github.com/anthropics/skills/blob/6e83444ffacecd38b93d1be8381967de84a427f6/skills/claude-api/shared/model-migration.md#L236"
+    ]
+  },
+  {
+    "source": "catalog check",
+    "code": "legacy-model-id",
+    "location": "skills/claude-api/shared/model-migration.md:237",
+    "proof": "| `claude-2.1`, `claude-2.0`    | Jul 21, 2025  | `claude-opus-5-5`        | | The surrounding discussion identifies an incoming model for classification or migration, a retired example, or previously recorded metadata. It does not recommend invoking this ID.",
+    "verdict": "info",
+    "reported": "shared/model-migration.md line 237: model ID 'claude-2.1' is retired by anthropic on 2025-07-21; if this text calls the model, use claude-opus-4-8 (the vendor's replacement; check it is still served)",
+    "also_reported_by": [
+      "catalog eval"
+    ],
+    "source_links": [
+      "https://github.com/anthropics/skills/blob/6e83444ffacecd38b93d1be8381967de84a427f6/skills/claude-api/shared/model-migration.md#L237"
+    ]
+  },
+  {
+    "source": "catalog check",
+    "code": "legacy-model-id",
+    "location": "skills/claude-api/shared/model-migration.md:237",
+    "proof": "| `claude-2.1`, `claude-2.0`    | Jul 21, 2025  | `claude-opus-5-5`        | | The surrounding discussion identifies an incoming model for classification or migration, a retired example, or previously recorded metadata. It does not recommend invoking this ID.",
+    "verdict": "info",
+    "reported": "shared/model-migration.md line 237: model ID 'claude-2.0' is retired by anthropic on 2025-07-21; if this text calls the model, use claude-opus-4-8 (the vendor's replacement; check it is still served)",
+    "also_reported_by": [
+      "catalog eval"
+    ],
+    "source_links": [
+      "https://github.com/anthropics/skills/blob/6e83444ffacecd38b93d1be8381967de84a427f6/skills/claude-api/shared/model-migration.md#L237"
+    ]
+  },
+  {
+    "source": "catalog check",
+    "code": "legacy-model-id",
+    "location": "skills/claude-api/shared/model-migration.md:518",
+    "proof": "| `claude-opus-4-1`              | `claude-opus-5-5`      | | The surrounding discussion identifies an incoming model for classification or migration, a retired example, or previously recorded metadata. It does not recommend invoking this ID.",
+    "verdict": "info",
+    "reported": "shared/model-migration.md line 518: model ID 'claude-opus-4-1' is retired by anthropic on 2026-08-05; if this text calls the model, use claude-opus-4-8 (the vendor's replacement; check it is still served)",
+    "also_reported_by": [
+      "catalog eval"
+    ],
+    "source_links": [
+      "https://github.com/anthropics/skills/blob/6e83444ffacecd38b93d1be8381967de84a427f6/skills/claude-api/shared/model-migration.md#L518"
+    ]
+  },
+  {
+    "source": "catalog check",
+    "code": "legacy-model-id",
+    "location": "skills/claude-api/shared/model-migration.md:519",
+    "proof": "| `claude-opus-4-0`              | `claude-opus-5-5`      | | The surrounding discussion identifies an incoming model for classification or migration, a retired example, or previously recorded metadata. It does not recommend invoking this ID.",
+    "verdict": "info",
+    "reported": "shared/model-migration.md line 519: model ID 'claude-opus-4-0' is retired by anthropic on 2026-06-15; if this text calls the model, use claude-opus-4-8 (the vendor's replacement; check it is still served)",
+    "also_reported_by": [
+      "catalog eval"
+    ],
+    "source_links": [
+      "https://github.com/anthropics/skills/blob/6e83444ffacecd38b93d1be8381967de84a427f6/skills/claude-api/shared/model-migration.md#L519"
+    ]
+  },
+  {
+    "source": "catalog check",
+    "code": "legacy-model-id",
+    "location": "skills/claude-api/shared/model-migration.md:526",
+    "proof": "| `claude-sonnet-4-5`            | `claude-sonnet-5-5`     | | The surrounding discussion identifies an incoming model for classification or migration, a retired example, or previously recorded metadata. It does not recommend invoking this ID.",
+    "verdict": "info",
+    "reported": "shared/model-migration.md line 526: model ID 'claude-sonnet-4-5' is deprecated by anthropic, retires 2026-11-30; if this text calls the model, use claude-sonnet-5-5 (the vendor's replacement; check it is still served)",
+    "also_reported_by": [
+      "catalog eval"
+    ],
+    "source_links": [
+      "https://github.com/anthropics/skills/blob/6e83444ffacecd38b93d1be8381967de84a427f6/skills/claude-api/shared/model-migration.md#L526"
+    ]
+  },
+  {
+    "source": "catalog check",
+    "code": "legacy-model-id",
+    "location": "skills/claude-api/shared/model-migration.md:527",
+    "proof": "| `claude-sonnet-4-0`            | `claude-sonnet-5-5`     | | The surrounding discussion identifies an incoming model for classification or migration, a retired example, or previously recorded metadata. It does not recommend invoking this ID.",
+    "verdict": "info",
+    "reported": "shared/model-migration.md line 527: model ID 'claude-sonnet-4-0' is retired by anthropic on 2026-06-15; if this text calls the model, use claude-sonnet-5-5 (the vendor's replacement; check it is still served)",
+    "also_reported_by": [
+      "catalog eval"
+    ],
+    "source_links": [
+      "https://github.com/anthropics/skills/blob/6e83444ffacecd38b93d1be8381967de84a427f6/skills/claude-api/shared/model-migration.md#L527"
+    ]
+  },
+  {
+    "source": "catalog check",
+    "code": "legacy-model-id",
+    "location": "skills/claude-api/shared/models.md:82",
+    "proof": "- **Claude Mythos 5.1** - The previous Mythos: the same model as Claude Fable 5.1 (same capabilities, limits, per-token pricing, API behavior - except that | The surrounding discussion identifies an incoming model for classification or migration, a retired example, or previously recorded metadata. It does not recommend invoking this ID.",
+    "verdict": "info",
+    "reported": "shared/models.md line 82: model ID 'claude-mythos-preview' is deprecated by anthropic; if this text calls the model, use claude-mythos-5-1 (Project Glasswing) or claude-fable-5-1 (the vendor's replacement; check it is still served)",
+    "also_reported_by": [
+      "catalog eval"
+    ],
+    "source_links": [
+      "https://github.com/anthropics/skills/blob/6e83444ffacecd38b93d1be8381967de84a427f6/skills/claude-api/shared/models.md#L82"
+    ]
+  },
+  {
+    "source": "catalog check",
+    "code": "legacy-model-id",
+    "location": "skills/claude-api/shared/models.md:107",
+    "proof": "| Claude Sonnet 4.5 | `claude-sonnet-4-5-20250929`  | Nov 30, 2026 (Amazon Bedrock's `bedrock-runtime` still serves it) | | The surrounding discussion identifies an incoming model for classification or migration, a retired example, or previously recorded metadata. It does not recommend invoking this ID.",
+    "verdict": "info",
+    "reported": "shared/models.md line 107: model ID 'claude-sonnet-4-5-20250929' is deprecated by anthropic, retires 2026-11-30; if this text calls the model, use claude-sonnet-5-5 (the vendor's replacement; check it is still served)",
+    "also_reported_by": [
+      "catalog eval"
+    ],
+    "source_links": [
+      "https://github.com/anthropics/skills/blob/6e83444ffacecd38b93d1be8381967de84a427f6/skills/claude-api/shared/models.md#L107"
+    ]
+  },
+  {
+    "source": "catalog check",
+    "code": "legacy-model-id",
+    "location": "skills/claude-api/shared/models.md:108",
+    "proof": "| Claude Opus 4.1   | `claude-opus-4-1-20250805`    | Aug 5, 2026 | | The surrounding discussion identifies an incoming model for classification or migration, a retired example, or previously recorded metadata. It does not recommend invoking this ID.",
+    "verdict": "info",
+    "reported": "shared/models.md line 108: model ID 'claude-opus-4-1-20250805' is retired by anthropic on 2026-08-05; if this text calls the model, use claude-opus-4-8 (the vendor's replacement; check it is still served)",
+    "also_reported_by": [
+      "catalog eval"
+    ],
+    "source_links": [
+      "https://github.com/anthropics/skills/blob/6e83444ffacecd38b93d1be8381967de84a427f6/skills/claude-api/shared/models.md#L108"
+    ]
+  },
+  {
+    "source": "catalog check",
+    "code": "legacy-model-id",
+    "location": "skills/claude-api/shared/models.md:109",
+    "proof": "| Claude Sonnet 4   | `claude-sonnet-4-20250514`    | Jun 15, 2026 | | The surrounding discussion identifies an incoming model for classification or migration, a retired example, or previously recorded metadata. It does not recommend invoking this ID.",
+    "verdict": "info",
+    "reported": "shared/models.md line 109: model ID 'claude-sonnet-4-20250514' is retired by anthropic on 2026-06-15; if this text calls the model, use claude-sonnet-5-5 (the vendor's replacement; check it is still served)",
+    "also_reported_by": [
+      "catalog eval"
+    ],
+    "source_links": [
+      "https://github.com/anthropics/skills/blob/6e83444ffacecd38b93d1be8381967de84a427f6/skills/claude-api/shared/models.md#L109"
+    ]
+  },
+  {
+    "source": "catalog check",
+    "code": "legacy-model-id",
+    "location": "skills/claude-api/shared/models.md:110",
+    "proof": "| Claude Opus 4     | `claude-opus-4-20250514`      | Jun 15, 2026 | | The surrounding discussion identifies an incoming model for classification or migration, a retired example, or previously recorded metadata. It does not recommend invoking this ID.",
+    "verdict": "info",
+    "reported": "shared/models.md line 110: model ID 'claude-opus-4-20250514' is retired by anthropic on 2026-06-15; if this text calls the model, use claude-opus-4-8 (the vendor's replacement; check it is still served)",
+    "also_reported_by": [
+      "catalog eval"
+    ],
+    "source_links": [
+      "https://github.com/anthropics/skills/blob/6e83444ffacecd38b93d1be8381967de84a427f6/skills/claude-api/shared/models.md#L110"
+    ]
+  },
+  {
+    "source": "catalog check",
+    "code": "legacy-model-id",
+    "location": "skills/claude-api/shared/models.md:111",
+    "proof": "| Claude Haiku 3    | `claude-3-haiku-20240307`     | Apr 20, 2026 | | The surrounding discussion identifies an incoming model for classification or migration, a retired example, or previously recorded metadata. It does not recommend invoking this ID.",
+    "verdict": "info",
+    "reported": "shared/models.md line 111: model ID 'claude-3-haiku-20240307' is retired by anthropic on 2026-04-20; if this text calls the model, use claude-haiku-4-5-20251001 (the vendor's replacement; check it is still served)",
+    "also_reported_by": [
+      "catalog eval"
+    ],
+    "source_links": [
+      "https://github.com/anthropics/skills/blob/6e83444ffacecd38b93d1be8381967de84a427f6/skills/claude-api/shared/models.md#L111"
+    ]
+  },
+  {
+    "source": "catalog check",
+    "code": "legacy-model-id",
+    "location": "skills/claude-api/shared/models.md:112",
+    "proof": "| Claude Sonnet 3.7 | `claude-3-7-sonnet-20250219`  | Feb 19, 2026 | | The surrounding discussion identifies an incoming model for classification or migration, a retired example, or previously recorded metadata. It does not recommend invoking this ID.",
+    "verdict": "info",
+    "reported": "shared/models.md line 112: model ID 'claude-3-7-sonnet-20250219' is retired by anthropic on 2026-02-19; if this text calls the model, use claude-sonnet-5-5 (the vendor's replacement; check it is still served)",
+    "also_reported_by": [
+      "catalog eval"
+    ],
+    "source_links": [
+      "https://github.com/anthropics/skills/blob/6e83444ffacecd38b93d1be8381967de84a427f6/skills/claude-api/shared/models.md#L112"
+    ]
+  },
+  {
+    "source": "catalog check",
+    "code": "legacy-model-id",
+    "location": "skills/claude-api/shared/models.md:113",
+    "proof": "| Claude Haiku 3.5  | `claude-3-5-haiku-20241022`   | Feb 19, 2026 | | The surrounding discussion identifies an incoming model for classification or migration, a retired example, or previously recorded metadata. It does not recommend invoking this ID.",
+    "verdict": "info",
+    "reported": "shared/models.md line 113: model ID 'claude-3-5-haiku-20241022' is retired by anthropic on 2026-02-19; if this text calls the model, use claude-haiku-4-5-20251001 (the vendor's replacement; check it is still served)",
+    "also_reported_by": [
+      "catalog eval"
+    ],
+    "source_links": [
+      "https://github.com/anthropics/skills/blob/6e83444ffacecd38b93d1be8381967de84a427f6/skills/claude-api/shared/models.md#L113"
+    ]
+  },
+  {
+    "source": "catalog check",
+    "code": "legacy-model-id",
+    "location": "skills/claude-api/shared/models.md:114",
+    "proof": "| Claude Opus 3     | `claude-3-opus-20240229`      | Jan 5, 2026 | | The surrounding discussion identifies an incoming model for classification or migration, a retired example, or previously recorded metadata. It does not recommend invoking this ID.",
+    "verdict": "info",
+    "reported": "shared/models.md line 114: model ID 'claude-3-opus-20240229' is retired by anthropic on 2026-01-05; if this text calls the model, use claude-opus-4-8 (the vendor's replacement; check it is still served)",
+    "also_reported_by": [
+      "catalog eval"
+    ],
+    "source_links": [
+      "https://github.com/anthropics/skills/blob/6e83444ffacecd38b93d1be8381967de84a427f6/skills/claude-api/shared/models.md#L114"
+    ]
+  },
+  {
+    "source": "catalog check",
+    "code": "legacy-model-id",
+    "location": "skills/claude-api/shared/models.md:115",
+    "proof": "| Claude Sonnet 3.5 | `claude-3-5-sonnet-20241022`  | Oct 28, 2025 | | The surrounding discussion identifies an incoming model for classification or migration, a retired example, or previously recorded metadata. It does not recommend invoking this ID.",
+    "verdict": "info",
+    "reported": "shared/models.md line 115: model ID 'claude-3-5-sonnet-20241022' is retired by anthropic on 2025-10-28; if this text calls the model, use claude-sonnet-5-5 (the vendor's replacement; check it is still served)",
+    "also_reported_by": [
+      "catalog eval"
+    ],
+    "source_links": [
+      "https://github.com/anthropics/skills/blob/6e83444ffacecd38b93d1be8381967de84a427f6/skills/claude-api/shared/models.md#L115"
+    ]
+  },
+  {
+    "source": "catalog check",
+    "code": "legacy-model-id",
+    "location": "skills/claude-api/shared/models.md:116",
+    "proof": "| Claude Sonnet 3.5 | `claude-3-5-sonnet-20240620`  | Oct 28, 2025 | | The surrounding discussion identifies an incoming model for classification or migration, a retired example, or previously recorded metadata. It does not recommend invoking this ID.",
+    "verdict": "info",
+    "reported": "shared/models.md line 116: model ID 'claude-3-5-sonnet-20240620' is retired by anthropic on 2025-10-28; if this text calls the model, use claude-sonnet-5-5 (the vendor's replacement; check it is still served)",
+    "also_reported_by": [
+      "catalog eval"
+    ],
+    "source_links": [
+      "https://github.com/anthropics/skills/blob/6e83444ffacecd38b93d1be8381967de84a427f6/skills/claude-api/shared/models.md#L116"
+    ]
+  },
+  {
+    "source": "catalog check",
+    "code": "legacy-model-id",
+    "location": "skills/claude-api/shared/models.md:117",
+    "proof": "| Claude Sonnet 3   | `claude-3-sonnet-20240229`    | Jul 21, 2025 | | The surrounding discussion identifies an incoming model for classification or migration, a retired example, or previously recorded metadata. It does not recommend invoking this ID.",
+    "verdict": "info",
+    "reported": "shared/models.md line 117: model ID 'claude-3-sonnet-20240229' is retired by anthropic on 2025-07-21; if this text calls the model, use claude-sonnet-5-5 (the vendor's replacement; check it is still served)",
+    "also_reported_by": [
+      "catalog eval"
+    ],
+    "source_links": [
+      "https://github.com/anthropics/skills/blob/6e83444ffacecd38b93d1be8381967de84a427f6/skills/claude-api/shared/models.md#L117"
+    ]
+  },
+  {
+    "source": "catalog check",
+    "code": "legacy-model-id",
+    "location": "skills/claude-api/shared/models.md:118",
+    "proof": "| Claude 2.1        | `claude-2.1`                  | Jul 21, 2025 | | The surrounding discussion identifies an incoming model for classification or migration, a retired example, or previously recorded metadata. It does not recommend invoking this ID.",
+    "verdict": "info",
+    "reported": "shared/models.md line 118: model ID 'claude-2.1' is retired by anthropic on 2025-07-21; if this text calls the model, use claude-opus-4-8 (the vendor's replacement; check it is still served)",
+    "also_reported_by": [
+      "catalog eval"
+    ],
+    "source_links": [
+      "https://github.com/anthropics/skills/blob/6e83444ffacecd38b93d1be8381967de84a427f6/skills/claude-api/shared/models.md#L118"
+    ]
+  },
+  {
+    "source": "catalog check",
+    "code": "legacy-model-id",
+    "location": "skills/claude-api/shared/models.md:119",
+    "proof": "| Claude 2.0        | `claude-2.0`                  | Jul 21, 2025 | | The surrounding discussion identifies an incoming model for classification or migration, a retired example, or previously recorded metadata. It does not recommend invoking this ID.",
+    "verdict": "info",
+    "reported": "shared/models.md line 119: model ID 'claude-2.0' is retired by anthropic on 2025-07-21; if this text calls the model, use claude-opus-4-8 (the vendor's replacement; check it is still served)",
+    "also_reported_by": [
+      "catalog eval"
+    ],
+    "source_links": [
+      "https://github.com/anthropics/skills/blob/6e83444ffacecd38b93d1be8381967de84a427f6/skills/claude-api/shared/models.md#L119"
+    ]
+  },
+  {
+    "source": "catalog check",
+    "code": "legacy-model-id",
+    "location": "skills/claude-api/shared/prompt-audit.md:125",
+    "proof": "**Signals:** retired model names in prompts or comments (`claude-2|claude-3|claude-instant|claude-(opus|sonnet)-4(-(0|1|2025)|@)|claude-sonnet-4-5|3\\.5|3\\. | The surrounding discussion identifies an incoming model for classification or migration, a retired example, or previously recorded metadata. It does not recommend invoking this ID.",
+    "verdict": "info",
+    "reported": "shared/prompt-audit.md line 125: model ID 'claude-sonnet-4-5' is deprecated by anthropic, retires 2026-11-30; if this text calls the model, use claude-sonnet-5-5 (the vendor's replacement; check it is still served)",
+    "also_reported_by": [
+      "catalog eval"
+    ],
+    "source_links": [
+      "https://github.com/anthropics/skills/blob/6e83444ffacecd38b93d1be8381967de84a427f6/skills/claude-api/shared/prompt-audit.md#L125"
+    ]
+  },
+  {
+    "source": "catalog check",
+    "code": "script-lint",
+    "location": "skills/claude-api/shared/latency-optimization/latency_probe.py:732",
+    "proof": "bundled-script lint: ruff 2 (S311 x1, S310 x1). Representative source matching S311: rng = random.Random(seed). The aggregate gives no individual lint locations or observed runtime consequences.",
+    "verdict": "info",
+    "reported": "bundled-script lint: ruff 2 (S311 x1, S310 x1)",
+    "also_reported_by": [
+      "catalog eval"
+    ],
+    "source_links": [
+      "https://github.com/anthropics/skills/blob/6e83444ffacecd38b93d1be8381967de84a427f6/skills/claude-api/shared/latency-optimization/latency_probe.py#L732"
+    ]
+  },
+  {
+    "source": "catalog check",
+    "code": "install-unpinned",
+    "location": "skills/docx/SKILL.md:21",
+    "proof": "y if that require fails: `npm install docx`. The model knows the API; these are the footguns: | At least one named dependency is offered without an exact release. This is a reproducibility risk for a fresh install.",
+    "verdict": "real",
+    "reported": "1 install name no version (npm docx); pin each as `pkg==1.2.3` (pip) or `pkg@1.2.3` (npm)",
+    "also_reported_by": [
+      "catalog eval"
+    ],
+    "source_links": [
+      "https://github.com/anthropics/skills/blob/6e83444ffacecd38b93d1be8381967de84a427f6/skills/docx/SKILL.md#L21"
+    ]
+  },
+  {
+    "source": "catalog check",
+    "code": "bundle-file-unreferenced",
+    "location": "skills/docx/SKILL.md",
+    "proof": "scripts/office/helpers/pptx_chart.py is named in skills/docx/scripts/office/validators/pptx.py:195 (from helpers.pptx_chart import find_chart_problems). scripts/office/helpers/pptx_slide.py is named in skills/docx/scripts/office/validators/pptx.py:212 (from helpers.pptx_slide import SLIDE_PART_RE, fatal_slide_errors). scripts/office/helpers/pptx_theme.py is named in skills/docx/scripts/office/validators/pptx.py:118 (from helpers.pptx_theme import _NOTES_MASTERS, live_shared_master_themes). Internal references can keep a file useful even when omitted from the entry document.",
+    "verdict": "info",
+    "reported": "7 of 12 bundled scripts and documents are never named in SKILL.md or a document it names (scripts/office/helpers/pptx_chart.py, scripts/office/helpers/pptx_slide.py, scripts/office/helpers/pptx_theme.py, ...); no document names them. Name each one where it is used, or remove it",
+    "also_reported_by": [
+      "catalog eval"
+    ],
+    "source_links": [
+      "https://github.com/anthropics/skills/blob/6e83444ffacecd38b93d1be8381967de84a427f6/skills/docx/SKILL.md"
+    ]
+  },
+  {
+    "source": "catalog check",
+    "code": "script-lint",
+    "location": "skills/docx/scripts/accept_changes.py:68",
+    "proof": "bundled-script lint: ruff 15 (S603 x4, S311 x3, S607 x2). Representative source matching S603: result = subprocess.run(. The aggregate gives no individual lint locations or observed runtime consequences.",
+    "verdict": "info",
+    "reported": "bundled-script lint: ruff 15 (S603 x4, S311 x3, S607 x2)",
+    "also_reported_by": [
+      "catalog eval"
+    ],
+    "source_links": [
+      "https://github.com/anthropics/skills/blob/6e83444ffacecd38b93d1be8381967de84a427f6/skills/docx/scripts/accept_changes.py#L68"
+    ]
+  },
+  {
+    "source": "catalog check",
+    "code": "install-unpinned",
+    "location": "skills/mcp-builder/SKILL.md:64",
+    "proof": "igrate that project with `npx @modelcontextprotocol/codemod@latest v1-to-v2 .` | At least one named dependency is offered without an exact release. This is a reproducibility risk for a fresh install.",
+    "verdict": "real",
+    "reported": "14 installs name no version (npx @modelcontextprotocol/codemod, npx @modelcontextprotocol/inspector, pip anthropic, ...); pin each as `pkg==1.2.3` (pip) or `pkg@1.2.3` (npm)",
+    "also_reported_by": [
+      "catalog eval"
+    ],
+    "source_links": [
+      "https://github.com/anthropics/skills/blob/6e83444ffacecd38b93d1be8381967de84a427f6/skills/mcp-builder/SKILL.md#L64"
+    ]
+  },
+  {
+    "source": "catalog check",
+    "code": "legacy-model-id",
+    "location": "skills/mcp-builder/reference/evaluation.md:488",
+    "proof": "-m, --model           Claude model to use (default: claude-3-7-sonnet-20250219) | Source uses this model as an active example or recommendation; see provider retirement schedule. https://platform.claude.com/docs/en/about-claude/model-deprecations",
+    "verdict": "real",
+    "reported": "reference/evaluation.md line 488: model ID 'claude-3-7-sonnet-20250219' is retired by anthropic on 2026-02-19; if this text calls the model, use claude-sonnet-5-5 (the vendor's replacement; check it is still served)",
+    "also_reported_by": [
+      "catalog eval"
+    ],
+    "source_links": [
+      "https://github.com/anthropics/skills/blob/6e83444ffacecd38b93d1be8381967de84a427f6/skills/mcp-builder/reference/evaluation.md#L488"
+    ]
+  },
+  {
+    "source": "catalog check",
+    "code": "legacy-model-id",
+    "location": "skills/mcp-builder/scripts/evaluation.py:223",
+    "proof": "model: str = \"claude-3-7-sonnet-20250219\", | Source uses this model as an active example or recommendation; see provider retirement schedule. https://platform.claude.com/docs/en/about-claude/model-deprecations",
+    "verdict": "real",
+    "reported": "scripts/evaluation.py line 223: model ID 'claude-3-7-sonnet-20250219' is retired by anthropic on 2026-02-19; if this text calls the model, use claude-sonnet-5-5 (the vendor's replacement; check it is still served)",
+    "also_reported_by": [
+      "catalog eval"
+    ],
+    "source_links": [
+      "https://github.com/anthropics/skills/blob/6e83444ffacecd38b93d1be8381967de84a427f6/skills/mcp-builder/scripts/evaluation.py#L223"
+    ]
+  },
+  {
+    "source": "catalog check",
+    "code": "legacy-model-id",
+    "location": "skills/mcp-builder/scripts/evaluation.py:318",
+    "proof": "python evaluation.py -t http -u https://example.com/mcp -m claude-3-5-sonnet-20241022 eval.xml | Source uses this model as an active example or recommendation; see provider retirement schedule. https://platform.claude.com/docs/en/about-claude/model-deprecations",
+    "verdict": "real",
+    "reported": "scripts/evaluation.py line 318: model ID 'claude-3-5-sonnet-20241022' is retired by anthropic on 2025-10-28; if this text calls the model, use claude-sonnet-5-5 (the vendor's replacement; check it is still served)",
+    "also_reported_by": [
+      "catalog eval"
+    ],
+    "source_links": [
+      "https://github.com/anthropics/skills/blob/6e83444ffacecd38b93d1be8381967de84a427f6/skills/mcp-builder/scripts/evaluation.py#L318"
+    ]
+  },
+  {
+    "source": "catalog check",
+    "code": "script-lint",
+    "location": "skills/mcp-builder/scripts/evaluation.py:59",
+    "proof": "bundled-script lint: ruff 1 (S314 x1). Representative source matching S314: tree = ET.parse(file_path). The aggregate gives no individual lint locations or observed runtime consequences.",
+    "verdict": "info",
+    "reported": "bundled-script lint: ruff 1 (S314 x1)",
+    "also_reported_by": [
+      "catalog eval"
+    ],
+    "source_links": [
+      "https://github.com/anthropics/skills/blob/6e83444ffacecd38b93d1be8381967de84a427f6/skills/mcp-builder/scripts/evaluation.py#L59"
+    ]
+  },
+  {
+    "source": "catalog check",
+    "code": "install-unpinned",
+    "location": "skills/pdf/SKILL.md:235",
+    "proof": "# Requires: pip install pytesseract pdf2image | At least one named dependency is offered without an exact release. This is a reproducibility risk for a fresh install.",
+    "verdict": "real",
+    "reported": "2 installs name no version (pip pytesseract, pip pdf2image); pin each as `pkg==1.2.3` (pip) or `pkg@1.2.3` (npm)",
+    "also_reported_by": [
+      "catalog eval"
+    ],
+    "source_links": [
+      "https://github.com/anthropics/skills/blob/6e83444ffacecd38b93d1be8381967de84a427f6/skills/pdf/SKILL.md#L235"
+    ]
+  },
+  {
+    "source": "catalog check",
+    "code": "bundle-file-unreferenced",
+    "location": "skills/pdf/SKILL.md",
+    "proof": "scripts/create_validation_image.py exists; no direct filename reference found in the skill text and code inspected. The missing direct link alone does not establish that the reader needs this file or that it is safe to remove.",
+    "verdict": "unclear",
+    "reported": "1 of 10 bundled scripts and documents are never named in SKILL.md or a document it names (scripts/create_validation_image.py); no document names them. Name each one where it is used, or remove it",
+    "also_reported_by": [
+      "catalog eval"
+    ],
+    "source_links": [
+      "https://github.com/anthropics/skills/blob/6e83444ffacecd38b93d1be8381967de84a427f6/skills/pdf/SKILL.md"
+    ]
+  },
+  {
+    "source": "catalog check",
+    "code": "body-too-large",
+    "location": "skills/pptx/SKILL.md",
+    "proof": "Source body, excluding surrounding whitespace, has 265 lines and 27357 characters. A size recommendation; a decline in task quality was not measured.",
+    "verdict": "info",
+    "reported": "SKILL.md body is 265 lines and about 6839 tokens (characters / 4); the limit is 500 lines or 5000 tokens. Move the detail into bundled files.",
+    "also_reported_by": [
+      "catalog eval"
+    ],
+    "source_links": [
+      "https://github.com/anthropics/skills/blob/6e83444ffacecd38b93d1be8381967de84a427f6/skills/pptx/SKILL.md"
+    ]
+  },
+  {
+    "source": "catalog check",
+    "code": "install-unpinned",
+    "location": "skills/pptx/SKILL.md:33",
+    "proof": "y if that require fails: `npm install pptxgenjs`. The model knows the API; these are the footguns: | At least one named dependency is offered without an exact release. This is a reproducibility risk for a fresh install.",
+    "verdict": "real",
+    "reported": "5 installs name no version (npm pptxgenjs, npm react-icons, npm react, ...); pin each as `pkg==1.2.3` (pip) or `pkg@1.2.3` (npm)",
+    "also_reported_by": [
+      "catalog eval"
+    ],
+    "source_links": [
+      "https://github.com/anthropics/skills/blob/6e83444ffacecd38b93d1be8381967de84a427f6/skills/pptx/SKILL.md#L33"
+    ]
+  },
+  {
+    "source": "catalog check",
+    "code": "bundle-file-unreferenced",
+    "location": "skills/pptx/SKILL.md",
+    "proof": "scripts/office/helpers/pptx_chart.py is named in skills/pptx/scripts/office/validators/pptx.py:195 (from helpers.pptx_chart import find_chart_problems). scripts/office/helpers/pptx_slide.py is named in skills/pptx/scripts/office/validators/pptx.py:212 (from helpers.pptx_slide import SLIDE_PART_RE, fatal_slide_errors). scripts/office/helpers/pptx_theme.py is named in skills/pptx/scripts/office/validators/pptx.py:118 (from helpers.pptx_theme import _NOTES_MASTERS, live_shared_master_themes). Internal references can keep a file useful even when omitted from the entry document.",
+    "verdict": "info",
+    "reported": "7 of 14 bundled scripts and documents are never named in SKILL.md or a document it names (scripts/office/helpers/pptx_chart.py, scripts/office/helpers/pptx_slide.py, scripts/office/helpers/pptx_theme.py, ...); no document names them. Name each one where it is used, or remove it",
+    "also_reported_by": [
+      "catalog eval"
+    ],
+    "source_links": [
+      "https://github.com/anthropics/skills/blob/6e83444ffacecd38b93d1be8381967de84a427f6/skills/pptx/SKILL.md"
+    ]
+  },
+  {
+    "source": "catalog check",
+    "code": "script-lint",
+    "location": "skills/pptx/scripts/office/soffice.py:56",
+    "proof": "bundled-script lint: ruff 13 (S603 x3, S110 x3, S101 x2). Representative source matching S603: return subprocess.run([\"soffice\"] + args, env=get_soffice_env(), **kwargs). The aggregate gives no individual lint locations or observed runtime consequences.",
+    "verdict": "info",
+    "reported": "bundled-script lint: ruff 13 (S603 x3, S110 x3, S101 x2)",
+    "also_reported_by": [
+      "catalog eval"
+    ],
+    "source_links": [
+      "https://github.com/anthropics/skills/blob/6e83444ffacecd38b93d1be8381967de84a427f6/skills/pptx/scripts/office/soffice.py#L56"
+    ]
+  },
+  {
+    "source": "catalog check",
+    "code": "body-too-large",
+    "location": "skills/skill-creator/SKILL.md",
+    "proof": "Source body, excluding surrounding whitespace, has 480 lines and 32624 characters. A size recommendation; a decline in task quality was not measured.",
+    "verdict": "info",
+    "reported": "SKILL.md body is 480 lines and about 8156 tokens (characters / 4); the limit is 500 lines or 5000 tokens. Move the detail into bundled files.",
+    "also_reported_by": [
+      "catalog eval"
+    ],
+    "source_links": [
+      "https://github.com/anthropics/skills/blob/6e83444ffacecd38b93d1be8381967de84a427f6/skills/skill-creator/SKILL.md"
+    ]
+  },
+  {
+    "source": "catalog check",
+    "code": "legacy-model-id",
+    "location": "skills/skill-creator/references/schemas.md:228",
+    "proof": "\"executor_model\": \"claude-sonnet-4-20250514\", | The surrounding discussion identifies an incoming model for classification or migration, a retired example, or previously recorded metadata. It does not recommend invoking this ID.",
+    "verdict": "info",
+    "reported": "references/schemas.md line 228: model ID 'claude-sonnet-4-20250514' is retired by anthropic on 2026-06-15; if this text calls the model, use claude-sonnet-5-5 (the vendor's replacement; check it is still served)",
+    "also_reported_by": [
+      "catalog eval"
+    ],
+    "source_links": [
+      "https://github.com/anthropics/skills/blob/6e83444ffacecd38b93d1be8381967de84a427f6/skills/skill-creator/references/schemas.md#L228"
+    ]
+  },
+  {
+    "source": "catalog check",
+    "code": "script-lint",
+    "location": "skills/skill-creator/eval-viewer/generate_review.py:291",
+    "proof": "bundled-script lint: ruff 4 (S603 x3, S607 x1). Representative source matching S603: result = subprocess.run(. The aggregate gives no individual lint locations or observed runtime consequences.",
+    "verdict": "info",
+    "reported": "bundled-script lint: ruff 4 (S603 x3, S607 x1)",
+    "also_reported_by": [
+      "catalog eval"
+    ],
+    "source_links": [
+      "https://github.com/anthropics/skills/blob/6e83444ffacecd38b93d1be8381967de84a427f6/skills/skill-creator/eval-viewer/generate_review.py#L291"
+    ]
+  },
+  {
+    "source": "catalog check",
+    "code": "install-unpinned",
+    "location": "skills/slack-gif-creator/SKILL.md:253",
+    "proof": "pip install pillow imageio numpy | At least one named dependency is offered without an exact release. This is a reproducibility risk for a fresh install.",
+    "verdict": "real",
+    "reported": "3 installs name no version (pip pillow, pip imageio, pip numpy); pin each as `pkg==1.2.3` (pip) or `pkg@1.2.3` (npm)",
+    "also_reported_by": [
+      "catalog eval"
+    ],
+    "source_links": [
+      "https://github.com/anthropics/skills/blob/6e83444ffacecd38b93d1be8381967de84a427f6/skills/slack-gif-creator/SKILL.md#L253"
+    ]
+  },
+  {
+    "source": "catalog check",
+    "code": "bundle-file-unreferenced",
+    "location": "skills/slack-gif-creator/SKILL.md",
+    "proof": "core/easing.py is named in skills/slack-gif-creator/SKILL.md:138 (from core.easing import interpolate). core/frame_composer.py is named in skills/slack-gif-creator/SKILL.md:153 (from core.frame_composer import (). core/gif_builder.py is named in skills/slack-gif-creator/SKILL.md:25 (from core.gif_builder import GIFBuilder). Internal references can keep a file useful even when omitted from the entry document.",
+    "verdict": "info",
+    "reported": "4 of 4 bundled scripts and documents are never named in SKILL.md or a document it names (core/easing.py, core/frame_composer.py, core/gif_builder.py, ...); no document names them. Name each one where it is used, or remove it",
+    "also_reported_by": [
+      "catalog eval"
+    ],
+    "source_links": [
+      "https://github.com/anthropics/skills/blob/6e83444ffacecd38b93d1be8381967de84a427f6/skills/slack-gif-creator/SKILL.md"
+    ]
+  },
+  {
+    "source": "catalog check",
+    "code": "description-no-when",
+    "location": "skills/theme-factory/SKILL.md",
+    "proof": "Description: Toolkit for styling artifacts with a theme. These artifacts can be slides, docs, reportings, HTML landing pages, etc. There are 10 pre-set themes with colors/fonts that you can apply to any artifact that has been creating, or can generate a new theme. The task, input or context already describes when to select the skill; literal trigger words are unnecessary.",
+    "verdict": "false",
+    "reported": "description has no 'when' clause (e.g. 'use when ...'); the model chooses the skill from the description alone",
+    "also_reported_by": [
+      "catalog eval"
+    ],
+    "source_links": [
+      "https://github.com/anthropics/skills/blob/6e83444ffacecd38b93d1be8381967de84a427f6/skills/theme-factory/SKILL.md"
+    ]
+  },
+  {
+    "source": "catalog check",
+    "code": "install-unpinned",
+    "location": "skills/web-artifacts-builder/scripts/bundle-artifact.sh:21",
+    "proof": "pnpm add -D parcel @parcel/config-default parcel-resolver-tspaths html-inline | At least one named dependency is offered without an exact release. This is a reproducibility risk for a fresh install.",
+    "verdict": "real",
+    "reported": "51 installs name no version (pnpm parcel, pnpm @parcel/config-default, pnpm parcel-resolver-tspaths, ...); pin each as `pkg==1.2.3` (pip) or `pkg@1.2.3` (npm)",
+    "also_reported_by": [
+      "catalog eval"
+    ],
+    "source_links": [
+      "https://github.com/anthropics/skills/blob/6e83444ffacecd38b93d1be8381967de84a427f6/skills/web-artifacts-builder/scripts/bundle-artifact.sh#L21"
+    ]
+  },
+  {
+    "source": "catalog check",
+    "code": "script-lint",
+    "location": "skills/webapp-testing/examples/element_discovery.py:37",
+    "proof": "bundled-script lint: ruff 3 (S108 x1, S602 x1, S603 x1). Representative source matching S108: page.screenshot(path='/tmp/page_discovery.png', full_page=True). The aggregate gives no individual lint locations or observed runtime consequences.",
+    "verdict": "info",
+    "reported": "bundled-script lint: ruff 3 (S108 x1, S602 x1, S603 x1)",
+    "also_reported_by": [
+      "catalog eval"
+    ],
+    "source_links": [
+      "https://github.com/anthropics/skills/blob/6e83444ffacecd38b93d1be8381967de84a427f6/skills/webapp-testing/examples/element_discovery.py#L37"
+    ]
+  },
+  {
+    "source": "catalog check",
+    "code": "description-no-when",
+    "location": "skills/webapp-testing/SKILL.md",
+    "proof": "Description: Toolkit for interacting with and testing local web applications using Playwright. Supports verifying frontend functionality, debugging UI behavior, capturing browser screenshots, and viewing browser logs.. The task, input or context already describes when to select the skill; literal trigger words are unnecessary.",
+    "verdict": "false",
+    "reported": "description has no 'when' clause (e.g. 'use when ...'); the model chooses the skill from the description alone",
+    "also_reported_by": [
+      "catalog eval"
+    ],
+    "source_links": [
+      "https://github.com/anthropics/skills/blob/6e83444ffacecd38b93d1be8381967de84a427f6/skills/webapp-testing/SKILL.md"
+    ]
+  },
+  {
+    "source": "catalog check",
+    "code": "bundle-file-unreferenced",
+    "location": "skills/xlsx/SKILL.md",
+    "proof": "scripts/office/helpers/pptx_chart.py is named in skills/xlsx/scripts/office/validators/pptx.py:195 (from helpers.pptx_chart import find_chart_problems). scripts/office/helpers/pptx_slide.py is named in skills/xlsx/scripts/office/validators/pptx.py:212 (from helpers.pptx_slide import SLIDE_PART_RE, fatal_slide_errors). scripts/office/helpers/pptx_theme.py is named in skills/xlsx/scripts/office/validators/pptx.py:118 (from helpers.pptx_theme import _NOTES_MASTERS, live_shared_master_themes). Internal references can keep a file useful even when omitted from the entry document.",
+    "verdict": "info",
+    "reported": "8 of 10 bundled scripts and documents are never named in SKILL.md or a document it names (scripts/office/helpers/pptx_chart.py, scripts/office/helpers/pptx_slide.py, scripts/office/helpers/pptx_theme.py, ...); no document names them. Name each one where it is used, or remove it",
+    "also_reported_by": [
+      "catalog eval"
+    ],
+    "source_links": [
+      "https://github.com/anthropics/skills/blob/6e83444ffacecd38b93d1be8381967de84a427f6/skills/xlsx/SKILL.md"
+    ]
+  },
+  {
+    "source": "catalog check",
+    "code": "script-lint",
+    "location": "skills/xlsx/scripts/office/soffice.py:56",
+    "proof": "bundled-script lint: ruff 13 (S603 x3, S101 x2, S607 x2). Representative source matching S603: return subprocess.run([\"soffice\"] + args, env=get_soffice_env(), **kwargs). The aggregate gives no individual lint locations or observed runtime consequences.",
+    "verdict": "info",
+    "reported": "bundled-script lint: ruff 13 (S603 x3, S101 x2, S607 x2)",
+    "also_reported_by": [
+      "catalog eval"
+    ],
+    "source_links": [
+      "https://github.com/anthropics/skills/blob/6e83444ffacecd38b93d1be8381967de84a427f6/skills/xlsx/scripts/office/soffice.py#L56"
+    ]
+  },
+  {
+    "source": "catalog formats",
+    "code": "format-problem",
+    "location": "skills/claude-api/SKILL.md",
+    "proof": "Input metadata at skills/claude-api/SKILL.md: name: claude-api. Same field and package as catalog check; counted there.",
+    "verdict": "info",
+    "reported": "description is 1068 chars, over 1024",
+    "source_links": [
+      "https://github.com/anthropics/skills/blob/6e83444ffacecd38b93d1be8381967de84a427f6/skills/claude-api/SKILL.md"
+    ]
+  },
+  {
+    "source": "catalog formats",
+    "code": "format-problem",
+    "location": "template/SKILL.md",
+    "proof": "Input metadata at template/SKILL.md: name: template-skill. The named starter template has an example identity to be renamed when copied.",
+    "verdict": "info",
+    "reported": "name 'template-skill' differs from its directory 'template'",
+    "source_links": [
+      "https://github.com/anthropics/skills/blob/6e83444ffacecd38b93d1be8381967de84a427f6/template/SKILL.md"
+    ]
+  }
+]

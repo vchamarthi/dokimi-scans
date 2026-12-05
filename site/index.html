@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dokimi evidence · at a glance</title>
+<style>
+:root{--lavender:#D9CCFF;--mint:#C8F0DC;--peach:#FFD9C7;--violet:#7B61FF;--ink-on:#1C1830;--bg:#1E1C27;--ink:#F4F1EC;--muted:#ABA5C0;--panel:#2A2836;--line:#45425A;
+--sans:"Avenir Next",Avenir,"Segoe UI",system-ui,sans-serif}
+[data-theme=light]{--bg:#F4F1EC;--ink:#1C1830;--muted:#6E6888;--panel:#FFFFFF;--line:#CFCAD9}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 17px/1.55 var(--sans)}
+main{max-width:1080px;margin:0 auto;padding:56px 24px 80px}
+.k{color:var(--muted);font-size:13px;font-weight:650;letter-spacing:.12em;text-transform:uppercase}
+h1{font-size:clamp(34px,5vw,56px);line-height:1.05;letter-spacing:-.04em;margin:.3em 0 .4em}
+h2{font-size:28px;letter-spacing:-.03em;margin:56px 0 16px}
+p{color:var(--muted);margin:0 0 12px;max-width:62ch}
+a{color:var(--lavender)} [data-theme=light] a{color:var(--violet)}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:32px}
+.stat{background:var(--panel);border:1px solid var(--line);border-radius:18px;padding:22px}
+.stat b{display:block;font-size:44px;letter-spacing:-.04em;line-height:1}
+.stat span{color:var(--muted);font-size:14px}
+.stat.a{background:var(--lavender);color:var(--ink-on);border-color:transparent}.stat.a span{color:#4a4466}
+.cards{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:18px;padding:24px}
+.card h3{margin:0 0 8px;font-size:21px;letter-spacing:-.02em}
+.card ul{margin:12px 0 0;padding-left:18px;color:var(--ink)}
+table{width:100%;border-collapse:collapse;font-size:15px}
+th,td{text-align:left;padding:9px 10px;border-bottom:1px solid var(--line);vertical-align:top}
+th{color:var(--muted);font-weight:650} td.n{text-align:right;font-variant-numeric:tabular-nums}
+.bar{display:flex;height:34px;border-radius:10px;overflow:hidden;font-size:13px;font-weight:700;color:var(--ink-on);margin:8px 0 6px}
+.bar div{display:grid;place-items:center}
+footer{margin-top:56px;color:var(--muted);font-size:14px}
+button{position:fixed;top:16px;right:16px;border:1px solid var(--line);background:var(--panel);color:var(--ink);border-radius:999px;padding:8px 14px;font:600 13px var(--sans);cursor:pointer}
+@media(max-width:760px){.stats{grid-template-columns:1fr 1fr}.cards{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<button onclick="document.documentElement.dataset.theme=document.documentElement.dataset.theme==='light'?'dark':'light'">Theme</button>
+<main>
+  <div class="k">Dokimi evidence</div>
+  <h1>Dokimi checks the files AI coding assistants read, and finds what breaks.</h1>
+  <p>Skills and guidance files (<code>SKILL.md</code>, <code>AGENTS.md</code>) are written once and then trusted. <a href="https://github.com/intel/dokimi">Dokimi</a> tests them. Here is what it found on 14 vendor catalogs and 15 open-source repositories.</p>
+
+  <div class="stats">
+    <div class="stat a"><b>976</b><span>confirmed finding occurrences in 14 vendor skill catalogs</span></div>
+    <div class="stat"><b>13 / 14</b><span>vendor catalogs with at least one real defect</span></div>
+    <div class="stat"><b>$0</b><span>for the scans: no AI model called</span></div>
+    <div class="stat"><b>15</b><span>open-source repos checked, 12 also measured with a real assistant</span></div>
+  </div>
+
+  <h2>Study 1 · Vendor skill scans</h2>
+  <p>Free checks on 1,623 skill files. A person judged every flag.</p>
+  <div class="bar" aria-label="976 real, 943 false alarms, 107 unclear">
+    <div style="flex:976;background:var(--mint)">976 real</div>
+    <div style="flex:943;background:var(--line);color:var(--ink)">943 false alarm</div>
+    <div style="flex:107;background:#8E89A3">107</div>
+  </div>
+  <table>
+    <thead><tr><th>Vendor</th><th>Top real finding</th></tr></thead>
+    <tbody>
+      <tr><td><a href="../studies/01-vendor-skill-scans/vendors/nvidia.md">NVIDIA</a></td><td>240 links to files that don't exist</td></tr>
+      <tr><td><a href="../studies/01-vendor-skill-scans/vendors/vercel.md">Vercel</a></td><td>30 broken links in two compiled guides</td></tr>
+      <tr><td><a href="../studies/01-vendor-skill-scans/vendors/cursor.md">Cursor</a></td><td>One skill can't load: a formatting mistake</td></tr>
+      <tr><td><a href="../studies/01-vendor-skill-scans/vendors/anthropic.md">Anthropic</a></td><td>An evaluation helper defaults to a retired model</td></tr>
+      <tr><td><a href="../studies/01-vendor-skill-scans/vendors/openai-skills.md">OpenAI</a></td><td>A model guide recommends retired models</td></tr>
+      <tr><td><a href="../studies/01-vendor-skill-scans/vendors/supabase.md">Supabase</a></td><td>A link to a file on a contributor's own computer</td></tr>
+      <tr><td><a href="../studies/01-vendor-skill-scans/vendors/github-lever.md">GitHub lever</a></td><td>No confirmed problem</td></tr>
+    </tbody>
+  </table>
+  <p style="margin-top:10px"><a href="../studies/01-vendor-skill-scans/results.md">All 14 vendors</a> · <a href="../studies/01-vendor-skill-scans/false-alarms.md">Where Dokimi was wrong</a></p>
+
+  <h2>Study 2 · External repos</h2>
+  <div class="cards">
+    <div class="card"><h3>Guidance reach</h3><ul><li>Nested <code>AGENTS.md</code> files reached Claude Code as intended in 7 repos</li><li>uxlfoundation/skills: the main file reached it from 0 of 5 starting folders. A one-line fix is proposed.</li></ul></div>
+    <div class="card"><h3>Skills and docs</h3><ul><li>Skills loaded on their own for 9 of 33 requests (Haiku) and 25 of 33 (Sonnet)</li><li>Docs didn't measurably improve answers in 3 of 3 doc sets</li></ul></div>
+  </div>
+  <p style="margin-top:14px"><a href="../studies/02-external-repos/results.md">All 15 repos</a></p>
+
+  <h2>Use it</h2>
+  <div class="cards">
+    <div class="card"><h3>Free scan in CI</h3><p>One file to paste. It fails only when a skill is broken; everything else is a warning.</p><a href="../add-to-ci/">Add Dokimi to CI</a></div>
+    <div class="card"><h3>Repeat the studies</h3><p>Pinned commits and a rerun script.</p><a href="../reproduce/">Reproduce</a></div>
+  </div>
+
+  <footer>Snapshot at pinned commits, early December 2026. Counts are occurrences, not a ranking of vendors. No vendor was contacted. <a href="../docs/how-we-judged.md">How we judged</a></footer>
+</main>
+</body>
+</html>

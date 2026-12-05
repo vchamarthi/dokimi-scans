@@ -1,0 +1,1345 @@
+{
+  "schema_version": "cli_output.v1",
+  "kind": "catalog check",
+  "run_id": "20261202T223625Z-2737589d",
+  "status": "complete",
+  "verdict": "pass",
+  "reason": null,
+  "error": null,
+  "summary": {
+    "dokimi_version": "0.2.0",
+    "skills": {
+      "ok": 5,
+      "warn": 19,
+      "error": 0,
+      "skipped": 0
+    },
+    "tasks": 0
+  },
+  "subjects": [
+    {
+      "subject": "agents-sdk",
+      "verdict": "pass",
+      "findings": [
+        {
+          "level": "warn",
+          "code": "install-unpinned",
+          "message": "11 installs name no version (npm agents, npm @cloudflare/ai-chat, npm ai, ...); pin each as `pkg==1.2.3` (pip) or `pkg@1.2.3` (npm)",
+          "file": "skills/agents-sdk/SKILL.md"
+        },
+        {
+          "level": "warn",
+          "code": "description-no-when",
+          "message": "no recognized trigger phrase (e.g. 'use when ...'); check whether the description makes clear when to choose this skill",
+          "file": "skills/agents-sdk/SKILL.md"
+        }
+      ]
+    },
+    {
+      "subject": "artifacts",
+      "verdict": "pass",
+      "findings": [
+        {
+          "level": "warn",
+          "code": "install-unpinned",
+          "message": "1 install name no version (npx wrangler); pin each as `pkg==1.2.3` (pip) or `pkg@1.2.3` (npm)",
+          "file": "skills/artifacts/SKILL.md"
+        }
+      ]
+    },
+    {
+      "subject": "basin",
+      "verdict": "pass",
+      "findings": [
+        {
+          "level": "warn",
+          "code": "install-unpinned",
+          "message": "1 install name no version (npx wrangler); pin each as `pkg==1.2.3` (pip) or `pkg@1.2.3` (npm)",
+          "file": "skills/basin/SKILL.md"
+        }
+      ]
+    },
+    {
+      "subject": "cf-cli",
+      "verdict": "pass",
+      "findings": [
+        {
+          "level": "warn",
+          "code": "install-unpinned",
+          "message": "2 installs name no version (npm cf, npx wrangler); pin each as `pkg==1.2.3` (pip) or `pkg@1.2.3` (npm)",
+          "file": "skills/cf-cli/SKILL.md"
+        }
+      ]
+    },
+    {
+      "subject": "cloudflare",
+      "verdict": "pass",
+      "findings": [
+        {
+          "level": "warn",
+          "code": "link-escapes-skill",
+          "message": "link '../nextjs-on-cloudflare/SKILL.md' points outside the skill directory; it breaks when the skill is installed alone",
+          "file": "skills/cloudflare/SKILL.md",
+          "line": 40
+        },
+        {
+          "level": "warn",
+          "code": "link-escapes-skill",
+          "message": "link '../gateway-workers/SKILL.md' points outside the skill directory; it breaks when the skill is installed alone",
+          "file": "skills/cloudflare/SKILL.md",
+          "line": 87
+        },
+        {
+          "level": "warn",
+          "code": "link-escapes-skill",
+          "message": "link '../workers-profiling/SKILL.md' points outside the skill directory; it breaks when the skill is installed alone",
+          "file": "skills/cloudflare/SKILL.md",
+          "line": 127
+        },
+        {
+          "level": "warn",
+          "code": "body-too-large",
+          "message": "SKILL.md body is 169 lines and about 8043 tokens (characters / 4); the limit is 500 lines or 5000 tokens. Move the detail into bundled files.",
+          "file": "skills/cloudflare/SKILL.md"
+        },
+        {
+          "level": "warn",
+          "code": "install-unpinned",
+          "message": "1 install name no version (npx wrangler); pin each as `pkg==1.2.3` (pip) or `pkg@1.2.3` (npm)",
+          "file": "skills/cloudflare/SKILL.md"
+        }
+      ]
+    },
+    {
+      "subject": "cloudflare-app-bootstrap",
+      "verdict": "pass",
+      "findings": []
+    },
+    {
+      "subject": "cloudflare-email-service",
+      "verdict": "pass",
+      "findings": [
+        {
+          "level": "warn",
+          "code": "install-unpinned",
+          "message": "1 install name no version (npx wrangler); pin each as `pkg==1.2.3` (pip) or `pkg@1.2.3` (npm)",
+          "file": "skills/cloudflare-email-service/SKILL.md"
+        },
+        {
+          "level": "warn",
+          "code": "description-no-when",
+          "message": "no recognized trigger phrase (e.g. 'use when ...'); check whether the description makes clear when to choose this skill",
+          "file": "skills/cloudflare-email-service/SKILL.md"
+        }
+      ]
+    },
+    {
+      "subject": "cloudflare-one",
+      "verdict": "pass",
+      "findings": [
+        {
+          "level": "warn",
+          "code": "link-escapes-skill",
+          "message": "link '../gateway-workers/SKILL.md' points outside the skill directory; it breaks when the skill is installed alone",
+          "file": "skills/cloudflare-one/SKILL.md",
+          "line": 74
+        },
+        {
+          "level": "warn",
+          "code": "body-too-large",
+          "message": "SKILL.md body is 198 lines and about 6538 tokens (characters / 4); the limit is 500 lines or 5000 tokens. Move the detail into bundled files.",
+          "file": "skills/cloudflare-one/SKILL.md"
+        }
+      ]
+    },
+    {
+      "subject": "cloudflare-one-migrations",
+      "verdict": "pass",
+      "findings": [
+        {
+          "level": "warn",
+          "code": "description-no-when",
+          "message": "no recognized trigger phrase (e.g. 'use when ...'); check whether the description makes clear when to choose this skill",
+          "file": "skills/cloudflare-one-migrations/SKILL.md"
+        }
+      ]
+    },
+    {
+      "subject": "durable-objects",
+      "verdict": "pass",
+      "findings": [
+        {
+          "level": "warn",
+          "code": "description-no-when",
+          "message": "no recognized trigger phrase (e.g. 'use when ...'); check whether the description makes clear when to choose this skill",
+          "file": "skills/durable-objects/SKILL.md"
+        }
+      ]
+    },
+    {
+      "subject": "flagship",
+      "verdict": "pass",
+      "findings": [
+        {
+          "level": "warn",
+          "code": "install-unpinned",
+          "message": "1 install name no version (npx wrangler); pin each as `pkg==1.2.3` (pip) or `pkg@1.2.3` (npm)",
+          "file": "skills/flagship/SKILL.md"
+        }
+      ]
+    },
+    {
+      "subject": "frameworks-on-cloudflare",
+      "verdict": "pass",
+      "findings": []
+    },
+    {
+      "subject": "gateway-workers",
+      "verdict": "pass",
+      "findings": [
+        {
+          "level": "warn",
+          "code": "link-escapes-skill",
+          "message": "link '../cloudflare-one/SKILL.md' points outside the skill directory; it breaks when the skill is installed alone",
+          "file": "skills/gateway-workers/SKILL.md",
+          "line": 36
+        },
+        {
+          "level": "warn",
+          "code": "link-escapes-skill",
+          "message": "link '../workers-best-practices/SKILL.md' points outside the skill directory; it breaks when the skill is installed alone",
+          "file": "skills/gateway-workers/SKILL.md",
+          "line": 37
+        },
+        {
+          "level": "warn",
+          "code": "link-escapes-skill",
+          "message": "link '../cloudflare/SKILL.md#choose-the-cli' points outside the skill directory; it breaks when the skill is installed alone",
+          "file": "skills/gateway-workers/SKILL.md",
+          "line": 38
+        },
+        {
+          "level": "warn",
+          "code": "description-no-when",
+          "message": "no recognized trigger phrase (e.g. 'use when ...'); check whether the description makes clear when to choose this skill",
+          "file": "skills/gateway-workers/SKILL.md"
+        }
+      ]
+    },
+    {
+      "subject": "k2",
+      "verdict": "pass",
+      "findings": []
+    },
+    {
+      "subject": "nextjs-on-cloudflare",
+      "verdict": "pass",
+      "findings": [
+        {
+          "level": "warn",
+          "code": "install-unpinned",
+          "message": "1 install name no version (npx skills); pin each as `pkg==1.2.3` (pip) or `pkg@1.2.3` (npm)",
+          "file": "skills/nextjs-on-cloudflare/SKILL.md"
+        }
+      ]
+    },
+    {
+      "subject": "sandbox-migrate-to-next",
+      "verdict": "pass",
+      "findings": [
+        {
+          "level": "warn",
+          "code": "install-unpinned",
+          "message": "2 installs name no version (npm @cloudflare/sandbox, npx wrangler); pin each as `pkg==1.2.3` (pip) or `pkg@1.2.3` (npm)",
+          "file": "skills/sandbox-migrate-to-next/SKILL.md"
+        },
+        {
+          "level": "warn",
+          "code": "description-no-when",
+          "message": "no recognized trigger phrase (e.g. 'use when ...'); check whether the description makes clear when to choose this skill",
+          "file": "skills/sandbox-migrate-to-next/SKILL.md"
+        },
+        {
+          "level": "warn",
+          "code": "description-near-duplicate",
+          "message": "description overlaps skills/sandbox-next (word overlap 62%); the model may pick either",
+          "file": "skills/sandbox-migrate-to-next/SKILL.md"
+        },
+        {
+          "level": "warn",
+          "code": "description-near-duplicate",
+          "message": "description overlaps skills/sandbox-stable (word overlap 54%); the model may pick either",
+          "file": "skills/sandbox-migrate-to-next/SKILL.md"
+        }
+      ]
+    },
+    {
+      "subject": "sandbox-next",
+      "verdict": "pass",
+      "findings": [
+        {
+          "level": "warn",
+          "code": "description-near-duplicate",
+          "message": "description overlaps skills/sandbox-migrate-to-next (word overlap 62%); the model may pick either",
+          "file": "skills/sandbox-next/SKILL.md"
+        },
+        {
+          "level": "warn",
+          "code": "description-near-duplicate",
+          "message": "description overlaps skills/sandbox-stable (word overlap 64%); the model may pick either",
+          "file": "skills/sandbox-next/SKILL.md"
+        }
+      ]
+    },
+    {
+      "subject": "sandbox-stable",
+      "verdict": "pass",
+      "findings": [
+        {
+          "level": "warn",
+          "code": "description-no-when",
+          "message": "no recognized trigger phrase (e.g. 'use when ...'); check whether the description makes clear when to choose this skill",
+          "file": "skills/sandbox-stable/SKILL.md"
+        },
+        {
+          "level": "warn",
+          "code": "description-near-duplicate",
+          "message": "description overlaps skills/sandbox-migrate-to-next (word overlap 54%); the model may pick either",
+          "file": "skills/sandbox-stable/SKILL.md"
+        },
+        {
+          "level": "warn",
+          "code": "description-near-duplicate",
+          "message": "description overlaps skills/sandbox-next (word overlap 64%); the model may pick either",
+          "file": "skills/sandbox-stable/SKILL.md"
+        }
+      ]
+    },
+    {
+      "subject": "turnstile-spin",
+      "verdict": "pass",
+      "findings": [
+        {
+          "level": "warn",
+          "code": "body-too-large",
+          "message": "SKILL.md body is 335 lines and about 7168 tokens (characters / 4); the limit is 500 lines or 5000 tokens. Move the detail into bundled files.",
+          "file": "skills/turnstile-spin/SKILL.md"
+        },
+        {
+          "level": "note",
+          "code": "script-lint",
+          "message": "bundled-script lint: ruff 2 (S603 x1, S607 x1)",
+          "file": "skills/turnstile-spin/SKILL.md"
+        },
+        {
+          "level": "warn",
+          "code": "description-no-when",
+          "message": "no recognized trigger phrase (e.g. 'use when ...'); check whether the description makes clear when to choose this skill",
+          "file": "skills/turnstile-spin/SKILL.md"
+        }
+      ]
+    },
+    {
+      "subject": "web-perf",
+      "verdict": "pass",
+      "findings": [
+        {
+          "level": "warn",
+          "code": "description-no-when",
+          "message": "no recognized trigger phrase (e.g. 'use when ...'); check whether the description makes clear when to choose this skill",
+          "file": "skills/web-perf/SKILL.md"
+        }
+      ]
+    },
+    {
+      "subject": "workers-best-practices",
+      "verdict": "pass",
+      "findings": []
+    },
+    {
+      "subject": "workers-development",
+      "verdict": "pass",
+      "findings": []
+    },
+    {
+      "subject": "workers-profiling",
+      "verdict": "pass",
+      "findings": [
+        {
+          "level": "warn",
+          "code": "description-no-when",
+          "message": "no recognized trigger phrase (e.g. 'use when ...'); check whether the description makes clear when to choose this skill",
+          "file": "skills/workers-profiling/SKILL.md"
+        }
+      ]
+    },
+    {
+      "subject": "wrangler",
+      "verdict": "pass",
+      "findings": [
+        {
+          "level": "warn",
+          "code": "description-no-when",
+          "message": "no recognized trigger phrase (e.g. 'use when ...'); check whether the description makes clear when to choose this skill",
+          "file": "skills/wrangler/SKILL.md"
+        }
+      ]
+    }
+  ],
+  "artifacts": null,
+  "cost": {
+    "spent_usd": 0.0,
+    "cap_usd": null,
+    "remaining_usd": null,
+    "estimate_kind": null,
+    "calls": 0,
+    "priced": null
+  },
+  "limits": [],
+  "next": [],
+  "data": {
+    "root": "/tmp/task5/cloudflare__skills",
+    "skills": [
+      {
+        "name": "agents-sdk",
+        "manifest_status": null,
+        "path": "/tmp/task5/cloudflare__skills/skills/agents-sdk",
+        "relpath": "skills/agents-sdk",
+        "nested_in": null,
+        "state": "warn",
+        "error": null,
+        "disable_model_invocation": false,
+        "content_sha256": "9bda4bd3adc5ab09e30c19ea6b9a0bf673f0a4b190bf7624fc1b0dc5f1fcf9c1",
+        "skill_sha256": "291229a0af2b888bfa98adf15e88c58586aa94a45012073eb7b32f68344ee2da",
+        "dokimi_version": "0.2.0",
+        "duplicate_of": null,
+        "listing_chars": 96,
+        "listing": {
+          "description": "Build, debug, or review Cloudflare Agents SDK applications using the agents package.",
+          "source": "frontmatter",
+          "description_chars": 84,
+          "listing_chars": 94
+        },
+        "listing_name": "agents-sdk",
+        "ignored": [],
+        "findings": [
+          {
+            "level": "warn",
+            "code": "install-unpinned",
+            "message": "11 installs name no version (npm agents, npm @cloudflare/ai-chat, npm ai, ...); pin each as `pkg==1.2.3` (pip) or `pkg@1.2.3` (npm)"
+          },
+          {
+            "level": "warn",
+            "code": "description-no-when",
+            "message": "no recognized trigger phrase (e.g. 'use when ...'); check whether the description makes clear when to choose this skill"
+          }
+        ]
+      },
+      {
+        "name": "artifacts",
+        "manifest_status": null,
+        "path": "/tmp/task5/cloudflare__skills/skills/artifacts",
+        "relpath": "skills/artifacts",
+        "nested_in": null,
+        "state": "warn",
+        "error": null,
+        "disable_model_invocation": false,
+        "content_sha256": "a3e54df0140ca6e1e5abdb12d53b8bf86fe97a4d050950c0448f222b60e7ca53",
+        "skill_sha256": "59f08ca0f59a3772c639e053825223a3483e5be391f2e2c00c4789e06b67484f",
+        "dokimi_version": "0.2.0",
+        "duplicate_of": null,
+        "listing_chars": 285,
+        "listing": {
+          "description": "Build, debug, or review code that uses Cloudflare Artifacts, Git-compatible versioned storage, from Workers, the REST API, or Git clients. Use for the env.ARTIFACTS binding, creating, forking, or importing repositories, repo-scoped tokens, and pushing commits from a Worker.",
+          "source": "frontmatter",
+          "description_chars": 274,
+          "listing_chars": 283
+        },
+        "listing_name": "artifacts",
+        "ignored": [],
+        "findings": [
+          {
+            "level": "warn",
+            "code": "install-unpinned",
+            "message": "1 install name no version (npx wrangler); pin each as `pkg==1.2.3` (pip) or `pkg@1.2.3` (npm)"
+          }
+        ]
+      },
+      {
+        "name": "basin",
+        "manifest_status": null,
+        "path": "/tmp/task5/cloudflare__skills/skills/basin",
+        "relpath": "skills/basin",
+        "nested_in": null,
+        "state": "warn",
+        "error": null,
+        "disable_model_invocation": false,
+        "content_sha256": "5f62ae9b86544c352db2829e1f28009b1e97e9549e10bb3081a09a08d060ef1e",
+        "skill_sha256": "cd0a15ef3cfddd355ed1bd59565b5fdab622d4c0d07ea33885a932aad699b911",
+        "dokimi_version": "0.2.0",
+        "duplicate_of": null,
+        "listing_chars": 309,
+        "listing": {
+          "description": "Build and troubleshoot Cloudflare Basin analytics workflows with Basin Pipelines, Basin Catalog, and Basin SQL. Use for streaming data into R2 Iceberg tables, managing catalogs, or querying those tables; also use for requests using the former Data Platform, Pipelines, R2 Data Catalog, or R2 SQL names.",
+          "source": "frontmatter",
+          "description_chars": 302,
+          "listing_chars": 307
+        },
+        "listing_name": "basin",
+        "ignored": [],
+        "findings": [
+          {
+            "level": "warn",
+            "code": "install-unpinned",
+            "message": "1 install name no version (npx wrangler); pin each as `pkg==1.2.3` (pip) or `pkg@1.2.3` (npm)"
+          }
+        ]
+      },
+      {
+        "name": "cf-cli",
+        "manifest_status": null,
+        "path": "/tmp/task5/cloudflare__skills/skills/cf-cli",
+        "relpath": "skills/cf-cli",
+        "nested_in": null,
+        "state": "warn",
+        "error": null,
+        "disable_model_invocation": false,
+        "content_sha256": "868b100095aefbaa83d8f08892044e2a6f2428760bdc12490517aab98c289bce",
+        "skill_sha256": "d9021d066852509d10ed5703134e11bc8fbb2d4b9b5e937e721f80085d79775d",
+        "dokimi_version": "0.2.0",
+        "duplicate_of": null,
+        "listing_chars": 338,
+        "listing": {
+          "description": "Cloudflare's official cf CLI (beta) for the public Cloudflare API and Workers projects. Use for finding and running Cloudflare commands from the terminal \u2014 sign-in and profiles, cf cli search, cf schema, cf deploy/dev/build, resource commands for DNS, zones, D1, KV, and R2 \u2014 and for choosing between cf and Wrangler in a project.",
+          "source": "frontmatter",
+          "description_chars": 330,
+          "listing_chars": 336
+        },
+        "listing_name": "cf-cli",
+        "ignored": [],
+        "findings": [
+          {
+            "level": "warn",
+            "code": "install-unpinned",
+            "message": "2 installs name no version (npm cf, npx wrangler); pin each as `pkg==1.2.3` (pip) or `pkg@1.2.3` (npm)"
+          }
+        ]
+      },
+      {
+        "name": "cloudflare",
+        "manifest_status": null,
+        "path": "/tmp/task5/cloudflare__skills/skills/cloudflare",
+        "relpath": "skills/cloudflare",
+        "nested_in": null,
+        "state": "warn",
+        "error": null,
+        "disable_model_invocation": false,
+        "content_sha256": "3e81d274d2c2157959c3c372f865182ac4ec2f9352558fab45767b5734d7669e",
+        "skill_sha256": "fc7452b2cb8701085d3a3511175702ae70540c4c3934779327218d5e87672b91",
+        "dokimi_version": "0.2.0",
+        "duplicate_of": null,
+        "listing_chars": 476,
+        "listing": {
+          "description": "Discover and choose Cloudflare products for apps, APIs, AI agents, storage, networking, and security. Use for architecture and product selection, including when the user describes a need without naming a Cloudflare product; then find the relevant skill or documentation. Also use when a Cloudflare-proxied site shows a Cloudflare error page, a `52x` status, a 1xxx error code, or a Cloudflare `403`, to decide whether to fix Cloudflare configuration or the origin.",
+          "source": "frontmatter",
+          "description_chars": 464,
+          "listing_chars": 474
+        },
+        "listing_name": "cloudflare",
+        "ignored": [],
+        "findings": [
+          {
+            "level": "warn",
+            "code": "link-escapes-skill",
+            "message": "link '../nextjs-on-cloudflare/SKILL.md' points outside the skill directory; it breaks when the skill is installed alone",
+            "line": 40
+          },
+          {
+            "level": "warn",
+            "code": "link-escapes-skill",
+            "message": "link '../gateway-workers/SKILL.md' points outside the skill directory; it breaks when the skill is installed alone",
+            "line": 87
+          },
+          {
+            "level": "warn",
+            "code": "link-escapes-skill",
+            "message": "link '../workers-profiling/SKILL.md' points outside the skill directory; it breaks when the skill is installed alone",
+            "line": 127
+          },
+          {
+            "level": "warn",
+            "code": "body-too-large",
+            "message": "SKILL.md body is 169 lines and about 8043 tokens (characters / 4); the limit is 500 lines or 5000 tokens. Move the detail into bundled files."
+          },
+          {
+            "level": "warn",
+            "code": "install-unpinned",
+            "message": "1 install name no version (npx wrangler); pin each as `pkg==1.2.3` (pip) or `pkg@1.2.3` (npm)"
+          }
+        ]
+      },
+      {
+        "name": "cloudflare-app-bootstrap",
+        "manifest_status": null,
+        "path": "/tmp/task5/cloudflare__skills/skills/cloudflare-app-bootstrap",
+        "relpath": "skills/cloudflare-app-bootstrap",
+        "nested_in": null,
+        "state": "ok",
+        "error": null,
+        "disable_model_invocation": false,
+        "content_sha256": "0e844a5d3fc39f922a51b906b4e48892610132a207c5e994521a8b0eb7535d91",
+        "skill_sha256": "0080454ab2afc5506440380da463c6dccffabc419f8888e402bf75bf2910762a",
+        "dokimi_version": "0.2.0",
+        "duplicate_of": null,
+        "listing_chars": 357,
+        "listing": {
+          "description": "Get a Cloudflare Workers app to a working local request by connecting its bindings, secrets, and initial data, then verifying real application behavior. Use for app setup or onboarding after the project exists; use frameworks-on-cloudflare or cf-cli to create or configure the project, and wrangler or cf-cli for isolated commands.",
+          "source": "frontmatter",
+          "description_chars": 331,
+          "listing_chars": 355
+        },
+        "listing_name": "cloudflare-app-bootstrap",
+        "ignored": [],
+        "findings": []
+      },
+      {
+        "name": "cloudflare-email-service",
+        "manifest_status": null,
+        "path": "/tmp/task5/cloudflare__skills/skills/cloudflare-email-service",
+        "relpath": "skills/cloudflare-email-service",
+        "nested_in": null,
+        "state": "warn",
+        "error": null,
+        "disable_model_invocation": false,
+        "content_sha256": "3f0448eb0f9f98e1762cb5e9bedb60531587ba003d8809b3e082f6dd82cb5912",
+        "skill_sha256": "352c680dcccee33db5f3a5e5478cfc06a10b0cfdcb977dd19994389d5b09bbe9",
+        "dokimi_version": "0.2.0",
+        "duplicate_of": null,
+        "listing_chars": 141,
+        "listing": {
+          "description": "Implement or troubleshoot Cloudflare Email Sending and Email Routing integrations and their delivery configuration.",
+          "source": "frontmatter",
+          "description_chars": 115,
+          "listing_chars": 139
+        },
+        "listing_name": "cloudflare-email-service",
+        "ignored": [],
+        "findings": [
+          {
+            "level": "warn",
+            "code": "install-unpinned",
+            "message": "1 install name no version (npx wrangler); pin each as `pkg==1.2.3` (pip) or `pkg@1.2.3` (npm)"
+          },
+          {
+            "level": "warn",
+            "code": "description-no-when",
+            "message": "no recognized trigger phrase (e.g. 'use when ...'); check whether the description makes clear when to choose this skill"
+          }
+        ]
+      },
+      {
+        "name": "cloudflare-one",
+        "manifest_status": null,
+        "path": "/tmp/task5/cloudflare__skills/skills/cloudflare-one",
+        "relpath": "skills/cloudflare-one",
+        "nested_in": null,
+        "state": "warn",
+        "error": null,
+        "disable_model_invocation": false,
+        "content_sha256": "5e9b81bfe4ebd1737346123679eaca0004b9d3ab9a0239729103b442e0f89614",
+        "skill_sha256": "e3f53b118a5b1890a283b5dbd926640becd901d72350e0d4f7f538dde1856488",
+        "dokimi_version": "0.2.0",
+        "duplicate_of": null,
+        "listing_chars": 312,
+        "listing": {
+          "description": "Design, configure, troubleshoot, or review Cloudflare One Zero Trust and SASE deployments. Use cloudflare-one-migrations for migration planning from other vendors. Also use when an agent, script, crawler, or other non-browser client needs to reach a webpage or API protected by Cloudflare Access.",
+          "source": "frontmatter",
+          "description_chars": 296,
+          "listing_chars": 310
+        },
+        "listing_name": "cloudflare-one",
+        "ignored": [],
+        "findings": [
+          {
+            "level": "warn",
+            "code": "link-escapes-skill",
+            "message": "link '../gateway-workers/SKILL.md' points outside the skill directory; it breaks when the skill is installed alone",
+            "line": 74
+          },
+          {
+            "level": "warn",
+            "code": "body-too-large",
+            "message": "SKILL.md body is 198 lines and about 6538 tokens (characters / 4); the limit is 500 lines or 5000 tokens. Move the detail into bundled files."
+          }
+        ]
+      },
+      {
+        "name": "cloudflare-one-migrations",
+        "manifest_status": null,
+        "path": "/tmp/task5/cloudflare__skills/skills/cloudflare-one-migrations",
+        "relpath": "skills/cloudflare-one-migrations",
+        "nested_in": null,
+        "state": "warn",
+        "error": null,
+        "disable_model_invocation": false,
+        "content_sha256": "3ecfe6dba6056996af6ba0b7b7f7d180640bea1fd7a5b3187623494ce1297868",
+        "skill_sha256": "2cf33602158f498c23c5cb73e6c80e59689b23ebd91fedd82d6dba53832856f1",
+        "dokimi_version": "0.2.0",
+        "duplicate_of": null,
+        "listing_chars": 166,
+        "listing": {
+          "description": "Assess and plan migrations from existing VPN, SWG, or SASE platforms to Cloudflare One, including policy mapping, parity gaps, and rollout.",
+          "source": "frontmatter",
+          "description_chars": 139,
+          "listing_chars": 164
+        },
+        "listing_name": "cloudflare-one-migrations",
+        "ignored": [],
+        "findings": [
+          {
+            "level": "warn",
+            "code": "description-no-when",
+            "message": "no recognized trigger phrase (e.g. 'use when ...'); check whether the description makes clear when to choose this skill"
+          }
+        ]
+      },
+      {
+        "name": "durable-objects",
+        "manifest_status": null,
+        "path": "/tmp/task5/cloudflare__skills/skills/durable-objects",
+        "relpath": "skills/durable-objects",
+        "nested_in": null,
+        "state": "warn",
+        "error": null,
+        "disable_model_invocation": false,
+        "content_sha256": "ef690603d7d998a25ba9748c79f399bb75d943fe1955ba258167116c101ef98c",
+        "skill_sha256": "f4520b35f51984c9131557e567b59d932635092f47432ed89243e8da5e5eb40b",
+        "dokimi_version": "0.2.0",
+        "duplicate_of": null,
+        "listing_chars": 111,
+        "listing": {
+          "description": "Build, debug, or review Cloudflare Durable Objects code for persistent state and coordination.",
+          "source": "frontmatter",
+          "description_chars": 94,
+          "listing_chars": 109
+        },
+        "listing_name": "durable-objects",
+        "ignored": [],
+        "findings": [
+          {
+            "level": "warn",
+            "code": "description-no-when",
+            "message": "no recognized trigger phrase (e.g. 'use when ...'); check whether the description makes clear when to choose this skill"
+          }
+        ]
+      },
+      {
+        "name": "flagship",
+        "manifest_status": null,
+        "path": "/tmp/task5/cloudflare__skills/skills/flagship",
+        "relpath": "skills/flagship",
+        "nested_in": null,
+        "state": "warn",
+        "error": null,
+        "disable_model_invocation": false,
+        "content_sha256": "5ed54edad5aa5be529b9307351d4b4fc89201801dfbea1eb402997c9210c61b2",
+        "skill_sha256": "762b3bcf27f4613192bb8b15b5c0fc201177d722783565158e00c3c9fa28ed82",
+        "dokimi_version": "0.2.0",
+        "duplicate_of": null,
+        "listing_chars": 293,
+        "listing": {
+          "description": "Build, debug, or review code that uses Cloudflare Flagship feature flags from Workers, OpenFeature SDKs, the evaluation API, or Wrangler. Use for the Flagship binding, targeting rules, percentage rollouts and A/B splits, kill switches, local flag stores, and flag-related API tokens.",
+          "source": "frontmatter",
+          "description_chars": 283,
+          "listing_chars": 291
+        },
+        "listing_name": "flagship",
+        "ignored": [],
+        "findings": [
+          {
+            "level": "warn",
+            "code": "install-unpinned",
+            "message": "1 install name no version (npx wrangler); pin each as `pkg==1.2.3` (pip) or `pkg@1.2.3` (npm)"
+          }
+        ]
+      },
+      {
+        "name": "frameworks-on-cloudflare",
+        "manifest_status": null,
+        "path": "/tmp/task5/cloudflare__skills/skills/frameworks-on-cloudflare",
+        "relpath": "skills/frameworks-on-cloudflare",
+        "nested_in": null,
+        "state": "ok",
+        "error": null,
+        "disable_model_invocation": false,
+        "content_sha256": "0edfc9c8090988c32b76a0be007264073a67be1c8623b72c172976d510eccda4",
+        "skill_sha256": "8d9c214c5e8d98440776dcc09c600fcd7eb927f9c54a30c98bc848d61c71b73c",
+        "dokimi_version": "0.2.0",
+        "duplicate_of": null,
+        "listing_chars": 315,
+        "listing": {
+          "description": "Build, migrate, and deploy web-framework applications on Cloudflare Workers. Use when a framework project such as Astro, SvelteKit, React Router, TanStack Start, Nuxt, Hono, or a React or Vue SPA targets Cloudflare, or when a framework repository contains Workers deployment configuration.",
+          "source": "frontmatter",
+          "description_chars": 289,
+          "listing_chars": 313
+        },
+        "listing_name": "frameworks-on-cloudflare",
+        "ignored": [],
+        "findings": []
+      },
+      {
+        "name": "gateway-workers",
+        "manifest_status": null,
+        "path": "/tmp/task5/cloudflare__skills/skills/gateway-workers",
+        "relpath": "skills/gateway-workers",
+        "nested_in": null,
+        "state": "warn",
+        "error": null,
+        "disable_model_invocation": false,
+        "content_sha256": "63f3d183f531ceba625b33761b993264c29c3fc00dbd982e2180767d1e9fb768",
+        "skill_sha256": "1125e8e4e9b077162bb782c25e414c9e828fcc374ac6ff146a9eaa329cc8e748",
+        "dokimi_version": "0.2.0",
+        "duplicate_of": null,
+        "listing_chars": 201,
+        "listing": {
+          "description": "Build, debug, or review Cloudflare Workers invoked by the Forward action in Gateway HTTP policies, including the GatewayMiddleware entrypoint, Gateway types, context, and continuation.",
+          "source": "frontmatter",
+          "description_chars": 184,
+          "listing_chars": 199
+        },
+        "listing_name": "gateway-workers",
+        "ignored": [],
+        "findings": [
+          {
+            "level": "warn",
+            "code": "link-escapes-skill",
+            "message": "link '../cloudflare-one/SKILL.md' points outside the skill directory; it breaks when the skill is installed alone",
+            "line": 36
+          },
+          {
+            "level": "warn",
+            "code": "link-escapes-skill",
+            "message": "link '../workers-best-practices/SKILL.md' points outside the skill directory; it breaks when the skill is installed alone",
+            "line": 37
+          },
+          {
+            "level": "warn",
+            "code": "link-escapes-skill",
+            "message": "link '../cloudflare/SKILL.md#choose-the-cli' points outside the skill directory; it breaks when the skill is installed alone",
+            "line": 38
+          },
+          {
+            "level": "warn",
+            "code": "description-no-when",
+            "message": "no recognized trigger phrase (e.g. 'use when ...'); check whether the description makes clear when to choose this skill"
+          }
+        ]
+      },
+      {
+        "name": "k2",
+        "manifest_status": null,
+        "path": "/tmp/task5/cloudflare__skills/skills/k2",
+        "relpath": "skills/k2",
+        "nested_in": null,
+        "state": "ok",
+        "error": null,
+        "disable_model_invocation": false,
+        "content_sha256": "94c199923bd4d3eb836dbdd360a37d254b2249ed9f1cb3e20421ed2d34996587",
+        "skill_sha256": "cee9dfa8cdce6f9a5f0f06617f2ec00e5ebce04fbaedd694c8d160991367f66f",
+        "dokimi_version": "0.2.0",
+        "duplicate_of": null,
+        "listing_chars": 193,
+        "listing": {
+          "description": "Build and troubleshoot Cloudflare K2 or K2 Streams durable logs. Use for stream setup, producing from Workers or HTTP, configuring retention and inputs, and consuming through subscriptions.",
+          "source": "frontmatter",
+          "description_chars": 189,
+          "listing_chars": 191
+        },
+        "listing_name": "k2",
+        "ignored": [],
+        "findings": []
+      },
+      {
+        "name": "nextjs-on-cloudflare",
+        "manifest_status": null,
+        "path": "/tmp/task5/cloudflare__skills/skills/nextjs-on-cloudflare",
+        "relpath": "skills/nextjs-on-cloudflare",
+        "nested_in": null,
+        "state": "warn",
+        "error": null,
+        "disable_model_invocation": false,
+        "content_sha256": "2e7d42b5a42a871a9ac3f1f638ac4d44e612650544058480164bd4994251a7dd",
+        "skill_sha256": "0a4d0fc3b5a9240978600a2972186c484067997b4cb3b27d715f74c76a2ab2b8",
+        "dokimi_version": "0.2.0",
+        "duplicate_of": null,
+        "listing_chars": 428,
+        "listing": {
+          "description": "Build, migrate, and deploy Next.js apps on Cloudflare Workers with vinext. Use when starting a Next.js project on Cloudflare, moving an existing app to Workers, choosing between vinext and OpenNext, or setting up vinext for Workers. For setup, migration, or deployment, install vinext's upstream skills with `npx skills add cloudflare/vinext` if missing, then read and follow the applicable skill and docs.",
+          "source": "frontmatter",
+          "description_chars": 406,
+          "listing_chars": 426
+        },
+        "listing_name": "nextjs-on-cloudflare",
+        "ignored": [],
+        "findings": [
+          {
+            "level": "warn",
+            "code": "install-unpinned",
+            "message": "1 install name no version (npx skills); pin each as `pkg==1.2.3` (pip) or `pkg@1.2.3` (npm)"
+          }
+        ]
+      },
+      {
+        "name": "sandbox-migrate-to-next",
+        "manifest_status": null,
+        "path": "/tmp/task5/cloudflare__skills/skills/sandbox-migrate-to-next",
+        "relpath": "skills/sandbox-migrate-to-next",
+        "nested_in": null,
+        "state": "warn",
+        "error": null,
+        "disable_model_invocation": false,
+        "content_sha256": "a3afd0eccaf4100ff48613f985c201469365fa58b1747006c49486aecdc5564c",
+        "skill_sha256": "efdf7e971ac710e967473aa0ba925c757834d91e7712a42ac188e3a99067626e",
+        "dokimi_version": "0.2.0",
+        "duplicate_of": null,
+        "listing_chars": 185,
+        "listing": {
+          "description": "Migrate Cloudflare Sandbox apps from stable @cloudflare/sandbox to @cloudflare/sandbox@next (SDK 1.0 preview). Use sandbox-next for apps already on the preview.",
+          "source": "frontmatter",
+          "description_chars": 160,
+          "listing_chars": 183
+        },
+        "listing_name": "sandbox-migrate-to-next",
+        "ignored": [],
+        "findings": [
+          {
+            "level": "warn",
+            "code": "install-unpinned",
+            "message": "2 installs name no version (npm @cloudflare/sandbox, npx wrangler); pin each as `pkg==1.2.3` (pip) or `pkg@1.2.3` (npm)"
+          },
+          {
+            "level": "warn",
+            "code": "description-no-when",
+            "message": "no recognized trigger phrase (e.g. 'use when ...'); check whether the description makes clear when to choose this skill"
+          },
+          {
+            "level": "warn",
+            "code": "description-near-duplicate",
+            "message": "description overlaps skills/sandbox-next (word overlap 62%); the model may pick either"
+          },
+          {
+            "level": "warn",
+            "code": "description-near-duplicate",
+            "message": "description overlaps skills/sandbox-stable (word overlap 54%); the model may pick either"
+          }
+        ]
+      },
+      {
+        "name": "sandbox-next",
+        "manifest_status": null,
+        "path": "/tmp/task5/cloudflare__skills/skills/sandbox-next",
+        "relpath": "skills/sandbox-next",
+        "nested_in": null,
+        "state": "warn",
+        "error": null,
+        "disable_model_invocation": false,
+        "content_sha256": "86e00416e89acf7f77b4d3926301345725abbc6e3dedec81493fd62ee69f1104",
+        "skill_sha256": "447dd5c25efbe49154fdc4d31073efe8449ff48bc83306d3f43d37d3fce64902",
+        "dokimi_version": "0.2.0",
+        "duplicate_of": null,
+        "listing_chars": 157,
+        "listing": {
+          "description": "Build or maintain Cloudflare Sandbox apps on @cloudflare/sandbox@next (SDK 1.0 preview). Use sandbox-migrate-to-next when porting a stable app.",
+          "source": "frontmatter",
+          "description_chars": 143,
+          "listing_chars": 155
+        },
+        "listing_name": "sandbox-next",
+        "ignored": [],
+        "findings": [
+          {
+            "level": "warn",
+            "code": "description-near-duplicate",
+            "message": "description overlaps skills/sandbox-migrate-to-next (word overlap 62%); the model may pick either"
+          },
+          {
+            "level": "warn",
+            "code": "description-near-duplicate",
+            "message": "description overlaps skills/sandbox-stable (word overlap 64%); the model may pick either"
+          }
+        ]
+      },
+      {
+        "name": "sandbox-stable",
+        "manifest_status": null,
+        "path": "/tmp/task5/cloudflare__skills/skills/sandbox-stable",
+        "relpath": "skills/sandbox-stable",
+        "nested_in": null,
+        "state": "warn",
+        "error": null,
+        "disable_model_invocation": false,
+        "content_sha256": "be65d5c94fc2baf862b5025a9782188af226778e1a2126dfe8681e2501d8ae0a",
+        "skill_sha256": "81a581c52f423e60d319380d28a6c0b5cdc51009b86e0096ee2dc0d56b4cdeae",
+        "dokimi_version": "0.2.0",
+        "duplicate_of": null,
+        "listing_chars": 196,
+        "listing": {
+          "description": "Build or maintain Cloudflare Sandbox apps on the stable @cloudflare/sandbox package. Use sandbox-next for preview apps and sandbox-migrate-to-next for stable-to-preview migrations.",
+          "source": "frontmatter",
+          "description_chars": 180,
+          "listing_chars": 194
+        },
+        "listing_name": "sandbox-stable",
+        "ignored": [],
+        "findings": [
+          {
+            "level": "warn",
+            "code": "description-no-when",
+            "message": "no recognized trigger phrase (e.g. 'use when ...'); check whether the description makes clear when to choose this skill"
+          },
+          {
+            "level": "warn",
+            "code": "description-near-duplicate",
+            "message": "description overlaps skills/sandbox-migrate-to-next (word overlap 54%); the model may pick either"
+          },
+          {
+            "level": "warn",
+            "code": "description-near-duplicate",
+            "message": "description overlaps skills/sandbox-next (word overlap 64%); the model may pick either"
+          }
+        ]
+      },
+      {
+        "name": "turnstile-spin",
+        "manifest_status": null,
+        "path": "/tmp/task5/cloudflare__skills/skills/turnstile-spin",
+        "relpath": "skills/turnstile-spin",
+        "nested_in": null,
+        "state": "warn",
+        "error": null,
+        "disable_model_invocation": false,
+        "content_sha256": "077590991a3eb90c362aa380b91e6da334cc6da0001d7a9bc39fed86da13858b",
+        "skill_sha256": "c3a9852da89a9340b61c401fb9ae2c7e7cff599e76040546d01f0f35fe947194",
+        "dokimi_version": "0.2.0",
+        "duplicate_of": null,
+        "listing_chars": 154,
+        "listing": {
+          "description": "Set up, repair, or migrate to Cloudflare Turnstile bot verification in an existing frontend and backend, including server-side Siteverify.",
+          "source": "frontmatter",
+          "description_chars": 138,
+          "listing_chars": 152
+        },
+        "listing_name": "turnstile-spin",
+        "ignored": [],
+        "findings": [
+          {
+            "level": "warn",
+            "code": "body-too-large",
+            "message": "SKILL.md body is 335 lines and about 7168 tokens (characters / 4); the limit is 500 lines or 5000 tokens. Move the detail into bundled files."
+          },
+          {
+            "level": "note",
+            "code": "script-lint",
+            "message": "bundled-script lint: ruff 2 (S603 x1, S607 x1)"
+          },
+          {
+            "level": "warn",
+            "code": "description-no-when",
+            "message": "no recognized trigger phrase (e.g. 'use when ...'); check whether the description makes clear when to choose this skill"
+          }
+        ]
+      },
+      {
+        "name": "web-perf",
+        "manifest_status": null,
+        "path": "/tmp/task5/cloudflare__skills/skills/web-perf",
+        "relpath": "skills/web-perf",
+        "nested_in": null,
+        "state": "warn",
+        "error": null,
+        "disable_model_invocation": false,
+        "content_sha256": "0160c9e7f1b73eb80347efd899a6082219d43bb9de30424667c8017628a48469",
+        "skill_sha256": "60391bef63d04f155fc97d5ff0084d45467972fa47a17ffb20b07965061a8471",
+        "dokimi_version": "0.2.0",
+        "duplicate_of": null,
+        "listing_chars": 135,
+        "listing": {
+          "description": "Audit, diagnose, or optimize website loading and interaction performance, Core Web Vitals, and Lighthouse performance scores.",
+          "source": "frontmatter",
+          "description_chars": 125,
+          "listing_chars": 133
+        },
+        "listing_name": "web-perf",
+        "ignored": [],
+        "findings": [
+          {
+            "level": "warn",
+            "code": "description-no-when",
+            "message": "no recognized trigger phrase (e.g. 'use when ...'); check whether the description makes clear when to choose this skill"
+          }
+        ]
+      },
+      {
+        "name": "workers-best-practices",
+        "manifest_status": null,
+        "path": "/tmp/task5/cloudflare__skills/skills/workers-best-practices",
+        "relpath": "skills/workers-best-practices",
+        "nested_in": null,
+        "state": "ok",
+        "error": null,
+        "disable_model_invocation": false,
+        "content_sha256": "01c452fd0b6b3caeb4c3b06f87893e52d8e95e32f691911c1644060e00dafa0e",
+        "skill_sha256": "17d480a31bd8a7a2ced17e172a637d3a27c04ea84927e640a769301099e7c2a6",
+        "dokimi_version": "0.2.0",
+        "duplicate_of": null,
+        "listing_chars": 139,
+        "listing": {
+          "description": "Cloudflare Workers best practices for production applications. Use when writing, reviewing, or configuring Workers.",
+          "source": "frontmatter",
+          "description_chars": 115,
+          "listing_chars": 137
+        },
+        "listing_name": "workers-best-practices",
+        "ignored": [],
+        "findings": []
+      },
+      {
+        "name": "workers-development",
+        "manifest_status": null,
+        "path": "/tmp/task5/cloudflare__skills/skills/workers-development",
+        "relpath": "skills/workers-development",
+        "nested_in": null,
+        "state": "ok",
+        "error": null,
+        "disable_model_invocation": false,
+        "content_sha256": "322df9f4013457c2a3ff2790ab7b553e301c418d8de7e5b6e2d560e5ac800b1e",
+        "skill_sha256": "76aad47cee87c7f5a09114accb5c014032a689b9640b89e043185e5d0425edce",
+        "dokimi_version": "0.2.0",
+        "duplicate_of": null,
+        "listing_chars": 358,
+        "listing": {
+          "description": "Run, inspect, and debug Cloudflare Workers during local development with cf dev, wrangler dev, or the Cloudflare Vite plugin, using Local Explorer to read and seed binding data and query local traces and logs. Also routes production debugging to Workers observability. Use for debugging requests whether or not the project uses Wrangler.",
+          "source": "frontmatter",
+          "description_chars": 337,
+          "listing_chars": 356
+        },
+        "listing_name": "workers-development",
+        "ignored": [],
+        "findings": []
+      },
+      {
+        "name": "workers-profiling",
+        "manifest_status": null,
+        "path": "/tmp/task5/cloudflare__skills/skills/workers-profiling",
+        "relpath": "skills/workers-profiling",
+        "nested_in": null,
+        "state": "warn",
+        "error": null,
+        "disable_model_invocation": false,
+        "content_sha256": "fec05a080c90f019e1e93e5e1ca3416bb89362655dfc158458301f461cb29839",
+        "skill_sha256": "a82363b0771873db55bfd6c03fa3ff375f68c3433e290ee8009eea77a87cb77c",
+        "dokimi_version": "0.2.0",
+        "duplicate_of": null,
+        "listing_chars": 168,
+        "listing": {
+          "description": "Profile or debug CPU usage and memory allocation in deployed Cloudflare Workers and Durable Objects. Then use this information to optimize your code.",
+          "source": "frontmatter",
+          "description_chars": 149,
+          "listing_chars": 166
+        },
+        "listing_name": "workers-profiling",
+        "ignored": [],
+        "findings": [
+          {
+            "level": "warn",
+            "code": "description-no-when",
+            "message": "no recognized trigger phrase (e.g. 'use when ...'); check whether the description makes clear when to choose this skill"
+          }
+        ]
+      },
+      {
+        "name": "wrangler",
+        "manifest_status": null,
+        "path": "/tmp/task5/cloudflare__skills/skills/wrangler",
+        "relpath": "skills/wrangler",
+        "nested_in": null,
+        "state": "warn",
+        "error": null,
+        "disable_model_invocation": false,
+        "content_sha256": "a39de5c69f50e88759736a6ec7ad07f402c15f7a58a3224bcf979dce42013b13",
+        "skill_sha256": "87a193bce5883cc7dd4eb45717bcf5b74028d74351f417055e0e2f44841bbe91",
+        "dokimi_version": "0.2.0",
+        "duplicate_of": null,
+        "listing_chars": 298,
+        "listing": {
+          "description": "Run or troubleshoot Wrangler CLI commands in projects that have a wrangler.jsonc, wrangler.json, or wrangler.toml file, including local development, Previews, deployment, and resource management. For new projects and projects without a Wrangler configuration file, use the cf CLI instead.",
+          "source": "frontmatter",
+          "description_chars": 288,
+          "listing_chars": 296
+        },
+        "listing_name": "wrangler",
+        "ignored": [],
+        "findings": [
+          {
+            "level": "warn",
+            "code": "description-no-when",
+            "message": "no recognized trigger phrase (e.g. 'use when ...'); check whether the description makes clear when to choose this skill"
+          }
+        ]
+      }
+    ],
+    "tasks": [],
+    "rates": {
+      "repos": 1,
+      "skills": 24,
+      "states": {
+        "ok": {
+          "skills": 5,
+          "rate": 0.2083,
+          "repo_rate": 0.2083
+        },
+        "warn": {
+          "skills": 19,
+          "rate": 0.7917,
+          "repo_rate": 0.7917
+        },
+        "error": {
+          "skills": 0,
+          "rate": 0.0,
+          "repo_rate": 0.0
+        },
+        "skipped": {
+          "skills": 0,
+          "rate": 0.0,
+          "repo_rate": 0.0
+        },
+        "not_checked": {
+          "skills": 0,
+          "rate": 0.0,
+          "repo_rate": 0.0
+        }
+      },
+      "codes": {
+        "body-too-large": {
+          "skills": 3,
+          "rate": 0.125,
+          "repo_rate": 0.125
+        },
+        "description-near-duplicate": {
+          "skills": 3,
+          "rate": 0.125,
+          "repo_rate": 0.125
+        },
+        "description-no-when": {
+          "skills": 11,
+          "rate": 0.4583,
+          "repo_rate": 0.4583
+        },
+        "install-unpinned": {
+          "skills": 9,
+          "rate": 0.375,
+          "repo_rate": 0.375
+        },
+        "link-escapes-skill": {
+          "skills": 3,
+          "rate": 0.125,
+          "repo_rate": 0.125
+        },
+        "script-lint": {
+          "skills": 1,
+          "rate": 0.0417,
+          "repo_rate": 0.0417
+        }
+      }
+    },
+    "listing": {
+      "chars": 5811
+    },
+    "granularity": {
+      "hints_only": true,
+      "skills": 24,
+      "thresholds": {
+        "description_cosine_strong": 0.4,
+        "description_cosine_min": 0.2,
+        "trigger_vocab_jaccard_min": 0.15,
+        "trigger_jaccard_min": 0.6,
+        "trigger_min_words": 3,
+        "body_shingle_words": 8,
+        "body_jaccard_min": 0.15,
+        "section_min_words": 40,
+        "section_jaccard_min": 0.5,
+        "section_link_cosine": 0.1,
+        "code_min_lines": 3,
+        "code_shingle_tokens": 4,
+        "code_jaccard_min": 0.6,
+        "long_body_chars": 12000,
+        "disjoint_when_min": 3,
+        "split_min_signals": 2,
+        "merge_min_signals": 1
+      },
+      "merge": [
+        {
+          "a": "sandbox-migrate-to-next",
+          "b": "sandbox-stable",
+          "signals": [
+            "description-overlap"
+          ],
+          "description_cosine": 0.826,
+          "trigger_jaccard": 0.0,
+          "shared_clauses": [],
+          "body_jaccard": 0.0,
+          "duplicated_sections": [],
+          "duplicated_code_blocks": 0
+        },
+        {
+          "a": "sandbox-next",
+          "b": "sandbox-stable",
+          "signals": [
+            "description-overlap"
+          ],
+          "description_cosine": 0.812,
+          "trigger_jaccard": 0.0,
+          "shared_clauses": [],
+          "body_jaccard": 0.0,
+          "duplicated_sections": [],
+          "duplicated_code_blocks": 0
+        },
+        {
+          "a": "sandbox-migrate-to-next",
+          "b": "sandbox-next",
+          "signals": [
+            "description-overlap"
+          ],
+          "description_cosine": 0.806,
+          "trigger_jaccard": 0.0,
+          "shared_clauses": [],
+          "body_jaccard": 0.0,
+          "duplicated_sections": [],
+          "duplicated_code_blocks": 0
+        }
+      ],
+      "split": [],
+      "next": {
+        "status": "planned",
+        "paid": true,
+        "argv": [
+          "dokimi",
+          "catalog",
+          "granularity",
+          "--root",
+          "/tmp/task5/cloudflare__skills",
+          "--from-check",
+          "--model",
+          "haiku",
+          "--reps",
+          "3",
+          "--max-usd",
+          "11"
+        ],
+        "command": "dokimi catalog granularity --root /tmp/task5/cloudflare__skills --from-check --model haiku --reps 3 --max-usd 11",
+        "est_usd": 5.25,
+        "estimate": "rough: scaled from the #424 PR family (4 skills, about $7)"
+      }
+    }
+  }
+}

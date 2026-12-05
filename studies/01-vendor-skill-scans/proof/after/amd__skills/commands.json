@@ -1,0 +1,94 @@
+{
+  "source": "755d85d0b78906fbf741f6a0c29fa2ae752517e5",
+  "dokimi": "4dcb4d341e2c91b457bfb9b3483520ff87ee7a38",
+  "cwd": "/tmp/source/dokimi",
+  "commands": [
+    {
+      "check": "scan",
+      "argv": [
+        "python",
+        "cli.py",
+        "repo",
+        "scan",
+        "/tmp/task5/amd__skills",
+        "--json"
+      ],
+      "exit": 0,
+      "seconds": 0.703
+    },
+    {
+      "check": "inspect",
+      "argv": [
+        "python",
+        "cli.py",
+        "repo",
+        "inspect",
+        "/tmp/task5/amd__skills",
+        "--json"
+      ],
+      "exit": 0,
+      "seconds": 0.377
+    },
+    {
+      "check": "budget",
+      "argv": [
+        "python",
+        "cli.py",
+        "repo",
+        "budget",
+        "/tmp/task5/amd__skills",
+        "--json"
+      ],
+      "exit": 0,
+      "seconds": 0.342
+    },
+    {
+      "check": "formats",
+      "argv": [
+        "python",
+        "cli.py",
+        "catalog",
+        "formats",
+        "--root",
+        "/tmp/task5/amd__skills",
+        "--json"
+      ],
+      "exit": 0,
+      "seconds": 0.324
+    },
+    {
+      "check": "check",
+      "argv": [
+        "python",
+        "cli.py",
+        "catalog",
+        "check",
+        "--root",
+        "/tmp/task5/amd__skills",
+        "--kind",
+        "skills",
+        "--strict",
+        "--json"
+      ],
+      "exit": 1,
+      "seconds": 3.833
+    },
+    {
+      "check": "eval",
+      "argv": [
+        "python",
+        "cli.py",
+        "catalog",
+        "eval",
+        "/tmp/task5/amd__skills",
+        "--tier",
+        "static",
+        "--out-dir",
+        "/tmp/evidence/amd__skills/evaluation",
+        "--json"
+      ],
+      "exit": 1,
+      "seconds": 3.781
+    }
+  ]
+}

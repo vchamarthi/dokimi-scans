@@ -1,0 +1,1110 @@
+{
+  "schema_version": "cli_output.v1",
+  "kind": "repo scan",
+  "run_id": "20261202T223641Z-00da6b70",
+  "status": "complete",
+  "verdict": null,
+  "reason": null,
+  "error": null,
+  "summary": {
+    "dokimi_version": "0.2.0",
+    "claims": {
+      "ok": 68,
+      "unresolved": 22,
+      "fail": 0,
+      "total": 90
+    },
+    "files": 7,
+    "adapters": "none"
+  },
+  "subjects": [
+    {
+      "subject": "plugins/build-web-apps/skills/react-best-practices/AGENTS.md",
+      "verdict": null,
+      "findings": [
+        {
+          "level": "warn",
+          "code": "scan-warning",
+          "message": "guidance glob matches no file: **/CLAUDE.md",
+          "file": null,
+          "line": null
+        },
+        {
+          "level": "warn",
+          "code": "scan-warning",
+          "message": "guidance glob matches no file: .github/copilot-instructions.md",
+          "file": null,
+          "line": null
+        },
+        {
+          "level": "warn",
+          "code": "scan-warning",
+          "message": "guidance glob matches no file: .github/instructions/*.md",
+          "file": null,
+          "line": null
+        }
+      ]
+    },
+    {
+      "subject": "plugins/build-web-apps/skills/supabase-best-practices/AGENTS.md",
+      "verdict": null,
+      "findings": []
+    },
+    {
+      "subject": "plugins/data-analytics/AGENTS.md",
+      "verdict": null,
+      "findings": []
+    },
+    {
+      "subject": "plugins/product-design/templates/mobile-app/AGENTS.md",
+      "verdict": null,
+      "findings": []
+    },
+    {
+      "subject": "plugins/product-design/templates/prototype/AGENTS.md",
+      "verdict": null,
+      "findings": []
+    },
+    {
+      "subject": "plugins/vercel/skills/react-best-practices/AGENTS.md",
+      "verdict": null,
+      "findings": []
+    },
+    {
+      "subject": "plugins/zoom/AGENTS.md",
+      "verdict": null,
+      "findings": []
+    }
+  ],
+  "artifacts": null,
+  "cost": {
+    "spent_usd": 0.0,
+    "cap_usd": null,
+    "remaining_usd": null,
+    "estimate_kind": null,
+    "calls": 0,
+    "priced": null
+  },
+  "limits": [],
+  "next": [
+    {
+      "argv": [
+        "dokimi",
+        "repo",
+        "budget",
+        "/tmp/task5/openai__plugins"
+      ],
+      "why": "Count the characters of guidance this source loads at the start of a session.",
+      "spends": false,
+      "est_usd": 0,
+      "kind": "sequence"
+    }
+  ],
+  "data": {
+    "schema_version": "repo_readiness.v1",
+    "run_id": "20261202T223641Z-00da6b70",
+    "dokimi_version": "0.2.0",
+    "repo": {
+      "id": "openai__plugins",
+      "tree": "/tmp/task5/openai__plugins",
+      "sha": null,
+      "manifest": "<default>"
+    },
+    "files": [
+      "plugins/build-web-apps/skills/react-best-practices/AGENTS.md",
+      "plugins/build-web-apps/skills/supabase-best-practices/AGENTS.md",
+      "plugins/data-analytics/AGENTS.md",
+      "plugins/product-design/templates/mobile-app/AGENTS.md",
+      "plugins/product-design/templates/prototype/AGENTS.md",
+      "plugins/vercel/skills/react-best-practices/AGENTS.md",
+      "plugins/zoom/AGENTS.md"
+    ],
+    "adapters": [],
+    "adapters_detected": true,
+    "counts": {
+      "ok": 68,
+      "unresolved": 22,
+      "fail": 0,
+      "total": 90
+    },
+    "by_source": {
+      "framework": {
+        "ok": 68,
+        "unresolved": 22,
+        "fail": 0,
+        "total": 90
+      },
+      "repository": null
+    },
+    "by_kind": {
+      "identifier": {
+        "ok": 34,
+        "unresolved": 2,
+        "fail": 0,
+        "total": 36
+      },
+      "path": {
+        "ok": 34,
+        "unresolved": 20,
+        "fail": 0,
+        "total": 54
+      }
+    },
+    "by_file": {
+      "plugins/build-web-apps/skills/react-best-practices/AGENTS.md": {
+        "ok": 2,
+        "unresolved": 8,
+        "fail": 0,
+        "total": 10
+      },
+      "plugins/build-web-apps/skills/supabase-best-practices/AGENTS.md": {
+        "ok": 2,
+        "unresolved": 0,
+        "fail": 0,
+        "total": 2
+      },
+      "plugins/data-analytics/AGENTS.md": {
+        "ok": 6,
+        "unresolved": 0,
+        "fail": 0,
+        "total": 6
+      },
+      "plugins/product-design/templates/mobile-app/AGENTS.md": {
+        "ok": 50,
+        "unresolved": 3,
+        "fail": 0,
+        "total": 53
+      },
+      "plugins/product-design/templates/prototype/AGENTS.md": {
+        "ok": 6,
+        "unresolved": 3,
+        "fail": 0,
+        "total": 9
+      },
+      "plugins/vercel/skills/react-best-practices/AGENTS.md": {
+        "ok": 2,
+        "unresolved": 8,
+        "fail": 0,
+        "total": 10
+      }
+    },
+    "static": null,
+    "typecheck": null,
+    "warnings": [
+      "guidance glob matches no file: **/CLAUDE.md",
+      "guidance glob matches no file: .github/copilot-instructions.md",
+      "guidance glob matches no file: .github/instructions/*.md"
+    ],
+    "incomplete": false,
+    "incomplete_reasons": [],
+    "scan_config": {
+      "source": null,
+      "identifiers": "unresolved",
+      "identifiers_demoted": 2,
+      "ignore": [],
+      "errors": []
+    },
+    "claims": [
+      {
+        "file": "plugins/build-web-apps/skills/react-best-practices/AGENTS.md",
+        "line": 395,
+        "kind": "path",
+        "claim": "index.js",
+        "status": "ok_basename",
+        "why": "bare name; 4 match(es), e.g. plugins/plugin-eval/src/index.js",
+        "ctx": "Import directly from source files instead of barrel files to avoid loading thousands of unused modules. **Barrel files** are entry points that re-export multiple modules (e.g., `index.js` that does `e",
+        "source": "framework"
+      },
+      {
+        "file": "plugins/build-web-apps/skills/react-best-practices/AGENTS.md",
+        "line": 442,
+        "kind": "path",
+        "claim": "@mui/material",
+        "status": "unresolved",
+        "why": "tried @mui/material, plugins/build-web-apps/skills/react-best-practices/@mui/material, plugins/build-web-apps/skills/@mui/material, plugins/build-web-apps/@mui/material, plugins/@mui/material",
+        "ctx": "Libraries commonly affected: `lucide-react`, `@mui/material`, `@mui/icons-material`, `@tabler/icons-react`, `react-icons`, `@headlessui/react`, `@radix-ui/react-*`, `lodash`, `ramda`, `date-fns`, `rxj",
+        "source": "framework"
+      },
+      {
+        "file": "plugins/build-web-apps/skills/react-best-practices/AGENTS.md",
+        "line": 442,
+        "kind": "path",
+        "claim": "@mui/icons-material",
+        "status": "unresolved",
+        "why": "tried @mui/icons-material, plugins/build-web-apps/skills/react-best-practices/@mui/icons-material, plugins/build-web-apps/skills/@mui/icons-material, plugins/build-web-apps/@mui/icons-material, plugins/@mui/icons-material",
+        "ctx": "Libraries commonly affected: `lucide-react`, `@mui/material`, `@mui/icons-material`, `@tabler/icons-react`, `react-icons`, `@headlessui/react`, `@radix-ui/react-*`, `lodash`, `ramda`, `date-fns`, `rxj",
+        "source": "framework"
+      },
+      {
+        "file": "plugins/build-web-apps/skills/react-best-practices/AGENTS.md",
+        "line": 442,
+        "kind": "path",
+        "claim": "@tabler/icons-react",
+        "status": "unresolved",
+        "why": "tried @tabler/icons-react, plugins/build-web-apps/skills/react-best-practices/@tabler/icons-react, plugins/build-web-apps/skills/@tabler/icons-react, plugins/build-web-apps/@tabler/icons-react, plugins/@tabler/icons-react",
+        "ctx": "Libraries commonly affected: `lucide-react`, `@mui/material`, `@mui/icons-material`, `@tabler/icons-react`, `react-icons`, `@headlessui/react`, `@radix-ui/react-*`, `lodash`, `ramda`, `date-fns`, `rxj",
+        "source": "framework"
+      },
+      {
+        "file": "plugins/build-web-apps/skills/react-best-practices/AGENTS.md",
+        "line": 442,
+        "kind": "path",
+        "claim": "@headlessui/react",
+        "status": "unresolved",
+        "why": "tried @headlessui/react, plugins/build-web-apps/skills/react-best-practices/@headlessui/react, plugins/build-web-apps/skills/@headlessui/react, plugins/build-web-apps/@headlessui/react, plugins/@headlessui/react",
+        "ctx": "Libraries commonly affected: `lucide-react`, `@mui/material`, `@mui/icons-material`, `@tabler/icons-react`, `react-icons`, `@headlessui/react`, `@radix-ui/react-*`, `lodash`, `ramda`, `date-fns`, `rxj",
+        "source": "framework"
+      },
+      {
+        "file": "plugins/build-web-apps/skills/react-best-practices/AGENTS.md",
+        "line": 442,
+        "kind": "path",
+        "claim": "@radix-ui/react-*",
+        "status": "unresolved",
+        "why": "glob @radix-ui/react-* matches nothing in the tree; a build may create it",
+        "ctx": "Libraries commonly affected: `lucide-react`, `@mui/material`, `@mui/icons-material`, `@tabler/icons-react`, `react-icons`, `@headlessui/react`, `@radix-ui/react-*`, `lodash`, `ramda`, `date-fns`, `rxj",
+        "source": "framework"
+      },
+      {
+        "file": "plugins/build-web-apps/skills/react-best-practices/AGENTS.md",
+        "line": 522,
+        "kind": "path",
+        "claim": "next/dynamic",
+        "status": "unresolved",
+        "why": "tried next/dynamic, plugins/build-web-apps/skills/react-best-practices/next/dynamic, plugins/build-web-apps/skills/next/dynamic, plugins/build-web-apps/next/dynamic, plugins/next/dynamic",
+        "ctx": "Use `next/dynamic` to lazy-load large components not needed on initial render.",
+        "source": "framework"
+      },
+      {
+        "file": "plugins/build-web-apps/skills/react-best-practices/AGENTS.md",
+        "line": 1473,
+        "kind": "identifier",
+        "claim": "UserProfile",
+        "status": "unresolved_identifier",
+        "why": "`UserProfile` not found in tracked non-doc files; a bare name may be external (an API, a sibling package, a builtin), so it does not fail unless .dokimi/scan.toml sets identifiers = \"fail\"",
+        "ctx": "Every time `UserProfile` renders, `Avatar` and `Stats` are new component types. React unmounts the old instances and mounts new ones, losing any internal state, running effects again, and recreating D",
+        "source": "framework"
+      },
+      {
+        "file": "plugins/build-web-apps/skills/react-best-practices/AGENTS.md",
+        "line": 2369,
+        "kind": "path",
+        "claim": "next/script",
+        "status": "unresolved",
+        "why": "tried next/script, plugins/build-web-apps/skills/react-best-practices/next/script, plugins/build-web-apps/skills/next/script, plugins/build-web-apps/next/script, plugins/next/script",
+        "ctx": "**Note:** In Next.js, prefer the `next/script` component with `strategy` prop instead of raw script tags:",
+        "source": "framework"
+      },
+      {
+        "file": "plugins/build-web-apps/skills/react-best-practices/AGENTS.md",
+        "line": 2377,
+        "kind": "identifier",
+        "claim": "NaN",
+        "status": "ok",
+        "why": "`NaN` found in tracked non-doc files",
+        "ctx": "Use explicit ternary operators (`? :`) instead of `&&` for conditional rendering when the condition can be `0`, `NaN`, or other falsy values that render.",
+        "source": "framework"
+      },
+      {
+        "file": "plugins/build-web-apps/skills/supabase-best-practices/AGENTS.md",
+        "line": 14,
+        "kind": "path",
+        "claim": "SKILL.md",
+        "status": "ok",
+        "why": "plugins/build-web-apps/skills/supabase-best-practices/SKILL.md",
+        "ctx": "1. Read `SKILL.md` for the main skill instructions",
+        "source": "framework"
+      },
+      {
+        "file": "plugins/build-web-apps/skills/supabase-best-practices/AGENTS.md",
+        "line": 15,
+        "kind": "path",
+        "claim": "references/",
+        "status": "ok",
+        "why": "plugins/build-web-apps/skills/supabase-best-practices/references",
+        "ctx": "2. Browse `references/` for detailed documentation on specific topics",
+        "source": "framework"
+      },
+      {
+        "file": "plugins/data-analytics/AGENTS.md",
+        "line": 9,
+        "kind": "path",
+        "claim": "src/codex-style-contract.md",
+        "status": "ok",
+        "why": "plugins/data-analytics/src/codex-style-contract.md",
+        "ctx": "Follow the local Codex style contract in `src/codex-style-contract.md`.",
+        "source": "framework"
+      },
+      {
+        "file": "plugins/data-analytics/AGENTS.md",
+        "line": 10,
+        "kind": "path",
+        "claim": "src/styles/codex-theme.css",
+        "status": "ok",
+        "why": "plugins/data-analytics/src/styles/codex-theme.css",
+        "ctx": "`src/styles/codex-theme.css` is the copied Codex fallback baseline and must load before `src/analytics-app/tokens.css`. Shared surfaces, controls, typography, spacing, borders, radii, shadows, focus, ",
+        "source": "framework"
+      },
+      {
+        "file": "plugins/data-analytics/AGENTS.md",
+        "line": 10,
+        "kind": "path",
+        "claim": "src/analytics-app/tokens.css",
+        "status": "ok",
+        "why": "plugins/data-analytics/src/analytics-app/tokens.css",
+        "ctx": "`src/styles/codex-theme.css` is the copied Codex fallback baseline and must load before `src/analytics-app/tokens.css`. Shared surfaces, controls, typography, spacing, borders, radii, shadows, focus, ",
+        "source": "framework"
+      },
+      {
+        "file": "plugins/data-analytics/AGENTS.md",
+        "line": 18,
+        "kind": "identifier",
+        "claim": "validate_artifact",
+        "status": "ok",
+        "why": "`validate_artifact` found in tracked non-doc files",
+        "ctx": "Standalone HTML reports and dashboards are generated from the canonical `validate_artifact` input with `skills/build-report/scripts/build_portable_artifact.mjs`. The packaged portable entry must stay ",
+        "source": "framework"
+      },
+      {
+        "file": "plugins/data-analytics/AGENTS.md",
+        "line": 18,
+        "kind": "path",
+        "claim": "skills/build-report/scripts/build_portable_artifact.mjs",
+        "status": "ok",
+        "why": "plugins/data-analytics/skills/build-report/scripts/build_portable_artifact.mjs",
+        "ctx": "Standalone HTML reports and dashboards are generated from the canonical `validate_artifact` input with `skills/build-report/scripts/build_portable_artifact.mjs`. The packaged portable entry must stay ",
+        "source": "framework"
+      },
+      {
+        "file": "plugins/data-analytics/AGENTS.md",
+        "line": 24,
+        "kind": "path",
+        "claim": "assets/",
+        "status": "ok",
+        "why": "plugins/data-analytics/assets",
+        "ctx": "The plugin package is materialized directly from this directory. After changing widget source, run `npm run build` so `assets/` and normalized bundle parts stay aligned, then reinstall the updated dev",
+        "source": "framework"
+      },
+      {
+        "file": "plugins/product-design/templates/mobile-app/AGENTS.md",
+        "line": 7,
+        "kind": "path",
+        "claim": "AGENTS.md",
+        "status": "ok",
+        "why": "plugins/product-design/templates/mobile-app/AGENTS.md",
+        "ctx": "Before planning or implementing any mobile-app change, read this `AGENTS.md` in full. It is the source of truth for the template's runtime and component guidance.",
+        "source": "framework"
+      },
+      {
+        "file": "plugins/product-design/templates/mobile-app/AGENTS.md",
+        "line": 9,
+        "kind": "path",
+        "claim": "AGENTS.md",
+        "status": "ok",
+        "why": "plugins/product-design/templates/mobile-app/AGENTS.md",
+        "ctx": "Before making substantial visual changes, use the Product Design plugin's `get-context` skill when the visual source is unclear or no longer matches the current goal. When the user gives durable proto",
+        "source": "framework"
+      },
+      {
+        "file": "plugins/product-design/templates/mobile-app/AGENTS.md",
+        "line": 15,
+        "kind": "path",
+        "claim": "src/Prototype.tsx",
+        "status": "ok",
+        "why": "plugins/product-design/templates/mobile-app/src/Prototype.tsx",
+        "ctx": "- Build app-specific UI in `src/Prototype.tsx` and `src/prototype.css`.",
+        "source": "framework"
+      },
+      {
+        "file": "plugins/product-design/templates/mobile-app/AGENTS.md",
+        "line": 15,
+        "kind": "path",
+        "claim": "src/prototype.css",
+        "status": "ok",
+        "why": "plugins/product-design/templates/mobile-app/src/prototype.css",
+        "ctx": "- Build app-specific UI in `src/Prototype.tsx` and `src/prototype.css`.",
+        "source": "framework"
+      },
+      {
+        "file": "plugins/product-design/templates/mobile-app/AGENTS.md",
+        "line": 16,
+        "kind": "path",
+        "claim": "src/App.tsx",
+        "status": "ok",
+        "why": "plugins/product-design/templates/mobile-app/src/App.tsx",
+        "ctx": "- Treat `src/App.tsx`, `src/main.tsx`, `src/styles.css`, `src/mobile/`, `public/assets/iphone/`, `public/assets/android/`, `public/assets/status/`, `vite.config.ts`, `worker/index.js`, and `scripts/pr",
+        "source": "framework"
+      },
+      {
+        "file": "plugins/product-design/templates/mobile-app/AGENTS.md",
+        "line": 16,
+        "kind": "path",
+        "claim": "src/main.tsx",
+        "status": "ok",
+        "why": "plugins/product-design/templates/mobile-app/src/main.tsx",
+        "ctx": "- Treat `src/App.tsx`, `src/main.tsx`, `src/styles.css`, `src/mobile/`, `public/assets/iphone/`, `public/assets/android/`, `public/assets/status/`, `vite.config.ts`, `worker/index.js`, and `scripts/pr",
+        "source": "framework"
+      },
+      {
+        "file": "plugins/product-design/templates/mobile-app/AGENTS.md",
+        "line": 16,
+        "kind": "path",
+        "claim": "src/styles.css",
+        "status": "ok",
+        "why": "plugins/product-design/templates/mobile-app/src/styles.css",
+        "ctx": "- Treat `src/App.tsx`, `src/main.tsx`, `src/styles.css`, `src/mobile/`, `public/assets/iphone/`, `public/assets/android/`, `public/assets/status/`, `vite.config.ts`, `worker/index.js`, and `scripts/pr",
+        "source": "framework"
+      },
+      {
+        "file": "plugins/product-design/templates/mobile-app/AGENTS.md",
+        "line": 16,
+        "kind": "path",
+        "claim": "src/mobile/",
+        "status": "ok",
+        "why": "plugins/product-design/templates/mobile-app/src/mobile",
+        "ctx": "- Treat `src/App.tsx`, `src/main.tsx`, `src/styles.css`, `src/mobile/`, `public/assets/iphone/`, `public/assets/android/`, `public/assets/status/`, `vite.config.ts`, `worker/index.js`, and `scripts/pr",
+        "source": "framework"
+      },
+      {
+        "file": "plugins/product-design/templates/mobile-app/AGENTS.md",
+        "line": 16,
+        "kind": "path",
+        "claim": "public/assets/iphone/",
+        "status": "ok",
+        "why": "plugins/product-design/templates/mobile-app/public/assets/iphone",
+        "ctx": "- Treat `src/App.tsx`, `src/main.tsx`, `src/styles.css`, `src/mobile/`, `public/assets/iphone/`, `public/assets/android/`, `public/assets/status/`, `vite.config.ts`, `worker/index.js`, and `scripts/pr",
+        "source": "framework"
+      },
+      {
+        "file": "plugins/product-design/templates/mobile-app/AGENTS.md",
+        "line": 16,
+        "kind": "path",
+        "claim": "public/assets/android/",
+        "status": "ok",
+        "why": "plugins/product-design/templates/mobile-app/public/assets/android",
+        "ctx": "- Treat `src/App.tsx`, `src/main.tsx`, `src/styles.css`, `src/mobile/`, `public/assets/iphone/`, `public/assets/android/`, `public/assets/status/`, `vite.config.ts`, `worker/index.js`, and `scripts/pr",
+        "source": "framework"
+      },
+      {
+        "file": "plugins/product-design/templates/mobile-app/AGENTS.md",
+        "line": 16,
+        "kind": "path",
+        "claim": "public/assets/status/",
+        "status": "ok",
+        "why": "plugins/product-design/templates/mobile-app/public/assets/status",
+        "ctx": "- Treat `src/App.tsx`, `src/main.tsx`, `src/styles.css`, `src/mobile/`, `public/assets/iphone/`, `public/assets/android/`, `public/assets/status/`, `vite.config.ts`, `worker/index.js`, and `scripts/pr",
+        "source": "framework"
+      },
+      {
+        "file": "plugins/product-design/templates/mobile-app/AGENTS.md",
+        "line": 16,
+        "kind": "path",
+        "claim": "vite.config.ts",
+        "status": "ok",
+        "why": "plugins/product-design/templates/mobile-app/vite.config.ts",
+        "ctx": "- Treat `src/App.tsx`, `src/main.tsx`, `src/styles.css`, `src/mobile/`, `public/assets/iphone/`, `public/assets/android/`, `public/assets/status/`, `vite.config.ts`, `worker/index.js`, and `scripts/pr",
+        "source": "framework"
+      },
+      {
+        "file": "plugins/product-design/templates/mobile-app/AGENTS.md",
+        "line": 16,
+        "kind": "path",
+        "claim": "worker/index.js",
+        "status": "ok",
+        "why": "plugins/product-design/templates/mobile-app/worker/index.js",
+        "ctx": "- Treat `src/App.tsx`, `src/main.tsx`, `src/styles.css`, `src/mobile/`, `public/assets/iphone/`, `public/assets/android/`, `public/assets/status/`, `vite.config.ts`, `worker/index.js`, and `scripts/pr",
+        "source": "framework"
+      },
+      {
+        "file": "plugins/product-design/templates/mobile-app/AGENTS.md",
+        "line": 16,
+        "kind": "path",
+        "claim": "scripts/prepare-sites-build.mjs",
+        "status": "ok",
+        "why": "plugins/product-design/templates/mobile-app/scripts/prepare-sites-build.mjs",
+        "ctx": "- Treat `src/App.tsx`, `src/main.tsx`, `src/styles.css`, `src/mobile/`, `public/assets/iphone/`, `public/assets/android/`, `public/assets/status/`, `vite.config.ts`, `worker/index.js`, and `scripts/pr",
+        "source": "framework"
+      },
+      {
+        "file": "plugins/product-design/templates/mobile-app/AGENTS.md",
+        "line": 18,
+        "kind": "path",
+        "claim": "dist/client/index.html",
+        "status": "unresolved",
+        "why": "tried dist/client/index.html, plugins/product-design/templates/mobile-app/dist/client/index.html, plugins/product-design/templates/dist/client/index.html, plugins/product-design/dist/client/index.html, plugins/dist/client/index.html; plugins/product-design/templates/mobile-app/.gitignore:2 (`dist/`) ignores it, so it is likely generated rather than tracked",
+        "ctx": "- `npm run build` preserves the mobile runtime and prepares the static Cloudflare Worker output required by Sites. Before a Sites handoff, confirm `dist/client/index.html`, `dist/server/index.js`, `di",
+        "source": "framework"
+      },
+      {
+        "file": "plugins/product-design/templates/mobile-app/AGENTS.md",
+        "line": 18,
+        "kind": "path",
+        "claim": "dist/server/index.js",
+        "status": "unresolved",
+        "why": "tried dist/server/index.js, plugins/product-design/templates/mobile-app/dist/server/index.js, plugins/product-design/templates/dist/server/index.js, plugins/product-design/dist/server/index.js, plugins/dist/server/index.js; plugins/product-design/templates/mobile-app/.gitignore:2 (`dist/`) ignores it, so it is likely generated rather than tracked",
+        "ctx": "- `npm run build` preserves the mobile runtime and prepares the static Cloudflare Worker output required by Sites. Before a Sites handoff, confirm `dist/client/index.html`, `dist/server/index.js`, `di",
+        "source": "framework"
+      },
+      {
+        "file": "plugins/product-design/templates/mobile-app/AGENTS.md",
+        "line": 18,
+        "kind": "path",
+        "claim": "dist/.openai/hosting.json",
+        "status": "unresolved",
+        "why": "tried dist/.openai/hosting.json, plugins/product-design/templates/mobile-app/dist/.openai/hosting.json, plugins/product-design/templates/dist/.openai/hosting.json, plugins/product-design/dist/.openai/hosting.json, plugins/dist/.openai/hosting.json; plugins/product-design/templates/mobile-app/.gitignore:2 (`dist/`) ignores it, so it is likely generated rather than tracked",
+        "ctx": "- `npm run build` preserves the mobile runtime and prepares the static Cloudflare Worker output required by Sites. Before a Sites handoff, confirm `dist/client/index.html`, `dist/server/index.js`, `di",
+        "source": "framework"
+      },
+      {
+        "file": "plugins/product-design/templates/mobile-app/AGENTS.md",
+        "line": 18,
+        "kind": "path",
+        "claim": ".openai/hosting.json",
+        "status": "ok",
+        "why": "plugins/product-design/templates/mobile-app/.openai/hosting.json",
+        "ctx": "- `npm run build` preserves the mobile runtime and prepares the static Cloudflare Worker output required by Sites. Before a Sites handoff, confirm `dist/client/index.html`, `dist/server/index.js`, `di",
+        "source": "framework"
+      },
+      {
+        "file": "plugins/product-design/templates/mobile-app/AGENTS.md",
+        "line": 23,
+        "kind": "identifier",
+        "claim": "PhoneFrame",
+        "status": "ok",
+        "why": "`PhoneFrame` found in tracked non-doc files",
+        "ctx": "- Keep `App` composed around `PhoneFrame` -> `KeyboardProvider`, with `StatusBar`, app content, `HomeIndicator`, and `KeyboardDock` mounted inside the phone frame. `StatusBar` and the iOS home indicat",
+        "source": "framework"
+      },
+      {
+        "file": "plugins/product-design/templates/mobile-app/AGENTS.md",
+        "line": 23,
+        "kind": "identifier",
+        "claim": "KeyboardProvider",
+        "status": "ok",
+        "why": "`KeyboardProvider` found in tracked non-doc files",
+        "ctx": "- Keep `App` composed around `PhoneFrame` -> `KeyboardProvider`, with `StatusBar`, app content, `HomeIndicator`, and `KeyboardDock` mounted inside the phone frame. `StatusBar` and the iOS home indicat",
+        "source": "framework"
+      },
+      {
+        "file": "plugins/product-design/templates/mobile-app/AGENTS.md",
+        "line": 23,
+        "kind": "identifier",
+        "claim": "StatusBar",
+        "status": "ok",
+        "why": "`StatusBar` found in tracked non-doc files",
+        "ctx": "- Keep `App` composed around `PhoneFrame` -> `KeyboardProvider`, with `StatusBar`, app content, `HomeIndicator`, and `KeyboardDock` mounted inside the phone frame. `StatusBar` and the iOS home indicat",
+        "source": "framework"
+      },
+      {
+        "file": "plugins/product-design/templates/mobile-app/AGENTS.md",
+        "line": 23,
+        "kind": "identifier",
+        "claim": "HomeIndicator",
+        "status": "ok",
+        "why": "`HomeIndicator` found in tracked non-doc files",
+        "ctx": "- Keep `App` composed around `PhoneFrame` -> `KeyboardProvider`, with `StatusBar`, app content, `HomeIndicator`, and `KeyboardDock` mounted inside the phone frame. `StatusBar` and the iOS home indicat",
+        "source": "framework"
+      },
+      {
+        "file": "plugins/product-design/templates/mobile-app/AGENTS.md",
+        "line": 23,
+        "kind": "identifier",
+        "claim": "KeyboardDock",
+        "status": "ok",
+        "why": "`KeyboardDock` found in tracked non-doc files",
+        "ctx": "- Keep `App` composed around `PhoneFrame` -> `KeyboardProvider`, with `StatusBar`, app content, `HomeIndicator`, and `KeyboardDock` mounted inside the phone frame. `StatusBar` and the iOS home indicat",
+        "source": "framework"
+      },
+      {
+        "file": "plugins/product-design/templates/mobile-app/AGENTS.md",
+        "line": 23,
+        "kind": "identifier",
+        "claim": "StatusBar",
+        "status": "ok",
+        "why": "`StatusBar` found in tracked non-doc files",
+        "ctx": "- Keep `App` composed around `PhoneFrame` -> `KeyboardProvider`, with `StatusBar`, app content, `HomeIndicator`, and `KeyboardDock` mounted inside the phone frame. `StatusBar` and the iOS home indicat",
+        "source": "framework"
+      },
+      {
+        "file": "plugins/product-design/templates/mobile-app/AGENTS.md",
+        "line": 24,
+        "kind": "path",
+        "claim": "public/assets/android/navigation-bar.svg",
+        "status": "ok",
+        "why": "plugins/product-design/templates/mobile-app/public/assets/android/navigation-bar.svg",
+        "ctx": "- Preserve the `iPhone` / `Pixel 10` device picker and both calibrated device presets. The Pixel screen is `427 x 952`; its `32 x 32` camera circle and `public/assets/android/navigation-bar.svg` botto",
+        "source": "framework"
+      },
+      {
+        "file": "plugins/product-design/templates/mobile-app/AGENTS.md",
+        "line": 26,
+        "kind": "identifier",
+        "claim": "StatusBar",
+        "status": "ok",
+        "why": "`StatusBar` found in tracked non-doc files",
+        "ctx": "- Preserve `StatusBar` as live device chrome, including its platform-specific typography, source status-icon assets, and spacing. Pixel 10 uses Roboto, Android indicators, and 32px top, left, and righ",
+        "source": "framework"
+      },
+      {
+        "file": "plugins/product-design/templates/mobile-app/AGENTS.md",
+        "line": 27,
+        "kind": "identifier",
+        "claim": "PhoneFrame",
+        "status": "ok",
+        "why": "`PhoneFrame` found in tracked non-doc files",
+        "ctx": "- `PhoneFrame` owns the calibrated device frame, screen portal, device picker, camera cutout, and custom cursor. Keep device assets in `public/assets/iphone/` and `public/assets/android/`; if an asset",
+        "source": "framework"
+      },
+      {
+        "file": "plugins/product-design/templates/mobile-app/AGENTS.md",
+        "line": 27,
+        "kind": "path",
+        "claim": "public/assets/iphone/",
+        "status": "ok",
+        "why": "plugins/product-design/templates/mobile-app/public/assets/iphone",
+        "ctx": "- `PhoneFrame` owns the calibrated device frame, screen portal, device picker, camera cutout, and custom cursor. Keep device assets in `public/assets/iphone/` and `public/assets/android/`; if an asset",
+        "source": "framework"
+      },
+      {
+        "file": "plugins/product-design/templates/mobile-app/AGENTS.md",
+        "line": 27,
+        "kind": "path",
+        "claim": "public/assets/android/",
+        "status": "ok",
+        "why": "plugins/product-design/templates/mobile-app/public/assets/android",
+        "ctx": "- `PhoneFrame` owns the calibrated device frame, screen portal, device picker, camera cutout, and custom cursor. Keep device assets in `public/assets/iphone/` and `public/assets/android/`; if an asset",
+        "source": "framework"
+      },
+      {
+        "file": "plugins/product-design/templates/mobile-app/AGENTS.md",
+        "line": 28,
+        "kind": "identifier",
+        "claim": "MobileScroll",
+        "status": "ok",
+        "why": "`MobileScroll` found in tracked non-doc files",
+        "ctx": "- Use `MobileScroll` directly for simple single-screen prototypes. Use `FlowStack` for conventional multi-screen flows whose routes can own their fixed header and footer; when using it, define each ro",
+        "source": "framework"
+      },
+      {
+        "file": "plugins/product-design/templates/mobile-app/AGENTS.md",
+        "line": 28,
+        "kind": "identifier",
+        "claim": "FlowStack",
+        "status": "ok",
+        "why": "`FlowStack` found in tracked non-doc files",
+        "ctx": "- Use `MobileScroll` directly for simple single-screen prototypes. Use `FlowStack` for conventional multi-screen flows whose routes can own their fixed header and footer; when using it, define each ro",
+        "source": "framework"
+      },
+      {
+        "file": "plugins/product-design/templates/mobile-app/AGENTS.md",
+        "line": 28,
+        "kind": "identifier",
+        "claim": "FlowScreen",
+        "status": "ok",
+        "why": "`FlowScreen` found in tracked non-doc files",
+        "ctx": "- Use `MobileScroll` directly for simple single-screen prototypes. Use `FlowStack` for conventional multi-screen flows whose routes can own their fixed header and footer; when using it, define each ro",
+        "source": "framework"
+      },
+      {
+        "file": "plugins/product-design/templates/mobile-app/AGENTS.md",
+        "line": 28,
+        "kind": "identifier",
+        "claim": "FlowStack",
+        "status": "ok",
+        "why": "`FlowStack` found in tracked non-doc files",
+        "ctx": "- Use `MobileScroll` directly for simple single-screen prototypes. Use `FlowStack` for conventional multi-screen flows whose routes can own their fixed header and footer; when using it, define each ro",
+        "source": "framework"
+      },
+      {
+        "file": "plugins/product-design/templates/mobile-app/AGENTS.md",
+        "line": 30,
+        "kind": "identifier",
+        "claim": "FlowStack",
+        "status": "ok",
+        "why": "`FlowStack` found in tracked non-doc files",
+        "ctx": "- For a layered app shell\u2014such as a persistent composer, independently presented sheet, pushed/peek sidebar, or app-wide transition\u2014compose directly in `Prototype.tsx` rather than forcing it through `",
+        "source": "framework"
+      },
+      {
+        "file": "plugins/product-design/templates/mobile-app/AGENTS.md",
+        "line": 30,
+        "kind": "identifier",
+        "claim": "MobileScroll",
+        "status": "ok",
+        "why": "`MobileScroll` found in tracked non-doc files",
+        "ctx": "- For a layered app shell\u2014such as a persistent composer, independently presented sheet, pushed/peek sidebar, or app-wide transition\u2014compose directly in `Prototype.tsx` rather than forcing it through `",
+        "source": "framework"
+      },
+      {
+        "file": "plugins/product-design/templates/mobile-app/AGENTS.md",
+        "line": 31,
+        "kind": "identifier",
+        "claim": "FlowScreen",
+        "status": "ok",
+        "why": "`FlowScreen` found in tracked non-doc files",
+        "ctx": "- When using `FlowScreen`, put route-owned fixed headers or footers in `FlowScreen.header` or `FlowScreen.footer`. Set `headerHeight` to the visible app-toolbar height; `FlowStack` adds the device's t",
+        "source": "framework"
+      },
+      {
+        "file": "plugins/product-design/templates/mobile-app/AGENTS.md",
+        "line": 31,
+        "kind": "identifier",
+        "claim": "FlowStack",
+        "status": "ok",
+        "why": "`FlowStack` found in tracked non-doc files",
+        "ctx": "- When using `FlowScreen`, put route-owned fixed headers or footers in `FlowScreen.header` or `FlowScreen.footer`. Set `headerHeight` to the visible app-toolbar height; `FlowStack` adds the device's t",
+        "source": "framework"
+      },
+      {
+        "file": "plugins/product-design/templates/mobile-app/AGENTS.md",
+        "line": 31,
+        "kind": "identifier",
+        "claim": "StatusBar",
+        "status": "ok",
+        "why": "`StatusBar` found in tracked non-doc files",
+        "ctx": "- When using `FlowScreen`, put route-owned fixed headers or footers in `FlowScreen.header` or `FlowScreen.footer`. Set `headerHeight` to the visible app-toolbar height; `FlowStack` adds the device's t",
+        "source": "framework"
+      },
+      {
+        "file": "plugins/product-design/templates/mobile-app/AGENTS.md",
+        "line": 32,
+        "kind": "identifier",
+        "claim": "MobileScroll",
+        "status": "ok",
+        "why": "`MobileScroll` found in tracked non-doc files",
+        "ctx": "- Render only scrollable content inside `MobileScroll`; it is for content that should move with scroll and rubber-band overscroll. Keep app-owned headers, nav bars, tabs, composers, and overlays outsi",
+        "source": "framework"
+      },
+      {
+        "file": "plugins/product-design/templates/mobile-app/AGENTS.md",
+        "line": 33,
+        "kind": "identifier",
+        "claim": "MobileScroll",
+        "status": "ok",
+        "why": "`MobileScroll` found in tracked non-doc files",
+        "ctx": "- Buttons, links, cards, and images inside `MobileScroll` should still allow drag scrolling when the pointer moves beyond tap slop. Use `data-scroll-drag=\"ignore\"` only for rare controls that must own",
+        "source": "framework"
+      },
+      {
+        "file": "plugins/product-design/templates/mobile-app/AGENTS.md",
+        "line": 34,
+        "kind": "identifier",
+        "claim": "MobileScroll",
+        "status": "ok",
+        "why": "`MobileScroll` found in tracked non-doc files",
+        "ctx": "- Do not add `var(--keyboard-height)` to ordinary screen/content padding inside `MobileScroll`; the scroll viewport already shrinks above the simulated keyboard. For custom fixed composers, search bar",
+        "source": "framework"
+      },
+      {
+        "file": "plugins/product-design/templates/mobile-app/AGENTS.md",
+        "line": 35,
+        "kind": "identifier",
+        "claim": "KeyboardInput",
+        "status": "ok",
+        "why": "`KeyboardInput` found in tracked non-doc files",
+        "ctx": "- Use `KeyboardInput`, `KeyboardTextarea`, or `MobileTextField` for every text-entry control. A raw `input` or `textarea` disconnects focus, keyboard animation, safe-area insets, and attached surfaces",
+        "source": "framework"
+      },
+      {
+        "file": "plugins/product-design/templates/mobile-app/AGENTS.md",
+        "line": 35,
+        "kind": "identifier",
+        "claim": "KeyboardTextarea",
+        "status": "ok",
+        "why": "`KeyboardTextarea` found in tracked non-doc files",
+        "ctx": "- Use `KeyboardInput`, `KeyboardTextarea`, or `MobileTextField` for every text-entry control. A raw `input` or `textarea` disconnects focus, keyboard animation, safe-area insets, and attached surfaces",
+        "source": "framework"
+      },
+      {
+        "file": "plugins/product-design/templates/mobile-app/AGENTS.md",
+        "line": 35,
+        "kind": "identifier",
+        "claim": "MobileTextField",
+        "status": "ok",
+        "why": "`MobileTextField` found in tracked non-doc files",
+        "ctx": "- Use `KeyboardInput`, `KeyboardTextarea`, or `MobileTextField` for every text-entry control. A raw `input` or `textarea` disconnects focus, keyboard animation, safe-area insets, and attached surfaces",
+        "source": "framework"
+      },
+      {
+        "file": "plugins/product-design/templates/mobile-app/AGENTS.md",
+        "line": 36,
+        "kind": "identifier",
+        "claim": "BottomSheet",
+        "status": "ok",
+        "why": "`BottomSheet` found in tracked non-doc files",
+        "ctx": "- Use `BottomSheet` for phone-scoped sheets. Its props are `open`, `onOpenChange`, `title`, optional `description`, optional `snap`, and `children`; it renders through the phone screen portal and dism",
+        "source": "framework"
+      },
+      {
+        "file": "plugins/product-design/templates/mobile-app/AGENTS.md",
+        "line": 41,
+        "kind": "identifier",
+        "claim": "MobileScroll",
+        "status": "ok",
+        "why": "`MobileScroll` found in tracked non-doc files",
+        "ctx": "- `Carousel` can be nested directly inside `MobileScroll`. It owns horizontal gestures and automatically yields vertical gestures to the parent.",
+        "source": "framework"
+      },
+      {
+        "file": "plugins/product-design/templates/mobile-app/AGENTS.md",
+        "line": 46,
+        "kind": "path",
+        "claim": "src/mobile/COMPONENTS.md",
+        "status": "ok",
+        "why": "plugins/product-design/templates/mobile-app/src/mobile/COMPONENTS.md",
+        "ctx": "See `src/mobile/COMPONENTS.md` for the full component and gesture contract.",
+        "source": "framework"
+      },
+      {
+        "file": "plugins/product-design/templates/mobile-app/AGENTS.md",
+        "line": 58,
+        "kind": "identifier",
+        "claim": "FlowStack",
+        "status": "ok",
+        "why": "`FlowStack` found in tracked non-doc files",
+        "ctx": "`FlowStack` already hides the keyboard for `push`, `pop`, and `replace`. `BottomSheet` already hides it before opening. If you add new modal/sheet/navigation primitives, follow the same rule.",
+        "source": "framework"
+      },
+      {
+        "file": "plugins/product-design/templates/mobile-app/AGENTS.md",
+        "line": 58,
+        "kind": "identifier",
+        "claim": "BottomSheet",
+        "status": "ok",
+        "why": "`BottomSheet` found in tracked non-doc files",
+        "ctx": "`FlowStack` already hides the keyboard for `push`, `pop`, and `replace`. `BottomSheet` already hides it before opening. If you add new modal/sheet/navigation primitives, follow the same rule.",
+        "source": "framework"
+      },
+      {
+        "file": "plugins/product-design/templates/mobile-app/AGENTS.md",
+        "line": 66,
+        "kind": "identifier",
+        "claim": "MobileScroll",
+        "status": "ok",
+        "why": "`MobileScroll` found in tracked non-doc files",
+        "ctx": "- Do not trigger buttons or inputs after a pointer has become a drag. Preserve the drag suppression behavior in `MobileScroll`.",
+        "source": "framework"
+      },
+      {
+        "file": "plugins/product-design/templates/mobile-app/AGENTS.md",
+        "line": 68,
+        "kind": "identifier",
+        "claim": "KeyboardInput",
+        "status": "ok",
+        "why": "`KeyboardInput` found in tracked non-doc files",
+        "ctx": "- Use `KeyboardInput`, `KeyboardTextarea`, or `MobileTextField` for text entry so the simulated keyboard and safe-area insets stay connected.",
+        "source": "framework"
+      },
+      {
+        "file": "plugins/product-design/templates/mobile-app/AGENTS.md",
+        "line": 68,
+        "kind": "identifier",
+        "claim": "KeyboardTextarea",
+        "status": "ok",
+        "why": "`KeyboardTextarea` found in tracked non-doc files",
+        "ctx": "- Use `KeyboardInput`, `KeyboardTextarea`, or `MobileTextField` for text entry so the simulated keyboard and safe-area insets stay connected.",
+        "source": "framework"
+      },
+      {
+        "file": "plugins/product-design/templates/mobile-app/AGENTS.md",
+        "line": 68,
+        "kind": "identifier",
+        "claim": "MobileTextField",
+        "status": "ok",
+        "why": "`MobileTextField` found in tracked non-doc files",
+        "ctx": "- Use `KeyboardInput`, `KeyboardTextarea`, or `MobileTextField` for text entry so the simulated keyboard and safe-area insets stay connected.",
+        "source": "framework"
+      },
+      {
+        "file": "plugins/product-design/templates/prototype/AGENTS.md",
+        "line": 5,
+        "kind": "path",
+        "claim": "AGENTS.md",
+        "status": "ok",
+        "why": "plugins/product-design/templates/prototype/AGENTS.md",
+        "ctx": "Before making substantial visual changes, use the Product Design plugin's `get-context` skill when the visual source is unclear or no longer matches the current goal. When the user gives durable proto",
+        "source": "framework"
+      },
+      {
+        "file": "plugins/product-design/templates/prototype/AGENTS.md",
+        "line": 9,
+        "kind": "path",
+        "claim": "src/",
+        "status": "ok",
+        "why": "plugins/product-design/templates/prototype/src",
+        "ctx": "Build app UI in `src/`. Keep `.openai/hosting.json`, `worker/index.js`, `scripts/prepare-sites-build.mjs`, and `tests/sites-worker.test.mjs` intact so the same local prototype can be handed to Sites. ",
+        "source": "framework"
+      },
+      {
+        "file": "plugins/product-design/templates/prototype/AGENTS.md",
+        "line": 9,
+        "kind": "path",
+        "claim": ".openai/hosting.json",
+        "status": "ok",
+        "why": "plugins/product-design/templates/prototype/.openai/hosting.json",
+        "ctx": "Build app UI in `src/`. Keep `.openai/hosting.json`, `worker/index.js`, `scripts/prepare-sites-build.mjs`, and `tests/sites-worker.test.mjs` intact so the same local prototype can be handed to Sites. ",
+        "source": "framework"
+      },
+      {
+        "file": "plugins/product-design/templates/prototype/AGENTS.md",
+        "line": 9,
+        "kind": "path",
+        "claim": "worker/index.js",
+        "status": "ok",
+        "why": "plugins/product-design/templates/prototype/worker/index.js",
+        "ctx": "Build app UI in `src/`. Keep `.openai/hosting.json`, `worker/index.js`, `scripts/prepare-sites-build.mjs`, and `tests/sites-worker.test.mjs` intact so the same local prototype can be handed to Sites. ",
+        "source": "framework"
+      },
+      {
+        "file": "plugins/product-design/templates/prototype/AGENTS.md",
+        "line": 9,
+        "kind": "path",
+        "claim": "scripts/prepare-sites-build.mjs",
+        "status": "ok",
+        "why": "plugins/product-design/templates/prototype/scripts/prepare-sites-build.mjs",
+        "ctx": "Build app UI in `src/`. Keep `.openai/hosting.json`, `worker/index.js`, `scripts/prepare-sites-build.mjs`, and `tests/sites-worker.test.mjs` intact so the same local prototype can be handed to Sites. ",
+        "source": "framework"
+      },
+      {
+        "file": "plugins/product-design/templates/prototype/AGENTS.md",
+        "line": 9,
+        "kind": "path",
+        "claim": "tests/sites-worker.test.mjs",
+        "status": "ok",
+        "why": "plugins/product-design/templates/prototype/tests/sites-worker.test.mjs",
+        "ctx": "Build app UI in `src/`. Keep `.openai/hosting.json`, `worker/index.js`, `scripts/prepare-sites-build.mjs`, and `tests/sites-worker.test.mjs` intact so the same local prototype can be handed to Sites. ",
+        "source": "framework"
+      },
+      {
+        "file": "plugins/product-design/templates/prototype/AGENTS.md",
+        "line": 9,
+        "kind": "path",
+        "claim": "dist/client/index.html",
+        "status": "unresolved",
+        "why": "tried dist/client/index.html, plugins/product-design/templates/prototype/dist/client/index.html, plugins/product-design/templates/dist/client/index.html, plugins/product-design/dist/client/index.html, plugins/dist/client/index.html",
+        "ctx": "Build app UI in `src/`. Keep `.openai/hosting.json`, `worker/index.js`, `scripts/prepare-sites-build.mjs`, and `tests/sites-worker.test.mjs` intact so the same local prototype can be handed to Sites. ",
+        "source": "framework"
+      },
+      {
+        "file": "plugins/product-design/templates/prototype/AGENTS.md",
+        "line": 9,
+        "kind": "path",
+        "claim": "dist/server/index.js",
+        "status": "unresolved",
+        "why": "tried dist/server/index.js, plugins/product-design/templates/prototype/dist/server/index.js, plugins/product-design/templates/dist/server/index.js, plugins/product-design/dist/server/index.js, plugins/dist/server/index.js",
+        "ctx": "Build app UI in `src/`. Keep `.openai/hosting.json`, `worker/index.js`, `scripts/prepare-sites-build.mjs`, and `tests/sites-worker.test.mjs` intact so the same local prototype can be handed to Sites. ",
+        "source": "framework"
+      },
+      {
+        "file": "plugins/product-design/templates/prototype/AGENTS.md",
+        "line": 9,
+        "kind": "path",
+        "claim": "dist/.openai/hosting.json",
+        "status": "unresolved",
+        "why": "tried dist/.openai/hosting.json, plugins/product-design/templates/prototype/dist/.openai/hosting.json, plugins/product-design/templates/dist/.openai/hosting.json, plugins/product-design/dist/.openai/hosting.json, plugins/dist/.openai/hosting.json",
+        "ctx": "Build app UI in `src/`. Keep `.openai/hosting.json`, `worker/index.js`, `scripts/prepare-sites-build.mjs`, and `tests/sites-worker.test.mjs` intact so the same local prototype can be handed to Sites. ",
+        "source": "framework"
+      },
+      {
+        "file": "plugins/vercel/skills/react-best-practices/AGENTS.md",
+        "line": 395,
+        "kind": "path",
+        "claim": "index.js",
+        "status": "ok_basename",
+        "why": "bare name; 4 match(es), e.g. plugins/plugin-eval/src/index.js",
+        "ctx": "Import directly from source files instead of barrel files to avoid loading thousands of unused modules. **Barrel files** are entry points that re-export multiple modules (e.g., `index.js` that does `e",
+        "source": "framework"
+      },
+      {
+        "file": "plugins/vercel/skills/react-best-practices/AGENTS.md",
+        "line": 442,
+        "kind": "path",
+        "claim": "@mui/material",
+        "status": "unresolved",
+        "why": "tried @mui/material, plugins/vercel/skills/react-best-practices/@mui/material, plugins/vercel/skills/@mui/material, plugins/vercel/@mui/material, plugins/@mui/material",
+        "ctx": "Libraries commonly affected: `lucide-react`, `@mui/material`, `@mui/icons-material`, `@tabler/icons-react`, `react-icons`, `@headlessui/react`, `@radix-ui/react-*`, `lodash`, `ramda`, `date-fns`, `rxj",
+        "source": "framework"
+      },
+      {
+        "file": "plugins/vercel/skills/react-best-practices/AGENTS.md",
+        "line": 442,
+        "kind": "path",
+        "claim": "@mui/icons-material",
+        "status": "unresolved",
+        "why": "tried @mui/icons-material, plugins/vercel/skills/react-best-practices/@mui/icons-material, plugins/vercel/skills/@mui/icons-material, plugins/vercel/@mui/icons-material, plugins/@mui/icons-material",
+        "ctx": "Libraries commonly affected: `lucide-react`, `@mui/material`, `@mui/icons-material`, `@tabler/icons-react`, `react-icons`, `@headlessui/react`, `@radix-ui/react-*`, `lodash`, `ramda`, `date-fns`, `rxj",
+        "source": "framework"
+      },
+      {
+        "file": "plugins/vercel/skills/react-best-practices/AGENTS.md",
+        "line": 442,
+        "kind": "path",
+        "claim": "@tabler/icons-react",
+        "status": "unresolved",
+        "why": "tried @tabler/icons-react, plugins/vercel/skills/react-best-practices/@tabler/icons-react, plugins/vercel/skills/@tabler/icons-react, plugins/vercel/@tabler/icons-react, plugins/@tabler/icons-react",
+        "ctx": "Libraries commonly affected: `lucide-react`, `@mui/material`, `@mui/icons-material`, `@tabler/icons-react`, `react-icons`, `@headlessui/react`, `@radix-ui/react-*`, `lodash`, `ramda`, `date-fns`, `rxj",
+        "source": "framework"
+      },
+      {
+        "file": "plugins/vercel/skills/react-best-practices/AGENTS.md",
+        "line": 442,
+        "kind": "path",
+        "claim": "@headlessui/react",
+        "status": "unresolved",
+        "why": "tried @headlessui/react, plugins/vercel/skills/react-best-practices/@headlessui/react, plugins/vercel/skills/@headlessui/react, plugins/vercel/@headlessui/react, plugins/@headlessui/react",
+        "ctx": "Libraries commonly affected: `lucide-react`, `@mui/material`, `@mui/icons-material`, `@tabler/icons-react`, `react-icons`, `@headlessui/react`, `@radix-ui/react-*`, `lodash`, `ramda`, `date-fns`, `rxj",
+        "source": "framework"
+      },
+      {
+        "file": "plugins/vercel/skills/react-best-practices/AGENTS.md",
+        "line": 442,
+        "kind": "path",
+        "claim": "@radix-ui/react-*",
+        "status": "unresolved",
+        "why": "glob @radix-ui/react-* matches nothing in the tree; a build may create it",
+        "ctx": "Libraries commonly affected: `lucide-react`, `@mui/material`, `@mui/icons-material`, `@tabler/icons-react`, `react-icons`, `@headlessui/react`, `@radix-ui/react-*`, `lodash`, `ramda`, `date-fns`, `rxj",
+        "source": "framework"
+      },
+      {
+        "file": "plugins/vercel/skills/react-best-practices/AGENTS.md",
+        "line": 522,
+        "kind": "path",
+        "claim": "next/dynamic",
+        "status": "unresolved",
+        "why": "tried next/dynamic, plugins/vercel/skills/react-best-practices/next/dynamic, plugins/vercel/skills/next/dynamic, plugins/vercel/next/dynamic, plugins/next/dynamic",
+        "ctx": "Use `next/dynamic` to lazy-load large components not needed on initial render.",
+        "source": "framework"
+      },
+      {
+        "file": "plugins/vercel/skills/react-best-practices/AGENTS.md",
+        "line": 1473,
+        "kind": "identifier",
+        "claim": "UserProfile",
+        "status": "unresolved_identifier",
+        "why": "`UserProfile` not found in tracked non-doc files; a bare name may be external (an API, a sibling package, a builtin), so it does not fail unless .dokimi/scan.toml sets identifiers = \"fail\"",
+        "ctx": "Every time `UserProfile` renders, `Avatar` and `Stats` are new component types. React unmounts the old instances and mounts new ones, losing any internal state, running effects again, and recreating D",
+        "source": "framework"
+      },
+      {
+        "file": "plugins/vercel/skills/react-best-practices/AGENTS.md",
+        "line": 2369,
+        "kind": "path",
+        "claim": "next/script",
+        "status": "unresolved",
+        "why": "tried next/script, plugins/vercel/skills/react-best-practices/next/script, plugins/vercel/skills/next/script, plugins/vercel/next/script, plugins/next/script",
+        "ctx": "**Note:** In Next.js, prefer the `next/script` component with `strategy` prop instead of raw script tags:",
+        "source": "framework"
+      },
+      {
+        "file": "plugins/vercel/skills/react-best-practices/AGENTS.md",
+        "line": 2377,
+        "kind": "identifier",
+        "claim": "NaN",
+        "status": "ok",
+        "why": "`NaN` found in tracked non-doc files",
+        "ctx": "Use explicit ternary operators (`? :`) instead of `&&` for conditional rendering when the condition can be `0`, `NaN`, or other falsy values that render.",
+        "source": "framework"
+      }
+    ]
+  }
+}

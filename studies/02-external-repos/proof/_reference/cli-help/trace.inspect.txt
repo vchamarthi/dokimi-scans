@@ -1,0 +1,14 @@
+usage: dokimi trace inspect [-h] [--window WINDOW] [--calls] [--json]
+                            traces [traces ...]
+
+positional arguments:
+  traces           `claude -p --output-format stream-json --verbose` output
+                   files
+
+options:
+  -h, --help       show this help message and exit
+  --window WINDOW  Context window of the model in tokens; adds the peak's fill
+                   fraction
+  --calls          Also give every call's token counts and every compaction
+                   event
+  --json           Print cli_output.v1 on stdout (the summaries under data)

@@ -1,0 +1,353 @@
+{
+  "schema_version": "plan.v1",
+  "run_id": "20261202T220120Z-a56b6f7c",
+  "dokimi_version": "0.2.0",
+  "subjects": [
+    {
+      "id": "skill/agents-sdk",
+      "kind": "skill",
+      "sha": "2487fd59c1c1dea517350e38d0a80ec13e03ee30",
+      "fingerprint": "58e7fc43837f10d6270bae9c68b87178ccce346e6cbcc372ec66001ad3103d67"
+    },
+    {
+      "id": "skill/artifacts",
+      "kind": "skill",
+      "sha": "2487fd59c1c1dea517350e38d0a80ec13e03ee30",
+      "fingerprint": "dcbcb4eae6b87a8fbf14855fd9ba1966d2b2370c35f8ca1b6eb2d418042973a5"
+    },
+    {
+      "id": "skill/basin",
+      "kind": "skill",
+      "sha": "2487fd59c1c1dea517350e38d0a80ec13e03ee30",
+      "fingerprint": "b1eff8c39ffacebb5ce2274d34b3f6ece09da81f3ba176fbbc3011e04c99df3d"
+    },
+    {
+      "id": "skill/cf-cli",
+      "kind": "skill",
+      "sha": "2487fd59c1c1dea517350e38d0a80ec13e03ee30",
+      "fingerprint": "d9403b56329187606dbe383e91c8cc970374dce131283c1a819455b5f2dc1ebc"
+    },
+    {
+      "id": "skill/cloudflare",
+      "kind": "skill",
+      "sha": "2487fd59c1c1dea517350e38d0a80ec13e03ee30",
+      "fingerprint": "df6653b89214bddb57cc76969d14d01ffa57fc93e581d6e846f6ca8b2be7e0fb"
+    },
+    {
+      "id": "skill/cloudflare-app-bootstrap",
+      "kind": "skill",
+      "sha": "2487fd59c1c1dea517350e38d0a80ec13e03ee30",
+      "fingerprint": "d2c06a409cb43b2b8d2e2e20735f68d5ad96292b71180c5fa75d7f1cc54d5473"
+    },
+    {
+      "id": "skill/cloudflare-email-service",
+      "kind": "skill",
+      "sha": "2487fd59c1c1dea517350e38d0a80ec13e03ee30",
+      "fingerprint": "6995a9275f7f0f733a273278dadc1a3335b1ec120fddf9aec4805005f0db508e"
+    },
+    {
+      "id": "skill/cloudflare-one",
+      "kind": "skill",
+      "sha": "2487fd59c1c1dea517350e38d0a80ec13e03ee30",
+      "fingerprint": "fcc038d50e131f65de3fcbbd957a6673c15dcf127ec202a51a3a990230efd96d"
+    },
+    {
+      "id": "skill/cloudflare-one-migrations",
+      "kind": "skill",
+      "sha": "2487fd59c1c1dea517350e38d0a80ec13e03ee30",
+      "fingerprint": "76b53442c63b0c1a2af1d98270186e56e2b181a79f65242251b1b42363907280"
+    },
+    {
+      "id": "skill/durable-objects",
+      "kind": "skill",
+      "sha": "2487fd59c1c1dea517350e38d0a80ec13e03ee30",
+      "fingerprint": "27713478ebeeba04f13840334ca602bce9128177dce29d71a7eb224334c806cc"
+    },
+    {
+      "id": "skill/flagship",
+      "kind": "skill",
+      "sha": "2487fd59c1c1dea517350e38d0a80ec13e03ee30",
+      "fingerprint": "02b1c4280e14d639e6c600dc28a06d1dacc458f3df8b10a27ae7df14008c7e45"
+    },
+    {
+      "id": "skill/frameworks-on-cloudflare",
+      "kind": "skill",
+      "sha": "2487fd59c1c1dea517350e38d0a80ec13e03ee30",
+      "fingerprint": "e3daf151b150e72d44db7790aad41373cc426fadde0cb1a61f1279564c09f490"
+    },
+    {
+      "id": "skill/gateway-workers",
+      "kind": "skill",
+      "sha": "2487fd59c1c1dea517350e38d0a80ec13e03ee30",
+      "fingerprint": "2b5e08902db43171b7679292a5a52775ea9aa780028b63315cd0a709b3be75e2"
+    },
+    {
+      "id": "skill/k2",
+      "kind": "skill",
+      "sha": "2487fd59c1c1dea517350e38d0a80ec13e03ee30",
+      "fingerprint": "2aa2578aea4cc70c71004615fd10652f8bfc2c1f04ae20a952559c94e6569134"
+    },
+    {
+      "id": "skill/nextjs-on-cloudflare",
+      "kind": "skill",
+      "sha": "2487fd59c1c1dea517350e38d0a80ec13e03ee30",
+      "fingerprint": "c15587b18e4cc49e306a052484cd183d036b665fbe1299531987818400ba2cab"
+    },
+    {
+      "id": "skill/sandbox-migrate-to-next",
+      "kind": "skill",
+      "sha": "2487fd59c1c1dea517350e38d0a80ec13e03ee30",
+      "fingerprint": "09366c82a5df772450ca69183e21ed599fc807c8be847da959ce732754789cad"
+    },
+    {
+      "id": "skill/sandbox-next",
+      "kind": "skill",
+      "sha": "2487fd59c1c1dea517350e38d0a80ec13e03ee30",
+      "fingerprint": "3f1ddc48feb616e7eb43e2b4294c48709a083b9c86206b9a5b43fcd23e80e317"
+    },
+    {
+      "id": "skill/sandbox-stable",
+      "kind": "skill",
+      "sha": "2487fd59c1c1dea517350e38d0a80ec13e03ee30",
+      "fingerprint": "f8c4aee1eca0183ef6f61c1e1c2c931c3fdfb7e425485b8afe1809d4d62af231"
+    },
+    {
+      "id": "skill/turnstile-spin",
+      "kind": "skill",
+      "sha": "2487fd59c1c1dea517350e38d0a80ec13e03ee30",
+      "fingerprint": "08daaaef1e0feeb7b04f2d37f65a852d9578ed0b3f0b83de728128ce46c1abea"
+    },
+    {
+      "id": "skill/web-perf",
+      "kind": "skill",
+      "sha": "2487fd59c1c1dea517350e38d0a80ec13e03ee30",
+      "fingerprint": "dc33686245f6c57efcde6b3c1c1e4cf0d3ed9a2c7e1fb14f8e8c157e2e3dbf48"
+    },
+    {
+      "id": "skill/workers-best-practices",
+      "kind": "skill",
+      "sha": "2487fd59c1c1dea517350e38d0a80ec13e03ee30",
+      "fingerprint": "b5548fe0aa78de9cd119d283f05389fcb7bb322556e19ea6f38778c1bcae7d4b"
+    },
+    {
+      "id": "skill/workers-development",
+      "kind": "skill",
+      "sha": "2487fd59c1c1dea517350e38d0a80ec13e03ee30",
+      "fingerprint": "ea3ad97992d288d2e888c8a5bcada07e1fb70efa8da96fcedb09fc009f3926ca"
+    },
+    {
+      "id": "skill/workers-profiling",
+      "kind": "skill",
+      "sha": "2487fd59c1c1dea517350e38d0a80ec13e03ee30",
+      "fingerprint": "495808475fa0c9e363d0f4e2f987e6bb55297043828539f5614e6818679e4c9c"
+    },
+    {
+      "id": "skill/wrangler",
+      "kind": "skill",
+      "sha": "2487fd59c1c1dea517350e38d0a80ec13e03ee30",
+      "fingerprint": "585f88002da0548f7297b327538c70c62055d52d64e2d06422132d94449e71f3"
+    }
+  ],
+  "suites": [
+    {
+      "id": "catalog-static",
+      "hash": "2163f17387c1d187f23505588f406514786e9495e79db66dcc4ddab2e8db5756",
+      "reasons": [
+        "deterministic catalog integrity and selected skill checks"
+      ]
+    }
+  ],
+  "models": [
+    null
+  ],
+  "harnesses": [
+    "catalog-static"
+  ],
+  "grader": {
+    "id": "catalog-static",
+    "digest": "sha256:a10aa835f10272cd08ca2e6d118ed31503b00770494c4a37c867476d8c02241a"
+  },
+  "varied_variable": "none-static-checks",
+  "cells": [
+    {
+      "cell_id": "c-ca51761438dc781d",
+      "arm": "catalog-static",
+      "model": null,
+      "task": "catalog-integrity",
+      "rep": 1
+    },
+    {
+      "cell_id": "c-28b173806bb8df6e",
+      "arm": "catalog-static",
+      "model": null,
+      "task": "skill/agents-sdk",
+      "rep": 1
+    },
+    {
+      "cell_id": "c-4fdc465886050325",
+      "arm": "catalog-static",
+      "model": null,
+      "task": "skill/artifacts",
+      "rep": 1
+    },
+    {
+      "cell_id": "c-9697bb8bad298451",
+      "arm": "catalog-static",
+      "model": null,
+      "task": "skill/basin",
+      "rep": 1
+    },
+    {
+      "cell_id": "c-7868cb3557b3d334",
+      "arm": "catalog-static",
+      "model": null,
+      "task": "skill/cf-cli",
+      "rep": 1
+    },
+    {
+      "cell_id": "c-e66157b37c60888b",
+      "arm": "catalog-static",
+      "model": null,
+      "task": "skill/cloudflare",
+      "rep": 1
+    },
+    {
+      "cell_id": "c-92bd1326caf4a8c7",
+      "arm": "catalog-static",
+      "model": null,
+      "task": "skill/cloudflare-app-bootstrap",
+      "rep": 1
+    },
+    {
+      "cell_id": "c-91ac9db5bac65a12",
+      "arm": "catalog-static",
+      "model": null,
+      "task": "skill/cloudflare-email-service",
+      "rep": 1
+    },
+    {
+      "cell_id": "c-0d6c6c671db12539",
+      "arm": "catalog-static",
+      "model": null,
+      "task": "skill/cloudflare-one",
+      "rep": 1
+    },
+    {
+      "cell_id": "c-4254325dff359296",
+      "arm": "catalog-static",
+      "model": null,
+      "task": "skill/cloudflare-one-migrations",
+      "rep": 1
+    },
+    {
+      "cell_id": "c-f3c8569e88c99dac",
+      "arm": "catalog-static",
+      "model": null,
+      "task": "skill/durable-objects",
+      "rep": 1
+    },
+    {
+      "cell_id": "c-9bc680a13dba8b14",
+      "arm": "catalog-static",
+      "model": null,
+      "task": "skill/flagship",
+      "rep": 1
+    },
+    {
+      "cell_id": "c-75909b0960b0ad8e",
+      "arm": "catalog-static",
+      "model": null,
+      "task": "skill/frameworks-on-cloudflare",
+      "rep": 1
+    },
+    {
+      "cell_id": "c-58c25aaa0f99a26b",
+      "arm": "catalog-static",
+      "model": null,
+      "task": "skill/gateway-workers",
+      "rep": 1
+    },
+    {
+      "cell_id": "c-c2f739d72d47db0a",
+      "arm": "catalog-static",
+      "model": null,
+      "task": "skill/k2",
+      "rep": 1
+    },
+    {
+      "cell_id": "c-3cdcef07258156b7",
+      "arm": "catalog-static",
+      "model": null,
+      "task": "skill/nextjs-on-cloudflare",
+      "rep": 1
+    },
+    {
+      "cell_id": "c-27ae34609dce72c8",
+      "arm": "catalog-static",
+      "model": null,
+      "task": "skill/sandbox-migrate-to-next",
+      "rep": 1
+    },
+    {
+      "cell_id": "c-0847f92b0bc2ebf3",
+      "arm": "catalog-static",
+      "model": null,
+      "task": "skill/sandbox-next",
+      "rep": 1
+    },
+    {
+      "cell_id": "c-a5bcb51755af71f9",
+      "arm": "catalog-static",
+      "model": null,
+      "task": "skill/sandbox-stable",
+      "rep": 1
+    },
+    {
+      "cell_id": "c-f13025588fc89cac",
+      "arm": "catalog-static",
+      "model": null,
+      "task": "skill/turnstile-spin",
+      "rep": 1
+    },
+    {
+      "cell_id": "c-b82ffa975392026e",
+      "arm": "catalog-static",
+      "model": null,
+      "task": "skill/web-perf",
+      "rep": 1
+    },
+    {
+      "cell_id": "c-fa512ac9a2c35327",
+      "arm": "catalog-static",
+      "model": null,
+      "task": "skill/workers-best-practices",
+      "rep": 1
+    },
+    {
+      "cell_id": "c-385a71782bed4c1e",
+      "arm": "catalog-static",
+      "model": null,
+      "task": "skill/workers-development",
+      "rep": 1
+    },
+    {
+      "cell_id": "c-4fc06ea37ca2d528",
+      "arm": "catalog-static",
+      "model": null,
+      "task": "skill/workers-profiling",
+      "rep": 1
+    },
+    {
+      "cell_id": "c-e7c9dd9a8f6d7c53",
+      "arm": "catalog-static",
+      "model": null,
+      "task": "skill/wrangler",
+      "rep": 1
+    }
+  ],
+  "budget": {
+    "cells": 25,
+    "agent_calls": 0,
+    "cost_usd": 0
+  }
+}

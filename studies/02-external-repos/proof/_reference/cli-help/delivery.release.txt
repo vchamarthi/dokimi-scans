@@ -1,0 +1,10 @@
+usage: dokimi delivery release [-h] [--json] --manifest MANIFEST --tasks TASKS
+                               --policy POLICY --out OUT
+
+options:
+  -h, --help           show this help message and exit
+  --json
+  --manifest MANIFEST
+  --tasks TASKS
+  --policy POLICY
+  --out OUT

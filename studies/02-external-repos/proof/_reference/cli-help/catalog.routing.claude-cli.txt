@@ -1,0 +1,60 @@
+usage: dokimi catalog routing [-h] [--queries-by-skill QUERIES_BY_SKILL]
+                              [--competitors COMPETITORS [COMPETITORS ...]]
+                              [--include-disabled] [--keep-copies-under DIR]
+                              [--include-invalid] [--queries QUERIES]
+                              [--queries-from-headings] [--model MODEL]
+                              [--provider {openai,openai-codex,anthropic,amazon-bedrock,google-vertex,openrouter,claude-cli,codex-cli,copilot-cli}]
+                              [--max-output-tokens N] [--seed SEED] [--reps N]
+                              [--dry-run] [--out OUT] [--max-usd X]
+                              ROOT
+
+positional arguments:
+  ROOT                  Directory of skills: every skill it lists is the gold
+                        in turn
+
+options:
+  -h, --help            show this help message and exit
+  --queries-by-skill QUERIES_BY_SKILL
+                        A JSON object of skill name to the list of requests
+                        that should select that skill
+  --competitors COMPETITORS [COMPETITORS ...]
+                        Other artifacts the selector sees. One candidate is
+                        not routing: sibling confusion is the failure mode
+                        (check it with independently written queries). A bare
+                        path is a skill (its directory or SKILL.md); text:PATH
+                        is also accepted
+  --include-disabled    Keep skills with disable-model-invocation in the
+                        field. Off by default: no harness lists them, so their
+                        card measures a choice that does not exist
+  --keep-copies-under DIR
+                        DIR under the catalog root (--against, or ROOT for
+                        catalog routing), relative to it: when a name's copies
+                        differ, keep only those under DIR, which must agree.
+                        Other names are unchanged
+  --include-invalid     Keep catalog and skill: competitors with a spec error.
+                        A description over 1024 characters alone never drops a
+                        skill: it is kept and warned about
+  --queries QUERIES     Refused here: use --queries-by-skill
+  --queries-from-headings
+                        Refused here: use --queries-by-skill
+  --model MODEL         Also ask this model to pick from the same cards.
+                        Optional: without it only the free lexical floor is
+                        computed
+  --provider {openai,openai-codex,anthropic,amazon-bedrock,google-vertex,openrouter,claude-cli,codex-cli,copilot-cli}
+  --max-output-tokens N
+  --seed SEED           Seeds only the card order (a seeded permutation per
+                        query, so a position-biased model scores about 1/N).
+                        Not answer repeatability: use --reps
+  --reps N              Ask the model N times per query, same card order, and
+                        report per-query agreement and the run-to-run noise
+                        floor. Needs --model; N times the calls
+  --dry-run             Print the calls, tokens and list-price expected_usd
+                        that --model would make, as JSON, and make no call.
+                        Without --model the bill is zero
+  --out OUT
+  --max-usd X           Stop the run once its model calls have cost this much
+                        (USD, all roles together; calls in flight can
+                        overshoot it). A call with no known price also stops
+                        it; a reply replayed from DOKIMI_RESPONSE_CACHE counts
+                        $0, so a stopped run can be resumed under the same
+                        cap. Default: no cap

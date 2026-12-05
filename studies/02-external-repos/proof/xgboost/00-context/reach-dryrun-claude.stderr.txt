@@ -1,0 +1,2 @@
+note: no .agent-eval/repo-eval.yaml in <checkouts>/xgboost; checking the default guidance globs **/AGENTS.md, **/CLAUDE.md, .github/copilot-instructions.md, .github/instructions/*.md (pass --manifest-file to choose)
+✗ no guidance files to probe: the manifest's globs and the claude-code guidance names match nothing

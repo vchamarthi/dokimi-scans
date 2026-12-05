@@ -1,0 +1,12 @@
+usage: dokimi docs [-h] {check,compare,llms-txt} ...
+
+positional arguments:
+  {check,compare,llms-txt}
+    check               Run the static benchmark spec and save a snapshot
+                        [free]
+    compare             Compare two saved benchmark snapshots [free]
+    llms-txt            Check an llms.txt file: structure, positioning
+                        sections, size [free]
+
+options:
+  -h, --help            show this help message and exit

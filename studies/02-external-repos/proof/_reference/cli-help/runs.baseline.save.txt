@@ -1,0 +1,17 @@
+usage: dokimi runs baseline save [-h] [--expect-previous RUN_ID] [--json]
+                                 NAME RUN
+
+positional arguments:
+  NAME                  The baseline: segments of letters, digits, '.', '_',
+                        '@' or '-' joined by '/', such as main or skill/a@main
+  RUN                   A run_id from runs list: some artifact under the runs
+                        root carries it
+
+options:
+  -h, --help            show this help message and exit
+  --expect-previous RUN_ID
+                        Save only while NAME points to RUN_ID: a compare-and-
+                        swap, so of two saves that read the same pointer one
+                        wins and the other exits 4
+  --json                Print cli_output.v1 on stdout (the baseline, its run
+                        and what it held under data)

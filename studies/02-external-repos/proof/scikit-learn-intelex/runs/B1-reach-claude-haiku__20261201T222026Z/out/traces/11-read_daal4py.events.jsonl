@@ -1,0 +1,4 @@
+{"kind": "read", "path": "daal4py/REACH_PROBE.txt", "rc": 0, "t": 0.152, "v": 2}
+{"cache_read": 1670, "cache_write": 5762, "input": 2, "kind": "turn", "output": 5, "prompt_tokens": 7434, "t": 0.0, "turn": 0, "v": 2}
+{"cache_read": 7432, "cache_write": 3306, "input": 2, "kind": "turn", "output": 6, "prompt_tokens": 10740, "t": 2.023, "turn": 1, "v": 2}
+{"cache_read": 0, "cache_write": 0, "input": 0, "kind": "usage_remainder", "output": 479, "t": null, "v": 2}

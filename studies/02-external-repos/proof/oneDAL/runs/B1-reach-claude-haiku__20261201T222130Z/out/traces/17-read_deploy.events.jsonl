@@ -1,0 +1,4 @@
+{"kind": "read", "path": "deploy/REACH_PROBE.txt", "rc": 0, "t": 0.157, "v": 2}
+{"cache_read": 1670, "cache_write": 6213, "input": 2, "kind": "turn", "output": 5, "prompt_tokens": 7885, "t": 0.0, "turn": 0, "v": 2}
+{"cache_read": 7883, "cache_write": 2140, "input": 2, "kind": "turn", "output": 3, "prompt_tokens": 10025, "t": 3.353, "turn": 1, "v": 2}
+{"cache_read": 0, "cache_write": 0, "input": 0, "kind": "usage_remainder", "output": 513, "t": null, "v": 2}

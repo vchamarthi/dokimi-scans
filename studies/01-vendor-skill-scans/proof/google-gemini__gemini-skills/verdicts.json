@@ -1,0 +1,300 @@
+[
+  {
+    "source": "repo scan",
+    "code": "scan-warning",
+    "location": ".",
+    "proof": "Pattern **/AGENTS.md has 0 matches in pinned checkout. Automatic discovery reports unused guidance patterns as warnings.",
+    "verdict": "info",
+    "reported": "guidance glob matches no file: **/AGENTS.md",
+    "source_links": [
+      "https://github.com/google-gemini/gemini-skills/tree/c4d0c62c1240e08a90546186bf320600ab6a039a"
+    ]
+  },
+  {
+    "source": "repo scan",
+    "code": "scan-warning",
+    "location": ".",
+    "proof": "Pattern **/CLAUDE.md has 0 matches in pinned checkout. Automatic discovery reports unused guidance patterns as warnings.",
+    "verdict": "info",
+    "reported": "guidance glob matches no file: **/CLAUDE.md",
+    "source_links": [
+      "https://github.com/google-gemini/gemini-skills/tree/c4d0c62c1240e08a90546186bf320600ab6a039a"
+    ]
+  },
+  {
+    "source": "repo scan",
+    "code": "scan-warning",
+    "location": ".",
+    "proof": "Pattern .github/copilot-instructions.md has 0 matches in pinned checkout. Automatic discovery reports unused guidance patterns as warnings.",
+    "verdict": "info",
+    "reported": "guidance glob matches no file: .github/copilot-instructions.md",
+    "source_links": [
+      "https://github.com/google-gemini/gemini-skills/tree/c4d0c62c1240e08a90546186bf320600ab6a039a"
+    ]
+  },
+  {
+    "source": "repo scan",
+    "code": "scan-warning",
+    "location": ".",
+    "proof": "Pattern .github/instructions/*.md has 0 matches in pinned checkout. Automatic discovery reports unused guidance patterns as warnings.",
+    "verdict": "info",
+    "reported": "guidance glob matches no file: .github/instructions/*.md",
+    "source_links": [
+      "https://github.com/google-gemini/gemini-skills/tree/c4d0c62c1240e08a90546186bf320600ab6a039a"
+    ]
+  },
+  {
+    "source": "repo scan",
+    "code": "scan-warning",
+    "location": ".",
+    "proof": "The default AGENTS.md, CLAUDE.md, and Copilot instruction patterns matched no guidance files. No repo scan claims were extracted.",
+    "verdict": "info",
+    "reported": "no guidance file to scan",
+    "source_links": [
+      "https://github.com/google-gemini/gemini-skills/tree/c4d0c62c1240e08a90546186bf320600ab6a039a"
+    ]
+  },
+  {
+    "source": "repo inspect",
+    "code": "checks.test.missing",
+    "location": ".",
+    "proof": "no test files and no way to run tests found. Compared with root files (.gitignore, LICENSE, README.md, plugin.json). This repository is a distribution catalog; no universal root runner was promised.",
+    "verdict": "info",
+    "reported": "no test files and no way to run tests found",
+    "source_links": [
+      "https://github.com/google-gemini/gemini-skills/tree/c4d0c62c1240e08a90546186bf320600ab6a039a"
+    ]
+  },
+  {
+    "source": "repo inspect",
+    "code": "checks.lint.missing",
+    "location": ".",
+    "proof": "no lint script, target, config or pre-commit hook found. Compared with root files (.gitignore, LICENSE, README.md, plugin.json). This repository is a distribution catalog; no universal root runner was promised.",
+    "verdict": "info",
+    "reported": "no lint script, target, config or pre-commit hook found",
+    "source_links": [
+      "https://github.com/google-gemini/gemini-skills/tree/c4d0c62c1240e08a90546186bf320600ab6a039a"
+    ]
+  },
+  {
+    "source": "repo inspect",
+    "code": "instructions.missing",
+    "location": ".",
+    "proof": "The root has []. Plugin marketplace content has its own instruction files. Root guidance is optional.",
+    "verdict": "info",
+    "reported": "no AGENTS.md, CLAUDE.md, GEMINI.md, .github/copilot-instructions.md or other root instruction file",
+    "source_links": [
+      "https://github.com/google-gemini/gemini-skills/tree/c4d0c62c1240e08a90546186bf320600ab6a039a"
+    ]
+  },
+  {
+    "source": "catalog check",
+    "code": "pipe-to-shell",
+    "location": "skills/gemini-api-cli/SKILL.md:16",
+    "proof": "curl -fsSL https://raw.githubusercontent.com/google-gemini/gemini-api-cli/main/scripts/install.sh | bash | Installation guidance passes downloaded bytes to an interpreter without first verifying the artifact.",
+    "verdict": "real",
+    "reported": "a download is piped into a shell or interpreter in SKILL.md (line 16); save the file, read it, then run it",
+    "also_reported_by": [
+      "catalog eval"
+    ],
+    "source_links": [
+      "https://github.com/google-gemini/gemini-skills/blob/c4d0c62c1240e08a90546186bf320600ab6a039a/skills/gemini-api-cli/SKILL.md#L16"
+    ]
+  },
+  {
+    "source": "catalog check",
+    "code": "body-too-large",
+    "location": "skills/gemini-api-dev/SKILL.md",
+    "proof": "Source body, excluding surrounding whitespace, has 501 lines and 24119 characters. A size recommendation; a decline in task quality was not measured.",
+    "verdict": "info",
+    "reported": "SKILL.md body is 501 lines and about 6029 tokens (characters / 4); the limit is 500 lines or 5000 tokens. Move the detail into bundled files.",
+    "also_reported_by": [
+      "catalog eval"
+    ],
+    "source_links": [
+      "https://github.com/google-gemini/gemini-skills/blob/c4d0c62c1240e08a90546186bf320600ab6a039a/skills/gemini-api-dev/SKILL.md"
+    ]
+  },
+  {
+    "source": "catalog check",
+    "code": "install-unpinned",
+    "location": "skills/gemini-api-dev/SKILL.md:46",
+    "proof": "google-genai` >= 3.2.0 → `pip install -U google-genai` | At least one named dependency is offered without an exact release. This is a reproducibility risk for a fresh install.",
+    "verdict": "real",
+    "reported": "2 installs name no version (pip google-genai, npm @google/genai); pin each as `pkg==1.2.3` (pip) or `pkg@1.2.3` (npm)",
+    "also_reported_by": [
+      "catalog eval"
+    ],
+    "source_links": [
+      "https://github.com/google-gemini/gemini-skills/blob/c4d0c62c1240e08a90546186bf320600ab6a039a/skills/gemini-api-dev/SKILL.md#L46"
+    ]
+  },
+  {
+    "source": "catalog check",
+    "code": "legacy-model-id",
+    "location": "skills/gemini-api-dev/references/migration.md:21",
+    "proof": "rg -l \"generate_content|generateContent|gemini-1\\.5|gemini-2\\.0|gemini-2\\.5|gemini-3\\.1-pro|gemini-3\\.1-flash-lite|gemini-3\\.1-flash-tts|gemini-3\\.5|gemini | The surrounding discussion identifies an incoming model for classification or migration, a retired example, or previously recorded metadata. It does not recommend invoking this ID.",
+    "verdict": "info",
+    "reported": "references/migration.md line 21: model ID 'gemini-omni-flash-preview' is retired by google on 2026-10-22; if this text calls the model, use gemini-omni-1.2-flash (the vendor's replacement; check it is still served)",
+    "also_reported_by": [
+      "catalog eval"
+    ],
+    "source_links": [
+      "https://github.com/google-gemini/gemini-skills/blob/c4d0c62c1240e08a90546186bf320600ab6a039a/skills/gemini-api-dev/references/migration.md#L21"
+    ]
+  },
+  {
+    "source": "catalog check",
+    "code": "legacy-model-id",
+    "location": "skills/gemini-api-dev/references/migration.md:53",
+    "proof": "| `gemini-2.0-flash` | Deprecated | `gemini-4-hydrogen` | | The surrounding discussion identifies an incoming model for classification or migration, a retired example, or previously recorded metadata. It does not recommend invoking this ID.",
+    "verdict": "info",
+    "reported": "references/migration.md line 53: model ID 'gemini-2.0-flash' is retired by google on 2026-06-01; if this text calls the model, use gemini-3.6-flash (the vendor's replacement; check it is still served)",
+    "also_reported_by": [
+      "catalog eval"
+    ],
+    "source_links": [
+      "https://github.com/google-gemini/gemini-skills/blob/c4d0c62c1240e08a90546186bf320600ab6a039a/skills/gemini-api-dev/references/migration.md#L53"
+    ]
+  },
+  {
+    "source": "catalog check",
+    "code": "legacy-model-id",
+    "location": "skills/gemini-api-dev/references/migration.md:54",
+    "proof": "| `gemini-2.0-flash-lite` | Deprecated | `gemini-3.5-flash-lite` | | The surrounding discussion identifies an incoming model for classification or migration, a retired example, or previously recorded metadata. It does not recommend invoking this ID.",
+    "verdict": "info",
+    "reported": "references/migration.md line 54: model ID 'gemini-2.0-flash-lite' is retired by google on 2026-06-01; if this text calls the model, use gemini-3.1-flash-lite (the vendor's replacement; check it is still served)",
+    "also_reported_by": [
+      "catalog eval"
+    ],
+    "source_links": [
+      "https://github.com/google-gemini/gemini-skills/blob/c4d0c62c1240e08a90546186bf320600ab6a039a/skills/gemini-api-dev/references/migration.md#L54"
+    ]
+  },
+  {
+    "source": "catalog check",
+    "code": "legacy-model-id",
+    "location": "skills/gemini-api-dev/references/migration.md:71",
+    "proof": "| Legacy Live API (`gemini-3.1-flash-live-preview`, `gemini-2.5-flash-native-audio-*`, `gemini-2.0-flash-live-001`) | `gemini-3.8-live` or `gemini-3.8-live | The surrounding discussion identifies an incoming model for classification or migration, a retired example, or previously recorded metadata. It does not recommend invoking this ID.",
+    "verdict": "info",
+    "reported": "references/migration.md line 71: model ID 'gemini-2.0-flash-live-001' is retired by google on 2025-12-09; if this text calls the model, use gemini-3.8-live (the vendor's replacement; check it is still served)",
+    "also_reported_by": [
+      "catalog eval"
+    ],
+    "source_links": [
+      "https://github.com/google-gemini/gemini-skills/blob/c4d0c62c1240e08a90546186bf320600ab6a039a/skills/gemini-api-dev/references/migration.md#L71"
+    ]
+  },
+  {
+    "source": "catalog check",
+    "code": "install-unpinned",
+    "location": "skills/gemini-live-api-dev/SKILL.md:42",
+    "proof": "ogle-genai` >= `2.3.0` — `pip install -U google-genai` | At least one named dependency is offered without an exact release. This is a reproducibility risk for a fresh install.",
+    "verdict": "real",
+    "reported": "2 installs name no version (pip google-genai, npm @google/genai); pin each as `pkg==1.2.3` (pip) or `pkg@1.2.3` (npm)",
+    "also_reported_by": [
+      "catalog eval"
+    ],
+    "source_links": [
+      "https://github.com/google-gemini/gemini-skills/blob/c4d0c62c1240e08a90546186bf320600ab6a039a/skills/gemini-live-api-dev/SKILL.md#L42"
+    ]
+  },
+  {
+    "source": "catalog check",
+    "code": "legacy-model-id",
+    "location": "skills/gemini-live-api-dev/SKILL.md:38",
+    "proof": "> **Legacy Models (`gemini-3.1-flash-live-preview`, `gemini-2.5-flash-native-audio-*`, `gemini-live-2.5-flash-preview`, `gemini-2.0-flash-live-001`)**: Rea | The surrounding discussion identifies an incoming model for classification or migration, a retired example, or previously recorded metadata. It does not recommend invoking this ID.",
+    "verdict": "info",
+    "reported": "SKILL.md line 38: model ID 'gemini-live-2.5-flash-preview' is retired by google on 2025-12-09; if this text calls the model, use gemini-3.8-live (the vendor's replacement; check it is still served)",
+    "also_reported_by": [
+      "catalog eval"
+    ],
+    "source_links": [
+      "https://github.com/google-gemini/gemini-skills/blob/c4d0c62c1240e08a90546186bf320600ab6a039a/skills/gemini-live-api-dev/SKILL.md#L38"
+    ]
+  },
+  {
+    "source": "catalog check",
+    "code": "legacy-model-id",
+    "location": "skills/gemini-live-api-dev/SKILL.md:38",
+    "proof": "> **Legacy Models (`gemini-3.1-flash-live-preview`, `gemini-2.5-flash-native-audio-*`, `gemini-live-2.5-flash-preview`, `gemini-2.0-flash-live-001`)**: Rea | The surrounding discussion identifies an incoming model for classification or migration, a retired example, or previously recorded metadata. It does not recommend invoking this ID.",
+    "verdict": "info",
+    "reported": "SKILL.md line 38: model ID 'gemini-2.0-flash-live-001' is retired by google on 2025-12-09; if this text calls the model, use gemini-3.8-live (the vendor's replacement; check it is still served)",
+    "also_reported_by": [
+      "catalog eval"
+    ],
+    "source_links": [
+      "https://github.com/google-gemini/gemini-skills/blob/c4d0c62c1240e08a90546186bf320600ab6a039a/skills/gemini-live-api-dev/SKILL.md#L38"
+    ]
+  },
+  {
+    "source": "catalog check",
+    "code": "legacy-model-id",
+    "location": "skills/gemini-live-api-dev/references/migration.md:22",
+    "proof": "| `gemini-live-2.5-flash-preview` / `gemini-2.0-flash-live-001` | `gemini-3.8-live` | Deprecated preview models | | The surrounding discussion identifies an incoming model for classification or migration, a retired example, or previously recorded metadata. It does not recommend invoking this ID.",
+    "verdict": "info",
+    "reported": "references/migration.md line 22: model ID 'gemini-live-2.5-flash-preview' is retired by google on 2025-12-09; if this text calls the model, use gemini-3.8-live (the vendor's replacement; check it is still served)",
+    "also_reported_by": [
+      "catalog eval"
+    ],
+    "source_links": [
+      "https://github.com/google-gemini/gemini-skills/blob/c4d0c62c1240e08a90546186bf320600ab6a039a/skills/gemini-live-api-dev/references/migration.md#L22"
+    ]
+  },
+  {
+    "source": "catalog check",
+    "code": "legacy-model-id",
+    "location": "skills/gemini-live-api-dev/references/migration.md:22",
+    "proof": "| `gemini-live-2.5-flash-preview` / `gemini-2.0-flash-live-001` | `gemini-3.8-live` | Deprecated preview models | | The surrounding discussion identifies an incoming model for classification or migration, a retired example, or previously recorded metadata. It does not recommend invoking this ID.",
+    "verdict": "info",
+    "reported": "references/migration.md line 22: model ID 'gemini-2.0-flash-live-001' is retired by google on 2025-12-09; if this text calls the model, use gemini-3.8-live (the vendor's replacement; check it is still served)",
+    "also_reported_by": [
+      "catalog eval"
+    ],
+    "source_links": [
+      "https://github.com/google-gemini/gemini-skills/blob/c4d0c62c1240e08a90546186bf320600ab6a039a/skills/gemini-live-api-dev/references/migration.md#L22"
+    ]
+  },
+  {
+    "source": "catalog check",
+    "code": "body-too-large",
+    "location": "skills/gemini-omni-flash-api/SKILL.md",
+    "proof": "Source body, excluding surrounding whitespace, has 407 lines and 24875 characters. A size recommendation; a decline in task quality was not measured.",
+    "verdict": "info",
+    "reported": "SKILL.md body is 407 lines and about 6218 tokens (characters / 4); the limit is 500 lines or 5000 tokens. Move the detail into bundled files.",
+    "also_reported_by": [
+      "catalog eval"
+    ],
+    "source_links": [
+      "https://github.com/google-gemini/gemini-skills/blob/c4d0c62c1240e08a90546186bf320600ab6a039a/skills/gemini-omni-flash-api/SKILL.md"
+    ]
+  },
+  {
+    "source": "catalog check",
+    "code": "install-unpinned",
+    "location": "skills/gemini-omni-flash-api/SKILL.md:43",
+    "proof": "pip install -U google-genai | At least one named dependency is offered without an exact release. This is a reproducibility risk for a fresh install.",
+    "verdict": "real",
+    "reported": "1 install name no version (pip google-genai); pin each as `pkg==1.2.3` (pip) or `pkg@1.2.3` (npm)",
+    "also_reported_by": [
+      "catalog eval"
+    ],
+    "source_links": [
+      "https://github.com/google-gemini/gemini-skills/blob/c4d0c62c1240e08a90546186bf320600ab6a039a/skills/gemini-omni-flash-api/SKILL.md#L43"
+    ]
+  },
+  {
+    "source": "catalog check",
+    "code": "script-lint",
+    "location": "skills/gemini-omni-flash-api/scripts/upload_file.py:149",
+    "proof": "bundled-script lint: ruff 7 (S603 x4, S607 x3). Representative source matching S603: result = subprocess.run(cmd). The aggregate gives no individual lint locations or observed runtime consequences.",
+    "verdict": "info",
+    "reported": "bundled-script lint: ruff 7 (S603 x4, S607 x3)",
+    "also_reported_by": [
+      "catalog eval"
+    ],
+    "source_links": [
+      "https://github.com/google-gemini/gemini-skills/blob/c4d0c62c1240e08a90546186bf320600ab6a039a/skills/gemini-omni-flash-api/scripts/upload_file.py#L149"
+    ]
+  }
+]

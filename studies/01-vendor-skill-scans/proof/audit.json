@@ -1,0 +1,1362 @@
+{
+  "NVIDIA__skills": {
+    "revision": "04129ae32f6e67b5ef60a03920cc9ce7745193ef",
+    "baseline": {
+      "catalog_findings": {
+        "bundle-file-unreferenced": 582,
+        "duplicate": 63,
+        "description-no-when": 131,
+        "path-escapes-skill": 120,
+        "script-lint": 118,
+        "install-unpinned": 99,
+        "description-near-duplicate": 78,
+        "pipe-to-shell": 19,
+        "frontmatter-unknown-key": 218,
+        "allowed-tools-unrestricted-bash": 212,
+        "mirror-drift": 160,
+        "name-conflict": 164,
+        "path-missing": 106,
+        "similar-skills-exist": 88,
+        "link-escapes-skill": 324,
+        "legacy-model-id": 9,
+        "allowed-tools-unknown": 12,
+        "name-mismatch": 43,
+        "body-too-large": 22,
+        "bundle-file-unchecked": 2
+      },
+      "eval_subjects": 657,
+      "eval_subject_findings": 2715,
+      "eval_only_additional_codes": {
+        "duplicate-skill": 145
+      },
+      "eval_shared": 0,
+      "scan_claims": {
+        "ok": 22,
+        "ok_suffix": 1,
+        "ok_basename": 2,
+        "unresolved": 1,
+        "unresolved_identifier": 1
+      },
+      "scan_warnings": 3,
+      "inspect": {
+        "checks.lint.missing": 1,
+        "checks.test.runner-unknown": 1,
+        "instructions.missing": 1,
+        "checks.typecheck.missing": 1,
+        "files.large": 92
+      },
+      "budget": 0,
+      "format_problems": 43,
+      "merge_hints": 1807,
+      "split_hints": 37,
+      "model_calls": 0
+    },
+    "review": {
+      "real": 636,
+      "info": 3329,
+      "false": 710,
+      "unclear": 30
+    },
+    "ledger_sources": {
+      "catalog check": 4414,
+      "repo scan": 5,
+      "repo inspect": 96,
+      "catalog formats": 43,
+      "catalog eval": 145,
+      "repo budget": 2
+    },
+    "ledger_codes": {
+      "bundle-file-unreferenced": 582,
+      "duplicate": 63,
+      "description-no-when": 131,
+      "path-escapes-skill": 120,
+      "script-lint": 118,
+      "install-unpinned": 99,
+      "description-near-duplicate": 78,
+      "pipe-to-shell": 19,
+      "frontmatter-unknown-key": 218,
+      "allowed-tools-unrestricted-bash": 212,
+      "mirror-drift": 160,
+      "name-conflict": 164,
+      "path-missing": 106,
+      "similar-skills-exist": 88,
+      "link-escapes-skill": 324,
+      "legacy-model-id": 9,
+      "allowed-tools-unknown": 12,
+      "name-mismatch": 86,
+      "body-too-large": 22,
+      "bundle-file-unchecked": 2,
+      "granularity.merge": 1807,
+      "granularity.split": 37,
+      "unmatched-guidance-glob": 3,
+      "unresolved": 1,
+      "unresolved_identifier": 1,
+      "checks.lint.missing": 1,
+      "checks.test.runner-unknown": 1,
+      "instructions.missing": 1,
+      "checks.typecheck.missing": 1,
+      "files.large": 92,
+      "duplicate-skill": 145,
+      "lazy-guidance": 2
+    },
+    "after": {
+      "catalog_findings": {
+        "bundle-file-unreferenced": 144,
+        "duplicate": 63,
+        "description-no-when": 130,
+        "path-escapes-skill": 119,
+        "script-lint": 118,
+        "install-unpinned": 98,
+        "description-near-duplicate": 78,
+        "pipe-to-shell": 19,
+        "frontmatter-unknown-key": 218,
+        "allowed-tools-unrestricted-bash": 212,
+        "mirror-drift": 160,
+        "name-conflict": 164,
+        "path-missing": 103,
+        "similar-skills-exist": 88,
+        "link-escapes-skill": 324,
+        "legacy-model-id": 9,
+        "allowed-tools-unknown": 12,
+        "name-mismatch": 43,
+        "body-too-large": 22
+      },
+      "eval_subjects": 657,
+      "eval_subject_findings": 2269,
+      "eval_only_additional_codes": {
+        "duplicate-skill": 145
+      },
+      "eval_shared": 0,
+      "scan_claims": {
+        "ok": 22,
+        "ok_suffix": 1,
+        "ok_basename": 2,
+        "unresolved": 1,
+        "unresolved_identifier": 1
+      },
+      "scan_warnings": 3,
+      "inspect": {
+        "checks.lint.missing": 1,
+        "instructions.missing": 1,
+        "checks.typecheck.missing": 1,
+        "files.large": 92
+      },
+      "budget": 0,
+      "format_problems": 43,
+      "merge_hints": 1807,
+      "split_hints": 37,
+      "model_calls": 0
+    },
+    "after_commit": "4dcb4d341e2c91b457bfb9b3483520ff87ee7a38"
+  },
+  "amd__skills": {
+    "revision": "755d85d0b78906fbf741f6a0c29fa2ae752517e5",
+    "baseline": {
+      "catalog_findings": {
+        "allowed-tools-unrestricted-bash": 5,
+        "bundle-file-unreferenced": 26,
+        "script-lint": 11,
+        "body-too-large": 5,
+        "description-no-when": 1,
+        "install-unpinned": 5,
+        "pipe-to-shell": 3,
+        "load-error": 3
+      },
+      "eval_subjects": 29,
+      "eval_subject_findings": 59,
+      "eval_only_additional_codes": {
+        "skill-load": 3
+      },
+      "eval_shared": 0,
+      "scan_claims": {},
+      "scan_warnings": 5,
+      "inspect": {
+        "checks.lint.missing": 1,
+        "checks.test.runner-unknown": 1,
+        "instructions.missing": 1,
+        "files.large": 2
+      },
+      "budget": 0,
+      "format_problems": 6,
+      "merge_hints": 15,
+      "split_hints": 1,
+      "model_calls": 0
+    },
+    "review": {
+      "info": 49,
+      "false": 29,
+      "real": 11,
+      "unclear": 2
+    },
+    "ledger_sources": {
+      "catalog check": 75,
+      "repo scan": 5,
+      "repo inspect": 5,
+      "catalog formats": 6
+    },
+    "ledger_codes": {
+      "granularity.merge": 15,
+      "granularity.split": 1,
+      "missing default guidance": 5,
+      "checks.lint.missing": 1,
+      "checks.test.runner-unknown": 1,
+      "instructions.missing": 1,
+      "files.large": 2,
+      "allowed-tools-unrestricted-bash": 5,
+      "bundle-file-unreferenced": 26,
+      "script-lint": 11,
+      "body-too-large": 5,
+      "description-no-when": 1,
+      "install-unpinned": 5,
+      "pipe-to-shell": 3,
+      "skill-load": 3,
+      "no name": 3,
+      "no description": 3
+    },
+    "after": {
+      "catalog_findings": {
+        "allowed-tools-unrestricted-bash": 5,
+        "script-lint": 11,
+        "body-too-large": 5,
+        "description-no-when": 1,
+        "install-unpinned": 5,
+        "bundle-file-unreferenced": 3,
+        "pipe-to-shell": 3,
+        "load-error": 3
+      },
+      "eval_subjects": 29,
+      "eval_subject_findings": 36,
+      "eval_only_additional_codes": {
+        "skill-load": 3
+      },
+      "eval_shared": 0,
+      "scan_claims": {},
+      "scan_warnings": 5,
+      "inspect": {
+        "checks.lint.missing": 1,
+        "instructions.missing": 1,
+        "checks.typecheck.missing": 1,
+        "files.large": 2
+      },
+      "budget": 0,
+      "format_problems": 6,
+      "merge_hints": 15,
+      "split_hints": 1,
+      "model_calls": 0
+    },
+    "after_commit": "4dcb4d341e2c91b457bfb9b3483520ff87ee7a38"
+  },
+  "anthropics__skills": {
+    "revision": "6e83444ffacecd38b93d1be8381967de84a427f6",
+    "baseline": {
+      "catalog_findings": {
+        "bundle-file-unreferenced": 6,
+        "description-too-long": 1,
+        "body-too-large": 3,
+        "install-unpinned": 7,
+        "legacy-model-id": 39,
+        "script-lint": 7,
+        "description-no-when": 2
+      },
+      "eval_subjects": 19,
+      "eval_subject_findings": 65,
+      "eval_only_additional_codes": {},
+      "eval_shared": 0,
+      "scan_claims": {},
+      "scan_warnings": 5,
+      "inspect": {
+        "checks.test.missing": 1,
+        "checks.lint.missing": 1,
+        "instructions.missing": 1,
+        "files.large": 36
+      },
+      "budget": 0,
+      "format_problems": 2,
+      "merge_hints": 0,
+      "split_hints": 0,
+      "model_calls": 0
+    },
+    "review": {
+      "info": 96,
+      "false": 3,
+      "real": 11,
+      "unclear": 1
+    },
+    "ledger_sources": {
+      "repo scan": 5,
+      "repo inspect": 39,
+      "catalog check": 65,
+      "catalog formats": 2
+    },
+    "ledger_codes": {
+      "scan-warning": 5,
+      "checks.test.missing": 1,
+      "checks.lint.missing": 1,
+      "instructions.missing": 1,
+      "files.large": 36,
+      "bundle-file-unreferenced": 6,
+      "description-too-long": 1,
+      "body-too-large": 3,
+      "install-unpinned": 7,
+      "legacy-model-id": 39,
+      "script-lint": 7,
+      "description-no-when": 2,
+      "format-problem": 2
+    },
+    "after": {
+      "catalog_findings": {
+        "bundle-file-unreferenced": 6,
+        "description-too-long": 1,
+        "body-too-large": 3,
+        "install-unpinned": 7,
+        "legacy-model-id": 39,
+        "script-lint": 7,
+        "description-no-when": 2
+      },
+      "eval_subjects": 19,
+      "eval_subject_findings": 65,
+      "eval_only_additional_codes": {},
+      "eval_shared": 0,
+      "scan_claims": {},
+      "scan_warnings": 5,
+      "inspect": {
+        "checks.test.missing": 1,
+        "checks.lint.missing": 1,
+        "instructions.missing": 1,
+        "files.large": 36
+      },
+      "budget": 0,
+      "format_problems": 2,
+      "merge_hints": 0,
+      "split_hints": 0,
+      "model_calls": 0
+    },
+    "after_commit": "4dcb4d341e2c91b457bfb9b3483520ff87ee7a38"
+  },
+  "cloudflare__skills": {
+    "revision": "2487fd59c1c1dea517350e38d0a80ec13e03ee30",
+    "baseline": {
+      "catalog_findings": {
+        "install-unpinned": 9,
+        "description-no-when": 11,
+        "link-escapes-skill": 7,
+        "path-missing": 1,
+        "body-too-large": 3,
+        "description-near-duplicate": 6,
+        "pipe-to-shell": 1,
+        "script-lint": 1
+      },
+      "eval_subjects": 24,
+      "eval_subject_findings": 39,
+      "eval_only_additional_codes": {},
+      "eval_shared": 0,
+      "scan_claims": {},
+      "scan_warnings": 5,
+      "inspect": {
+        "checks.lint.missing": 1,
+        "checks.test.runner-unknown": 1,
+        "instructions.missing": 1,
+        "safety.capability.high-risk": 2
+      },
+      "budget": 0,
+      "format_problems": 0,
+      "merge_hints": 3,
+      "split_hints": 0,
+      "model_calls": 0
+    },
+    "review": {
+      "info": 85,
+      "false": 17,
+      "real": 4,
+      "unclear": 9
+    },
+    "ledger_sources": {
+      "repo scan": 5,
+      "repo inspect": 5,
+      "catalog check": 42,
+      "catalog eval": 63
+    },
+    "ledger_codes": {
+      "scan-warning": 5,
+      "checks.lint.missing": 1,
+      "checks.test.runner-unknown": 1,
+      "instructions.missing": 1,
+      "safety.capability.high-risk": 2,
+      "install-unpinned": 18,
+      "description-no-when": 22,
+      "link-escapes-skill": 14,
+      "path-missing": 2,
+      "body-too-large": 6,
+      "description-near-duplicate": 12,
+      "pipe-to-shell": 2,
+      "script-lint": 2,
+      "granularity-merge": 3,
+      "no_tasks": 24
+    },
+    "after": {
+      "catalog_findings": {
+        "install-unpinned": 9,
+        "description-no-when": 11,
+        "link-escapes-skill": 7,
+        "body-too-large": 3,
+        "description-near-duplicate": 6,
+        "script-lint": 1
+      },
+      "eval_subjects": 24,
+      "eval_subject_findings": 37,
+      "eval_only_additional_codes": {},
+      "eval_shared": 0,
+      "scan_claims": {},
+      "scan_warnings": 5,
+      "inspect": {
+        "checks.lint.missing": 1,
+        "instructions.missing": 1,
+        "checks.typecheck.missing": 1,
+        "safety.capability.high-risk": 2
+      },
+      "budget": 0,
+      "format_problems": 0,
+      "merge_hints": 3,
+      "split_hints": 0,
+      "model_calls": 0
+    },
+    "after_commit": "4dcb4d341e2c91b457bfb9b3483520ff87ee7a38"
+  },
+  "cursor__plugins": {
+    "revision": "2d63484fd8cfee92618c79d2131d5e53822cb40f",
+    "baseline": {
+      "catalog_findings": {
+        "frontmatter-unknown-key": 7,
+        "load-error": 1,
+        "frontmatter-parse": 1,
+        "description-too-long": 1,
+        "description-no-when": 16,
+        "link-escapes-skill": 120,
+        "mirror-drift": 44,
+        "duplicate": 38,
+        "pipe-to-shell": 2,
+        "bundle-file-unreferenced": 6,
+        "name-conflict": 2,
+        "path-escapes-skill": 5,
+        "name-mismatch": 2,
+        "name-format": 2,
+        "body-too-large": 1,
+        "install-unpinned": 1
+      },
+      "eval_subjects": 175,
+      "eval_subject_findings": 310,
+      "eval_only_additional_codes": {
+        "duplicate-skill": 61,
+        "skill-load": 1
+      },
+      "eval_shared": 0,
+      "scan_claims": {},
+      "scan_warnings": 5,
+      "inspect": {
+        "instructions.missing": 1,
+        "files.large": 22
+      },
+      "budget": 0,
+      "format_problems": 3,
+      "merge_hints": 10,
+      "split_hints": 0,
+      "model_calls": 0
+    },
+    "review": {
+      "info": 323,
+      "real": 9,
+      "false": 16,
+      "unclear": 2
+    },
+    "ledger_sources": {
+      "repo scan": 5,
+      "repo inspect": 23,
+      "catalog check": 258,
+      "catalog formats": 3,
+      "catalog eval": 61
+    },
+    "ledger_codes": {
+      "scan-warning": 5,
+      "instructions.missing": 1,
+      "files.large": 22,
+      "frontmatter-unknown-key": 7,
+      "frontmatter-parse": 1,
+      "description-too-long": 1,
+      "description-no-when": 16,
+      "link-escapes-skill": 120,
+      "mirror-drift": 44,
+      "duplicate": 38,
+      "pipe-to-shell": 2,
+      "bundle-file-unreferenced": 6,
+      "name-conflict": 2,
+      "path-escapes-skill": 5,
+      "name-mismatch": 2,
+      "name-format": 2,
+      "body-too-large": 1,
+      "install-unpinned": 1,
+      "format-problem": 3,
+      "granularity-merge": 10,
+      "duplicate-skill": 61
+    },
+    "after": {
+      "catalog_findings": {
+        "frontmatter-unknown-key": 7,
+        "load-error": 1,
+        "frontmatter-parse": 1,
+        "description-too-long": 1,
+        "description-no-when": 16,
+        "link-escapes-skill": 120,
+        "mirror-drift": 44,
+        "duplicate": 38,
+        "pipe-to-shell": 2,
+        "bundle-file-unreferenced": 6,
+        "name-conflict": 2,
+        "path-escapes-skill": 5,
+        "name-mismatch": 2,
+        "name-format": 2,
+        "body-too-large": 1,
+        "install-unpinned": 1
+      },
+      "eval_subjects": 175,
+      "eval_subject_findings": 310,
+      "eval_only_additional_codes": {
+        "duplicate-skill": 61,
+        "skill-load": 1
+      },
+      "eval_shared": 0,
+      "scan_claims": {},
+      "scan_warnings": 5,
+      "inspect": {
+        "instructions.missing": 1,
+        "files.large": 22
+      },
+      "budget": 0,
+      "format_problems": 3,
+      "merge_hints": 10,
+      "split_hints": 0,
+      "model_calls": 0
+    },
+    "after_commit": "4dcb4d341e2c91b457bfb9b3483520ff87ee7a38"
+  },
+  "github__lever": {
+    "revision": "a0acf31d730d90248c30237225442bdd991f17b2",
+    "baseline": {
+      "catalog_findings": {
+        "link-escapes-skill": 96,
+        "path-missing": 17,
+        "body-too-large": 1,
+        "script-lint": 3,
+        "description-no-when": 5
+      },
+      "eval_subjects": 16,
+      "eval_subject_findings": 122,
+      "eval_only_additional_codes": {},
+      "eval_shared": 0,
+      "scan_claims": {},
+      "scan_warnings": 5,
+      "inspect": {
+        "checks.test.missing": 1,
+        "checks.lint.missing": 1,
+        "instructions.missing": 1,
+        "files.large": 13
+      },
+      "budget": 0,
+      "format_problems": 0,
+      "merge_hints": 0,
+      "split_hints": 0,
+      "model_calls": 0
+    },
+    "review": {
+      "info": 120,
+      "false": 22,
+      "unclear": 1
+    },
+    "ledger_sources": {
+      "repo scan": 5,
+      "repo inspect": 16,
+      "catalog check": 122
+    },
+    "ledger_codes": {
+      "scan-warning": 5,
+      "checks.test.missing": 1,
+      "checks.lint.missing": 1,
+      "instructions.missing": 1,
+      "files.large:docs/examples/arms.png": 1,
+      "files.large:docs/examples/automate.png": 1,
+      "files.large:docs/examples/autonomy.png": 1,
+      "files.large:docs/examples/brief.png": 1,
+      "files.large:docs/examples/lever.png": 1,
+      "files.large:docs/examples/loop.png": 1,
+      "files.large:docs/examples/mirror.png": 1,
+      "files.large:docs/examples/refactor.png": 1,
+      "files.large:docs/examples/review.png": 1,
+      "files.large:docs/examples/shepherd.png": 1,
+      "files.large:docs/examples/steer.png": 1,
+      "files.large:docs/examples/try.png": 1,
+      "files.large:talk/slides.html": 1,
+      "link-escapes-skill": 96,
+      "path-missing": 17,
+      "body-too-large": 1,
+      "script-lint": 3,
+      "description-no-when": 5
+    },
+    "after": {
+      "catalog_findings": {
+        "link-escapes-skill": 96,
+        "body-too-large": 1,
+        "path-missing": 4,
+        "script-lint": 3
+      },
+      "eval_subjects": 16,
+      "eval_subject_findings": 104,
+      "eval_only_additional_codes": {},
+      "eval_shared": 0,
+      "scan_claims": {},
+      "scan_warnings": 5,
+      "inspect": {
+        "checks.test.missing": 1,
+        "checks.lint.missing": 1,
+        "instructions.missing": 1,
+        "files.large": 13
+      },
+      "budget": 0,
+      "format_problems": 0,
+      "merge_hints": 0,
+      "split_hints": 0,
+      "model_calls": 0
+    },
+    "after_commit": "4dcb4d341e2c91b457bfb9b3483520ff87ee7a38"
+  },
+  "google-gemini__gemini-skills": {
+    "revision": "c4d0c62c1240e08a90546186bf320600ab6a039a",
+    "baseline": {
+      "catalog_findings": {
+        "pipe-to-shell": 1,
+        "body-too-large": 2,
+        "install-unpinned": 3,
+        "legacy-model-id": 8,
+        "script-lint": 1
+      },
+      "eval_subjects": 4,
+      "eval_subject_findings": 15,
+      "eval_only_additional_codes": {},
+      "eval_shared": 0,
+      "scan_claims": {},
+      "scan_warnings": 5,
+      "inspect": {
+        "checks.test.missing": 1,
+        "checks.lint.missing": 1,
+        "instructions.missing": 1
+      },
+      "budget": 0,
+      "format_problems": 0,
+      "merge_hints": 0,
+      "split_hints": 0,
+      "model_calls": 0
+    },
+    "review": {
+      "info": 19,
+      "real": 4
+    },
+    "ledger_sources": {
+      "repo scan": 5,
+      "repo inspect": 3,
+      "catalog check": 15
+    },
+    "ledger_codes": {
+      "scan-warning": 5,
+      "checks.test.missing": 1,
+      "checks.lint.missing": 1,
+      "instructions.missing": 1,
+      "pipe-to-shell": 1,
+      "body-too-large": 2,
+      "install-unpinned": 3,
+      "legacy-model-id": 8,
+      "script-lint": 1
+    },
+    "after": {
+      "catalog_findings": {
+        "pipe-to-shell": 1,
+        "body-too-large": 2,
+        "install-unpinned": 3,
+        "legacy-model-id": 8,
+        "script-lint": 1
+      },
+      "eval_subjects": 4,
+      "eval_subject_findings": 15,
+      "eval_only_additional_codes": {},
+      "eval_shared": 0,
+      "scan_claims": {},
+      "scan_warnings": 5,
+      "inspect": {
+        "checks.test.missing": 1,
+        "checks.lint.missing": 1,
+        "instructions.missing": 1
+      },
+      "budget": 0,
+      "format_problems": 0,
+      "merge_hints": 0,
+      "split_hints": 0,
+      "model_calls": 0
+    },
+    "after_commit": "4dcb4d341e2c91b457bfb9b3483520ff87ee7a38"
+  },
+  "huggingface__skills": {
+    "revision": "b76dfd959d2b2efdd4ccd385df702a962b659cf2",
+    "baseline": {
+      "catalog_findings": {
+        "body-too-large": 5,
+        "pipe-to-shell": 2,
+        "install-unpinned": 8,
+        "script-lint": 6,
+        "description-no-when": 1
+      },
+      "eval_subjects": 19,
+      "eval_subject_findings": 22,
+      "eval_only_additional_codes": {},
+      "eval_shared": 0,
+      "scan_claims": {
+        "fail": 1,
+        "unresolved": 1
+      },
+      "scan_warnings": 3,
+      "inspect": {
+        "checks.lint.missing": 1,
+        "checks.test.runner-unknown": 1,
+        "instructions.missing": 1,
+        "safety.capability.high-risk": 1
+      },
+      "budget": 0,
+      "format_problems": 0,
+      "merge_hints": 1,
+      "split_hints": 0,
+      "model_calls": 0
+    },
+    "review": {
+      "false": 6,
+      "info": 18,
+      "real": 8
+    },
+    "ledger_sources": {
+      "repo scan": 5,
+      "repo inspect": 4,
+      "catalog check": 23
+    },
+    "ledger_codes": {
+      "path": 2,
+      "unmatched guidance glob": 3,
+      "checks.lint.missing": 1,
+      "checks.test.runner-unknown": 1,
+      "instructions.missing": 1,
+      "safety.capability.high-risk": 1,
+      "granularity.merge": 1,
+      "body-too-large": 5,
+      "pipe-to-shell": 2,
+      "install-unpinned": 8,
+      "script-lint": 6,
+      "description-no-when": 1
+    },
+    "after": {
+      "catalog_findings": {
+        "body-too-large": 5,
+        "pipe-to-shell": 2,
+        "install-unpinned": 8,
+        "script-lint": 6,
+        "description-no-when": 1
+      },
+      "eval_subjects": 19,
+      "eval_subject_findings": 22,
+      "eval_only_additional_codes": {},
+      "eval_shared": 0,
+      "scan_claims": {},
+      "scan_warnings": 3,
+      "inspect": {
+        "checks.lint.missing": 1,
+        "instructions.missing": 1,
+        "checks.typecheck.missing": 1,
+        "safety.capability.high-risk": 1
+      },
+      "budget": 0,
+      "format_problems": 0,
+      "merge_hints": 1,
+      "split_hints": 0,
+      "model_calls": 0
+    },
+    "after_commit": "4dcb4d341e2c91b457bfb9b3483520ff87ee7a38"
+  },
+  "microsoft__typescript-skills": {
+    "revision": "479d4dd7022e9a3a1567591f71ad22f5b0f7fa80",
+    "baseline": {
+      "catalog_findings": {
+        "path-escapes-skill": 1,
+        "install-unpinned": 5,
+        "description-no-when": 1,
+        "body-too-large": 1
+      },
+      "eval_subjects": 6,
+      "eval_subject_findings": 8,
+      "eval_only_additional_codes": {},
+      "eval_shared": 0,
+      "scan_claims": {
+        "ok": 2
+      },
+      "scan_warnings": 3,
+      "inspect": {
+        "checks.typecheck.missing": 1
+      },
+      "budget": 0,
+      "format_problems": 0,
+      "merge_hints": 0,
+      "split_hints": 0,
+      "model_calls": 0
+    },
+    "review": {
+      "info": 5,
+      "false": 3,
+      "real": 4
+    },
+    "ledger_sources": {
+      "repo scan": 3,
+      "repo inspect": 1,
+      "catalog check": 8
+    },
+    "ledger_codes": {
+      "scan-warning": 3,
+      "checks.typecheck.missing": 1,
+      "path-escapes-skill": 1,
+      "install-unpinned": 5,
+      "description-no-when": 1,
+      "body-too-large": 1
+    },
+    "after": {
+      "catalog_findings": {
+        "install-unpinned": 4,
+        "description-no-when": 1,
+        "body-too-large": 1
+      },
+      "eval_subjects": 6,
+      "eval_subject_findings": 6,
+      "eval_only_additional_codes": {},
+      "eval_shared": 0,
+      "scan_claims": {
+        "ok": 2
+      },
+      "scan_warnings": 3,
+      "inspect": {
+        "checks.typecheck.missing": 1
+      },
+      "budget": 0,
+      "format_problems": 0,
+      "merge_hints": 0,
+      "split_hints": 0,
+      "model_calls": 0
+    },
+    "after_commit": "4dcb4d341e2c91b457bfb9b3483520ff87ee7a38"
+  },
+  "openai__plugins": {
+    "revision": "981b02c0c44058b595f3b4180002c3ae3c806d40",
+    "baseline": {
+      "catalog_findings": {
+        "allowed-tools-unknown": 6,
+        "body-too-large": 45,
+        "install-unpinned": 130,
+        "pipe-to-shell": 10,
+        "description-near-duplicate": 54,
+        "path-escapes-skill": 387,
+        "script-lint": 74,
+        "bundle-file-unreferenced": 55,
+        "path-missing": 19,
+        "name-conflict": 10,
+        "name-mismatch": 49,
+        "similar-skills-exist": 72,
+        "frontmatter-unknown-key": 18,
+        "legacy-model-id": 24,
+        "description-no-when": 88,
+        "hidden-unicode": 2,
+        "link-escapes-skill": 217,
+        "allowed-tools-unrestricted-bash": 5,
+        "bundle-file-unchecked": 3,
+        "link-missing": 13,
+        "description-too-long": 1,
+        "name-format": 1
+      },
+      "eval_subjects": 541,
+      "eval_subject_findings": 1290,
+      "eval_only_additional_codes": {
+        "duplicate-skill": 7
+      },
+      "eval_shared": 0,
+      "scan_claims": {
+        "ok_basename": 2,
+        "unresolved": 20,
+        "unresolved_identifier": 2,
+        "ok": 66
+      },
+      "scan_warnings": 3,
+      "inspect": {
+        "checks.lint.missing": 1,
+        "instructions.missing": 1,
+        "files.large": 74
+      },
+      "budget": 0,
+      "format_problems": 50,
+      "merge_hints": 1021,
+      "split_hints": 6,
+      "model_calls": 0
+    },
+    "review": {
+      "info": 2113,
+      "real": 191,
+      "false": 109,
+      "unclear": 55
+    },
+    "ledger_sources": {
+      "repo scan": 25,
+      "repo inspect": 76,
+      "catalog check": 2310,
+      "catalog formats": 50,
+      "catalog eval": 7
+    },
+    "ledger_codes": {
+      "path": 20,
+      "identifier": 2,
+      "scan-warning": 3,
+      "checks.lint.missing": 1,
+      "instructions.missing": 1,
+      "files.large": 74,
+      "allowed-tools-unknown": 6,
+      "body-too-large": 45,
+      "install-unpinned": 130,
+      "pipe-to-shell": 10,
+      "description-near-duplicate": 54,
+      "path-escapes-skill": 387,
+      "script-lint": 74,
+      "bundle-file-unreferenced": 55,
+      "path-missing": 19,
+      "name-conflict": 10,
+      "name-mismatch": 49,
+      "similar-skills-exist": 72,
+      "frontmatter-unknown-key": 18,
+      "legacy-model-id": 24,
+      "description-no-when": 88,
+      "hidden-unicode": 2,
+      "link-escapes-skill": 217,
+      "allowed-tools-unrestricted-bash": 5,
+      "bundle-file-unchecked": 3,
+      "link-missing": 13,
+      "description-too-long": 1,
+      "name-format": 1,
+      "format-problem": 50,
+      "granularity-merge": 1021,
+      "granularity-split": 6,
+      "duplicate-skill": 7
+    },
+    "after": {
+      "catalog_findings": {
+        "allowed-tools-unknown": 6,
+        "body-too-large": 45,
+        "install-unpinned": 127,
+        "pipe-to-shell": 10,
+        "description-near-duplicate": 54,
+        "path-escapes-skill": 385,
+        "script-lint": 74,
+        "bundle-file-unreferenced": 48,
+        "path-missing": 10,
+        "name-conflict": 10,
+        "name-mismatch": 49,
+        "similar-skills-exist": 72,
+        "frontmatter-unknown-key": 18,
+        "legacy-model-id": 23,
+        "description-no-when": 84,
+        "link-escapes-skill": 217,
+        "allowed-tools-unrestricted-bash": 5,
+        "bundle-file-unchecked": 2,
+        "link-missing": 4,
+        "description-too-long": 1,
+        "name-format": 1
+      },
+      "eval_subjects": 541,
+      "eval_subject_findings": 1252,
+      "eval_only_additional_codes": {
+        "duplicate-skill": 7
+      },
+      "eval_shared": 0,
+      "scan_claims": {
+        "ok_basename": 2,
+        "unresolved": 20,
+        "unresolved_identifier": 2,
+        "ok": 66
+      },
+      "scan_warnings": 3,
+      "inspect": {
+        "checks.lint.missing": 1,
+        "instructions.missing": 1,
+        "files.large": 74
+      },
+      "budget": 0,
+      "format_problems": 50,
+      "merge_hints": 1021,
+      "split_hints": 6,
+      "model_calls": 0
+    },
+    "after_commit": "4dcb4d341e2c91b457bfb9b3483520ff87ee7a38"
+  },
+  "openai__skills": {
+    "revision": "49f948faa9258a0c61caceaf225e179651397431",
+    "baseline": {
+      "catalog_findings": {
+        "pipe-to-shell": 3,
+        "install-unpinned": 11,
+        "legacy-model-id": 23,
+        "link-escapes-skill": 18,
+        "bundle-file-unreferenced": 5,
+        "body-too-large": 3,
+        "hidden-unicode": 1,
+        "script-lint": 6,
+        "description-no-when": 3,
+        "path-missing": 10,
+        "permission-bypass-flag": 1,
+        "mirror-drift": 2,
+        "name-conflict": 2
+      },
+      "eval_subjects": 44,
+      "eval_subject_findings": 89,
+      "eval_only_additional_codes": {
+        "duplicate-skill": 1
+      },
+      "eval_shared": 0,
+      "scan_claims": {},
+      "scan_warnings": 5,
+      "inspect": {
+        "checks.test.missing": 1,
+        "checks.lint.missing": 1,
+        "instructions.missing": 1,
+        "files.large": 1
+      },
+      "budget": 0,
+      "format_problems": 0,
+      "merge_hints": 7,
+      "split_hints": 2,
+      "model_calls": 0
+    },
+    "review": {
+      "info": 57,
+      "real": 31,
+      "unclear": 5,
+      "false": 14
+    },
+    "ledger_sources": {
+      "repo scan": 5,
+      "repo inspect": 4,
+      "catalog check": 97,
+      "catalog eval": 1
+    },
+    "ledger_codes": {
+      "scan-warning": 5,
+      "checks.test.missing": 1,
+      "checks.lint.missing": 1,
+      "instructions.missing": 1,
+      "files.large": 1,
+      "pipe-to-shell": 3,
+      "install-unpinned": 11,
+      "legacy-model-id": 23,
+      "link-escapes-skill": 18,
+      "bundle-file-unreferenced": 5,
+      "body-too-large": 3,
+      "hidden-unicode": 1,
+      "script-lint": 6,
+      "description-no-when": 3,
+      "path-missing": 10,
+      "permission-bypass-flag": 1,
+      "mirror-drift": 2,
+      "name-conflict": 2,
+      "granularity-merge": 7,
+      "granularity-split": 2,
+      "duplicate-skill": 1
+    },
+    "after": {
+      "catalog_findings": {
+        "pipe-to-shell": 3,
+        "install-unpinned": 11,
+        "legacy-model-id": 23,
+        "link-escapes-skill": 18,
+        "bundle-file-unreferenced": 5,
+        "body-too-large": 3,
+        "script-lint": 6,
+        "description-no-when": 3,
+        "path-missing": 10,
+        "permission-bypass-flag": 1,
+        "mirror-drift": 2,
+        "name-conflict": 2
+      },
+      "eval_subjects": 44,
+      "eval_subject_findings": 88,
+      "eval_only_additional_codes": {
+        "duplicate-skill": 1
+      },
+      "eval_shared": 0,
+      "scan_claims": {},
+      "scan_warnings": 5,
+      "inspect": {
+        "checks.test.missing": 1,
+        "checks.lint.missing": 1,
+        "instructions.missing": 1,
+        "files.large": 1
+      },
+      "budget": 0,
+      "format_problems": 0,
+      "merge_hints": 7,
+      "split_hints": 2,
+      "model_calls": 0
+    },
+    "after_commit": "4dcb4d341e2c91b457bfb9b3483520ff87ee7a38"
+  },
+  "stripe__ai": {
+    "revision": "18b34650dd46dfe366d6c07e8f6eaad4f41ed8f8",
+    "baseline": {
+      "catalog_findings": {
+        "body-too-large": 14,
+        "duplicate": 66,
+        "install-unpinned": 14,
+        "pipe-to-shell": 14,
+        "description-no-when": 7
+      },
+      "eval_subjects": 77,
+      "eval_subject_findings": 181,
+      "eval_only_additional_codes": {
+        "duplicate-skill": 66
+      },
+      "eval_shared": 0,
+      "scan_claims": {},
+      "scan_warnings": 5,
+      "inspect": {
+        "checks.lint.missing": 1,
+        "checks.test.runner-unknown": 1,
+        "instructions.missing": 1
+      },
+      "budget": 0,
+      "format_problems": 0,
+      "merge_hints": 0,
+      "split_hints": 0,
+      "model_calls": 0
+    },
+    "review": {
+      "info": 345,
+      "false": 8,
+      "real": 28
+    },
+    "ledger_sources": {
+      "repo scan": 5,
+      "repo inspect": 3,
+      "catalog check": 115,
+      "catalog eval": 258
+    },
+    "ledger_codes": {
+      "scan-warning": 5,
+      "checks.lint.missing": 1,
+      "checks.test.runner-unknown": 1,
+      "instructions.missing": 1,
+      "body-too-large": 28,
+      "duplicate": 132,
+      "install-unpinned": 28,
+      "pipe-to-shell": 28,
+      "description-no-when": 14,
+      "duplicate-skill": 66,
+      "no_tasks": 77
+    },
+    "after": {
+      "catalog_findings": {
+        "body-too-large": 14,
+        "duplicate": 66,
+        "install-unpinned": 14,
+        "pipe-to-shell": 14,
+        "description-no-when": 7
+      },
+      "eval_subjects": 77,
+      "eval_subject_findings": 181,
+      "eval_only_additional_codes": {
+        "duplicate-skill": 66
+      },
+      "eval_shared": 0,
+      "scan_claims": {},
+      "scan_warnings": 5,
+      "inspect": {
+        "checks.lint.missing": 1,
+        "instructions.missing": 1,
+        "checks.typecheck.missing": 1
+      },
+      "budget": 0,
+      "format_problems": 0,
+      "merge_hints": 0,
+      "split_hints": 0,
+      "model_calls": 0
+    },
+    "after_commit": "4dcb4d341e2c91b457bfb9b3483520ff87ee7a38"
+  },
+  "supabase__agent-skills": {
+    "revision": "c9be0e931b7930f7d02126d04774d904c381e7d7",
+    "baseline": {
+      "catalog_findings": {
+        "bundle-file-unreferenced": 1
+      },
+      "eval_subjects": 2,
+      "eval_subject_findings": 1,
+      "eval_only_additional_codes": {},
+      "eval_shared": 0,
+      "scan_claims": {
+        "ok": 6,
+        "fail": 1,
+        "unresolved": 1,
+        "ok_basename": 4,
+        "ok_suffix": 1
+      },
+      "scan_warnings": 2,
+      "inspect": {
+        "checks.lint.missing": 1,
+        "checks.typecheck.missing": 1,
+        "safety.capability.high-risk": 1
+      },
+      "budget": 0,
+      "format_problems": 0,
+      "merge_hints": 0,
+      "split_hints": 0,
+      "model_calls": 0
+    },
+    "review": {
+      "real": 1,
+      "info": 10
+    },
+    "ledger_sources": {
+      "repo scan": 4,
+      "repo inspect": 3,
+      "catalog check": 1,
+      "catalog eval": 3
+    },
+    "ledger_codes": {
+      "link": 1,
+      "path": 1,
+      "scan-warning": 2,
+      "checks.lint.missing": 1,
+      "checks.typecheck.missing": 1,
+      "safety.capability.high-risk": 1,
+      "bundle-file-unreferenced": 2,
+      "no_tasks": 2
+    },
+    "after": {
+      "catalog_findings": {
+        "bundle-file-unreferenced": 1
+      },
+      "eval_subjects": 2,
+      "eval_subject_findings": 1,
+      "eval_only_additional_codes": {},
+      "eval_shared": 0,
+      "scan_claims": {
+        "ok": 6,
+        "fail": 1,
+        "unresolved": 1,
+        "ok_basename": 4,
+        "ok_suffix": 1
+      },
+      "scan_warnings": 2,
+      "inspect": {
+        "checks.lint.missing": 1,
+        "checks.typecheck.missing": 1,
+        "safety.capability.high-risk": 1
+      },
+      "budget": 0,
+      "format_problems": 0,
+      "merge_hints": 0,
+      "split_hints": 0,
+      "model_calls": 0
+    },
+    "after_commit": "4dcb4d341e2c91b457bfb9b3483520ff87ee7a38"
+  },
+  "vercel-labs__agent-skills": {
+    "revision": "5a37a6329fbad3666c3207392a6a7c0110e92efb",
+    "baseline": {
+      "catalog_findings": {
+        "name-mismatch": 4,
+        "bundle-file-unreferenced": 4,
+        "install-unpinned": 6
+      },
+      "eval_subjects": 9,
+      "eval_subject_findings": 14,
+      "eval_only_additional_codes": {},
+      "eval_shared": 0,
+      "scan_claims": {
+        "unresolved": 23,
+        "unresolved_identifier": 14,
+        "fail": 30,
+        "ok": 26
+      },
+      "scan_warnings": 2,
+      "inspect": {
+        "checks.lint.missing": 1,
+        "checks.typecheck.missing": 1,
+        "files.large": 1
+      },
+      "budget": 1,
+      "format_problems": 4,
+      "merge_hints": 2,
+      "split_hints": 0,
+      "model_calls": 0
+    },
+    "review": {
+      "info": 70,
+      "real": 38,
+      "false": 6,
+      "unclear": 2
+    },
+    "ledger_sources": {
+      "repo scan": 69,
+      "repo inspect": 3,
+      "repo budget": 1,
+      "catalog check": 16,
+      "catalog formats": 4,
+      "catalog eval": 23
+    },
+    "ledger_codes": {
+      "path": 23,
+      "identifier": 14,
+      "link": 30,
+      "scan-warning": 2,
+      "checks.lint.missing": 1,
+      "checks.typecheck.missing": 1,
+      "files.large": 1,
+      "conditional-loading": 1,
+      "name-mismatch": 12,
+      "bundle-file-unreferenced": 8,
+      "install-unpinned": 12,
+      "granularity-merge": 2,
+      "no_tasks": 9
+    },
+    "after": {
+      "catalog_findings": {
+        "name-mismatch": 4,
+        "bundle-file-unreferenced": 4,
+        "install-unpinned": 6
+      },
+      "eval_subjects": 9,
+      "eval_subject_findings": 14,
+      "eval_only_additional_codes": {},
+      "eval_shared": 0,
+      "scan_claims": {
+        "unresolved": 23,
+        "unresolved_identifier": 14,
+        "fail": 30,
+        "ok": 26
+      },
+      "scan_warnings": 2,
+      "inspect": {
+        "checks.lint.missing": 1,
+        "files.large": 1
+      },
+      "budget": 1,
+      "format_problems": 4,
+      "merge_hints": 2,
+      "split_hints": 0,
+      "model_calls": 0
+    },
+    "after_commit": "4dcb4d341e2c91b457bfb9b3483520ff87ee7a38"
+  }
+}

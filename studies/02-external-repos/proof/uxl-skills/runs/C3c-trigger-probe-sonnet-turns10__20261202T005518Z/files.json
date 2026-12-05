@@ -1,0 +1,22 @@
+[
+ {
+  "path": "meta.json",
+  "bytes": 3219,
+  "sha256": "fd4e791c1b792a0b55f9daac541d096aea5b9cd05adda10f347b37ca19f99caa"
+ },
+ {
+  "path": "stderr.log",
+  "bytes": 1737,
+  "sha256": "e8a0fa711bf30bcf656275029d4f0e2781ce1f9b1112f059896e7f47ba38004b"
+ },
+ {
+  "path": "stdout.log",
+  "bytes": 450,
+  "sha256": "46f72dc52988963b6b90885c51648eef413f074d9af87296ad3dc714e2673aba"
+ },
+ {
+  "path": "trigger.json",
+  "bytes": 63588,
+  "sha256": "e107cf3e7d4c8465a523ad57afdc133d3c31abbb994f03c06c8bf6736f9d966e"
+ }
+]

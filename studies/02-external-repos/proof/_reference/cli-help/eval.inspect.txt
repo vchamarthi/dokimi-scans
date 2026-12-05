@@ -1,0 +1,10 @@
+usage: dokimi eval inspect [-h] [--json] [--out OUT] path
+
+positional arguments:
+  path        A task directory, a dataset file, or a tree holding either
+
+options:
+  -h, --help  show this help message and exit
+  --json      Print cli_output.v1 on stdout (the task_inspect.v1 report under
+              data)
+  --out OUT   Write the task_inspect.v1 report to this file

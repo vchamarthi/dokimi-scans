@@ -1,0 +1,15 @@
+usage: dokimi repo fetch [-h] [--json] [--cache-dir CACHE_DIR] source
+
+positional arguments:
+  source                Repository source: a local directory (read as it is;
+                        in a git working tree, files git ignores are left
+                        out), <dir>@<rev>, or <https-or-ssh-url>@<rev> (cloned
+                        bare into the cache)
+
+options:
+  -h, --help            show this help message and exit
+  --json                Print cli_output.v1 on stdout ({sha, git_dir} under
+                        data)
+  --cache-dir CACHE_DIR
+                        Clone cache directory (default: $DOKIMI_REPO_CACHE or
+                        ~/.cache/dokimi/repos)

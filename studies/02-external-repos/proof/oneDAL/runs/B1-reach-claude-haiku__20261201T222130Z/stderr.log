@@ -1,0 +1,2 @@
+note: no .agent-eval/repo-eval.yaml in <checkouts>/oneDAL; checking the default guidance globs **/AGENTS.md, **/CLAUDE.md, .github/copilot-instructions.md, .github/instructions/*.md (pass --manifest-file to choose)
+12 guidance files, 23 scenarios, at most $0.1 each

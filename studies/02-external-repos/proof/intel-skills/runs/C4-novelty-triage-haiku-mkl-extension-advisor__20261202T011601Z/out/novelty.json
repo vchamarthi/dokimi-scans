@@ -1,0 +1,1204 @@
+{
+  "schema_version": "novelty.v1",
+  "run_id": "20261202T011603Z-e16f950e",
+  "dokimi_version": "0.2.0",
+  "generated_at": "2026-12-02T01:19:23.922075Z",
+  "artifact": {
+    "kind": "skill",
+    "ref": "skill:<checkouts>/intel-skills/skills/mkl-extension-advisor",
+    "ref_digest": "sha256:486b5fcbe6aa407a2f35c08b6f7f5f8921ffd88acd5ce67af8a0fd89f775fa9a",
+    "tokens": 2524
+  },
+  "model": "haiku",
+  "provider": "claude-cli",
+  "judge_model": "sonnet",
+  "atoms": {
+    "n": 25,
+    "n_probed": 25,
+    "sampling": "cap-spread:25",
+    "faithfulness": {}
+  },
+  "paired": {
+    "lenient": {
+      "added": 0.68,
+      "redundant": 0.32,
+      "degraded": 0.0,
+      "still_missing": 0.0,
+      "n_paired": 25,
+      "n_unpaired_dropped": 0,
+      "ci95_added": [
+        0.52,
+        0.88
+      ],
+      "ci_cluster": "atom"
+    },
+    "strict": {
+      "added": 0.76,
+      "redundant": 0.12,
+      "degraded": 0.0,
+      "still_missing": 0.12,
+      "n_paired": 25,
+      "n_unpaired_dropped": 0,
+      "ci95_added": [
+        0.6,
+        0.92
+      ],
+      "ci_cluster": "atom"
+    }
+  },
+  "k0": {
+    "lenient": 0.32,
+    "strict": 0.12
+  },
+  "by_knowledge_kind": {
+    "lenient": {
+      "scoring": "lenient",
+      "with_arm": "full",
+      "min_probes": 5,
+      "note": "tag slices overlap (an atom may carry several tags); do not sum them",
+      "by_kind": {
+        "contract": {
+          "n_paired": 12,
+          "added": 0.5833,
+          "redundant": 0.4167,
+          "degraded": 0.0,
+          "still_missing": 0.0,
+          "counts": {
+            "added": 7,
+            "redundant": 5,
+            "degraded": 0,
+            "still_missing": 0
+          },
+          "k0": 0.4167
+        },
+        "edge": {
+          "n_paired": 1,
+          "underpowered": true
+        },
+        "example": {
+          "n_paired": 3,
+          "underpowered": true
+        },
+        "proposition": {
+          "n_paired": 9,
+          "added": 0.6667,
+          "redundant": 0.3333,
+          "degraded": 0.0,
+          "still_missing": 0.0,
+          "counts": {
+            "added": 6,
+            "redundant": 3,
+            "degraded": 0,
+            "still_missing": 0
+          },
+          "k0": 0.3333
+        }
+      },
+      "by_tag": {
+        "evidence": {
+          "n_paired": 2,
+          "underpowered": true
+        },
+        "local": {
+          "n_paired": 6,
+          "added": 1.0,
+          "redundant": 0.0,
+          "degraded": 0.0,
+          "still_missing": 0.0,
+          "counts": {
+            "added": 6,
+            "redundant": 0,
+            "degraded": 0,
+            "still_missing": 0
+          },
+          "k0": 0.0
+        },
+        "negative_constraint": {
+          "n_paired": 9,
+          "added": 0.7778,
+          "redundant": 0.2222,
+          "degraded": 0.0,
+          "still_missing": 0.0,
+          "counts": {
+            "added": 7,
+            "redundant": 2,
+            "degraded": 0,
+            "still_missing": 0
+          },
+          "k0": 0.2222
+        },
+        "procedural": {
+          "n_paired": 11,
+          "added": 0.5455,
+          "redundant": 0.4545,
+          "degraded": 0.0,
+          "still_missing": 0.0,
+          "counts": {
+            "added": 6,
+            "redundant": 5,
+            "degraded": 0,
+            "still_missing": 0
+          },
+          "k0": 0.4545
+        },
+        "public": {
+          "n_paired": 3,
+          "underpowered": true
+        },
+        "rare_critical": {
+          "n_paired": 4,
+          "underpowered": true
+        },
+        "routing": {
+          "n_paired": 4,
+          "underpowered": true
+        },
+        "temporal": {
+          "n_paired": 2,
+          "underpowered": true
+        }
+      }
+    },
+    "strict": {
+      "scoring": "strict",
+      "with_arm": "full",
+      "min_probes": 5,
+      "note": "tag slices overlap (an atom may carry several tags); do not sum them",
+      "by_kind": {
+        "contract": {
+          "n_paired": 12,
+          "added": 0.6667,
+          "redundant": 0.1667,
+          "degraded": 0.0,
+          "still_missing": 0.1667,
+          "counts": {
+            "added": 8,
+            "redundant": 2,
+            "degraded": 0,
+            "still_missing": 2
+          },
+          "k0": 0.1667
+        },
+        "edge": {
+          "n_paired": 1,
+          "underpowered": true
+        },
+        "example": {
+          "n_paired": 3,
+          "underpowered": true
+        },
+        "proposition": {
+          "n_paired": 9,
+          "added": 0.8889,
+          "redundant": 0.1111,
+          "degraded": 0.0,
+          "still_missing": 0.0,
+          "counts": {
+            "added": 8,
+            "redundant": 1,
+            "degraded": 0,
+            "still_missing": 0
+          },
+          "k0": 0.1111
+        }
+      },
+      "by_tag": {
+        "evidence": {
+          "n_paired": 2,
+          "underpowered": true
+        },
+        "local": {
+          "n_paired": 6,
+          "added": 1.0,
+          "redundant": 0.0,
+          "degraded": 0.0,
+          "still_missing": 0.0,
+          "counts": {
+            "added": 6,
+            "redundant": 0,
+            "degraded": 0,
+            "still_missing": 0
+          },
+          "k0": 0.0
+        },
+        "negative_constraint": {
+          "n_paired": 9,
+          "added": 0.7778,
+          "redundant": 0.2222,
+          "degraded": 0.0,
+          "still_missing": 0.0,
+          "counts": {
+            "added": 7,
+            "redundant": 2,
+            "degraded": 0,
+            "still_missing": 0
+          },
+          "k0": 0.2222
+        },
+        "procedural": {
+          "n_paired": 11,
+          "added": 0.7273,
+          "redundant": 0.0909,
+          "degraded": 0.0,
+          "still_missing": 0.1818,
+          "counts": {
+            "added": 8,
+            "redundant": 1,
+            "degraded": 0,
+            "still_missing": 2
+          },
+          "k0": 0.0909
+        },
+        "public": {
+          "n_paired": 3,
+          "underpowered": true
+        },
+        "rare_critical": {
+          "n_paired": 4,
+          "underpowered": true
+        },
+        "routing": {
+          "n_paired": 4,
+          "underpowered": true
+        },
+        "temporal": {
+          "n_paired": 2,
+          "underpowered": true
+        }
+      }
+    }
+  },
+  "probes": {
+    "n_probes": 25,
+    "by_kind": {},
+    "malformed_rate": 0.0,
+    "checks": "mechanical: anchor tokens preserved, polarity, answer leak"
+  },
+  "items": {
+    "kind_agreement": {
+      "no_artifact": {
+        "arm": "no_artifact",
+        "scoring": "lenient",
+        "n_atoms_multi_kind": 0,
+        "n_agree": 0,
+        "agreement": null,
+        "disagreeing": []
+      },
+      "full": {
+        "arm": "full",
+        "scoring": "lenient",
+        "n_atoms_multi_kind": 0,
+        "n_agree": 0,
+        "agreement": null,
+        "disagreeing": []
+      }
+    },
+    "discrimination": {
+      "measured": false,
+      "scoring": "lenient",
+      "arm": "full",
+      "models": [
+        "haiku"
+      ],
+      "reason": "1 cell(s) over 1 distinct model(s): discrimination needs at least 3 *models* as respondents. Repeated runs of one model are repeated measurements of the same respondent, not more respondents",
+      "per_atom": [],
+      "n_atoms": 0,
+      "n_non_discriminating": 0,
+      "n_undefined": 0,
+      "n_negative": 0
+    }
+  },
+  "bundle": {
+    "include_resources": false,
+    "n_files": 1,
+    "entry_point_words": 1530,
+    "resource_words_measured": 0,
+    "resource_words_on_disk": 3811,
+    "unreadable_files": 0,
+    "policy_excluded_words": 336,
+    "excluded": [
+      {
+        "path": "evals/evals.json",
+        "role": "eval",
+        "words": 336,
+        "reason": "role not measured by default (pass --resource-roles eval to include it)",
+        "kind": "policy"
+      },
+      {
+        "path": "references/mkl_fft.md",
+        "role": "reference",
+        "words": 780,
+        "reason": "resources not requested",
+        "kind": "not_requested"
+      },
+      {
+        "path": "references/mkl_random.md",
+        "role": "reference",
+        "words": 705,
+        "reason": "resources not requested",
+        "kind": "not_requested"
+      },
+      {
+        "path": "references/mkl_umath.md",
+        "role": "reference",
+        "words": 805,
+        "reason": "resources not requested",
+        "kind": "not_requested"
+      },
+      {
+        "path": "references/official-sources.md",
+        "role": "reference",
+        "words": 497,
+        "reason": "resources not requested",
+        "kind": "not_requested"
+      },
+      {
+        "path": "scripts/probe_env.py",
+        "role": "script",
+        "words": 688,
+        "reason": "resources not requested",
+        "kind": "not_requested"
+      }
+    ],
+    "coverage_basis": "readable",
+    "artifact_name": "mkl-extension-advisor",
+    "artifact_ref": "skill:<checkouts>/intel-skills/skills/mkl-extension-advisor",
+    "measured_digest": "sha256:486b5fcbe6aa407a2f35c08b6f7f5f8921ffd88acd5ce67af8a0fd89f775fa9a",
+    "outside_share": 0.7135,
+    "measurable_outside_share": 0.6943,
+    "measured_share": 0.3057,
+    "unmeasured_words": 3475,
+    "max_file_words": 4000,
+    "max_total_words": 20000,
+    "resource_roles": [
+      "reference",
+      "pattern",
+      "script",
+      "template",
+      "trigger",
+      "data",
+      "top",
+      "other"
+    ],
+    "roles": {},
+    "files": [
+      {
+        "path": "SKILL.md",
+        "role": "entry_point",
+        "words": 1530,
+        "start": 0,
+        "end": 10239,
+        "sha256": "sha256:03b9689965b24d1805e9fda56b6edb6d4aeb0a4678b89ce5f9a85c7ac480f9ff"
+      }
+    ],
+    "pointer_spans": {
+      "n": 3,
+      "ids": [
+        "s0073",
+        "s0076",
+        "s0077"
+      ],
+      "tokens": 109
+    },
+    "by_source": [
+      {
+        "source": "SKILL.md",
+        "n_atoms": 127,
+        "n_sampled": 25,
+        "added": 17,
+        "redundant": 8,
+        "role": "entry_point",
+        "words": 1530
+      }
+    ]
+  },
+  "arms": {
+    "lenient": {
+      "no_artifact": 0.32,
+      "full": 1.0
+    },
+    "strict": {
+      "no_artifact": 0.12,
+      "full": 0.88
+    }
+  },
+  "controls": {
+    "reversal_resisted": null,
+    "reversal_resisted_by_arm": {
+      "no_artifact": null,
+      "full": null
+    },
+    "reversal_paired": null,
+    "abstentions": {
+      "no_artifact": 13,
+      "full": 0
+    },
+    "confidence_correlation": 0.8059,
+    "order_independent": null
+  },
+  "categories": {},
+  "conflicts": [],
+  "spans": {
+    "n": 79,
+    "tokens": 2524,
+    "tokens_carrying_nothing": 58,
+    "frac_carrying_nothing": 0.023,
+    "n_unread": 0,
+    "tokens_unread": 0,
+    "n_atoms_indexed": 127,
+    "capped_atom_set": false,
+    "sole_carrier": 58,
+    "protected": 21,
+    "by_kind": {
+      "code": 3,
+      "heading": 8,
+      "list_item": 30,
+      "sentence": 26,
+      "table_row": 12
+    }
+  },
+  "extraction": {
+    "unread_span_ids": [],
+    "unread_tokens": 0,
+    "unparseable_span_ids": [],
+    "unusable_span_ids": [],
+    "retried_batches": 0,
+    "calls": 4,
+    "batches": 4,
+    "last_error": "",
+    "reached": null,
+    "sampled": {
+      "atoms": 25,
+      "of": 127,
+      "rule": "cap-spread"
+    }
+  },
+  "attribution": {
+    "spans_by_label": {
+      "harmful": 0,
+      "degraded": 0,
+      "added": 17,
+      "unread": 0,
+      "protected": 14,
+      "redundant": 5,
+      "still_missing": 0,
+      "inert": 0,
+      "unscored": 30,
+      "empty": 13
+    },
+    "tokens_by_label": {
+      "harmful": 0,
+      "degraded": 0,
+      "added": 911,
+      "unread": 0,
+      "protected": 575,
+      "redundant": 194,
+      "still_missing": 0,
+      "inert": 0,
+      "unscored": 786,
+      "empty": 58
+    },
+    "token_share_by_label": {
+      "harmful": 0.0,
+      "degraded": 0.0,
+      "added": 0.3609,
+      "unread": 0.0,
+      "protected": 0.2278,
+      "redundant": 0.0769,
+      "still_missing": 0.0,
+      "inert": 0.0,
+      "unscored": 0.3114,
+      "empty": 0.023
+    },
+    "legend": {
+      "green": "carries knowledge the model did not have without this artifact",
+      "grey": "redundant: an atom the model already answered without this artifact (this wins over still_missing); or inert: no atom has a measured outcome, and one is judged inert or scaffolding (this wins over an unprobed useful atom)",
+      "red": "carries a conflicting atom, or one the artifact made the model get wrong",
+      "amber": "protected: a negation, version gate, ordering constraint or threshold",
+      "blue": "states something the model got wrong with and without it, and nothing it already knew: rephrase or promote it",
+      "plain": "carries atoms with no measured outcome and none judged inert or scaffolding (unprobed atoms judged useful, atoms the value judge did not answer for, or atoms outside a capped run's sample), so no colour is claimed",
+      "hatched": "not read: every extraction call for this span failed, so what it carries is unknown",
+      "dim": "no extracted atom \u2014 an upper bound on dead weight, not proof of it"
+    }
+  },
+  "needs": {
+    "nodes": 23,
+    "edges": 21,
+    "by_type": {
+      "intent": 1,
+      "evidence": 4,
+      "action": 11,
+      "constraint": 4,
+      "decision": 3
+    },
+    "by_path_class": {
+      "core": 8,
+      "branch": 5,
+      "rare_critical": 3,
+      "supporting": 2,
+      "out_of_scope": 5
+    }
+  },
+  "relevance": {
+    "n_atoms_matched": 22,
+    "n_atoms_unmatched": 3,
+    "out_of_scope_atoms": 1,
+    "frac_out_of_scope": 0.04,
+    "mean_relevance": 0.1631
+  },
+  "retention": {
+    "decisions": 0,
+    "llm_escalations": 0,
+    "escalation_rate": 0.0,
+    "llm_errors": 0,
+    "band": [
+      0.25,
+      0.85
+    ],
+    "adjudicator": "opus"
+  },
+  "shortening": [],
+  "views": {
+    "dead_weight": [
+      {
+        "span_id": "s0001",
+        "tokens": 6,
+        "kind": "heading",
+        "heading_path": [
+          "MKL extension advisor"
+        ],
+        "text": "# MKL extension advisor"
+      },
+      {
+        "span_id": "s0013",
+        "tokens": 6,
+        "kind": "heading",
+        "heading_path": [
+          "MKL extension advisor",
+          "When to Use This Skill"
+        ],
+        "text": "## When to Use This Skill"
+      },
+      {
+        "span_id": "s0029",
+        "tokens": 6,
+        "kind": "heading",
+        "heading_path": [
+          "MKL extension advisor",
+          "Implementation Guide"
+        ],
+        "text": "## Implementation Guide"
+      },
+      {
+        "span_id": "s0031",
+        "tokens": 6,
+        "kind": "table_row",
+        "heading_path": [
+          "MKL extension advisor",
+          "Implementation Guide"
+        ],
+        "text": "| Call site | Surface |"
+      },
+      {
+        "span_id": "s0059",
+        "tokens": 6,
+        "kind": "heading",
+        "heading_path": [
+          "MKL extension advisor",
+          "Gotchas & Limitations"
+        ],
+        "text": "## Gotchas & Limitations"
+      },
+      {
+        "span_id": "s0071",
+        "tokens": 6,
+        "kind": "table_row",
+        "heading_path": [
+          "MKL extension advisor",
+          "References"
+        ],
+        "text": "| File | Load it when |"
+      },
+      {
+        "span_id": "s0014",
+        "tokens": 5,
+        "kind": "sentence",
+        "heading_path": [
+          "MKL extension advisor",
+          "When to Use This Skill"
+        ],
+        "text": "Use this skill when:"
+      },
+      {
+        "span_id": "s0021",
+        "tokens": 4,
+        "kind": "heading",
+        "heading_path": [
+          "MKL extension advisor",
+          "Quick Start"
+        ],
+        "text": "## Quick Start"
+      },
+      {
+        "span_id": "s0049",
+        "tokens": 4,
+        "kind": "heading",
+        "heading_path": [
+          "MKL extension advisor",
+          "Performance"
+        ],
+        "text": "## Performance"
+      },
+      {
+        "span_id": "s0070",
+        "tokens": 3,
+        "kind": "heading",
+        "heading_path": [
+          "MKL extension advisor",
+          "References"
+        ],
+        "text": "## References"
+      },
+      {
+        "span_id": "s0002",
+        "tokens": 2,
+        "kind": "heading",
+        "heading_path": [
+          "MKL extension advisor",
+          "Purpose"
+        ],
+        "text": "## Purpose"
+      },
+      {
+        "span_id": "s0032",
+        "tokens": 2,
+        "kind": "table_row",
+        "heading_path": [
+          "MKL extension advisor",
+          "Implementation Guide"
+        ],
+        "text": "|---|---|"
+      },
+      {
+        "span_id": "s0072",
+        "tokens": 2,
+        "kind": "table_row",
+        "heading_path": [
+          "MKL extension advisor",
+          "References"
+        ],
+        "text": "|---|---|"
+      }
+    ],
+    "sole_carriers": [
+      {
+        "span_id": "s0024",
+        "atoms": [
+          "aa765bbf757",
+          "a4914349c81",
+          "ab92134bbe7",
+          "aadf220865f",
+          "a9ec5de955c",
+          "a2c5b2c34d0"
+        ],
+        "tokens": 40,
+        "protection": [],
+        "text": "It prints one JSON object: whether numpy is MKL-backed, whether each surface is\npatched, how FFT got wired, which packages are importable, and any blocking gaps."
+      },
+      {
+        "span_id": "s0038",
+        "atoms": [
+          "a08bdbde297",
+          "af13dd3a52f",
+          "ab6ca28059a",
+          "a47f39c6ea7",
+          "a5a4bef677e",
+          "a0afca6db95"
+        ],
+        "tokens": 136,
+        "protection": [
+          "negation"
+        ],
+        "text": "4. **Judge each call site against the loaded reference.** Does that extension cover\n   this call and this usage? Decide fit, including an honest no. When shape or\n   contiguity is not knowable from the code, do not guess and do not time cod"
+      },
+      {
+        "span_id": "s0041",
+        "atoms": [
+          "a140c5a08df",
+          "a818c6e24dd",
+          "afbb983eb82",
+          "a4cdaa19af6",
+          "a0bfa1de6ec",
+          "a21850997b8"
+        ],
+        "tokens": 146,
+        "protection": [
+          "negation"
+        ],
+        "text": "7. **Present the result.** With suggestions: grouped by location, each with a diff\n   or code block and a short reason, plus the install commands if packages are\n   missing, the proof step per surface, and the `mkl_random` confirmation gate"
+      },
+      {
+        "span_id": "s0020",
+        "atoms": [
+          "a4503321a98",
+          "a6d75dac50b",
+          "abc6eb49695",
+          "a99651aff5c"
+        ],
+        "tokens": 32,
+        "protection": [],
+        "text": "Do **not** use this skill for GPU work, for non-Intel CPUs, for `mkl-service`\nthread tuning, or as a source of speedup figures."
+      },
+      {
+        "span_id": "s0025",
+        "atoms": [
+          "ab5ceafb832",
+          "a43f0a2fd59",
+          "a58d84211c0",
+          "a80e5c59f67"
+        ],
+        "tokens": 16,
+        "protection": [
+          "negation"
+        ],
+        "text": "It is read-only \u2014 it never patches, never times, never writes."
+      },
+      {
+        "span_id": "s0036",
+        "atoms": [
+          "aa96eac9b21",
+          "a16498348dd",
+          "a29ac15d6ba",
+          "a2921dc2b9d"
+        ],
+        "tokens": 125,
+        "protection": [],
+        "text": "2. **Load only the references the code implicates.** One per distinct surface\n   found, and none for a surface the code does not use:\n   [`references/mkl_fft.md`](references/mkl_fft.md) for transforms, the SciPy\n   backend, activation and p"
+      },
+      {
+        "span_id": "s0048",
+        "atoms": [
+          "a1acd212d1d",
+          "aacaee8928c",
+          "aff5bf93d25",
+          "a6a66f0144b"
+        ],
+        "tokens": 47,
+        "protection": [],
+        "text": "Intel's index is a partial mirror\n   and pip takes the highest version across indexes, so an extra index lets the\n   stock PyPI numpy win \u2014 and which numpy wins decides what is build-wired."
+      },
+      {
+        "span_id": "s0062",
+        "atoms": [
+          "a94a7116321",
+          "ad7e71e03fb",
+          "ac804d5dfa8",
+          "af572b918d1"
+        ],
+        "tokens": 99,
+        "protection": [
+          "negation"
+        ],
+        "text": "- **The numpy build is not the only thing that wires a process.** `mkl_fft`'s CLI\n  can install a persistent `.pth` patch that applies at every interpreter start,\n  invisible to `pip list`; a `sitecustomize.py` variant does the same; and an"
+      },
+      {
+        "span_id": "s0063",
+        "atoms": [
+          "a1e94779d6f",
+          "a955da35558",
+          "a5223a1afb4",
+          "abe926e67aa"
+        ],
+        "tokens": 98,
+        "protection": [
+          "negation"
+        ],
+        "text": "- **`mkl-service` is not optional for the SciPy FFT backend.** It provides the\n  `mkl` module that the backend imports at module level, and the guard means the\n  backend disappears *silently* without it rather than raising. `scipy` is requi"
+      },
+      {
+        "span_id": "s0009",
+        "atoms": [
+          "a9ca85d4c1f",
+          "a6c25e70109",
+          "a9cc4ef155b"
+        ],
+        "tokens": 47,
+        "protection": [],
+        "text": "An MKL-backed BLAS says nothing about FFT: numpy's\nFFT is bundled pocketfft with no BLAS linkage, so `threadpool_info()` can report\n`mkl` while `np.fft.fft.__module__` is still `numpy.fft`."
+      },
+      {
+        "span_id": "s0028",
+        "atoms": [
+          "a2ca77e48f6",
+          "a3ca13aabbe",
+          "a80175e642f"
+        ],
+        "tokens": 30,
+        "protection": [],
+        "text": "`np.fft.fft.__module__` for whether FFT is\nlive, `is_patched()` for how it got that way, `u.sin.types` for umath coverage."
+      },
+      {
+        "span_id": "s0037",
+        "atoms": [
+          "a843350e791",
+          "abab5389684",
+          "a2b92ed1e89"
+        ],
+        "tokens": 54,
+        "protection": [
+          "ordering"
+        ],
+        "text": "3. **Establish the install axis once** with `scripts/probe_env.py`, shared by all\n   surfaces. Do this before judging any call site \u2014 the answer for a build-wired\n   numpy is different from the answer for a stock one."
+      },
+      {
+        "span_id": "s0060",
+        "atoms": [
+          "a21e8ff931d",
+          "ab72be6d05b",
+          "a3a8eea4ec2"
+        ],
+        "tokens": 53,
+        "protection": [],
+        "text": "- **Proof of \"FFT active\" is `np.fft.fft.__module__`, not `is_patched()`.** On a\n  build-wired numpy, FFT is live while the patch counter still reads zero. Read\n  together, the pair tells you *how* it was wired."
+      },
+      {
+        "span_id": "s0061",
+        "atoms": [
+          "a6aadd3449a",
+          "afe5640dc07",
+          "a0c74324ac3"
+        ],
+        "tokens": 76,
+        "protection": [
+          "negation",
+          "ordering"
+        ],
+        "text": "- **An Intel-built numpy arrives build-wired**, dispatching FFT and umath to MKL\n  before any activation call. That wiring lives in the numpy recipe, which rebinds\n  the `numpy/fft` globals directly and never touches the patch counter. A\n  "
+      },
+      {
+        "span_id": "s0067",
+        "atoms": [
+          "a43179caf3a",
+          "aa20f9ac7a1",
+          "a458b17d7b2"
+        ],
+        "tokens": 71,
+        "protection": [],
+        "text": "- **Dispatch thresholds may be cited, but they are private `#define`s, not API.**\n  Withholding them produces wrong advice; quoting them from memory produces stale\n  advice. Read them from the installed build and say which build, or express"
+      },
+      {
+        "span_id": "s0068",
+        "atoms": [
+          "aaf3a9d7f46",
+          "ae15a97a2b0",
+          "a756569f00b"
+        ],
+        "tokens": 76,
+        "protection": [],
+        "text": "- **Every fact stated should be one the environment can confirm.** These packages\n  move: APIs get added, thresholds change, coverage grows, docs lag source,\n  channels shift. Prefer \"check `u.sin.types`\" over a dtype list. A fact with a\n  "
+      },
+      {
+        "span_id": "s0069",
+        "atoms": [
+          "a76bb11b467",
+          "a11007d49d9",
+          "a3e429ba597"
+        ],
+        "tokens": 74,
+        "protection": [
+          "negation"
+        ],
+        "text": "- If Intel's servers are unreachable, the extensions are on public PyPI and most\n  are on conda-forge. Coverage is not uniform across the family or stable over\n  time, so check per package rather than assuming parity \u2014 and any fallback inst"
+      },
+      {
+        "span_id": "s0077",
+        "atoms": [
+          "a009b7a703a",
+          "afcd9c23f8b",
+          "ac76b43dc5f"
+        ],
+        "tokens": 46,
+        "protection": [],
+        "text": "| [`references/official-sources.md`](references/official-sources.md) | you need the current install channels, the documented activation API, or the coverage of an installed release |"
+      },
+      {
+        "span_id": "s0003",
+        "atoms": [
+          "ad3cfea4c62",
+          "a3c1294138a"
+        ],
+        "tokens": 36,
+        "protection": [],
+        "text": "Given NumPy or SciPy code, decides whether `mkl_fft`, `mkl_random`, or `mkl_umath`\napply to it, and presents verified changes with short reasons."
+      },
+      {
+        "span_id": "s0007",
+        "atoms": [
+          "a6f1db58897",
+          "a2d8d7455e8"
+        ],
+        "tokens": 32,
+        "protection": [],
+        "text": "- **Runtime** \u2014 whether call sites dispatch to oneMKL, which is set either by an\n  activation call or by build-level pre-wiring."
+      }
+    ],
+    "topics": [
+      {
+        "heading_path": [
+          "MKL extension advisor",
+          "Implementation Guide"
+        ],
+        "spans": 20,
+        "tokens": 856,
+        "labels": {
+          "empty": 3,
+          "unscored": 7,
+          "added": 5,
+          "protected": 5
+        },
+        "added_spans": 5,
+        "dead_tokens": 14,
+        "unread_tokens": 0
+      },
+      {
+        "heading_path": [
+          "MKL extension advisor",
+          "Gotchas & Limitations"
+        ],
+        "spans": 11,
+        "tokens": 631,
+        "labels": {
+          "empty": 1,
+          "unscored": 2,
+          "added": 5,
+          "protected": 3
+        },
+        "added_spans": 5,
+        "dead_tokens": 6,
+        "unread_tokens": 0
+      },
+      {
+        "heading_path": [
+          "MKL extension advisor",
+          "Performance"
+        ],
+        "spans": 10,
+        "tokens": 254,
+        "labels": {
+          "empty": 1,
+          "redundant": 2,
+          "unscored": 5,
+          "protected": 2
+        },
+        "added_spans": 0,
+        "dead_tokens": 4,
+        "unread_tokens": 0
+      },
+      {
+        "heading_path": [
+          "MKL extension advisor",
+          "Purpose"
+        ],
+        "spans": 11,
+        "tokens": 243,
+        "labels": {
+          "empty": 1,
+          "unscored": 7,
+          "added": 2,
+          "redundant": 1
+        },
+        "added_spans": 2,
+        "dead_tokens": 2,
+        "unread_tokens": 0
+      },
+      {
+        "heading_path": [
+          "MKL extension advisor",
+          "References"
+        ],
+        "spans": 10,
+        "tokens": 236,
+        "labels": {
+          "empty": 3,
+          "unscored": 4,
+          "added": 1,
+          "protected": 1,
+          "redundant": 1
+        },
+        "added_spans": 1,
+        "dead_tokens": 11,
+        "unread_tokens": 0
+      },
+      {
+        "heading_path": [
+          "MKL extension advisor",
+          "When to Use This Skill"
+        ],
+        "spans": 8,
+        "tokens": 158,
+        "labels": {
+          "empty": 2,
+          "unscored": 4,
+          "added": 2
+        },
+        "added_spans": 2,
+        "dead_tokens": 11,
+        "unread_tokens": 0
+      },
+      {
+        "heading_path": [
+          "MKL extension advisor",
+          "Quick Start"
+        ],
+        "spans": 8,
+        "tokens": 140,
+        "labels": {
+          "empty": 1,
+          "protected": 3,
+          "unscored": 1,
+          "added": 2,
+          "redundant": 1
+        },
+        "added_spans": 2,
+        "dead_tokens": 4,
+        "unread_tokens": 0
+      },
+      {
+        "heading_path": [
+          "MKL extension advisor"
+        ],
+        "spans": 1,
+        "tokens": 6,
+        "labels": {
+          "empty": 1
+        },
+        "added_spans": 0,
+        "dead_tokens": 6,
+        "unread_tokens": 0
+      }
+    ]
+  },
+  "cost": {
+    "llm_calls": 105,
+    "input_tokens": 191218,
+    "output_tokens": 43823,
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 191008,
+    "replayed_calls": 0,
+    "usd": null,
+    "by_role": [
+      {
+        "model": "opus",
+        "provider": "claude-cli",
+        "role": "extractor",
+        "llm_calls": 5,
+        "input_tokens": 9566,
+        "output_tokens": 18549,
+        "cache_read_tokens": 0,
+        "cache_write_tokens": 9556,
+        "replayed_calls": 0,
+        "usd": null
+      },
+      {
+        "model": "haiku",
+        "provider": "claude-cli",
+        "role": "answerer",
+        "llm_calls": 50,
+        "input_tokens": 126933,
+        "output_tokens": 21548,
+        "cache_read_tokens": 0,
+        "cache_write_tokens": 126833,
+        "replayed_calls": 0,
+        "usd": null
+      },
+      {
+        "model": "sonnet",
+        "provider": "claude-cli",
+        "role": "judge",
+        "llm_calls": 50,
+        "input_tokens": 54719,
+        "output_tokens": 3726,
+        "cache_read_tokens": 0,
+        "cache_write_tokens": 54619,
+        "replayed_calls": 0,
+        "usd": null
+      }
+    ]
+  },
+  "caveats": [
+    "Rates are paired per probe; trust signs and rankings, not second decimals. Two independent judges agreed 0.664 on the 6-way verdict scale and 0.852 on the correct-ish binary collapse, so every rate is reported under both scorings.",
+    "`frac_carrying_nothing` is an upper bound on dead weight, and is only a property of the artifact when `spans.capped_atom_set` is false. Three extractors agreed on which spans carry knowledge (Jaccard 0.87-0.99), so it is not mostly unformalizable knowledge; a capped atom set, however, inflated it tenfold in the study.",
+    "Novelty is a property of the (artifact, model) pair. Do not compare across models.",
+    "Per-atom-kind and per-tag rates are labels, not measurements. With extraction held fixed, two independent relabellings reproduced the tag rates to within 0.08 (six of nine tags at kappa 0.52-0.73), so tag slices are quotable; `rare-critical` (0.39-0.45) and `temporal` are not, and the 5-way atom `type` vocabulary agrees at only 0.32-0.38. Gate on the protection tags (`routing`, `negative-constraint`, `version-bound`) or on nothing; report shape slices without gating on them.",
+    "Per-artifact `added` is a profile, not a ranking: the cross-artifact ranking destabilizes below a 0.75 probe budget, so keep any `added` gate soft."
+  ],
+  "warnings": [
+    "69% of this artifact's words are in bundled files that were not measured (--include-resources); every rate here describes the entry point only",
+    "atom extraction read the whole input, and the atom cap probes 25 of the input's 127 atoms, spread over all of it (a stride of 5.08 atoms in document order): rates are estimated from that sample; pass --all-atoms to probe every atom",
+    "atoms were not checked against the spans they came from (--no-verify): `faithfulness` is empty, so distortion by the extractor is unbounded for this run",
+    "content categories were not judged (--no-classify)",
+    "span citations were not confirmed (--no-confirm-carriers): the span views report the extractor's citation as given",
+    "the judge and the answerer are both anthropic models: a judge can favour answers of its own vendor; pass a --judge-model of another vendor",
+    "tier `triage` forfeits: `added` is a rate over the sample of extracted atoms the cap kept, not over every atom: usable as a sign, not as a figure, and not comparable with another artifact's; pass --all-atoms for the full sweep",
+    "tier `triage` forfeits: atoms are not checked against the spans cited for them, so no span colour is confirmed",
+    "tier `triage` forfeits: atoms are not checked against the spans they were extracted from, so `faithfulness` is empty and distortion is unbounded",
+    "tier `triage` forfeits: content categories are not judged, so `harmful_conflicting` is unmeasured -- the one category that can make an artifact worse than nothing",
+    "tier `triage` forfeits: no paraphrase probe, so a `redundant` verdict is unprotected against the model matching the artifact's own wording",
+    "tier `triage` forfeits: no reversal probe, so planted-inversion resistance is unmeasured",
+    "tier `triage` forfeits: no shortening candidates are scored, so nothing here says what could be cut"
+  ],
+  "run_config": {
+    "seed": 0,
+    "max_atoms": 25,
+    "paraphrases": 0,
+    "reversals": false,
+    "arms": [
+      "no_artifact",
+      "full"
+    ],
+    "budgets": [
+      0.75,
+      0.5
+    ],
+    "include_resources": false,
+    "resource_roles": null,
+    "stages": {
+      "verify": false,
+      "classify": false,
+      "shorten": false,
+      "confirm_carriers": false
+    },
+    "prompts_sha256": "sha256:147466c706fbe1bfcee9a66861aa48271d7129a63b0b430ee99ada6b4675b5bf",
+    "tier": {
+      "name": "triage",
+      "forfeits": [
+        "`added` is a rate over the sample of extracted atoms the cap kept, not over every atom: usable as a sign, not as a figure, and not comparable with another artifact's; pass --all-atoms for the full sweep",
+        "atoms are not checked against the spans they were extracted from, so `faithfulness` is empty and distortion is unbounded",
+        "no shortening candidates are scored, so nothing here says what could be cut",
+        "no paraphrase probe, so a `redundant` verdict is unprotected against the model matching the artifact's own wording",
+        "no reversal probe, so planted-inversion resistance is unmeasured",
+        "atoms are not checked against the spans cited for them, so no span colour is confirmed",
+        "content categories are not judged, so `harmful_conflicting` is unmeasured -- the one category that can make an artifact worse than nothing"
+      ],
+      "overrides": {}
+    },
+    "extractor_judge": {
+      "extractor": "opus",
+      "judge": "sonnet",
+      "same_model": false,
+      "same_vendor": true
+    }
+  },
+  "provenance": {
+    "dokimi_version": "0.2.0",
+    "git_commit": "f310d2873afa004d9e5ffc621fffc540a016f117",
+    "artifact_digest": "sha256:486b5fcbe6aa407a2f35c08b6f7f5f8921ffd88acd5ce67af8a0fd89f775fa9a",
+    "prompts_sha256": "sha256:147466c706fbe1bfcee9a66861aa48271d7129a63b0b430ee99ada6b4675b5bf",
+    "answerer_model": "haiku",
+    "judge_model": "sonnet",
+    "context_framing": "reference",
+    "answerer_vendor": "anthropic",
+    "judge_vendor": "anthropic",
+    "same_vendor": true
+  }
+}

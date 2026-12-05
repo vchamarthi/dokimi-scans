@@ -1,0 +1,360 @@
+{
+  "schema_version": "cli_output.v1",
+  "kind": "repo inspect",
+  "run_id": "20261202T223628Z-15b6dafa",
+  "status": "complete",
+  "verdict": null,
+  "reason": null,
+  "error": null,
+  "summary": {
+    "dokimi_version": "0.2.0"
+  },
+  "subjects": [],
+  "artifacts": null,
+  "cost": {
+    "spent_usd": 0.0,
+    "cap_usd": null,
+    "remaining_usd": null,
+    "estimate_kind": null,
+    "calls": 0,
+    "priced": null
+  },
+  "limits": [],
+  "next": [
+    {
+      "argv": [
+        "dokimi",
+        "repo",
+        "budget",
+        "/tmp/task5/github__lever"
+      ],
+      "why": "Count the characters of guidance this source loads at the start of a session.",
+      "spends": false,
+      "est_usd": 0,
+      "kind": "sequence"
+    }
+  ],
+  "data": {
+    "schema_version": "repo_environment.v1",
+    "run_id": "20261202T223628Z-15b6dafa",
+    "dokimi_version": "0.2.0",
+    "repo": {
+      "tree": "/tmp/task5/github__lever",
+      "sha": null
+    },
+    "instructions": [],
+    "checks": [],
+    "capabilities": [],
+    "scripts": [],
+    "hook_risks": [],
+    "files": {
+      "files": 80,
+      "bytes": 3635508,
+      "generated": {
+        "files": 0,
+        "bytes": 0
+      },
+      "minified": [],
+      "test_files": 0,
+      "large_threshold_bytes": 100000,
+      "large": [
+        {
+          "path": "docs/examples/try.png",
+          "bytes": 389063
+        },
+        {
+          "path": "docs/examples/brief.png",
+          "bytes": 307213
+        },
+        {
+          "path": "talk/slides.html",
+          "bytes": 299650
+        },
+        {
+          "path": "docs/examples/autonomy.png",
+          "bytes": 274200
+        },
+        {
+          "path": "docs/examples/loop.png",
+          "bytes": 242127
+        },
+        {
+          "path": "docs/examples/arms.png",
+          "bytes": 232169
+        },
+        {
+          "path": "docs/examples/automate.png",
+          "bytes": 230998
+        },
+        {
+          "path": "docs/examples/lever.png",
+          "bytes": 227484
+        },
+        {
+          "path": "docs/examples/mirror.png",
+          "bytes": 205603
+        },
+        {
+          "path": "docs/examples/refactor.png",
+          "bytes": 199208
+        },
+        {
+          "path": "docs/examples/steer.png",
+          "bytes": 197691
+        },
+        {
+          "path": "docs/examples/shepherd.png",
+          "bytes": 186405
+        },
+        {
+          "path": "docs/examples/review.png",
+          "bytes": 179009
+        }
+      ]
+    },
+    "findings": [
+      {
+        "id": "checks.test.missing",
+        "rule": "checks.test.missing",
+        "severity": "error",
+        "confidence": "medium",
+        "stages": [
+          "verify"
+        ],
+        "path": null,
+        "why": "no test files and no way to run tests found"
+      },
+      {
+        "id": "checks.lint.missing",
+        "rule": "checks.lint.missing",
+        "severity": "warning",
+        "confidence": "medium",
+        "stages": [
+          "verify"
+        ],
+        "path": null,
+        "why": "no lint script, target, config or pre-commit hook found"
+      },
+      {
+        "id": "instructions.missing",
+        "rule": "instructions.missing",
+        "severity": "warning",
+        "confidence": "high",
+        "stages": [
+          "orient",
+          "navigate"
+        ],
+        "path": null,
+        "why": "no AGENTS.md, CLAUDE.md, GEMINI.md, .github/copilot-instructions.md or other root instruction file"
+      },
+      {
+        "id": "files.large:docs/examples/arms.png",
+        "rule": "files.large",
+        "severity": "info",
+        "confidence": "high",
+        "stages": [
+          "navigate",
+          "edit"
+        ],
+        "path": "docs/examples/arms.png",
+        "why": "232169 bytes"
+      },
+      {
+        "id": "files.large:docs/examples/automate.png",
+        "rule": "files.large",
+        "severity": "info",
+        "confidence": "high",
+        "stages": [
+          "navigate",
+          "edit"
+        ],
+        "path": "docs/examples/automate.png",
+        "why": "230998 bytes"
+      },
+      {
+        "id": "files.large:docs/examples/autonomy.png",
+        "rule": "files.large",
+        "severity": "info",
+        "confidence": "high",
+        "stages": [
+          "navigate",
+          "edit"
+        ],
+        "path": "docs/examples/autonomy.png",
+        "why": "274200 bytes"
+      },
+      {
+        "id": "files.large:docs/examples/brief.png",
+        "rule": "files.large",
+        "severity": "info",
+        "confidence": "high",
+        "stages": [
+          "navigate",
+          "edit"
+        ],
+        "path": "docs/examples/brief.png",
+        "why": "307213 bytes"
+      },
+      {
+        "id": "files.large:docs/examples/lever.png",
+        "rule": "files.large",
+        "severity": "info",
+        "confidence": "high",
+        "stages": [
+          "navigate",
+          "edit"
+        ],
+        "path": "docs/examples/lever.png",
+        "why": "227484 bytes"
+      },
+      {
+        "id": "files.large:docs/examples/loop.png",
+        "rule": "files.large",
+        "severity": "info",
+        "confidence": "high",
+        "stages": [
+          "navigate",
+          "edit"
+        ],
+        "path": "docs/examples/loop.png",
+        "why": "242127 bytes"
+      },
+      {
+        "id": "files.large:docs/examples/mirror.png",
+        "rule": "files.large",
+        "severity": "info",
+        "confidence": "high",
+        "stages": [
+          "navigate",
+          "edit"
+        ],
+        "path": "docs/examples/mirror.png",
+        "why": "205603 bytes"
+      },
+      {
+        "id": "files.large:docs/examples/refactor.png",
+        "rule": "files.large",
+        "severity": "info",
+        "confidence": "high",
+        "stages": [
+          "navigate",
+          "edit"
+        ],
+        "path": "docs/examples/refactor.png",
+        "why": "199208 bytes"
+      },
+      {
+        "id": "files.large:docs/examples/review.png",
+        "rule": "files.large",
+        "severity": "info",
+        "confidence": "high",
+        "stages": [
+          "navigate",
+          "edit"
+        ],
+        "path": "docs/examples/review.png",
+        "why": "179009 bytes"
+      },
+      {
+        "id": "files.large:docs/examples/shepherd.png",
+        "rule": "files.large",
+        "severity": "info",
+        "confidence": "high",
+        "stages": [
+          "navigate",
+          "edit"
+        ],
+        "path": "docs/examples/shepherd.png",
+        "why": "186405 bytes"
+      },
+      {
+        "id": "files.large:docs/examples/steer.png",
+        "rule": "files.large",
+        "severity": "info",
+        "confidence": "high",
+        "stages": [
+          "navigate",
+          "edit"
+        ],
+        "path": "docs/examples/steer.png",
+        "why": "197691 bytes"
+      },
+      {
+        "id": "files.large:docs/examples/try.png",
+        "rule": "files.large",
+        "severity": "info",
+        "confidence": "high",
+        "stages": [
+          "navigate",
+          "edit"
+        ],
+        "path": "docs/examples/try.png",
+        "why": "389063 bytes"
+      },
+      {
+        "id": "files.large:talk/slides.html",
+        "rule": "files.large",
+        "severity": "info",
+        "confidence": "high",
+        "stages": [
+          "navigate",
+          "edit"
+        ],
+        "path": "talk/slides.html",
+        "why": "299650 bytes"
+      }
+    ],
+    "counts": {
+      "error": 1,
+      "warning": 2,
+      "info": 13
+    },
+    "stages": [
+      {
+        "stage": "orient",
+        "status": "attention",
+        "findings": [
+          "instructions.missing"
+        ]
+      },
+      {
+        "stage": "bootstrap",
+        "status": "no_known_blocker",
+        "findings": []
+      },
+      {
+        "stage": "navigate",
+        "status": "attention",
+        "findings": [
+          "instructions.missing"
+        ]
+      },
+      {
+        "stage": "edit",
+        "status": "no_known_blocker",
+        "findings": []
+      },
+      {
+        "stage": "verify",
+        "status": "blocked",
+        "findings": [
+          "checks.test.missing",
+          "checks.lint.missing"
+        ]
+      },
+      {
+        "stage": "deploy",
+        "status": "no_known_blocker",
+        "findings": []
+      }
+    ],
+    "risk": "low",
+    "not_observed": [
+      "whether the commands found run and pass",
+      "CI secrets, runners and required checks",
+      "network access and credentials in the agent's environment",
+      "which instruction files a given harness version loads (measure with `repo reach`)",
+      "how a change is reviewed and merged (branch protection, required reviews)"
+    ]
+  }
+}

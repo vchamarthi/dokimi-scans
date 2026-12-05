@@ -1,0 +1,164 @@
+usage: dokimi catalog novelty [-h] --out-dir OUT_DIR [--jsonl JSONL]
+                              [--jobs JOBS] [--resume] [--rerun-changed]
+                              [--max-usd-per-skill MAX_USD_PER_SKILL]
+                              [--limit LIMIT] [--strata STRATA]
+                              [--stratum-column STRATUM_COLUMN]
+                              [--summary-only] [--summary-out SUMMARY_OUT]
+                              [--bootstrap-resamples BOOTSTRAP_RESAMPLES]
+                              [--tier {standard,study,triage}]
+                              [--token-budgets F [F ...]]
+                              [--max-atoms MAX_ATOMS] [--seed SEED]
+                              [--cache-dir CACHE_DIR] [--model MODEL]
+                              [--provider {openai,openai-codex,anthropic,amazon-bedrock,google-vertex,openrouter,claude-cli,codex-cli,copilot-cli}]
+                              [--judge-model JUDGE_MODEL]
+                              [--judge-provider {openai,openai-codex,anthropic,amazon-bedrock,google-vertex,openrouter,claude-cli,codex-cli,copilot-cli}]
+                              [--judge PROVIDER/MODEL]
+                              [--judge-aggregate {median,majority,unanimous}]
+                              [--extract-model EXTRACT_MODEL]
+                              [--extract-provider {openai,openai-codex,anthropic,amazon-bedrock,google-vertex,openrouter,claude-cli,codex-cli,copilot-cli}]
+                              [--max-output-tokens N] [--arms ARMS]
+                              [--context-framing {reference,neutral}]
+                              [--placebo-text PLACEBO_TEXT]
+                              [--concurrency CONCURRENCY] [--allow-self-judge]
+                              [--judge2 MODEL] [--judge2-frac JUDGE2_FRAC]
+                              [--judge2-provider {openai,openai-codex,anthropic,amazon-bedrock,google-vertex,openrouter,claude-cli,codex-cli,copilot-cli}]
+                              [--no-paraphrase] [--no-reversal] [--max-usd X]
+                              [--include-resources]
+                              [--resource-roles {reference,pattern,eval,script,template,trigger,data,top,other} [{reference,pattern,eval,script,template,trigger,data,top,other} ...]]
+                              [--max-file-words MAX_FILE_WORDS]
+                              [--max-resource-words MAX_RESOURCE_WORDS]
+                              root
+
+positional arguments:
+  root                  Catalog root: every SKILL.md under it is one skill.
+                        Directories with identical contents (SKILL.md and
+                        bundled files) that name the same skill count once:
+                        the shallowest path is kept, the other copies are
+                        named on stderr (not an error, no row)
+
+options:
+  -h, --help            show this help message and exit
+  --out-dir OUT_DIR     Where each skill's novelty.json and report go
+                        (OUT_DIR/<skill>/)
+  --jsonl JSONL         One row per skill, written as each finishes (default:
+                        OUT_DIR/sweep.jsonl). Ctrl-C or SIGTERM cancels the
+                        skills not yet started (no new call), lets the running
+                        ones finish, keeps the rows done and exits nonzero
+                        (130, 143); a second signal kills the subprocess calls
+                        in flight too
+  --jobs JOBS           Skills analysed in parallel threads, sharing --max-usd
+                        (default 1)
+  --resume              Keep the measured rows in --jsonl and run only the
+                        other skills
+  --rerun-changed       With --resume, measure again the skills whose measured
+                        row was made under other settings or another dokimi
+                        version, replacing the row (without it such a --resume
+                        is refused)
+  --max-usd-per-skill MAX_USD_PER_SKILL
+                        Stop one skill once its calls cost this much (USD);
+                        the rest of the sweep goes on
+  --limit LIMIT         Only the first N skills in path order (a pilot)
+  --strata STRATA       CSV with a `skill` column (the skill's directory under
+                        ROOT, or its name) and a stratum column; the summary
+                        gets bootstrap CIs per stratum
+  --stratum-column STRATUM_COLUMN
+                        The stratum column of --strata (default: stratum)
+  --summary-only        Print the summary of --jsonl without running anything
+  --summary-out SUMMARY_OUT
+                        Also write the summary as JSON here
+  --bootstrap-resamples BOOTSTRAP_RESAMPLES
+                        Bootstrap resamples per interval (default 2000)
+  --tier {standard,study,triage}
+                        Named cost tier for every skill (see skill novelty
+                        analyze --tier)
+  --token-budgets F [F ...]
+                        Target token fractions for shortening candidates
+  --max-atoms MAX_ATOMS
+                        Atom cap per skill (see skill novelty analyze)
+  --seed SEED           Seed for the controls and the selection, per skill
+  --cache-dir CACHE_DIR
+                        Disk cache for retention adjudications
+  --model MODEL         The model under measurement — novelty is a property of
+                        the (artifact, model) pair, not of the file
+  --provider {openai,openai-codex,anthropic,amazon-bedrock,google-vertex,openrouter,claude-cli,codex-cli,copilot-cli}
+  --judge-model JUDGE_MODEL
+                        Grading model; must differ from --model (default:
+                        anthropic/claude-sonnet-5-5, or openai/gpt-6.1-sol
+                        when --model is that judge). A --judge-model without
+                        --judge-provider runs on --provider
+  --judge-provider {openai,openai-codex,anthropic,amazon-bedrock,google-vertex,openrouter,claude-cli,codex-cli,copilot-cli}
+                        Provider for the judge. Without --judge-model, the
+                        default judge that runs on this provider; if none
+                        does, the run exits asking for --judge-model
+  --judge PROVIDER/MODEL
+                        A judge, as PROVIDER/MODEL; repeated, it is a panel:
+                        every judge grades every answer and --judge-aggregate
+                        decides. Pick judges from different vendors
+                        (docs/judge-panel-study.md: three from three families
+                        cut the judge spread by a third). Replaces --judge-
+                        model/--judge-provider; the first judge is the default
+                        extractor
+  --judge-aggregate {median,majority,unanimous}
+                        How a panel's verdicts become one: median of the
+                        verdict scale (default), lenient majority, or
+                        unanimous (every judge must agree; not conservative,
+                        it can raise the added share)
+  --extract-model EXTRACT_MODEL
+                        Extractor/adjudicator model (defaults to --judge-
+                        model, so the answering model never writes its own
+                        answer key)
+  --extract-provider {openai,openai-codex,anthropic,amazon-bedrock,google-vertex,openrouter,claude-cli,codex-cli,copilot-cli}
+  --max-output-tokens N
+                        Output-token ceiling. Raise for reasoning models,
+                        which can spend the provider default on reasoning and
+                        return empty text
+  --arms ARMS           Arms to run: no_artifact,full[,placebo][,shuffled][,no
+                        _artifact_repeat] (the last is the noise floor)
+  --context-framing {reference,neutral}
+                        How the context is introduced: as reference material,
+                        or as a document that may be irrelevant (the placebo
+                        framing control)
+  --placebo-text PLACEBO_TEXT
+                        File of domain-mismatched text for the placebo
+                        control: it separates 'this artifact carries
+                        knowledge' from 'this model reacts to any long
+                        context'
+  --concurrency CONCURRENCY
+  --allow-self-judge    Let the answering model grade itself (inflates
+                        scores), or --judge2 be the first judge's model (its
+                        agreement is not independent)
+  --judge2 MODEL        Regrade a seeded subset of the graded runs with this
+                        second judge and report lenient agreement, kappa on
+                        lenient and exact verdict agreement (`judge2` in the
+                        output). Refused when it is the answering model or the
+                        first judge, unless --allow-self-judge
+  --judge2-frac JUDGE2_FRAC
+                        Share of the graded runs the second judge regrades
+                        (default: 0.15)
+  --judge2-provider {openai,openai-codex,anthropic,amazon-bedrock,google-vertex,openrouter,claude-cli,codex-cli,copilot-cli}
+                        Provider for --judge2 (default: the judge's provider)
+  --no-paraphrase
+  --no-reversal
+  --max-usd X           Stop the run once its model calls have cost this much
+                        (USD, all roles together; calls in flight can
+                        overshoot it). A call with no known price also stops
+                        it; a reply replayed from DOKIMI_RESPONSE_CACHE counts
+                        $0, so a stopped run can be resumed under the same
+                        cap. Default: no cap
+  --include-resources   Measure the whole skill bundle, not just SKILL.md. In
+                        the 33-skill study corpus 0.72 of all words live in
+                        bundled references/scripts/patterns (worst skill:
+                        0.99), so an entry-point-only run says little about a
+                        progressive-disclosure skill. Costs proportionally
+                        more: the bill is ~4 LLM calls per paired probe
+  --resource-roles {reference,pattern,eval,script,template,trigger,data,top,other} [{reference,pattern,eval,script,template,trigger,data,top,other} ...]
+                        Restrict bundled files to these roles (default: every
+                        role except eval)
+  --max-file-words MAX_FILE_WORDS
+                        Skip a bundled file larger than this instead of
+                        truncating it; a cut reference would be attributed as
+                        if complete
+  --max-resource-words MAX_RESOURCE_WORDS
+                        Total budget across bundled files, taken in role order
+                        (reference, pattern, eval, rest) and recorded per
+                        exclusion

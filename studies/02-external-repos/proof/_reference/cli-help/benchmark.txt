@@ -1,0 +1,11 @@
+usage: dokimi benchmark [-h] {run,preflight,batch} ...
+
+positional arguments:
+  {run,preflight,batch}
+    run                 Run full benchmark for a registered target [paid]
+    preflight           Validate resolved benchmark plan without running LLM
+                        calls [free]
+    batch               Run pipeline for multiple libraries [paid]
+
+options:
+  -h, --help            show this help message and exit

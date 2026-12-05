@@ -1,0 +1,93 @@
+{
+  "schema_version": "plan.v1",
+  "run_id": "20261202T223633Z-c23c7521",
+  "dokimi_version": "0.2.0",
+  "subjects": [
+    {
+      "id": "skill/gemini-api-cli",
+      "kind": "skill",
+      "sha": "c4d0c62c1240e08a90546186bf320600ab6a039a",
+      "fingerprint": "0d723b5eb1ab79fca5fdb05cd9b4c3f1957cc8838bbc11b3b680d8da88376ec8"
+    },
+    {
+      "id": "skill/gemini-api-dev",
+      "kind": "skill",
+      "sha": "c4d0c62c1240e08a90546186bf320600ab6a039a",
+      "fingerprint": "3518dcff813a7a9bc354c25c54ee4acb9ffed88eabc06363e6d1e099ceff27a8"
+    },
+    {
+      "id": "skill/gemini-live-api-dev",
+      "kind": "skill",
+      "sha": "c4d0c62c1240e08a90546186bf320600ab6a039a",
+      "fingerprint": "767fc32112dd440fd5d4b489ac9df210eb5222ff602a676e750576c748cb1dc2"
+    },
+    {
+      "id": "skill/gemini-omni-flash-api",
+      "kind": "skill",
+      "sha": "c4d0c62c1240e08a90546186bf320600ab6a039a",
+      "fingerprint": "442e6e5f3cf6e32d6864747bee69c5da6553c746c32e4dc2c30bb0ddc9934703"
+    }
+  ],
+  "suites": [
+    {
+      "id": "catalog-static",
+      "hash": "963cada52fb544a9ec51ee8be225ce2f53d1298420d2d14b424b2ad80e4f0025",
+      "reasons": [
+        "deterministic catalog integrity and selected skill checks"
+      ]
+    }
+  ],
+  "models": [
+    null
+  ],
+  "harnesses": [
+    "catalog-static"
+  ],
+  "grader": {
+    "id": "catalog-static",
+    "digest": "sha256:f8e3c559e4aa9072ebe7f9328d4e149e856a97c8556b42126e635621cb91a7a8"
+  },
+  "varied_variable": "none-static-checks",
+  "cells": [
+    {
+      "cell_id": "c-ca51761438dc781d",
+      "arm": "catalog-static",
+      "model": null,
+      "task": "catalog-integrity",
+      "rep": 1
+    },
+    {
+      "cell_id": "c-7da47223ed819512",
+      "arm": "catalog-static",
+      "model": null,
+      "task": "skill/gemini-api-cli",
+      "rep": 1
+    },
+    {
+      "cell_id": "c-91d36726684f9595",
+      "arm": "catalog-static",
+      "model": null,
+      "task": "skill/gemini-api-dev",
+      "rep": 1
+    },
+    {
+      "cell_id": "c-45f6f0aabd3a5900",
+      "arm": "catalog-static",
+      "model": null,
+      "task": "skill/gemini-live-api-dev",
+      "rep": 1
+    },
+    {
+      "cell_id": "c-50a2893ecd398fe8",
+      "arm": "catalog-static",
+      "model": null,
+      "task": "skill/gemini-omni-flash-api",
+      "rep": 1
+    }
+  ],
+  "budget": {
+    "cells": 5,
+    "agent_calls": 0,
+    "cost_usd": 0
+  }
+}

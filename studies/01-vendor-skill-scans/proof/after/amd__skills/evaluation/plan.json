@@ -1,0 +1,418 @@
+{
+  "schema_version": "plan.v1",
+  "run_id": "20261202T223619Z-21091a72",
+  "dokimi_version": "0.2.0",
+  "subjects": [
+    {
+      "id": "skill/apu-memory-tuner",
+      "kind": "skill",
+      "sha": "755d85d0b78906fbf741f6a0c29fa2ae752517e5",
+      "fingerprint": "01efb66e2a8c206f085212bfc1df208be2375485dfc4366fdcc68cf2353c9e89"
+    },
+    {
+      "id": "skill/eaiapps-guided-install",
+      "kind": "skill",
+      "sha": "755d85d0b78906fbf741f6a0c29fa2ae752517e5",
+      "fingerprint": "ce274b7ee15bc1eba4f1ef834ad0ebc5bea9717154ec3cd2acd631943119cb0f"
+    },
+    {
+      "id": "skill/eval-post-processing",
+      "kind": "skill",
+      "sha": "755d85d0b78906fbf741f6a0c29fa2ae752517e5",
+      "fingerprint": "5ab67bdecf29d0ef3a38a801676f4f195e4447e20f220b9c2aa55a7a1283eaca"
+    },
+    {
+      "id": "skill/flydsl-kernel-authoring",
+      "kind": "skill",
+      "sha": "755d85d0b78906fbf741f6a0c29fa2ae752517e5",
+      "fingerprint": "8ce966f2f1cb5a5fe97866dae5f34306b15e9eac849418c6d672146ca86b4e6d"
+    },
+    {
+      "id": "skill/flydsl-kernel-trace-analysis",
+      "kind": "skill",
+      "sha": "755d85d0b78906fbf741f6a0c29fa2ae752517e5",
+      "fingerprint": "9c4ea8e1f3667fa63c39cda914b480ef47326f3d52f475dfd12dcaa1d01629e6"
+    },
+    {
+      "id": "skill/hyperloom-workload-optimizer",
+      "kind": "skill",
+      "sha": "755d85d0b78906fbf741f6a0c29fa2ae752517e5",
+      "fingerprint": "799b105502c0a082303fed54b446beb2b27047a6467d3f1775bc575bee53f990"
+    },
+    {
+      "id": "skill/lemonade-router-builder",
+      "kind": "skill",
+      "sha": "755d85d0b78906fbf741f6a0c29fa2ae752517e5",
+      "fingerprint": "c871db2c11c506c9128023965d553d0311e5c4bc880182e320fc9693e1d825d0"
+    },
+    {
+      "id": "skill/local-ai-app-integration",
+      "kind": "skill",
+      "sha": "755d85d0b78906fbf741f6a0c29fa2ae752517e5",
+      "fingerprint": "43a9da35320ccd5366ba5c67449ab9b67cda1b71c94922aa1457561c7511c6b6"
+    },
+    {
+      "id": "skill/local-ai-use",
+      "kind": "skill",
+      "sha": "755d85d0b78906fbf741f6a0c29fa2ae752517e5",
+      "fingerprint": "97b29b185db3b539c3d155d31ef991653dbbbfa4ad52c86698551e848d4a4606"
+    },
+    {
+      "id": "skill/magpie-kernel-evaluator",
+      "kind": "skill",
+      "sha": "755d85d0b78906fbf741f6a0c29fa2ae752517e5",
+      "fingerprint": "66a6348aaad52b2118e2178315171cf3605557b60bd72a2653b4f449f1f83560"
+    },
+    {
+      "id": "skill/moat-cuda-to-rocm",
+      "kind": "skill",
+      "sha": "755d85d0b78906fbf741f6a0c29fa2ae752517e5",
+      "fingerprint": "48f0cdf59ed82558f76c167ddc51ff26753996497efea284ea3ddfc4eb3eabe4"
+    },
+    {
+      "id": "skill/quality-llm-eval",
+      "kind": "skill",
+      "sha": "755d85d0b78906fbf741f6a0c29fa2ae752517e5",
+      "fingerprint": "9c104d6dd05fe695097ff5086ecb6153424bf7ba426843b9c2e8255d689e75a4"
+    },
+    {
+      "id": "skill/quark-install",
+      "kind": "skill",
+      "sha": "755d85d0b78906fbf741f6a0c29fa2ae752517e5",
+      "fingerprint": "ae7421fc1279d2bd5881f99d4bc0ecd674a22d46bd43907668bce51edbc6619c"
+    },
+    {
+      "id": "skill/quark-torch-llm-ptq",
+      "kind": "skill",
+      "sha": "755d85d0b78906fbf741f6a0c29fa2ae752517e5",
+      "fingerprint": "77f98247e885c8bdda8f81ddac03507f756a922e84b21a5e006f2030a8421132"
+    },
+    {
+      "id": "skill/rocm-doctor",
+      "kind": "skill",
+      "sha": "755d85d0b78906fbf741f6a0c29fa2ae752517e5",
+      "fingerprint": "6948717e5b3ff8b48c1d670cb4b5ce06ce6be7501968d2f604d8ef1dedb7df43"
+    },
+    {
+      "id": "skill/rocprof-compute-kernel-bottleneck",
+      "kind": "skill",
+      "sha": "755d85d0b78906fbf741f6a0c29fa2ae752517e5",
+      "fingerprint": "ccae411523f4a7ecc5f740bb1c46465de94a7a34cffb9f109ef8c6cb40a22966"
+    },
+    {
+      "id": "skill/rocprof-compute-memory",
+      "kind": "skill",
+      "sha": "755d85d0b78906fbf741f6a0c29fa2ae752517e5",
+      "fingerprint": "8c71e60ac0a64c073ce08a42baccee02a3a9460113cae80f54ddd8f805e98163"
+    },
+    {
+      "id": "skill/rocprof-compute-pc-sampling",
+      "kind": "skill",
+      "sha": "755d85d0b78906fbf741f6a0c29fa2ae752517e5",
+      "fingerprint": "14a11396ccc7716010b349d7356afed92597a7471a12b2d9213843fcdbeb3812"
+    },
+    {
+      "id": "skill/rocprof-compute-roofline",
+      "kind": "skill",
+      "sha": "755d85d0b78906fbf741f6a0c29fa2ae752517e5",
+      "fingerprint": "c5509c63bc3908ac1ed295184d4e87798a4202e46bcb78dcfa7989b32dc29b83"
+    },
+    {
+      "id": "skill/rocprof-compute-speed-of-light",
+      "kind": "skill",
+      "sha": "755d85d0b78906fbf741f6a0c29fa2ae752517e5",
+      "fingerprint": "515c8098cca96b95f37cdba73573b8d67e2fa4dd5648bb4925c4f3a66a68b7dc"
+    },
+    {
+      "id": "skill/rocprof-compute-torch-trace",
+      "kind": "skill",
+      "sha": "755d85d0b78906fbf741f6a0c29fa2ae752517e5",
+      "fingerprint": "31aa01ac17ad51d3e0187de56a15387a73400ec9c13f8081145c877ae8bb8282"
+    },
+    {
+      "id": "skill/rocprofiler-pc-sampling",
+      "kind": "skill",
+      "sha": "755d85d0b78906fbf741f6a0c29fa2ae752517e5",
+      "fingerprint": "8e01b42593a80934d1ebba7a5f76ae975252356b6c89a0193b033650ecf678c1"
+    },
+    {
+      "id": "skill/rocprofiler-systems-choosing-a-profiling-preset",
+      "kind": "skill",
+      "sha": "755d85d0b78906fbf741f6a0c29fa2ae752517e5",
+      "fingerprint": "f1087c6aef0eac4dcaef07ce1eafce79f7aea318a365da39213ed751ea8360ad"
+    },
+    {
+      "id": "skill/rocprofiler-systems-discovering-profiling-options",
+      "kind": "skill",
+      "sha": "755d85d0b78906fbf741f6a0c29fa2ae752517e5",
+      "fingerprint": "294a610e52ba0289597434a06161811de40c39f6f0ddcc1e91c1ccdc72b65f60"
+    },
+    {
+      "id": "skill/rocprofiler-systems-instrumenting-binaries",
+      "kind": "skill",
+      "sha": "755d85d0b78906fbf741f6a0c29fa2ae752517e5",
+      "fingerprint": "f7a3df9fc691f35a2174b8c5ec721dd1ac57e6f4a32dd198831b1b202c35fbc4"
+    },
+    {
+      "id": "skill/serving-llms-on-epyc",
+      "kind": "skill",
+      "sha": "755d85d0b78906fbf741f6a0c29fa2ae752517e5",
+      "fingerprint": "f714fcf1722762377d6e66e0ae29d703ad889376417b73697be7d4ba731a662a"
+    },
+    {
+      "id": "skill/serving-llms-on-instinct",
+      "kind": "skill",
+      "sha": "755d85d0b78906fbf741f6a0c29fa2ae752517e5",
+      "fingerprint": "533c32f091e32aa0b70f8173b2e2ab9c7e87609c1607c1618e04f3171f0f3c11"
+    },
+    {
+      "id": "skill/tracelens-analysis-orchestrator",
+      "kind": "skill",
+      "sha": "755d85d0b78906fbf741f6a0c29fa2ae752517e5",
+      "fingerprint": "a14349c697cf71c9ac4255488aeb84815bb289baa53e7fc951f756ebeca57d20"
+    },
+    {
+      "id": "skill/workflow-llm-eval",
+      "kind": "skill",
+      "sha": "755d85d0b78906fbf741f6a0c29fa2ae752517e5",
+      "fingerprint": "813ad6b114fb34d844d72493b9b6c8a07da4cac579c3e6bdabb9822c7b07e0b4"
+    }
+  ],
+  "suites": [
+    {
+      "id": "catalog-static",
+      "hash": "2e4a9466baa3446a9158194385ae4579c869013041584000247f0d59a4bd421f",
+      "reasons": [
+        "deterministic catalog integrity and selected skill checks"
+      ]
+    }
+  ],
+  "models": [
+    null
+  ],
+  "harnesses": [
+    "catalog-static"
+  ],
+  "grader": {
+    "id": "catalog-static",
+    "digest": "sha256:f8e3c559e4aa9072ebe7f9328d4e149e856a97c8556b42126e635621cb91a7a8"
+  },
+  "varied_variable": "none-static-checks",
+  "cells": [
+    {
+      "cell_id": "c-ca51761438dc781d",
+      "arm": "catalog-static",
+      "model": null,
+      "task": "catalog-integrity",
+      "rep": 1
+    },
+    {
+      "cell_id": "c-8910bde49f4fd008",
+      "arm": "catalog-static",
+      "model": null,
+      "task": "skill/apu-memory-tuner",
+      "rep": 1
+    },
+    {
+      "cell_id": "c-46f0cbecddc7ab8b",
+      "arm": "catalog-static",
+      "model": null,
+      "task": "skill/eaiapps-guided-install",
+      "rep": 1
+    },
+    {
+      "cell_id": "c-381ec3d23947c524",
+      "arm": "catalog-static",
+      "model": null,
+      "task": "skill/eval-post-processing",
+      "rep": 1
+    },
+    {
+      "cell_id": "c-282bd028c0c24c0c",
+      "arm": "catalog-static",
+      "model": null,
+      "task": "skill/flydsl-kernel-authoring",
+      "rep": 1
+    },
+    {
+      "cell_id": "c-111df0cbd81b24b2",
+      "arm": "catalog-static",
+      "model": null,
+      "task": "skill/flydsl-kernel-trace-analysis",
+      "rep": 1
+    },
+    {
+      "cell_id": "c-2a9745a7669b02c4",
+      "arm": "catalog-static",
+      "model": null,
+      "task": "skill/hyperloom-workload-optimizer",
+      "rep": 1
+    },
+    {
+      "cell_id": "c-8798110b91e03008",
+      "arm": "catalog-static",
+      "model": null,
+      "task": "skill/lemonade-router-builder",
+      "rep": 1
+    },
+    {
+      "cell_id": "c-924b2c1169d9a765",
+      "arm": "catalog-static",
+      "model": null,
+      "task": "skill/local-ai-app-integration",
+      "rep": 1
+    },
+    {
+      "cell_id": "c-de11f7386b1573f6",
+      "arm": "catalog-static",
+      "model": null,
+      "task": "skill/local-ai-use",
+      "rep": 1
+    },
+    {
+      "cell_id": "c-1baa95d07955f0c6",
+      "arm": "catalog-static",
+      "model": null,
+      "task": "skill/magpie-kernel-evaluator",
+      "rep": 1
+    },
+    {
+      "cell_id": "c-facf31815ea2089e",
+      "arm": "catalog-static",
+      "model": null,
+      "task": "skill/moat-cuda-to-rocm",
+      "rep": 1
+    },
+    {
+      "cell_id": "c-244cc47b178f1e2a",
+      "arm": "catalog-static",
+      "model": null,
+      "task": "skill/quality-llm-eval",
+      "rep": 1
+    },
+    {
+      "cell_id": "c-1080af00d8bd2892",
+      "arm": "catalog-static",
+      "model": null,
+      "task": "skill/quark-install",
+      "rep": 1
+    },
+    {
+      "cell_id": "c-da16604d23e9f37a",
+      "arm": "catalog-static",
+      "model": null,
+      "task": "skill/quark-torch-llm-ptq",
+      "rep": 1
+    },
+    {
+      "cell_id": "c-9a83e5f4932bd32b",
+      "arm": "catalog-static",
+      "model": null,
+      "task": "skill/rocm-doctor",
+      "rep": 1
+    },
+    {
+      "cell_id": "c-9291c6965a7f2067",
+      "arm": "catalog-static",
+      "model": null,
+      "task": "skill/rocprof-compute-kernel-bottleneck",
+      "rep": 1
+    },
+    {
+      "cell_id": "c-2db0032f4a00a8e1",
+      "arm": "catalog-static",
+      "model": null,
+      "task": "skill/rocprof-compute-memory",
+      "rep": 1
+    },
+    {
+      "cell_id": "c-4139c68e192b0ddf",
+      "arm": "catalog-static",
+      "model": null,
+      "task": "skill/rocprof-compute-pc-sampling",
+      "rep": 1
+    },
+    {
+      "cell_id": "c-8ee4af747808f514",
+      "arm": "catalog-static",
+      "model": null,
+      "task": "skill/rocprof-compute-roofline",
+      "rep": 1
+    },
+    {
+      "cell_id": "c-9955e954a9b1458e",
+      "arm": "catalog-static",
+      "model": null,
+      "task": "skill/rocprof-compute-speed-of-light",
+      "rep": 1
+    },
+    {
+      "cell_id": "c-8e3f5cd947c92ba9",
+      "arm": "catalog-static",
+      "model": null,
+      "task": "skill/rocprof-compute-torch-trace",
+      "rep": 1
+    },
+    {
+      "cell_id": "c-9095d78cac7bb11e",
+      "arm": "catalog-static",
+      "model": null,
+      "task": "skill/rocprofiler-pc-sampling",
+      "rep": 1
+    },
+    {
+      "cell_id": "c-8cd271809af31e5d",
+      "arm": "catalog-static",
+      "model": null,
+      "task": "skill/rocprofiler-systems-choosing-a-profiling-preset",
+      "rep": 1
+    },
+    {
+      "cell_id": "c-3af680e70ecb01a5",
+      "arm": "catalog-static",
+      "model": null,
+      "task": "skill/rocprofiler-systems-discovering-profiling-options",
+      "rep": 1
+    },
+    {
+      "cell_id": "c-60417b588c0d5ca2",
+      "arm": "catalog-static",
+      "model": null,
+      "task": "skill/rocprofiler-systems-instrumenting-binaries",
+      "rep": 1
+    },
+    {
+      "cell_id": "c-4a8a28732d392c4d",
+      "arm": "catalog-static",
+      "model": null,
+      "task": "skill/serving-llms-on-epyc",
+      "rep": 1
+    },
+    {
+      "cell_id": "c-254a5a79bae190d1",
+      "arm": "catalog-static",
+      "model": null,
+      "task": "skill/serving-llms-on-instinct",
+      "rep": 1
+    },
+    {
+      "cell_id": "c-5a816debb9ff0220",
+      "arm": "catalog-static",
+      "model": null,
+      "task": "skill/tracelens-analysis-orchestrator",
+      "rep": 1
+    },
+    {
+      "cell_id": "c-6f3a6f4f14090bae",
+      "arm": "catalog-static",
+      "model": null,
+      "task": "skill/workflow-llm-eval",
+      "rep": 1
+    }
+  ],
+  "budget": {
+    "cells": 30,
+    "agent_calls": 0,
+    "cost_usd": 0
+  }
+}

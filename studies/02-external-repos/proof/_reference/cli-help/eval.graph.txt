@@ -1,0 +1,22 @@
+usage: dokimi eval graph [-h] --out OUT [--json]
+                         [--extract-model PROVIDER/MODEL] [--max-usd X]
+                         skill
+
+positional arguments:
+  skill                 Skill directory or SKILL.md; only its name and
+                        description are sent
+
+options:
+  -h, --help            show this help message and exit
+  --out OUT             need_graph.v1 file to write; refused when it exists
+                        (the graph is frozen)
+  --json                Print cli_output.v1 with the published graph under
+                        data
+  --extract-model PROVIDER/MODEL
+                        Graph author (default: anthropic/claude-sonnet-5-5)
+  --max-usd X           Stop the run once its model calls have cost this much
+                        (USD, all roles together; calls in flight can
+                        overshoot it). A call with no known price also stops
+                        it; a reply replayed from DOKIMI_RESPONSE_CACHE counts
+                        $0, so a stopped run can be resumed under the same
+                        cap. Default: no cap

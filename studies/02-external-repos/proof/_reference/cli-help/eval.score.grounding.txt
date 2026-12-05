@@ -1,0 +1,10 @@
+usage: dokimi eval score grounding [-h] --answers ANSWERS [--out OUTPUT]
+                                   [--threshold THRESHOLD]
+
+options:
+  -h, --help            show this help message and exit
+  --answers ANSWERS     Path to answers JSON file
+  --out OUTPUT          Output JSON report path
+  --threshold THRESHOLD
+                        Grounding score above which an answer counts as
+                        grounded (default: 0.5)

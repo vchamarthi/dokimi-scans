@@ -1,0 +1,19 @@
+usage: dokimi catalog provenance [-h] --root ROOT [--upstream CHECKOUT]
+                                 [--upstream-manifest FILE]
+                                 [--format {text,json}]
+
+options:
+  -h, --help            show this help message and exit
+  --root ROOT           Local checkout of the skills to match
+  --upstream CHECKOUT   A local git checkout of an upstream (its history gives
+                        the versions). Repeatable. Ties favor checkouts before
+                        manifests, then the first listed within each type.
+                        Clone the upstream locally before use
+  --upstream-manifest FILE
+                        A JSON manifest of one upstream: {"schema":
+                        "dokimi.upstream.v1", "name", "head": {commit, date},
+                        "skills": [{path, content, head?, commit?, date?}]}.
+                        Repeatable. Ties favor checkouts before manifests,
+                        then the first listed within each type
+  --format {text,json}  text: one line per skill (default); json: the
+                        upstreams, one row per skill and the summary

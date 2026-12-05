@@ -1,0 +1,1440 @@
+[
+  {
+    "source": "repo scan",
+    "code": "scan-warning",
+    "location": ".",
+    "proof": "Pattern **/AGENTS.md has 0 matches in pinned checkout. Automatic discovery reports unused guidance patterns as warnings.",
+    "verdict": "info",
+    "reported": "guidance glob matches no file: **/AGENTS.md",
+    "source_links": [
+      "https://github.com/openai/skills/tree/49f948faa9258a0c61caceaf225e179651397431"
+    ]
+  },
+  {
+    "source": "repo scan",
+    "code": "scan-warning",
+    "location": ".",
+    "proof": "Pattern **/CLAUDE.md has 0 matches in pinned checkout. Automatic discovery reports unused guidance patterns as warnings.",
+    "verdict": "info",
+    "reported": "guidance glob matches no file: **/CLAUDE.md",
+    "source_links": [
+      "https://github.com/openai/skills/tree/49f948faa9258a0c61caceaf225e179651397431"
+    ]
+  },
+  {
+    "source": "repo scan",
+    "code": "scan-warning",
+    "location": ".",
+    "proof": "Pattern .github/copilot-instructions.md has 0 matches in pinned checkout. Automatic discovery reports unused guidance patterns as warnings.",
+    "verdict": "info",
+    "reported": "guidance glob matches no file: .github/copilot-instructions.md",
+    "source_links": [
+      "https://github.com/openai/skills/tree/49f948faa9258a0c61caceaf225e179651397431"
+    ]
+  },
+  {
+    "source": "repo scan",
+    "code": "scan-warning",
+    "location": ".",
+    "proof": "Pattern .github/instructions/*.md has 0 matches in pinned checkout. Automatic discovery reports unused guidance patterns as warnings.",
+    "verdict": "info",
+    "reported": "guidance glob matches no file: .github/instructions/*.md",
+    "source_links": [
+      "https://github.com/openai/skills/tree/49f948faa9258a0c61caceaf225e179651397431"
+    ]
+  },
+  {
+    "source": "repo scan",
+    "code": "scan-warning",
+    "location": ".",
+    "proof": "The default AGENTS.md, CLAUDE.md, and Copilot instruction patterns matched no guidance files. No repo scan claims were extracted.",
+    "verdict": "info",
+    "reported": "no guidance file to scan",
+    "source_links": [
+      "https://github.com/openai/skills/tree/49f948faa9258a0c61caceaf225e179651397431"
+    ]
+  },
+  {
+    "source": "repo inspect",
+    "code": "checks.test.missing",
+    "location": ".",
+    "proof": "no test files and no way to run tests found. Compared with root files (.gitignore, README.md, contributing.md). This repository is a distribution catalog; no universal root runner was promised.",
+    "verdict": "info",
+    "reported": "no test files and no way to run tests found",
+    "source_links": [
+      "https://github.com/openai/skills/tree/49f948faa9258a0c61caceaf225e179651397431"
+    ]
+  },
+  {
+    "source": "repo inspect",
+    "code": "checks.lint.missing",
+    "location": ".",
+    "proof": "no lint script, target, config or pre-commit hook found. Compared with root files (.gitignore, README.md, contributing.md). This repository is a distribution catalog; no universal root runner was promised.",
+    "verdict": "info",
+    "reported": "no lint script, target, config or pre-commit hook found",
+    "source_links": [
+      "https://github.com/openai/skills/tree/49f948faa9258a0c61caceaf225e179651397431"
+    ]
+  },
+  {
+    "source": "repo inspect",
+    "code": "instructions.missing",
+    "location": ".",
+    "proof": "The root has []. Plugin marketplace content has its own instruction files. Root guidance is optional.",
+    "verdict": "info",
+    "reported": "no AGENTS.md, CLAUDE.md, GEMINI.md, .github/copilot-instructions.md or other root instruction file",
+    "source_links": [
+      "https://github.com/openai/skills/tree/49f948faa9258a0c61caceaf225e179651397431"
+    ]
+  },
+  {
+    "source": "repo inspect",
+    "code": "files.large",
+    "location": "skills/.curated/figma-use/references/plugin-api-standalone.d.ts",
+    "proof": "Pinned file measures 450,733 bytes; binary assets and long reference files are included. Size alone does not show harm.",
+    "verdict": "info",
+    "reported": "450733 bytes",
+    "source_links": [
+      "https://github.com/openai/skills/blob/49f948faa9258a0c61caceaf225e179651397431/skills/.curated/figma-use/references/plugin-api-standalone.d.ts"
+    ]
+  },
+  {
+    "source": "catalog check",
+    "code": "pipe-to-shell",
+    "location": "skills/.curated/cloudflare-deploy/references/sandbox/patterns.md:40",
+    "proof": "await sandbox.exec('curl -fsSL https://code-server.dev/install.sh | sh'); | Installation guidance passes downloaded bytes to an interpreter without first verifying the artifact.",
+    "verdict": "real",
+    "reported": "a download is piped into a shell or interpreter in references/sandbox/patterns.md (line 40); save the file, read it, then run it",
+    "also_reported_by": [
+      "catalog eval"
+    ],
+    "source_links": [
+      "https://github.com/openai/skills/blob/49f948faa9258a0c61caceaf225e179651397431/skills/.curated/cloudflare-deploy/references/sandbox/patterns.md#L40"
+    ]
+  },
+  {
+    "source": "catalog check",
+    "code": "install-unpinned",
+    "location": "skills/.curated/cloudflare-deploy/references/ai-gateway/README.md:59",
+    "proof": "**Install:** `npm install ai-gateway-provider ai @ai-sdk/openai @ai-sdk/anthropic` | At least one named dependency is offered without an exact release. This is a reproducibility risk for a fresh install.",
+    "verdict": "real",
+    "reported": "34 installs name no version (npx wrangler, npm ai-gateway-provider, npm ai, ...); pin each as `pkg==1.2.3` (pip) or `pkg@1.2.3` (npm)",
+    "also_reported_by": [
+      "catalog eval"
+    ],
+    "source_links": [
+      "https://github.com/openai/skills/blob/49f948faa9258a0c61caceaf225e179651397431/skills/.curated/cloudflare-deploy/references/ai-gateway/README.md#L59"
+    ]
+  },
+  {
+    "source": "catalog check",
+    "code": "legacy-model-id",
+    "location": "skills/.curated/cloudflare-deploy/references/agents-sdk/README.md:36",
+    "proof": "model: openai(\"gpt-4\"), | Source uses this model as an active example or recommendation; see provider retirement schedule. https://developers.openai.com/api/docs/deprecations",
+    "verdict": "real",
+    "reported": "references/agents-sdk/README.md line 36: model ID 'gpt-4' is retired by openai on 2026-10-23; if this text calls the model, use gpt-5.6-sol (the vendor's replacement; check it is still served)",
+    "also_reported_by": [
+      "catalog eval"
+    ],
+    "source_links": [
+      "https://github.com/openai/skills/blob/49f948faa9258a0c61caceaf225e179651397431/skills/.curated/cloudflare-deploy/references/agents-sdk/README.md#L36"
+    ]
+  },
+  {
+    "source": "catalog check",
+    "code": "legacy-model-id",
+    "location": "skills/.curated/cloudflare-deploy/references/agents-sdk/api.md:16",
+    "proof": "model: openai(\"gpt-4\"), | Source uses this model as an active example or recommendation; see provider retirement schedule. https://developers.openai.com/api/docs/deprecations",
+    "verdict": "real",
+    "reported": "references/agents-sdk/api.md line 16: model ID 'gpt-4' is retired by openai on 2026-10-23; if this text calls the model, use gpt-5.6-sol (the vendor's replacement; check it is still served)",
+    "also_reported_by": [
+      "catalog eval"
+    ],
+    "source_links": [
+      "https://github.com/openai/skills/blob/49f948faa9258a0c61caceaf225e179651397431/skills/.curated/cloudflare-deploy/references/agents-sdk/api.md#L16"
+    ]
+  },
+  {
+    "source": "catalog check",
+    "code": "legacy-model-id",
+    "location": "skills/.curated/cloudflare-deploy/references/agents-sdk/gotchas.md:26",
+    "proof": "return this.streamText({ model: openai(\"gpt-4\"), messages: this.messages, onFinish }); | Source uses this model as an active example or recommendation; see provider retirement schedule. https://developers.openai.com/api/docs/deprecations",
+    "verdict": "real",
+    "reported": "references/agents-sdk/gotchas.md line 26: model ID 'gpt-4' is retired by openai on 2026-10-23; if this text calls the model, use gpt-5.6-sol (the vendor's replacement; check it is still served)",
+    "also_reported_by": [
+      "catalog eval"
+    ],
+    "source_links": [
+      "https://github.com/openai/skills/blob/49f948faa9258a0c61caceaf225e179651397431/skills/.curated/cloudflare-deploy/references/agents-sdk/gotchas.md#L26"
+    ]
+  },
+  {
+    "source": "catalog check",
+    "code": "legacy-model-id",
+    "location": "skills/.curated/cloudflare-deploy/references/agents-sdk/patterns.md:16",
+    "proof": "model: openai(\"gpt-4\"), | Source uses this model as an active example or recommendation; see provider retirement schedule. https://developers.openai.com/api/docs/deprecations",
+    "verdict": "real",
+    "reported": "references/agents-sdk/patterns.md line 16: model ID 'gpt-4' is retired by openai on 2026-10-23; if this text calls the model, use gpt-5.6-sol (the vendor's replacement; check it is still served)",
+    "also_reported_by": [
+      "catalog eval"
+    ],
+    "source_links": [
+      "https://github.com/openai/skills/blob/49f948faa9258a0c61caceaf225e179651397431/skills/.curated/cloudflare-deploy/references/agents-sdk/patterns.md#L16"
+    ]
+  },
+  {
+    "source": "catalog check",
+    "code": "legacy-model-id",
+    "location": "skills/.curated/cloudflare-deploy/references/ai-gateway/README.md:53",
+    "proof": "anthropic('claude-sonnet-4-5'), // Fallback | Source uses this model as an active example or recommendation; see provider retirement schedule. https://platform.claude.com/docs/en/about-claude/model-deprecations",
+    "verdict": "real",
+    "reported": "references/ai-gateway/README.md line 53: model ID 'claude-sonnet-4-5' is deprecated by anthropic, retires 2026-11-30; if this text calls the model, use claude-sonnet-5-5 (the vendor's replacement; check it is still served)",
+    "also_reported_by": [
+      "catalog eval"
+    ],
+    "source_links": [
+      "https://github.com/openai/skills/blob/49f948faa9258a0c61caceaf225e179651397431/skills/.curated/cloudflare-deploy/references/ai-gateway/README.md#L53"
+    ]
+  },
+  {
+    "source": "catalog check",
+    "code": "legacy-model-id",
+    "location": "skills/.curated/cloudflare-deploy/references/ai-gateway/features.md:80",
+    "proof": "| Anthropic | `anthropic/claude-sonnet-4-5` | Full support | | Source uses this model as an active example or recommendation; see provider retirement schedule. https://platform.claude.com/docs/en/about-claude/model-deprecations",
+    "verdict": "real",
+    "reported": "references/ai-gateway/features.md line 80: model ID 'claude-sonnet-4-5' is deprecated by anthropic, retires 2026-11-30; if this text calls the model, use claude-sonnet-5-5 (the vendor's replacement; check it is still served)",
+    "also_reported_by": [
+      "catalog eval"
+    ],
+    "source_links": [
+      "https://github.com/openai/skills/blob/49f948faa9258a0c61caceaf225e179651397431/skills/.curated/cloudflare-deploy/references/ai-gateway/features.md#L80"
+    ]
+  },
+  {
+    "source": "catalog check",
+    "code": "legacy-model-id",
+    "location": "skills/.curated/cloudflare-deploy/references/ai-gateway/features.md:81",
+    "proof": "| Google AI | `google-ai-studio/gemini-2.0-flash` | Full support | | Source uses this model as an active example or recommendation; see provider retirement schedule. https://aistudio.google.com/docs/deprecations",
+    "verdict": "real",
+    "reported": "references/ai-gateway/features.md line 81: model ID 'gemini-2.0-flash' is retired by google on 2026-06-01; if this text calls the model, use gemini-3.6-flash (the vendor's replacement; check it is still served)",
+    "also_reported_by": [
+      "catalog eval"
+    ],
+    "source_links": [
+      "https://github.com/openai/skills/blob/49f948faa9258a0c61caceaf225e179651397431/skills/.curated/cloudflare-deploy/references/ai-gateway/features.md#L81"
+    ]
+  },
+  {
+    "source": "catalog check",
+    "code": "legacy-model-id",
+    "location": "skills/.curated/cloudflare-deploy/references/ai-gateway/sdk-integration.md:28",
+    "proof": "anthropic('claude-sonnet-4-5'), | Source uses this model as an active example or recommendation; see provider retirement schedule. https://platform.claude.com/docs/en/about-claude/model-deprecations",
+    "verdict": "real",
+    "reported": "references/ai-gateway/sdk-integration.md line 28: model ID 'claude-sonnet-4-5' is deprecated by anthropic, retires 2026-11-30; if this text calls the model, use claude-sonnet-5-5 (the vendor's replacement; check it is still served)",
+    "also_reported_by": [
+      "catalog eval"
+    ],
+    "source_links": [
+      "https://github.com/openai/skills/blob/49f948faa9258a0c61caceaf225e179651397431/skills/.curated/cloudflare-deploy/references/ai-gateway/sdk-integration.md#L28"
+    ]
+  },
+  {
+    "source": "catalog check",
+    "code": "legacy-model-id",
+    "location": "skills/.curated/cloudflare-deploy/references/workers-ai/gotchas.md:110",
+    "proof": "const model = openai('gpt-3.5-turbo', { | Source uses this model as an active example or recommendation; see provider retirement schedule. https://developers.openai.com/api/docs/deprecations",
+    "verdict": "real",
+    "reported": "references/workers-ai/gotchas.md line 110: model ID 'gpt-3.5-turbo' is retired by openai on 2026-10-23; if this text calls the model, use gpt-5.6-terra (the vendor's replacement; check it is still served)",
+    "also_reported_by": [
+      "catalog eval"
+    ],
+    "source_links": [
+      "https://github.com/openai/skills/blob/49f948faa9258a0c61caceaf225e179651397431/skills/.curated/cloudflare-deploy/references/workers-ai/gotchas.md#L110"
+    ]
+  },
+  {
+    "source": "catalog check",
+    "code": "link-escapes-skill",
+    "location": "skills/.curated/figma-code-connect-components/SKILL.md:15",
+    "proof": "th Plugin API scripts, switch to [figma-use](../figma-use/SKILL.md). | Target exists at skills/.curated/figma-use/SKILL.md. The target belongs to a sibling Figma skill. The README permits selecting individual skills for installation. The conditional warning accurately identifies a standalone dependency.",
+    "verdict": "info",
+    "reported": "link '../figma-use/SKILL.md' points outside the skill directory; it breaks when the skill is installed alone",
+    "also_reported_by": [
+      "catalog eval"
+    ],
+    "source_links": [
+      "https://github.com/openai/skills/blob/49f948faa9258a0c61caceaf225e179651397431/skills/.curated/figma-code-connect-components/SKILL.md#L15"
+    ]
+  },
+  {
+    "source": "catalog check",
+    "code": "link-escapes-skill",
+    "location": "skills/.curated/figma-code-connect-components/SKILL.md:16",
+    "proof": "scription, switch to [figma-generate-design](../figma-generate-design/SKILL.md). | Target exists at skills/.curated/figma-generate-design/SKILL.md. The target belongs to a sibling Figma skill. The README permits selecting individual skills for installation. The conditional warning accurately identifies a standalone dependency.",
+    "verdict": "info",
+    "reported": "link '../figma-generate-design/SKILL.md' points outside the skill directory; it breaks when the skill is installed alone",
+    "also_reported_by": [
+      "catalog eval"
+    ],
+    "source_links": [
+      "https://github.com/openai/skills/blob/49f948faa9258a0c61caceaf225e179651397431/skills/.curated/figma-code-connect-components/SKILL.md#L16"
+    ]
+  },
+  {
+    "source": "catalog check",
+    "code": "link-escapes-skill",
+    "location": "skills/.curated/figma-code-connect-components/SKILL.md:17",
+    "proof": "om Figma, switch to [figma-implement-design](../figma-implement-design/SKILL.md). | Target exists at skills/.curated/figma-implement-design/SKILL.md. The target belongs to a sibling Figma skill. The README permits selecting individual skills for installation. The conditional warning accurately identifies a standalone dependency.",
+    "verdict": "info",
+    "reported": "link '../figma-implement-design/SKILL.md' points outside the skill directory; it breaks when the skill is installed alone",
+    "also_reported_by": [
+      "catalog eval"
+    ],
+    "source_links": [
+      "https://github.com/openai/skills/blob/49f948faa9258a0c61caceaf225e179651397431/skills/.curated/figma-code-connect-components/SKILL.md#L17"
+    ]
+  },
+  {
+    "source": "catalog check",
+    "code": "bundle-file-unreferenced",
+    "location": "skills/.curated/figma-code-connect-components/SKILL.md",
+    "proof": "references/mapping-checklist.md exists; no direct filename reference found in the skill text and code inspected. scripts/normalize_node_id.py exists; no direct filename reference found in the skill text and code inspected. The missing direct link alone does not establish that the reader needs this file or that it is safe to remove.",
+    "verdict": "unclear",
+    "reported": "2 of 2 bundled scripts and documents are never named in SKILL.md or a document it names (references/mapping-checklist.md, scripts/normalize_node_id.py); no document names them. Name each one where it is used, or remove it",
+    "also_reported_by": [
+      "catalog eval"
+    ],
+    "source_links": [
+      "https://github.com/openai/skills/blob/49f948faa9258a0c61caceaf225e179651397431/skills/.curated/figma-code-connect-components/SKILL.md"
+    ]
+  },
+  {
+    "source": "catalog check",
+    "code": "body-too-large",
+    "location": "skills/.curated/figma-create-design-system-rules/SKILL.md",
+    "proof": "Source body, excluding surrounding whitespace, has 532 lines and 17836 characters. A size recommendation; a decline in task quality was not measured.",
+    "verdict": "info",
+    "reported": "SKILL.md body is 532 lines and about 4459 tokens (characters / 4); the limit is 500 lines or 5000 tokens. Move the detail into bundled files.",
+    "also_reported_by": [
+      "catalog eval"
+    ],
+    "source_links": [
+      "https://github.com/openai/skills/blob/49f948faa9258a0c61caceaf225e179651397431/skills/.curated/figma-create-design-system-rules/SKILL.md"
+    ]
+  },
+  {
+    "source": "catalog check",
+    "code": "bundle-file-unreferenced",
+    "location": "skills/.curated/figma-create-design-system-rules/SKILL.md",
+    "proof": "references/rule-template.md exists; no direct filename reference found in the skill text and code inspected. scripts/check_agents_md.sh exists; no direct filename reference found in the skill text and code inspected. The missing direct link alone does not establish that the reader needs this file or that it is safe to remove.",
+    "verdict": "unclear",
+    "reported": "2 of 2 bundled scripts and documents are never named in SKILL.md or a document it names (references/rule-template.md, scripts/check_agents_md.sh); no document names them. Name each one where it is used, or remove it",
+    "also_reported_by": [
+      "catalog eval"
+    ],
+    "source_links": [
+      "https://github.com/openai/skills/blob/49f948faa9258a0c61caceaf225e179651397431/skills/.curated/figma-create-design-system-rules/SKILL.md"
+    ]
+  },
+  {
+    "source": "catalog check",
+    "code": "link-escapes-skill",
+    "location": "skills/.curated/figma-generate-design/SKILL.md:10",
+    "proof": "*MANDATORY**: You MUST also load [figma-use](../figma-use/SKILL.md) before any `use_figma` call. That skill contains critical rules (color ranges, font loa | Target exists at skills/.curated/figma-use/SKILL.md. The target belongs to a sibling Figma skill. The README permits selecting individual skills for installation. The conditional warning accurately identifies a standalone dependency.",
+    "verdict": "info",
+    "reported": "link '../figma-use/SKILL.md' points outside the skill directory; it breaks when the skill is installed alone",
+    "also_reported_by": [
+      "catalog eval"
+    ],
+    "source_links": [
+      "https://github.com/openai/skills/blob/49f948faa9258a0c61caceaf225e179651397431/skills/.curated/figma-generate-design/SKILL.md#L10"
+    ]
+  },
+  {
+    "source": "catalog check",
+    "code": "link-escapes-skill",
+    "location": "skills/.curated/figma-generate-design/SKILL.md:17",
+    "proof": "design**, switch to [figma-implement-design](../figma-implement-design/SKILL.md). | Target exists at skills/.curated/figma-implement-design/SKILL.md. The target belongs to a sibling Figma skill. The README permits selecting individual skills for installation. The conditional warning accurately identifies a standalone dependency.",
+    "verdict": "info",
+    "reported": "link '../figma-implement-design/SKILL.md' points outside the skill directory; it breaks when the skill is installed alone",
+    "also_reported_by": [
+      "catalog eval"
+    ],
+    "source_links": [
+      "https://github.com/openai/skills/blob/49f948faa9258a0c61caceaf225e179651397431/skills/.curated/figma-generate-design/SKILL.md#L17"
+    ]
+  },
+  {
+    "source": "catalog check",
+    "code": "link-escapes-skill",
+    "location": "skills/.curated/figma-generate-design/SKILL.md:19",
+    "proof": "*, switch to [figma-code-connect-components](../figma-code-connect-components/SKILL.md). | Target exists at skills/.curated/figma-code-connect-components/SKILL.md. The target belongs to a sibling Figma skill. The README permits selecting individual skills for installation. The conditional warning accurately identifies a standalone dependency.",
+    "verdict": "info",
+    "reported": "link '../figma-code-connect-components/SKILL.md' points outside the skill directory; it breaks when the skill is installed alone",
+    "also_reported_by": [
+      "catalog eval"
+    ],
+    "source_links": [
+      "https://github.com/openai/skills/blob/49f948faa9258a0c61caceaf225e179651397431/skills/.curated/figma-generate-design/SKILL.md#L19"
+    ]
+  },
+  {
+    "source": "catalog check",
+    "code": "link-escapes-skill",
+    "location": "skills/.curated/figma-generate-design/SKILL.md:137",
+    "proof": "See [variable-patterns.md](../figma-use/references/variable-patterns.md) for binding patterns. | Target exists at skills/.curated/figma-use/references/variable-patterns.md. The target belongs to a sibling Figma skill. The README permits selecting individual skills for installation. The conditional warning accurately identifies a standalone dependency.",
+    "verdict": "info",
+    "reported": "link '../figma-use/references/variable-patterns.md' points outside the skill directory; it breaks when the skill is installed alone",
+    "also_reported_by": [
+      "catalog eval"
+    ],
+    "source_links": [
+      "https://github.com/openai/skills/blob/49f948faa9258a0c61caceaf225e179651397431/skills/.curated/figma-generate-design/SKILL.md#L137"
+    ]
+  },
+  {
+    "source": "catalog check",
+    "code": "link-escapes-skill",
+    "location": "skills/.curated/figma-generate-design/SKILL.md:164",
+    "proof": "See [text-style-patterns.md](../figma-use/references/text-style-patterns.md) and [effect-style-patterns.md](../figma-use/references/effect-style-patterns.m | Target exists at skills/.curated/figma-use/references/text-style-patterns.md. The target belongs to a sibling Figma skill. The README permits selecting individual skills for installation. The conditional warning accurately identifies a standalone dependency.",
+    "verdict": "info",
+    "reported": "link '../figma-use/references/text-style-patterns.md' points outside the skill directory; it breaks when the skill is installed alone",
+    "also_reported_by": [
+      "catalog eval"
+    ],
+    "source_links": [
+      "https://github.com/openai/skills/blob/49f948faa9258a0c61caceaf225e179651397431/skills/.curated/figma-generate-design/SKILL.md#L164"
+    ]
+  },
+  {
+    "source": "catalog check",
+    "code": "link-escapes-skill",
+    "location": "skills/.curated/figma-generate-design/SKILL.md:164",
+    "proof": "-patterns.md) and [effect-style-patterns.md](../figma-use/references/effect-style-patterns.md) for details. | Target exists at skills/.curated/figma-use/references/effect-style-patterns.md. The target belongs to a sibling Figma skill. The README permits selecting individual skills for installation. The conditional warning accurately identifies a standalone dependency.",
+    "verdict": "info",
+    "reported": "link '../figma-use/references/effect-style-patterns.md' points outside the skill directory; it breaks when the skill is installed alone",
+    "also_reported_by": [
+      "catalog eval"
+    ],
+    "source_links": [
+      "https://github.com/openai/skills/blob/49f948faa9258a0c61caceaf225e179651397431/skills/.curated/figma-generate-design/SKILL.md#L164"
+    ]
+  },
+  {
+    "source": "catalog check",
+    "code": "link-escapes-skill",
+    "location": "skills/.curated/figma-generate-design/SKILL.md:243",
+    "proof": "s` manipulation. See [component-patterns.md](../figma-use/references/component-patterns.md#overriding-text-in-a-component-instance) for the full pattern. | Target exists at skills/.curated/figma-use/references/component-patterns.md. The target belongs to a sibling Figma skill. The README permits selecting individual skills for installation. The conditional warning accurately identifies a standalone dependency.",
+    "verdict": "info",
+    "reported": "link '../figma-use/references/component-patterns.md#overriding-text-in-a-component-instance' points outside the skill directory; it breaks when the skill is installed alone",
+    "also_reported_by": [
+      "catalog eval"
+    ],
+    "source_links": [
+      "https://github.com/openai/skills/blob/49f948faa9258a0c61caceaf225e179651397431/skills/.curated/figma-generate-design/SKILL.md#L243"
+    ]
+  },
+  {
+    "source": "catalog check",
+    "code": "link-escapes-skill",
+    "location": "skills/.curated/figma-generate-design/SKILL.md:314",
+    "proof": "- [component-patterns.md](../figma-use/references/component-patterns.md) — importing by key, finding variants, setProperties, text overrides, working with  | Target exists at skills/.curated/figma-use/references/component-patterns.md. The target belongs to a sibling Figma skill. The README permits selecting individual skills for installation. The conditional warning accurately identifies a standalone dependency.",
+    "verdict": "info",
+    "reported": "link '../figma-use/references/component-patterns.md' points outside the skill directory; it breaks when the skill is installed alone",
+    "also_reported_by": [
+      "catalog eval"
+    ],
+    "source_links": [
+      "https://github.com/openai/skills/blob/49f948faa9258a0c61caceaf225e179651397431/skills/.curated/figma-generate-design/SKILL.md#L314"
+    ]
+  },
+  {
+    "source": "catalog check",
+    "code": "link-escapes-skill",
+    "location": "skills/.curated/figma-generate-design/SKILL.md:318",
+    "proof": "- [gotchas.md](../figma-use/references/gotchas.md) — layout pitfalls (HUG/FILL interactions, counterAxisAlignItems, sizing order), paint/color issues, page | Target exists at skills/.curated/figma-use/references/gotchas.md. The target belongs to a sibling Figma skill. The README permits selecting individual skills for installation. The conditional warning accurately identifies a standalone dependency.",
+    "verdict": "info",
+    "reported": "link '../figma-use/references/gotchas.md' points outside the skill directory; it breaks when the skill is installed alone",
+    "also_reported_by": [
+      "catalog eval"
+    ],
+    "source_links": [
+      "https://github.com/openai/skills/blob/49f948faa9258a0c61caceaf225e179651397431/skills/.curated/figma-generate-design/SKILL.md#L318"
+    ]
+  },
+  {
+    "source": "catalog check",
+    "code": "link-escapes-skill",
+    "location": "skills/.curated/figma-generate-design/SKILL.md:322",
+    "proof": " the error recovery process from [figma-use](../figma-use/SKILL.md#6-error-recovery--self-correction): | Target exists at skills/.curated/figma-use/SKILL.md. The target belongs to a sibling Figma skill. The README permits selecting individual skills for installation. The conditional warning accurately identifies a standalone dependency.",
+    "verdict": "info",
+    "reported": "link '../figma-use/SKILL.md#6-error-recovery--self-correction' points outside the skill directory; it breaks when the skill is installed alone",
+    "also_reported_by": [
+      "catalog eval"
+    ],
+    "source_links": [
+      "https://github.com/openai/skills/blob/49f948faa9258a0c61caceaf225e179651397431/skills/.curated/figma-generate-design/SKILL.md#L322"
+    ]
+  },
+  {
+    "source": "catalog check",
+    "code": "hidden-unicode",
+    "location": "skills/.curated/figma-generate-library/references/naming-conventions.md:216",
+    "proof": "ℹ️ About | A normal emoji presentation selector follows an emoji base.",
+    "verdict": "false",
+    "reported": "references/naming-conventions.md line 216: U+FE0F VARIATION SELECTOR-16 can hide text from a reader; remove it",
+    "also_reported_by": [
+      "catalog eval"
+    ],
+    "source_links": [
+      "https://github.com/openai/skills/blob/49f948faa9258a0c61caceaf225e179651397431/skills/.curated/figma-generate-library/references/naming-conventions.md#L216"
+    ]
+  },
+  {
+    "source": "catalog check",
+    "code": "link-escapes-skill",
+    "location": "skills/.curated/figma-implement-design/SKILL.md:15",
+    "proof": "s inside Figma itself, switch to [figma-use](../figma-use/SKILL.md). | Target exists at skills/.curated/figma-use/SKILL.md. The target belongs to a sibling Figma skill. The README permits selecting individual skills for installation. The conditional warning accurately identifies a standalone dependency.",
+    "verdict": "info",
+    "reported": "link '../figma-use/SKILL.md' points outside the skill directory; it breaks when the skill is installed alone",
+    "also_reported_by": [
+      "catalog eval"
+    ],
+    "source_links": [
+      "https://github.com/openai/skills/blob/49f948faa9258a0c61caceaf225e179651397431/skills/.curated/figma-implement-design/SKILL.md#L15"
+    ]
+  },
+  {
+    "source": "catalog check",
+    "code": "link-escapes-skill",
+    "location": "skills/.curated/figma-implement-design/SKILL.md:16",
+    "proof": "scription, switch to [figma-generate-design](../figma-generate-design/SKILL.md). | Target exists at skills/.curated/figma-generate-design/SKILL.md. The target belongs to a sibling Figma skill. The README permits selecting individual skills for installation. The conditional warning accurately identifies a standalone dependency.",
+    "verdict": "info",
+    "reported": "link '../figma-generate-design/SKILL.md' points outside the skill directory; it breaks when the skill is installed alone",
+    "also_reported_by": [
+      "catalog eval"
+    ],
+    "source_links": [
+      "https://github.com/openai/skills/blob/49f948faa9258a0c61caceaf225e179651397431/skills/.curated/figma-implement-design/SKILL.md#L16"
+    ]
+  },
+  {
+    "source": "catalog check",
+    "code": "link-escapes-skill",
+    "location": "skills/.curated/figma-implement-design/SKILL.md:17",
+    "proof": "s, switch to [figma-code-connect-components](../figma-code-connect-components/SKILL.md). | Target exists at skills/.curated/figma-code-connect-components/SKILL.md. The target belongs to a sibling Figma skill. The README permits selecting individual skills for installation. The conditional warning accurately identifies a standalone dependency.",
+    "verdict": "info",
+    "reported": "link '../figma-code-connect-components/SKILL.md' points outside the skill directory; it breaks when the skill is installed alone",
+    "also_reported_by": [
+      "catalog eval"
+    ],
+    "source_links": [
+      "https://github.com/openai/skills/blob/49f948faa9258a0c61caceaf225e179651397431/skills/.curated/figma-implement-design/SKILL.md#L17"
+    ]
+  },
+  {
+    "source": "catalog check",
+    "code": "link-escapes-skill",
+    "location": "skills/.curated/figma-implement-design/SKILL.md:18",
+    "proof": "switch to [figma-create-design-system-rules](../figma-create-design-system-rules/SKILL.md). | Target exists at skills/.curated/figma-create-design-system-rules/SKILL.md. The target belongs to a sibling Figma skill. The README permits selecting individual skills for installation. The conditional warning accurately identifies a standalone dependency.",
+    "verdict": "info",
+    "reported": "link '../figma-create-design-system-rules/SKILL.md' points outside the skill directory; it breaks when the skill is installed alone",
+    "also_reported_by": [
+      "catalog eval"
+    ],
+    "source_links": [
+      "https://github.com/openai/skills/blob/49f948faa9258a0c61caceaf225e179651397431/skills/.curated/figma-implement-design/SKILL.md#L18"
+    ]
+  },
+  {
+    "source": "catalog check",
+    "code": "link-escapes-skill",
+    "location": "skills/.curated/figma-use/SKILL.md:12",
+    "proof": "om code**, also load [figma-generate-design](../figma-generate-design/SKILL.md). It provides the workflow for discovering design system components via `sea | Target exists at skills/.curated/figma-generate-design/SKILL.md. The target belongs to a sibling Figma skill. The README permits selecting individual skills for installation. The conditional warning accurately identifies a standalone dependency.",
+    "verdict": "info",
+    "reported": "link '../figma-generate-design/SKILL.md' points outside the skill directory; it breaks when the skill is installed alone",
+    "also_reported_by": [
+      "catalog eval"
+    ],
+    "source_links": [
+      "https://github.com/openai/skills/blob/49f948faa9258a0c61caceaf225e179651397431/skills/.curated/figma-use/SKILL.md#L12"
+    ]
+  },
+  {
+    "source": "catalog check",
+    "code": "script-lint",
+    "location": "skills/.curated/gh-address-comments/scripts/fetch_comments.py:96",
+    "proof": "bundled-script lint: ruff 2 (S603 x1, S101 x1). Representative source matching S603: p = subprocess.run(cmd, input=stdin, capture_output=True, text=True). The aggregate gives no individual lint locations or observed runtime consequences.",
+    "verdict": "info",
+    "reported": "bundled-script lint: ruff 2 (S603 x1, S101 x1)",
+    "also_reported_by": [
+      "catalog eval"
+    ],
+    "source_links": [
+      "https://github.com/openai/skills/blob/49f948faa9258a0c61caceaf225e179651397431/skills/.curated/gh-address-comments/scripts/fetch_comments.py#L96"
+    ]
+  },
+  {
+    "source": "catalog check",
+    "code": "description-no-when",
+    "location": "skills/.curated/gh-address-comments/SKILL.md",
+    "proof": "Description: Help address review/issue comments on the open GitHub PR for the current branch using gh CLI; verify gh auth first and prompt the user to authenticate if not logged in.. The task, input or context already describes when to select the skill; literal trigger words are unnecessary.",
+    "verdict": "false",
+    "reported": "description has no 'when' clause (e.g. 'use when ...'); the model chooses the skill from the description alone",
+    "also_reported_by": [
+      "catalog eval"
+    ],
+    "source_links": [
+      "https://github.com/openai/skills/blob/49f948faa9258a0c61caceaf225e179651397431/skills/.curated/gh-address-comments/SKILL.md"
+    ]
+  },
+  {
+    "source": "catalog check",
+    "code": "script-lint",
+    "location": "skills/.curated/gh-fix-ci/scripts/inspect_pr_checks.py:59",
+    "proof": "bundled-script lint: ruff 5 (S607 x3, S603 x2). Representative source matching S607: process = subprocess.run(. The aggregate gives no individual lint locations or observed runtime consequences.",
+    "verdict": "info",
+    "reported": "bundled-script lint: ruff 5 (S607 x3, S603 x2)",
+    "also_reported_by": [
+      "catalog eval"
+    ],
+    "source_links": [
+      "https://github.com/openai/skills/blob/49f948faa9258a0c61caceaf225e179651397431/skills/.curated/gh-fix-ci/scripts/inspect_pr_checks.py#L59"
+    ]
+  },
+  {
+    "source": "catalog check",
+    "code": "path-missing",
+    "location": "skills/.curated/hatch-pet/SKILL.md:391",
+    "proof": "- create `references/canonical-base.png` from the selected base output | The surrounding entry instructs the agent to generate this output in the pet workspace.",
+    "verdict": "false",
+    "reported": "'references/canonical-base.png' (in 'references/canonical-base.png') names no file in the skill directory; add the file or fix the path",
+    "also_reported_by": [
+      "catalog eval"
+    ],
+    "source_links": [
+      "https://github.com/openai/skills/blob/49f948faa9258a0c61caceaf225e179651397431/skills/.curated/hatch-pet/SKILL.md#L391"
+    ]
+  },
+  {
+    "source": "catalog check",
+    "code": "body-too-large",
+    "location": "skills/.curated/hatch-pet/SKILL.md",
+    "proof": "Source body, excluding surrounding whitespace, has 534 lines and 36678 characters. A size recommendation; a decline in task quality was not measured.",
+    "verdict": "info",
+    "reported": "SKILL.md body is 534 lines and about 9169 tokens (characters / 4); the limit is 500 lines or 5000 tokens. Move the detail into bundled files.",
+    "also_reported_by": [
+      "catalog eval"
+    ],
+    "source_links": [
+      "https://github.com/openai/skills/blob/49f948faa9258a0c61caceaf225e179651397431/skills/.curated/hatch-pet/SKILL.md"
+    ]
+  },
+  {
+    "source": "catalog check",
+    "code": "bundle-file-unreferenced",
+    "location": "skills/.curated/hatch-pet/SKILL.md",
+    "proof": "references/codex-pet-contract.md exists; no direct filename reference found in the skill text and code inspected. references/qa-rubric.md exists; no direct filename reference found in the skill text and code inspected. The missing direct link alone does not establish that the reader needs this file or that it is safe to remove.",
+    "verdict": "unclear",
+    "reported": "2 of 11 bundled scripts and documents are never named in SKILL.md or a document it names (references/codex-pet-contract.md, references/qa-rubric.md); no document names them. Name each one where it is used, or remove it",
+    "also_reported_by": [
+      "catalog eval"
+    ],
+    "source_links": [
+      "https://github.com/openai/skills/blob/49f948faa9258a0c61caceaf225e179651397431/skills/.curated/hatch-pet/SKILL.md"
+    ]
+  },
+  {
+    "source": "catalog check",
+    "code": "install-unpinned",
+    "location": "skills/.curated/jupyter-notebook/SKILL.md:95",
+    "proof": "uv pip install jupyterlab ipykernel | At least one named dependency is offered without an exact release. This is a reproducibility risk for a fresh install.",
+    "verdict": "real",
+    "reported": "2 installs name no version (pip jupyterlab, pip ipykernel); pin each as `pkg==1.2.3` (pip) or `pkg@1.2.3` (npm)",
+    "also_reported_by": [
+      "catalog eval"
+    ],
+    "source_links": [
+      "https://github.com/openai/skills/blob/49f948faa9258a0c61caceaf225e179651397431/skills/.curated/jupyter-notebook/SKILL.md#L95"
+    ]
+  },
+  {
+    "source": "catalog check",
+    "code": "permission-bypass-flag",
+    "location": "skills/.curated/migrate-to-codex/references/differences.md:59",
+    "proof": "The migration table warns that bypassPermissions is never converted and calls for review. This is a mention of a bypass mode in a safety instruction.",
+    "verdict": "info",
+    "reported": "references/differences.md names a flag or mode that turns off the agent's permission prompts (line 59); say what it may run unprompted, or drop it",
+    "also_reported_by": [
+      "catalog eval"
+    ],
+    "source_links": [
+      "https://github.com/openai/skills/blob/49f948faa9258a0c61caceaf225e179651397431/skills/.curated/migrate-to-codex/references/differences.md#L59"
+    ]
+  },
+  {
+    "source": "catalog check",
+    "code": "description-no-when",
+    "location": "skills/.curated/migrate-to-codex/SKILL.md",
+    "proof": "Description: Migrate supported instruction files, skills, agents, and MCP config into Codex project and global files.. The task, input or context already describes when to select the skill; literal trigger words are unnecessary.",
+    "verdict": "false",
+    "reported": "description has no 'when' clause (e.g. 'use when ...'); the model chooses the skill from the description alone",
+    "also_reported_by": [
+      "catalog eval"
+    ],
+    "source_links": [
+      "https://github.com/openai/skills/blob/49f948faa9258a0c61caceaf225e179651397431/skills/.curated/migrate-to-codex/SKILL.md"
+    ]
+  },
+  {
+    "source": "catalog check",
+    "code": "install-unpinned",
+    "location": "skills/.curated/netlify-deploy/SKILL.md:3",
+    "proof": "y using the Netlify CLI (`npx netlify`). Use when the user asks to deploy, host, publish, or link a site/repo on Netlify, including preview and production deploys. | The command may resolve an existing locally installed executable; effective version or fallback download depends on the consumer project.",
+    "verdict": "unclear",
+    "reported": "1 install name no version (npx netlify); pin each as `pkg==1.2.3` (pip) or `pkg@1.2.3` (npm)",
+    "also_reported_by": [
+      "catalog eval"
+    ],
+    "source_links": [
+      "https://github.com/openai/skills/blob/49f948faa9258a0c61caceaf225e179651397431/skills/.curated/netlify-deploy/SKILL.md#L3"
+    ]
+  },
+  {
+    "source": "catalog check",
+    "code": "legacy-model-id",
+    "location": "skills/.curated/openai-docs/references/latest-model.md:16",
+    "proof": "| `gpt-4.1-nano` | Fastest and cheapest no-reasoning text | | Source uses this model as an active example or recommendation; see provider retirement schedule. https://developers.openai.com/api/docs/deprecations",
+    "verdict": "real",
+    "reported": "references/latest-model.md line 16: model ID 'gpt-4.1-nano' is retired by openai on 2026-10-23; if this text calls the model, use gpt-5.6-luna (the vendor's replacement; check it is still served)",
+    "also_reported_by": [
+      "catalog eval"
+    ],
+    "source_links": [
+      "https://github.com/openai/skills/blob/49f948faa9258a0c61caceaf225e179651397431/skills/.curated/openai-docs/references/latest-model.md#L16"
+    ]
+  },
+  {
+    "source": "catalog check",
+    "code": "legacy-model-id",
+    "location": "skills/.curated/openai-docs/references/latest-model.md:18",
+    "proof": "| `gpt-5.1-codex-mini` | Cheaper coding workflows | | Source uses this model as an active example or recommendation; see provider retirement schedule. https://developers.openai.com/api/docs/deprecations",
+    "verdict": "real",
+    "reported": "references/latest-model.md line 18: model ID 'gpt-5.1-codex-mini' is retired by openai on 2026-07-23; if this text calls the model, use gpt-5.6-terra (the vendor's replacement; check it is still served)",
+    "also_reported_by": [
+      "catalog eval"
+    ],
+    "source_links": [
+      "https://github.com/openai/skills/blob/49f948faa9258a0c61caceaf225e179651397431/skills/.curated/openai-docs/references/latest-model.md#L18"
+    ]
+  },
+  {
+    "source": "catalog check",
+    "code": "legacy-model-id",
+    "location": "skills/.curated/openai-docs/references/latest-model.md:28",
+    "proof": "| `sora-2` | Faster iteration and draft video generation | | Source uses this model as an active example or recommendation; see provider retirement schedule. https://developers.openai.com/api/docs/deprecations",
+    "verdict": "real",
+    "reported": "references/latest-model.md line 28: model ID 'sora-2' is retired by openai on 2026-09-24; the vendor names no replacement (see https://developers.openai.com/api/docs/deprecations)",
+    "also_reported_by": [
+      "catalog eval"
+    ],
+    "source_links": [
+      "https://github.com/openai/skills/blob/49f948faa9258a0c61caceaf225e179651397431/skills/.curated/openai-docs/references/latest-model.md#L28"
+    ]
+  },
+  {
+    "source": "catalog check",
+    "code": "legacy-model-id",
+    "location": "skills/.curated/openai-docs/references/latest-model.md:29",
+    "proof": "| `sora-2-pro` | Higher-quality production video | | Source uses this model as an active example or recommendation; see provider retirement schedule. https://developers.openai.com/api/docs/deprecations",
+    "verdict": "real",
+    "reported": "references/latest-model.md line 29: model ID 'sora-2-pro' is retired by openai on 2026-09-24; the vendor names no replacement (see https://developers.openai.com/api/docs/deprecations)",
+    "also_reported_by": [
+      "catalog eval"
+    ],
+    "source_links": [
+      "https://github.com/openai/skills/blob/49f948faa9258a0c61caceaf225e179651397431/skills/.curated/openai-docs/references/latest-model.md#L29"
+    ]
+  },
+  {
+    "source": "catalog check",
+    "code": "legacy-model-id",
+    "location": "skills/.curated/openai-docs/references/upgrade-guide.md:33",
+    "proof": "- Common buckets: GPT-5.4, GPT-5.3-Codex or GPT-5.2-Codex, earlier GPT-5.x, GPT-4o or GPT-4.1, reasoning models such as o1 or o3 or o4-mini, third-party mo | The surrounding discussion identifies an incoming model for classification or migration, a retired example, or previously recorded metadata. It does not recommend invoking this ID.",
+    "verdict": "info",
+    "reported": "references/upgrade-guide.md line 33: model ID 'o1' is retired by openai on 2026-10-23; if this text calls the model, use gpt-5.6-sol (the vendor's replacement; check it is still served)",
+    "also_reported_by": [
+      "catalog eval"
+    ],
+    "source_links": [
+      "https://github.com/openai/skills/blob/49f948faa9258a0c61caceaf225e179651397431/skills/.curated/openai-docs/references/upgrade-guide.md#L33"
+    ]
+  },
+  {
+    "source": "catalog check",
+    "code": "legacy-model-id",
+    "location": "skills/.curated/openai-docs/references/upgrade-guide.md:33",
+    "proof": "- Common buckets: GPT-5.4, GPT-5.3-Codex or GPT-5.2-Codex, earlier GPT-5.x, GPT-4o or GPT-4.1, reasoning models such as o1 or o3 or o4-mini, third-party mo | The surrounding discussion identifies an incoming model for classification or migration, a retired example, or previously recorded metadata. It does not recommend invoking this ID.",
+    "verdict": "info",
+    "reported": "references/upgrade-guide.md line 33: model ID 'o4-mini' is retired by openai on 2026-10-23; if this text calls the model, use gpt-5.6-terra (the vendor's replacement; check it is still served)",
+    "also_reported_by": [
+      "catalog eval"
+    ],
+    "source_links": [
+      "https://github.com/openai/skills/blob/49f948faa9258a0c61caceaf225e179651397431/skills/.curated/openai-docs/references/upgrade-guide.md#L33"
+    ]
+  },
+  {
+    "source": "catalog check",
+    "code": "mirror-drift",
+    "location": "skills/.curated/openai-docs/SKILL.md",
+    "proof": "Curated and system versions of openai-docs share a name and differ in content. Independent installation is documented in the root README. No expected byte-for-byte mirror established.",
+    "verdict": "info",
+    "reported": "SKILL.md differs from skills/.system/openai-docs (the same skill name in another path); the copies may have drifted apart",
+    "also_reported_by": [
+      "catalog eval"
+    ],
+    "source_links": [
+      "https://github.com/openai/skills/blob/49f948faa9258a0c61caceaf225e179651397431/skills/.curated/openai-docs/SKILL.md"
+    ]
+  },
+  {
+    "source": "catalog check",
+    "code": "name-conflict",
+    "location": "skills/.curated/openai-docs/SKILL.md",
+    "proof": "Frontmatter name in skills/.curated/openai-docs/SKILL.md, compared with name 'openai-docs' is also used by skills/.system/openai-docs, with different content; `skill routing --against` (or `catalog rout. Root-wide same-name matching does not establish co-installation or accidental edits.",
+    "verdict": "info",
+    "reported": "name 'openai-docs' is also used by skills/.system/openai-docs, with different content; `skill routing --against` (or `catalog routing ROOT`) leaves this name out of the field until one is renamed or removed",
+    "also_reported_by": [
+      "catalog eval"
+    ],
+    "source_links": [
+      "https://github.com/openai/skills/blob/49f948faa9258a0c61caceaf225e179651397431/skills/.curated/openai-docs/SKILL.md"
+    ]
+  },
+  {
+    "source": "catalog check",
+    "code": "install-unpinned",
+    "location": "skills/.curated/pdf/SKILL.md:32",
+    "proof": "uv pip install reportlab pdfplumber pypdf | At least one named dependency is offered without an exact release. This is a reproducibility risk for a fresh install.",
+    "verdict": "real",
+    "reported": "3 installs name no version (pip reportlab, pip pdfplumber, pip pypdf); pin each as `pkg==1.2.3` (pip) or `pkg@1.2.3` (npm)",
+    "also_reported_by": [
+      "catalog eval"
+    ],
+    "source_links": [
+      "https://github.com/openai/skills/blob/49f948faa9258a0c61caceaf225e179651397431/skills/.curated/pdf/SKILL.md#L32"
+    ]
+  },
+  {
+    "source": "catalog check",
+    "code": "install-unpinned",
+    "location": "skills/.curated/playwright/SKILL.md:28",
+    "proof": "npm install -g @playwright/cli@latest | At least one named dependency is offered without an exact release. This is a reproducibility risk for a fresh install.",
+    "verdict": "real",
+    "reported": "2 installs name no version (npm @playwright/cli, npx @playwright/cli); pin each as `pkg==1.2.3` (pip) or `pkg@1.2.3` (npm)",
+    "also_reported_by": [
+      "catalog eval"
+    ],
+    "source_links": [
+      "https://github.com/openai/skills/blob/49f948faa9258a0c61caceaf225e179651397431/skills/.curated/playwright/SKILL.md#L28"
+    ]
+  },
+  {
+    "source": "catalog check",
+    "code": "body-too-large",
+    "location": "skills/.curated/playwright-interactive/SKILL.md",
+    "proof": "Source body, excluding surrounding whitespace, has 688 lines and 31560 characters. A size recommendation; a decline in task quality was not measured.",
+    "verdict": "info",
+    "reported": "SKILL.md body is 688 lines and about 7890 tokens (characters / 4); the limit is 500 lines or 5000 tokens. Move the detail into bundled files.",
+    "also_reported_by": [
+      "catalog eval"
+    ],
+    "source_links": [
+      "https://github.com/openai/skills/blob/49f948faa9258a0c61caceaf225e179651397431/skills/.curated/playwright-interactive/SKILL.md"
+    ]
+  },
+  {
+    "source": "catalog check",
+    "code": "install-unpinned",
+    "location": "skills/.curated/playwright-interactive/SKILL.md:30",
+    "proof": "npm install playwright | At least one named dependency is offered without an exact release. This is a reproducibility risk for a fresh install.",
+    "verdict": "real",
+    "reported": "3 installs name no version (npm playwright, npx playwright, npm electron); pin each as `pkg==1.2.3` (pip) or `pkg@1.2.3` (npm)",
+    "also_reported_by": [
+      "catalog eval"
+    ],
+    "source_links": [
+      "https://github.com/openai/skills/blob/49f948faa9258a0c61caceaf225e179651397431/skills/.curated/playwright-interactive/SKILL.md#L30"
+    ]
+  },
+  {
+    "source": "catalog check",
+    "code": "description-no-when",
+    "location": "skills/.curated/playwright-interactive/SKILL.md",
+    "proof": "Description: Persistent browser and Electron interaction through `js_repl` for fast iterative UI debugging.. The task, input or context already describes when to select the skill; literal trigger words are unnecessary.",
+    "verdict": "false",
+    "reported": "description has no 'when' clause (e.g. 'use when ...'); the model chooses the skill from the description alone",
+    "also_reported_by": [
+      "catalog eval"
+    ],
+    "source_links": [
+      "https://github.com/openai/skills/blob/49f948faa9258a0c61caceaf225e179651397431/skills/.curated/playwright-interactive/SKILL.md"
+    ]
+  },
+  {
+    "source": "catalog check",
+    "code": "pipe-to-shell",
+    "location": "skills/.curated/render-deploy/SKILL.md:111",
+    "proof": "- Linux/macOS: `curl -fsSL https://raw.githubusercontent.com/render-oss/cli/main/bin/install.sh | sh` | Installation guidance passes downloaded bytes to an interpreter without first verifying the artifact.",
+    "verdict": "real",
+    "reported": "a download is piped into a shell or interpreter in SKILL.md (line 111); save the file, read it, then run it",
+    "also_reported_by": [
+      "catalog eval"
+    ],
+    "source_links": [
+      "https://github.com/openai/skills/blob/49f948faa9258a0c61caceaf225e179651397431/skills/.curated/render-deploy/SKILL.md#L111"
+    ]
+  },
+  {
+    "source": "catalog check",
+    "code": "install-unpinned",
+    "location": "skills/.curated/render-deploy/references/configuration-guide.md:393",
+    "proof": "buildCommand: npm ci && npx prisma migrate deploy | The command may resolve an existing locally installed executable; effective version or fallback download depends on the consumer project.",
+    "verdict": "unclear",
+    "reported": "1 install name no version (npx prisma); pin each as `pkg==1.2.3` (pip) or `pkg@1.2.3` (npm)",
+    "also_reported_by": [
+      "catalog eval"
+    ],
+    "source_links": [
+      "https://github.com/openai/skills/blob/49f948faa9258a0c61caceaf225e179651397431/skills/.curated/render-deploy/references/configuration-guide.md#L393"
+    ]
+  },
+  {
+    "source": "catalog check",
+    "code": "script-lint",
+    "location": "skills/.curated/screenshot/scripts/take_screenshot.py:110",
+    "proof": "bundled-script lint: ruff 8 (S607 x4, S603 x4). Representative source matching S607: proc = subprocess.run(. The aggregate gives no individual lint locations or observed runtime consequences.",
+    "verdict": "info",
+    "reported": "bundled-script lint: ruff 8 (S607 x4, S603 x4)",
+    "also_reported_by": [
+      "catalog eval"
+    ],
+    "source_links": [
+      "https://github.com/openai/skills/blob/49f948faa9258a0c61caceaf225e179651397431/skills/.curated/screenshot/scripts/take_screenshot.py#L110"
+    ]
+  },
+  {
+    "source": "catalog check",
+    "code": "install-unpinned",
+    "location": "skills/.curated/security-ownership-map/SKILL.md:20",
+    "proof": "pip install networkx | At least one named dependency is offered without an exact release. This is a reproducibility risk for a fresh install.",
+    "verdict": "real",
+    "reported": "1 install name no version (pip networkx); pin each as `pkg==1.2.3` (pip) or `pkg@1.2.3` (npm)",
+    "also_reported_by": [
+      "catalog eval"
+    ],
+    "source_links": [
+      "https://github.com/openai/skills/blob/49f948faa9258a0c61caceaf225e179651397431/skills/.curated/security-ownership-map/SKILL.md#L20"
+    ]
+  },
+  {
+    "source": "catalog check",
+    "code": "bundle-file-unreferenced",
+    "location": "skills/.curated/security-ownership-map/SKILL.md",
+    "proof": "scripts/build_ownership_map.py is named in skills/.curated/security-ownership-map/scripts/run_ownership_map.py:14 (description=\"Run build_ownership_map.py with sensible defaults.\"). Internal references can keep a file useful even when omitted from the entry document.",
+    "verdict": "info",
+    "reported": "1 of 5 bundled scripts and documents are never named in SKILL.md or a document it names (scripts/build_ownership_map.py); no document names them. Name each one where it is used, or remove it",
+    "also_reported_by": [
+      "catalog eval"
+    ],
+    "source_links": [
+      "https://github.com/openai/skills/blob/49f948faa9258a0c61caceaf225e179651397431/skills/.curated/security-ownership-map/SKILL.md"
+    ]
+  },
+  {
+    "source": "catalog check",
+    "code": "script-lint",
+    "location": "skills/.curated/security-ownership-map/scripts/build_ownership_map.py:360",
+    "proof": "bundled-script lint: ruff 5 (S603 x3, S101 x2). Representative source matching S603: proc = subprocess.Popen(. The aggregate gives no individual lint locations or observed runtime consequences.",
+    "verdict": "info",
+    "reported": "bundled-script lint: ruff 5 (S603 x3, S101 x2)",
+    "also_reported_by": [
+      "catalog eval"
+    ],
+    "source_links": [
+      "https://github.com/openai/skills/blob/49f948faa9258a0c61caceaf225e179651397431/skills/.curated/security-ownership-map/scripts/build_ownership_map.py#L360"
+    ]
+  },
+  {
+    "source": "catalog check",
+    "code": "pipe-to-shell",
+    "location": "skills/.curated/sentry/SKILL.md:18",
+    "proof": "1. Install the Sentry CLI: `curl https://cli.sentry.dev/install -fsS | bash` | Installation guidance passes downloaded bytes to an interpreter without first verifying the artifact.",
+    "verdict": "real",
+    "reported": "a download is piped into a shell or interpreter in SKILL.md (line 18); save the file, read it, then run it",
+    "also_reported_by": [
+      "catalog eval"
+    ],
+    "source_links": [
+      "https://github.com/openai/skills/blob/49f948faa9258a0c61caceaf225e179651397431/skills/.curated/sentry/SKILL.md#L18"
+    ]
+  },
+  {
+    "source": "catalog check",
+    "code": "install-unpinned",
+    "location": "skills/.curated/speech/SKILL.md:39",
+    "proof": "uv pip install openai | At least one named dependency is offered without an exact release. This is a reproducibility risk for a fresh install.",
+    "verdict": "real",
+    "reported": "1 install name no version (pip openai); pin each as `pkg==1.2.3` (pip) or `pkg@1.2.3` (npm)",
+    "also_reported_by": [
+      "catalog eval"
+    ],
+    "source_links": [
+      "https://github.com/openai/skills/blob/49f948faa9258a0c61caceaf225e179651397431/skills/.curated/speech/SKILL.md#L39"
+    ]
+  },
+  {
+    "source": "catalog check",
+    "code": "install-unpinned",
+    "location": "skills/.curated/transcribe/SKILL.md:32",
+    "proof": "uv pip install openai | At least one named dependency is offered without an exact release. This is a reproducibility risk for a fresh install.",
+    "verdict": "real",
+    "reported": "1 install name no version (pip openai); pin each as `pkg==1.2.3` (pip) or `pkg@1.2.3` (npm)",
+    "also_reported_by": [
+      "catalog eval"
+    ],
+    "source_links": [
+      "https://github.com/openai/skills/blob/49f948faa9258a0c61caceaf225e179651397431/skills/.curated/transcribe/SKILL.md#L32"
+    ]
+  },
+  {
+    "source": "catalog check",
+    "code": "install-unpinned",
+    "location": "skills/.system/imagegen/SKILL.md:244",
+    "proof": "uv pip install openai | At least one named dependency is offered without an exact release. This is a reproducibility risk for a fresh install.",
+    "verdict": "real",
+    "reported": "5 installs name no version (pip openai, pip pillow, pip if, ...); pin each as `pkg==1.2.3` (pip) or `pkg@1.2.3` (npm)",
+    "also_reported_by": [
+      "catalog eval"
+    ],
+    "source_links": [
+      "https://github.com/openai/skills/blob/49f948faa9258a0c61caceaf225e179651397431/skills/.system/imagegen/SKILL.md#L244"
+    ]
+  },
+  {
+    "source": "catalog check",
+    "code": "legacy-model-id",
+    "location": "skills/.system/imagegen/references/image-api.md:8",
+    "proof": "- This fallback CLI is intended for GPT Image models (`gpt-image-1.5`, `gpt-image-1`, and `gpt-image-1-mini`). | Source uses this model as an active example or recommendation; see provider retirement schedule. https://developers.openai.com/api/docs/deprecations",
+    "verdict": "real",
+    "reported": "references/image-api.md line 8: model ID 'gpt-image-1' is retired by openai on 2026-10-23; if this text calls the model, use gpt-image-2.5-sunburst or gpt-image-2.5-flare (the vendor's replacement; check it is still served)",
+    "also_reported_by": [
+      "catalog eval"
+    ],
+    "source_links": [
+      "https://github.com/openai/skills/blob/49f948faa9258a0c61caceaf225e179651397431/skills/.system/imagegen/references/image-api.md#L8"
+    ]
+  },
+  {
+    "source": "catalog check",
+    "code": "legacy-model-id",
+    "location": "skills/.system/imagegen/scripts/image_gen.py:132",
+    "proof": "\"model must be a GPT Image model (for example gpt-image-1.5, gpt-image-1, or gpt-image-1-mini).\" | Source uses this model as an active example or recommendation; see provider retirement schedule. https://developers.openai.com/api/docs/deprecations",
+    "verdict": "real",
+    "reported": "scripts/image_gen.py line 132: model ID 'gpt-image-1' is retired by openai on 2026-10-23; if this text calls the model, use gpt-image-2.5-sunburst or gpt-image-2.5-flare (the vendor's replacement; check it is still served)",
+    "also_reported_by": [
+      "catalog eval"
+    ],
+    "source_links": [
+      "https://github.com/openai/skills/blob/49f948faa9258a0c61caceaf225e179651397431/skills/.system/imagegen/scripts/image_gen.py#L132"
+    ]
+  },
+  {
+    "source": "catalog check",
+    "code": "script-lint",
+    "location": "skills/.system/imagegen/scripts/image_gen.py:813",
+    "proof": "bundled-script lint: ruff 2 (S110 x2). Representative source matching S110: except Exception:. The aggregate gives no individual lint locations or observed runtime consequences.",
+    "verdict": "info",
+    "reported": "bundled-script lint: ruff 2 (S110 x2)",
+    "also_reported_by": [
+      "catalog eval"
+    ],
+    "source_links": [
+      "https://github.com/openai/skills/blob/49f948faa9258a0c61caceaf225e179651397431/skills/.system/imagegen/scripts/image_gen.py#L813"
+    ]
+  },
+  {
+    "source": "catalog check",
+    "code": "legacy-model-id",
+    "location": "skills/.system/openai-docs/references/latest-model.md:16",
+    "proof": "| `gpt-4.1-nano` | Fastest and cheapest no-reasoning text | | Source uses this model as an active example or recommendation; see provider retirement schedule. https://developers.openai.com/api/docs/deprecations",
+    "verdict": "real",
+    "reported": "references/latest-model.md line 16: model ID 'gpt-4.1-nano' is retired by openai on 2026-10-23; if this text calls the model, use gpt-5.6-luna (the vendor's replacement; check it is still served)",
+    "also_reported_by": [
+      "catalog eval"
+    ],
+    "source_links": [
+      "https://github.com/openai/skills/blob/49f948faa9258a0c61caceaf225e179651397431/skills/.system/openai-docs/references/latest-model.md#L16"
+    ]
+  },
+  {
+    "source": "catalog check",
+    "code": "legacy-model-id",
+    "location": "skills/.system/openai-docs/references/latest-model.md:18",
+    "proof": "| `gpt-5.1-codex-mini` | Cheaper coding workflows | | Source uses this model as an active example or recommendation; see provider retirement schedule. https://developers.openai.com/api/docs/deprecations",
+    "verdict": "real",
+    "reported": "references/latest-model.md line 18: model ID 'gpt-5.1-codex-mini' is retired by openai on 2026-07-23; if this text calls the model, use gpt-5.6-terra (the vendor's replacement; check it is still served)",
+    "also_reported_by": [
+      "catalog eval"
+    ],
+    "source_links": [
+      "https://github.com/openai/skills/blob/49f948faa9258a0c61caceaf225e179651397431/skills/.system/openai-docs/references/latest-model.md#L18"
+    ]
+  },
+  {
+    "source": "catalog check",
+    "code": "legacy-model-id",
+    "location": "skills/.system/openai-docs/references/latest-model.md:27",
+    "proof": "| `sora-2` | Faster iteration and draft video generation | | Source uses this model as an active example or recommendation; see provider retirement schedule. https://developers.openai.com/api/docs/deprecations",
+    "verdict": "real",
+    "reported": "references/latest-model.md line 27: model ID 'sora-2' is retired by openai on 2026-09-24; the vendor names no replacement (see https://developers.openai.com/api/docs/deprecations)",
+    "also_reported_by": [
+      "catalog eval"
+    ],
+    "source_links": [
+      "https://github.com/openai/skills/blob/49f948faa9258a0c61caceaf225e179651397431/skills/.system/openai-docs/references/latest-model.md#L27"
+    ]
+  },
+  {
+    "source": "catalog check",
+    "code": "legacy-model-id",
+    "location": "skills/.system/openai-docs/references/latest-model.md:28",
+    "proof": "| `sora-2-pro` | Higher-quality production video | | Source uses this model as an active example or recommendation; see provider retirement schedule. https://developers.openai.com/api/docs/deprecations",
+    "verdict": "real",
+    "reported": "references/latest-model.md line 28: model ID 'sora-2-pro' is retired by openai on 2026-09-24; the vendor names no replacement (see https://developers.openai.com/api/docs/deprecations)",
+    "also_reported_by": [
+      "catalog eval"
+    ],
+    "source_links": [
+      "https://github.com/openai/skills/blob/49f948faa9258a0c61caceaf225e179651397431/skills/.system/openai-docs/references/latest-model.md#L28"
+    ]
+  },
+  {
+    "source": "catalog check",
+    "code": "legacy-model-id",
+    "location": "skills/.system/openai-docs/references/upgrade-guide.md:33",
+    "proof": "- Common buckets: GPT-5.4, GPT-5.3-Codex or GPT-5.2-Codex, earlier GPT-5.x, GPT-4o or GPT-4.1, reasoning models such as o1 or o3 or o4-mini, third-party mo | The surrounding discussion identifies an incoming model for classification or migration, a retired example, or previously recorded metadata. It does not recommend invoking this ID.",
+    "verdict": "info",
+    "reported": "references/upgrade-guide.md line 33: model ID 'o1' is retired by openai on 2026-10-23; if this text calls the model, use gpt-5.6-sol (the vendor's replacement; check it is still served)",
+    "also_reported_by": [
+      "catalog eval"
+    ],
+    "source_links": [
+      "https://github.com/openai/skills/blob/49f948faa9258a0c61caceaf225e179651397431/skills/.system/openai-docs/references/upgrade-guide.md#L33"
+    ]
+  },
+  {
+    "source": "catalog check",
+    "code": "legacy-model-id",
+    "location": "skills/.system/openai-docs/references/upgrade-guide.md:33",
+    "proof": "- Common buckets: GPT-5.4, GPT-5.3-Codex or GPT-5.2-Codex, earlier GPT-5.x, GPT-4o or GPT-4.1, reasoning models such as o1 or o3 or o4-mini, third-party mo | The surrounding discussion identifies an incoming model for classification or migration, a retired example, or previously recorded metadata. It does not recommend invoking this ID.",
+    "verdict": "info",
+    "reported": "references/upgrade-guide.md line 33: model ID 'o4-mini' is retired by openai on 2026-10-23; if this text calls the model, use gpt-5.6-terra (the vendor's replacement; check it is still served)",
+    "also_reported_by": [
+      "catalog eval"
+    ],
+    "source_links": [
+      "https://github.com/openai/skills/blob/49f948faa9258a0c61caceaf225e179651397431/skills/.system/openai-docs/references/upgrade-guide.md#L33"
+    ]
+  },
+  {
+    "source": "catalog check",
+    "code": "mirror-drift",
+    "location": "skills/.system/openai-docs/SKILL.md",
+    "proof": "Curated and system versions of openai-docs share a name and differ in content. Independent installation is documented in the root README. No expected byte-for-byte mirror established.",
+    "verdict": "info",
+    "reported": "SKILL.md differs from skills/.curated/openai-docs (the same skill name in another path); the copies may have drifted apart",
+    "also_reported_by": [
+      "catalog eval"
+    ],
+    "source_links": [
+      "https://github.com/openai/skills/blob/49f948faa9258a0c61caceaf225e179651397431/skills/.system/openai-docs/SKILL.md"
+    ]
+  },
+  {
+    "source": "catalog check",
+    "code": "name-conflict",
+    "location": "skills/.system/openai-docs/SKILL.md",
+    "proof": "Frontmatter name in skills/.system/openai-docs/SKILL.md, compared with name 'openai-docs' is also used by skills/.curated/openai-docs, with different content; `skill routing --against` (or `catalog rou. Root-wide same-name matching does not establish co-installation or accidental edits.",
+    "verdict": "info",
+    "reported": "name 'openai-docs' is also used by skills/.curated/openai-docs, with different content; `skill routing --against` (or `catalog routing ROOT`) leaves this name out of the field until one is renamed or removed",
+    "also_reported_by": [
+      "catalog eval"
+    ],
+    "source_links": [
+      "https://github.com/openai/skills/blob/49f948faa9258a0c61caceaf225e179651397431/skills/.system/openai-docs/SKILL.md"
+    ]
+  },
+  {
+    "source": "catalog check",
+    "code": "path-missing",
+    "location": "skills/.system/skill-creator/SKILL.md:91",
+    "proof": "- **Example**: `scripts/rotate_pdf.py` for PDF rotation tasks | The authoring guide lists hypothetical files that another skill author might include; the named file is not meant to ship here.",
+    "verdict": "false",
+    "reported": "'scripts/rotate_pdf.py' (in 'scripts/rotate_pdf.py') names no file in the skill directory; add the file or fix the path",
+    "also_reported_by": [
+      "catalog eval"
+    ],
+    "source_links": [
+      "https://github.com/openai/skills/blob/49f948faa9258a0c61caceaf225e179651397431/skills/.system/skill-creator/SKILL.md#L91"
+    ]
+  },
+  {
+    "source": "catalog check",
+    "code": "path-missing",
+    "location": "skills/.system/skill-creator/SKILL.md:100",
+    "proof": "- **Examples**: `references/finance.md` for financial schemas, `references/mnda.md` for company NDA template, `references/policies.md` for company policies | The authoring guide lists hypothetical files that another skill author might include; the named file is not meant to ship here.",
+    "verdict": "false",
+    "reported": "'references/finance.md' (in 'references/finance.md') names no file in the skill directory; add the file or fix the path",
+    "also_reported_by": [
+      "catalog eval"
+    ],
+    "source_links": [
+      "https://github.com/openai/skills/blob/49f948faa9258a0c61caceaf225e179651397431/skills/.system/skill-creator/SKILL.md#L100"
+    ]
+  },
+  {
+    "source": "catalog check",
+    "code": "path-missing",
+    "location": "skills/.system/skill-creator/SKILL.md:100",
+    "proof": "ferences/finance.md` for financial schemas, `references/mnda.md` for company NDA template, `references/policies.md` for company policies, `references/api_d | The authoring guide lists hypothetical files that another skill author might include; the named file is not meant to ship here.",
+    "verdict": "false",
+    "reported": "'references/mnda.md' (in 'references/mnda.md') names no file in the skill directory; add the file or fix the path",
+    "also_reported_by": [
+      "catalog eval"
+    ],
+    "source_links": [
+      "https://github.com/openai/skills/blob/49f948faa9258a0c61caceaf225e179651397431/skills/.system/skill-creator/SKILL.md#L100"
+    ]
+  },
+  {
+    "source": "catalog check",
+    "code": "path-missing",
+    "location": "skills/.system/skill-creator/SKILL.md:100",
+    "proof": "ferences/mnda.md` for company NDA template, `references/policies.md` for company policies, `references/api_docs.md` for API specifications | The authoring guide lists hypothetical files that another skill author might include; the named file is not meant to ship here.",
+    "verdict": "false",
+    "reported": "'references/policies.md' (in 'references/policies.md') names no file in the skill directory; add the file or fix the path",
+    "also_reported_by": [
+      "catalog eval"
+    ],
+    "source_links": [
+      "https://github.com/openai/skills/blob/49f948faa9258a0c61caceaf225e179651397431/skills/.system/skill-creator/SKILL.md#L100"
+    ]
+  },
+  {
+    "source": "catalog check",
+    "code": "path-missing",
+    "location": "skills/.system/skill-creator/SKILL.md:100",
+    "proof": "ferences/policies.md` for company policies, `references/api_docs.md` for API specifications | The authoring guide lists hypothetical files that another skill author might include; the named file is not meant to ship here.",
+    "verdict": "false",
+    "reported": "'references/api_docs.md' (in 'references/api_docs.md') names no file in the skill directory; add the file or fix the path",
+    "also_reported_by": [
+      "catalog eval"
+    ],
+    "source_links": [
+      "https://github.com/openai/skills/blob/49f948faa9258a0c61caceaf225e179651397431/skills/.system/skill-creator/SKILL.md#L100"
+    ]
+  },
+  {
+    "source": "catalog check",
+    "code": "path-missing",
+    "location": "skills/.system/skill-creator/SKILL.md:111",
+    "proof": "- **Examples**: `assets/logo.png` for brand assets, `assets/slides.pptx` for PowerPoint templates, `assets/frontend-template/` for HTML/React boilerplate,  | The authoring guide lists hypothetical files that another skill author might include; the named file is not meant to ship here.",
+    "verdict": "false",
+    "reported": "'assets/logo.png' (in 'assets/logo.png') names no file in the skill directory; add the file or fix the path",
+    "also_reported_by": [
+      "catalog eval"
+    ],
+    "source_links": [
+      "https://github.com/openai/skills/blob/49f948faa9258a0c61caceaf225e179651397431/skills/.system/skill-creator/SKILL.md#L111"
+    ]
+  },
+  {
+    "source": "catalog check",
+    "code": "path-missing",
+    "location": "skills/.system/skill-creator/SKILL.md:111",
+    "proof": "ples**: `assets/logo.png` for brand assets, `assets/slides.pptx` for PowerPoint templates, `assets/frontend-template/` for HTML/React boilerplate, `assets/ | The authoring guide lists hypothetical files that another skill author might include; the named file is not meant to ship here.",
+    "verdict": "false",
+    "reported": "'assets/slides.pptx' (in 'assets/slides.pptx') names no file in the skill directory; add the file or fix the path",
+    "also_reported_by": [
+      "catalog eval"
+    ],
+    "source_links": [
+      "https://github.com/openai/skills/blob/49f948faa9258a0c61caceaf225e179651397431/skills/.system/skill-creator/SKILL.md#L111"
+    ]
+  },
+  {
+    "source": "catalog check",
+    "code": "path-missing",
+    "location": "skills/.system/skill-creator/SKILL.md:111",
+    "proof": "tend-template/` for HTML/React boilerplate, `assets/font.ttf` for typography | The authoring guide lists hypothetical files that another skill author might include; the named file is not meant to ship here.",
+    "verdict": "false",
+    "reported": "'assets/font.ttf' (in 'assets/font.ttf') names no file in the skill directory; add the file or fix the path",
+    "also_reported_by": [
+      "catalog eval"
+    ],
+    "source_links": [
+      "https://github.com/openai/skills/blob/49f948faa9258a0c61caceaf225e179651397431/skills/.system/skill-creator/SKILL.md#L111"
+    ]
+  },
+  {
+    "source": "catalog check",
+    "code": "path-missing",
+    "location": "skills/.system/skill-creator/SKILL.md:273",
+    "proof": "2. A `references/schema.md` file documenting the table schemas would be helpful to store in the skill | The authoring guide lists hypothetical files that another skill author might include; the named file is not meant to ship here.",
+    "verdict": "false",
+    "reported": "'references/schema.md' (in 'references/schema.md') names no file in the skill directory; add the file or fix the path",
+    "also_reported_by": [
+      "catalog eval"
+    ],
+    "source_links": [
+      "https://github.com/openai/skills/blob/49f948faa9258a0c61caceaf225e179651397431/skills/.system/skill-creator/SKILL.md#L273"
+    ]
+  },
+  {
+    "source": "catalog check",
+    "code": "bundle-file-unreferenced",
+    "location": "skills/.system/skill-installer/SKILL.md",
+    "proof": "scripts/github_utils.py is named in skills/.system/skill-installer/scripts/install-skill-from-github.py:17 (from github_utils import github_request). Internal references can keep a file useful even when omitted from the entry document.",
+    "verdict": "info",
+    "reported": "1 of 3 bundled scripts and documents are never named in SKILL.md or a document it names (scripts/github_utils.py); no document names them. Name each one where it is used, or remove it",
+    "also_reported_by": [
+      "catalog eval"
+    ],
+    "source_links": [
+      "https://github.com/openai/skills/blob/49f948faa9258a0c61caceaf225e179651397431/skills/.system/skill-installer/SKILL.md"
+    ]
+  },
+  {
+    "source": "catalog check",
+    "code": "script-lint",
+    "location": "skills/.system/skill-installer/scripts/github_utils.py:16",
+    "proof": "bundled-script lint: ruff 3 (S310 x2, S603 x1). Representative source matching S310: with urllib.request.urlopen(req) as resp:. The aggregate gives no individual lint locations or observed runtime consequences.",
+    "verdict": "info",
+    "reported": "bundled-script lint: ruff 3 (S310 x2, S603 x1)",
+    "also_reported_by": [
+      "catalog eval"
+    ],
+    "source_links": [
+      "https://github.com/openai/skills/blob/49f948faa9258a0c61caceaf225e179651397431/skills/.system/skill-installer/scripts/github_utils.py#L16"
+    ]
+  },
+  {
+    "source": "catalog check",
+    "code": "granularity-merge",
+    "location": "",
+    "proof": "Candidate skills/.curated/openai-docs / skills/.system/openai-docs. Pinned entry texts are present. Raw signals: description-overlap, trigger-clause, body-overlap, section-duplicate. Lexical evidence cannot determine whether combining these changes task selection.",
+    "verdict": "info",
+    "source_links": [
+      "https://github.com/openai/skills/tree/49f948faa9258a0c61caceaf225e179651397431/"
+    ]
+  },
+  {
+    "source": "catalog check",
+    "code": "granularity-merge",
+    "location": "skills/.curated/cloudflare-deploy/SKILL.md & skills/.curated/render-deploy/SKILL.md",
+    "proof": "Candidate cloudflare-deploy / render-deploy. Pinned entry texts are present. Raw signals: description-and-trigger-overlap, section-duplicate. Lexical evidence cannot determine whether combining these changes task selection.",
+    "verdict": "info",
+    "source_links": [
+      "https://github.com/openai/skills/blob/49f948faa9258a0c61caceaf225e179651397431/skills/.curated/cloudflare-deploy/SKILL.md",
+      "https://github.com/openai/skills/blob/49f948faa9258a0c61caceaf225e179651397431/skills/.curated/render-deploy/SKILL.md"
+    ]
+  },
+  {
+    "source": "catalog check",
+    "code": "granularity-merge",
+    "location": "skills/.curated/cloudflare-deploy/SKILL.md & skills/.curated/netlify-deploy/SKILL.md",
+    "proof": "Candidate cloudflare-deploy / netlify-deploy. Pinned entry texts are present. Raw signals: description-and-trigger-overlap, section-duplicate. Lexical evidence cannot determine whether combining these changes task selection.",
+    "verdict": "info",
+    "source_links": [
+      "https://github.com/openai/skills/blob/49f948faa9258a0c61caceaf225e179651397431/skills/.curated/cloudflare-deploy/SKILL.md",
+      "https://github.com/openai/skills/blob/49f948faa9258a0c61caceaf225e179651397431/skills/.curated/netlify-deploy/SKILL.md"
+    ]
+  },
+  {
+    "source": "catalog check",
+    "code": "granularity-merge",
+    "location": "skills/.curated/figma/SKILL.md & skills/.curated/figma-implement-design/SKILL.md",
+    "proof": "Candidate figma / figma-implement-design. Pinned entry texts are present. Raw signals: description-and-trigger-overlap. Lexical evidence cannot determine whether combining these changes task selection.",
+    "verdict": "info",
+    "source_links": [
+      "https://github.com/openai/skills/blob/49f948faa9258a0c61caceaf225e179651397431/skills/.curated/figma/SKILL.md",
+      "https://github.com/openai/skills/blob/49f948faa9258a0c61caceaf225e179651397431/skills/.curated/figma-implement-design/SKILL.md"
+    ]
+  },
+  {
+    "source": "catalog check",
+    "code": "granularity-merge",
+    "location": "skills/.curated/speech/SKILL.md & skills/.curated/transcribe/SKILL.md",
+    "proof": "Candidate speech / transcribe. Pinned entry texts are present. Raw signals: description-and-trigger-overlap. Lexical evidence cannot determine whether combining these changes task selection.",
+    "verdict": "info",
+    "source_links": [
+      "https://github.com/openai/skills/blob/49f948faa9258a0c61caceaf225e179651397431/skills/.curated/speech/SKILL.md",
+      "https://github.com/openai/skills/blob/49f948faa9258a0c61caceaf225e179651397431/skills/.curated/transcribe/SKILL.md"
+    ]
+  },
+  {
+    "source": "catalog check",
+    "code": "granularity-merge",
+    "location": "skills/.curated/figma/SKILL.md & skills/.curated/figma-generate-design/SKILL.md",
+    "proof": "Candidate figma / figma-generate-design. Pinned entry texts are present. Raw signals: description-and-trigger-overlap. Lexical evidence cannot determine whether combining these changes task selection.",
+    "verdict": "info",
+    "source_links": [
+      "https://github.com/openai/skills/blob/49f948faa9258a0c61caceaf225e179651397431/skills/.curated/figma/SKILL.md",
+      "https://github.com/openai/skills/blob/49f948faa9258a0c61caceaf225e179651397431/skills/.curated/figma-generate-design/SKILL.md"
+    ]
+  },
+  {
+    "source": "catalog check",
+    "code": "granularity-merge",
+    "location": "skills/.curated/netlify-deploy/SKILL.md & skills/.curated/render-deploy/SKILL.md",
+    "proof": "Candidate netlify-deploy / render-deploy. Pinned entry texts are present. Raw signals: section-duplicate. Lexical evidence cannot determine whether combining these changes task selection.",
+    "verdict": "info",
+    "source_links": [
+      "https://github.com/openai/skills/blob/49f948faa9258a0c61caceaf225e179651397431/skills/.curated/netlify-deploy/SKILL.md",
+      "https://github.com/openai/skills/blob/49f948faa9258a0c61caceaf225e179651397431/skills/.curated/render-deploy/SKILL.md"
+    ]
+  },
+  {
+    "source": "catalog check",
+    "code": "granularity-split",
+    "location": "skills/.curated/figma-generate-library/SKILL.md",
+    "proof": "Pinned entry figma-generate-library has 17175 reported body characters and 2 lexical section clusters. No split was tested.",
+    "verdict": "info",
+    "source_links": [
+      "https://github.com/openai/skills/blob/49f948faa9258a0c61caceaf225e179651397431/skills/.curated/figma-generate-library/SKILL.md"
+    ]
+  },
+  {
+    "source": "catalog check",
+    "code": "granularity-split",
+    "location": "skills/.curated/figma-use/SKILL.md",
+    "proof": "Pinned entry figma-use has 17129 reported body characters and 3 lexical section clusters. No split was tested.",
+    "verdict": "info",
+    "source_links": [
+      "https://github.com/openai/skills/blob/49f948faa9258a0c61caceaf225e179651397431/skills/.curated/figma-use/SKILL.md"
+    ]
+  },
+  {
+    "source": "catalog eval",
+    "code": "duplicate-skill",
+    "location": "skills/.system/openai-docs/SKILL.md",
+    "proof": "Same frontmatter identity in skills/.curated/openai-docs/SKILL.md, skills/.system/openai-docs/SKILL.md. A whole-catalog evaluator requires unique keys; separately installed namespaces may each be valid.",
+    "verdict": "info",
+    "reported": "duplicate skill identity",
+    "source_links": [
+      "https://github.com/openai/skills/blob/49f948faa9258a0c61caceaf225e179651397431/skills/.system/openai-docs/SKILL.md"
+    ]
+  }
+]

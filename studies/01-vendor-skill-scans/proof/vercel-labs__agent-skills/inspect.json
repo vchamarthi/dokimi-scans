@@ -1,0 +1,298 @@
+{
+  "schema_version": "cli_output.v1",
+  "kind": "repo inspect",
+  "run_id": "20261202T220128Z-21a1a0e1",
+  "status": "complete",
+  "verdict": null,
+  "reason": null,
+  "error": null,
+  "summary": {
+    "dokimi_version": "0.2.0"
+  },
+  "subjects": [],
+  "artifacts": null,
+  "cost": {
+    "spent_usd": 0.0,
+    "cap_usd": null,
+    "remaining_usd": null,
+    "estimate_kind": null,
+    "calls": 0,
+    "priced": null
+  },
+  "limits": [],
+  "next": [
+    {
+      "argv": [
+        "dokimi",
+        "repo",
+        "budget",
+        "/tmp/task5/vercel-labs__agent-skills"
+      ],
+      "why": "Count the characters of guidance this source loads at the start of a session.",
+      "spends": false,
+      "est_usd": 0,
+      "kind": "sequence"
+    }
+  ],
+  "data": {
+    "schema_version": "repo_environment.v1",
+    "run_id": "20261202T220128Z-21a1a0e1",
+    "dokimi_version": "0.2.0",
+    "repo": {
+      "tree": "/tmp/task5/vercel-labs__agent-skills",
+      "sha": null
+    },
+    "instructions": [
+      {
+        "path": "AGENTS.md",
+        "harnesses": [
+          "codex",
+          "github-copilot",
+          "cursor",
+          "windsurf",
+          "cline",
+          "generic"
+        ],
+        "scope": "root",
+        "activation": "always",
+        "directory": null,
+        "mode": null,
+        "legacy": false,
+        "local_private": false,
+        "size_bytes": 3367,
+        "notes": []
+      },
+      {
+        "path": "CLAUDE.md",
+        "harnesses": [
+          "claude-code",
+          "github-copilot"
+        ],
+        "scope": "root",
+        "activation": "always",
+        "directory": null,
+        "mode": null,
+        "legacy": false,
+        "local_private": false,
+        "size_bytes": 3367,
+        "notes": []
+      },
+      {
+        "path": "skills/composition-patterns/AGENTS.md",
+        "harnesses": [
+          "codex",
+          "github-copilot",
+          "cursor",
+          "windsurf",
+          "cline",
+          "generic"
+        ],
+        "scope": "path-specific",
+        "activation": "path-scoped",
+        "directory": "skills/composition-patterns",
+        "mode": null,
+        "legacy": false,
+        "local_private": false,
+        "size_bytes": 22627,
+        "notes": []
+      },
+      {
+        "path": "skills/react-best-practices/AGENTS.md",
+        "harnesses": [
+          "codex",
+          "github-copilot",
+          "cursor",
+          "windsurf",
+          "cline",
+          "generic"
+        ],
+        "scope": "path-specific",
+        "activation": "path-scoped",
+        "directory": "skills/react-best-practices",
+        "mode": null,
+        "legacy": false,
+        "local_private": false,
+        "size_bytes": 108261,
+        "notes": []
+      },
+      {
+        "path": "skills/react-native-skills/AGENTS.md",
+        "harnesses": [
+          "codex",
+          "github-copilot",
+          "cursor",
+          "windsurf",
+          "cline",
+          "generic"
+        ],
+        "scope": "path-specific",
+        "activation": "path-scoped",
+        "directory": "skills/react-native-skills",
+        "mode": null,
+        "legacy": false,
+        "local_private": false,
+        "size_bytes": 73771,
+        "notes": []
+      },
+      {
+        "path": "skills/react-view-transitions/AGENTS.md",
+        "harnesses": [
+          "codex",
+          "github-copilot",
+          "cursor",
+          "windsurf",
+          "cline",
+          "generic"
+        ],
+        "scope": "path-specific",
+        "activation": "path-scoped",
+        "directory": "skills/react-view-transitions",
+        "mode": null,
+        "legacy": false,
+        "local_private": false,
+        "size_bytes": 59088,
+        "notes": []
+      },
+      {
+        "path": "skills/vercel-optimize/AGENTS.md",
+        "harnesses": [
+          "codex",
+          "github-copilot",
+          "cursor",
+          "windsurf",
+          "cline",
+          "generic"
+        ],
+        "scope": "path-specific",
+        "activation": "path-scoped",
+        "directory": "skills/vercel-optimize",
+        "mode": null,
+        "legacy": false,
+        "local_private": false,
+        "size_bytes": 1964,
+        "notes": []
+      }
+    ],
+    "checks": [
+      {
+        "ecosystem": "node",
+        "kind": "build",
+        "basis": "declared",
+        "directory": "packages/react-best-practices-build",
+        "evidence": "packages/react-best-practices-build/package.json",
+        "name": "build"
+      },
+      {
+        "ecosystem": "node",
+        "kind": "test",
+        "basis": "declared",
+        "directory": "packages/vercel-optimize-tests",
+        "evidence": "packages/vercel-optimize-tests/package.json",
+        "name": "test"
+      }
+    ],
+    "capabilities": [],
+    "scripts": [],
+    "hook_risks": [],
+    "files": {
+      "files": 445,
+      "bytes": 7673226,
+      "generated": {
+        "files": 51,
+        "bytes": 5503311
+      },
+      "minified": [],
+      "test_files": 66,
+      "large_threshold_bytes": 100000,
+      "large": [
+        {
+          "path": "skills/react-best-practices/AGENTS.md",
+          "bytes": 108261
+        }
+      ]
+    },
+    "findings": [
+      {
+        "id": "checks.lint.missing",
+        "rule": "checks.lint.missing",
+        "severity": "warning",
+        "confidence": "medium",
+        "stages": [
+          "verify"
+        ],
+        "path": null,
+        "why": "no lint script, target, config or pre-commit hook found"
+      },
+      {
+        "id": "checks.typecheck.missing",
+        "rule": "checks.typecheck.missing",
+        "severity": "info",
+        "confidence": "low",
+        "stages": [
+          "verify"
+        ],
+        "path": null,
+        "why": "node code, no type-check script or config found"
+      },
+      {
+        "id": "files.large:skills/react-best-practices/AGENTS.md",
+        "rule": "files.large",
+        "severity": "info",
+        "confidence": "high",
+        "stages": [
+          "navigate",
+          "edit"
+        ],
+        "path": "skills/react-best-practices/AGENTS.md",
+        "why": "108261 bytes"
+      }
+    ],
+    "counts": {
+      "error": 0,
+      "warning": 1,
+      "info": 2
+    },
+    "stages": [
+      {
+        "stage": "orient",
+        "status": "no_known_blocker",
+        "findings": []
+      },
+      {
+        "stage": "bootstrap",
+        "status": "no_known_blocker",
+        "findings": []
+      },
+      {
+        "stage": "navigate",
+        "status": "no_known_blocker",
+        "findings": []
+      },
+      {
+        "stage": "edit",
+        "status": "no_known_blocker",
+        "findings": []
+      },
+      {
+        "stage": "verify",
+        "status": "attention",
+        "findings": [
+          "checks.lint.missing"
+        ]
+      },
+      {
+        "stage": "deploy",
+        "status": "no_known_blocker",
+        "findings": []
+      }
+    ],
+    "risk": "low",
+    "not_observed": [
+      "whether the commands found run and pass",
+      "CI secrets, runners and required checks",
+      "network access and credentials in the agent's environment",
+      "which instruction files a given harness version loads (measure with `repo reach`)",
+      "how a change is reviewed and merged (branch protection, required reviews)"
+    ]
+  }
+}

@@ -1,0 +1,165 @@
+{
+  "schema_version": "cli_output.v1",
+  "kind": "repo scan",
+  "run_id": "20261202T220721Z-73d5dc91",
+  "status": "complete",
+  "verdict": null,
+  "reason": null,
+  "error": null,
+  "summary": {
+    "dokimi_version": "0.2.0",
+    "claims": {
+      "ok": 0,
+      "unresolved": 1,
+      "fail": 1,
+      "total": 2
+    },
+    "files": 1,
+    "adapters": "none"
+  },
+  "subjects": [
+    {
+      "subject": "agentsmd/AGENTS.md",
+      "verdict": null,
+      "findings": [
+        {
+          "level": "warn",
+          "code": "fail",
+          "message": "path: `scripts/example.py`: scripts/ exists but scripts/example.py does not",
+          "file": "agentsmd/AGENTS.md",
+          "line": 51
+        },
+        {
+          "level": "warn",
+          "code": "scan-warning",
+          "message": "guidance glob matches no file: **/CLAUDE.md",
+          "file": null,
+          "line": null
+        },
+        {
+          "level": "warn",
+          "code": "scan-warning",
+          "message": "guidance glob matches no file: .github/copilot-instructions.md",
+          "file": null,
+          "line": null
+        },
+        {
+          "level": "warn",
+          "code": "scan-warning",
+          "message": "guidance glob matches no file: .github/instructions/*.md",
+          "file": null,
+          "line": null
+        }
+      ]
+    }
+  ],
+  "artifacts": null,
+  "cost": {
+    "spent_usd": 0.0,
+    "cap_usd": null,
+    "remaining_usd": null,
+    "estimate_kind": null,
+    "calls": 0,
+    "priced": null
+  },
+  "limits": [],
+  "next": [
+    {
+      "argv": [
+        "dokimi",
+        "repo",
+        "budget",
+        "/tmp/task5/huggingface__skills"
+      ],
+      "why": "Count the characters of guidance this source loads at the start of a session.",
+      "spends": false,
+      "est_usd": 0,
+      "kind": "sequence"
+    }
+  ],
+  "data": {
+    "schema_version": "repo_readiness.v1",
+    "run_id": "20261202T220721Z-73d5dc91",
+    "dokimi_version": "0.2.0",
+    "repo": {
+      "id": "huggingface__skills",
+      "tree": "/tmp/task5/huggingface__skills",
+      "sha": null,
+      "manifest": "<default>"
+    },
+    "files": [
+      "agentsmd/AGENTS.md"
+    ],
+    "adapters": [],
+    "adapters_detected": true,
+    "counts": {
+      "ok": 0,
+      "unresolved": 1,
+      "fail": 1,
+      "total": 2
+    },
+    "by_source": {
+      "framework": {
+        "ok": 0,
+        "unresolved": 1,
+        "fail": 1,
+        "total": 2
+      },
+      "repository": null
+    },
+    "by_kind": {
+      "path": {
+        "ok": 0,
+        "unresolved": 1,
+        "fail": 1,
+        "total": 2
+      }
+    },
+    "by_file": {
+      "agentsmd/AGENTS.md": {
+        "ok": 0,
+        "unresolved": 1,
+        "fail": 1,
+        "total": 2
+      }
+    },
+    "static": null,
+    "typecheck": null,
+    "warnings": [
+      "guidance glob matches no file: **/CLAUDE.md",
+      "guidance glob matches no file: .github/copilot-instructions.md",
+      "guidance glob matches no file: .github/instructions/*.md"
+    ],
+    "incomplete": false,
+    "incomplete_reasons": [],
+    "scan_config": {
+      "source": null,
+      "identifiers": "unresolved",
+      "identifiers_demoted": 0,
+      "ignore": [],
+      "errors": []
+    },
+    "claims": [
+      {
+        "file": "agentsmd/AGENTS.md",
+        "line": 51,
+        "kind": "path",
+        "claim": "scripts/example.py",
+        "status": "fail",
+        "why": "scripts/ exists but scripts/example.py does not",
+        "ctx": "Paths referenced within SKILL folders are relative to that SKILL. For example the hf-datasets `scripts/example.py` would be referenced as `hf-datasets/scripts/example.py`.",
+        "source": "framework"
+      },
+      {
+        "file": "agentsmd/AGENTS.md",
+        "line": 51,
+        "kind": "path",
+        "claim": "hf-datasets/scripts/example.py",
+        "status": "unresolved",
+        "why": "tried hf-datasets/scripts/example.py, agentsmd/hf-datasets/scripts/example.py",
+        "ctx": "Paths referenced within SKILL folders are relative to that SKILL. For example the hf-datasets `scripts/example.py` would be referenced as `hf-datasets/scripts/example.py`.",
+        "source": "framework"
+      }
+    ]
+  }
+}

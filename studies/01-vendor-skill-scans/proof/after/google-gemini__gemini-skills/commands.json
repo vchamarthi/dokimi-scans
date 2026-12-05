@@ -1,0 +1,94 @@
+{
+  "source": "c4d0c62c1240e08a90546186bf320600ab6a039a",
+  "dokimi": "4dcb4d341e2c91b457bfb9b3483520ff87ee7a38",
+  "cwd": "/tmp/source/dokimi",
+  "commands": [
+    {
+      "check": "scan",
+      "argv": [
+        "python",
+        "cli.py",
+        "repo",
+        "scan",
+        "/tmp/task5/google-gemini__gemini-skills",
+        "--json"
+      ],
+      "exit": 0,
+      "seconds": 0.382
+    },
+    {
+      "check": "inspect",
+      "argv": [
+        "python",
+        "cli.py",
+        "repo",
+        "inspect",
+        "/tmp/task5/google-gemini__gemini-skills",
+        "--json"
+      ],
+      "exit": 0,
+      "seconds": 0.353
+    },
+    {
+      "check": "budget",
+      "argv": [
+        "python",
+        "cli.py",
+        "repo",
+        "budget",
+        "/tmp/task5/google-gemini__gemini-skills",
+        "--json"
+      ],
+      "exit": 0,
+      "seconds": 0.342
+    },
+    {
+      "check": "formats",
+      "argv": [
+        "python",
+        "cli.py",
+        "catalog",
+        "formats",
+        "--root",
+        "/tmp/task5/google-gemini__gemini-skills",
+        "--json"
+      ],
+      "exit": 0,
+      "seconds": 0.338
+    },
+    {
+      "check": "check",
+      "argv": [
+        "python",
+        "cli.py",
+        "catalog",
+        "check",
+        "--root",
+        "/tmp/task5/google-gemini__gemini-skills",
+        "--kind",
+        "skills",
+        "--strict",
+        "--json"
+      ],
+      "exit": 0,
+      "seconds": 0.81
+    },
+    {
+      "check": "eval",
+      "argv": [
+        "python",
+        "cli.py",
+        "catalog",
+        "eval",
+        "/tmp/task5/google-gemini__gemini-skills",
+        "--tier",
+        "static",
+        "--out-dir",
+        "/tmp/evidence/google-gemini__gemini-skills/evaluation",
+        "--json"
+      ],
+      "exit": 0,
+      "seconds": 0.825
+    }
+  ]
+}

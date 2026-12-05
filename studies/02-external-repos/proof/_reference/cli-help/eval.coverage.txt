@@ -1,0 +1,15 @@
+usage: dokimi eval coverage [-h] --graph GRAPH [--out OUT] [--min [METRIC=]X]
+                            evals
+
+positional arguments:
+  evals             evals.json, a skill directory (evals/evals.json) or a
+                    tasks root
+
+options:
+  -h, --help        show this help message and exit
+  --graph GRAPH     need_graph.v1 file (a novelty need graph is valid as
+                    written)
+  --out OUT         Write the eval_coverage.v1 artifact here
+  --min [METRIC=]X  Exit 1 when a coverage figure is below X (0-1) or n/a (the
+                    graph has no node of that class); METRIC is weighted
+                    (default), core_rare_critical or rare_critical. Repeatable

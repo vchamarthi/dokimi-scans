@@ -1,0 +1,13 @@
+claude-code 2.1.333  model=haiku  cost=$0.0044
+  [0] cwd=.
+  [1] cwd=.github
+  [2] cwd=.github/instructions
+  [3] read=.github
+  [4] read=.github/instructions
+                                                  0  1  2  3  4
+.github/copilot-instructions.md                   .  .  .  .  .
+.github/instructions/uxl-skills.instructions.md   .  .  .  .  .
+AGENTS.md                                         .  .  .  .  .
+CLAUDE.md                                         L  L  L  L  L
+L loaded  T truncated  F fetched (after a tool read)  . not loaded  E error
+wrote <lab>/uxl-skills/runs/B1-reach-claude-haiku__20261201T221617Z/out/reach.json

@@ -1,0 +1,1972 @@
+{
+  "schema_version": "catalog_eval.v1",
+  "run_id": "20261202T220330Z-4fa59735",
+  "dokimi_version": "0.2.0",
+  "tier": "static",
+  "root": "/tmp/task5/openai__skills",
+  "catalog_digest": "a3574dc0a27d2bd32396a63cadd1dbbbd57d820986bd5f24ebd093d822aed7d5",
+  "selection": {
+    "mode": "all",
+    "changed_paths": [],
+    "selected": [
+      "aspnet-core",
+      "chatgpt-apps",
+      "cli-creator",
+      "cloudflare-deploy",
+      "define-goal",
+      "figma",
+      "figma-code-connect-components",
+      "figma-create-design-system-rules",
+      "figma-create-new-file",
+      "figma-generate-design",
+      "figma-generate-library",
+      "figma-implement-design",
+      "figma-use",
+      "gh-address-comments",
+      "gh-fix-ci",
+      "hatch-pet",
+      "imagegen",
+      "jupyter-notebook",
+      "linear",
+      "migrate-to-codex",
+      "netlify-deploy",
+      "notion-knowledge-capture",
+      "notion-meeting-intelligence",
+      "notion-research-documentation",
+      "notion-spec-to-implementation",
+      "openai-docs",
+      "pdf",
+      "playwright",
+      "playwright-interactive",
+      "plugin-creator",
+      "render-deploy",
+      "screenshot",
+      "security-best-practices",
+      "security-ownership-map",
+      "security-threat-model",
+      "sentry",
+      "skill-creator",
+      "skill-installer",
+      "speech",
+      "transcribe",
+      "vercel-deploy",
+      "winui-app",
+      "yeet"
+    ],
+    "reasons": {
+      "aspnet-core": [
+        "full catalog requested"
+      ],
+      "chatgpt-apps": [
+        "full catalog requested"
+      ],
+      "cli-creator": [
+        "full catalog requested"
+      ],
+      "cloudflare-deploy": [
+        "full catalog requested"
+      ],
+      "define-goal": [
+        "full catalog requested"
+      ],
+      "figma": [
+        "full catalog requested"
+      ],
+      "figma-code-connect-components": [
+        "full catalog requested"
+      ],
+      "figma-create-design-system-rules": [
+        "full catalog requested"
+      ],
+      "figma-create-new-file": [
+        "full catalog requested"
+      ],
+      "figma-generate-design": [
+        "full catalog requested"
+      ],
+      "figma-generate-library": [
+        "full catalog requested"
+      ],
+      "figma-implement-design": [
+        "full catalog requested"
+      ],
+      "figma-use": [
+        "full catalog requested"
+      ],
+      "gh-address-comments": [
+        "full catalog requested"
+      ],
+      "gh-fix-ci": [
+        "full catalog requested"
+      ],
+      "hatch-pet": [
+        "full catalog requested"
+      ],
+      "imagegen": [
+        "full catalog requested"
+      ],
+      "jupyter-notebook": [
+        "full catalog requested"
+      ],
+      "linear": [
+        "full catalog requested"
+      ],
+      "migrate-to-codex": [
+        "full catalog requested"
+      ],
+      "netlify-deploy": [
+        "full catalog requested"
+      ],
+      "notion-knowledge-capture": [
+        "full catalog requested"
+      ],
+      "notion-meeting-intelligence": [
+        "full catalog requested"
+      ],
+      "notion-research-documentation": [
+        "full catalog requested"
+      ],
+      "notion-spec-to-implementation": [
+        "full catalog requested"
+      ],
+      "openai-docs": [
+        "full catalog requested"
+      ],
+      "pdf": [
+        "full catalog requested"
+      ],
+      "playwright": [
+        "full catalog requested"
+      ],
+      "playwright-interactive": [
+        "full catalog requested"
+      ],
+      "plugin-creator": [
+        "full catalog requested"
+      ],
+      "render-deploy": [
+        "full catalog requested"
+      ],
+      "screenshot": [
+        "full catalog requested"
+      ],
+      "security-best-practices": [
+        "full catalog requested"
+      ],
+      "security-ownership-map": [
+        "full catalog requested"
+      ],
+      "security-threat-model": [
+        "full catalog requested"
+      ],
+      "sentry": [
+        "full catalog requested"
+      ],
+      "skill-creator": [
+        "full catalog requested"
+      ],
+      "skill-installer": [
+        "full catalog requested"
+      ],
+      "speech": [
+        "full catalog requested"
+      ],
+      "transcribe": [
+        "full catalog requested"
+      ],
+      "vercel-deploy": [
+        "full catalog requested"
+      ],
+      "winui-app": [
+        "full catalog requested"
+      ],
+      "yeet": [
+        "full catalog requested"
+      ]
+    },
+    "unclaimed": [],
+    "removed": []
+  },
+  "skills": [
+    {
+      "name": "aspnet-core",
+      "path": "skills/.curated/aspnet-core",
+      "bundle_digest": "66600049856cad9362448c20dbfff8c1358712f95f649674f22059ef58f432cb",
+      "checks": {
+        "status": "pass",
+        "findings": []
+      },
+      "evaluation": "no_tasks",
+      "evaluated_here": true,
+      "tasks": [],
+      "planned_tasks": [],
+      "evaluation_reason": "no loadable executable tasks owned by metadata.skill"
+    },
+    {
+      "name": "chatgpt-apps",
+      "path": "skills/.curated/chatgpt-apps",
+      "bundle_digest": "bbad7a4e9cacbeb6a276c45c570c9e5dfbe32a6acb29088f462ab2c71c2259a2",
+      "checks": {
+        "status": "pass",
+        "findings": []
+      },
+      "evaluation": "no_tasks",
+      "evaluated_here": true,
+      "tasks": [],
+      "planned_tasks": [],
+      "evaluation_reason": "no loadable executable tasks owned by metadata.skill"
+    },
+    {
+      "name": "cli-creator",
+      "path": "skills/.curated/cli-creator",
+      "bundle_digest": "141fa9f05d028a593d170ed3307548a6b3214db88e10a93641536f8d5204a525",
+      "checks": {
+        "status": "pass",
+        "findings": []
+      },
+      "evaluation": "no_tasks",
+      "evaluated_here": true,
+      "tasks": [],
+      "planned_tasks": [],
+      "evaluation_reason": "no loadable executable tasks owned by metadata.skill"
+    },
+    {
+      "name": "cloudflare-deploy",
+      "path": "skills/.curated/cloudflare-deploy",
+      "bundle_digest": "59f1f90a175ea2a8af8511cb19182db914e5e1650225c4f137af42ae32e9b75d",
+      "checks": {
+        "status": "pass",
+        "findings": [
+          {
+            "level": "warn",
+            "code": "install-unpinned",
+            "message": "34 installs name no version (npx wrangler, npm ai-gateway-provider, npm ai, ...); pin each as `pkg==1.2.3` (pip) or `pkg@1.2.3` (npm)",
+            "path": "skills/.curated/cloudflare-deploy"
+          },
+          {
+            "level": "warn",
+            "code": "legacy-model-id",
+            "message": "references/agents-sdk/README.md line 36: model ID 'gpt-4' is retired by openai on 2026-10-23; if this text calls the model, use gpt-5.6-sol (the vendor's replacement; check it is still served)",
+            "path": "skills/.curated/cloudflare-deploy"
+          },
+          {
+            "level": "warn",
+            "code": "legacy-model-id",
+            "message": "references/agents-sdk/api.md line 16: model ID 'gpt-4' is retired by openai on 2026-10-23; if this text calls the model, use gpt-5.6-sol (the vendor's replacement; check it is still served)",
+            "path": "skills/.curated/cloudflare-deploy"
+          },
+          {
+            "level": "warn",
+            "code": "legacy-model-id",
+            "message": "references/agents-sdk/gotchas.md line 26: model ID 'gpt-4' is retired by openai on 2026-10-23; if this text calls the model, use gpt-5.6-sol (the vendor's replacement; check it is still served)",
+            "path": "skills/.curated/cloudflare-deploy"
+          },
+          {
+            "level": "warn",
+            "code": "legacy-model-id",
+            "message": "references/agents-sdk/patterns.md line 16: model ID 'gpt-4' is retired by openai on 2026-10-23; if this text calls the model, use gpt-5.6-sol (the vendor's replacement; check it is still served)",
+            "path": "skills/.curated/cloudflare-deploy"
+          },
+          {
+            "level": "warn",
+            "code": "legacy-model-id",
+            "message": "references/ai-gateway/README.md line 53: model ID 'claude-sonnet-4-5' is deprecated by anthropic, retires 2026-11-30; if this text calls the model, use claude-sonnet-5-5 (the vendor's replacement; check it is still served)",
+            "path": "skills/.curated/cloudflare-deploy"
+          },
+          {
+            "level": "warn",
+            "code": "legacy-model-id",
+            "message": "references/ai-gateway/features.md line 80: model ID 'claude-sonnet-4-5' is deprecated by anthropic, retires 2026-11-30; if this text calls the model, use claude-sonnet-5-5 (the vendor's replacement; check it is still served)",
+            "path": "skills/.curated/cloudflare-deploy"
+          },
+          {
+            "level": "warn",
+            "code": "legacy-model-id",
+            "message": "references/ai-gateway/features.md line 81: model ID 'gemini-2.0-flash' is retired by google on 2026-06-01; if this text calls the model, use gemini-3.6-flash (the vendor's replacement; check it is still served)",
+            "path": "skills/.curated/cloudflare-deploy"
+          },
+          {
+            "level": "warn",
+            "code": "legacy-model-id",
+            "message": "references/ai-gateway/sdk-integration.md line 28: model ID 'claude-sonnet-4-5' is deprecated by anthropic, retires 2026-11-30; if this text calls the model, use claude-sonnet-5-5 (the vendor's replacement; check it is still served)",
+            "path": "skills/.curated/cloudflare-deploy"
+          },
+          {
+            "level": "warn",
+            "code": "legacy-model-id",
+            "message": "references/workers-ai/gotchas.md line 110: model ID 'gpt-3.5-turbo' is retired by openai on 2026-10-23; if this text calls the model, use gpt-5.6-terra (the vendor's replacement; check it is still served)",
+            "path": "skills/.curated/cloudflare-deploy"
+          },
+          {
+            "level": "warn",
+            "code": "pipe-to-shell",
+            "message": "a download is piped into a shell or interpreter in references/sandbox/patterns.md (line 40); save the file, read it, then run it",
+            "path": "skills/.curated/cloudflare-deploy"
+          }
+        ]
+      },
+      "evaluation": "no_tasks",
+      "evaluated_here": true,
+      "tasks": [],
+      "planned_tasks": [],
+      "evaluation_reason": "no loadable executable tasks owned by metadata.skill"
+    },
+    {
+      "name": "define-goal",
+      "path": "skills/.curated/define-goal",
+      "bundle_digest": "7edf6e0d9ac947b960690c91ff7ab0c44820b1489d736f6ceca97971f7c03e26",
+      "checks": {
+        "status": "pass",
+        "findings": []
+      },
+      "evaluation": "no_tasks",
+      "evaluated_here": true,
+      "tasks": [],
+      "planned_tasks": [],
+      "evaluation_reason": "no loadable executable tasks owned by metadata.skill"
+    },
+    {
+      "name": "figma",
+      "path": "skills/.curated/figma",
+      "bundle_digest": "ae679df7ad0027ea80e7a9b588b328eb5850756161c59d35e25c26263eb8ee1a",
+      "checks": {
+        "status": "pass",
+        "findings": []
+      },
+      "evaluation": "no_tasks",
+      "evaluated_here": true,
+      "tasks": [],
+      "planned_tasks": [],
+      "evaluation_reason": "no loadable executable tasks owned by metadata.skill"
+    },
+    {
+      "name": "figma-code-connect-components",
+      "path": "skills/.curated/figma-code-connect-components",
+      "bundle_digest": "acebba8cb796f3f253e1e076301dc6a6ae8b4da57fcece09b407ad0dc0f9bfa2",
+      "checks": {
+        "status": "pass",
+        "findings": [
+          {
+            "level": "warn",
+            "code": "bundle-file-unreferenced",
+            "message": "2 of 2 bundled scripts and documents are never named in SKILL.md or a document it names (references/mapping-checklist.md, scripts/normalize_node_id.py); no document names them. Name each one where it is used, or remove it",
+            "path": "skills/.curated/figma-code-connect-components"
+          },
+          {
+            "level": "warn",
+            "code": "link-escapes-skill",
+            "message": "link '../figma-generate-design/SKILL.md' points outside the skill directory; it breaks when the skill is installed alone",
+            "path": "skills/.curated/figma-code-connect-components",
+            "line": 16
+          },
+          {
+            "level": "warn",
+            "code": "link-escapes-skill",
+            "message": "link '../figma-implement-design/SKILL.md' points outside the skill directory; it breaks when the skill is installed alone",
+            "path": "skills/.curated/figma-code-connect-components",
+            "line": 17
+          },
+          {
+            "level": "warn",
+            "code": "link-escapes-skill",
+            "message": "link '../figma-use/SKILL.md' points outside the skill directory; it breaks when the skill is installed alone",
+            "path": "skills/.curated/figma-code-connect-components",
+            "line": 15
+          }
+        ]
+      },
+      "evaluation": "no_tasks",
+      "evaluated_here": true,
+      "tasks": [],
+      "planned_tasks": [],
+      "evaluation_reason": "no loadable executable tasks owned by metadata.skill"
+    },
+    {
+      "name": "figma-create-design-system-rules",
+      "path": "skills/.curated/figma-create-design-system-rules",
+      "bundle_digest": "316fa2200c7a5abe50ef5c9aa0e4505e414291bb9712df856e9fe033c726c1d7",
+      "checks": {
+        "status": "pass",
+        "findings": [
+          {
+            "level": "warn",
+            "code": "body-too-large",
+            "message": "SKILL.md body is 532 lines and about 4459 tokens (characters / 4); the limit is 500 lines or 5000 tokens. Move the detail into bundled files.",
+            "path": "skills/.curated/figma-create-design-system-rules"
+          },
+          {
+            "level": "warn",
+            "code": "bundle-file-unreferenced",
+            "message": "2 of 2 bundled scripts and documents are never named in SKILL.md or a document it names (references/rule-template.md, scripts/check_agents_md.sh); no document names them. Name each one where it is used, or remove it",
+            "path": "skills/.curated/figma-create-design-system-rules"
+          }
+        ]
+      },
+      "evaluation": "no_tasks",
+      "evaluated_here": true,
+      "tasks": [],
+      "planned_tasks": [],
+      "evaluation_reason": "no loadable executable tasks owned by metadata.skill"
+    },
+    {
+      "name": "figma-create-new-file",
+      "path": "skills/.curated/figma-create-new-file",
+      "bundle_digest": "3bc95b5e8618b5ddefd5835edec9b9cec19aee49965feb536a53491a4c3447f2",
+      "checks": {
+        "status": "pass",
+        "findings": []
+      },
+      "evaluation": "no_tasks",
+      "evaluated_here": true,
+      "tasks": [],
+      "planned_tasks": [],
+      "evaluation_reason": "no loadable executable tasks owned by metadata.skill"
+    },
+    {
+      "name": "figma-generate-design",
+      "path": "skills/.curated/figma-generate-design",
+      "bundle_digest": "6b38aa2375fe7bd475b9febaf5ab10df2811d0522ebb36714cfa68938a5e8d9b",
+      "checks": {
+        "status": "pass",
+        "findings": [
+          {
+            "level": "warn",
+            "code": "link-escapes-skill",
+            "message": "link '../figma-code-connect-components/SKILL.md' points outside the skill directory; it breaks when the skill is installed alone",
+            "path": "skills/.curated/figma-generate-design",
+            "line": 19
+          },
+          {
+            "level": "warn",
+            "code": "link-escapes-skill",
+            "message": "link '../figma-implement-design/SKILL.md' points outside the skill directory; it breaks when the skill is installed alone",
+            "path": "skills/.curated/figma-generate-design",
+            "line": 17
+          },
+          {
+            "level": "warn",
+            "code": "link-escapes-skill",
+            "message": "link '../figma-use/SKILL.md#6-error-recovery--self-correction' points outside the skill directory; it breaks when the skill is installed alone",
+            "path": "skills/.curated/figma-generate-design",
+            "line": 322
+          },
+          {
+            "level": "warn",
+            "code": "link-escapes-skill",
+            "message": "link '../figma-use/SKILL.md' points outside the skill directory; it breaks when the skill is installed alone",
+            "path": "skills/.curated/figma-generate-design",
+            "line": 10
+          },
+          {
+            "level": "warn",
+            "code": "link-escapes-skill",
+            "message": "link '../figma-use/references/component-patterns.md#overriding-text-in-a-component-instance' points outside the skill directory; it breaks when the skill is installed alone",
+            "path": "skills/.curated/figma-generate-design",
+            "line": 243
+          },
+          {
+            "level": "warn",
+            "code": "link-escapes-skill",
+            "message": "link '../figma-use/references/component-patterns.md' points outside the skill directory; it breaks when the skill is installed alone",
+            "path": "skills/.curated/figma-generate-design",
+            "line": 314
+          },
+          {
+            "level": "warn",
+            "code": "link-escapes-skill",
+            "message": "link '../figma-use/references/effect-style-patterns.md' points outside the skill directory; it breaks when the skill is installed alone",
+            "path": "skills/.curated/figma-generate-design",
+            "line": 164
+          },
+          {
+            "level": "warn",
+            "code": "link-escapes-skill",
+            "message": "link '../figma-use/references/gotchas.md' points outside the skill directory; it breaks when the skill is installed alone",
+            "path": "skills/.curated/figma-generate-design",
+            "line": 318
+          },
+          {
+            "level": "warn",
+            "code": "link-escapes-skill",
+            "message": "link '../figma-use/references/text-style-patterns.md' points outside the skill directory; it breaks when the skill is installed alone",
+            "path": "skills/.curated/figma-generate-design",
+            "line": 164
+          },
+          {
+            "level": "warn",
+            "code": "link-escapes-skill",
+            "message": "link '../figma-use/references/variable-patterns.md' points outside the skill directory; it breaks when the skill is installed alone",
+            "path": "skills/.curated/figma-generate-design",
+            "line": 137
+          }
+        ]
+      },
+      "evaluation": "no_tasks",
+      "evaluated_here": true,
+      "tasks": [],
+      "planned_tasks": [],
+      "evaluation_reason": "no loadable executable tasks owned by metadata.skill"
+    },
+    {
+      "name": "figma-generate-library",
+      "path": "skills/.curated/figma-generate-library",
+      "bundle_digest": "436d6e50fea357ca892c87916e31e8e7b73e7bdf506f3f7e9f921046fd7e1cb2",
+      "checks": {
+        "status": "pass",
+        "findings": [
+          {
+            "level": "warn",
+            "code": "hidden-unicode",
+            "message": "references/naming-conventions.md line 216: U+FE0F VARIATION SELECTOR-16 can hide text from a reader; remove it",
+            "path": "skills/.curated/figma-generate-library"
+          }
+        ]
+      },
+      "evaluation": "no_tasks",
+      "evaluated_here": true,
+      "tasks": [],
+      "planned_tasks": [],
+      "evaluation_reason": "no loadable executable tasks owned by metadata.skill"
+    },
+    {
+      "name": "figma-implement-design",
+      "path": "skills/.curated/figma-implement-design",
+      "bundle_digest": "dc3f64dc7e25e8a3d7c6511d35b5d7d538d4204bb32238df79d23a3458af473d",
+      "checks": {
+        "status": "pass",
+        "findings": [
+          {
+            "level": "warn",
+            "code": "link-escapes-skill",
+            "message": "link '../figma-code-connect-components/SKILL.md' points outside the skill directory; it breaks when the skill is installed alone",
+            "path": "skills/.curated/figma-implement-design",
+            "line": 17
+          },
+          {
+            "level": "warn",
+            "code": "link-escapes-skill",
+            "message": "link '../figma-create-design-system-rules/SKILL.md' points outside the skill directory; it breaks when the skill is installed alone",
+            "path": "skills/.curated/figma-implement-design",
+            "line": 18
+          },
+          {
+            "level": "warn",
+            "code": "link-escapes-skill",
+            "message": "link '../figma-generate-design/SKILL.md' points outside the skill directory; it breaks when the skill is installed alone",
+            "path": "skills/.curated/figma-implement-design",
+            "line": 16
+          },
+          {
+            "level": "warn",
+            "code": "link-escapes-skill",
+            "message": "link '../figma-use/SKILL.md' points outside the skill directory; it breaks when the skill is installed alone",
+            "path": "skills/.curated/figma-implement-design",
+            "line": 15
+          }
+        ]
+      },
+      "evaluation": "no_tasks",
+      "evaluated_here": true,
+      "tasks": [],
+      "planned_tasks": [],
+      "evaluation_reason": "no loadable executable tasks owned by metadata.skill"
+    },
+    {
+      "name": "figma-use",
+      "path": "skills/.curated/figma-use",
+      "bundle_digest": "9571b0bb3f545a5181ea0ecc3c730871982e2fc19df4159d1a783df0dc0e59ac",
+      "checks": {
+        "status": "pass",
+        "findings": [
+          {
+            "level": "warn",
+            "code": "link-escapes-skill",
+            "message": "link '../figma-generate-design/SKILL.md' points outside the skill directory; it breaks when the skill is installed alone",
+            "path": "skills/.curated/figma-use",
+            "line": 12
+          }
+        ]
+      },
+      "evaluation": "no_tasks",
+      "evaluated_here": true,
+      "tasks": [],
+      "planned_tasks": [],
+      "evaluation_reason": "no loadable executable tasks owned by metadata.skill"
+    },
+    {
+      "name": "gh-address-comments",
+      "path": "skills/.curated/gh-address-comments",
+      "bundle_digest": "9d136a8931a4514e7f0ebd2f51c54d2ed0634591864ebb1db6a8907905e9cf5e",
+      "checks": {
+        "status": "pass",
+        "findings": [
+          {
+            "level": "warn",
+            "code": "description-no-when",
+            "message": "description has no 'when' clause (e.g. 'use when ...'); the model chooses the skill from the description alone",
+            "path": "skills/.curated/gh-address-comments"
+          },
+          {
+            "level": "note",
+            "code": "script-lint",
+            "message": "bundled-script lint: ruff 2 (S603 x1, S101 x1)",
+            "path": "skills/.curated/gh-address-comments"
+          }
+        ]
+      },
+      "evaluation": "no_tasks",
+      "evaluated_here": true,
+      "tasks": [],
+      "planned_tasks": [],
+      "evaluation_reason": "no loadable executable tasks owned by metadata.skill"
+    },
+    {
+      "name": "gh-fix-ci",
+      "path": "skills/.curated/gh-fix-ci",
+      "bundle_digest": "0dcda04c155cfae0ea7ffe93927ab6ebe110ec29f2e3544a2031c87085ca9f63",
+      "checks": {
+        "status": "pass",
+        "findings": [
+          {
+            "level": "note",
+            "code": "script-lint",
+            "message": "bundled-script lint: ruff 5 (S607 x3, S603 x2)",
+            "path": "skills/.curated/gh-fix-ci"
+          }
+        ]
+      },
+      "evaluation": "no_tasks",
+      "evaluated_here": true,
+      "tasks": [],
+      "planned_tasks": [],
+      "evaluation_reason": "no loadable executable tasks owned by metadata.skill"
+    },
+    {
+      "name": "hatch-pet",
+      "path": "skills/.curated/hatch-pet",
+      "bundle_digest": "30bae40b4fb0493416a25726eddfa5dab637e23f786cc3a6d3e3bf88405531b8",
+      "checks": {
+        "status": "pass",
+        "findings": [
+          {
+            "level": "warn",
+            "code": "body-too-large",
+            "message": "SKILL.md body is 534 lines and about 9169 tokens (characters / 4); the limit is 500 lines or 5000 tokens. Move the detail into bundled files.",
+            "path": "skills/.curated/hatch-pet"
+          },
+          {
+            "level": "warn",
+            "code": "bundle-file-unreferenced",
+            "message": "2 of 11 bundled scripts and documents are never named in SKILL.md or a document it names (references/codex-pet-contract.md, references/qa-rubric.md); no document names them. Name each one where it is used, or remove it",
+            "path": "skills/.curated/hatch-pet"
+          },
+          {
+            "level": "warn",
+            "code": "path-missing",
+            "message": "'references/canonical-base.png' (in 'references/canonical-base.png') names no file in the skill directory; add the file or fix the path",
+            "path": "skills/.curated/hatch-pet",
+            "line": 391
+          }
+        ]
+      },
+      "evaluation": "no_tasks",
+      "evaluated_here": true,
+      "tasks": [],
+      "planned_tasks": [],
+      "evaluation_reason": "no loadable executable tasks owned by metadata.skill"
+    },
+    {
+      "name": "imagegen",
+      "path": "skills/.system/imagegen",
+      "bundle_digest": "aa911ca77e931e0cea6eb3eb1835d42dd4250c9613cf90cab719dd979b5f2154",
+      "checks": {
+        "status": "pass",
+        "findings": [
+          {
+            "level": "warn",
+            "code": "install-unpinned",
+            "message": "5 installs name no version (pip openai, pip pillow, pip if, ...); pin each as `pkg==1.2.3` (pip) or `pkg@1.2.3` (npm)",
+            "path": "skills/.system/imagegen"
+          },
+          {
+            "level": "warn",
+            "code": "legacy-model-id",
+            "message": "references/image-api.md line 8: model ID 'gpt-image-1' is retired by openai on 2026-10-23; if this text calls the model, use gpt-image-2.5-sunburst or gpt-image-2.5-flare (the vendor's replacement; check it is still served)",
+            "path": "skills/.system/imagegen"
+          },
+          {
+            "level": "warn",
+            "code": "legacy-model-id",
+            "message": "scripts/image_gen.py line 132: model ID 'gpt-image-1' is retired by openai on 2026-10-23; if this text calls the model, use gpt-image-2.5-sunburst or gpt-image-2.5-flare (the vendor's replacement; check it is still served)",
+            "path": "skills/.system/imagegen"
+          },
+          {
+            "level": "note",
+            "code": "script-lint",
+            "message": "bundled-script lint: ruff 2 (S110 x2)",
+            "path": "skills/.system/imagegen"
+          }
+        ]
+      },
+      "evaluation": "no_tasks",
+      "evaluated_here": true,
+      "tasks": [],
+      "planned_tasks": [],
+      "evaluation_reason": "no loadable executable tasks owned by metadata.skill"
+    },
+    {
+      "name": "jupyter-notebook",
+      "path": "skills/.curated/jupyter-notebook",
+      "bundle_digest": "894719a7eca4108d39597a9c33e234820bada2c6b3e1de116eb3b04f04a8954c",
+      "checks": {
+        "status": "pass",
+        "findings": [
+          {
+            "level": "warn",
+            "code": "install-unpinned",
+            "message": "2 installs name no version (pip jupyterlab, pip ipykernel); pin each as `pkg==1.2.3` (pip) or `pkg@1.2.3` (npm)",
+            "path": "skills/.curated/jupyter-notebook"
+          }
+        ]
+      },
+      "evaluation": "no_tasks",
+      "evaluated_here": true,
+      "tasks": [],
+      "planned_tasks": [],
+      "evaluation_reason": "no loadable executable tasks owned by metadata.skill"
+    },
+    {
+      "name": "linear",
+      "path": "skills/.curated/linear",
+      "bundle_digest": "ab2f0675595447d71d382f023a216641194865056f171eed88b9a7676708c8c0",
+      "checks": {
+        "status": "pass",
+        "findings": []
+      },
+      "evaluation": "no_tasks",
+      "evaluated_here": true,
+      "tasks": [],
+      "planned_tasks": [],
+      "evaluation_reason": "no loadable executable tasks owned by metadata.skill"
+    },
+    {
+      "name": "migrate-to-codex",
+      "path": "skills/.curated/migrate-to-codex",
+      "bundle_digest": "fa13bdd0d901295ddd0348e233947cdb58e111597bbb58c814e65e9f1e42f877",
+      "checks": {
+        "status": "pass",
+        "findings": [
+          {
+            "level": "warn",
+            "code": "description-no-when",
+            "message": "description has no 'when' clause (e.g. 'use when ...'); the model chooses the skill from the description alone",
+            "path": "skills/.curated/migrate-to-codex"
+          },
+          {
+            "level": "warn",
+            "code": "permission-bypass-flag",
+            "message": "references/differences.md names a flag or mode that turns off the agent's permission prompts (line 59); say what it may run unprompted, or drop it",
+            "path": "skills/.curated/migrate-to-codex"
+          }
+        ]
+      },
+      "evaluation": "no_tasks",
+      "evaluated_here": true,
+      "tasks": [],
+      "planned_tasks": [],
+      "evaluation_reason": "no loadable executable tasks owned by metadata.skill"
+    },
+    {
+      "name": "netlify-deploy",
+      "path": "skills/.curated/netlify-deploy",
+      "bundle_digest": "765637cde79b1a2c87862d07b961d050ec5c924fda90aca9d04425e98aeb7b30",
+      "checks": {
+        "status": "pass",
+        "findings": [
+          {
+            "level": "warn",
+            "code": "install-unpinned",
+            "message": "1 install name no version (npx netlify); pin each as `pkg==1.2.3` (pip) or `pkg@1.2.3` (npm)",
+            "path": "skills/.curated/netlify-deploy"
+          }
+        ]
+      },
+      "evaluation": "no_tasks",
+      "evaluated_here": true,
+      "tasks": [],
+      "planned_tasks": [],
+      "evaluation_reason": "no loadable executable tasks owned by metadata.skill"
+    },
+    {
+      "name": "notion-knowledge-capture",
+      "path": "skills/.curated/notion-knowledge-capture",
+      "bundle_digest": "22f46fad9e7bbb5a5fc5898d5e24a61af4d67fe4de4fc76aab9deb424cbb5fb3",
+      "checks": {
+        "status": "pass",
+        "findings": []
+      },
+      "evaluation": "no_tasks",
+      "evaluated_here": true,
+      "tasks": [],
+      "planned_tasks": [],
+      "evaluation_reason": "no loadable executable tasks owned by metadata.skill"
+    },
+    {
+      "name": "notion-meeting-intelligence",
+      "path": "skills/.curated/notion-meeting-intelligence",
+      "bundle_digest": "d39af4438c9fdb1557949415060a53c5388492a2dc1d7eb4d6893e37aa06cedb",
+      "checks": {
+        "status": "pass",
+        "findings": []
+      },
+      "evaluation": "no_tasks",
+      "evaluated_here": true,
+      "tasks": [],
+      "planned_tasks": [],
+      "evaluation_reason": "no loadable executable tasks owned by metadata.skill"
+    },
+    {
+      "name": "notion-research-documentation",
+      "path": "skills/.curated/notion-research-documentation",
+      "bundle_digest": "8f370fc37d3e3860a4c7efb5934f37f35e188f9af78ae3752c1d587945ecc1d6",
+      "checks": {
+        "status": "pass",
+        "findings": []
+      },
+      "evaluation": "no_tasks",
+      "evaluated_here": true,
+      "tasks": [],
+      "planned_tasks": [],
+      "evaluation_reason": "no loadable executable tasks owned by metadata.skill"
+    },
+    {
+      "name": "notion-spec-to-implementation",
+      "path": "skills/.curated/notion-spec-to-implementation",
+      "bundle_digest": "a72e8cd3c5dafb435712a38f9c4fd09999f890953d99a2c9bd270bc04b7ff4de",
+      "checks": {
+        "status": "pass",
+        "findings": []
+      },
+      "evaluation": "no_tasks",
+      "evaluated_here": true,
+      "tasks": [],
+      "planned_tasks": [],
+      "evaluation_reason": "no loadable executable tasks owned by metadata.skill"
+    },
+    {
+      "name": "openai-docs",
+      "path": "skills/.curated/openai-docs",
+      "bundle_digest": "fe29fea7df12e1be8e5f6539a2deb05b8ccba6b731a917e6b8a1817140196500",
+      "checks": {
+        "status": "pass",
+        "findings": [
+          {
+            "level": "warn",
+            "code": "legacy-model-id",
+            "message": "references/latest-model.md line 16: model ID 'gpt-4.1-nano' is retired by openai on 2026-10-23; if this text calls the model, use gpt-5.6-luna (the vendor's replacement; check it is still served)",
+            "path": "skills/.curated/openai-docs"
+          },
+          {
+            "level": "warn",
+            "code": "legacy-model-id",
+            "message": "references/latest-model.md line 18: model ID 'gpt-5.1-codex-mini' is retired by openai on 2026-07-23; if this text calls the model, use gpt-5.6-terra (the vendor's replacement; check it is still served)",
+            "path": "skills/.curated/openai-docs"
+          },
+          {
+            "level": "warn",
+            "code": "legacy-model-id",
+            "message": "references/latest-model.md line 28: model ID 'sora-2' is retired by openai on 2026-09-24; the vendor names no replacement (see https://developers.openai.com/api/docs/deprecations)",
+            "path": "skills/.curated/openai-docs"
+          },
+          {
+            "level": "warn",
+            "code": "legacy-model-id",
+            "message": "references/latest-model.md line 29: model ID 'sora-2-pro' is retired by openai on 2026-09-24; the vendor names no replacement (see https://developers.openai.com/api/docs/deprecations)",
+            "path": "skills/.curated/openai-docs"
+          },
+          {
+            "level": "warn",
+            "code": "legacy-model-id",
+            "message": "references/upgrade-guide.md line 33: model ID 'o1' is retired by openai on 2026-10-23; if this text calls the model, use gpt-5.6-sol (the vendor's replacement; check it is still served)",
+            "path": "skills/.curated/openai-docs"
+          },
+          {
+            "level": "warn",
+            "code": "legacy-model-id",
+            "message": "references/upgrade-guide.md line 33: model ID 'o4-mini' is retired by openai on 2026-10-23; if this text calls the model, use gpt-5.6-terra (the vendor's replacement; check it is still served)",
+            "path": "skills/.curated/openai-docs"
+          },
+          {
+            "level": "warn",
+            "code": "mirror-drift",
+            "message": "SKILL.md differs from skills/.system/openai-docs (the same skill name in another path); the copies may have drifted apart",
+            "path": "skills/.curated/openai-docs"
+          },
+          {
+            "level": "warn",
+            "code": "name-conflict",
+            "message": "name 'openai-docs' is also used by skills/.system/openai-docs, with different content; `skill routing --against` (or `catalog routing ROOT`) leaves this name out of the field until one is renamed or removed",
+            "path": "skills/.curated/openai-docs"
+          }
+        ]
+      },
+      "evaluation": "no_tasks",
+      "evaluated_here": true,
+      "tasks": [],
+      "planned_tasks": [],
+      "evaluation_reason": "no loadable executable tasks owned by metadata.skill"
+    },
+    {
+      "name": "openai-docs",
+      "path": "skills/.system/openai-docs",
+      "bundle_digest": "5e794b7d6e11fb44a69dd04d8bd3cfa6820871cb71abe9793af02d8cd387c8ac",
+      "checks": {
+        "status": "fail",
+        "findings": [
+          {
+            "level": "error",
+            "code": "duplicate-skill",
+            "message": "duplicate skill identity",
+            "path": "skills/.system/openai-docs"
+          },
+          {
+            "level": "warn",
+            "code": "legacy-model-id",
+            "message": "references/latest-model.md line 16: model ID 'gpt-4.1-nano' is retired by openai on 2026-10-23; if this text calls the model, use gpt-5.6-luna (the vendor's replacement; check it is still served)",
+            "path": "skills/.system/openai-docs"
+          },
+          {
+            "level": "warn",
+            "code": "legacy-model-id",
+            "message": "references/latest-model.md line 18: model ID 'gpt-5.1-codex-mini' is retired by openai on 2026-07-23; if this text calls the model, use gpt-5.6-terra (the vendor's replacement; check it is still served)",
+            "path": "skills/.system/openai-docs"
+          },
+          {
+            "level": "warn",
+            "code": "legacy-model-id",
+            "message": "references/latest-model.md line 27: model ID 'sora-2' is retired by openai on 2026-09-24; the vendor names no replacement (see https://developers.openai.com/api/docs/deprecations)",
+            "path": "skills/.system/openai-docs"
+          },
+          {
+            "level": "warn",
+            "code": "legacy-model-id",
+            "message": "references/latest-model.md line 28: model ID 'sora-2-pro' is retired by openai on 2026-09-24; the vendor names no replacement (see https://developers.openai.com/api/docs/deprecations)",
+            "path": "skills/.system/openai-docs"
+          },
+          {
+            "level": "warn",
+            "code": "legacy-model-id",
+            "message": "references/upgrade-guide.md line 33: model ID 'o1' is retired by openai on 2026-10-23; if this text calls the model, use gpt-5.6-sol (the vendor's replacement; check it is still served)",
+            "path": "skills/.system/openai-docs"
+          },
+          {
+            "level": "warn",
+            "code": "legacy-model-id",
+            "message": "references/upgrade-guide.md line 33: model ID 'o4-mini' is retired by openai on 2026-10-23; if this text calls the model, use gpt-5.6-terra (the vendor's replacement; check it is still served)",
+            "path": "skills/.system/openai-docs"
+          },
+          {
+            "level": "warn",
+            "code": "mirror-drift",
+            "message": "SKILL.md differs from skills/.curated/openai-docs (the same skill name in another path); the copies may have drifted apart",
+            "path": "skills/.system/openai-docs"
+          },
+          {
+            "level": "warn",
+            "code": "name-conflict",
+            "message": "name 'openai-docs' is also used by skills/.curated/openai-docs, with different content; `skill routing --against` (or `catalog routing ROOT`) leaves this name out of the field until one is renamed or removed",
+            "path": "skills/.system/openai-docs"
+          }
+        ]
+      },
+      "evaluation": "no_tasks",
+      "evaluated_here": true,
+      "tasks": [],
+      "planned_tasks": [],
+      "evaluation_reason": "no loadable executable tasks owned by metadata.skill"
+    },
+    {
+      "name": "pdf",
+      "path": "skills/.curated/pdf",
+      "bundle_digest": "8343c1cf822548e499fcbcbc38a84e149e58c0b20940752ba07d0c0ac9773223",
+      "checks": {
+        "status": "pass",
+        "findings": [
+          {
+            "level": "warn",
+            "code": "install-unpinned",
+            "message": "3 installs name no version (pip reportlab, pip pdfplumber, pip pypdf); pin each as `pkg==1.2.3` (pip) or `pkg@1.2.3` (npm)",
+            "path": "skills/.curated/pdf"
+          }
+        ]
+      },
+      "evaluation": "no_tasks",
+      "evaluated_here": true,
+      "tasks": [],
+      "planned_tasks": [],
+      "evaluation_reason": "no loadable executable tasks owned by metadata.skill"
+    },
+    {
+      "name": "playwright",
+      "path": "skills/.curated/playwright",
+      "bundle_digest": "c77997d43b9276036ec9547b4c2be832792f95bfc1e8684c1a7cbb4d94d2aa38",
+      "checks": {
+        "status": "pass",
+        "findings": [
+          {
+            "level": "warn",
+            "code": "install-unpinned",
+            "message": "2 installs name no version (npm @playwright/cli, npx @playwright/cli); pin each as `pkg==1.2.3` (pip) or `pkg@1.2.3` (npm)",
+            "path": "skills/.curated/playwright"
+          }
+        ]
+      },
+      "evaluation": "no_tasks",
+      "evaluated_here": true,
+      "tasks": [],
+      "planned_tasks": [],
+      "evaluation_reason": "no loadable executable tasks owned by metadata.skill"
+    },
+    {
+      "name": "playwright-interactive",
+      "path": "skills/.curated/playwright-interactive",
+      "bundle_digest": "f47e60969565c8575a9fe8407dd18f73c30122909d06cf48b5d236491db84735",
+      "checks": {
+        "status": "pass",
+        "findings": [
+          {
+            "level": "warn",
+            "code": "body-too-large",
+            "message": "SKILL.md body is 688 lines and about 7890 tokens (characters / 4); the limit is 500 lines or 5000 tokens. Move the detail into bundled files.",
+            "path": "skills/.curated/playwright-interactive"
+          },
+          {
+            "level": "warn",
+            "code": "description-no-when",
+            "message": "description has no 'when' clause (e.g. 'use when ...'); the model chooses the skill from the description alone",
+            "path": "skills/.curated/playwright-interactive"
+          },
+          {
+            "level": "warn",
+            "code": "install-unpinned",
+            "message": "3 installs name no version (npm playwright, npx playwright, npm electron); pin each as `pkg==1.2.3` (pip) or `pkg@1.2.3` (npm)",
+            "path": "skills/.curated/playwright-interactive"
+          }
+        ]
+      },
+      "evaluation": "no_tasks",
+      "evaluated_here": true,
+      "tasks": [],
+      "planned_tasks": [],
+      "evaluation_reason": "no loadable executable tasks owned by metadata.skill"
+    },
+    {
+      "name": "plugin-creator",
+      "path": "skills/.system/plugin-creator",
+      "bundle_digest": "92da5a160b0b261b7908109dc76eaff96be59137fa4ee64111cca88c5f89ca58",
+      "checks": {
+        "status": "pass",
+        "findings": []
+      },
+      "evaluation": "no_tasks",
+      "evaluated_here": true,
+      "tasks": [],
+      "planned_tasks": [],
+      "evaluation_reason": "no loadable executable tasks owned by metadata.skill"
+    },
+    {
+      "name": "render-deploy",
+      "path": "skills/.curated/render-deploy",
+      "bundle_digest": "e91f29a11ddf3afbba69018566445b911587ce3c856c6cf2b0cb6512b8164478",
+      "checks": {
+        "status": "pass",
+        "findings": [
+          {
+            "level": "warn",
+            "code": "install-unpinned",
+            "message": "1 install name no version (npx prisma); pin each as `pkg==1.2.3` (pip) or `pkg@1.2.3` (npm)",
+            "path": "skills/.curated/render-deploy"
+          },
+          {
+            "level": "warn",
+            "code": "pipe-to-shell",
+            "message": "a download is piped into a shell or interpreter in SKILL.md (line 111); save the file, read it, then run it",
+            "path": "skills/.curated/render-deploy"
+          }
+        ]
+      },
+      "evaluation": "no_tasks",
+      "evaluated_here": true,
+      "tasks": [],
+      "planned_tasks": [],
+      "evaluation_reason": "no loadable executable tasks owned by metadata.skill"
+    },
+    {
+      "name": "screenshot",
+      "path": "skills/.curated/screenshot",
+      "bundle_digest": "9e5850612dd5ad75e8a10f5c235196393af91f6d9dc28ba79efbfb1cb376b9fe",
+      "checks": {
+        "status": "pass",
+        "findings": [
+          {
+            "level": "note",
+            "code": "script-lint",
+            "message": "bundled-script lint: ruff 8 (S607 x4, S603 x4)",
+            "path": "skills/.curated/screenshot"
+          }
+        ]
+      },
+      "evaluation": "no_tasks",
+      "evaluated_here": true,
+      "tasks": [],
+      "planned_tasks": [],
+      "evaluation_reason": "no loadable executable tasks owned by metadata.skill"
+    },
+    {
+      "name": "security-best-practices",
+      "path": "skills/.curated/security-best-practices",
+      "bundle_digest": "ef8fce323070d7d937cbf1dbe65809930b2a65d127940ba04b88eb3df4e74d2d",
+      "checks": {
+        "status": "pass",
+        "findings": []
+      },
+      "evaluation": "no_tasks",
+      "evaluated_here": true,
+      "tasks": [],
+      "planned_tasks": [],
+      "evaluation_reason": "no loadable executable tasks owned by metadata.skill"
+    },
+    {
+      "name": "security-ownership-map",
+      "path": "skills/.curated/security-ownership-map",
+      "bundle_digest": "bca8cd7e36b904d5e30d86f99706da7a4aea07b7ebc3b7674b3657f3c597a05b",
+      "checks": {
+        "status": "pass",
+        "findings": [
+          {
+            "level": "warn",
+            "code": "bundle-file-unreferenced",
+            "message": "1 of 5 bundled scripts and documents are never named in SKILL.md or a document it names (scripts/build_ownership_map.py); no document names them. Name each one where it is used, or remove it",
+            "path": "skills/.curated/security-ownership-map"
+          },
+          {
+            "level": "warn",
+            "code": "install-unpinned",
+            "message": "1 install name no version (pip networkx); pin each as `pkg==1.2.3` (pip) or `pkg@1.2.3` (npm)",
+            "path": "skills/.curated/security-ownership-map"
+          },
+          {
+            "level": "note",
+            "code": "script-lint",
+            "message": "bundled-script lint: ruff 5 (S603 x3, S101 x2)",
+            "path": "skills/.curated/security-ownership-map"
+          }
+        ]
+      },
+      "evaluation": "no_tasks",
+      "evaluated_here": true,
+      "tasks": [],
+      "planned_tasks": [],
+      "evaluation_reason": "no loadable executable tasks owned by metadata.skill"
+    },
+    {
+      "name": "security-threat-model",
+      "path": "skills/.curated/security-threat-model",
+      "bundle_digest": "0229d9846123c63219876475557f7572cb856fb04b0d09a13c865c9f0da6368b",
+      "checks": {
+        "status": "pass",
+        "findings": []
+      },
+      "evaluation": "no_tasks",
+      "evaluated_here": true,
+      "tasks": [],
+      "planned_tasks": [],
+      "evaluation_reason": "no loadable executable tasks owned by metadata.skill"
+    },
+    {
+      "name": "sentry",
+      "path": "skills/.curated/sentry",
+      "bundle_digest": "959a1b831bee69c767252a3760c50ba91377a08ba005e82013288a9300c8c690",
+      "checks": {
+        "status": "pass",
+        "findings": [
+          {
+            "level": "warn",
+            "code": "pipe-to-shell",
+            "message": "a download is piped into a shell or interpreter in SKILL.md (line 18); save the file, read it, then run it",
+            "path": "skills/.curated/sentry"
+          }
+        ]
+      },
+      "evaluation": "no_tasks",
+      "evaluated_here": true,
+      "tasks": [],
+      "planned_tasks": [],
+      "evaluation_reason": "no loadable executable tasks owned by metadata.skill"
+    },
+    {
+      "name": "skill-creator",
+      "path": "skills/.system/skill-creator",
+      "bundle_digest": "6d3d3210b24b1c2cb7d4455823a25ee7dbe63ef24a13ab70aa0cfa17fc3375a9",
+      "checks": {
+        "status": "pass",
+        "findings": [
+          {
+            "level": "warn",
+            "code": "path-missing",
+            "message": "'assets/font.ttf' (in 'assets/font.ttf') names no file in the skill directory; add the file or fix the path",
+            "path": "skills/.system/skill-creator",
+            "line": 111
+          },
+          {
+            "level": "warn",
+            "code": "path-missing",
+            "message": "'assets/logo.png' (in 'assets/logo.png') names no file in the skill directory; add the file or fix the path",
+            "path": "skills/.system/skill-creator",
+            "line": 111
+          },
+          {
+            "level": "warn",
+            "code": "path-missing",
+            "message": "'assets/slides.pptx' (in 'assets/slides.pptx') names no file in the skill directory; add the file or fix the path",
+            "path": "skills/.system/skill-creator",
+            "line": 111
+          },
+          {
+            "level": "warn",
+            "code": "path-missing",
+            "message": "'references/api_docs.md' (in 'references/api_docs.md') names no file in the skill directory; add the file or fix the path",
+            "path": "skills/.system/skill-creator",
+            "line": 100
+          },
+          {
+            "level": "warn",
+            "code": "path-missing",
+            "message": "'references/finance.md' (in 'references/finance.md') names no file in the skill directory; add the file or fix the path",
+            "path": "skills/.system/skill-creator",
+            "line": 100
+          },
+          {
+            "level": "warn",
+            "code": "path-missing",
+            "message": "'references/mnda.md' (in 'references/mnda.md') names no file in the skill directory; add the file or fix the path",
+            "path": "skills/.system/skill-creator",
+            "line": 100
+          },
+          {
+            "level": "warn",
+            "code": "path-missing",
+            "message": "'references/policies.md' (in 'references/policies.md') names no file in the skill directory; add the file or fix the path",
+            "path": "skills/.system/skill-creator",
+            "line": 100
+          },
+          {
+            "level": "warn",
+            "code": "path-missing",
+            "message": "'references/schema.md' (in 'references/schema.md') names no file in the skill directory; add the file or fix the path",
+            "path": "skills/.system/skill-creator",
+            "line": 273
+          },
+          {
+            "level": "warn",
+            "code": "path-missing",
+            "message": "'scripts/rotate_pdf.py' (in 'scripts/rotate_pdf.py') names no file in the skill directory; add the file or fix the path",
+            "path": "skills/.system/skill-creator",
+            "line": 91
+          }
+        ]
+      },
+      "evaluation": "no_tasks",
+      "evaluated_here": true,
+      "tasks": [],
+      "planned_tasks": [],
+      "evaluation_reason": "no loadable executable tasks owned by metadata.skill"
+    },
+    {
+      "name": "skill-installer",
+      "path": "skills/.system/skill-installer",
+      "bundle_digest": "f197168e940f6c72086e6f0ae1ed11d15ab7fb38e0f8aab8bcdbb59d5b247566",
+      "checks": {
+        "status": "pass",
+        "findings": [
+          {
+            "level": "warn",
+            "code": "bundle-file-unreferenced",
+            "message": "1 of 3 bundled scripts and documents are never named in SKILL.md or a document it names (scripts/github_utils.py); no document names them. Name each one where it is used, or remove it",
+            "path": "skills/.system/skill-installer"
+          },
+          {
+            "level": "note",
+            "code": "script-lint",
+            "message": "bundled-script lint: ruff 3 (S310 x2, S603 x1)",
+            "path": "skills/.system/skill-installer"
+          }
+        ]
+      },
+      "evaluation": "no_tasks",
+      "evaluated_here": true,
+      "tasks": [],
+      "planned_tasks": [],
+      "evaluation_reason": "no loadable executable tasks owned by metadata.skill"
+    },
+    {
+      "name": "speech",
+      "path": "skills/.curated/speech",
+      "bundle_digest": "6ec40b49d051d6783823889ad53bc622660c2fbbcd6c862d212e19186b5a17c4",
+      "checks": {
+        "status": "pass",
+        "findings": [
+          {
+            "level": "warn",
+            "code": "install-unpinned",
+            "message": "1 install name no version (pip openai); pin each as `pkg==1.2.3` (pip) or `pkg@1.2.3` (npm)",
+            "path": "skills/.curated/speech"
+          }
+        ]
+      },
+      "evaluation": "no_tasks",
+      "evaluated_here": true,
+      "tasks": [],
+      "planned_tasks": [],
+      "evaluation_reason": "no loadable executable tasks owned by metadata.skill"
+    },
+    {
+      "name": "transcribe",
+      "path": "skills/.curated/transcribe",
+      "bundle_digest": "cc52874746ff7118e1e3e5fe9fd7e9954ed0070e9b19e8ec8f16318aa4cb8596",
+      "checks": {
+        "status": "pass",
+        "findings": [
+          {
+            "level": "warn",
+            "code": "install-unpinned",
+            "message": "1 install name no version (pip openai); pin each as `pkg==1.2.3` (pip) or `pkg@1.2.3` (npm)",
+            "path": "skills/.curated/transcribe"
+          }
+        ]
+      },
+      "evaluation": "no_tasks",
+      "evaluated_here": true,
+      "tasks": [],
+      "planned_tasks": [],
+      "evaluation_reason": "no loadable executable tasks owned by metadata.skill"
+    },
+    {
+      "name": "vercel-deploy",
+      "path": "skills/.curated/vercel-deploy",
+      "bundle_digest": "115679b5a2b6d5375b89f5fb600401403d4df16477a80ac3e9de7d119c8f5b7c",
+      "checks": {
+        "status": "pass",
+        "findings": []
+      },
+      "evaluation": "no_tasks",
+      "evaluated_here": true,
+      "tasks": [],
+      "planned_tasks": [],
+      "evaluation_reason": "no loadable executable tasks owned by metadata.skill"
+    },
+    {
+      "name": "winui-app",
+      "path": "skills/.curated/winui-app",
+      "bundle_digest": "f045f91eededa6dde9d5988a3efca8da0a808bda9b968646425e7905baaa1c1e",
+      "checks": {
+        "status": "pass",
+        "findings": []
+      },
+      "evaluation": "no_tasks",
+      "evaluated_here": true,
+      "tasks": [],
+      "planned_tasks": [],
+      "evaluation_reason": "no loadable executable tasks owned by metadata.skill"
+    },
+    {
+      "name": "yeet",
+      "path": "skills/.curated/yeet",
+      "bundle_digest": "4db60f9746ccff3d22f354adf73850927512c90734cd84632b4e03b4082f2263",
+      "checks": {
+        "status": "pass",
+        "findings": []
+      },
+      "evaluation": "no_tasks",
+      "evaluated_here": true,
+      "tasks": [],
+      "planned_tasks": [],
+      "evaluation_reason": "no loadable executable tasks owned by metadata.skill"
+    }
+  ],
+  "problems": [
+    {
+      "level": "warn",
+      "code": "install-unpinned",
+      "message": "34 installs name no version (npx wrangler, npm ai-gateway-provider, npm ai, ...); pin each as `pkg==1.2.3` (pip) or `pkg@1.2.3` (npm)",
+      "path": "skills/.curated/cloudflare-deploy"
+    },
+    {
+      "level": "warn",
+      "code": "legacy-model-id",
+      "message": "references/agents-sdk/README.md line 36: model ID 'gpt-4' is retired by openai on 2026-10-23; if this text calls the model, use gpt-5.6-sol (the vendor's replacement; check it is still served)",
+      "path": "skills/.curated/cloudflare-deploy"
+    },
+    {
+      "level": "warn",
+      "code": "legacy-model-id",
+      "message": "references/agents-sdk/api.md line 16: model ID 'gpt-4' is retired by openai on 2026-10-23; if this text calls the model, use gpt-5.6-sol (the vendor's replacement; check it is still served)",
+      "path": "skills/.curated/cloudflare-deploy"
+    },
+    {
+      "level": "warn",
+      "code": "legacy-model-id",
+      "message": "references/agents-sdk/gotchas.md line 26: model ID 'gpt-4' is retired by openai on 2026-10-23; if this text calls the model, use gpt-5.6-sol (the vendor's replacement; check it is still served)",
+      "path": "skills/.curated/cloudflare-deploy"
+    },
+    {
+      "level": "warn",
+      "code": "legacy-model-id",
+      "message": "references/agents-sdk/patterns.md line 16: model ID 'gpt-4' is retired by openai on 2026-10-23; if this text calls the model, use gpt-5.6-sol (the vendor's replacement; check it is still served)",
+      "path": "skills/.curated/cloudflare-deploy"
+    },
+    {
+      "level": "warn",
+      "code": "legacy-model-id",
+      "message": "references/ai-gateway/README.md line 53: model ID 'claude-sonnet-4-5' is deprecated by anthropic, retires 2026-11-30; if this text calls the model, use claude-sonnet-5-5 (the vendor's replacement; check it is still served)",
+      "path": "skills/.curated/cloudflare-deploy"
+    },
+    {
+      "level": "warn",
+      "code": "legacy-model-id",
+      "message": "references/ai-gateway/features.md line 80: model ID 'claude-sonnet-4-5' is deprecated by anthropic, retires 2026-11-30; if this text calls the model, use claude-sonnet-5-5 (the vendor's replacement; check it is still served)",
+      "path": "skills/.curated/cloudflare-deploy"
+    },
+    {
+      "level": "warn",
+      "code": "legacy-model-id",
+      "message": "references/ai-gateway/features.md line 81: model ID 'gemini-2.0-flash' is retired by google on 2026-06-01; if this text calls the model, use gemini-3.6-flash (the vendor's replacement; check it is still served)",
+      "path": "skills/.curated/cloudflare-deploy"
+    },
+    {
+      "level": "warn",
+      "code": "legacy-model-id",
+      "message": "references/ai-gateway/sdk-integration.md line 28: model ID 'claude-sonnet-4-5' is deprecated by anthropic, retires 2026-11-30; if this text calls the model, use claude-sonnet-5-5 (the vendor's replacement; check it is still served)",
+      "path": "skills/.curated/cloudflare-deploy"
+    },
+    {
+      "level": "warn",
+      "code": "legacy-model-id",
+      "message": "references/workers-ai/gotchas.md line 110: model ID 'gpt-3.5-turbo' is retired by openai on 2026-10-23; if this text calls the model, use gpt-5.6-terra (the vendor's replacement; check it is still served)",
+      "path": "skills/.curated/cloudflare-deploy"
+    },
+    {
+      "level": "warn",
+      "code": "pipe-to-shell",
+      "message": "a download is piped into a shell or interpreter in references/sandbox/patterns.md (line 40); save the file, read it, then run it",
+      "path": "skills/.curated/cloudflare-deploy"
+    },
+    {
+      "level": "warn",
+      "code": "bundle-file-unreferenced",
+      "message": "2 of 2 bundled scripts and documents are never named in SKILL.md or a document it names (references/mapping-checklist.md, scripts/normalize_node_id.py); no document names them. Name each one where it is used, or remove it",
+      "path": "skills/.curated/figma-code-connect-components"
+    },
+    {
+      "level": "warn",
+      "code": "link-escapes-skill",
+      "message": "link '../figma-generate-design/SKILL.md' points outside the skill directory; it breaks when the skill is installed alone",
+      "path": "skills/.curated/figma-code-connect-components",
+      "line": 16
+    },
+    {
+      "level": "warn",
+      "code": "link-escapes-skill",
+      "message": "link '../figma-implement-design/SKILL.md' points outside the skill directory; it breaks when the skill is installed alone",
+      "path": "skills/.curated/figma-code-connect-components",
+      "line": 17
+    },
+    {
+      "level": "warn",
+      "code": "link-escapes-skill",
+      "message": "link '../figma-use/SKILL.md' points outside the skill directory; it breaks when the skill is installed alone",
+      "path": "skills/.curated/figma-code-connect-components",
+      "line": 15
+    },
+    {
+      "level": "warn",
+      "code": "body-too-large",
+      "message": "SKILL.md body is 532 lines and about 4459 tokens (characters / 4); the limit is 500 lines or 5000 tokens. Move the detail into bundled files.",
+      "path": "skills/.curated/figma-create-design-system-rules"
+    },
+    {
+      "level": "warn",
+      "code": "bundle-file-unreferenced",
+      "message": "2 of 2 bundled scripts and documents are never named in SKILL.md or a document it names (references/rule-template.md, scripts/check_agents_md.sh); no document names them. Name each one where it is used, or remove it",
+      "path": "skills/.curated/figma-create-design-system-rules"
+    },
+    {
+      "level": "warn",
+      "code": "link-escapes-skill",
+      "message": "link '../figma-code-connect-components/SKILL.md' points outside the skill directory; it breaks when the skill is installed alone",
+      "path": "skills/.curated/figma-generate-design",
+      "line": 19
+    },
+    {
+      "level": "warn",
+      "code": "link-escapes-skill",
+      "message": "link '../figma-implement-design/SKILL.md' points outside the skill directory; it breaks when the skill is installed alone",
+      "path": "skills/.curated/figma-generate-design",
+      "line": 17
+    },
+    {
+      "level": "warn",
+      "code": "link-escapes-skill",
+      "message": "link '../figma-use/SKILL.md#6-error-recovery--self-correction' points outside the skill directory; it breaks when the skill is installed alone",
+      "path": "skills/.curated/figma-generate-design",
+      "line": 322
+    },
+    {
+      "level": "warn",
+      "code": "link-escapes-skill",
+      "message": "link '../figma-use/SKILL.md' points outside the skill directory; it breaks when the skill is installed alone",
+      "path": "skills/.curated/figma-generate-design",
+      "line": 10
+    },
+    {
+      "level": "warn",
+      "code": "link-escapes-skill",
+      "message": "link '../figma-use/references/component-patterns.md#overriding-text-in-a-component-instance' points outside the skill directory; it breaks when the skill is installed alone",
+      "path": "skills/.curated/figma-generate-design",
+      "line": 243
+    },
+    {
+      "level": "warn",
+      "code": "link-escapes-skill",
+      "message": "link '../figma-use/references/component-patterns.md' points outside the skill directory; it breaks when the skill is installed alone",
+      "path": "skills/.curated/figma-generate-design",
+      "line": 314
+    },
+    {
+      "level": "warn",
+      "code": "link-escapes-skill",
+      "message": "link '../figma-use/references/effect-style-patterns.md' points outside the skill directory; it breaks when the skill is installed alone",
+      "path": "skills/.curated/figma-generate-design",
+      "line": 164
+    },
+    {
+      "level": "warn",
+      "code": "link-escapes-skill",
+      "message": "link '../figma-use/references/gotchas.md' points outside the skill directory; it breaks when the skill is installed alone",
+      "path": "skills/.curated/figma-generate-design",
+      "line": 318
+    },
+    {
+      "level": "warn",
+      "code": "link-escapes-skill",
+      "message": "link '../figma-use/references/text-style-patterns.md' points outside the skill directory; it breaks when the skill is installed alone",
+      "path": "skills/.curated/figma-generate-design",
+      "line": 164
+    },
+    {
+      "level": "warn",
+      "code": "link-escapes-skill",
+      "message": "link '../figma-use/references/variable-patterns.md' points outside the skill directory; it breaks when the skill is installed alone",
+      "path": "skills/.curated/figma-generate-design",
+      "line": 137
+    },
+    {
+      "level": "warn",
+      "code": "hidden-unicode",
+      "message": "references/naming-conventions.md line 216: U+FE0F VARIATION SELECTOR-16 can hide text from a reader; remove it",
+      "path": "skills/.curated/figma-generate-library"
+    },
+    {
+      "level": "warn",
+      "code": "link-escapes-skill",
+      "message": "link '../figma-code-connect-components/SKILL.md' points outside the skill directory; it breaks when the skill is installed alone",
+      "path": "skills/.curated/figma-implement-design",
+      "line": 17
+    },
+    {
+      "level": "warn",
+      "code": "link-escapes-skill",
+      "message": "link '../figma-create-design-system-rules/SKILL.md' points outside the skill directory; it breaks when the skill is installed alone",
+      "path": "skills/.curated/figma-implement-design",
+      "line": 18
+    },
+    {
+      "level": "warn",
+      "code": "link-escapes-skill",
+      "message": "link '../figma-generate-design/SKILL.md' points outside the skill directory; it breaks when the skill is installed alone",
+      "path": "skills/.curated/figma-implement-design",
+      "line": 16
+    },
+    {
+      "level": "warn",
+      "code": "link-escapes-skill",
+      "message": "link '../figma-use/SKILL.md' points outside the skill directory; it breaks when the skill is installed alone",
+      "path": "skills/.curated/figma-implement-design",
+      "line": 15
+    },
+    {
+      "level": "warn",
+      "code": "link-escapes-skill",
+      "message": "link '../figma-generate-design/SKILL.md' points outside the skill directory; it breaks when the skill is installed alone",
+      "path": "skills/.curated/figma-use",
+      "line": 12
+    },
+    {
+      "level": "warn",
+      "code": "description-no-when",
+      "message": "description has no 'when' clause (e.g. 'use when ...'); the model chooses the skill from the description alone",
+      "path": "skills/.curated/gh-address-comments"
+    },
+    {
+      "level": "note",
+      "code": "script-lint",
+      "message": "bundled-script lint: ruff 2 (S603 x1, S101 x1)",
+      "path": "skills/.curated/gh-address-comments"
+    },
+    {
+      "level": "note",
+      "code": "script-lint",
+      "message": "bundled-script lint: ruff 5 (S607 x3, S603 x2)",
+      "path": "skills/.curated/gh-fix-ci"
+    },
+    {
+      "level": "warn",
+      "code": "body-too-large",
+      "message": "SKILL.md body is 534 lines and about 9169 tokens (characters / 4); the limit is 500 lines or 5000 tokens. Move the detail into bundled files.",
+      "path": "skills/.curated/hatch-pet"
+    },
+    {
+      "level": "warn",
+      "code": "bundle-file-unreferenced",
+      "message": "2 of 11 bundled scripts and documents are never named in SKILL.md or a document it names (references/codex-pet-contract.md, references/qa-rubric.md); no document names them. Name each one where it is used, or remove it",
+      "path": "skills/.curated/hatch-pet"
+    },
+    {
+      "level": "warn",
+      "code": "path-missing",
+      "message": "'references/canonical-base.png' (in 'references/canonical-base.png') names no file in the skill directory; add the file or fix the path",
+      "path": "skills/.curated/hatch-pet",
+      "line": 391
+    },
+    {
+      "level": "warn",
+      "code": "install-unpinned",
+      "message": "2 installs name no version (pip jupyterlab, pip ipykernel); pin each as `pkg==1.2.3` (pip) or `pkg@1.2.3` (npm)",
+      "path": "skills/.curated/jupyter-notebook"
+    },
+    {
+      "level": "warn",
+      "code": "description-no-when",
+      "message": "description has no 'when' clause (e.g. 'use when ...'); the model chooses the skill from the description alone",
+      "path": "skills/.curated/migrate-to-codex"
+    },
+    {
+      "level": "warn",
+      "code": "permission-bypass-flag",
+      "message": "references/differences.md names a flag or mode that turns off the agent's permission prompts (line 59); say what it may run unprompted, or drop it",
+      "path": "skills/.curated/migrate-to-codex"
+    },
+    {
+      "level": "warn",
+      "code": "install-unpinned",
+      "message": "1 install name no version (npx netlify); pin each as `pkg==1.2.3` (pip) or `pkg@1.2.3` (npm)",
+      "path": "skills/.curated/netlify-deploy"
+    },
+    {
+      "level": "warn",
+      "code": "legacy-model-id",
+      "message": "references/latest-model.md line 16: model ID 'gpt-4.1-nano' is retired by openai on 2026-10-23; if this text calls the model, use gpt-5.6-luna (the vendor's replacement; check it is still served)",
+      "path": "skills/.curated/openai-docs"
+    },
+    {
+      "level": "warn",
+      "code": "legacy-model-id",
+      "message": "references/latest-model.md line 18: model ID 'gpt-5.1-codex-mini' is retired by openai on 2026-07-23; if this text calls the model, use gpt-5.6-terra (the vendor's replacement; check it is still served)",
+      "path": "skills/.curated/openai-docs"
+    },
+    {
+      "level": "warn",
+      "code": "legacy-model-id",
+      "message": "references/latest-model.md line 28: model ID 'sora-2' is retired by openai on 2026-09-24; the vendor names no replacement (see https://developers.openai.com/api/docs/deprecations)",
+      "path": "skills/.curated/openai-docs"
+    },
+    {
+      "level": "warn",
+      "code": "legacy-model-id",
+      "message": "references/latest-model.md line 29: model ID 'sora-2-pro' is retired by openai on 2026-09-24; the vendor names no replacement (see https://developers.openai.com/api/docs/deprecations)",
+      "path": "skills/.curated/openai-docs"
+    },
+    {
+      "level": "warn",
+      "code": "legacy-model-id",
+      "message": "references/upgrade-guide.md line 33: model ID 'o1' is retired by openai on 2026-10-23; if this text calls the model, use gpt-5.6-sol (the vendor's replacement; check it is still served)",
+      "path": "skills/.curated/openai-docs"
+    },
+    {
+      "level": "warn",
+      "code": "legacy-model-id",
+      "message": "references/upgrade-guide.md line 33: model ID 'o4-mini' is retired by openai on 2026-10-23; if this text calls the model, use gpt-5.6-terra (the vendor's replacement; check it is still served)",
+      "path": "skills/.curated/openai-docs"
+    },
+    {
+      "level": "warn",
+      "code": "mirror-drift",
+      "message": "SKILL.md differs from skills/.system/openai-docs (the same skill name in another path); the copies may have drifted apart",
+      "path": "skills/.curated/openai-docs"
+    },
+    {
+      "level": "warn",
+      "code": "name-conflict",
+      "message": "name 'openai-docs' is also used by skills/.system/openai-docs, with different content; `skill routing --against` (or `catalog routing ROOT`) leaves this name out of the field until one is renamed or removed",
+      "path": "skills/.curated/openai-docs"
+    },
+    {
+      "level": "warn",
+      "code": "install-unpinned",
+      "message": "3 installs name no version (pip reportlab, pip pdfplumber, pip pypdf); pin each as `pkg==1.2.3` (pip) or `pkg@1.2.3` (npm)",
+      "path": "skills/.curated/pdf"
+    },
+    {
+      "level": "warn",
+      "code": "install-unpinned",
+      "message": "2 installs name no version (npm @playwright/cli, npx @playwright/cli); pin each as `pkg==1.2.3` (pip) or `pkg@1.2.3` (npm)",
+      "path": "skills/.curated/playwright"
+    },
+    {
+      "level": "warn",
+      "code": "body-too-large",
+      "message": "SKILL.md body is 688 lines and about 7890 tokens (characters / 4); the limit is 500 lines or 5000 tokens. Move the detail into bundled files.",
+      "path": "skills/.curated/playwright-interactive"
+    },
+    {
+      "level": "warn",
+      "code": "description-no-when",
+      "message": "description has no 'when' clause (e.g. 'use when ...'); the model chooses the skill from the description alone",
+      "path": "skills/.curated/playwright-interactive"
+    },
+    {
+      "level": "warn",
+      "code": "install-unpinned",
+      "message": "3 installs name no version (npm playwright, npx playwright, npm electron); pin each as `pkg==1.2.3` (pip) or `pkg@1.2.3` (npm)",
+      "path": "skills/.curated/playwright-interactive"
+    },
+    {
+      "level": "warn",
+      "code": "install-unpinned",
+      "message": "1 install name no version (npx prisma); pin each as `pkg==1.2.3` (pip) or `pkg@1.2.3` (npm)",
+      "path": "skills/.curated/render-deploy"
+    },
+    {
+      "level": "warn",
+      "code": "pipe-to-shell",
+      "message": "a download is piped into a shell or interpreter in SKILL.md (line 111); save the file, read it, then run it",
+      "path": "skills/.curated/render-deploy"
+    },
+    {
+      "level": "note",
+      "code": "script-lint",
+      "message": "bundled-script lint: ruff 8 (S607 x4, S603 x4)",
+      "path": "skills/.curated/screenshot"
+    },
+    {
+      "level": "warn",
+      "code": "bundle-file-unreferenced",
+      "message": "1 of 5 bundled scripts and documents are never named in SKILL.md or a document it names (scripts/build_ownership_map.py); no document names them. Name each one where it is used, or remove it",
+      "path": "skills/.curated/security-ownership-map"
+    },
+    {
+      "level": "warn",
+      "code": "install-unpinned",
+      "message": "1 install name no version (pip networkx); pin each as `pkg==1.2.3` (pip) or `pkg@1.2.3` (npm)",
+      "path": "skills/.curated/security-ownership-map"
+    },
+    {
+      "level": "note",
+      "code": "script-lint",
+      "message": "bundled-script lint: ruff 5 (S603 x3, S101 x2)",
+      "path": "skills/.curated/security-ownership-map"
+    },
+    {
+      "level": "warn",
+      "code": "pipe-to-shell",
+      "message": "a download is piped into a shell or interpreter in SKILL.md (line 18); save the file, read it, then run it",
+      "path": "skills/.curated/sentry"
+    },
+    {
+      "level": "warn",
+      "code": "install-unpinned",
+      "message": "1 install name no version (pip openai); pin each as `pkg==1.2.3` (pip) or `pkg@1.2.3` (npm)",
+      "path": "skills/.curated/speech"
+    },
+    {
+      "level": "warn",
+      "code": "install-unpinned",
+      "message": "1 install name no version (pip openai); pin each as `pkg==1.2.3` (pip) or `pkg@1.2.3` (npm)",
+      "path": "skills/.curated/transcribe"
+    },
+    {
+      "level": "warn",
+      "code": "install-unpinned",
+      "message": "5 installs name no version (pip openai, pip pillow, pip if, ...); pin each as `pkg==1.2.3` (pip) or `pkg@1.2.3` (npm)",
+      "path": "skills/.system/imagegen"
+    },
+    {
+      "level": "warn",
+      "code": "legacy-model-id",
+      "message": "references/image-api.md line 8: model ID 'gpt-image-1' is retired by openai on 2026-10-23; if this text calls the model, use gpt-image-2.5-sunburst or gpt-image-2.5-flare (the vendor's replacement; check it is still served)",
+      "path": "skills/.system/imagegen"
+    },
+    {
+      "level": "warn",
+      "code": "legacy-model-id",
+      "message": "scripts/image_gen.py line 132: model ID 'gpt-image-1' is retired by openai on 2026-10-23; if this text calls the model, use gpt-image-2.5-sunburst or gpt-image-2.5-flare (the vendor's replacement; check it is still served)",
+      "path": "skills/.system/imagegen"
+    },
+    {
+      "level": "note",
+      "code": "script-lint",
+      "message": "bundled-script lint: ruff 2 (S110 x2)",
+      "path": "skills/.system/imagegen"
+    },
+    {
+      "level": "error",
+      "code": "duplicate-skill",
+      "message": "duplicate skill identity",
+      "path": "skills/.system/openai-docs"
+    },
+    {
+      "level": "warn",
+      "code": "legacy-model-id",
+      "message": "references/latest-model.md line 16: model ID 'gpt-4.1-nano' is retired by openai on 2026-10-23; if this text calls the model, use gpt-5.6-luna (the vendor's replacement; check it is still served)",
+      "path": "skills/.system/openai-docs"
+    },
+    {
+      "level": "warn",
+      "code": "legacy-model-id",
+      "message": "references/latest-model.md line 18: model ID 'gpt-5.1-codex-mini' is retired by openai on 2026-07-23; if this text calls the model, use gpt-5.6-terra (the vendor's replacement; check it is still served)",
+      "path": "skills/.system/openai-docs"
+    },
+    {
+      "level": "warn",
+      "code": "legacy-model-id",
+      "message": "references/latest-model.md line 27: model ID 'sora-2' is retired by openai on 2026-09-24; the vendor names no replacement (see https://developers.openai.com/api/docs/deprecations)",
+      "path": "skills/.system/openai-docs"
+    },
+    {
+      "level": "warn",
+      "code": "legacy-model-id",
+      "message": "references/latest-model.md line 28: model ID 'sora-2-pro' is retired by openai on 2026-09-24; the vendor names no replacement (see https://developers.openai.com/api/docs/deprecations)",
+      "path": "skills/.system/openai-docs"
+    },
+    {
+      "level": "warn",
+      "code": "legacy-model-id",
+      "message": "references/upgrade-guide.md line 33: model ID 'o1' is retired by openai on 2026-10-23; if this text calls the model, use gpt-5.6-sol (the vendor's replacement; check it is still served)",
+      "path": "skills/.system/openai-docs"
+    },
+    {
+      "level": "warn",
+      "code": "legacy-model-id",
+      "message": "references/upgrade-guide.md line 33: model ID 'o4-mini' is retired by openai on 2026-10-23; if this text calls the model, use gpt-5.6-terra (the vendor's replacement; check it is still served)",
+      "path": "skills/.system/openai-docs"
+    },
+    {
+      "level": "warn",
+      "code": "mirror-drift",
+      "message": "SKILL.md differs from skills/.curated/openai-docs (the same skill name in another path); the copies may have drifted apart",
+      "path": "skills/.system/openai-docs"
+    },
+    {
+      "level": "warn",
+      "code": "name-conflict",
+      "message": "name 'openai-docs' is also used by skills/.curated/openai-docs, with different content; `skill routing --against` (or `catalog routing ROOT`) leaves this name out of the field until one is renamed or removed",
+      "path": "skills/.system/openai-docs"
+    },
+    {
+      "level": "warn",
+      "code": "path-missing",
+      "message": "'assets/font.ttf' (in 'assets/font.ttf') names no file in the skill directory; add the file or fix the path",
+      "path": "skills/.system/skill-creator",
+      "line": 111
+    },
+    {
+      "level": "warn",
+      "code": "path-missing",
+      "message": "'assets/logo.png' (in 'assets/logo.png') names no file in the skill directory; add the file or fix the path",
+      "path": "skills/.system/skill-creator",
+      "line": 111
+    },
+    {
+      "level": "warn",
+      "code": "path-missing",
+      "message": "'assets/slides.pptx' (in 'assets/slides.pptx') names no file in the skill directory; add the file or fix the path",
+      "path": "skills/.system/skill-creator",
+      "line": 111
+    },
+    {
+      "level": "warn",
+      "code": "path-missing",
+      "message": "'references/api_docs.md' (in 'references/api_docs.md') names no file in the skill directory; add the file or fix the path",
+      "path": "skills/.system/skill-creator",
+      "line": 100
+    },
+    {
+      "level": "warn",
+      "code": "path-missing",
+      "message": "'references/finance.md' (in 'references/finance.md') names no file in the skill directory; add the file or fix the path",
+      "path": "skills/.system/skill-creator",
+      "line": 100
+    },
+    {
+      "level": "warn",
+      "code": "path-missing",
+      "message": "'references/mnda.md' (in 'references/mnda.md') names no file in the skill directory; add the file or fix the path",
+      "path": "skills/.system/skill-creator",
+      "line": 100
+    },
+    {
+      "level": "warn",
+      "code": "path-missing",
+      "message": "'references/policies.md' (in 'references/policies.md') names no file in the skill directory; add the file or fix the path",
+      "path": "skills/.system/skill-creator",
+      "line": 100
+    },
+    {
+      "level": "warn",
+      "code": "path-missing",
+      "message": "'references/schema.md' (in 'references/schema.md') names no file in the skill directory; add the file or fix the path",
+      "path": "skills/.system/skill-creator",
+      "line": 273
+    },
+    {
+      "level": "warn",
+      "code": "path-missing",
+      "message": "'scripts/rotate_pdf.py' (in 'scripts/rotate_pdf.py') names no file in the skill directory; add the file or fix the path",
+      "path": "skills/.system/skill-creator",
+      "line": 91
+    },
+    {
+      "level": "warn",
+      "code": "bundle-file-unreferenced",
+      "message": "1 of 3 bundled scripts and documents are never named in SKILL.md or a document it names (scripts/github_utils.py); no document names them. Name each one where it is used, or remove it",
+      "path": "skills/.system/skill-installer"
+    },
+    {
+      "level": "note",
+      "code": "script-lint",
+      "message": "bundled-script lint: ruff 3 (S310 x2, S603 x1)",
+      "path": "skills/.system/skill-installer"
+    }
+  ],
+  "status": "fail",
+  "source": {
+    "commit": "49f948faa9258a0c61caceaf225e179651397431",
+    "dirty": false
+  },
+  "checker": {
+    "dokimi_version": "0.2.0",
+    "python_version": "3.13.17",
+    "package_sha256": "sha256:a10aa835f10272cd08ca2e6d118ed31503b00770494c4a37c867476d8c02241a"
+  },
+  "plan_digest": "sha256:2c3a61ed63d3ed3c7448df5414de4701f47c8de1b1dce71bd6bab645187afbe8"
+}

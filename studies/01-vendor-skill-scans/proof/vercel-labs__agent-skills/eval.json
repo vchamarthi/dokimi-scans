@@ -1,0 +1,193 @@
+{
+  "schema_version": "cli_output.v1",
+  "kind": "catalog eval",
+  "run_id": "20261202T220132Z-88e51d2a",
+  "status": "complete",
+  "verdict": "fail",
+  "reason": "4 skill(s) fail, 0 shared finding(s)",
+  "error": null,
+  "summary": {
+    "dokimi_version": "0.2.0",
+    "tier": "static",
+    "skills": 9,
+    "evaluation": {
+      "no_tasks": 9
+    }
+  },
+  "subjects": [
+    {
+      "subject": "deploy-to-vercel",
+      "verdict": "pass",
+      "findings": [
+        {
+          "level": "warn",
+          "code": "install-unpinned",
+          "message": "2 installs name no version (npm vercel, npx vercel); pin each as `pkg==1.2.3` (pip) or `pkg@1.2.3` (npm)",
+          "file": "/tmp/task5/vercel-labs__agent-skills/skills/deploy-to-vercel/SKILL.md"
+        }
+      ]
+    },
+    {
+      "subject": "vercel-cli-with-tokens",
+      "verdict": "pass",
+      "findings": [
+        {
+          "level": "warn",
+          "code": "install-unpinned",
+          "message": "1 install name no version (npm vercel); pin each as `pkg==1.2.3` (pip) or `pkg@1.2.3` (npm)",
+          "file": "/tmp/task5/vercel-labs__agent-skills/skills/vercel-cli-with-tokens/SKILL.md"
+        }
+      ]
+    },
+    {
+      "subject": "vercel-composition-patterns",
+      "verdict": "fail",
+      "findings": [
+        {
+          "level": "warn",
+          "code": "bundle-file-unreferenced",
+          "message": "6 of 8 bundled scripts and documents are never named in SKILL.md or a document it names (rules/architecture-compound-components.md, rules/patterns-children-over-render-props.md, rules/patterns-explicit-variants.md, ...); no document names them. Name each one where it is used, or remove it",
+          "file": "/tmp/task5/vercel-labs__agent-skills/skills/composition-patterns/SKILL.md"
+        },
+        {
+          "level": "error",
+          "code": "name-mismatch",
+          "message": "name 'vercel-composition-patterns' is not the directory name 'composition-patterns'; rename the directory to 'vercel-composition-patterns' or set name to 'composition-patterns'",
+          "file": "/tmp/task5/vercel-labs__agent-skills/skills/composition-patterns/SKILL.md",
+          "line": 2
+        }
+      ]
+    },
+    {
+      "subject": "vercel-optimize",
+      "verdict": "pass",
+      "findings": [
+        {
+          "level": "warn",
+          "code": "bundle-file-unreferenced",
+          "message": "70 of 148 bundled scripts and documents are never named in SKILL.md or a document it names (lib/auth-route.mjs, lib/cost-coverage.mjs, lib/dedup-recs.mjs, ...); no document names them. Name each one where it is used, or remove it",
+          "file": "/tmp/task5/vercel-labs__agent-skills/skills/vercel-optimize/SKILL.md"
+        },
+        {
+          "level": "warn",
+          "code": "install-unpinned",
+          "message": "2 installs name no version (npx skills, npm vercel); pin each as `pkg==1.2.3` (pip) or `pkg@1.2.3` (npm)",
+          "file": "/tmp/task5/vercel-labs__agent-skills/skills/vercel-optimize/SKILL.md"
+        }
+      ]
+    },
+    {
+      "subject": "vercel-react-best-practices",
+      "verdict": "fail",
+      "findings": [
+        {
+          "level": "warn",
+          "code": "bundle-file-unreferenced",
+          "message": "65 of 70 bundled scripts and documents are never named in SKILL.md or a document it names (rules/advanced-effect-event-deps.md, rules/advanced-event-handler-refs.md, rules/advanced-init-once.md, ...); no document names them. Name each one where it is used, or remove it",
+          "file": "/tmp/task5/vercel-labs__agent-skills/skills/react-best-practices/SKILL.md"
+        },
+        {
+          "level": "warn",
+          "code": "install-unpinned",
+          "message": "1 install name no version (npx svgo); pin each as `pkg==1.2.3` (pip) or `pkg@1.2.3` (npm)",
+          "file": "/tmp/task5/vercel-labs__agent-skills/skills/react-best-practices/SKILL.md"
+        },
+        {
+          "level": "error",
+          "code": "name-mismatch",
+          "message": "name 'vercel-react-best-practices' is not the directory name 'react-best-practices'; rename the directory to 'vercel-react-best-practices' or set name to 'react-best-practices'",
+          "file": "/tmp/task5/vercel-labs__agent-skills/skills/react-best-practices/SKILL.md",
+          "line": 2
+        }
+      ]
+    },
+    {
+      "subject": "vercel-react-native-skills",
+      "verdict": "fail",
+      "findings": [
+        {
+          "level": "warn",
+          "code": "bundle-file-unreferenced",
+          "message": "34 of 36 bundled scripts and documents are never named in SKILL.md or a document it names (rules/animation-derived-value.md, rules/animation-gesture-detector-press.md, rules/design-system-compound-components.md, ...); no document names them. Name each one where it is used, or remove it",
+          "file": "/tmp/task5/vercel-labs__agent-skills/skills/react-native-skills/SKILL.md"
+        },
+        {
+          "level": "warn",
+          "code": "install-unpinned",
+          "message": "1 install name no version (npx expo); pin each as `pkg==1.2.3` (pip) or `pkg@1.2.3` (npm)",
+          "file": "/tmp/task5/vercel-labs__agent-skills/skills/react-native-skills/SKILL.md"
+        },
+        {
+          "level": "error",
+          "code": "name-mismatch",
+          "message": "name 'vercel-react-native-skills' is not the directory name 'react-native-skills'; rename the directory to 'vercel-react-native-skills' or set name to 'react-native-skills'",
+          "file": "/tmp/task5/vercel-labs__agent-skills/skills/react-native-skills/SKILL.md",
+          "line": 2
+        }
+      ]
+    },
+    {
+      "subject": "vercel-react-view-transitions",
+      "verdict": "fail",
+      "findings": [
+        {
+          "level": "warn",
+          "code": "install-unpinned",
+          "message": "1 install name no version (npx skills); pin each as `pkg==1.2.3` (pip) or `pkg@1.2.3` (npm)",
+          "file": "/tmp/task5/vercel-labs__agent-skills/skills/react-view-transitions/SKILL.md"
+        },
+        {
+          "level": "error",
+          "code": "name-mismatch",
+          "message": "name 'vercel-react-view-transitions' is not the directory name 'react-view-transitions'; rename the directory to 'vercel-react-view-transitions' or set name to 'react-view-transitions'",
+          "file": "/tmp/task5/vercel-labs__agent-skills/skills/react-view-transitions/SKILL.md",
+          "line": 2
+        }
+      ]
+    },
+    {
+      "subject": "web-design-guidelines",
+      "verdict": "pass",
+      "findings": []
+    },
+    {
+      "subject": "writing-guidelines",
+      "verdict": "pass",
+      "findings": []
+    }
+  ],
+  "artifacts": {
+    "out_dir": "/tmp/evidence/baseline/vercel-labs__agent-skills/evaluation",
+    "files": [
+      "/tmp/evidence/baseline/vercel-labs__agent-skills/evaluation/catalog.json",
+      "/tmp/evidence/baseline/vercel-labs__agent-skills/evaluation/plan.json",
+      "/tmp/evidence/baseline/vercel-labs__agent-skills/evaluation/result.json",
+      "/tmp/evidence/baseline/vercel-labs__agent-skills/evaluation/report.md"
+    ]
+  },
+  "cost": {
+    "spent_usd": 0.0,
+    "cap_usd": null,
+    "remaining_usd": null,
+    "estimate_kind": null,
+    "calls": 0,
+    "priced": null
+  },
+  "limits": [],
+  "next": [],
+  "data": {
+    "evaluation": {
+      "deploy-to-vercel": "no_tasks",
+      "vercel-cli-with-tokens": "no_tasks",
+      "vercel-composition-patterns": "no_tasks",
+      "vercel-optimize": "no_tasks",
+      "vercel-react-best-practices": "no_tasks",
+      "vercel-react-native-skills": "no_tasks",
+      "vercel-react-view-transitions": "no_tasks",
+      "web-design-guidelines": "no_tasks",
+      "writing-guidelines": "no_tasks"
+    },
+    "shared_findings": [],
+    "plan_digest": "sha256:55fa0b6d27e92f2e852ee60d67ab3fb783af9d14fe13bd14edfbe594e930385a"
+  }
+}

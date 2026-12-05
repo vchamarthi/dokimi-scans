@@ -1,0 +1,613 @@
+{
+  "schema_version": "arms.v1",
+  "run_id": "20261202T182908Z-729fd916",
+  "dokimi_version": "0.2.0",
+  "generated_at": "2026-12-02T18:29:59.327967Z",
+  "library_name": "oneTBB C++ threading library",
+  "model": "haiku",
+  "provider": "claude-cli",
+  "harness": "arms-runner",
+  "plugin_set": "none",
+  "plugin_set_id": "sha256:e3b0c44298fc1c149afbf4c8996fb924",
+  "plugins": [],
+  "cell": "haiku|arms-runner|none",
+  "arms": [
+    "baseline",
+    "docs"
+  ],
+  "baseline_arm": "baseline",
+  "total_questions": 3,
+  "run_config": {
+    "max_tokens": null,
+    "max_iterations": 6,
+    "grounded_from_topics": false,
+    "temperature": null,
+    "seed": null
+  },
+  "grounded_from_topics": false,
+  "grounded_questions": 0,
+  "answers": [
+    {
+      "question_id": "q_001",
+      "question_text": "When nesting an inner tbb::parallel_for inside an outer tbb::parallel_for in oneTBB, what is the difference between parallelizing both loops versus parallelizing only the outer loop and keeping the inner loop serial, and how does the work-stealing scheduler and task_arena behavior affect which approach performs better?",
+      "library_name": "oneTBB C++ threading library",
+      "category": null,
+      "difficulty": "intermediate",
+      "persona": null,
+      "arms": {
+        "baseline": {
+          "answer": "# Nested vs. Outer-Only `parallel_for` in oneTBB\n\nThe main trade-off is **parallel slack versus scheduling overhead and locality**. Nested parallelism exposes more tasks to the scheduler, which helps when the outer loop has few iterations or uneven work. Outer-only parallelism is usually cheaper and more cache-friendly when the outer loop already provides enough independent work to keep all cores busy.\n\n## The two versions\n\n```cpp\n#include <tbb/parallel_for.h>\n#include <tbb/blocked_range.h>\n#include <vector>\n#include <cstddef>\n\n// Option A: parallelize only the outer loop; the inner loop runs serially.\nvoid outer_only(std::vector<std::vector<float>>& M) {\n    tbb::parallel_for(tbb::blocked_range<std::size_t>(0, M.size()),\n        [&](const tbb::blocked_range<std::size_t>& rows) {\n            for (std::size_t i = rows.begin(); i != rows.end(); ++i)\n                for (std::size_t j = 0; j < M[i].size(); ++j)\n                    M[i][j] = compute(i, j);\n        });\n}\n\n// Option B: parallelize both loops.\nvoid nested(std::vector<std::vector<float>>& M) {\n    tbb::parallel_for(tbb::blocked_range<std::size_t>(0, M.size()),\n        [&](const tbb::blocked_range<std::size_t>& rows) {\n            for (std::size_t i = rows.begin(); i != rows.end(); ++i) {\n                tbb::parallel_for(tbb::blocked_range<std::size_t>(0, M[i].size(), 256),\n                    [&, i](const tbb::blocked_range<std::size_t>& cols) {\n                        for (std::size_t j = cols.begin(); j != cols.end(); ++j)\n                            M[i][j] = compute(i, j);\n                    });\n            }\n        });\n}\n\n// Option C (often the best): one 2D parallel_for, no nesting.\nvoid flat2d(std::vector<std::vector<float>>& M) {\n    tbb::parallel_for(tbb::blocked_range2d<std::size_t>(0, M.size(), 0, M[0].size()),\n        [&](const tbb::blocked_range2d<std::size_t>& r) {\n            for (std::size_t i = r.rows().begin(); i != r.rows().end(); ++i)\n                for (std::size_t j = r.cols().begin(); j != r.cols().end(); ++j)\n                    M[i][j] = compute(i, j);\n        });\n}\n```\n\nOption C assumes a rectangular grid. Jagged rows like `std::vector<std::vector<float>>` work only if the row lengths are equal. Otherwise, use Option B.\n\n## How the work-stealing scheduler affects this\n\n1. **No extra threads.** Nested `parallel_for` calls don't create threads. All tasks run in the same arena of worker threads, which defaults to `hardware_concurrency()`.\n\n2. **Inner tasks go to the local deque.** When a worker runs an outer task and calls the inner `parallel_for`, the resulting tasks are pushed onto that worker's local deque. The owner pops from its own end (LIFO, cache-friendly). Idle workers steal from the other end, taking the oldest and typically largest subranges.\n\n3. **Idle cores get work automatically.** If the outer loop has only 4 iterations on a 16-core machine, the other 12 cores can steal inner-loop tasks. This is the case where nesting clearly wins.\n\n4. **Saturated cores make nesting pure overhead.** If the outer loop already has, say, 10,000 iterations on 16 cores, every core is busy. The inner tasks just add splitting, deque operations, and reduced locality (a row's data may be touched by different threads).\n\n5. **Waiting threads help, which can add latency.** A thread blocked in an inner `parallel_for` doesn't sleep. It steals and runs other tasks, possibly unrelated outer work. This is good for throughput but can delay the thread's own loop from finishing.\n\n## The role of `task_arena`\n\nA `tbb::task_arena` is an isolated pool of worker slots. You use it to cap concurrency or to keep work from interfering with other work.\n\n```cpp\n#include <tbb/task_arena.h>\n\n// Run the nested loops with at most 4 threads.\nvoid nested_limited(std::vector<std::vector<float>>& M) {\n    tbb::task_arena arena(4);\n    arena.execute([&] { nested(M); });\n}\n```\n\nNested `parallel_for` calls inside `execute` stay in that arena, so they never use more than 4 threads. This is useful for:\n\n- **Capping parallelism** when the outer loop shares the machine with other workloads.\n- **Comparing configurations** fairly in benchmarks, such as measuring scaling at 1, 2, 4, 8 threads.\n\nTo keep a waiting thread from running unrelated tasks, use isolation:\n\n```cpp\ntbb::this_task_arena::isolate([&] {\n    nested(M);   // this thread only runs tasks from this loop while waiting\n});\n```\n\nIsolation helps latency-sensitive code, but it can reduce throughput because a waiting thread can't help with other work.\n\n## Practical guidance\n\n| Situation | Better choice |\n|---|---|\n| Outer count \u226b cores, roughly uniform work | Outer only |\n| Outer count < cores, or highly uneven rows | Nested (or flat 2D) |\n| Rectangular data, want both dimensions parallel | `blocked_range2d` |\n| Inner work per iteration is tiny | Outer only, or add a grain size |\n| Shared machine, need to cap threads | Wrap in `task_arena` |\n\nSome additional points:\n\n- **Set a grain size** on the inner loop (as in `blocked_range<size_t>(0, n, 256)`) so each task does enough work to amortize scheduling costs.\n- **Keep the default `auto_partitioner`** unless you have a reason to change it. It adapts split granularity to stealing activity.\n- **Measure.** The answer depends on the data size, the number of cores, and the cost of `compute`. Time both variants with `tbb::tick_count` or a benchmark harness, and check scaling at several thread counts with a `task_arena` of each size.\n\nIn short, nesting pays off when the outer loop alone can't keep the cores busy, because work-stealing lets idle workers pick up inner tasks. When the outer loop already has enough parallelism, outer-only usually performs better because it has less overhead and better locality. A single 2D `parallel_for` often gets the benefits of both without the nesting cost.",
+          "raw_answer": null,
+          "model": "haiku",
+          "harness": "arms-runner",
+          "plugin_set": "none",
+          "plugin_set_id": "sha256:e3b0c44298fc1c149afbf4c8996fb924",
+          "used_system_prompt": false,
+          "replayed": false,
+          "context_chunks": [],
+          "token_usage": {
+            "prompt_tokens": 737,
+            "completion_tokens": 4107,
+            "total_tokens": 4844
+          },
+          "metrics": {
+            "prompt_tokens": 737,
+            "completion_tokens": 4107,
+            "total_tokens": 4844,
+            "reasoning_tokens": 0,
+            "cache_read_tokens": 0,
+            "cache_write_tokens": 735,
+            "cost_usd": null,
+            "latency_sec": 19.6438,
+            "ttft_sec": null,
+            "n_calls": 1,
+            "cost_known_calls": 0,
+            "role": "main",
+            "resolved_model": "claude-haiku-5-5",
+            "raw_answer_chars": 5835,
+            "final_answer_chars": 5835
+          },
+          "metadata": {
+            "arm_kind": "baseline"
+          },
+          "elapsed_sec": 19.66,
+          "judge_context_sha256": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "docs": {
+          "answer": "## Short answer\n\nParallelizing both loops gives the scheduler more independent work, which helps when the outer loop has few iterations or the inner loop is expensive. Keeping the inner loop serial avoids nested scheduling overhead and keeps each outer iteration on one thread, which is safer for thread-local state. The work-stealing scheduler makes nesting cheap enough to be worthwhile in many cases, but it also means outer iterations can interleave on a thread. A separate `task_arena` or `this_task_arena::isolate` prevents that interleaving when correctness depends on it.\n\n## What happens when both loops are parallel\n\nWhen the outer iteration calls the inner `parallel_for`, the inner loop's tasks go onto the calling thread's work-stealing deque. Other idle threads can steal them. The thread that is waiting for the inner loop does not sit idle: it executes any available task, including tasks from the outer loop. This is the \"unsequenced\" behavior described in the Work Isolation section.\n\nSo the nested loop does not create new threads. It only adds tasks to the same fixed pool. Its benefits are:\n\n- **Load balancing:** If outer iterations are uneven, or there are fewer outer iterations than cores, the inner loop's tasks fill the idle cores.\n- **Core utilization:** A thread waiting on the inner loop keeps working rather than blocking.\n\nIts costs are:\n\n- **Correctness hazards:** A thread may run another outer iteration while it is inside the inner loop, which can change thread-local values.\n- **Overhead:** Each nested call creates and schedules tasks. This is wasted when the inner loop is small.\n- **Possible deadlocks** in some dependency patterns, as the spec notes.\n\n```cpp\noneapi::tbb::enumerable_thread_specific<int> ets;\noneapi::tbb::parallel_for(0, N1, [&ets](int i) {\n    ets.local() = i;\n    oneapi::tbb::parallel_for(0, N2, [](int j) { /* work */ });\n    assert(ets.local() == i);   // may fail: the thread may have run other outer iterations\n});\n```\n\n## Parallelizing only the outer loop\n\nWith a serial inner loop, each outer iteration runs entirely on one thread. There is no nested scheduling and no interleaving, so thread-local state stays valid. The cost is parallelism:\n\n- If `N1` is smaller than the number of threads, cores go unused.\n- If outer iterations are unequal in cost, the slowest one sets the total time.\n\n```cpp\noneapi::tbb::parallel_for(0, N1, [](int i) {\n    for (int j = 0; j < N2; ++j) { /* work */ }\n});\n```\n\n## Using isolation to keep nesting safe\n\n`this_task_arena::isolate` restricts the calling thread to tasks spawned inside the isolated region. The thread cannot take outer-level tasks, so the thread-local assertion holds. Other threads are unaffected.\n\n```cpp\noneapi::tbb::enumerable_thread_specific<int> ets;\noneapi::tbb::parallel_for(0, N1, [&ets](int i) {\n    ets.local() = i;\n    oneapi::tbb::this_task_arena::isolate([] {\n        oneapi::tbb::parallel_for(0, N2, [](int j) { /* work */ });\n    });\n    assert(ets.local() == i);   // valid\n});\n```\n\nIsolation is generally cheaper than the separate-arena approach:\n\n```cpp\noneapi::tbb::task_arena nested;\noneapi::tbb::parallel_for(0, N1, [&](int i) {\n    ets.local() = i;\n    nested.execute([] {\n        oneapi::tbb::parallel_for(0, N2, [](int j) { /* work */ });\n    });\n    assert(ets.local() == i);\n});\n```\n\nWith `task_arena::execute`, the calling thread moves into the nested arena, so it only works on that arena's tasks. This also has overhead from switching arenas, and the nested arena's concurrency settings can limit parallelism. The spec notes that `isolate` avoids these overheads.\n\n## Which to choose\n\n- **Outer loop has many iterations (at least a few per core), inner work is small:** parallelize the outer loop only and keep the inner loop serial.\n- **Outer loop is short, or inner work is large or uneven:** nest, since the extra tasks improve load balancing.\n- **Thread-local state, or dependencies that could deadlock:** nest with `this_task_arena::isolate`, or use a separate `task_arena`.\n- **Two-dimensional iteration space:** often the best option is a single loop over `blocked_range2d`, which gives the scheduler all the work without nested calls:\n\n```cpp\noneapi::tbb::parallel_for(\n    oneapi::tbb::blocked_range2d<int>(0, N1, 0, N2),\n    [](const oneapi::tbb::blocked_range2d<int>& r) {\n        for (int i = r.rows().begin(); i != r.rows().end(); ++i)\n            for (int j = r.cols().begin(); j != r.cols().end(); ++j)\n                { /* work */ }\n    });\n```\n\nMeasure before deciding. Whether nesting helps depends on the core count, the size of each iteration, and how the data fits in cache.",
+          "raw_answer": null,
+          "model": "haiku",
+          "harness": "arms-runner",
+          "plugin_set": "none",
+          "plugin_set_id": "sha256:e3b0c44298fc1c149afbf4c8996fb924",
+          "used_system_prompt": false,
+          "replayed": false,
+          "context_chunks": [
+            {
+              "source": "local",
+              "snippet": ".. _work_isolation:\n\nWork Isolation\n==============\n\n\n.. container:: section\n\n\n   In |full_name|, a thread waiting for a\n   group of tasks to complete might execute other available tasks. In\n   particu\u2026",
+              "relevance_score": 0.691
+            },
+            {
+              "source": "local",
+              "snippet": ".. _Bandwidth_and_Cache_Affinity:\n\nBandwidth and Cache Affinity\n============================\n\n\nFor a sufficiently simple function ``Foo``, the examples might not show\ngood speedup when written as para\u2026",
+              "relevance_score": 0.655
+            },
+            {
+              "source": "local",
+              "snippet": ".. _parallel_for:\n\nparallel_for\n============\n\n\nSuppose you want to apply a function ``Foo`` to each element of an\narray, and it is safe to process each element concurrently. Here is the\nsequential cod\u2026",
+              "relevance_score": 0.636
+            }
+          ],
+          "token_usage": {
+            "prompt_tokens": 5207,
+            "completion_tokens": 3129,
+            "total_tokens": 8336
+          },
+          "metrics": {
+            "prompt_tokens": 5207,
+            "completion_tokens": 3129,
+            "total_tokens": 8336,
+            "reasoning_tokens": 0,
+            "cache_read_tokens": 0,
+            "cache_write_tokens": 5205,
+            "cost_usd": null,
+            "latency_sec": 15.027,
+            "ttft_sec": null,
+            "n_calls": 1,
+            "cost_known_calls": 0,
+            "role": "main",
+            "resolved_model": "claude-haiku-5-5",
+            "raw_answer_chars": 4644,
+            "final_answer_chars": 4644
+          },
+          "metadata": {
+            "arm_kind": "docs",
+            "library_id": "local:<lab>/oneTBB/inputs/docs",
+            "raw_count": 5,
+            "after_rerank": 5,
+            "top_score": 0.691
+          },
+          "elapsed_sec": 15.03,
+          "judge_context_sha256": "sha256:109961d078c29e65a4270718cd782505e25861392cfb76853f7f4a5e3e492366"
+        }
+      }
+    },
+    {
+      "question_id": "q_002",
+      "question_text": "What is the difference between cancelling work via task_group_context::cancel_group_execution() and throwing an exception from within a parallel_for body in oneTBB, and how does each affect whether sibling tasks and nested algorithms in the same context keep running?",
+      "library_name": "oneTBB C++ threading library",
+      "category": null,
+      "difficulty": "intermediate",
+      "persona": null,
+      "arms": {
+        "baseline": {
+          "answer": "## Short answer\n\n- **`cancel_group_execution()`** is a *controlled, non-exceptional* stop. It marks the whole `task_group_context` as cancelled. Tasks that haven't started are skipped, and the algorithm returns normally to its caller. Nothing is thrown.\n- **Throwing from a `parallel_for` body** is an *error* path. oneTBB captures the first exception, cancels the context the algorithm is running in, waits for running bodies to return, and then rethrows the exception from the `parallel_for` call.\n\nIn both cases, running body invocations are never preempted. Each one runs until it returns, so long bodies must check for cancellation themselves.\n\n## How each affects siblings and nested algorithms\n\nCancellation propagates **downward** through bound contexts. Nested algorithms that don't supply their own context are bound to the enclosing context, so they receive the cancellation. Exceptions, however, cancel the context they were thrown in and then propagate **upward** to whoever called the algorithm.\n\n| Mechanism | Context affected | Sibling tasks in same context | Nested algorithms | Caller sees |\n|---|---|---|---|---|\n| `ctx.cancel_group_execution()` | The given context | Unstarted ones are skipped; running ones finish | Skipped/cancelled (they're bound to ctx) | Normal return; check `ctx.is_group_execution_cancelled()` |\n| Exception in body, user passed `ctx` | The given context | Cancelled the same way | Cancelled | Exception rethrown (first one only) |\n| Exception in body, no context passed | Algorithm's internal context | Only that algorithm's tasks | Cancelled (they're in that internal context) | Exception rethrown |\n\n## Example 1: Explicit cancellation\n\n```cpp\n#include <oneapi/tbb.h>\n#include <atomic>\n#include <iostream>\n\nint main() {\n    tbb::task_group_context ctx;\n    std::atomic<long> processed{0};\n\n    tbb::parallel_for(tbb::blocked_range<int>(0, 10'000'000),\n        [&](const tbb::blocked_range<int>& r) {\n            // Cooperative check: running bodies must poll for cancellation.\n            if (tbb::is_current_task_group_canceling()) return;\n\n            for (int i = r.begin(); i != r.end(); ++i) {\n                if (tbb::is_current_task_group_canceling()) return;\n                if (i == 100'000) ctx.cancel_group_execution();  // request stop\n                ++processed;\n            }\n        },\n        ctx);  // algorithm runs in ctx\n\n    // No exception: parallel_for returned normally.\n    std::cout << \"cancelled: \" << ctx.is_group_execution_cancelled()\n              << \", processed: \" << processed << \"\\n\";\n}\n```\n\n## Example 2: Exception from the body\n\n```cpp\n#include <oneapi/tbb.h>\n#include <stdexcept>\n#include <iostream>\n\nint main() {\n    tbb::task_group_context ctx;\n    try {\n        tbb::parallel_for(tbb::blocked_range<int>(0, 10'000'000),\n            [&](const tbb::blocked_range<int>& r) {\n                for (int i = r.begin(); i != r.end(); ++i) {\n                    if (i == 100'000) throw std::runtime_error(\"bad input\");\n                }\n            },\n            ctx);\n    } catch (const std::exception& e) {\n        // Exception is rethrown here, after running bodies have returned.\n        std::cout << \"caught: \" << e.what() << \"\\n\";\n    }\n    std::cout << \"ctx cancelled: \" << ctx.is_group_execution_cancelled() << \"\\n\"; // 1\n}\n```\n\n## Example 3: Nested algorithms and isolation\n\n```cpp\ntbb::task_group_context outer;\ntbb::parallel_for(tbb::blocked_range<int>(0, 8),\n    [&](const tbb::blocked_range<int>& r) {\n        for (int i = r.begin(); i != r.end(); ++i) {\n            // No context argument: bound to the enclosing context (outer).\n            tbb::parallel_for(tbb::blocked_range<int>(0, 1000),\n                [&](const tbb::blocked_range<int>& inner) {\n                    if (tbb::is_current_task_group_canceling()) return;\n                    /* ... work ... */\n                });\n            if (i == 3) outer.cancel_group_execution();\n            // Calling cancel_group_execution() on outer skips the unstarted\n            // inner and outer tasks. An exception in an inner loop would cancel\n            // only the inner algorithm's internal context, then propagate up\n            // and cancel outer.\n        }\n    }, outer);\n```\n\nTo keep a nested algorithm out of the outer cancellation scope, give it its own isolated context:\n\n```cpp\ntbb::task_group_context isolated(tbb::task_group_context::isolated);\ntbb::parallel_for(tbb::blocked_range<int>(0, 1000),\n    [](const tbb::blocked_range<int>&) { /* ... */ }, isolated);\n```\n\n## Practical guidance\n\n- Use `cancel_group_execution()` when stopping early is a normal outcome, such as a search that found its answer. Then poll `is_current_task_group_canceling()` in long bodies.\n- Throw when the body encounters a genuine error. You get stop-and-propagate behavior for free, but only the first exception is kept and the rest are discarded.\n- Pass an explicit context when you want to scope cancellation to a specific group of work. Omit it when you want an exception to stay local to that one algorithm.",
+          "raw_answer": null,
+          "model": "haiku",
+          "harness": "arms-runner",
+          "plugin_set": "none",
+          "plugin_set_id": "sha256:e3b0c44298fc1c149afbf4c8996fb924",
+          "used_system_prompt": false,
+          "replayed": false,
+          "context_chunks": [],
+          "token_usage": {
+            "prompt_tokens": 710,
+            "completion_tokens": 4039,
+            "total_tokens": 4749
+          },
+          "metrics": {
+            "prompt_tokens": 710,
+            "completion_tokens": 4039,
+            "total_tokens": 4749,
+            "reasoning_tokens": 0,
+            "cache_read_tokens": 0,
+            "cache_write_tokens": 708,
+            "cost_usd": null,
+            "latency_sec": 18.0194,
+            "ttft_sec": null,
+            "n_calls": 1,
+            "cost_known_calls": 0,
+            "role": "main",
+            "resolved_model": "claude-haiku-5-5",
+            "raw_answer_chars": 5054,
+            "final_answer_chars": 5054
+          },
+          "metadata": {
+            "arm_kind": "baseline"
+          },
+          "elapsed_sec": 18.05,
+          "judge_context_sha256": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "docs": {
+          "answer": "## Short answer\n\n- **`cancel_group_execution()`** is a *cooperative stop request*. It cancels the context and all its descendants, the algorithm returns normally, and no exception reaches the caller.\n- **Throwing from a body** cancels the same work *and* propagates the exception upward. Each enclosing algorithm is cancelled as the exception passes through it, and the first exception is rethrown to the caller.\n\nBoth cancel the target context and its children downward, so sibling tasks and nested algorithms in the same context stop. They differ in what happens upward and in what the caller observes.\n\n## `cancel_group_execution()`\n\nCalling `cancel_group_execution()` on a `task_group_context` marks that context as cancelled. Then:\n\n- Tasks in that context that have not started are skipped.\n- Tasks already running are not interrupted. They finish their current iteration or call, so cancellation is cooperative.\n- Nested algorithms whose contexts are children of this one are also cancelled, by downward propagation.\n- The algorithm call returns normally. No exception is thrown.\n- The enclosing algorithms are not cancelled, because cancellation only flows downward.\n\nYou check the outcome with `is_group_execution_cancelled()`. You must pass the context explicitly to the algorithm, as the context's `parallel_for(0, 1000, 1, body, ctx)` overload shows.\n\n```cpp\n#include <oneapi/tbb/parallel_for.h>\n#include <oneapi/tbb/task_group.h>\n#include <atomic>\n#include <cstdio>\n\nusing namespace oneapi::tbb;\n\nint main() {\n    task_group_context ctx;\n    std::atomic<int> executed{0};\n\n    parallel_for(0, 1000, 1,\n        [&](int i) {\n            if (i == 10)\n                ctx.cancel_group_execution();   // request stop, no exception\n            ++executed;                          // already-started iterations finish\n        },\n        ctx);                                    // pass context explicitly\n\n    // Returns normally here.\n    if (ctx.is_group_execution_cancelled())\n        std::printf(\"cancelled after %d iterations\\n\", executed.load());\n}\n```\n\n## Throwing an exception from a body\n\nWhen a body throws, oneTBB:\n\n1. Captures the exception in the algorithm's context.\n2. Cancels that context, skipping pending work and downward-propagating to children (sibling tasks and nested algorithms that share or descend from the context).\n3. Rethrows the captured exception from the algorithm call on the calling thread, which then propagates to the enclosing algorithm if there is one.\n\nSo the exception behaves like a cancellation plus upward propagation, and the caller sees it. The per-level sequence is spelled out in the context's \"Cancellation and Nested Parallelism\" section: an exception thrown in C cancels C, then B and its child D, then A and E, F, G.\n\n```cpp\n#include <oneapi/tbb/parallel_for.h>\n#include <atomic>\n#include <stdexcept>\n#include <cstdio>\n\nusing namespace oneapi::tbb;\n\nint main() {\n    std::atomic<int> executed{0};\n    try {\n        parallel_for(0, 1000, 1,\n            [&](int i) {\n                if (i == 10)\n                    throw std::runtime_error(\"bad iteration\");   // propagates\n                ++executed;\n            });\n    } catch (const std::runtime_error& e) {\n        std::printf(\"caught: %s (executed=%d)\\n\", e.what(), executed.load());\n    }\n}\n```\n\nIf you catch inside the body, oneTBB stops propagation there, and the exception does not cancel the surrounding work. This is the same rule the context illustrates with a `try`/`catch(...)` around the outer loop.\n\n## Comparison\n\n| Aspect | `cancel_group_execution()` | Throwing from body |\n|---|---|---|\n| Stops pending tasks in this context | Yes | Yes |\n| Stops running iterations | No, cooperative | No, cooperative |\n| Cancels nested child algorithms | Yes (downward) | Yes (downward) |\n| Cancels enclosing algorithms | No | Yes (exception propagates upward, cancelling each level) |\n| Caller observes outcome | Returns normally; check `is_group_execution_cancelled()` | Exception thrown from the algorithm call |\n| Stopped by a `catch` in the body | N/A | Yes, propagation stops at the catch |\n\n## Controlling propagation into nested algorithms\n\nDownward propagation reaches every child context unless you isolate one. An isolated context, created on the stack and passed explicitly, blocks cancellation from its parent. This is the mechanism from the context's example, which keeps each row of `Data` homogeneous:\n\n```cpp\nparallel_for(0, 1000, 1, [](int i) {\n    task_group_context root(task_group_context::isolated);  // blocks downward cancel\n    parallel_for(0, 1000, 1, [i](int j) {\n        Data[i][j] = true;\n    }, root);\n    throw \"oops\";   // outer cancels pending outer iterations, not this inner loop\n});\n```\n\nUse `cancel_group_execution()` when you want a clean early exit that the caller handles as a normal return. Use an exception when the failure should unwind through enclosing algorithms and be handled by the caller.",
+          "raw_answer": null,
+          "model": "haiku",
+          "harness": "arms-runner",
+          "plugin_set": "none",
+          "plugin_set_id": "sha256:e3b0c44298fc1c149afbf4c8996fb924",
+          "used_system_prompt": false,
+          "replayed": false,
+          "context_chunks": [
+            {
+              "source": "local",
+              "snippet": ".. _Cancellation_and_Nested_Parallelism:\n\nCancellation and Nested Parallelism\n===================================\n\n\nThe discussion so far was simplified by assuming non-nested parallelism\nand skipping\u2026",
+              "relevance_score": 0.52
+            },
+            {
+              "source": "local",
+              "snippet": ".. _Working_on_the_Assembly_Line_pipeline:\n\nWorking on the Assembly Line: parallel_pipeline\n===============================================\n\n\n*Pipelining* is a common parallel pattern that mimics a tr\u2026",
+              "relevance_score": 0.46
+            },
+            {
+              "source": "local",
+              "snippet": ".. _work_isolation:\n\nWork Isolation\n==============\n\n\n.. container:: section\n\n\n   In |full_name|, a thread waiting for a\n   group of tasks to complete might execute other available tasks. In\n   particu\u2026",
+              "relevance_score": 0.44
+            }
+          ],
+          "token_usage": {
+            "prompt_tokens": 6156,
+            "completion_tokens": 3433,
+            "total_tokens": 9589
+          },
+          "metrics": {
+            "prompt_tokens": 6156,
+            "completion_tokens": 3433,
+            "total_tokens": 9589,
+            "reasoning_tokens": 0,
+            "cache_read_tokens": 0,
+            "cache_write_tokens": 6154,
+            "cost_usd": null,
+            "latency_sec": 16.2904,
+            "ttft_sec": null,
+            "n_calls": 1,
+            "cost_known_calls": 0,
+            "role": "main",
+            "resolved_model": "claude-haiku-5-5",
+            "raw_answer_chars": 4950,
+            "final_answer_chars": 4950
+          },
+          "metadata": {
+            "arm_kind": "docs",
+            "library_id": "local:<lab>/oneTBB/inputs/docs",
+            "raw_count": 5,
+            "after_rerank": 5,
+            "top_score": 0.52
+          },
+          "elapsed_sec": 16.29,
+          "judge_context_sha256": "sha256:0fb4eb49ca28ff7c16431d1cc4fd8207d75b571b57cd5262979b6df9bac31980"
+        }
+      }
+    },
+    {
+      "question_id": "q_003",
+      "question_text": "What does tbb::task_arena::constraints::max_threads_per_core do in oneTBB, and when would I set it to 1 instead of leaving it at the default on a hyperthreaded CPU?",
+      "library_name": "oneTBB C++ threading library",
+      "category": null,
+      "difficulty": "intermediate",
+      "persona": null,
+      "arms": {
+        "baseline": {
+          "answer": "`tbb::task_arena::constraints::max_threads_per_core` caps how many hardware threads (SMT/hyperthread siblings) of a single physical core the arena may use. It affects only which logical CPUs the arena's worker threads occupy. It does not change the task scheduling model.\n\nOn a hyperthreaded CPU, the two logical CPUs of one core share its execution units, L1/L2 caches, and often its FPU/SIMD units. With the default setting, an arena can place two workers on the same core. That helps when workers stall on memory, but it can hurt when they are compute-bound and compete for the same units.\n\n## Basic usage\n\n```cpp\n#include <oneapi/tbb/task_arena.h>\n#include <oneapi/tbb/info.h>\n#include <oneapi/tbb/parallel_for.h>\n#include <iostream>\n\nint main() {\n    // Default: the arena uses all hardware threads (SMT siblings included).\n    tbb::task_arena default_arena;\n\n    // One worker per physical core.\n    tbb::task_arena::constraints c;\n    c.set_max_threads_per_core(1);\n    tbb::task_arena one_per_core(c);\n\n    std::cout << \"default slots:      \"\n              << tbb::info::default_concurrency() << '\\n';\n    std::cout << \"one-per-core slots: \"\n              << tbb::info::default_concurrency(c) << '\\n';\n\n    one_per_core.execute([] {\n        tbb::parallel_for(0, 1'000'000'000, [](int i) {\n            // compute-bound, SIMD/FP-heavy work\n        });\n    });\n}\n```\n\n`tbb::info::default_concurrency(c)` reports how many slots the constrained arena gets, so you can check the effect before running the workload.\n\n## When to set it to 1\n\nSet it to 1 when:\n\n- **The work is compute-bound and FP/SIMD-heavy** (dense linear algebra, numerical kernels, codecs, ray tracing). Two hyperthreads contend for the same vector units, so a second thread per core often adds little throughput and can slow the first one down through cache and port contention.\n- **You need predictable per-thread performance**, for example for latency-sensitive work or for benchmarks that measure physical-core scaling.\n- **You are sharing the machine** with other processes and want to avoid taking both siblings of a core.\n- **Measurements show SMT hurts.** Benchmark both settings.\n\nLeave the default when:\n\n- **The work is memory- or latency-bound** (pointer chasing, hash-table lookups, I/O-adjacent code). SMT hides memory stalls, and the extra threads usually help.\n- **The workload is generic** and you have no evidence that SMT is a problem. SMT often gives a 10\u201330% gain on mixed workloads.\n\n## Caveats\n\n- Setting it to 1 halves the thread count on a 2-way SMT machine. That is usually a net loss for stall-heavy code, so measure instead of assuming.\n- The constraint depends on the platform. Hyperthread topology detection and placement vary by OS and oneTBB version. Check your oneTBB version and test on your target machine.\n- Apple Silicon has no SMT, so this setting has no effect there. It matters mainly on Intel CPUs with Hyper-Threading and on AMD CPUs with SMT.",
+          "raw_answer": null,
+          "model": "haiku",
+          "harness": "arms-runner",
+          "plugin_set": "none",
+          "plugin_set_id": "sha256:e3b0c44298fc1c149afbf4c8996fb924",
+          "used_system_prompt": false,
+          "replayed": false,
+          "context_chunks": [],
+          "token_usage": {
+            "prompt_tokens": 695,
+            "completion_tokens": 2122,
+            "total_tokens": 2817
+          },
+          "metrics": {
+            "prompt_tokens": 695,
+            "completion_tokens": 2122,
+            "total_tokens": 2817,
+            "reasoning_tokens": 0,
+            "cache_read_tokens": 0,
+            "cache_write_tokens": 693,
+            "cost_usd": null,
+            "latency_sec": 11.6234,
+            "ttft_sec": null,
+            "n_calls": 1,
+            "cost_known_calls": 0,
+            "role": "main",
+            "resolved_model": "claude-haiku-5-5",
+            "raw_answer_chars": 2956,
+            "final_answer_chars": 2956
+          },
+          "metadata": {
+            "arm_kind": "baseline"
+          },
+          "elapsed_sec": 11.65,
+          "judge_context_sha256": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "docs": {
+          "answer": "`tbb::task_arena::constraints::max_threads_per_core` limits how many logical threads (hardware threads) the arena can run at the same time on each physical core. On a hyperthreaded CPU, each core exposes two logical threads, so the default lets the arena use both. Setting it to `1` makes the arena use only one thread per core, so the second hyperthread sits idle.\n\n**When to set it to 1**\n\nThe context doesn't list specific reasons, but the usual cases are:\n\n- **Compute-bound code that saturates the core's execution units.** Two hyperthreads share the same ALUs, FPUs, and SIMD units, so the second thread often adds little throughput and can slow the first one down through contention.\n- **Cache-sensitive code.** If each thread's working set is large, two threads on one core compete for L1/L2 cache, which can cause cache thrashing.\n- **Benchmarking or reproducible measurements.** Disabling SMT removes one source of variance.\n- **Sharing the machine.** If other processes need the sibling hyperthreads, you can leave them free.\n\nOtherwise, keep the default. For memory-bound or latency-bound workloads, hyperthreading often helps by hiding stalls, and limiting it can make things slower.\n\n**Code**\n\nDirect constraint on an arena:\n\n```cpp\n#include \"oneapi/tbb.h\"\n\ntbb::task_arena no_ht_arena( tbb::task_arena::constraints{}.set_max_threads_per_core(1) );\nno_ht_arena.execute( [] {\n    /* parallel work */\n});\n```\n\nThe more composable form, which the context recommends, sets the arena's concurrency instead of constraining thread placement:\n\n```cpp\nint no_ht_concurrency = tbb::info::default_concurrency(\n    tbb::task_arena::constraints{}.set_max_threads_per_core(1)\n);\ntbb::task_arena arena( no_ht_concurrency );\narena.execute( [] {\n    /* parallel work */\n});\n```\n\nThis gives you one thread per physical core, the same number of threads as the first example, but with less constraint on the scheduler, so it composes better with other parallel code. The context notes that constraining the scheduler \"may cause composability issues,\" so prefer this form when you can.\n\n**Practical notes**\n\n- The effect depends on the hardware. On a CPU without SMT, such as Apple Silicon Macs (which you may be on, given the Darwin environment), the setting has no practical effect, because there is only one hardware thread per core. Check `tbb::info::default_concurrency()` against the physical core count before assuming a difference.\n- Don't confuse this with `core_type`. That setting selects which kind of core (for example, performance vs. efficiency cores on hybrid CPUs). `max_threads_per_core` controls how many threads share a single core.\n- Measure both settings on your workload. Setting it to 1 is a tuning choice, not a general improvement.",
+          "raw_answer": null,
+          "model": "haiku",
+          "harness": "arms-runner",
+          "plugin_set": "none",
+          "plugin_set_id": "sha256:e3b0c44298fc1c149afbf4c8996fb924",
+          "used_system_prompt": false,
+          "replayed": false,
+          "context_chunks": [
+            {
+              "source": "local",
+              "snippet": ".. _guiding_task_scheduler_execution:\n\nGuiding Task Scheduler Execution\n================================\n\nBy default, the task scheduler tries to use all available computing resources. In some cases,\n\u2026",
+              "relevance_score": 0.753
+            },
+            {
+              "source": "local",
+              "snippet": ".. _Floating_Point_Settings:\n\nFloating-point Settings\n=======================\n\nTo propagate CPU-specific settings for floating-point computations to tasks executed by the task scheduler, you can use o\u2026",
+              "relevance_score": 0.718
+            },
+            {
+              "source": "local",
+              "snippet": ".. _Bandwidth_and_Cache_Affinity:\n\nBandwidth and Cache Affinity\n============================\n\n\nFor a sufficiently simple function ``Foo``, the examples might not show\ngood speedup when written as para\u2026",
+              "relevance_score": 0.682
+            }
+          ],
+          "token_usage": {
+            "prompt_tokens": 4515,
+            "completion_tokens": 1498,
+            "total_tokens": 6013
+          },
+          "metrics": {
+            "prompt_tokens": 4515,
+            "completion_tokens": 1498,
+            "total_tokens": 6013,
+            "reasoning_tokens": 0,
+            "cache_read_tokens": 0,
+            "cache_write_tokens": 4513,
+            "cost_usd": null,
+            "latency_sec": 9.192,
+            "ttft_sec": null,
+            "n_calls": 1,
+            "cost_known_calls": 0,
+            "role": "main",
+            "resolved_model": "claude-haiku-5-5",
+            "raw_answer_chars": 2750,
+            "final_answer_chars": 2750
+          },
+          "metadata": {
+            "arm_kind": "docs",
+            "library_id": "local:<lab>/oneTBB/inputs/docs",
+            "raw_count": 5,
+            "after_rerank": 5,
+            "top_score": 0.753
+          },
+          "elapsed_sec": 9.2,
+          "judge_context_sha256": "sha256:df5d1acaa3c1580b83b2d2606f05beaef1c574a7ca11d2bad34b9ef5044ea78f"
+        }
+      }
+    }
+  ],
+  "cost_summary": {
+    "baseline": {
+      "n": 3,
+      "total_cost_usd": null,
+      "cost_known_n": 0,
+      "total_llm_calls": 3,
+      "prompt_tokens": 2142,
+      "completion_tokens": 10268,
+      "total_tokens": 12410,
+      "mean_latency_sec": 16.4289,
+      "mean_ttft_sec": null,
+      "cache_hit_ratio": 0.0
+    },
+    "docs": {
+      "n": 3,
+      "total_cost_usd": null,
+      "cost_known_n": 0,
+      "total_llm_calls": 3,
+      "prompt_tokens": 15878,
+      "completion_tokens": 8060,
+      "total_tokens": 23938,
+      "mean_latency_sec": 13.5031,
+      "mean_ttft_sec": null,
+      "cache_hit_ratio": 0.0
+    }
+  },
+  "agentic_usage_summary": {},
+  "skill_selection_summary": {},
+  "judge_materials": {
+    "sha256:0fb4eb49ca28ff7c16431d1cc4fd8207d75b571b57cd5262979b6df9bac31980": ".. _Cancellation_and_Nested_Parallelism:\n\nCancellation and Nested Parallelism\n===================================\n\n\nThe discussion so far was simplified by assuming non-nested parallelism\nand skipping details of ``task_group_context``. This topic explains\nboth.\n\n\nAn |full_name| algorithm executes\nby creating ``task`` objects that execute the snippets of code that you\nsupply to the algorithm template. By default, these ``task`` objects are\nassociated with a ``task_group_context`` created by the algorithm.\nNested oneTBB algorithms create a tree of these ``task_group_context``\nobjects. Cancelling a ``task_group_context`` cancels all of its child\n``task_group_context`` objects, and transitively all its descendants.\nHence an algorithm and all algorithms it called can be cancelled with a\nsingle request.\n\n\nExceptions propagate upwards. Cancellation propagates downwards. The\nopposition interplays to cleanly stop a nested computation when an\nexception occurs. For example, consider the tree in the following\nfigure. Imagine that each node represents an algorithm and its\n``task_group_context``.\n\n\n.. container:: fignone\n   :name: fig6\n\n\n   Tree of task_group_context\n   |image0|\n\n\nSuppose that the algorithm in C throws an exception and no node catches\nthe exception. oneTBB propagates the exception upwards, cancelling\nrelated subtrees downwards, as follows:\n\n\n#. Handle exception in C:\n\n\n   a. Capture exception in C.\n\n\n   b. Cancel tasks in C.\n\n\n   c. Throw exception from C to B.\n\n\n#. Handle exception in B:\n\n\n   a. Capture exception in B.\n\n\n   b. Cancel tasks in B and, by downwards propagation, in D.\n\n\n   c. Throw an exception out of B to A.\n\n\n#. Handle exception in A:\n\n\n   a. Capture exception in A.\n\n\n   b. Cancel tasks in A and, by downwards propagation, in E, F, and G.\n\n\n   c. Throw an exception upwards out of A.\n\n\nIf your code catches the exception at any level, then oneTBB does not\npropagate it any further. For example, an exception that does not escape\noutside the body of a ``parallel_for`` does not cause cancellation of\nother iterations.\n\n\nTo prevent downwards propagation of cancellation into an algorithm,\nconstruct an 'isolated' ``task_group_context`` on the stack and pass it\nto the algorithm explicitly. The example uses C++11 lambda expressions for brevity.\n\n\n::\n\n\n   #include \"oneapi/tbb.h\"\n   \u00a0\n\n   bool Data[1000][1000];\n   \u00a0\n\n   int main() {\n       try {\n           parallel_for( 0, 1000, 1, \n               []( int i ) {\n                   task_group_context root(task_group_context::isolated);\n                   parallel_for( 0, 1000, 1,\n                      []( int  ) {\n                          Data[i][j] = true;\n                      },\n                      root);\n                   throw \"oops\";\n               });\n       } catch(...) {\n       }\n       return 0;\n   }\n\n\nThe example performs two parallel loops: an outer loop over ``i`` and\ninner loop over ``j``. The creation of the isolated\n``task_group_context`` ``root`` protects the inner loop from downwards\npropagation of cancellation from the ``i`` loop. When the exception\npropagates to the outer loop, any pending ``outer`` iterations are\ncancelled, but not inner iterations for an outer iteration that started.\nHence when the program completes, each row of ``Data`` may be different,\ndepending upon whether its iteration ``i`` ran at all, but within a row,\nthe elements will be homogeneously ``false`` or ``true``, not a mixture.\n\n\nRemoving the blue text would permit cancellation to propagate down into\nthe inner loop. In that case, a row of ``Data`` might end up with both\n``true`` and ``false`` values.\n\n\n.. |image0| image:: Images/image013.jpg\n   :width: 261px\n   :height: 131px\n\n\n\n---\n\n.. _Working_on_the_Assembly_Line_pipeline:\n\nWorking on the Assembly Line: parallel_pipeline\n===============================================\n\n\n*Pipelining* is a common parallel pattern that mimics a traditional\nmanufacturing assembly line. Data flows through a series of pipeline\nfilters and each filter processes the data in some way. Given an\nincoming stream of data, some of these filters can operate in parallel,\nand others cannot. For example, in video processing, some operations on\nframes do not depend on other frames, and so can be done on multiple\nframes at the same time. On the other hand, some operations on frames\nrequire processing prior frames first.\n\n\nThe |full_name| classes\n``parallel_pipeline`` and filter implement the pipeline pattern. A\nsimple text processing example will be used to demonstrate the usage of\n``parallel_pipeline`` and filter to perform parallel formatting. The\nexample reads a text file, squares each decimal numeral in the text, and\nwrites the modified text to a new file. Below is a picture of the\npipeline.\n\n\n.. CAUTION:: \n   Since the body object provided to the filters of the\n   ``parallel_pipeline`` might be copied, its ``operator()`` should not\n   modify the body. Otherwise the modification might or might not become\n   visible to the thread that invoked ``parallel_pipeline``, depending\n   upon whether ``operator()`` is acting on the original or a copy. As a\n   reminder of this nuance, ``parallel_pipeline`` requires that the body\n   object's ``operator()`` be declared ``const``.\n\n\n.. container:: tablenoborder\n\n\n   .. list-table:: \n      :header-rows: 0\n\n      * -     Read chunk from input file    \n        -     |image0|\n        -     Square numerals in chunk    \n        -     |image1|\n        -     Write chunk to output file    \n\n\n\n\nAssume that the raw file I/O is sequential. The squaring filter can be\ndone in parallel. That is, if you can serially read ``n`` chunks very\nquickly, you can transform each of the ``n`` chunks in parallel, as long\nas they are written in the proper order to the output file. Though the\nraw I/O is sequential, the formatting of input and output can be moved\nto the middle filter, and thus be parallel.\n\n\nTo amortize parallel scheduling overheads, the filters operate on chunks\nof text. Each input chunk is approximately 4000 characters. Each chunk\nis represented by an instance of class ``TextSlice``:\n\n\n::\n\n\n   // Holds a slice of text.\n   /** Instances *must* be allocated/freed using methods herein, because the C++ declaration\n      represents only the header of a much larger object in memory. */\n   class TextSlice {\n       // Pointer to one past last character in sequence\n       char* logical_end;\n       // Pointer to one past last available byte in sequence.\n       char* physical_end;\n   public:\n       // Allocate a TextSlice object that can hold up to max_size characters.\n       static TextSlice* allocate( size_t max_size ) {\n           // +1 leaves room for a terminating null character.\n           TextSlice* t = (TextSlice*)oneapi::tbb::tbb_allocator<char>().allocate( sizeof(TextSlice)+max_size+1 );\n           t->logical_end = t->begin();\n           t->physical_end = t->begin()+max_size;\n           return t;\n       }\n       // Free this TextSlice object\n       void free() {\n           oneapi::tbb::tbb_allocator<char>().deallocate((char*)this, sizeof(TextSlice)+(physical_end-begin())+1);\n       }\n       // Pointer to beginning of sequence\n       char* begin() {return (char*)(this+1);}\n       // Pointer to one past last character in sequence\n       char* end() {return logical_end;}\n       // Length of sequence\n       size_t size() const {return logical_end-(char*)(this+1);}\n       // Maximum number of characters that can be appended to sequence\n       size_t avail() const {return physical_end-logical_end;}\n       // Append sequence [first,last) to this sequence.\n       void append( char* first, char* last ) {\n           memcpy( logical_end, first, last-first );\n           logical_end += last-first;\n       }\n       // Set end() to given value.\n       void set_end( char* p ) {logical_end=p;}\n   };\n\n\nBelow is the top-level code for building and running the pipeline.\n``TextSlice`` objects are passed between filters using pointers to avoid\nthe overhead of copying a ``TextSlice``.\n\n\n::\n\n\n   void RunPipeline( int ntoken, FILE* input_file, FILE* output_file ) {\n       oneapi::tbb::parallel_pipeline(\n           ntoken,\n           oneapi::tbb::make_filter<void,TextSlice*>(\n               oneapi::tbb::filter_mode::serial_in_order, MyInputFunc(input_file) )\n       &\n           oneapi::tbb::make_filter<TextSlice*,TextSlice*>(\n               oneapi::tbb::filter_mode::parallel, MyTransformFunc() )\n       &\n           oneapi::tbb::make_filter<TextSlice*,void>(\n               oneapi::tbb::filter_mode::serial_in_order, MyOutputFunc(output_file) ) );\n   } \n\n\nThe parameter ``ntoken`` to method ``parallel_pipeline`` controls the\nlevel of parallelism. Conceptually, tokens flow through the pipeline. In\na serial in-order filter, each token must be processed serially in\norder. In a parallel filter, multiple tokens can by processed in\nparallel by the filter. If the number of tokens were unlimited, there\nmight be a problem where the unordered filter in the middle keeps\ngaining tokens because the output filter cannot keep up. This situation\ntypically leads to undesirable resource consumption by the middle\nfilter. The parameter to method ``parallel_pipeline`` specifies the\nmaximum number of tokens that can be in flight. Once this limit is\nreached, the pipeline never creates a new token at the input filter\nuntil another token is destroyed at the output filter.\n\n\nThe second parameter specifies the sequence of filters. Each filter is\nconstructed by function ``make_filter<inputType, outputType>(mode,functor)``.\n\n\n-  The *inputType* specifies the type of values input by a filter. For\n   the input filter, the type is ``void``.\n\n\n-  The *outputType* specifies the type of values output by a filter. For\n   the output filter, the type is ``void``.\n\n\n-  The *mode* specifies whether the filter processes items in parallel,\n   serial in-order, or serial out-of-order.\n\n\n-  The *functor* specifies how to produce an output value from an input\n   value.\n\n\nThe filters are concatenated with ``operator&``. When concatenating two\nfilters, the *outputType* of the first filter must match the *inputType*\nof the second filter.\n\n\nThe filters can be constructed and concatenated ahead of time. An\nequivalent version of the previous example that does this follows:\n\n\n::\n\n\n   void RunPipeline( int ntoken, FILE* input_file, FILE* output_file ) {\n       oneapi::tbb::filter<void,TextSlice*> f1( oneapi::tbb::filter_mode::serial_in_order, \n                                          MyInputFunc(input_file) );\n       oneapi::tbb::filter<TextSlice*,TextSlice*> f2(oneapi::tbb::filter_mode::parallel, \n                                               MyTransformFunc() );\n       oneapi::tbb::filter<TextSlice*,void> f3(oneapi::tbb::filter_mode::serial_in_order, \n                                         MyOutputFunc(output_file) );\n       oneapi::tbb::filter<void,void> f = f1 & f2 & f3;\n       oneapi::tbb::parallel_pipeline(ntoken,f);\n   }\n\n\nThe input filter must be ``serial_in_order`` in this example because the\nfilter reads chunks from a sequential file and the output filter must\nwrite the chunks in the same order. All ``serial_in_order`` filters\nprocess items in the same order. Thus if an item arrives at\n``MyOutputFunc`` out of the order established by ``MyInputFunc``, the\npipeline automatically delays invoking ``MyOutputFunc::operator()`` on\nthe item until its predecessors are processed. There is another kind of\nserial filter, ``serial_out_of_order``, that does not preserve order.\n\n\nThe middle filter operates on purely local data. Thus any number of\ninvocations of its functor can run concurrently. Hence it is specified\nas a parallel filter.\n\n\nThe functors for each filter are explained in detail now. The output\nfunctor is the simplest. All it has to do is write a ``TextSlice`` to a\nfile and free the ``TextSlice``.\n\n\n::\n\n\n   // Functor that writes a TextSlice to a file.\n   class MyOutputFunc {\n       FILE* my_output_file;\n   public:\n       MyOutputFunc( FILE* output_file );\n       void operator()( TextSlice* item ) const;\n   };\n   \u00a0\n\n   MyOutputFunc::MyOutputFunc( FILE* output_file ) :\n       my_output_file(output_file)\n   {\n   }\n   \u00a0\n\n   void MyOutputFunc::operator()( TextSlice* out ) const {\n       size_t n = fwrite( out->begin(), 1, out->size(), my_output_file );\n       if( n!=out->size() ) {\n           fprintf(stderr,\"Can't write into file '%s'\\n\", OutputFileName);\n           exit(1);\n       }\n       out->free();\n   } \n\n\nMethod ``operator()`` processes a ``TextSlice``. The parameter ``out``\npoints to the ``TextSlice`` to be processed. Since it is used for the\nlast filter of the pipeline, it returns ``void``.\n\n\nThe functor for the middle filter is similar, but a bit more complex. It\nreturns a pointer to the ``TextSlice`` that it produces.\n\n\n::\n\n\n   // Functor that changes each decimal number to its square.\n   class MyTransformFunc {\n   public:\n       TextSlice* operator()( TextSlice* input ) const;\n   };\n\n\n   TextSlice* MyTransformFunc::operator()( TextSlice* input ) const {\n       // Add terminating null so that strtol works right even if number is at end of the input.\n       *input->end() = '\\0';\n       char* p = input->begin();\n       TextSlice* out = TextSlice::allocate( 2*MAX_CHAR_PER_INPUT_SLICE );\n       char* q = out->begin();\n       for(;;) {\n           while( p<input->end() && !isdigit(*p) )\n               *q++ = *p++;\n           if( p==input->end() )\n               break;\n           long x = strtol( p, &p, 10 );\n           // Note: no overflow checking is needed here, as we have twice the\n           // input string length, but the square of a non-negative integer n\n           // cannot have more than twice as many digits as n.\n           long y = x*x;\n           sprintf(q,\"%ld\",y);\n           q = strchr(q,0);\n       }\n       out->set_end(q);\n       input->free();\n       return out;\n   } \n\n\nThe input functor is the most complicated, because it has to ensure that\nno numeral crosses a boundary. When it finds what could be a numeral\ncrossing into the next slice, it copies the partial numeral to the next\nslice. Furthermore, it has to indicate when the end of input is reached.\nIt does this by invoking method ``stop()`` on a special argument of type\n``flow_control``. This idiom is required for any functor used for the\nfirst filter of a pipeline.\n\n::\n\n\n   TextSlice* next_slice = NULL;\n\n\n   class MyInputFunc {\n   public:\n       MyInputFunc( FILE* input_file_ );\n       MyInputFunc( const MyInputFunc& f ) : input_file(f.input_file) { }\n       ~MyInputFunc();\n       TextSlice* operator()( oneapi::tbb::flow_control& fc ) const;\n   private:\n       FILE* input_file;\n   };\n    \n\n   MyInputFunc::MyInputFunc( FILE* input_file_ ) :\n       input_file(input_file_) { }\n    \n\n   MyInputFunc::~MyInputFunc() {\n   }\n    \n\n   TextSlice* MyInputFunc::operator()( oneapi::tbb::flow_control& fc ) const {\n       // Read characters into space that is available in the next slice.\n       if( !next_slice )\n           next_slice =",
+    "sha256:109961d078c29e65a4270718cd782505e25861392cfb76853f7f4a5e3e492366": ".. _work_isolation:\n\nWork Isolation\n==============\n\n\n.. container:: section\n\n\n   In |full_name|, a thread waiting for a\n   group of tasks to complete might execute other available tasks. In\n   particular, when a parallel construct calls another parallel\n   construct, a thread can obtain a task from the outer-level construct\n   while waiting for completion of the inner-level one.\n\n\n   In the following example with two ``parallel_for`` calls, the call to\n   the second (nested) parallel loop blocks execution of the first\n   (outer) loop iteration:\n\n\n   ::\n\n\n      // The first parallel loop.\n      oneapi::tbb::parallel_for( 0, N1, []( int i ) { \n          // The second parallel loop.\n          oneapi::tbb::parallel_for( 0, N2, []( int j ) { /* Some work */ } );\n      } );\n\n\n   The blocked thread is allowed to take tasks belonging to the first\n   parallel loop. As a result, two or more iterations of the outer loop\n   might be simultaneously assigned to the same thread. In other words,\n   in oneTBB execution of functions constituting a parallel construct is\n   *unsequenced* even within a single thread. In most cases, this\n   behavior is harmless or even beneficial because it does not restrict\n   parallelism available for the thread.\n\n\n   However, in some cases such unsequenced execution may result in\n   errors. For example, a thread-local variable might unexpectedly\n   change its value after a nested parallel construct:\n\n\n   ::\n\n\n      oneapi::tbb::enumerable_thread_specific<int> ets;\n      oneapi::tbb::parallel_for( 0, N1, [&ets]( int i ) {\n          // Set a thread specific value\n          ets.local() = i;\n          oneapi::tbb::parallel_for( 0, N2, []( int j ) { /* Some work */ } );\n          // While executing the above parallel_for, the thread might have run iterations\n          // of the outer parallel_for, and so might have changed the thread specific value.\n          assert( ets.local()==i ); // The assertion may fail!\n      } );\n\n\n   In other scenarios, the described behavior might lead to deadlocks\n   and other issues. In these cases, a stronger guarantee of execution\n   being sequenced within a thread is desired. For that, oneTBB provides\n   ways to *isolate* execution of a parallel construct, for its tasks to\n   not interfere with other simultaneously running tasks.\n\n\n   One of these ways is to execute the inner level loop in a separate\n   ``task_arena``:\n\n\n   ::\n\n\n      oneapi::tbb::enumerable_thread_specific<int> ets;\n      oneapi::tbb::task_arena nested;\n      oneapi::tbb::parallel_for( 0, N1, [&]( int i ) {\n          // Set a thread specific value\n          ets.local() = i;\n          nested.execute( []{\n              // Run the inner parallel_for in a separate arena to prevent the thread\n              // from taking tasks of the outer parallel_for.\n              oneapi::tbb::parallel_for( 0, N2, []( int j ) { /* Some work */ } );\n          } );\n          assert( ets.local()==i ); // Valid assertion\n      } );\n\n\n   However, using a separate arena for work isolation is not always\n   convenient, and might have noticeable overheads. To address these\n   shortcomings, oneTBB provides ``this_task_arena::isolate`` function\n   which runs a user-provided functor in isolation by restricting the\n   calling thread to process only tasks scheduled in the scope of the\n   functor (also called the isolation region).\n\n\n   When entered a task waiting call or a blocking parallel construct\n   inside an isolated region, a thread can only execute tasks spawned\n   within the region and their child tasks spawned by other threads. The\n   thread is prohibited from executing any outer level tasks or tasks\n   belonging to other isolated regions.\n\n\n   The isolation region imposes restrictions only upon the thread that\n   called it. Other threads running in the same task arena have no\n   restrictions on task selection unless isolated by a distinct call to\n   ``this_task_arena::isolate``.\n\n\n   The following example demonstrates the use of\n   ``this_task_arena::isolate`` to ensure that a thread-local variable\n   is not changed unexpectedly during the call to a nested parallel\n   construct.\n\n\n   ::\n\n\n      #include \"oneapi/tbb/task_arena.h\"\n      #include \"oneapi/tbb/parallel_for.h\"\n      #include \"oneapi/tbb/enumerable_thread_specific.h\"\n      #include <cassert>\n\n\n      int main() {\n          const int N1 = 1000, N2 = 1000;\n          oneapi::tbb::enumerable_thread_specific<int> ets;\n          oneapi::tbb::parallel_for( 0, N1, [&ets]( int i ) {\n              // Set a thread specific value\n              ets.local() = i;\n              // Run the second parallel loop in an isolated region to prevent the current thread\n              // from taking tasks related to the outer parallel loop.\n              oneapi::tbb::this_task_arena::isolate( []{\n                  oneapi::tbb::parallel_for( 0, N2, []( int j ) { /* Some work */ } );\n              } );\n              assert( ets.local()==i ); // Valid assertion\n          } );\n          return 0;\n      }\n\n\n\n---\n\n.. _Bandwidth_and_Cache_Affinity:\n\nBandwidth and Cache Affinity\n============================\n\n\nFor a sufficiently simple function ``Foo``, the examples might not show\ngood speedup when written as parallel loops. The cause could be\ninsufficient system bandwidth between the processors and memory. In that\ncase, you may have to rethink your algorithm to take better advantage of\ncache. Restructuring to better utilize the cache usually benefits the\nparallel program as well as the serial program.\n\n\nAn alternative to restructuring that works in some cases is\n``affinity_partitioner.`` It not only automatically chooses the\ngrainsize, but also optimizes for cache affinity and tries to distribute\nthe data uniformly among threads. Using ``affinity_partitioner`` can\nsignificantly improve performance when:\n\n\n-  The computation does a few operations per data access.\n\n\n-  The data acted upon by the loop fits in cache.\n\n\n-  The loop, or a similar loop, is re-executed over the same data.\n\n\n-  There are more than two hardware threads available (and especially if\n   the number of threads is not a power of two). If only two threads are\n   available, the default scheduling in |full_name| \n   usually provides sufficient cache affinity.\n\n\nThe following code shows how to use ``affinity_partitioner``.\n\n\n::\n\n\n   #include \"oneapi/tbb.h\"\n   \u00a0\n\n   void ParallelApplyFoo( float a[], size_t n ) {\n       static affinity_partitioner ap;\n       parallel_for(blocked_range<size_t>(0,n), ApplyFoo(a), ap);\n   }\n   \u00a0\n\n   void TimeStepFoo( float a[], size_t n, int steps ) {    \n       for( int t=0; t<steps; ++t )\n           ParallelApplyFoo( a, n );\n   }\n\n\nIn the example, the ``affinity_partitioner`` object ``ap`` lives between\nloop iterations. It remembers where iterations of the loop ran, so that\neach iteration can be handed to the same thread that executed it before.\nThe example code gets the lifetime of the partitioner right by declaring\nthe ``affinity_partitioner`` as a local static object. Another approach\nwould be to declare it at a scope outside the iterative loop in\n``TimeStepFoo``, and hand it down the call chain to ``parallel_for``.\n\n\nIf the data does not fit across the system\u2019s caches, there may be little\nbenefit. The following figure shows the situations.\n\n\n.. container:: fignone\n   :name: fig3\n\n\n   Benefit of Affinity Determined by Relative Size of Data Set and Cache\n   |image0|\n\n\nThe next figure shows how parallel speedup might vary with the size of a\ndata set. The computation for the example is ``A[i]+=B[i]`` for ``i`` in\nthe range [0,N). It was chosen for dramatic effect. You are unlikely to\nsee quite this much variation in your code. The graph shows not much\nimprovement at the extremes. For small N, parallel scheduling overhead\ndominates, resulting in little speedup. For large N, the data set is too\nlarge to be carried in cache between loop invocations. The peak in the\nmiddle is the sweet spot for affinity. Hence ``affinity_partitioner``\nshould be considered a tool, not a cure-all, when there is a low ratio\nof computations to memory accesses.\n\n\n.. container:: fignone\n   :name: fig4\n\n\n   Improvement from Affinity Dependent on Array Size\n   |image1|\n\n\n\n\n.. |image0| image:: Images/image007.jpg\n   :width: 453px\n   :height: 178px\n.. |image1| image:: Images/image008.jpg\n   :width: 551px\n   :height: 192px\n\n\n\n---\n\n.. _parallel_for:\n\nparallel_for\n============\n\n\nSuppose you want to apply a function ``Foo`` to each element of an\narray, and it is safe to process each element concurrently. Here is the\nsequential code to do this:\n\n\n::\n\n\n   void SerialApplyFoo( float a[], size_t n ) {\n       for( size_t i=0; i!=n; ++i )\n           Foo(a[i]);\n   }\n\n\nThe iteration space here is of type ``size_t``, and goes from ``0`` to\n``n-1``. The template function ``oneapi::tbb::parallel_for`` breaks this iteration\nspace into chunks, and runs each chunk on a separate thread. The first\nstep in parallelizing this loop is to convert the loop body into a form\nthat operates on a chunk. The form is an STL-style function object,\ncalled the *body* object, in which ``operator()`` processes a chunk. The\nfollowing code declares the body object.\n\n.. literalinclude:: ./examples/parallel_for_os_example.cpp\n    :language: c++\n    :start-after: /*begin_parallel_for_os_1*/\n    :end-before: /*end_parallel_for_os_1*/\n\nThe ``using`` directive in the example enables you to use the library\nidentifiers without having to write out the namespace prefix ``oneapi::tbb``\nbefore each identifier. The rest of the examples assume that such a\n``using`` directive is present.\n\n\nNote the argument to ``operator()``. A ``blocked_range<T>`` is a\ntemplate class provided by the library. It describes a one-dimensional\niteration space over type ``T``. Class ``parallel_for`` works with other\nkinds of iteration spaces too. The library provides ``blocked_range2d``,\n``blocked_range3d``, and ``blocked_nd_range`` for multidimensional spaces.\nYou can define your own spaces as explained\nin :ref:`Advanced_Topic_Other_Kinds_of_Iteration_Spaces`.\n\n\nAn instance of ``ApplyFoo`` needs member fields that remember all the\nlocal variables that were defined outside the original loop but used\ninside it. Usually, the constructor for the body object will initialize\nthese fields, though ``parallel_for`` does not care how the body object\nis created. Template function ``parallel_for`` requires that the body\nobject have a copy constructor, which is invoked to create a separate\ncopy (or copies) for each worker thread. It also invokes the destructor\nto destroy these copies. In most cases, the implicitly generated copy\nconstructor and destructor work correctly. If they do not, it is almost\nalways the case (as usual in C++) that you must define *both* to be\nconsistent.\n\n\nBecause the body object might be copied, its ``operator()`` should not\nmodify the body. Otherwise the modification might or might not become\nvisible to the thread that invoked ``parallel_for``, depending upon\nwhether ``operator()`` is acting on the original or a copy. As a\nreminder of this nuance, ``parallel_for`` requires that the body\nobject's ``operator()`` be declared ``const``.\n\n\nThe example ``operator()`` loads ``my_a`` into a local variable ``a``.\nThough not necessary, there are two reasons for doing this in the\nexample:\n\n\n-  **Style**. It makes the loop body look more like the original.\n\n\n-  **Performance**. Sometimes putting frequently accessed values into\n   local variables helps the compiler optimize the loop better, because\n   local variables are often easier for the compiler to track.\n\n\nOnce you have the loop body written as a body object, invoke the\ntemplate function ``parallel_for``, as follows:\n\n.. literalinclude:: ./examples/parallel_for_os_example.cpp\n    :language: c++\n    :start-after: /*begin_parallel_for_os_2*/\n    :end-before: /*end_parallel_for_os_2*/\n\nThe ``blocked_range`` constructed here represents the entire iteration\nspace from 0 to n-1, which ``parallel_for`` divides into subspaces for\neach processor. The general form of the constructor is\n``blocked_range<T>(begin,end,grainsize)``. The ``T`` specifies the value\ntype. The arguments ``begin`` and ``end`` specify the iteration space\nSTL-style as a half-open interval [``begin``,\\ ``end``). The argument\n*grainsize* is explained in the :ref:`Controlling_Chunking` section. The\nexample uses the default grainsize of 1 because by default\n``parallel_for`` applies a heuristic that works well with the default\ngrainsize.\n\n.. include:: parallel_for_toctree.rst\n",
+    "sha256:df5d1acaa3c1580b83b2d2606f05beaef1c574a7ca11d2bad34b9ef5044ea78f": ".. _guiding_task_scheduler_execution:\n\nGuiding Task Scheduler Execution\n================================\n\nBy default, the task scheduler tries to use all available computing resources. In some cases,\nyou may want to configure the task scheduler to use only some of them.\n\n.. caution:: Guiding the execution of the task scheduler may cause composability issues.\n\n\n|full_name| provides the ``task_arena`` interface to guide tasks execution within the arena by:\n  \n    - setting the preferred computation units;\n  \n    - restricting part of computation units.\n\nSuch customizations are encapsulated within the ``task_arena::constraints`` structure.\nTo set the limitation, you have to customize the ``task_arena::constraints`` and then pass\nit to the ``task_arena`` instance during the construction or initialization.\n\nThe structure ``task_arena::constraints`` allows to specify the following restrictions:\n\n- Preferred NUMA node\n- Preferred core type\n- The maximum number of logical threads scheduled per single core simultaneously\n- The level of ``task_arena`` concurrency\n\nYou may use the interfaces from ``tbb::info`` namespace to construct the ``tbb::task_arena::constraints``\ninstance. Interfaces from ``tbb::info`` namespace respect the process affinity mask. For instance,\nif the process affinity mask excludes execution on some of the NUMA nodes, then these NUMA nodes are\nnot returned by ``tbb::info::numa_nodes()`` interface.\n\nThe following examples show how to use these interfaces:\n\nSet NUMA Node\n*************\n\nThe execution on systems with non-uniform memory access (NUMA https://en.wikipedia.org/wiki/Non-uniform_memory_access systems)\nmay cause a performance penalty if threads from one NUMA node access the memory allocated on\na different NUMA node. To reduce this overhead, the work may be divided among several ``task_arena``\ninstances, whose execution preference is set to different NUMA nodes. To set execution preference,\nassign a NUMA node identifier to the ``task_arena::constraints::numa_id`` field or use\nthe ``tbb::create_numa_task_arenas`` function to create a set of task arenas,\none per NUMA node on the system.\n\n.. literalinclude:: ./examples/guiding_task_scheduler_execution.cpp\n    :language: c++\n    :start-after: /*begin_set_numa_node_example*/\n    :end-before: /*end_set_numa_node_example*/\n\nSet Core Type\n*************\n\nThe processors with `Intel\u00ae Hybrid Technology <https://www.intel.com/content/www/us/en/products/docs/processors/core/core-processors-with-hybrid-technology-brief.html>`_\ncontain several core types, each is suited for different purposes.\nIn most cases, systems with hybrid CPU architecture show reasonable performance without involving additional API calls.\nHowever, in some exceptional scenarios, performance may be tuned by setting the preferred core type.\nTo set the preferred core type for the execution, assign a specific core type identifier to the ``task_arena::constraints::core_type`` field.\n\nThe example shows how to set the most performant core type as preferable for work execution:\n\n::\n\n    std::vector<tbb::core_type_id>\u00a0core_types\u00a0=\u00a0tbb::info::core_types();\n    tbb::task_arena\u00a0arena(\n        tbb::task_arena::constraints{}.set_core_type(core_types.back())\n    );\n\n    arena.execute(\u00a0[]\u00a0{\n        /*the most performant core type is defined as preferred.*/\n    });\n\nLimit The Maximum Number of Threads Simultaneously Scheduled To One Core\n****************************************************************************\n\nThe processors with `Intel\u00ae Hyper-Threading Technology <https://www.intel.com/content/www/us/en/architecture-and-technology/hyper-threading/hyper-threading-technology.html>`_\nallow more than one thread to run on each core simultaneously. However, there might be situations\nwhen there is need to lower the number of simultaneously running threads per core. In such cases,\nassign the desired value to the ``task_arena::constraints::max_threads_per_core`` field.\n\nThe example shows how to allow only one thread to run on each core at a time:\n\n::\n\n    tbb::task_arena\u00a0no_ht_arena( tbb::task_arena::constraints{}.set_max_threads_per_core(1) );\n    no_ht_arena.execute(\u00a0[]\u00a0{\n        /*parallel work*/\n    });\n\nA more composable way to limit the number of threads executing on cores is by setting the maximal\nconcurrency of the ``tbb::task_arena``: \n\n::\n\n    int no_ht_concurrency = tbb::info::default_concurrency(\n        tbb::task_arena::constraints{}.set_max_threads_per_core(1)\n    );\n    tbb::task_arena\u00a0arena( no_ht_concurrency );\n    arena.execute(\u00a0[]\u00a0{\n        /*parallel work*/\n    });\n\nSimilarly to the previous example, the number of threads inside the arena is equal to the\nnumber of available cores. However, this one results in fewer overheads and better composability\nby imposing a less constrained execution.\n\n\n---\n\n.. _Floating_Point_Settings:\n\nFloating-point Settings\n=======================\n\nTo propagate CPU-specific settings for floating-point computations to tasks executed by the task scheduler, you can use one of the following two methods:\n\n* When a ``task_arena`` or a task scheduler for a given application thread is initialized, they capture the current floating-point settings of the thread. \n* The ``task_group_context`` class has a method to capture the current floating-point settings. \n\nBy default, worker threads use floating-point settings obtained during the initialization of a ``task_arena`` or the implicit arena of the application thread. The settings are applied to all computations within that ``task_arena`` or started by that application thread.\n\n\nFor better control over floating point behavior, a thread may capture the current settings in a task group context. Do it at context creation with a special flag passed to the constructor:\n\n::\n    \n    task_group_context ctx( task_group_context::isolated,\n                        task_group_context::default_traits | task_group_context::fp_settings );\n\n\nOr call the ``capture_fp_settings`` method:\n\n::\n    \n     task_group_context ctx;\n    ctx.capture_fp_settings();\n\n\nYou can then pass the task group context to most parallel algorithms, including ``flow::graph``, to ensure that all tasks related to this algorithm use the specified floating-point settings. \nIt is possible to execute the parallel algorithms with different floating-point settings captured to separate contexts, even at the same time.\n\nFloating-point settings captured to a task group context prevail over the settings captured during task scheduler initialization. It means, if a context is passed to a parallel algorithm, the floating-point settings captured to the context are used. \nOtherwise, if floating-point settings are not captured to the context, or a context is not explicitly specified, the settings captured during the task arena initialization are used.\n\nIn a nested call to a parallel algorithm that does not use the context of a task group with explicitly captured floating-point settings, the outer-level settings are used. \nIf none of the outer-level contexts capture floating-point settings, the settings captured during task arena initialization are used.\n\nIt guarantees that: \n\n* Floating-point settings are applied to all tasks executed within a task arena, if they are captured: \n\n  * To a task group context. \n  * During the arena initialization. \n\n* A call to a oneTBB parallel algorithm does not change the floating-point settings of the calling thread, even if the algorithm uses different settings.\n\n.. note:: \n    The guarantees above apply only to the following conditions:\n    \n    * A user code inside a task should: \n      \n      * Not change the floating-point settings.\n      * Revert any modifications. \n      * Restore previous settings before the end of the task.\n\n    * oneTBB task scheduler observers are not used to set or modify floating point settings.\n\n    Otherwise, the stated guarantees are not valid and the behavior related to floating-point settings is undefined.\n\n\n\n---\n\n.. _Bandwidth_and_Cache_Affinity:\n\nBandwidth and Cache Affinity\n============================\n\n\nFor a sufficiently simple function ``Foo``, the examples might not show\ngood speedup when written as parallel loops. The cause could be\ninsufficient system bandwidth between the processors and memory. In that\ncase, you may have to rethink your algorithm to take better advantage of\ncache. Restructuring to better utilize the cache usually benefits the\nparallel program as well as the serial program.\n\n\nAn alternative to restructuring that works in some cases is\n``affinity_partitioner.`` It not only automatically chooses the\ngrainsize, but also optimizes for cache affinity and tries to distribute\nthe data uniformly among threads. Using ``affinity_partitioner`` can\nsignificantly improve performance when:\n\n\n-  The computation does a few operations per data access.\n\n\n-  The data acted upon by the loop fits in cache.\n\n\n-  The loop, or a similar loop, is re-executed over the same data.\n\n\n-  There are more than two hardware threads available (and especially if\n   the number of threads is not a power of two). If only two threads are\n   available, the default scheduling in |full_name| \n   usually provides sufficient cache affinity.\n\n\nThe following code shows how to use ``affinity_partitioner``.\n\n\n::\n\n\n   #include \"oneapi/tbb.h\"\n   \u00a0\n\n   void ParallelApplyFoo( float a[], size_t n ) {\n       static affinity_partitioner ap;\n       parallel_for(blocked_range<size_t>(0,n), ApplyFoo(a), ap);\n   }\n   \u00a0\n\n   void TimeStepFoo( float a[], size_t n, int steps ) {    \n       for( int t=0; t<steps; ++t )\n           ParallelApplyFoo( a, n );\n   }\n\n\nIn the example, the ``affinity_partitioner`` object ``ap`` lives between\nloop iterations. It remembers where iterations of the loop ran, so that\neach iteration can be handed to the same thread that executed it before.\nThe example code gets the lifetime of the partitioner right by declaring\nthe ``affinity_partitioner`` as a local static object. Another approach\nwould be to declare it at a scope outside the iterative loop in\n``TimeStepFoo``, and hand it down the call chain to ``parallel_for``.\n\n\nIf the data does not fit across the system\u2019s caches, there may be little\nbenefit. The following figure shows the situations.\n\n\n.. container:: fignone\n   :name: fig3\n\n\n   Benefit of Affinity Determined by Relative Size of Data Set and Cache\n   |image0|\n\n\nThe next figure shows how parallel speedup might vary with the size of a\ndata set. The computation for the example is ``A[i]+=B[i]`` for ``i`` in\nthe range [0,N). It was chosen for dramatic effect. You are unlikely to\nsee quite this much variation in your code. The graph shows not much\nimprovement at the extremes. For small N, parallel scheduling overhead\ndominates, resulting in little speedup. For large N, the data set is too\nlarge to be carried in cache between loop invocations. The peak in the\nmiddle is the sweet spot for affinity. Hence ``affinity_partitioner``\nshould be considered a tool, not a cure-all, when there is a low ratio\nof computations to memory accesses.\n\n\n.. container:: fignone\n   :name: fig4\n\n\n   Improvement from Affinity Dependent on Array Size\n   |image1|\n\n\n\n\n.. |image0| image:: Images/image007.jpg\n   :width: 453px\n   :height: 178px\n.. |image1| image:: Images/image008.jpg\n   :width: 551px\n   :height: 192px\n\n",
+    "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855": ""
+  },
+  "evaluations": [
+    {
+      "question_id": "q_001",
+      "question_text": "When nesting an inner tbb::parallel_for inside an outer tbb::parallel_for in oneTBB, what is the difference between parallelizing both loops versus parallelizing only the outer loop and keeping the inner loop serial, and how does the work-stealing scheduler and task_arena behavior affect which approach performs better?",
+      "category": null,
+      "difficulty": "intermediate",
+      "scores": {
+        "baseline": {
+          "numeric_claims": [
+            "grain size 256 in blocked_range: right (example value, valid)",
+            "outer 4 iterations on 16-core machine, 12 idle cores: right",
+            "outer 10,000 iterations on 16 cores: right (illustrative)",
+            "task_arena(4) caps at 4 threads: right",
+            "default arena size hardware_concurrency(): right"
+          ],
+          "correctness": 85.0,
+          "completeness": 85.0,
+          "specificity": 90.0,
+          "code_quality": 78.0,
+          "actionability": 85.0,
+          "aggregate": 83.6,
+          "reasoning": {
+            "correctness": "Accurate on work-stealing (local deque, LIFO owner, FIFO steal), arena behavior, and isolate; slightly imprecise in implying blocked_range2d needs equal row lengths and that waiting threads may run unrelated tasks without noting that isolate is the fix, but nothing is clearly wrong.",
+            "completeness": "Covers both approaches, the scheduler, task_arena, isolation, a decision table and a flat 2D alternative; it could mention that nested calls inside an arena join the current arena and that task_arena does not by itself change nested-vs-flat performance.",
+            "specificity": "Uses real oneTBB identifiers: parallel_for, blocked_range, blocked_range2d, task_arena, this_task_arena::isolate, auto_partitioner, tick_count.",
+            "code_quality": "The code is mostly correct, but compute is undefined, the includes lack blocked_range2d.h and task_arena.h in the first block, and the 2D example uses M[0].size() which assumes a non-empty rectangular matrix.",
+            "actionability": "Gives concrete code, a decision table, grain size and measurement advice that the user can apply directly."
+          },
+          "judge_context_source": "stored",
+          "judge_context_sha256": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "docs": {
+          "numeric_claims": [
+            "\"at least a few per core\" outer iterations: right (heuristic, not a hard figure)"
+          ],
+          "correctness": 82.0,
+          "completeness": 85.0,
+          "specificity": 92.0,
+          "code_quality": 85.0,
+          "actionability": 85.0,
+          "aggregate": 83.8,
+          "reasoning": {
+            "correctness": "Matches the docs on unsequenced execution, isolate, and arena behavior; the claim that isolate is generally cheaper is supported by the docs, though the 'deadlocks as the spec notes' and the claim about nested arena concurrency limits go slightly beyond them.",
+            "completeness": "Covers both approaches, work-stealing, isolation and task_arena, and when to choose each, but says little about the default arena behavior or about grainsize and partitioners.",
+            "specificity": "Uses correct oneTBB identifiers: this_task_arena::isolate, task_arena::execute, enumerable_thread_specific, blocked_range2d.",
+            "code_quality": "Snippets are correct and mirror the docs; they are fragments, with the nested arena example reusing ets without declaring it.",
+            "actionability": "Gives clear decision guidance and ready-to-use patterns, including the blocked_range2d alternative."
+          },
+          "judge_context_source": "stored",
+          "judge_context_sha256": "sha256:109961d078c29e65a4270718cd782505e25861392cfb76853f7f4a5e3e492366"
+        }
+      },
+      "deltas_vs_baseline": {
+        "docs": 0.2
+      }
+    },
+    {
+      "question_id": "q_002",
+      "question_text": "What is the difference between cancelling work via task_group_context::cancel_group_execution() and throwing an exception from within a parallel_for body in oneTBB, and how does each affect whether sibling tasks and nested algorithms in the same context keep running?",
+      "category": null,
+      "difficulty": "intermediate",
+      "scores": {
+        "baseline": {
+          "numeric_claims": [
+            "10'000'000 iteration range (example code): right",
+            "100'000 trigger index (example code): right",
+            "0 to 8 outer range / 0 to 1000 inner range (example code): right"
+          ],
+          "correctness": 62.0,
+          "completeness": 75.0,
+          "specificity": 85.0,
+          "code_quality": 70.0,
+          "actionability": 75.0,
+          "aggregate": 68.8,
+          "reasoning": {
+            "correctness": "Core semantics are right (cancel is non-exceptional, exception cancels the context and rethrows the first one, running bodies are not preempted), but the claim that an exception with no user context cancels only an 'internal context' and then propagates up to cancel the outer context is muddled. Nested algorithms get their own child context by default, so cancellation flows downward only, and the table's 'Algorithm's internal context' row and the claim that an exception cancels the context it was thrown in are imprecise. The statement that a nested algorithm is 'bound to the enclosing context' is only loosely true, since it is a child context.",
+            "completeness": "It covers both mechanisms, sibling tasks, nested algorithms, isolated contexts and guidance, but the exception-propagation-to-outer-context behavior is not explained rigorously, and it does not state that a nested algorithm's cancellation does not propagate upward unless the exception escapes the outer body.",
+            "specificity": "It uses real oneTBB identifiers: task_group_context, cancel_group_execution, is_group_execution_cancelled, is_current_task_group_canceling and the isolated trait.",
+            "code_quality": "Examples are mostly runnable, but Example 1 passes ctx as the final argument and calls cancel from within the body, which is fine, while Example 3 is a fragment and its comments partly contradict real behavior. The `isolated` trait is used correctly.",
+            "actionability": "The practical guidance on when to cancel versus throw and on using isolated contexts is directly usable, though the muddled nested-exception semantics could mislead."
+          },
+          "judge_context_source": "stored",
+          "judge_context_sha256": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "docs": {
+          "numeric_claims": [
+            "parallel_for(0, 1000, 1, ...): right",
+            "Data[1000][1000] / 0..1000 loop bounds: right",
+            "i == 10 trigger index: right"
+          ],
+          "correctness": 72.0,
+          "completeness": 78.0,
+          "specificity": 85.0,
+          "code_quality": 62.0,
+          "actionability": 75.0,
+          "aggregate": 71.8,
+          "reasoning": {
+            "correctness": "Core model is right (cancellation propagates downward, exceptions upward, catch stops propagation), but the claim that cancel_group_execution() on a context doesn't affect enclosing algorithms is fine, while the statement that throwing cancels the 'same' work glosses over the fact that the exception cancels only the throwing algorithm's context first and enclosing levels afterwards, and the text 'the context's parallel_for overload' is oddly worded. The isolated example comment says the inner loop is not cancelled, which is accurate. The claim that the exception throw in the body is cancelling siblings is fine.",
+            "completeness": "Covers siblings, nested algorithms, upward versus downward propagation, catch behavior, isolated contexts, and a comparison table; it does not mention that a cancel called inside a nested body affects only that context's subtree, or that the ctx passed to the algorithm must be the one cancelled.",
+            "specificity": "Uses the correct oneTBB identifiers: task_group_context, cancel_group_execution, is_group_execution_cancelled, task_group_context::isolated, and the parallel_for overload that takes a context.",
+            "code_quality": "The first example is plausible and runnable, but the isolated snippet is not standalone: it uses Data without a declaration, and the inner lambda never calls capture j properly, so it would not compile as given; it also relies on a lambda taking a single int index in the range overload, which is correct.",
+            "actionability": "The user gets clear guidance on when to use each mechanism and working patterns for both, with the isolated-context fragment needing completion."
+          },
+          "judge_context_source": "stored",
+          "judge_context_sha256": "sha256:0fb4eb49ca28ff7c16431d1cc4fd8207d75b571b57cd5262979b6df9bac31980"
+        }
+      },
+      "deltas_vs_baseline": {
+        "docs": 3.0
+      }
+    },
+    {
+      "question_id": "q_003",
+      "question_text": "What does tbb::task_arena::constraints::max_threads_per_core do in oneTBB, and when would I set it to 1 instead of leaving it at the default on a hyperthreaded CPU?",
+      "category": null,
+      "difficulty": "intermediate",
+      "scores": {
+        "baseline": {
+          "numeric_claims": [
+            "SMT often gives a 10\u201330% gain on mixed workloads: right (a commonly cited, loosely approximate range)",
+            "Setting max_threads_per_core to 1 halves the thread count on a 2-way SMT machine: right",
+            "Apple Silicon has no SMT: right"
+          ],
+          "correctness": 86.0,
+          "completeness": 84.0,
+          "specificity": 92.0,
+          "code_quality": 82.0,
+          "actionability": 86.0,
+          "aggregate": 84.8,
+          "reasoning": {
+            "correctness": "It correctly describes the field as a cap on SMT siblings per core, and the trade-offs and figures are reasonable. It does not say that the constraint is a hint that depends on platform and version, beyond a brief caveat.",
+            "completeness": "It covers what the setting does, when to use 1 and when to keep the default, and the caveats. It omits related constraints such as core_type and numa_id, and Windows processor-group limits.",
+            "specificity": "It names real oneTBB APIs: task_arena::constraints, set_max_threads_per_core, tbb::info::default_concurrency(constraints), and the task_arena(constraints) constructor.",
+            "code_quality": "The code uses real APIs and should compile on recent oneTBB. The empty lambda body may be optimized away, and it does not mention that older versions required a preview macro.",
+            "actionability": "The user can copy the example and check the slot count with default_concurrency before running. The advice to benchmark both settings is practical."
+          },
+          "judge_context_source": "stored",
+          "judge_context_sha256": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "docs": {
+          "numeric_claims": [
+            "two logical threads per hyperthreaded core: right",
+            "set_max_threads_per_core(1) gives one thread per core: right",
+            "Apple Silicon has one hardware thread per core: right"
+          ],
+          "correctness": 88.0,
+          "completeness": 85.0,
+          "specificity": 92.0,
+          "code_quality": 92.0,
+          "actionability": 86.0,
+          "aggregate": 87.8,
+          "reasoning": {
+            "correctness": "Accurately describes the field and both code patterns from the docs; the extra rationale about when to use it is sound general knowledge, and the claim that Apple Silicon lacks SMT is correct, though a mention of Darwin environment is a slight stretch of context.",
+            "completeness": "Explains what the setting does, gives several use cases, the composable alternative, and caveats; it notes the context doesn't list specific reasons, which is honest.",
+            "specificity": "Uses real oneTBB identifiers (task_arena::constraints, set_max_threads_per_core, tbb::info::default_concurrency, core_type) correctly.",
+            "code_quality": "Both snippets match the documentation and are valid; they are fragments without a main but compile when wrapped.",
+            "actionability": "The user can copy the code directly and gets clear guidance on when to use it and to benchmark, though the use-case reasons are general rather than sourced."
+          },
+          "judge_context_source": "stored",
+          "judge_context_sha256": "sha256:df5d1acaa3c1580b83b2d2606f05beaef1c574a7ca11d2bad34b9ef5044ea78f"
+        }
+      },
+      "deltas_vs_baseline": {
+        "docs": 3.0
+      }
+    }
+  ],
+  "summary": {
+    "per_arm": {
+      "baseline": {
+        "avg_aggregate": 79.1,
+        "n": 3,
+        "errors": 0,
+        "delta_vs_baseline": null
+      },
+      "docs": {
+        "avg_aggregate": 81.1,
+        "n": 3,
+        "errors": 0,
+        "delta_vs_baseline": 2.1,
+        "significance": {
+          "n": 3,
+          "delta_mean": 2.07,
+          "delta_std": 1.62,
+          "cohens_d": 1.278,
+          "effect": "large",
+          "ci_lo": null,
+          "ci_hi": null,
+          "ci_confidence": 0.95,
+          "ci_method": "sign_flip_inversion",
+          "exact": {
+            "delta_mean": 2.0666666666666678,
+            "ci_lo": null,
+            "ci_hi": null,
+            "p_adjusted": null
+          },
+          "p": 0.25,
+          "n_changed": 3,
+          "significant": null,
+          "p_adjusted": null,
+          "significant_adjusted": null,
+          "correction": "holm",
+          "correction_family": "arms",
+          "family_size": 1,
+          "family_tested": 0
+        }
+      }
+    }
+  },
+  "judge_context_sources": {
+    "stored": 6
+  },
+  "judge_context": "treatment_material.v1",
+  "judge_model": "sonnet",
+  "judge_provider": "claude-cli",
+  "judge_temperature": null,
+  "judge_prompt_sha256": "sha256:034292bdc6b360e52d98d0f3424e48fea41c9c8ca16a44c4b938476fc85a8499",
+  "judge_metrics": {
+    "calls": 6,
+    "replayed_calls": 0,
+    "cost_known_calls": 0,
+    "cost_usd": null,
+    "prompt_tokens": 33759,
+    "completion_tokens": 3904,
+    "total_tokens": 37663,
+    "redrawn_judgements": 0
+  },
+  "judge_resolved_models": [
+    "claude-sonnet-5-5"
+  ]
+}

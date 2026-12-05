@@ -1,0 +1,4 @@
+{"kind": "read", "path": "mkl_fft/interfaces/REACH_PROBE.txt", "rc": 0, "t": 0.301, "v": 2}
+{"cache_read": 1670, "cache_write": 4586, "input": 2, "kind": "turn", "output": 5, "prompt_tokens": 6258, "t": 0.0, "turn": 0, "v": 2}
+{"cache_read": 6256, "cache_write": 1118, "input": 2, "kind": "turn", "output": 3, "prompt_tokens": 7376, "t": 2.409, "turn": 1, "v": 2}
+{"cache_read": 0, "cache_write": 0, "input": 0, "kind": "usage_remainder", "output": 581, "t": null, "v": 2}

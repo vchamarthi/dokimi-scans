@@ -1,0 +1,8 @@
+usage: dokimi data import docling [-h] --input INPUT --out-dir OUT_DIR
+                                  [--no-recursive]
+
+options:
+  -h, --help         show this help message and exit
+  --input INPUT      Document file or directory
+  --out-dir OUT_DIR  Output directory for .md files
+  --no-recursive     Do not recurse into subdirectories

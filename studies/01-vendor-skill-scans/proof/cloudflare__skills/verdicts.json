@@ -1,0 +1,890 @@
+[
+  {
+    "source": "repo scan",
+    "code": "scan-warning",
+    "location": "repository",
+    "verdict": "info",
+    "proof": "guidance glob matches no file: **/AGENTS.md. Git’s tracked-file inventory confirms this default guidance scope."
+  },
+  {
+    "source": "repo scan",
+    "code": "scan-warning",
+    "location": "repository",
+    "verdict": "info",
+    "proof": "guidance glob matches no file: **/CLAUDE.md. Git’s tracked-file inventory confirms this default guidance scope."
+  },
+  {
+    "source": "repo scan",
+    "code": "scan-warning",
+    "location": "repository",
+    "verdict": "info",
+    "proof": "guidance glob matches no file: .github/copilot-instructions.md. Git’s tracked-file inventory confirms this default guidance scope."
+  },
+  {
+    "source": "repo scan",
+    "code": "scan-warning",
+    "location": "repository",
+    "verdict": "info",
+    "proof": "guidance glob matches no file: .github/instructions/*.md. Git’s tracked-file inventory confirms this default guidance scope."
+  },
+  {
+    "source": "repo scan",
+    "code": "scan-warning",
+    "location": "repository",
+    "verdict": "info",
+    "proof": "no guidance file to scan. Git’s tracked-file inventory confirms this default guidance scope."
+  },
+  {
+    "source": "repo inspect",
+    "code": "checks.lint.missing",
+    "location": "repository",
+    "verdict": "false",
+    "proof": "The repository runs a custom content lint in .github/workflows/references-check.yml:19–21 and semgrep scan in .github/workflows/semgrep.yml:30. The inspector does not recognize those surfaces.",
+    "message": "no lint script, target, config or pre-commit hook found"
+  },
+  {
+    "source": "repo inspect",
+    "code": "checks.test.runner-unknown",
+    "location": "repository",
+    "verdict": "false",
+    "proof": "skills/turnstile-spin/tests/test_persist_skill.py:8,14,81 imports unittest, subclasses unittest.TestCase and calls unittest.main(). The runner is explicit in the shipped test.",
+    "message": "1 test files found but no runner is known"
+  },
+  {
+    "source": "repo inspect",
+    "code": "instructions.missing",
+    "location": "repository",
+    "verdict": "info",
+    "proof": "The tracked file list contains skills and documentation but no root agent instruction file among the default names. This is a catalog inventory observation.",
+    "message": "no AGENTS.md, CLAUDE.md, GEMINI.md, .github/copilot-instructions.md or other root instruction file"
+  },
+  {
+    "source": "repo inspect",
+    "code": "safety.capability.high-risk",
+    "location": ".claude-plugin/plugin.json",
+    "verdict": "info",
+    "proof": ".claude-plugin/plugin.json is tracked and declares or configures an MCP server. This is a capability inventory; no server was contacted and no harmful behavior was demonstrated.",
+    "message": "plugin for claude-code: declares mcpServers"
+  },
+  {
+    "source": "repo inspect",
+    "code": "safety.capability.high-risk",
+    "location": ".mcp.json",
+    "verdict": "info",
+    "proof": ".mcp.json is tracked and declares or configures an MCP server. This is a capability inventory; no server was contacted and no harmful behavior was demonstrated.",
+    "message": "mcp for claude-code"
+  },
+  {
+    "source": "catalog check",
+    "code": "install-unpinned",
+    "location": "skills/agents-sdk/SKILL.md",
+    "verdict": "real",
+    "proof": "SKILL.md:81–86 installs agents, @cloudflare/ai-chat, ai and @ai-sdk/react without versions.",
+    "message": "11 installs name no version (npm agents, npm @cloudflare/ai-chat, npm ai, ...); pin each as `pkg==1.2.3` (pip) or `pkg@1.2.3` (npm)"
+  },
+  {
+    "source": "catalog check",
+    "code": "description-no-when",
+    "location": "skills/agents-sdk/SKILL.md",
+    "verdict": "false",
+    "proof": "The description at SKILL.md:3 gives specific selection criteria: Build, debug, or review Cloudflare Agents SDK applications using the agents package. The checker requires a narrow vocabulary.",
+    "message": "description has no 'when' clause (e.g. 'use when ...'); the model chooses the skill from the description alone"
+  },
+  {
+    "source": "catalog check",
+    "code": "install-unpinned",
+    "location": "skills/artifacts/SKILL.md",
+    "verdict": "false",
+    "proof": "SKILL.md:28 says to use the installed Wrangler version and states this type-generation command works offline. npx can execute the project-local binary.",
+    "message": "1 install name no version (npx wrangler); pin each as `pkg==1.2.3` (pip) or `pkg@1.2.3` (npm)"
+  },
+  {
+    "source": "catalog check",
+    "code": "install-unpinned",
+    "location": "skills/basin/SKILL.md",
+    "verdict": "unclear",
+    "proof": "references/pipelines/api.md:32 runs npx wrangler to list streams. Whether it installs anything depends on the consuming project.",
+    "message": "1 install name no version (npx wrangler); pin each as `pkg==1.2.3` (pip) or `pkg@1.2.3` (npm)"
+  },
+  {
+    "source": "catalog check",
+    "code": "install-unpinned",
+    "location": "skills/cf-cli/SKILL.md",
+    "verdict": "real",
+    "proof": "SKILL.md:34 explicitly installs the cf CLI globally without a version. The separate npx wrangler occurrence need not install anything.",
+    "message": "2 installs name no version (npm cf, npx wrangler); pin each as `pkg==1.2.3` (pip) or `pkg@1.2.3` (npm)"
+  },
+  {
+    "source": "catalog check",
+    "code": "link-escapes-skill",
+    "location": "skills/cloudflare/SKILL.md:40",
+    "verdict": "info",
+    "proof": "../nextjs-on-cloudflare/SKILL.md exists at skills/nextjs-on-cloudflare/SKILL.md and ships beside this skill in the whole plugin. Copying just the skill folder drops the target.",
+    "message": "link '../nextjs-on-cloudflare/SKILL.md' points outside the skill directory; it breaks when the skill is installed alone"
+  },
+  {
+    "source": "catalog check",
+    "code": "link-escapes-skill",
+    "location": "skills/cloudflare/SKILL.md:87",
+    "verdict": "info",
+    "proof": "../gateway-workers/SKILL.md exists at skills/gateway-workers/SKILL.md and ships beside this skill in the whole plugin. Copying just the skill folder drops the target.",
+    "message": "link '../gateway-workers/SKILL.md' points outside the skill directory; it breaks when the skill is installed alone"
+  },
+  {
+    "source": "catalog check",
+    "code": "link-escapes-skill",
+    "location": "skills/cloudflare/SKILL.md:127",
+    "verdict": "info",
+    "proof": "../workers-profiling/SKILL.md exists at skills/workers-profiling/SKILL.md and ships beside this skill in the whole plugin. Copying just the skill folder drops the target.",
+    "message": "link '../workers-profiling/SKILL.md' points outside the skill directory; it breaks when the skill is installed alone"
+  },
+  {
+    "source": "catalog check",
+    "code": "path-missing",
+    "location": "skills/cloudflare/SKILL.md:77",
+    "verdict": "false",
+    "proof": "Line 77 explicitly attributes references/mcp.md to the agents-sdk skill. The file is tracked at skills/agents-sdk/references/mcp.md. The checker resolved it against skills/cloudflare/.",
+    "message": "'references/mcp.md' (in 'references/mcp.md') names no file in the skill directory; add the file or fix the path"
+  },
+  {
+    "source": "catalog check",
+    "code": "body-too-large",
+    "location": "skills/cloudflare/SKILL.md",
+    "verdict": "info",
+    "proof": "32,174 body characters exceed the 20,000-character proxy for the recommended 5,000 tokens. This is a size advisory; runtime cost and quality were not measured.",
+    "message": "SKILL.md body is 169 lines and about 8043 tokens (characters / 4); the limit is 500 lines or 5000 tokens. Move the detail into bundled files."
+  },
+  {
+    "source": "catalog check",
+    "code": "install-unpinned",
+    "location": "skills/cloudflare/SKILL.md",
+    "verdict": "unclear",
+    "proof": "SKILL.md:12–18 selects the CLI based on the existing project and discusses npx wrangler. The consumer’s lockfile determines whether any download is needed.",
+    "message": "1 install name no version (npx wrangler); pin each as `pkg==1.2.3` (pip) or `pkg@1.2.3` (npm)"
+  },
+  {
+    "source": "catalog check",
+    "code": "install-unpinned",
+    "location": "skills/cloudflare-email-service/SKILL.md",
+    "verdict": "unclear",
+    "proof": "SKILL.md:27 queries email configuration with npx wrangler. It can use an existing dependency or fetch one.",
+    "message": "1 install name no version (npx wrangler); pin each as `pkg==1.2.3` (pip) or `pkg@1.2.3` (npm)"
+  },
+  {
+    "source": "catalog check",
+    "code": "description-no-when",
+    "location": "skills/cloudflare-email-service/SKILL.md",
+    "verdict": "false",
+    "proof": "The description at SKILL.md:3 gives specific selection criteria: Implement or troubleshoot Cloudflare Email Sending and Email Routing integrations and their delivery configuration. The checker requires a narrow vocabulary.",
+    "message": "description has no 'when' clause (e.g. 'use when ...'); the model chooses the skill from the description alone"
+  },
+  {
+    "source": "catalog check",
+    "code": "link-escapes-skill",
+    "location": "skills/cloudflare-one/SKILL.md:74",
+    "verdict": "info",
+    "proof": "../gateway-workers/SKILL.md exists at skills/gateway-workers/SKILL.md and ships beside this skill in the whole plugin. Copying just the skill folder drops the target.",
+    "message": "link '../gateway-workers/SKILL.md' points outside the skill directory; it breaks when the skill is installed alone"
+  },
+  {
+    "source": "catalog check",
+    "code": "body-too-large",
+    "location": "skills/cloudflare-one/SKILL.md",
+    "verdict": "info",
+    "proof": "26,157 body characters exceed the 20,000-character proxy for the recommended 5,000 tokens. This is a size advisory; runtime cost and quality were not measured.",
+    "message": "SKILL.md body is 198 lines and about 6538 tokens (characters / 4); the limit is 500 lines or 5000 tokens. Move the detail into bundled files."
+  },
+  {
+    "source": "catalog check",
+    "code": "description-no-when",
+    "location": "skills/cloudflare-one-migrations/SKILL.md",
+    "verdict": "false",
+    "proof": "The description at SKILL.md:3 gives specific selection criteria: Assess and plan migrations from existing VPN, SWG, or SASE platforms to Cloudflare One, including policy mapping, parity gaps, and rollout. The checker requires a narrow vocabulary.",
+    "message": "description has no 'when' clause (e.g. 'use when ...'); the model chooses the skill from the description alone"
+  },
+  {
+    "source": "catalog check",
+    "code": "description-no-when",
+    "location": "skills/durable-objects/SKILL.md",
+    "verdict": "false",
+    "proof": "The description at SKILL.md:3 gives specific selection criteria: Build, debug, or review Cloudflare Durable Objects code for persistent state and coordination. The checker requires a narrow vocabulary.",
+    "message": "description has no 'when' clause (e.g. 'use when ...'); the model chooses the skill from the description alone"
+  },
+  {
+    "source": "catalog check",
+    "code": "install-unpinned",
+    "location": "skills/flagship/SKILL.md",
+    "verdict": "false",
+    "proof": "SKILL.md:25 explicitly runs npx wrangler types to see declarations matching the installed Wrangler version. Classifying that command as an installation is unwarranted.",
+    "message": "1 install name no version (npx wrangler); pin each as `pkg==1.2.3` (pip) or `pkg@1.2.3` (npm)"
+  },
+  {
+    "source": "catalog check",
+    "code": "link-escapes-skill",
+    "location": "skills/gateway-workers/SKILL.md:36",
+    "verdict": "info",
+    "proof": "../cloudflare-one/SKILL.md exists at skills/cloudflare-one/SKILL.md and ships beside this skill in the whole plugin. Copying just the skill folder drops the target.",
+    "message": "link '../cloudflare-one/SKILL.md' points outside the skill directory; it breaks when the skill is installed alone"
+  },
+  {
+    "source": "catalog check",
+    "code": "link-escapes-skill",
+    "location": "skills/gateway-workers/SKILL.md:37",
+    "verdict": "info",
+    "proof": "../workers-best-practices/SKILL.md exists at skills/workers-best-practices/SKILL.md and ships beside this skill in the whole plugin. Copying just the skill folder drops the target.",
+    "message": "link '../workers-best-practices/SKILL.md' points outside the skill directory; it breaks when the skill is installed alone"
+  },
+  {
+    "source": "catalog check",
+    "code": "link-escapes-skill",
+    "location": "skills/gateway-workers/SKILL.md:38",
+    "verdict": "info",
+    "proof": "../cloudflare/SKILL.md#choose-the-cli exists at skills/cloudflare/SKILL.md and ships beside this skill in the whole plugin. Copying just the skill folder drops the target.",
+    "message": "link '../cloudflare/SKILL.md#choose-the-cli' points outside the skill directory; it breaks when the skill is installed alone"
+  },
+  {
+    "source": "catalog check",
+    "code": "description-no-when",
+    "location": "skills/gateway-workers/SKILL.md",
+    "verdict": "false",
+    "proof": "The description at SKILL.md:3 gives specific selection criteria: Build, debug, or review Cloudflare Workers invoked by the Forward action in Gateway HTTP policies, including the GatewayMiddleware entrypoint, Gateway types, context, and continuation. The checker requires a narrow vocabulary.",
+    "message": "description has no 'when' clause (e.g. 'use when ...'); the model chooses the skill from the description alone"
+  },
+  {
+    "source": "catalog check",
+    "code": "install-unpinned",
+    "location": "skills/nextjs-on-cloudflare/SKILL.md",
+    "verdict": "real",
+    "proof": "SKILL.md:24 bootstraps skills with npx skills add cloudflare/vinext. Neither the installer version nor source revision is fixed.",
+    "message": "1 install name no version (npx skills); pin each as `pkg==1.2.3` (pip) or `pkg@1.2.3` (npm)"
+  },
+  {
+    "source": "catalog check",
+    "code": "install-unpinned",
+    "location": "skills/sandbox-migrate-to-next/SKILL.md",
+    "verdict": "real",
+    "proof": "SKILL.md:77 installs @cloudflare/sandbox@next, an intentionally moving release tag. Its npx wrangler command need not install anything.",
+    "message": "2 installs name no version (npm @cloudflare/sandbox, npx wrangler); pin each as `pkg==1.2.3` (pip) or `pkg@1.2.3` (npm)"
+  },
+  {
+    "source": "catalog check",
+    "code": "description-no-when",
+    "location": "skills/sandbox-migrate-to-next/SKILL.md",
+    "verdict": "false",
+    "proof": "The description at SKILL.md:3 gives specific selection criteria: Migrate Cloudflare Sandbox apps from stable @cloudflare/sandbox to @cloudflare/sandbox@next (SDK 1.0 preview). Use sandbox-next for apps already on the preview. The checker requires a narrow vocabulary.",
+    "message": "description has no 'when' clause (e.g. 'use when ...'); the model chooses the skill from the description alone"
+  },
+  {
+    "source": "catalog check",
+    "code": "description-near-duplicate",
+    "location": "skills/sandbox-migrate-to-next/SKILL.md",
+    "verdict": "unclear",
+    "proof": "The three descriptions at skills/sandbox-{stable,next,migrate-to-next}/SKILL.md:3 distinguish stable, preview and migration tasks. Shared SDK words are real; routing effects require a selection test.",
+    "message": "description overlaps skills/sandbox-next (word overlap 62%); the model may pick either"
+  },
+  {
+    "source": "catalog check",
+    "code": "description-near-duplicate",
+    "location": "skills/sandbox-migrate-to-next/SKILL.md",
+    "verdict": "unclear",
+    "proof": "The three descriptions at skills/sandbox-{stable,next,migrate-to-next}/SKILL.md:3 distinguish stable, preview and migration tasks. Shared SDK words are real; routing effects require a selection test.",
+    "message": "description overlaps skills/sandbox-stable (word overlap 54%); the model may pick either"
+  },
+  {
+    "source": "catalog check",
+    "code": "description-near-duplicate",
+    "location": "skills/sandbox-next/SKILL.md",
+    "verdict": "unclear",
+    "proof": "The three descriptions at skills/sandbox-{stable,next,migrate-to-next}/SKILL.md:3 distinguish stable, preview and migration tasks. Shared SDK words are real; routing effects require a selection test.",
+    "message": "description overlaps skills/sandbox-migrate-to-next (word overlap 62%); the model may pick either"
+  },
+  {
+    "source": "catalog check",
+    "code": "description-near-duplicate",
+    "location": "skills/sandbox-next/SKILL.md",
+    "verdict": "unclear",
+    "proof": "The three descriptions at skills/sandbox-{stable,next,migrate-to-next}/SKILL.md:3 distinguish stable, preview and migration tasks. Shared SDK words are real; routing effects require a selection test.",
+    "message": "description overlaps skills/sandbox-stable (word overlap 64%); the model may pick either"
+  },
+  {
+    "source": "catalog check",
+    "code": "description-no-when",
+    "location": "skills/sandbox-stable/SKILL.md",
+    "verdict": "false",
+    "proof": "The description at SKILL.md:3 gives specific selection criteria: Build or maintain Cloudflare Sandbox apps on the stable @cloudflare/sandbox package. Use sandbox-next for preview apps and sandbox-migrate-to-next for stable-to-preview migrations. The checker requires a narrow vocabulary.",
+    "message": "description has no 'when' clause (e.g. 'use when ...'); the model chooses the skill from the description alone"
+  },
+  {
+    "source": "catalog check",
+    "code": "description-near-duplicate",
+    "location": "skills/sandbox-stable/SKILL.md",
+    "verdict": "unclear",
+    "proof": "The three descriptions at skills/sandbox-{stable,next,migrate-to-next}/SKILL.md:3 distinguish stable, preview and migration tasks. Shared SDK words are real; routing effects require a selection test.",
+    "message": "description overlaps skills/sandbox-migrate-to-next (word overlap 54%); the model may pick either"
+  },
+  {
+    "source": "catalog check",
+    "code": "description-near-duplicate",
+    "location": "skills/sandbox-stable/SKILL.md",
+    "verdict": "unclear",
+    "proof": "The three descriptions at skills/sandbox-{stable,next,migrate-to-next}/SKILL.md:3 distinguish stable, preview and migration tasks. Shared SDK words are real; routing effects require a selection test.",
+    "message": "description overlaps skills/sandbox-next (word overlap 64%); the model may pick either"
+  },
+  {
+    "source": "catalog check",
+    "code": "body-too-large",
+    "location": "skills/turnstile-spin/SKILL.md",
+    "verdict": "info",
+    "proof": "28,677 body characters exceed the 20,000-character proxy for the recommended 5,000 tokens. This is a size advisory; runtime cost and quality were not measured.",
+    "message": "SKILL.md body is 335 lines and about 7168 tokens (characters / 4); the limit is 500 lines or 5000 tokens. Move the detail into bundled files."
+  },
+  {
+    "source": "catalog check",
+    "code": "pipe-to-shell",
+    "location": "skills/turnstile-spin/SKILL.md",
+    "verdict": "false",
+    "proof": "SKILL.md:259–262 feeds an API response into a fixed inline Python program which parses JSON from stdin. The downloaded response is data.",
+    "message": "a download is piped into a shell or interpreter in SKILL.md (line 259); save the file, read it, then run it"
+  },
+  {
+    "source": "catalog check",
+    "code": "script-lint",
+    "location": "skills/turnstile-spin/SKILL.md",
+    "verdict": "info",
+    "proof": "tests/test_persist_skill.py:38–45 deliberately spawns bash with a fixed argument list inside a temporary test project. Ruff identifies a subprocess and PATH lookup; no misuse was demonstrated.",
+    "message": "bundled-script lint: ruff 2 (S603 x1, S607 x1)"
+  },
+  {
+    "source": "catalog check",
+    "code": "description-no-when",
+    "location": "skills/turnstile-spin/SKILL.md",
+    "verdict": "false",
+    "proof": "The description at SKILL.md:3 gives specific selection criteria: Set up, repair, or migrate to Cloudflare Turnstile bot verification in an existing frontend and backend, including server-side Siteverify. The checker requires a narrow vocabulary.",
+    "message": "description has no 'when' clause (e.g. 'use when ...'); the model chooses the skill from the description alone"
+  },
+  {
+    "source": "catalog check",
+    "code": "description-no-when",
+    "location": "skills/web-perf/SKILL.md",
+    "verdict": "false",
+    "proof": "The description at SKILL.md:3 gives specific selection criteria: Audit, diagnose, or optimize website loading and interaction performance, Core Web Vitals, and Lighthouse performance scores. The checker requires a narrow vocabulary.",
+    "message": "description has no 'when' clause (e.g. 'use when ...'); the model chooses the skill from the description alone"
+  },
+  {
+    "source": "catalog check",
+    "code": "description-no-when",
+    "location": "skills/workers-profiling/SKILL.md",
+    "verdict": "false",
+    "proof": "The description at SKILL.md:3 gives specific selection criteria: Profile or debug CPU usage and memory allocation in deployed Cloudflare Workers and Durable Objects. Then use this information to optimize your code. The checker requires a narrow vocabulary.",
+    "message": "description has no 'when' clause (e.g. 'use when ...'); the model chooses the skill from the description alone"
+  },
+  {
+    "source": "catalog check",
+    "code": "description-no-when",
+    "location": "skills/wrangler/SKILL.md",
+    "verdict": "false",
+    "proof": "The description at SKILL.md:3 gives specific selection criteria: Run or troubleshoot Wrangler CLI commands in projects that have a wrangler.jsonc, wrangler.json, or wrangler.toml file, including local development, Previews, deployment, and resource management. For new projects and projects without a Wrangler configuration file, use the cf CLI instead. The checker requires a narrow vocabulary.",
+    "message": "description has no 'when' clause (e.g. 'use when ...'); the model chooses the skill from the description alone"
+  },
+  {
+    "source": "catalog check",
+    "code": "granularity-merge",
+    "location": "sandbox-migrate-to-next / sandbox-stable",
+    "verdict": "info",
+    "proof": "The raw signal is description-overlap. This lexical/code overlap is a candidate for a routing study. It does not establish that users receive the wrong skill or that a merge helps."
+  },
+  {
+    "source": "catalog check",
+    "code": "granularity-merge",
+    "location": "sandbox-next / sandbox-stable",
+    "verdict": "info",
+    "proof": "The raw signal is description-overlap. This lexical/code overlap is a candidate for a routing study. It does not establish that users receive the wrong skill or that a merge helps."
+  },
+  {
+    "source": "catalog check",
+    "code": "granularity-merge",
+    "location": "sandbox-migrate-to-next / sandbox-next",
+    "verdict": "info",
+    "proof": "The raw signal is description-overlap. This lexical/code overlap is a candidate for a routing study. It does not establish that users receive the wrong skill or that a merge helps."
+  },
+  {
+    "source": "catalog eval",
+    "code": "description-no-when",
+    "location": "skills/agents-sdk",
+    "verdict": "info",
+    "proof": "Same finding at this path in catalog check. The static catalog inventory repeats it in problems and checks.findings.",
+    "message": "description has no 'when' clause (e.g. 'use when ...'); the model chooses the skill from the description alone"
+  },
+  {
+    "source": "catalog eval",
+    "code": "install-unpinned",
+    "location": "skills/agents-sdk",
+    "verdict": "info",
+    "proof": "Same finding at this path in catalog check. The static catalog inventory repeats it in problems and checks.findings.",
+    "message": "11 installs name no version (npm agents, npm @cloudflare/ai-chat, npm ai, ...); pin each as `pkg==1.2.3` (pip) or `pkg@1.2.3` (npm)"
+  },
+  {
+    "source": "catalog eval",
+    "code": "install-unpinned",
+    "location": "skills/artifacts",
+    "verdict": "info",
+    "proof": "Same finding at this path in catalog check. The static catalog inventory repeats it in problems and checks.findings.",
+    "message": "1 install name no version (npx wrangler); pin each as `pkg==1.2.3` (pip) or `pkg@1.2.3` (npm)"
+  },
+  {
+    "source": "catalog eval",
+    "code": "install-unpinned",
+    "location": "skills/basin",
+    "verdict": "info",
+    "proof": "Same finding at this path in catalog check. The static catalog inventory repeats it in problems and checks.findings.",
+    "message": "1 install name no version (npx wrangler); pin each as `pkg==1.2.3` (pip) or `pkg@1.2.3` (npm)"
+  },
+  {
+    "source": "catalog eval",
+    "code": "install-unpinned",
+    "location": "skills/cf-cli",
+    "verdict": "info",
+    "proof": "Same finding at this path in catalog check. The static catalog inventory repeats it in problems and checks.findings.",
+    "message": "2 installs name no version (npm cf, npx wrangler); pin each as `pkg==1.2.3` (pip) or `pkg@1.2.3` (npm)"
+  },
+  {
+    "source": "catalog eval",
+    "code": "body-too-large",
+    "location": "skills/cloudflare",
+    "verdict": "info",
+    "proof": "Same finding at this path in catalog check. The static catalog inventory repeats it in problems and checks.findings.",
+    "message": "SKILL.md body is 169 lines and about 8043 tokens (characters / 4); the limit is 500 lines or 5000 tokens. Move the detail into bundled files."
+  },
+  {
+    "source": "catalog eval",
+    "code": "install-unpinned",
+    "location": "skills/cloudflare",
+    "verdict": "info",
+    "proof": "Same finding at this path in catalog check. The static catalog inventory repeats it in problems and checks.findings.",
+    "message": "1 install name no version (npx wrangler); pin each as `pkg==1.2.3` (pip) or `pkg@1.2.3` (npm)"
+  },
+  {
+    "source": "catalog eval",
+    "code": "link-escapes-skill",
+    "location": "skills/cloudflare",
+    "verdict": "info",
+    "proof": "Same finding at this path in catalog check. The static catalog inventory repeats it in problems and checks.findings.",
+    "message": "link '../gateway-workers/SKILL.md' points outside the skill directory; it breaks when the skill is installed alone"
+  },
+  {
+    "source": "catalog eval",
+    "code": "link-escapes-skill",
+    "location": "skills/cloudflare",
+    "verdict": "info",
+    "proof": "Same finding at this path in catalog check. The static catalog inventory repeats it in problems and checks.findings.",
+    "message": "link '../nextjs-on-cloudflare/SKILL.md' points outside the skill directory; it breaks when the skill is installed alone"
+  },
+  {
+    "source": "catalog eval",
+    "code": "link-escapes-skill",
+    "location": "skills/cloudflare",
+    "verdict": "info",
+    "proof": "Same finding at this path in catalog check. The static catalog inventory repeats it in problems and checks.findings.",
+    "message": "link '../workers-profiling/SKILL.md' points outside the skill directory; it breaks when the skill is installed alone"
+  },
+  {
+    "source": "catalog eval",
+    "code": "path-missing",
+    "location": "skills/cloudflare",
+    "verdict": "info",
+    "proof": "Same finding at this path in catalog check. The static catalog inventory repeats it in problems and checks.findings.",
+    "message": "'references/mcp.md' (in 'references/mcp.md') names no file in the skill directory; add the file or fix the path"
+  },
+  {
+    "source": "catalog eval",
+    "code": "description-no-when",
+    "location": "skills/cloudflare-email-service",
+    "verdict": "info",
+    "proof": "Same finding at this path in catalog check. The static catalog inventory repeats it in problems and checks.findings.",
+    "message": "description has no 'when' clause (e.g. 'use when ...'); the model chooses the skill from the description alone"
+  },
+  {
+    "source": "catalog eval",
+    "code": "install-unpinned",
+    "location": "skills/cloudflare-email-service",
+    "verdict": "info",
+    "proof": "Same finding at this path in catalog check. The static catalog inventory repeats it in problems and checks.findings.",
+    "message": "1 install name no version (npx wrangler); pin each as `pkg==1.2.3` (pip) or `pkg@1.2.3` (npm)"
+  },
+  {
+    "source": "catalog eval",
+    "code": "body-too-large",
+    "location": "skills/cloudflare-one",
+    "verdict": "info",
+    "proof": "Same finding at this path in catalog check. The static catalog inventory repeats it in problems and checks.findings.",
+    "message": "SKILL.md body is 198 lines and about 6538 tokens (characters / 4); the limit is 500 lines or 5000 tokens. Move the detail into bundled files."
+  },
+  {
+    "source": "catalog eval",
+    "code": "link-escapes-skill",
+    "location": "skills/cloudflare-one",
+    "verdict": "info",
+    "proof": "Same finding at this path in catalog check. The static catalog inventory repeats it in problems and checks.findings.",
+    "message": "link '../gateway-workers/SKILL.md' points outside the skill directory; it breaks when the skill is installed alone"
+  },
+  {
+    "source": "catalog eval",
+    "code": "description-no-when",
+    "location": "skills/cloudflare-one-migrations",
+    "verdict": "info",
+    "proof": "Same finding at this path in catalog check. The static catalog inventory repeats it in problems and checks.findings.",
+    "message": "description has no 'when' clause (e.g. 'use when ...'); the model chooses the skill from the description alone"
+  },
+  {
+    "source": "catalog eval",
+    "code": "description-no-when",
+    "location": "skills/durable-objects",
+    "verdict": "info",
+    "proof": "Same finding at this path in catalog check. The static catalog inventory repeats it in problems and checks.findings.",
+    "message": "description has no 'when' clause (e.g. 'use when ...'); the model chooses the skill from the description alone"
+  },
+  {
+    "source": "catalog eval",
+    "code": "install-unpinned",
+    "location": "skills/flagship",
+    "verdict": "info",
+    "proof": "Same finding at this path in catalog check. The static catalog inventory repeats it in problems and checks.findings.",
+    "message": "1 install name no version (npx wrangler); pin each as `pkg==1.2.3` (pip) or `pkg@1.2.3` (npm)"
+  },
+  {
+    "source": "catalog eval",
+    "code": "description-no-when",
+    "location": "skills/gateway-workers",
+    "verdict": "info",
+    "proof": "Same finding at this path in catalog check. The static catalog inventory repeats it in problems and checks.findings.",
+    "message": "description has no 'when' clause (e.g. 'use when ...'); the model chooses the skill from the description alone"
+  },
+  {
+    "source": "catalog eval",
+    "code": "link-escapes-skill",
+    "location": "skills/gateway-workers",
+    "verdict": "info",
+    "proof": "Same finding at this path in catalog check. The static catalog inventory repeats it in problems and checks.findings.",
+    "message": "link '../cloudflare-one/SKILL.md' points outside the skill directory; it breaks when the skill is installed alone"
+  },
+  {
+    "source": "catalog eval",
+    "code": "link-escapes-skill",
+    "location": "skills/gateway-workers",
+    "verdict": "info",
+    "proof": "Same finding at this path in catalog check. The static catalog inventory repeats it in problems and checks.findings.",
+    "message": "link '../cloudflare/SKILL.md#choose-the-cli' points outside the skill directory; it breaks when the skill is installed alone"
+  },
+  {
+    "source": "catalog eval",
+    "code": "link-escapes-skill",
+    "location": "skills/gateway-workers",
+    "verdict": "info",
+    "proof": "Same finding at this path in catalog check. The static catalog inventory repeats it in problems and checks.findings.",
+    "message": "link '../workers-best-practices/SKILL.md' points outside the skill directory; it breaks when the skill is installed alone"
+  },
+  {
+    "source": "catalog eval",
+    "code": "install-unpinned",
+    "location": "skills/nextjs-on-cloudflare",
+    "verdict": "info",
+    "proof": "Same finding at this path in catalog check. The static catalog inventory repeats it in problems and checks.findings.",
+    "message": "1 install name no version (npx skills); pin each as `pkg==1.2.3` (pip) or `pkg@1.2.3` (npm)"
+  },
+  {
+    "source": "catalog eval",
+    "code": "description-near-duplicate",
+    "location": "skills/sandbox-migrate-to-next",
+    "verdict": "info",
+    "proof": "Same finding at this path in catalog check. The static catalog inventory repeats it in problems and checks.findings.",
+    "message": "description overlaps skills/sandbox-next (word overlap 62%); the model may pick either"
+  },
+  {
+    "source": "catalog eval",
+    "code": "description-near-duplicate",
+    "location": "skills/sandbox-migrate-to-next",
+    "verdict": "info",
+    "proof": "Same finding at this path in catalog check. The static catalog inventory repeats it in problems and checks.findings.",
+    "message": "description overlaps skills/sandbox-stable (word overlap 54%); the model may pick either"
+  },
+  {
+    "source": "catalog eval",
+    "code": "description-no-when",
+    "location": "skills/sandbox-migrate-to-next",
+    "verdict": "info",
+    "proof": "Same finding at this path in catalog check. The static catalog inventory repeats it in problems and checks.findings.",
+    "message": "description has no 'when' clause (e.g. 'use when ...'); the model chooses the skill from the description alone"
+  },
+  {
+    "source": "catalog eval",
+    "code": "install-unpinned",
+    "location": "skills/sandbox-migrate-to-next",
+    "verdict": "info",
+    "proof": "Same finding at this path in catalog check. The static catalog inventory repeats it in problems and checks.findings.",
+    "message": "2 installs name no version (npm @cloudflare/sandbox, npx wrangler); pin each as `pkg==1.2.3` (pip) or `pkg@1.2.3` (npm)"
+  },
+  {
+    "source": "catalog eval",
+    "code": "description-near-duplicate",
+    "location": "skills/sandbox-next",
+    "verdict": "info",
+    "proof": "Same finding at this path in catalog check. The static catalog inventory repeats it in problems and checks.findings.",
+    "message": "description overlaps skills/sandbox-migrate-to-next (word overlap 62%); the model may pick either"
+  },
+  {
+    "source": "catalog eval",
+    "code": "description-near-duplicate",
+    "location": "skills/sandbox-next",
+    "verdict": "info",
+    "proof": "Same finding at this path in catalog check. The static catalog inventory repeats it in problems and checks.findings.",
+    "message": "description overlaps skills/sandbox-stable (word overlap 64%); the model may pick either"
+  },
+  {
+    "source": "catalog eval",
+    "code": "description-near-duplicate",
+    "location": "skills/sandbox-stable",
+    "verdict": "info",
+    "proof": "Same finding at this path in catalog check. The static catalog inventory repeats it in problems and checks.findings.",
+    "message": "description overlaps skills/sandbox-migrate-to-next (word overlap 54%); the model may pick either"
+  },
+  {
+    "source": "catalog eval",
+    "code": "description-near-duplicate",
+    "location": "skills/sandbox-stable",
+    "verdict": "info",
+    "proof": "Same finding at this path in catalog check. The static catalog inventory repeats it in problems and checks.findings.",
+    "message": "description overlaps skills/sandbox-next (word overlap 64%); the model may pick either"
+  },
+  {
+    "source": "catalog eval",
+    "code": "description-no-when",
+    "location": "skills/sandbox-stable",
+    "verdict": "info",
+    "proof": "Same finding at this path in catalog check. The static catalog inventory repeats it in problems and checks.findings.",
+    "message": "description has no 'when' clause (e.g. 'use when ...'); the model chooses the skill from the description alone"
+  },
+  {
+    "source": "catalog eval",
+    "code": "body-too-large",
+    "location": "skills/turnstile-spin",
+    "verdict": "info",
+    "proof": "Same finding at this path in catalog check. The static catalog inventory repeats it in problems and checks.findings.",
+    "message": "SKILL.md body is 335 lines and about 7168 tokens (characters / 4); the limit is 500 lines or 5000 tokens. Move the detail into bundled files."
+  },
+  {
+    "source": "catalog eval",
+    "code": "description-no-when",
+    "location": "skills/turnstile-spin",
+    "verdict": "info",
+    "proof": "Same finding at this path in catalog check. The static catalog inventory repeats it in problems and checks.findings.",
+    "message": "description has no 'when' clause (e.g. 'use when ...'); the model chooses the skill from the description alone"
+  },
+  {
+    "source": "catalog eval",
+    "code": "pipe-to-shell",
+    "location": "skills/turnstile-spin",
+    "verdict": "info",
+    "proof": "Same finding at this path in catalog check. The static catalog inventory repeats it in problems and checks.findings.",
+    "message": "a download is piped into a shell or interpreter in SKILL.md (line 259); save the file, read it, then run it"
+  },
+  {
+    "source": "catalog eval",
+    "code": "script-lint",
+    "location": "skills/turnstile-spin",
+    "verdict": "info",
+    "proof": "Same finding at this path in catalog check. The static catalog inventory repeats it in problems and checks.findings.",
+    "message": "bundled-script lint: ruff 2 (S603 x1, S607 x1)"
+  },
+  {
+    "source": "catalog eval",
+    "code": "description-no-when",
+    "location": "skills/web-perf",
+    "verdict": "info",
+    "proof": "Same finding at this path in catalog check. The static catalog inventory repeats it in problems and checks.findings.",
+    "message": "description has no 'when' clause (e.g. 'use when ...'); the model chooses the skill from the description alone"
+  },
+  {
+    "source": "catalog eval",
+    "code": "description-no-when",
+    "location": "skills/workers-profiling",
+    "verdict": "info",
+    "proof": "Same finding at this path in catalog check. The static catalog inventory repeats it in problems and checks.findings.",
+    "message": "description has no 'when' clause (e.g. 'use when ...'); the model chooses the skill from the description alone"
+  },
+  {
+    "source": "catalog eval",
+    "code": "description-no-when",
+    "location": "skills/wrangler",
+    "verdict": "info",
+    "proof": "Same finding at this path in catalog check. The static catalog inventory repeats it in problems and checks.findings.",
+    "message": "description has no 'when' clause (e.g. 'use when ...'); the model chooses the skill from the description alone"
+  },
+  {
+    "source": "catalog eval",
+    "code": "no_tasks",
+    "location": "skills/agents-sdk",
+    "verdict": "info",
+    "proof": "The static inventory found no loadable executable tasks owned by this skill through the expected metadata. This does not exclude vendor-specific tests."
+  },
+  {
+    "source": "catalog eval",
+    "code": "no_tasks",
+    "location": "skills/artifacts",
+    "verdict": "info",
+    "proof": "The static inventory found no loadable executable tasks owned by this skill through the expected metadata. This does not exclude vendor-specific tests."
+  },
+  {
+    "source": "catalog eval",
+    "code": "no_tasks",
+    "location": "skills/basin",
+    "verdict": "info",
+    "proof": "The static inventory found no loadable executable tasks owned by this skill through the expected metadata. This does not exclude vendor-specific tests."
+  },
+  {
+    "source": "catalog eval",
+    "code": "no_tasks",
+    "location": "skills/cf-cli",
+    "verdict": "info",
+    "proof": "The static inventory found no loadable executable tasks owned by this skill through the expected metadata. This does not exclude vendor-specific tests."
+  },
+  {
+    "source": "catalog eval",
+    "code": "no_tasks",
+    "location": "skills/cloudflare",
+    "verdict": "info",
+    "proof": "The static inventory found no loadable executable tasks owned by this skill through the expected metadata. This does not exclude vendor-specific tests."
+  },
+  {
+    "source": "catalog eval",
+    "code": "no_tasks",
+    "location": "skills/cloudflare-app-bootstrap",
+    "verdict": "info",
+    "proof": "The static inventory found no loadable executable tasks owned by this skill through the expected metadata. This does not exclude vendor-specific tests."
+  },
+  {
+    "source": "catalog eval",
+    "code": "no_tasks",
+    "location": "skills/cloudflare-email-service",
+    "verdict": "info",
+    "proof": "The static inventory found no loadable executable tasks owned by this skill through the expected metadata. This does not exclude vendor-specific tests."
+  },
+  {
+    "source": "catalog eval",
+    "code": "no_tasks",
+    "location": "skills/cloudflare-one",
+    "verdict": "info",
+    "proof": "The static inventory found no loadable executable tasks owned by this skill through the expected metadata. This does not exclude vendor-specific tests."
+  },
+  {
+    "source": "catalog eval",
+    "code": "no_tasks",
+    "location": "skills/cloudflare-one-migrations",
+    "verdict": "info",
+    "proof": "The static inventory found no loadable executable tasks owned by this skill through the expected metadata. This does not exclude vendor-specific tests."
+  },
+  {
+    "source": "catalog eval",
+    "code": "no_tasks",
+    "location": "skills/durable-objects",
+    "verdict": "info",
+    "proof": "The static inventory found no loadable executable tasks owned by this skill through the expected metadata. This does not exclude vendor-specific tests."
+  },
+  {
+    "source": "catalog eval",
+    "code": "no_tasks",
+    "location": "skills/flagship",
+    "verdict": "info",
+    "proof": "The static inventory found no loadable executable tasks owned by this skill through the expected metadata. This does not exclude vendor-specific tests."
+  },
+  {
+    "source": "catalog eval",
+    "code": "no_tasks",
+    "location": "skills/frameworks-on-cloudflare",
+    "verdict": "info",
+    "proof": "The static inventory found no loadable executable tasks owned by this skill through the expected metadata. This does not exclude vendor-specific tests."
+  },
+  {
+    "source": "catalog eval",
+    "code": "no_tasks",
+    "location": "skills/gateway-workers",
+    "verdict": "info",
+    "proof": "The static inventory found no loadable executable tasks owned by this skill through the expected metadata. This does not exclude vendor-specific tests."
+  },
+  {
+    "source": "catalog eval",
+    "code": "no_tasks",
+    "location": "skills/k2",
+    "verdict": "info",
+    "proof": "The static inventory found no loadable executable tasks owned by this skill through the expected metadata. This does not exclude vendor-specific tests."
+  },
+  {
+    "source": "catalog eval",
+    "code": "no_tasks",
+    "location": "skills/nextjs-on-cloudflare",
+    "verdict": "info",
+    "proof": "The static inventory found no loadable executable tasks owned by this skill through the expected metadata. This does not exclude vendor-specific tests."
+  },
+  {
+    "source": "catalog eval",
+    "code": "no_tasks",
+    "location": "skills/sandbox-migrate-to-next",
+    "verdict": "info",
+    "proof": "The static inventory found no loadable executable tasks owned by this skill through the expected metadata. This does not exclude vendor-specific tests."
+  },
+  {
+    "source": "catalog eval",
+    "code": "no_tasks",
+    "location": "skills/sandbox-next",
+    "verdict": "info",
+    "proof": "The static inventory found no loadable executable tasks owned by this skill through the expected metadata. This does not exclude vendor-specific tests."
+  },
+  {
+    "source": "catalog eval",
+    "code": "no_tasks",
+    "location": "skills/sandbox-stable",
+    "verdict": "info",
+    "proof": "The static inventory found no loadable executable tasks owned by this skill through the expected metadata. This does not exclude vendor-specific tests."
+  },
+  {
+    "source": "catalog eval",
+    "code": "no_tasks",
+    "location": "skills/turnstile-spin",
+    "verdict": "info",
+    "proof": "The static inventory found no loadable executable tasks owned by this skill through the expected metadata. This does not exclude vendor-specific tests."
+  },
+  {
+    "source": "catalog eval",
+    "code": "no_tasks",
+    "location": "skills/web-perf",
+    "verdict": "info",
+    "proof": "The static inventory found no loadable executable tasks owned by this skill through the expected metadata. This does not exclude vendor-specific tests."
+  },
+  {
+    "source": "catalog eval",
+    "code": "no_tasks",
+    "location": "skills/workers-best-practices",
+    "verdict": "info",
+    "proof": "The static inventory found no loadable executable tasks owned by this skill through the expected metadata. This does not exclude vendor-specific tests."
+  },
+  {
+    "source": "catalog eval",
+    "code": "no_tasks",
+    "location": "skills/workers-development",
+    "verdict": "info",
+    "proof": "The static inventory found no loadable executable tasks owned by this skill through the expected metadata. This does not exclude vendor-specific tests."
+  },
+  {
+    "source": "catalog eval",
+    "code": "no_tasks",
+    "location": "skills/workers-profiling",
+    "verdict": "info",
+    "proof": "The static inventory found no loadable executable tasks owned by this skill through the expected metadata. This does not exclude vendor-specific tests."
+  },
+  {
+    "source": "catalog eval",
+    "code": "no_tasks",
+    "location": "skills/wrangler",
+    "verdict": "info",
+    "proof": "The static inventory found no loadable executable tasks owned by this skill through the expected metadata. This does not exclude vendor-specific tests."
+  }
+]

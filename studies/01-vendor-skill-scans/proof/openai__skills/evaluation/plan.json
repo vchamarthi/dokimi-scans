@@ -1,0 +1,600 @@
+{
+  "schema_version": "plan.v1",
+  "run_id": "20261202T220330Z-4fa59735",
+  "dokimi_version": "0.2.0",
+  "subjects": [
+    {
+      "id": "skill/aspnet-core",
+      "kind": "skill",
+      "sha": "49f948faa9258a0c61caceaf225e179651397431",
+      "fingerprint": "66600049856cad9362448c20dbfff8c1358712f95f649674f22059ef58f432cb"
+    },
+    {
+      "id": "skill/chatgpt-apps",
+      "kind": "skill",
+      "sha": "49f948faa9258a0c61caceaf225e179651397431",
+      "fingerprint": "bbad7a4e9cacbeb6a276c45c570c9e5dfbe32a6acb29088f462ab2c71c2259a2"
+    },
+    {
+      "id": "skill/cli-creator",
+      "kind": "skill",
+      "sha": "49f948faa9258a0c61caceaf225e179651397431",
+      "fingerprint": "141fa9f05d028a593d170ed3307548a6b3214db88e10a93641536f8d5204a525"
+    },
+    {
+      "id": "skill/cloudflare-deploy",
+      "kind": "skill",
+      "sha": "49f948faa9258a0c61caceaf225e179651397431",
+      "fingerprint": "59f1f90a175ea2a8af8511cb19182db914e5e1650225c4f137af42ae32e9b75d"
+    },
+    {
+      "id": "skill/define-goal",
+      "kind": "skill",
+      "sha": "49f948faa9258a0c61caceaf225e179651397431",
+      "fingerprint": "7edf6e0d9ac947b960690c91ff7ab0c44820b1489d736f6ceca97971f7c03e26"
+    },
+    {
+      "id": "skill/figma",
+      "kind": "skill",
+      "sha": "49f948faa9258a0c61caceaf225e179651397431",
+      "fingerprint": "ae679df7ad0027ea80e7a9b588b328eb5850756161c59d35e25c26263eb8ee1a"
+    },
+    {
+      "id": "skill/figma-code-connect-components",
+      "kind": "skill",
+      "sha": "49f948faa9258a0c61caceaf225e179651397431",
+      "fingerprint": "acebba8cb796f3f253e1e076301dc6a6ae8b4da57fcece09b407ad0dc0f9bfa2"
+    },
+    {
+      "id": "skill/figma-create-design-system-rules",
+      "kind": "skill",
+      "sha": "49f948faa9258a0c61caceaf225e179651397431",
+      "fingerprint": "316fa2200c7a5abe50ef5c9aa0e4505e414291bb9712df856e9fe033c726c1d7"
+    },
+    {
+      "id": "skill/figma-create-new-file",
+      "kind": "skill",
+      "sha": "49f948faa9258a0c61caceaf225e179651397431",
+      "fingerprint": "3bc95b5e8618b5ddefd5835edec9b9cec19aee49965feb536a53491a4c3447f2"
+    },
+    {
+      "id": "skill/figma-generate-design",
+      "kind": "skill",
+      "sha": "49f948faa9258a0c61caceaf225e179651397431",
+      "fingerprint": "6b38aa2375fe7bd475b9febaf5ab10df2811d0522ebb36714cfa68938a5e8d9b"
+    },
+    {
+      "id": "skill/figma-generate-library",
+      "kind": "skill",
+      "sha": "49f948faa9258a0c61caceaf225e179651397431",
+      "fingerprint": "436d6e50fea357ca892c87916e31e8e7b73e7bdf506f3f7e9f921046fd7e1cb2"
+    },
+    {
+      "id": "skill/figma-implement-design",
+      "kind": "skill",
+      "sha": "49f948faa9258a0c61caceaf225e179651397431",
+      "fingerprint": "dc3f64dc7e25e8a3d7c6511d35b5d7d538d4204bb32238df79d23a3458af473d"
+    },
+    {
+      "id": "skill/figma-use",
+      "kind": "skill",
+      "sha": "49f948faa9258a0c61caceaf225e179651397431",
+      "fingerprint": "9571b0bb3f545a5181ea0ecc3c730871982e2fc19df4159d1a783df0dc0e59ac"
+    },
+    {
+      "id": "skill/gh-address-comments",
+      "kind": "skill",
+      "sha": "49f948faa9258a0c61caceaf225e179651397431",
+      "fingerprint": "9d136a8931a4514e7f0ebd2f51c54d2ed0634591864ebb1db6a8907905e9cf5e"
+    },
+    {
+      "id": "skill/gh-fix-ci",
+      "kind": "skill",
+      "sha": "49f948faa9258a0c61caceaf225e179651397431",
+      "fingerprint": "0dcda04c155cfae0ea7ffe93927ab6ebe110ec29f2e3544a2031c87085ca9f63"
+    },
+    {
+      "id": "skill/hatch-pet",
+      "kind": "skill",
+      "sha": "49f948faa9258a0c61caceaf225e179651397431",
+      "fingerprint": "30bae40b4fb0493416a25726eddfa5dab637e23f786cc3a6d3e3bf88405531b8"
+    },
+    {
+      "id": "skill/imagegen",
+      "kind": "skill",
+      "sha": "49f948faa9258a0c61caceaf225e179651397431",
+      "fingerprint": "aa911ca77e931e0cea6eb3eb1835d42dd4250c9613cf90cab719dd979b5f2154"
+    },
+    {
+      "id": "skill/jupyter-notebook",
+      "kind": "skill",
+      "sha": "49f948faa9258a0c61caceaf225e179651397431",
+      "fingerprint": "894719a7eca4108d39597a9c33e234820bada2c6b3e1de116eb3b04f04a8954c"
+    },
+    {
+      "id": "skill/linear",
+      "kind": "skill",
+      "sha": "49f948faa9258a0c61caceaf225e179651397431",
+      "fingerprint": "ab2f0675595447d71d382f023a216641194865056f171eed88b9a7676708c8c0"
+    },
+    {
+      "id": "skill/migrate-to-codex",
+      "kind": "skill",
+      "sha": "49f948faa9258a0c61caceaf225e179651397431",
+      "fingerprint": "fa13bdd0d901295ddd0348e233947cdb58e111597bbb58c814e65e9f1e42f877"
+    },
+    {
+      "id": "skill/netlify-deploy",
+      "kind": "skill",
+      "sha": "49f948faa9258a0c61caceaf225e179651397431",
+      "fingerprint": "765637cde79b1a2c87862d07b961d050ec5c924fda90aca9d04425e98aeb7b30"
+    },
+    {
+      "id": "skill/notion-knowledge-capture",
+      "kind": "skill",
+      "sha": "49f948faa9258a0c61caceaf225e179651397431",
+      "fingerprint": "22f46fad9e7bbb5a5fc5898d5e24a61af4d67fe4de4fc76aab9deb424cbb5fb3"
+    },
+    {
+      "id": "skill/notion-meeting-intelligence",
+      "kind": "skill",
+      "sha": "49f948faa9258a0c61caceaf225e179651397431",
+      "fingerprint": "d39af4438c9fdb1557949415060a53c5388492a2dc1d7eb4d6893e37aa06cedb"
+    },
+    {
+      "id": "skill/notion-research-documentation",
+      "kind": "skill",
+      "sha": "49f948faa9258a0c61caceaf225e179651397431",
+      "fingerprint": "8f370fc37d3e3860a4c7efb5934f37f35e188f9af78ae3752c1d587945ecc1d6"
+    },
+    {
+      "id": "skill/notion-spec-to-implementation",
+      "kind": "skill",
+      "sha": "49f948faa9258a0c61caceaf225e179651397431",
+      "fingerprint": "a72e8cd3c5dafb435712a38f9c4fd09999f890953d99a2c9bd270bc04b7ff4de"
+    },
+    {
+      "id": "skill/openai-docs",
+      "kind": "skill",
+      "sha": "49f948faa9258a0c61caceaf225e179651397431",
+      "fingerprint": "fe29fea7df12e1be8e5f6539a2deb05b8ccba6b731a917e6b8a1817140196500"
+    },
+    {
+      "id": "skill/pdf",
+      "kind": "skill",
+      "sha": "49f948faa9258a0c61caceaf225e179651397431",
+      "fingerprint": "8343c1cf822548e499fcbcbc38a84e149e58c0b20940752ba07d0c0ac9773223"
+    },
+    {
+      "id": "skill/playwright",
+      "kind": "skill",
+      "sha": "49f948faa9258a0c61caceaf225e179651397431",
+      "fingerprint": "c77997d43b9276036ec9547b4c2be832792f95bfc1e8684c1a7cbb4d94d2aa38"
+    },
+    {
+      "id": "skill/playwright-interactive",
+      "kind": "skill",
+      "sha": "49f948faa9258a0c61caceaf225e179651397431",
+      "fingerprint": "f47e60969565c8575a9fe8407dd18f73c30122909d06cf48b5d236491db84735"
+    },
+    {
+      "id": "skill/plugin-creator",
+      "kind": "skill",
+      "sha": "49f948faa9258a0c61caceaf225e179651397431",
+      "fingerprint": "92da5a160b0b261b7908109dc76eaff96be59137fa4ee64111cca88c5f89ca58"
+    },
+    {
+      "id": "skill/render-deploy",
+      "kind": "skill",
+      "sha": "49f948faa9258a0c61caceaf225e179651397431",
+      "fingerprint": "e91f29a11ddf3afbba69018566445b911587ce3c856c6cf2b0cb6512b8164478"
+    },
+    {
+      "id": "skill/screenshot",
+      "kind": "skill",
+      "sha": "49f948faa9258a0c61caceaf225e179651397431",
+      "fingerprint": "9e5850612dd5ad75e8a10f5c235196393af91f6d9dc28ba79efbfb1cb376b9fe"
+    },
+    {
+      "id": "skill/security-best-practices",
+      "kind": "skill",
+      "sha": "49f948faa9258a0c61caceaf225e179651397431",
+      "fingerprint": "ef8fce323070d7d937cbf1dbe65809930b2a65d127940ba04b88eb3df4e74d2d"
+    },
+    {
+      "id": "skill/security-ownership-map",
+      "kind": "skill",
+      "sha": "49f948faa9258a0c61caceaf225e179651397431",
+      "fingerprint": "bca8cd7e36b904d5e30d86f99706da7a4aea07b7ebc3b7674b3657f3c597a05b"
+    },
+    {
+      "id": "skill/security-threat-model",
+      "kind": "skill",
+      "sha": "49f948faa9258a0c61caceaf225e179651397431",
+      "fingerprint": "0229d9846123c63219876475557f7572cb856fb04b0d09a13c865c9f0da6368b"
+    },
+    {
+      "id": "skill/sentry",
+      "kind": "skill",
+      "sha": "49f948faa9258a0c61caceaf225e179651397431",
+      "fingerprint": "959a1b831bee69c767252a3760c50ba91377a08ba005e82013288a9300c8c690"
+    },
+    {
+      "id": "skill/skill-creator",
+      "kind": "skill",
+      "sha": "49f948faa9258a0c61caceaf225e179651397431",
+      "fingerprint": "6d3d3210b24b1c2cb7d4455823a25ee7dbe63ef24a13ab70aa0cfa17fc3375a9"
+    },
+    {
+      "id": "skill/skill-installer",
+      "kind": "skill",
+      "sha": "49f948faa9258a0c61caceaf225e179651397431",
+      "fingerprint": "f197168e940f6c72086e6f0ae1ed11d15ab7fb38e0f8aab8bcdbb59d5b247566"
+    },
+    {
+      "id": "skill/speech",
+      "kind": "skill",
+      "sha": "49f948faa9258a0c61caceaf225e179651397431",
+      "fingerprint": "6ec40b49d051d6783823889ad53bc622660c2fbbcd6c862d212e19186b5a17c4"
+    },
+    {
+      "id": "skill/transcribe",
+      "kind": "skill",
+      "sha": "49f948faa9258a0c61caceaf225e179651397431",
+      "fingerprint": "cc52874746ff7118e1e3e5fe9fd7e9954ed0070e9b19e8ec8f16318aa4cb8596"
+    },
+    {
+      "id": "skill/vercel-deploy",
+      "kind": "skill",
+      "sha": "49f948faa9258a0c61caceaf225e179651397431",
+      "fingerprint": "115679b5a2b6d5375b89f5fb600401403d4df16477a80ac3e9de7d119c8f5b7c"
+    },
+    {
+      "id": "skill/winui-app",
+      "kind": "skill",
+      "sha": "49f948faa9258a0c61caceaf225e179651397431",
+      "fingerprint": "f045f91eededa6dde9d5988a3efca8da0a808bda9b968646425e7905baaa1c1e"
+    },
+    {
+      "id": "skill/yeet",
+      "kind": "skill",
+      "sha": "49f948faa9258a0c61caceaf225e179651397431",
+      "fingerprint": "4db60f9746ccff3d22f354adf73850927512c90734cd84632b4e03b4082f2263"
+    }
+  ],
+  "suites": [
+    {
+      "id": "catalog-static",
+      "hash": "a3574dc0a27d2bd32396a63cadd1dbbbd57d820986bd5f24ebd093d822aed7d5",
+      "reasons": [
+        "deterministic catalog integrity and selected skill checks"
+      ]
+    }
+  ],
+  "models": [
+    null
+  ],
+  "harnesses": [
+    "catalog-static"
+  ],
+  "grader": {
+    "id": "catalog-static",
+    "digest": "sha256:a10aa835f10272cd08ca2e6d118ed31503b00770494c4a37c867476d8c02241a"
+  },
+  "varied_variable": "none-static-checks",
+  "cells": [
+    {
+      "cell_id": "c-ca51761438dc781d",
+      "arm": "catalog-static",
+      "model": null,
+      "task": "catalog-integrity",
+      "rep": 1
+    },
+    {
+      "cell_id": "c-4d939afd980c054e",
+      "arm": "catalog-static",
+      "model": null,
+      "task": "skill/aspnet-core",
+      "rep": 1
+    },
+    {
+      "cell_id": "c-ab12eba5a54cf601",
+      "arm": "catalog-static",
+      "model": null,
+      "task": "skill/chatgpt-apps",
+      "rep": 1
+    },
+    {
+      "cell_id": "c-2903d51b7dc8e0f5",
+      "arm": "catalog-static",
+      "model": null,
+      "task": "skill/cli-creator",
+      "rep": 1
+    },
+    {
+      "cell_id": "c-df9cc3bee7e4ec93",
+      "arm": "catalog-static",
+      "model": null,
+      "task": "skill/cloudflare-deploy",
+      "rep": 1
+    },
+    {
+      "cell_id": "c-4330f3da185362d9",
+      "arm": "catalog-static",
+      "model": null,
+      "task": "skill/define-goal",
+      "rep": 1
+    },
+    {
+      "cell_id": "c-93f9daa04c039cd6",
+      "arm": "catalog-static",
+      "model": null,
+      "task": "skill/figma",
+      "rep": 1
+    },
+    {
+      "cell_id": "c-960d6285cadbc486",
+      "arm": "catalog-static",
+      "model": null,
+      "task": "skill/figma-code-connect-components",
+      "rep": 1
+    },
+    {
+      "cell_id": "c-7a7d5a293b0d963b",
+      "arm": "catalog-static",
+      "model": null,
+      "task": "skill/figma-create-design-system-rules",
+      "rep": 1
+    },
+    {
+      "cell_id": "c-658c4b0ca3cd3e89",
+      "arm": "catalog-static",
+      "model": null,
+      "task": "skill/figma-create-new-file",
+      "rep": 1
+    },
+    {
+      "cell_id": "c-8d007179d6f165e9",
+      "arm": "catalog-static",
+      "model": null,
+      "task": "skill/figma-generate-design",
+      "rep": 1
+    },
+    {
+      "cell_id": "c-3e5f4e6ab3a0f3b1",
+      "arm": "catalog-static",
+      "model": null,
+      "task": "skill/figma-generate-library",
+      "rep": 1
+    },
+    {
+      "cell_id": "c-b6b36e1b3745ac5f",
+      "arm": "catalog-static",
+      "model": null,
+      "task": "skill/figma-implement-design",
+      "rep": 1
+    },
+    {
+      "cell_id": "c-bca9af009eba6132",
+      "arm": "catalog-static",
+      "model": null,
+      "task": "skill/figma-use",
+      "rep": 1
+    },
+    {
+      "cell_id": "c-816062e9475506ff",
+      "arm": "catalog-static",
+      "model": null,
+      "task": "skill/gh-address-comments",
+      "rep": 1
+    },
+    {
+      "cell_id": "c-8d981cc756af2895",
+      "arm": "catalog-static",
+      "model": null,
+      "task": "skill/gh-fix-ci",
+      "rep": 1
+    },
+    {
+      "cell_id": "c-ee67286611885e42",
+      "arm": "catalog-static",
+      "model": null,
+      "task": "skill/hatch-pet",
+      "rep": 1
+    },
+    {
+      "cell_id": "c-08486d7da89fe501",
+      "arm": "catalog-static",
+      "model": null,
+      "task": "skill/imagegen",
+      "rep": 1
+    },
+    {
+      "cell_id": "c-1102a13185b55bc8",
+      "arm": "catalog-static",
+      "model": null,
+      "task": "skill/jupyter-notebook",
+      "rep": 1
+    },
+    {
+      "cell_id": "c-3dda6cd7ea25b48d",
+      "arm": "catalog-static",
+      "model": null,
+      "task": "skill/linear",
+      "rep": 1
+    },
+    {
+      "cell_id": "c-0819e6f78d89108b",
+      "arm": "catalog-static",
+      "model": null,
+      "task": "skill/migrate-to-codex",
+      "rep": 1
+    },
+    {
+      "cell_id": "c-f3db18a1aac923b0",
+      "arm": "catalog-static",
+      "model": null,
+      "task": "skill/netlify-deploy",
+      "rep": 1
+    },
+    {
+      "cell_id": "c-9be3ddf9e76b81c8",
+      "arm": "catalog-static",
+      "model": null,
+      "task": "skill/notion-knowledge-capture",
+      "rep": 1
+    },
+    {
+      "cell_id": "c-ae9e6df047ad3e7e",
+      "arm": "catalog-static",
+      "model": null,
+      "task": "skill/notion-meeting-intelligence",
+      "rep": 1
+    },
+    {
+      "cell_id": "c-b1955eaa6f7613ce",
+      "arm": "catalog-static",
+      "model": null,
+      "task": "skill/notion-research-documentation",
+      "rep": 1
+    },
+    {
+      "cell_id": "c-cd0278024d0be405",
+      "arm": "catalog-static",
+      "model": null,
+      "task": "skill/notion-spec-to-implementation",
+      "rep": 1
+    },
+    {
+      "cell_id": "c-79eecdfbf2a372b0",
+      "arm": "catalog-static",
+      "model": null,
+      "task": "skill/openai-docs",
+      "rep": 1
+    },
+    {
+      "cell_id": "c-1682d732e1f1f52e",
+      "arm": "catalog-static",
+      "model": null,
+      "task": "skill/pdf",
+      "rep": 1
+    },
+    {
+      "cell_id": "c-643f5681b0edc422",
+      "arm": "catalog-static",
+      "model": null,
+      "task": "skill/playwright",
+      "rep": 1
+    },
+    {
+      "cell_id": "c-bff7ec24cc9ba278",
+      "arm": "catalog-static",
+      "model": null,
+      "task": "skill/playwright-interactive",
+      "rep": 1
+    },
+    {
+      "cell_id": "c-4cb006b5a73b7899",
+      "arm": "catalog-static",
+      "model": null,
+      "task": "skill/plugin-creator",
+      "rep": 1
+    },
+    {
+      "cell_id": "c-c2a257fc1ca73e14",
+      "arm": "catalog-static",
+      "model": null,
+      "task": "skill/render-deploy",
+      "rep": 1
+    },
+    {
+      "cell_id": "c-263d47e27bfb026d",
+      "arm": "catalog-static",
+      "model": null,
+      "task": "skill/screenshot",
+      "rep": 1
+    },
+    {
+      "cell_id": "c-b44f583042d9e7a2",
+      "arm": "catalog-static",
+      "model": null,
+      "task": "skill/security-best-practices",
+      "rep": 1
+    },
+    {
+      "cell_id": "c-fe566c8ce3b00959",
+      "arm": "catalog-static",
+      "model": null,
+      "task": "skill/security-ownership-map",
+      "rep": 1
+    },
+    {
+      "cell_id": "c-185305622c6afc17",
+      "arm": "catalog-static",
+      "model": null,
+      "task": "skill/security-threat-model",
+      "rep": 1
+    },
+    {
+      "cell_id": "c-cc22f44d4e334d14",
+      "arm": "catalog-static",
+      "model": null,
+      "task": "skill/sentry",
+      "rep": 1
+    },
+    {
+      "cell_id": "c-5ce217068c0a5fd9",
+      "arm": "catalog-static",
+      "model": null,
+      "task": "skill/skill-creator",
+      "rep": 1
+    },
+    {
+      "cell_id": "c-893c9150a70ff99a",
+      "arm": "catalog-static",
+      "model": null,
+      "task": "skill/skill-installer",
+      "rep": 1
+    },
+    {
+      "cell_id": "c-f58e9477f5e8bc78",
+      "arm": "catalog-static",
+      "model": null,
+      "task": "skill/speech",
+      "rep": 1
+    },
+    {
+      "cell_id": "c-4b2748f1f82f51e1",
+      "arm": "catalog-static",
+      "model": null,
+      "task": "skill/transcribe",
+      "rep": 1
+    },
+    {
+      "cell_id": "c-abec371ccee9bec3",
+      "arm": "catalog-static",
+      "model": null,
+      "task": "skill/vercel-deploy",
+      "rep": 1
+    },
+    {
+      "cell_id": "c-ed6f7ae4c0911335",
+      "arm": "catalog-static",
+      "model": null,
+      "task": "skill/winui-app",
+      "rep": 1
+    },
+    {
+      "cell_id": "c-8c2f918d28ea7bd9",
+      "arm": "catalog-static",
+      "model": null,
+      "task": "skill/yeet",
+      "rep": 1
+    }
+  ],
+  "budget": {
+    "cells": 44,
+    "agent_calls": 0,
+    "cost_usd": 0
+  }
+}

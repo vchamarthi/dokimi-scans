@@ -1,0 +1,565 @@
+{
+  "schema_version": "skill_coverage.v1",
+  "run_id": "20261202T005917Z-d0ace82e",
+  "dokimi_version": "0.2.0",
+  "skill": {
+    "path": "<checkouts>/uxl-skills/skills/uxl-onetbb/SKILL.md",
+    "name": "uxl-onetbb",
+    "sha256": "f1f2b84eb31c09882f5479d12b415687eca0b6446c78d9ddb1f218c929120ba5"
+  },
+  "evals_root": "<checkouts>/uxl-skills/skills/uxl-onetbb",
+  "method": "llm_static_map",
+  "label": "candidate checks: LLM-estimated, not a verified coverage score",
+  "model": {
+    "model": "sonnet",
+    "provider": "claude-cli"
+  },
+  "requirements": [
+    {
+      "id": "trig-01",
+      "section": "triggers",
+      "text": "Activate for oneTBB C++ parallelism work such as choosing parallel_for, parallel_reduce, parallel_scan, parallel_pipeline, flow graph, task_group, task_arena, or global_control.",
+      "covered": true,
+      "checks": [
+        "onetbb-flow-graph",
+        "onetbb-loop-choice"
+      ],
+      "units": [
+        "onetbb-flow-graph",
+        "onetbb-loop-choice"
+      ]
+    },
+    {
+      "id": "trig-02",
+      "section": "triggers",
+      "text": "Activate for concurrent containers, scalable allocators, or migration from legacy TBB to oneTBB.",
+      "covered": false,
+      "checks": [],
+      "units": []
+    },
+    {
+      "id": "trig-03",
+      "section": "triggers",
+      "text": "Activate for diagnosing races, oversubscription, grainsize, affinity, or scheduler behavior in oneTBB code.",
+      "covered": true,
+      "checks": [
+        "onetbb-grainsize-affinity-evidence",
+        "onetbb-oversubscription"
+      ],
+      "units": [
+        "onetbb-grainsize-affinity-evidence",
+        "onetbb-oversubscription"
+      ]
+    },
+    {
+      "id": "oos-01",
+      "section": "out_of_scope",
+      "text": "Do not use oneTBB for GPU offload; direct such requests to oneDPL/SYCL guidance instead.",
+      "covered": false,
+      "checks": [],
+      "units": []
+    },
+    {
+      "id": "mh-01",
+      "section": "must_hold",
+      "text": "Classify the workload shape (independent loop, reduction, scan, pipeline, dependency graph, recursive task tree, shared container) before choosing a pattern.",
+      "covered": true,
+      "checks": [
+        "onetbb-flow-graph"
+      ],
+      "units": [
+        "onetbb-flow-graph"
+      ]
+    },
+    {
+      "id": "mh-02",
+      "section": "must_hold",
+      "text": "Identify mutable state, ordering requirements, exception behavior, blocking calls, and existing thread pools before designing.",
+      "covered": false,
+      "checks": [],
+      "units": []
+    },
+    {
+      "id": "mh-03",
+      "section": "must_hold",
+      "text": "Read nearby existing concurrency code before introducing a new abstraction.",
+      "covered": false,
+      "checks": [],
+      "units": []
+    },
+    {
+      "id": "mh-04",
+      "section": "must_hold",
+      "text": "Use parallel_for for independent iteration spaces and parallel_reduce when partitions accumulate privately then combine.",
+      "covered": true,
+      "checks": [
+        "onetbb-loop-choice"
+      ],
+      "units": [
+        "onetbb-loop-choice"
+      ]
+    },
+    {
+      "id": "mh-05",
+      "section": "must_hold",
+      "text": "Use parallel_scan for prefix operations and parallel_pipeline for ordered streaming stages.",
+      "covered": true,
+      "checks": [
+        "onetbb-flow-graph"
+      ],
+      "units": [
+        "onetbb-flow-graph"
+      ]
+    },
+    {
+      "id": "mh-06",
+      "section": "must_hold",
+      "text": "Use flow graph for irregular dependencies, message passing, and bounded concurrency; use task_group for explicit fork/join.",
+      "covered": true,
+      "checks": [
+        "onetbb-flow-graph"
+      ],
+      "units": [
+        "onetbb-flow-graph"
+      ]
+    },
+    {
+      "id": "mh-07",
+      "section": "must_hold",
+      "text": "Use task_arena or global_control when integrating with existing runtimes or limiting parallelism.",
+      "covered": true,
+      "checks": [
+        "onetbb-oversubscription"
+      ],
+      "units": [
+        "onetbb-oversubscription"
+      ]
+    },
+    {
+      "id": "mh-08",
+      "section": "must_hold",
+      "text": "In resource-owning flow graphs, bound admission before acquiring the expensive resource, using limiter_node with decrementer feedback or a rejecting/input-node pull pattern.",
+      "covered": true,
+      "checks": [
+        "onetbb-flow-failure-capacity"
+      ],
+      "units": [
+        "onetbb-flow-failure-capacity"
+      ]
+    },
+    {
+      "id": "mh-09",
+      "section": "must_hold",
+      "text": "Handle rejected try_put calls and do not place an unbounded queue in front of the graph.",
+      "covered": false,
+      "checks": [],
+      "units": []
+    },
+    {
+      "id": "mh-10",
+      "section": "must_hold",
+      "text": "Give every function_node an explicit finite concurrency matched to its resource, and do not treat it as a substitute for a global in-flight bound.",
+      "covered": true,
+      "checks": [
+        "onetbb-flow-failure-capacity"
+      ],
+      "units": [
+        "onetbb-flow-failure-capacity"
+      ]
+    },
+    {
+      "id": "mh-11",
+      "section": "must_hold",
+      "text": "Return capacity exactly once after ownership is released on success, failure, exception, and cancellation paths, using a single terminal path or RAII guard.",
+      "covered": true,
+      "checks": [
+        "onetbb-flow-failure-capacity"
+      ],
+      "units": [
+        "onetbb-flow-failure-capacity"
+      ]
+    },
+    {
+      "id": "mh-12",
+      "section": "must_hold",
+      "text": "Move blocking external work to a bounded executor via async_node when practical, balancing gateway reserve/release on every callback path and keeping the graph alive until callbacks finish.",
+      "covered": false,
+      "checks": [],
+      "units": []
+    },
+    {
+      "id": "mh-13",
+      "section": "must_hold",
+      "text": "Treat outer-node concurrency, nested oneTBB work, arena size, and foreign thread pools as one runtime budget; avoid unconstrained nested parallel_for in many concurrent node bodies.",
+      "covered": true,
+      "checks": [
+        "onetbb-oversubscription"
+      ],
+      "units": [
+        "onetbb-oversubscription"
+      ]
+    },
+    {
+      "id": "mh-14",
+      "section": "must_hold",
+      "text": "Validate flow graph bounds directly by tracking admissions, completions, live resources, queue depths, RSS, thread counts, throughput, and tail latency over long runs and injected failures.",
+      "covered": true,
+      "checks": [
+        "onetbb-flow-failure-capacity"
+      ],
+      "units": [
+        "onetbb-flow-failure-capacity"
+      ]
+    },
+    {
+      "id": "mh-15",
+      "section": "must_hold",
+      "text": "Establish serial behavior with a small test or baseline before parallelizing.",
+      "covered": false,
+      "checks": [],
+      "units": []
+    },
+    {
+      "id": "mh-16",
+      "section": "must_hold",
+      "text": "Make captured state explicit and prefer partition-local temporaries over shared mutation.",
+      "covered": true,
+      "checks": [
+        "onetbb-loop-choice"
+      ],
+      "units": [
+        "onetbb-loop-choice"
+      ]
+    },
+    {
+      "id": "mh-17",
+      "section": "must_hold",
+      "text": "Choose grainsize only after estimating work per element and memory locality; start with default auto_partitioner and add grainsize only when measurements show overhead.",
+      "covered": true,
+      "checks": [
+        "onetbb-grainsize-affinity-evidence"
+      ],
+      "units": [
+        "onetbb-grainsize-affinity-evidence"
+      ]
+    },
+    {
+      "id": "mh-18",
+      "section": "must_hold",
+      "text": "Use affinity_partitioner only as a cache-affinity hint for repeated loops over cache-resident data, retaining the same partitioner object across repetitions, and confirm benefit against cold and oversized data.",
+      "covered": true,
+      "checks": [
+        "onetbb-grainsize-affinity-evidence"
+      ],
+      "units": [
+        "onetbb-grainsize-affinity-evidence"
+      ]
+    },
+    {
+      "id": "mh-19",
+      "section": "must_hold",
+      "text": "Distinguish oneTBB task affinity from OS thread pinning or NUMA placement; apply task_arena constraints or external placement only when controlled comparisons justify them.",
+      "covered": true,
+      "checks": [
+        "onetbb-grainsize-affinity-evidence"
+      ],
+      "units": [
+        "onetbb-grainsize-affinity-evidence"
+      ]
+    },
+    {
+      "id": "mh-20",
+      "section": "must_hold",
+      "text": "Gate tuning results on a serial correctness reference and report warmup, repetitions, median and tail latency, throughput, worker counts, CPU utilization, and workload and placement.",
+      "covered": true,
+      "checks": [
+        "onetbb-grainsize-affinity-evidence"
+      ],
+      "units": [
+        "onetbb-grainsize-affinity-evidence"
+      ]
+    },
+    {
+      "id": "mh-21",
+      "section": "must_hold",
+      "text": "Add tests for race-prone behavior, ordering, cancellation, and exceptions, and benchmark with realistic core counts and input sizes, reporting thread limits and affinity if relevant.",
+      "covered": true,
+      "checks": [
+        "onetbb-loop-choice"
+      ],
+      "units": [
+        "onetbb-loop-choice"
+      ]
+    },
+    {
+      "id": "mh-22",
+      "section": "must_hold",
+      "text": "Use key_matching join_node when inputs must correlate by ID and sequencer_node when output must follow sequence order; test multiple workers for mismatches, duplicates, and gaps.",
+      "covered": false,
+      "checks": [],
+      "units": []
+    },
+    {
+      "id": "mh-23",
+      "section": "must_hold",
+      "text": "Consult the references/official-sources.md file for current oneTBB APIs, migration notes, and scheduler details.",
+      "covered": false,
+      "checks": [],
+      "units": []
+    },
+    {
+      "id": "sc-01",
+      "section": "success_criteria",
+      "text": "Deliverable states the selected oneTBB pattern and why alternatives were rejected.",
+      "covered": false,
+      "checks": [],
+      "units": []
+    },
+    {
+      "id": "sc-02",
+      "section": "success_criteria",
+      "text": "Deliverable includes shared-state and ordering analysis.",
+      "covered": false,
+      "checks": [],
+      "units": []
+    },
+    {
+      "id": "sc-03",
+      "section": "success_criteria",
+      "text": "Deliverable states threading limits or arena assumptions.",
+      "covered": true,
+      "checks": [
+        "onetbb-oversubscription"
+      ],
+      "units": [
+        "onetbb-oversubscription"
+      ]
+    },
+    {
+      "id": "sc-04",
+      "section": "success_criteria",
+      "text": "Deliverable states admission, in-flight ownership, and capacity-return rules when resources cross stages.",
+      "covered": true,
+      "checks": [
+        "onetbb-flow-failure-capacity"
+      ],
+      "units": [
+        "onetbb-flow-failure-capacity"
+      ]
+    },
+    {
+      "id": "sc-05",
+      "section": "success_criteria",
+      "text": "Deliverable includes a correctness test and benchmark plan.",
+      "covered": true,
+      "checks": [
+        "onetbb-grainsize-affinity-evidence",
+        "onetbb-loop-choice",
+        "onetbb-oversubscription"
+      ],
+      "units": [
+        "onetbb-grainsize-affinity-evidence",
+        "onetbb-loop-choice",
+        "onetbb-oversubscription"
+      ]
+    },
+    {
+      "id": "sc-06",
+      "section": "success_criteria",
+      "text": "Deliverable lists remaining race, determinism, or scheduling risks.",
+      "covered": false,
+      "checks": [],
+      "units": []
+    },
+    {
+      "id": "fm-01",
+      "section": "failure_modes",
+      "text": "Do not assume wrapping a shared-state-mutating lambda in parallel_for makes it safe.",
+      "covered": true,
+      "checks": [
+        "onetbb-loop-choice"
+      ],
+      "units": [
+        "onetbb-loop-choice"
+      ]
+    },
+    {
+      "id": "fm-02",
+      "section": "failure_modes",
+      "text": "Avoid grainsize that is too small (scheduling overhead) or too large (starved cores).",
+      "covered": true,
+      "checks": [
+        "onetbb-grainsize-affinity-evidence"
+      ],
+      "units": [
+        "onetbb-grainsize-affinity-evidence"
+      ]
+    },
+    {
+      "id": "fm-03",
+      "section": "failure_modes",
+      "text": "Avoid uncontrolled nested parallelism and foreign thread pools that oversubscribe.",
+      "covered": true,
+      "checks": [
+        "onetbb-oversubscription"
+      ],
+      "units": [
+        "onetbb-oversubscription"
+      ]
+    },
+    {
+      "id": "fm-04",
+      "section": "failure_modes",
+      "text": "Avoid blocking I/O inside oneTBB tasks, which harms scheduler behavior.",
+      "covered": true,
+      "checks": [
+        "onetbb-flow-graph"
+      ],
+      "units": [
+        "onetbb-flow-graph"
+      ]
+    },
+    {
+      "id": "fm-05",
+      "section": "failure_modes",
+      "text": "Do not assume a queueing join_node pairs by logical identity; it pairs by arrival and parallel delivery can reorder.",
+      "covered": false,
+      "checks": [],
+      "units": []
+    },
+    {
+      "id": "fm-06",
+      "section": "failure_modes",
+      "text": "Do not connect only the successful edge to the decrementer, which leaks capacity on failure paths.",
+      "covered": true,
+      "checks": [
+        "onetbb-flow-failure-capacity"
+      ],
+      "units": [
+        "onetbb-flow-failure-capacity"
+      ]
+    },
+    {
+      "id": "fm-07",
+      "section": "failure_modes",
+      "text": "Do not treat affinity_partitioner as a universal improvement or as thread pinning.",
+      "covered": true,
+      "checks": [
+        "onetbb-grainsize-affinity-evidence"
+      ],
+      "units": [
+        "onetbb-grainsize-affinity-evidence"
+      ]
+    }
+  ],
+  "candidate_checks": [
+    {
+      "id": "trig-02",
+      "section": "triggers",
+      "text": "Activate for concurrent containers, scalable allocators, or migration from legacy TBB to oneTBB."
+    },
+    {
+      "id": "oos-01",
+      "section": "out_of_scope",
+      "text": "Do not use oneTBB for GPU offload; direct such requests to oneDPL/SYCL guidance instead."
+    },
+    {
+      "id": "mh-02",
+      "section": "must_hold",
+      "text": "Identify mutable state, ordering requirements, exception behavior, blocking calls, and existing thread pools before designing."
+    },
+    {
+      "id": "mh-03",
+      "section": "must_hold",
+      "text": "Read nearby existing concurrency code before introducing a new abstraction."
+    },
+    {
+      "id": "mh-09",
+      "section": "must_hold",
+      "text": "Handle rejected try_put calls and do not place an unbounded queue in front of the graph."
+    },
+    {
+      "id": "mh-12",
+      "section": "must_hold",
+      "text": "Move blocking external work to a bounded executor via async_node when practical, balancing gateway reserve/release on every callback path and keeping the graph alive until callbacks finish."
+    },
+    {
+      "id": "mh-15",
+      "section": "must_hold",
+      "text": "Establish serial behavior with a small test or baseline before parallelizing."
+    },
+    {
+      "id": "mh-22",
+      "section": "must_hold",
+      "text": "Use key_matching join_node when inputs must correlate by ID and sequencer_node when output must follow sequence order; test multiple workers for mismatches, duplicates, and gaps."
+    },
+    {
+      "id": "mh-23",
+      "section": "must_hold",
+      "text": "Consult the references/official-sources.md file for current oneTBB APIs, migration notes, and scheduler details."
+    },
+    {
+      "id": "sc-01",
+      "section": "success_criteria",
+      "text": "Deliverable states the selected oneTBB pattern and why alternatives were rejected."
+    },
+    {
+      "id": "sc-02",
+      "section": "success_criteria",
+      "text": "Deliverable includes shared-state and ordering analysis."
+    },
+    {
+      "id": "sc-06",
+      "section": "success_criteria",
+      "text": "Deliverable lists remaining race, determinism, or scheduling risks."
+    },
+    {
+      "id": "fm-05",
+      "section": "failure_modes",
+      "text": "Do not assume a queueing join_node pairs by logical identity; it pairs by arrival and parallel delivery can reorder."
+    }
+  ],
+  "summary": {
+    "requirements": 40,
+    "covered": 27,
+    "candidate_checks": 13,
+    "by_section": {
+      "triggers": {
+        "covered": 2,
+        "total": 3
+      },
+      "out_of_scope": {
+        "covered": 0,
+        "total": 1
+      },
+      "must_hold": {
+        "covered": 16,
+        "total": 23
+      },
+      "success_criteria": {
+        "covered": 3,
+        "total": 6
+      },
+      "failure_modes": {
+        "covered": 6,
+        "total": 7
+      }
+    },
+    "checks": 5,
+    "requirements_dropped": 0,
+    "requirements_unusable": 0,
+    "check_names_dropped": 0
+  },
+  "cost": {
+    "model": "sonnet",
+    "provider": "claude-cli",
+    "role": "coverage",
+    "llm_calls": 2,
+    "input_tokens": 7207,
+    "output_tokens": 2978,
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 7203,
+    "replayed_calls": 0,
+    "usd": null
+  }
+}

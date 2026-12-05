@@ -1,0 +1,31 @@
+usage: dokimi repo compare [-h] --baseline BASELINE [--arm ARM]
+                           [--model MODEL] [--task TASK] [--metric METRIC]
+                           [--pass-k K] [--path-stability] [--ledger FILE]
+                           [--json]
+                           batch_dirs [batch_dirs ...]
+
+positional arguments:
+  batch_dirs           <out>/<batch> directories of `repo run`
+
+options:
+  -h, --help           show this help message and exit
+  --baseline BASELINE  Baseline arm: ARM, or BATCH/ARM to take it from one
+                       batch only
+  --arm ARM            Treatment arm (ARM or BATCH/ARM); repeatable or comma-
+                       separated (default: every other arm)
+  --model MODEL        Only this model; repeatable
+  --task TASK          Only this task id; repeatable (default: every task of
+                       the batches)
+  --metric METRIC      Also compare this numeric or boolean grade.json metric,
+                       or judge:recall_judged from each cell's
+                       hits_judged.json (repo hits judge); repeatable
+  --pass-k K           Also compare pass^K: the chance K cells of a task all
+                       pass its gate
+  --path-stability     Also compare path_distance: how much the tool paths of
+                       a task's cells differ
+  --ledger FILE        Also give each guidance rule of this repo_ledger.v1
+                       file a verdict (keep, review or insufficient-evidence)
+                       from its linked cases, against its baseline
+                       (dokimi/docs/rule-ledger.md)
+  --json               Print cli_output.v1 on stdout (the comparison under
+                       data)

@@ -1,0 +1,595 @@
+{
+  "schema_version": "novelty_atoms.v1",
+  "run_id": "20261202T010217Z-db40eba4",
+  "dokimi_version": "0.2.0",
+  "artifact_ref": "skill:<checkouts>/optimization-zone/software/vllm/skill",
+  "ref_digest": "sha256:d9bb1f177aa2a8ca6715a779694390071ce9efe9f959e0d889491e427532c211",
+  "model": "haiku",
+  "analysis_digest": "sha256:8d8332ec2c345936f59efe172b52d33df99bd29b2237f6216fa071c4a0f2e942",
+  "with_arm": "full",
+  "conflicts": [],
+  "atoms": [
+    {
+      "id": "a8446d522d9",
+      "statement": "The skill was tested against vLLM v0.20.2.",
+      "question": "Against which vLLM version was the Intel Xeon CPU vLLM skill tested?",
+      "answer": "v0.20.2",
+      "kind": "proposition",
+      "tags": [
+        "version_bound"
+      ],
+      "span_ids": [
+        "s0003"
+      ],
+      "faithfulness": "unchecked",
+      "needed": null,
+      "scaffolding": null,
+      "conflict": null,
+      "conflict_why": null,
+      "outcome": {
+        "lenient": "added",
+        "strict": "added"
+      },
+      "category": null
+    },
+    {
+      "id": "a7058a3ae72",
+      "statement": "Intel upstreams Xeon CPU optimizations directly to vLLM.",
+      "question": "How does Intel deliver its Xeon CPU optimizations for vLLM?",
+      "answer": "It upstreams them directly to vLLM.",
+      "kind": "proposition",
+      "tags": [
+        "public"
+      ],
+      "span_ids": [
+        "s0006"
+      ],
+      "faithfulness": "unchecked",
+      "needed": null,
+      "scaffolding": null,
+      "conflict": null,
+      "conflict_why": null,
+      "outcome": {
+        "lenient": "redundant",
+        "strict": "added"
+      },
+      "category": null
+    },
+    {
+      "id": "ab0f85313c6",
+      "statement": "The skill should be invoked to deploy or serve vLLM on an Intel Xeon CPU with no GPU.",
+      "question": "For which deployment scenario is the vLLM Xeon CPU skill intended?",
+      "answer": "Deploying or serving vLLM on an Intel Xeon CPU (no GPU).",
+      "kind": "proposition",
+      "tags": [
+        "routing"
+      ],
+      "span_ids": [
+        "s0014"
+      ],
+      "faithfulness": "unchecked",
+      "needed": null,
+      "scaffolding": null,
+      "conflict": null,
+      "conflict_why": null,
+      "outcome": {
+        "lenient": "added",
+        "strict": "added"
+      },
+      "category": null
+    },
+    {
+      "id": "a9b5fad8e24",
+      "statement": "The skill should be invoked to validate Xeon hardware (AMX flags, NUMA topology) before deploying.",
+      "question": "What hardware aspects should be validated on Xeon before deploying vLLM?",
+      "answer": "AMX flags and NUMA topology.",
+      "kind": "proposition",
+      "tags": [
+        "procedural",
+        "routing"
+      ],
+      "span_ids": [
+        "s0016"
+      ],
+      "faithfulness": "unchecked",
+      "needed": null,
+      "scaffolding": null,
+      "conflict": null,
+      "conflict_why": null,
+      "outcome": {
+        "lenient": "redundant",
+        "strict": "redundant"
+      },
+      "category": null
+    },
+    {
+      "id": "a6ea440fb73",
+      "statement": "The required OS is Linux.",
+      "question": "What OS is required for vLLM on Intel Xeon CPUs per this skill?",
+      "answer": "Linux",
+      "kind": "proposition",
+      "tags": [
+        "version_bound"
+      ],
+      "span_ids": [
+        "s0022"
+      ],
+      "faithfulness": "unchecked",
+      "needed": null,
+      "scaffolding": null,
+      "conflict": null,
+      "conflict_why": null,
+      "outcome": {
+        "lenient": "added",
+        "strict": "added"
+      },
+      "category": null
+    },
+    {
+      "id": "a3216f43b36",
+      "statement": "Required tools are curl, numactl, jq, g++, python3-dev, python3-venv, installable via: sudo apt-get install -y --no-install-recommends curl git jq numactl htop python3-venv python3-full g++ python3-dev.",
+      "question": "Which tools and apt command are needed to prepare a host for vLLM on Xeon CPU?",
+      "answer": "curl, numactl, jq, g++, python3-dev, python3-venv; install with sudo apt-get install -y --no-install-recommends curl git jq numactl htop python3-venv python3-full g++ python3-dev.",
+      "kind": "proposition",
+      "tags": [
+        "procedural"
+      ],
+      "span_ids": [
+        "s0025"
+      ],
+      "faithfulness": "unchecked",
+      "needed": null,
+      "scaffolding": null,
+      "conflict": null,
+      "conflict_why": null,
+      "outcome": {
+        "lenient": "redundant",
+        "strict": "added"
+      },
+      "category": null
+    },
+    {
+      "id": "ab193aac3a2",
+      "statement": "Docker with `--cap-add SYS_NICE` and `--security-opt seccomp=unconfined` is permitted for running vLLM CPU on Xeon.",
+      "question": "Which Docker capability and security options are permitted/needed when running vLLM CPU serving on Xeon?",
+      "answer": "`--cap-add SYS_NICE` and `--security-opt seccomp=unconfined`",
+      "kind": "contract",
+      "tags": [
+        "public"
+      ],
+      "span_ids": [
+        "s0026"
+      ],
+      "faithfulness": "unchecked",
+      "needed": null,
+      "scaffolding": null,
+      "conflict": null,
+      "conflict_why": null,
+      "outcome": {
+        "lenient": "redundant",
+        "strict": "redundant"
+      },
+      "category": null
+    },
+    {
+      "id": "ac1dabf07dc",
+      "statement": "AMX and AVX-512 flags are checked with `lscpu | grep -E \"amx_(tile|bf16|int8)|avx512_bf16|avx512f|avx2\"`.",
+      "question": "Which command checks for AMX and AVX-512 CPU flags on Linux?",
+      "answer": "lscpu | grep -E \"amx_(tile|bf16|int8)|avx512_bf16|avx512f|avx2\"",
+      "kind": "example",
+      "tags": [
+        "procedural"
+      ],
+      "span_ids": [
+        "s0031",
+        "s0032"
+      ],
+      "faithfulness": "unchecked",
+      "needed": null,
+      "scaffolding": null,
+      "conflict": null,
+      "conflict_why": null,
+      "outcome": {
+        "lenient": "redundant",
+        "strict": "added"
+      },
+      "category": null
+    },
+    {
+      "id": "ad360bd938c",
+      "statement": "If AMX is missing, vLLM will still run but inference throughput will be substantially lower; a 4th Gen Xeon (Sapphire Rapids) or newer is recommended.",
+      "question": "What is the effect of missing AMX support on vLLM CPU inference, and what hardware is recommended?",
+      "answer": "vLLM still runs but throughput is substantially lower; use a 4th Gen Xeon (Sapphire Rapids) or newer.",
+      "kind": "proposition",
+      "tags": [
+        "public"
+      ],
+      "span_ids": [
+        "s0034"
+      ],
+      "faithfulness": "unchecked",
+      "needed": null,
+      "scaffolding": null,
+      "conflict": null,
+      "conflict_why": null,
+      "outcome": {
+        "lenient": "redundant",
+        "strict": "redundant"
+      },
+      "category": null
+    },
+    {
+      "id": "adbe76addeb",
+      "statement": "The Docker fast path serves a model via the official `vllm/vllm-openai-cpu` image with Xeon-tuned environment variables.",
+      "question": "Which official Docker image is used to serve vLLM on CPU via the fast path?",
+      "answer": "vllm/vllm-openai-cpu",
+      "kind": "proposition",
+      "tags": [
+        "public"
+      ],
+      "span_ids": [
+        "s0039"
+      ],
+      "faithfulness": "unchecked",
+      "needed": null,
+      "scaffolding": null,
+      "conflict": null,
+      "conflict_why": null,
+      "outcome": {
+        "lenient": "redundant",
+        "strict": "redundant"
+      },
+      "category": null
+    },
+    {
+      "id": "a90151a760f",
+      "statement": "Pin a release tag and do not use `latest-x86_64` in production.",
+      "question": "Should the `latest-x86_64` tag of vllm/vllm-openai-cpu be used in production?",
+      "answer": "No; pin a release tag instead.",
+      "kind": "contract",
+      "tags": [
+        "negative_constraint",
+        "public"
+      ],
+      "span_ids": [
+        "s0042"
+      ],
+      "faithfulness": "unchecked",
+      "needed": null,
+      "scaffolding": null,
+      "conflict": null,
+      "conflict_why": null,
+      "outcome": {
+        "lenient": "redundant",
+        "strict": "redundant"
+      },
+      "category": null
+    },
+    {
+      "id": "ab9c95afb62",
+      "statement": "`SYS_NICE` plus `seccomp=unconfined` enable vLLM's NUMA memory-policy calls; without them serving still works but logs may show `get_mempolicy: Operation not permitted` and NUMA placement weakens.",
+      "question": "What happens if vLLM CPU is run in Docker without SYS_NICE and seccomp=unconfined?",
+      "answer": "Serving still works, but logs may show `get_mempolicy: Operation not permitted` and NUMA placement weakens.",
+      "kind": "edge",
+      "tags": [
+        "negative_constraint"
+      ],
+      "span_ids": [
+        "s0046"
+      ],
+      "faithfulness": "unchecked",
+      "needed": null,
+      "scaffolding": null,
+      "conflict": null,
+      "conflict_why": null,
+      "outcome": {
+        "lenient": "redundant",
+        "strict": "added"
+      },
+      "category": null
+    },
+    {
+      "id": "a2f3d7f5fd1",
+      "statement": "`VLLM_CPU_NUM_OF_RESERVED_CPU=1` keeps a core free for API serving, tokenization, networking, and OS work.",
+      "question": "What does VLLM_CPU_NUM_OF_RESERVED_CPU=1 do in vLLM CPU?",
+      "answer": "It keeps one core free for API serving, tokenization, networking, and OS work.",
+      "kind": "proposition",
+      "tags": [
+        "public"
+      ],
+      "span_ids": [
+        "s0049"
+      ],
+      "faithfulness": "unchecked",
+      "needed": null,
+      "scaffolding": null,
+      "conflict": null,
+      "conflict_why": null,
+      "outcome": {
+        "lenient": "redundant",
+        "strict": "added"
+      },
+      "category": null
+    },
+    {
+      "id": "ac46c783cfc",
+      "statement": "When tuning vLLM performance, one knob should be changed per run and results compared.",
+      "question": "How many performance knobs should be changed per run when tuning vLLM CPU inference?",
+      "answer": "One knob per run, then compare.",
+      "kind": "proposition",
+      "tags": [
+        "procedural"
+      ],
+      "span_ids": [
+        "s0054"
+      ],
+      "faithfulness": "unchecked",
+      "needed": null,
+      "scaffolding": null,
+      "conflict": null,
+      "conflict_why": null,
+      "outcome": {
+        "lenient": "redundant",
+        "strict": "redundant"
+      },
+      "category": null
+    },
+    {
+      "id": "a7071477f69",
+      "statement": "On a single NUMA node, leave `--tensor-parallel-size` at its default.",
+      "question": "How should --tensor-parallel-size be set for vLLM CPU inference on a single NUMA node?",
+      "answer": "Leave it at the default.",
+      "kind": "proposition",
+      "tags": [
+        "procedural"
+      ],
+      "span_ids": [
+        "s0058",
+        "s0059"
+      ],
+      "faithfulness": "unchecked",
+      "needed": null,
+      "scaffolding": null,
+      "conflict": null,
+      "conflict_why": null,
+      "outcome": {
+        "lenient": "redundant",
+        "strict": "added"
+      },
+      "category": null
+    },
+    {
+      "id": "a24a3cc6b1d",
+      "statement": "`--tensor-parallel-size=6` is currently unsupported on CPU and should be avoided.",
+      "question": "Is --tensor-parallel-size=6 supported for vLLM on CPU?",
+      "answer": "No, it is currently unsupported on CPU; avoid it.",
+      "kind": "proposition",
+      "tags": [
+        "negative_constraint",
+        "rare_critical",
+        "temporal"
+      ],
+      "span_ids": [
+        "s0061"
+      ],
+      "faithfulness": "unchecked",
+      "needed": null,
+      "scaffolding": null,
+      "conflict": null,
+      "conflict_why": null,
+      "outcome": {
+        "lenient": "added",
+        "strict": "added"
+      },
+      "category": null
+    },
+    {
+      "id": "a387f11a149",
+      "statement": "If the server OOMs or pages, halve `VLLM_CPU_KVCACHE_SPACE` and retry.",
+      "question": "What should be done to VLLM_CPU_KVCACHE_SPACE if the CPU vLLM server OOMs or pages?",
+      "answer": "Halve it and retry.",
+      "kind": "proposition",
+      "tags": [
+        "procedural"
+      ],
+      "span_ids": [
+        "s0064"
+      ],
+      "faithfulness": "unchecked",
+      "needed": null,
+      "scaffolding": null,
+      "conflict": null,
+      "conflict_why": null,
+      "outcome": {
+        "lenient": "redundant",
+        "strict": "added"
+      },
+      "category": null
+    },
+    {
+      "id": "ad4a3946f33",
+      "statement": "Thread pinning can be verified with `numastat -p $(pgrep -f 'vllm serve|api_server' | head -n1)`.",
+      "question": "How can you verify OpenMP thread/NUMA pinning of a running vLLM server?",
+      "answer": "Run `numastat -p $(pgrep -f 'vllm serve|api_server' | head -n1)`.",
+      "kind": "proposition",
+      "tags": [
+        "procedural"
+      ],
+      "span_ids": [
+        "s0066"
+      ],
+      "faithfulness": "unchecked",
+      "needed": null,
+      "scaffolding": null,
+      "conflict": null,
+      "conflict_why": null,
+      "outcome": {
+        "lenient": "redundant",
+        "strict": "added"
+      },
+      "category": null
+    },
+    {
+      "id": "aa37b3a7825",
+      "statement": "The CPU benchmark walkthrough checks server reachability with `curl -s http://localhost:8000/v1/models | jq .`, inspects environment with `vllm collect-env` (via `docker exec vllm-cpu` for Docker), and verifies NUMA locality with `numastat -p` on the server PID.",
+      "question": "What commands confirm a vLLM CPU server is reachable and inspect its environment and NUMA locality before benchmarking?",
+      "answer": "`curl -s http://localhost:8000/v1/models | jq .`, `vllm collect-env` (`docker exec vllm-cpu vllm collect-env` for Docker), and `numastat -p <server PID>`.",
+      "kind": "example",
+      "tags": [
+        "procedural"
+      ],
+      "span_ids": [
+        "s0074",
+        "s0075"
+      ],
+      "faithfulness": "unchecked",
+      "needed": null,
+      "scaffolding": null,
+      "conflict": null,
+      "conflict_why": null,
+      "outcome": {
+        "lenient": "redundant",
+        "strict": "added"
+      },
+      "category": null
+    },
+    {
+      "id": "a6b9988cc47",
+      "statement": "The example benchmark command is `vllm bench serve --model <model-id> --dataset-name random --random-input-len 128 --random-output-len 128 --num-prompts 100 --num-warmups 5 --request-rate inf --save-result --result-dir ./bench-results --percentile-metrics ttft,tpot,itl`.",
+      "question": "What is an example `vllm bench serve` command using the random dataset with 128 input and output tokens, 100 prompts, and 5 warm-ups?",
+      "answer": "vllm bench serve --model <model-id> --dataset-name random --random-input-len 128 --random-output-len 128 --num-prompts 100 --num-warmups 5 --request-rate inf --save-result --result-dir ./bench-results --percentile-metrics ttft,tpot,itl",
+      "kind": "example",
+      "tags": [
+        "procedural"
+      ],
+      "span_ids": [
+        "s0077"
+      ],
+      "faithfulness": "unchecked",
+      "needed": null,
+      "scaffolding": null,
+      "conflict": null,
+      "conflict_why": null,
+      "outcome": {
+        "lenient": "redundant",
+        "strict": "added"
+      },
+      "category": null
+    },
+    {
+      "id": "a8e4a66f960",
+      "statement": "A native `Failed to infer device type` error means the generic CUDA wheel is installed instead of the CPU wheel.",
+      "question": "What does a `Failed to infer device type` error on a native vLLM CPU install indicate?",
+      "answer": "The generic CUDA wheel is installed instead of the CPU wheel.",
+      "kind": "edge",
+      "tags": [
+        "evidence"
+      ],
+      "span_ids": [
+        "s0079"
+      ],
+      "faithfulness": "unchecked",
+      "needed": null,
+      "scaffolding": null,
+      "conflict": null,
+      "conflict_why": null,
+      "outcome": {
+        "lenient": "added",
+        "strict": "added"
+      },
+      "category": null
+    },
+    {
+      "id": "a18d14d99ed",
+      "statement": "Input/output lengths to vary in the sweep are 64, 128, 256, 512.",
+      "question": "Which input/output lengths are suggested for a vLLM benchmark sweep?",
+      "answer": "64, 128, 256, 512",
+      "kind": "proposition",
+      "tags": [
+        "procedural"
+      ],
+      "span_ids": [
+        "s0082"
+      ],
+      "faithfulness": "unchecked",
+      "needed": null,
+      "scaffolding": null,
+      "conflict": null,
+      "conflict_why": null,
+      "outcome": {
+        "lenient": "added",
+        "strict": "added"
+      },
+      "category": null
+    },
+    {
+      "id": "a402ac01ce2",
+      "statement": "Metrics to track during benchmarking: TTFT, TPOT, output tokens/sec, requests/sec, peak RSS, NUMA locality, and any OOM events.",
+      "question": "Which metrics should be tracked when benchmarking vLLM on CPU?",
+      "answer": "TTFT, TPOT, output tokens/sec, requests/sec, peak RSS, NUMA locality, and any OOM events.",
+      "kind": "proposition",
+      "tags": [
+        "procedural"
+      ],
+      "span_ids": [
+        "s0084"
+      ],
+      "faithfulness": "unchecked",
+      "needed": null,
+      "scaffolding": null,
+      "conflict": null,
+      "conflict_why": null,
+      "outcome": {
+        "lenient": "redundant",
+        "strict": "added"
+      },
+      "category": null
+    },
+    {
+      "id": "a671a8dacc1",
+      "statement": "The agent's final output should include the hardware validation summary (Xeon generation, AMX flags present, NUMA node count).",
+      "question": "What hardware validation details should be reported for a vLLM CPU setup on Xeon?",
+      "answer": "Xeon generation, AMX flags present, and NUMA node count.",
+      "kind": "contract",
+      "tags": [
+        "procedural"
+      ],
+      "span_ids": [
+        "s0089"
+      ],
+      "faithfulness": "unchecked",
+      "needed": null,
+      "scaffolding": null,
+      "conflict": null,
+      "conflict_why": null,
+      "outcome": {
+        "lenient": "redundant",
+        "strict": "redundant"
+      },
+      "category": null
+    },
+    {
+      "id": "a7b596b434b",
+      "statement": "Tuning recommendations should state the one knob changed per recommendation and the expected metric impact.",
+      "question": "How should tuning recommendations be structured?",
+      "answer": "Each names the one knob changed and the expected metric impact.",
+      "kind": "contract",
+      "tags": [
+        "procedural"
+      ],
+      "span_ids": [
+        "s0091"
+      ],
+      "faithfulness": "unchecked",
+      "needed": null,
+      "scaffolding": null,
+      "conflict": null,
+      "conflict_why": null,
+      "outcome": {
+        "lenient": "redundant",
+        "strict": "added"
+      },
+      "category": null
+    }
+  ]
+}

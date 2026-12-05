@@ -1,0 +1,1575 @@
+[
+  {
+    "source": "repo scan",
+    "code": "scan-warning",
+    "location": "README.md",
+    "proof": "The tracked tree does not have this optional guidance pattern. No rule requires vendors to publish all supported formats.",
+    "reported": "guidance glob matches no file: **/AGENTS.md",
+    "verdict": "info",
+    "source_links": [
+      "https://github.com/github/lever/blob/a0acf31d730d90248c30237225442bdd991f17b2/README.md"
+    ]
+  },
+  {
+    "source": "repo scan",
+    "code": "scan-warning",
+    "location": "README.md",
+    "proof": "The tracked tree does not have this optional guidance pattern. No rule requires vendors to publish all supported formats.",
+    "reported": "guidance glob matches no file: **/CLAUDE.md",
+    "verdict": "info",
+    "source_links": [
+      "https://github.com/github/lever/blob/a0acf31d730d90248c30237225442bdd991f17b2/README.md"
+    ]
+  },
+  {
+    "source": "repo scan",
+    "code": "scan-warning",
+    "location": "README.md",
+    "proof": "The tracked tree does not have this optional guidance pattern. No rule requires vendors to publish all supported formats.",
+    "reported": "guidance glob matches no file: .github/copilot-instructions.md",
+    "verdict": "info",
+    "source_links": [
+      "https://github.com/github/lever/blob/a0acf31d730d90248c30237225442bdd991f17b2/README.md"
+    ]
+  },
+  {
+    "source": "repo scan",
+    "code": "scan-warning",
+    "location": "README.md",
+    "proof": "The tracked tree does not have this optional guidance pattern. No rule requires vendors to publish all supported formats.",
+    "reported": "guidance glob matches no file: .github/instructions/*.md",
+    "verdict": "info",
+    "source_links": [
+      "https://github.com/github/lever/blob/a0acf31d730d90248c30237225442bdd991f17b2/README.md"
+    ]
+  },
+  {
+    "source": "repo scan",
+    "code": "scan-warning",
+    "location": "README.md",
+    "proof": "The tracked tree does not have this optional guidance pattern. No rule requires vendors to publish all supported formats.",
+    "reported": "no guidance file to scan",
+    "verdict": "info",
+    "source_links": [
+      "https://github.com/github/lever/blob/a0acf31d730d90248c30237225442bdd991f17b2/README.md"
+    ]
+  },
+  {
+    "source": "repo inspect",
+    "code": "checks.test.missing",
+    "location": "README.md",
+    "proof": "No test runner or test files are present in the tracked tree. This plugin has utilities but publishes no test convention.",
+    "reported": "no test files and no way to run tests found",
+    "verdict": "info",
+    "source_links": [
+      "https://github.com/github/lever/blob/a0acf31d730d90248c30237225442bdd991f17b2/README.md"
+    ]
+  },
+  {
+    "source": "repo inspect",
+    "code": "checks.lint.missing",
+    "location": "README.md",
+    "proof": "The pinned tree has no declared lint command or config. That is a development observation.",
+    "reported": "no lint script, target, config or pre-commit hook found",
+    "verdict": "info",
+    "source_links": [
+      "https://github.com/github/lever/blob/a0acf31d730d90248c30237225442bdd991f17b2/README.md"
+    ]
+  },
+  {
+    "source": "repo inspect",
+    "code": "instructions.missing",
+    "location": "README.md:3",
+    "proof": "The root has a plugin README and manifest, not one of the development instruction files this rule checks.",
+    "reported": "no AGENTS.md, CLAUDE.md, GEMINI.md, .github/copilot-instructions.md or other root instruction file",
+    "verdict": "info",
+    "source_links": [
+      "https://github.com/github/lever/blob/a0acf31d730d90248c30237225442bdd991f17b2/README.md#L3"
+    ]
+  },
+  {
+    "source": "repo inspect",
+    "code": "files.large:docs/examples/arms.png",
+    "location": "docs/examples/arms.png",
+    "proof": "The tracked example image exceeds the default inventory threshold. Loading it at session start was not observed.",
+    "reported": "232169 bytes",
+    "verdict": "info",
+    "source_links": [
+      "https://github.com/github/lever/blob/a0acf31d730d90248c30237225442bdd991f17b2/docs/examples/arms.png"
+    ]
+  },
+  {
+    "source": "repo inspect",
+    "code": "files.large:docs/examples/automate.png",
+    "location": "docs/examples/automate.png",
+    "proof": "The tracked example image exceeds the default inventory threshold. Loading it at session start was not observed.",
+    "reported": "230998 bytes",
+    "verdict": "info",
+    "source_links": [
+      "https://github.com/github/lever/blob/a0acf31d730d90248c30237225442bdd991f17b2/docs/examples/automate.png"
+    ]
+  },
+  {
+    "source": "repo inspect",
+    "code": "files.large:docs/examples/autonomy.png",
+    "location": "docs/examples/autonomy.png",
+    "proof": "The tracked example image exceeds the default inventory threshold. Loading it at session start was not observed.",
+    "reported": "274200 bytes",
+    "verdict": "info",
+    "source_links": [
+      "https://github.com/github/lever/blob/a0acf31d730d90248c30237225442bdd991f17b2/docs/examples/autonomy.png"
+    ]
+  },
+  {
+    "source": "repo inspect",
+    "code": "files.large:docs/examples/brief.png",
+    "location": "docs/examples/brief.png",
+    "proof": "The tracked example image exceeds the default inventory threshold. Loading it at session start was not observed.",
+    "reported": "307213 bytes",
+    "verdict": "info",
+    "source_links": [
+      "https://github.com/github/lever/blob/a0acf31d730d90248c30237225442bdd991f17b2/docs/examples/brief.png"
+    ]
+  },
+  {
+    "source": "repo inspect",
+    "code": "files.large:docs/examples/lever.png",
+    "location": "docs/examples/lever.png",
+    "proof": "The tracked example image exceeds the default inventory threshold. Loading it at session start was not observed.",
+    "reported": "227484 bytes",
+    "verdict": "info",
+    "source_links": [
+      "https://github.com/github/lever/blob/a0acf31d730d90248c30237225442bdd991f17b2/docs/examples/lever.png"
+    ]
+  },
+  {
+    "source": "repo inspect",
+    "code": "files.large:docs/examples/loop.png",
+    "location": "docs/examples/loop.png",
+    "proof": "The tracked example image exceeds the default inventory threshold. Loading it at session start was not observed.",
+    "reported": "242127 bytes",
+    "verdict": "info",
+    "source_links": [
+      "https://github.com/github/lever/blob/a0acf31d730d90248c30237225442bdd991f17b2/docs/examples/loop.png"
+    ]
+  },
+  {
+    "source": "repo inspect",
+    "code": "files.large:docs/examples/mirror.png",
+    "location": "docs/examples/mirror.png",
+    "proof": "The tracked example image exceeds the default inventory threshold. Loading it at session start was not observed.",
+    "reported": "205603 bytes",
+    "verdict": "info",
+    "source_links": [
+      "https://github.com/github/lever/blob/a0acf31d730d90248c30237225442bdd991f17b2/docs/examples/mirror.png"
+    ]
+  },
+  {
+    "source": "repo inspect",
+    "code": "files.large:docs/examples/refactor.png",
+    "location": "docs/examples/refactor.png",
+    "proof": "The tracked example image exceeds the default inventory threshold. Loading it at session start was not observed.",
+    "reported": "199208 bytes",
+    "verdict": "info",
+    "source_links": [
+      "https://github.com/github/lever/blob/a0acf31d730d90248c30237225442bdd991f17b2/docs/examples/refactor.png"
+    ]
+  },
+  {
+    "source": "repo inspect",
+    "code": "files.large:docs/examples/review.png",
+    "location": "docs/examples/review.png",
+    "proof": "The tracked example image exceeds the default inventory threshold. Loading it at session start was not observed.",
+    "reported": "179009 bytes",
+    "verdict": "info",
+    "source_links": [
+      "https://github.com/github/lever/blob/a0acf31d730d90248c30237225442bdd991f17b2/docs/examples/review.png"
+    ]
+  },
+  {
+    "source": "repo inspect",
+    "code": "files.large:docs/examples/shepherd.png",
+    "location": "docs/examples/shepherd.png",
+    "proof": "The tracked example image exceeds the default inventory threshold. Loading it at session start was not observed.",
+    "reported": "186405 bytes",
+    "verdict": "info",
+    "source_links": [
+      "https://github.com/github/lever/blob/a0acf31d730d90248c30237225442bdd991f17b2/docs/examples/shepherd.png"
+    ]
+  },
+  {
+    "source": "repo inspect",
+    "code": "files.large:docs/examples/steer.png",
+    "location": "docs/examples/steer.png",
+    "proof": "The tracked example image exceeds the default inventory threshold. Loading it at session start was not observed.",
+    "reported": "197691 bytes",
+    "verdict": "info",
+    "source_links": [
+      "https://github.com/github/lever/blob/a0acf31d730d90248c30237225442bdd991f17b2/docs/examples/steer.png"
+    ]
+  },
+  {
+    "source": "repo inspect",
+    "code": "files.large:docs/examples/try.png",
+    "location": "docs/examples/try.png",
+    "proof": "The tracked example image exceeds the default inventory threshold. Loading it at session start was not observed.",
+    "reported": "389063 bytes",
+    "verdict": "info",
+    "source_links": [
+      "https://github.com/github/lever/blob/a0acf31d730d90248c30237225442bdd991f17b2/docs/examples/try.png"
+    ]
+  },
+  {
+    "source": "repo inspect",
+    "code": "files.large:talk/slides.html",
+    "location": "talk/slides.html",
+    "proof": "The tracked slide deck exceeds the default inventory threshold. Loading it at session start was not observed.",
+    "reported": "299650 bytes",
+    "verdict": "info",
+    "source_links": [
+      "https://github.com/github/lever/blob/a0acf31d730d90248c30237225442bdd991f17b2/talk/slides.html"
+    ]
+  },
+  {
+    "source": "catalog check",
+    "code": "link-escapes-skill",
+    "location": "skills/automate-it/SKILL.md:39",
+    "proof": "../../docs/autonomy.md resolves to docs/autonomy.md in the installed plugin. The documented copy procedure preserves these sibling directories.",
+    "reported": "link '../../docs/autonomy.md' points outside the skill directory; it breaks when the skill is installed alone",
+    "verdict": "info",
+    "source_links": [
+      "https://github.com/github/lever/blob/a0acf31d730d90248c30237225442bdd991f17b2/skills/automate-it/SKILL.md#L39"
+    ]
+  },
+  {
+    "source": "catalog check",
+    "code": "link-escapes-skill",
+    "location": "skills/automate-it/SKILL.md:40",
+    "proof": "../../automations/improver/README.md resolves to automations/improver/README.md in the installed plugin. The documented copy procedure preserves these sibling directories.",
+    "reported": "link '../../automations/improver/README.md' points outside the skill directory; it breaks when the skill is installed alone",
+    "verdict": "info",
+    "source_links": [
+      "https://github.com/github/lever/blob/a0acf31d730d90248c30237225442bdd991f17b2/skills/automate-it/SKILL.md#L40"
+    ]
+  },
+  {
+    "source": "catalog check",
+    "code": "link-escapes-skill",
+    "location": "skills/automate-it/SKILL.md:67",
+    "proof": "../../automations/README.md resolves to automations/README.md in the installed plugin. The documented copy procedure preserves these sibling directories.",
+    "reported": "link '../../automations/README.md' points outside the skill directory; it breaks when the skill is installed alone",
+    "verdict": "info",
+    "source_links": [
+      "https://github.com/github/lever/blob/a0acf31d730d90248c30237225442bdd991f17b2/skills/automate-it/SKILL.md#L67"
+    ]
+  },
+  {
+    "source": "catalog check",
+    "code": "link-escapes-skill",
+    "location": "skills/autonomous-delivery/SKILL.md:9",
+    "proof": "../../docs/modes.md resolves to docs/modes.md in the installed plugin. The documented copy procedure preserves these sibling directories.",
+    "reported": "link '../../docs/modes.md' points outside the skill directory; it breaks when the skill is installed alone",
+    "verdict": "info",
+    "source_links": [
+      "https://github.com/github/lever/blob/a0acf31d730d90248c30237225442bdd991f17b2/skills/autonomous-delivery/SKILL.md#L9"
+    ]
+  },
+  {
+    "source": "catalog check",
+    "code": "link-escapes-skill",
+    "location": "skills/autonomous-delivery/SKILL.md:9",
+    "proof": "../find-the-loop/SKILL.md resolves to skills/find-the-loop/SKILL.md in the installed plugin. The documented copy procedure preserves these sibling directories.",
+    "reported": "link '../find-the-loop/SKILL.md' points outside the skill directory; it breaks when the skill is installed alone",
+    "verdict": "info",
+    "source_links": [
+      "https://github.com/github/lever/blob/a0acf31d730d90248c30237225442bdd991f17b2/skills/autonomous-delivery/SKILL.md#L9"
+    ]
+  },
+  {
+    "source": "catalog check",
+    "code": "link-escapes-skill",
+    "location": "skills/autonomous-delivery/SKILL.md:25",
+    "proof": "../pr-shepherd/SKILL.md resolves to skills/pr-shepherd/SKILL.md in the installed plugin. The documented copy procedure preserves these sibling directories.",
+    "reported": "link '../pr-shepherd/SKILL.md' points outside the skill directory; it breaks when the skill is installed alone",
+    "verdict": "info",
+    "source_links": [
+      "https://github.com/github/lever/blob/a0acf31d730d90248c30237225442bdd991f17b2/skills/autonomous-delivery/SKILL.md#L25"
+    ]
+  },
+  {
+    "source": "catalog check",
+    "code": "link-escapes-skill",
+    "location": "skills/autonomous-delivery/SKILL.md:26",
+    "proof": "../brief/SKILL.md resolves to skills/brief/SKILL.md in the installed plugin. The documented copy procedure preserves these sibling directories.",
+    "reported": "link '../brief/SKILL.md' points outside the skill directory; it breaks when the skill is installed alone",
+    "verdict": "info",
+    "source_links": [
+      "https://github.com/github/lever/blob/a0acf31d730d90248c30237225442bdd991f17b2/skills/autonomous-delivery/SKILL.md#L26"
+    ]
+  },
+  {
+    "source": "catalog check",
+    "code": "link-escapes-skill",
+    "location": "skills/autonomous-delivery/SKILL.md:39",
+    "proof": "../../templates/ledger.md resolves to templates/ledger.md in the installed plugin. The documented copy procedure preserves these sibling directories.",
+    "reported": "link '../../templates/ledger.md' points outside the skill directory; it breaks when the skill is installed alone",
+    "verdict": "info",
+    "source_links": [
+      "https://github.com/github/lever/blob/a0acf31d730d90248c30237225442bdd991f17b2/skills/autonomous-delivery/SKILL.md#L39"
+    ]
+  },
+  {
+    "source": "catalog check",
+    "code": "link-escapes-skill",
+    "location": "skills/autonomous-delivery/SKILL.md:44",
+    "proof": "../../docs/spend.md resolves to docs/spend.md in the installed plugin. The documented copy procedure preserves these sibling directories.",
+    "reported": "link '../../docs/spend.md' points outside the skill directory; it breaks when the skill is installed alone",
+    "verdict": "info",
+    "source_links": [
+      "https://github.com/github/lever/blob/a0acf31d730d90248c30237225442bdd991f17b2/skills/autonomous-delivery/SKILL.md#L44"
+    ]
+  },
+  {
+    "source": "catalog check",
+    "code": "link-escapes-skill",
+    "location": "skills/autonomous-delivery/SKILL.md:57",
+    "proof": "../../docs/autonomy.md resolves to docs/autonomy.md in the installed plugin. The documented copy procedure preserves these sibling directories.",
+    "reported": "link '../../docs/autonomy.md' points outside the skill directory; it breaks when the skill is installed alone",
+    "verdict": "info",
+    "source_links": [
+      "https://github.com/github/lever/blob/a0acf31d730d90248c30237225442bdd991f17b2/skills/autonomous-delivery/SKILL.md#L57"
+    ]
+  },
+  {
+    "source": "catalog check",
+    "code": "link-escapes-skill",
+    "location": "skills/autonomous-delivery/SKILL.md:68",
+    "proof": "../landing-plan/SKILL.md resolves to skills/landing-plan/SKILL.md in the installed plugin. The documented copy procedure preserves these sibling directories.",
+    "reported": "link '../landing-plan/SKILL.md' points outside the skill directory; it breaks when the skill is installed alone",
+    "verdict": "info",
+    "source_links": [
+      "https://github.com/github/lever/blob/a0acf31d730d90248c30237225442bdd991f17b2/skills/autonomous-delivery/SKILL.md#L68"
+    ]
+  },
+  {
+    "source": "catalog check",
+    "code": "link-escapes-skill",
+    "location": "skills/autonomous-delivery/SKILL.md:75",
+    "proof": "../../docs/tracking.md resolves to docs/tracking.md in the installed plugin. The documented copy procedure preserves these sibling directories.",
+    "reported": "link '../../docs/tracking.md' points outside the skill directory; it breaks when the skill is installed alone",
+    "verdict": "info",
+    "source_links": [
+      "https://github.com/github/lever/blob/a0acf31d730d90248c30237225442bdd991f17b2/skills/autonomous-delivery/SKILL.md#L75"
+    ]
+  },
+  {
+    "source": "catalog check",
+    "code": "link-escapes-skill",
+    "location": "skills/autonomous-delivery/SKILL.md:79",
+    "proof": "../../templates/brief.md resolves to templates/brief.md in the installed plugin. The documented copy procedure preserves these sibling directories.",
+    "reported": "link '../../templates/brief.md' points outside the skill directory; it breaks when the skill is installed alone",
+    "verdict": "info",
+    "source_links": [
+      "https://github.com/github/lever/blob/a0acf31d730d90248c30237225442bdd991f17b2/skills/autonomous-delivery/SKILL.md#L79"
+    ]
+  },
+  {
+    "source": "catalog check",
+    "code": "link-escapes-skill",
+    "location": "skills/autonomous-delivery/SKILL.md:144",
+    "proof": "../keep-the-pool-full/SKILL.md resolves to skills/keep-the-pool-full/SKILL.md in the installed plugin. The documented copy procedure preserves these sibling directories.",
+    "reported": "link '../keep-the-pool-full/SKILL.md' points outside the skill directory; it breaks when the skill is installed alone",
+    "verdict": "info",
+    "source_links": [
+      "https://github.com/github/lever/blob/a0acf31d730d90248c30237225442bdd991f17b2/skills/autonomous-delivery/SKILL.md#L144"
+    ]
+  },
+  {
+    "source": "catalog check",
+    "code": "link-escapes-skill",
+    "location": "skills/autonomous-delivery/SKILL.md:151",
+    "proof": "../cross-model-review/SKILL.md resolves to skills/cross-model-review/SKILL.md in the installed plugin. The documented copy procedure preserves these sibling directories.",
+    "reported": "link '../cross-model-review/SKILL.md' points outside the skill directory; it breaks when the skill is installed alone",
+    "verdict": "info",
+    "source_links": [
+      "https://github.com/github/lever/blob/a0acf31d730d90248c30237225442bdd991f17b2/skills/autonomous-delivery/SKILL.md#L151"
+    ]
+  },
+  {
+    "source": "catalog check",
+    "code": "link-escapes-skill",
+    "location": "skills/autonomous-delivery/SKILL.md:178",
+    "proof": "../progress-contract/SKILL.md resolves to skills/progress-contract/SKILL.md in the installed plugin. The documented copy procedure preserves these sibling directories.",
+    "reported": "link '../progress-contract/SKILL.md' points outside the skill directory; it breaks when the skill is installed alone",
+    "verdict": "info",
+    "source_links": [
+      "https://github.com/github/lever/blob/a0acf31d730d90248c30237225442bdd991f17b2/skills/autonomous-delivery/SKILL.md#L178"
+    ]
+  },
+  {
+    "source": "catalog check",
+    "code": "link-escapes-skill",
+    "location": "skills/autonomous-delivery/SKILL.md:178",
+    "proof": "../../templates/status-digest.md resolves to templates/status-digest.md in the installed plugin. The documented copy procedure preserves these sibling directories.",
+    "reported": "link '../../templates/status-digest.md' points outside the skill directory; it breaks when the skill is installed alone",
+    "verdict": "info",
+    "source_links": [
+      "https://github.com/github/lever/blob/a0acf31d730d90248c30237225442bdd991f17b2/skills/autonomous-delivery/SKILL.md#L178"
+    ]
+  },
+  {
+    "source": "catalog check",
+    "code": "link-escapes-skill",
+    "location": "skills/autonomous-delivery/SKILL.md:187",
+    "proof": "../../templates/handoff.md resolves to templates/handoff.md in the installed plugin. The documented copy procedure preserves these sibling directories.",
+    "reported": "link '../../templates/handoff.md' points outside the skill directory; it breaks when the skill is installed alone",
+    "verdict": "info",
+    "source_links": [
+      "https://github.com/github/lever/blob/a0acf31d730d90248c30237225442bdd991f17b2/skills/autonomous-delivery/SKILL.md#L187"
+    ]
+  },
+  {
+    "source": "catalog check",
+    "code": "link-escapes-skill",
+    "location": "skills/autonomous-delivery/SKILL.md:195",
+    "proof": "../steer-once/SKILL.md resolves to skills/steer-once/SKILL.md in the installed plugin. The documented copy procedure preserves these sibling directories.",
+    "reported": "link '../steer-once/SKILL.md' points outside the skill directory; it breaks when the skill is installed alone",
+    "verdict": "info",
+    "source_links": [
+      "https://github.com/github/lever/blob/a0acf31d730d90248c30237225442bdd991f17b2/skills/autonomous-delivery/SKILL.md#L195"
+    ]
+  },
+  {
+    "source": "catalog check",
+    "code": "link-escapes-skill",
+    "location": "skills/autonomous-delivery/SKILL.md:196",
+    "proof": "../experiment-arms/SKILL.md resolves to skills/experiment-arms/SKILL.md in the installed plugin. The documented copy procedure preserves these sibling directories.",
+    "reported": "link '../experiment-arms/SKILL.md' points outside the skill directory; it breaks when the skill is installed alone",
+    "verdict": "info",
+    "source_links": [
+      "https://github.com/github/lever/blob/a0acf31d730d90248c30237225442bdd991f17b2/skills/autonomous-delivery/SKILL.md#L196"
+    ]
+  },
+  {
+    "source": "catalog check",
+    "code": "link-escapes-skill",
+    "location": "skills/autonomous-delivery/SKILL.md:201",
+    "proof": "../automate-it/SKILL.md resolves to skills/automate-it/SKILL.md in the installed plugin. The documented copy procedure preserves these sibling directories.",
+    "reported": "link '../automate-it/SKILL.md' points outside the skill directory; it breaks when the skill is installed alone",
+    "verdict": "info",
+    "source_links": [
+      "https://github.com/github/lever/blob/a0acf31d730d90248c30237225442bdd991f17b2/skills/autonomous-delivery/SKILL.md#L201"
+    ]
+  },
+  {
+    "source": "catalog check",
+    "code": "path-missing",
+    "location": "skills/autonomous-delivery/SKILL.md:39",
+    "proof": "templates/ledger.md is the visible text of a working Markdown link to ../../templates/ledger.md. Its destination is the file supplied with the plugin.",
+    "reported": "'templates/ledger.md' (in 'templates/ledger.md') names no file in the skill directory (it exists from the catalog root: the skill works only from a checkout of its repository); add the file or fix the path",
+    "verdict": "false",
+    "source_links": [
+      "https://github.com/github/lever/blob/a0acf31d730d90248c30237225442bdd991f17b2/skills/autonomous-delivery/SKILL.md#L39"
+    ]
+  },
+  {
+    "source": "catalog check",
+    "code": "path-missing",
+    "location": "skills/autonomous-delivery/SKILL.md:79",
+    "proof": "templates/brief.md is the visible text of a working Markdown link to ../../templates/brief.md. Its destination is the file supplied with the plugin.",
+    "reported": "'templates/brief.md' (in 'templates/brief.md') names no file in the skill directory (it exists from the catalog root: the skill works only from a checkout of its repository); add the file or fix the path",
+    "verdict": "false",
+    "source_links": [
+      "https://github.com/github/lever/blob/a0acf31d730d90248c30237225442bdd991f17b2/skills/autonomous-delivery/SKILL.md#L79"
+    ]
+  },
+  {
+    "source": "catalog check",
+    "code": "path-missing",
+    "location": "skills/autonomous-delivery/SKILL.md:178",
+    "proof": "templates/status-digest.md is the visible text of a working Markdown link to ../../templates/status-digest.md. Its destination is the file supplied with the plugin.",
+    "reported": "'templates/status-digest.md' (in 'templates/status-digest.md') names no file in the skill directory (it exists from the catalog root: the skill works only from a checkout of its repository); add the file or fix the path",
+    "verdict": "false",
+    "source_links": [
+      "https://github.com/github/lever/blob/a0acf31d730d90248c30237225442bdd991f17b2/skills/autonomous-delivery/SKILL.md#L178"
+    ]
+  },
+  {
+    "source": "catalog check",
+    "code": "path-missing",
+    "location": "skills/autonomous-delivery/SKILL.md:187",
+    "proof": "templates/handoff.md is the visible text of a working Markdown link to ../../templates/handoff.md. Its destination is the file supplied with the plugin.",
+    "reported": "'templates/handoff.md' (in 'templates/handoff.md') names no file in the skill directory (it exists from the catalog root: the skill works only from a checkout of its repository); add the file or fix the path",
+    "verdict": "false",
+    "source_links": [
+      "https://github.com/github/lever/blob/a0acf31d730d90248c30237225442bdd991f17b2/skills/autonomous-delivery/SKILL.md#L187"
+    ]
+  },
+  {
+    "source": "catalog check",
+    "code": "body-too-large",
+    "location": "skills/autonomous-delivery/SKILL.md",
+    "proof": "The length estimate crosses the 5,000-token guidance threshold. No performance or loading effect was measured.",
+    "reported": "SKILL.md body is 267 lines and about 6435 tokens (characters / 4); the limit is 500 lines or 5000 tokens. Move the detail into bundled files.",
+    "verdict": "info",
+    "source_links": [
+      "https://github.com/github/lever/blob/a0acf31d730d90248c30237225442bdd991f17b2/skills/autonomous-delivery/SKILL.md"
+    ]
+  },
+  {
+    "source": "catalog check",
+    "code": "link-escapes-skill",
+    "location": "skills/autonomy-dial/SKILL.md:9",
+    "proof": "../../docs/autonomy.md resolves to docs/autonomy.md in the installed plugin. The documented copy procedure preserves these sibling directories.",
+    "reported": "link '../../docs/autonomy.md' points outside the skill directory; it breaks when the skill is installed alone",
+    "verdict": "info",
+    "source_links": [
+      "https://github.com/github/lever/blob/a0acf31d730d90248c30237225442bdd991f17b2/skills/autonomy-dial/SKILL.md#L9"
+    ]
+  },
+  {
+    "source": "catalog check",
+    "code": "link-escapes-skill",
+    "location": "skills/autonomy-dial/SKILL.md:44",
+    "proof": "../../config/autonomy.example.yml resolves to config/autonomy.example.yml in the installed plugin. The documented copy procedure preserves these sibling directories.",
+    "reported": "link '../../config/autonomy.example.yml' points outside the skill directory; it breaks when the skill is installed alone",
+    "verdict": "info",
+    "source_links": [
+      "https://github.com/github/lever/blob/a0acf31d730d90248c30237225442bdd991f17b2/skills/autonomy-dial/SKILL.md#L44"
+    ]
+  },
+  {
+    "source": "catalog check",
+    "code": "link-escapes-skill",
+    "location": "skills/autonomy-dial/SKILL.md:45",
+    "proof": "../../config/personal.example.yml resolves to config/personal.example.yml in the installed plugin. The documented copy procedure preserves these sibling directories.",
+    "reported": "link '../../config/personal.example.yml' points outside the skill directory; it breaks when the skill is installed alone",
+    "verdict": "info",
+    "source_links": [
+      "https://github.com/github/lever/blob/a0acf31d730d90248c30237225442bdd991f17b2/skills/autonomy-dial/SKILL.md#L45"
+    ]
+  },
+  {
+    "source": "catalog check",
+    "code": "path-missing",
+    "location": "skills/autonomy-dial/SKILL.md:84",
+    "proof": "A bare template path relies on the base directory. The file ships at the plugin root, but the document does not specify the current directory.",
+    "reported": "'templates/handoff.md' (in 'templates/handoff.md') names no file in the skill directory (it exists from the catalog root: the skill works only from a checkout of its repository); add the file or fix the path",
+    "verdict": "unclear",
+    "source_links": [
+      "https://github.com/github/lever/blob/a0acf31d730d90248c30237225442bdd991f17b2/skills/autonomy-dial/SKILL.md#L84"
+    ]
+  },
+  {
+    "source": "catalog check",
+    "code": "link-escapes-skill",
+    "location": "skills/brief/SKILL.md:9",
+    "proof": "../../templates/brief.md resolves to templates/brief.md in the installed plugin. The documented copy procedure preserves these sibling directories.",
+    "reported": "link '../../templates/brief.md' points outside the skill directory; it breaks when the skill is installed alone",
+    "verdict": "info",
+    "source_links": [
+      "https://github.com/github/lever/blob/a0acf31d730d90248c30237225442bdd991f17b2/skills/brief/SKILL.md#L9"
+    ]
+  },
+  {
+    "source": "catalog check",
+    "code": "link-escapes-skill",
+    "location": "skills/brief/SKILL.md:24",
+    "proof": "../progress-contract/SKILL.md#evidence-levels resolves to skills/progress-contract/SKILL.md in the installed plugin. The documented copy procedure preserves these sibling directories.",
+    "reported": "link '../progress-contract/SKILL.md#evidence-levels' points outside the skill directory; it breaks when the skill is installed alone",
+    "verdict": "info",
+    "source_links": [
+      "https://github.com/github/lever/blob/a0acf31d730d90248c30237225442bdd991f17b2/skills/brief/SKILL.md#L24"
+    ]
+  },
+  {
+    "source": "catalog check",
+    "code": "link-escapes-skill",
+    "location": "skills/brief/SKILL.md:27",
+    "proof": "../../docs/spend.md resolves to docs/spend.md in the installed plugin. The documented copy procedure preserves these sibling directories.",
+    "reported": "link '../../docs/spend.md' points outside the skill directory; it breaks when the skill is installed alone",
+    "verdict": "info",
+    "source_links": [
+      "https://github.com/github/lever/blob/a0acf31d730d90248c30237225442bdd991f17b2/skills/brief/SKILL.md#L27"
+    ]
+  },
+  {
+    "source": "catalog check",
+    "code": "link-escapes-skill",
+    "location": "skills/brief/SKILL.md:28",
+    "proof": "../../docs/autonomy.md resolves to docs/autonomy.md in the installed plugin. The documented copy procedure preserves these sibling directories.",
+    "reported": "link '../../docs/autonomy.md' points outside the skill directory; it breaks when the skill is installed alone",
+    "verdict": "info",
+    "source_links": [
+      "https://github.com/github/lever/blob/a0acf31d730d90248c30237225442bdd991f17b2/skills/brief/SKILL.md#L28"
+    ]
+  },
+  {
+    "source": "catalog check",
+    "code": "link-escapes-skill",
+    "location": "skills/brief/SKILL.md:39",
+    "proof": "../../templates/status-digest.md resolves to templates/status-digest.md in the installed plugin. The documented copy procedure preserves these sibling directories.",
+    "reported": "link '../../templates/status-digest.md' points outside the skill directory; it breaks when the skill is installed alone",
+    "verdict": "info",
+    "source_links": [
+      "https://github.com/github/lever/blob/a0acf31d730d90248c30237225442bdd991f17b2/skills/brief/SKILL.md#L39"
+    ]
+  },
+  {
+    "source": "catalog check",
+    "code": "link-escapes-skill",
+    "location": "skills/brief/SKILL.md:41",
+    "proof": "../../docs/tracking.md resolves to docs/tracking.md in the installed plugin. The documented copy procedure preserves these sibling directories.",
+    "reported": "link '../../docs/tracking.md' points outside the skill directory; it breaks when the skill is installed alone",
+    "verdict": "info",
+    "source_links": [
+      "https://github.com/github/lever/blob/a0acf31d730d90248c30237225442bdd991f17b2/skills/brief/SKILL.md#L41"
+    ]
+  },
+  {
+    "source": "catalog check",
+    "code": "path-missing",
+    "location": "skills/brief/SKILL.md:9",
+    "proof": "templates/brief.md is the visible text of a working Markdown link to ../../templates/brief.md. Its destination is the file supplied with the plugin.",
+    "reported": "'templates/brief.md' (in 'templates/brief.md') names no file in the skill directory (it exists from the catalog root: the skill works only from a checkout of its repository); add the file or fix the path",
+    "verdict": "false",
+    "source_links": [
+      "https://github.com/github/lever/blob/a0acf31d730d90248c30237225442bdd991f17b2/skills/brief/SKILL.md#L9"
+    ]
+  },
+  {
+    "source": "catalog check",
+    "code": "path-missing",
+    "location": "skills/brief/SKILL.md:39",
+    "proof": "templates/status-digest.md is the visible text of a working Markdown link to ../../templates/status-digest.md. Its destination is the file supplied with the plugin.",
+    "reported": "'templates/status-digest.md' (in 'templates/status-digest.md') names no file in the skill directory (it exists from the catalog root: the skill works only from a checkout of its repository); add the file or fix the path",
+    "verdict": "false",
+    "source_links": [
+      "https://github.com/github/lever/blob/a0acf31d730d90248c30237225442bdd991f17b2/skills/brief/SKILL.md#L39"
+    ]
+  },
+  {
+    "source": "catalog check",
+    "code": "link-escapes-skill",
+    "location": "skills/cross-model-review/SKILL.md:25",
+    "proof": "../../docs/autonomy.md resolves to docs/autonomy.md in the installed plugin. The documented copy procedure preserves these sibling directories.",
+    "reported": "link '../../docs/autonomy.md' points outside the skill directory; it breaks when the skill is installed alone",
+    "verdict": "info",
+    "source_links": [
+      "https://github.com/github/lever/blob/a0acf31d730d90248c30237225442bdd991f17b2/skills/cross-model-review/SKILL.md#L25"
+    ]
+  },
+  {
+    "source": "catalog check",
+    "code": "link-escapes-skill",
+    "location": "skills/cross-model-review/SKILL.md:61",
+    "proof": "../automate-it/SKILL.md resolves to skills/automate-it/SKILL.md in the installed plugin. The documented copy procedure preserves these sibling directories.",
+    "reported": "link '../automate-it/SKILL.md' points outside the skill directory; it breaks when the skill is installed alone",
+    "verdict": "info",
+    "source_links": [
+      "https://github.com/github/lever/blob/a0acf31d730d90248c30237225442bdd991f17b2/skills/cross-model-review/SKILL.md#L61"
+    ]
+  },
+  {
+    "source": "catalog check",
+    "code": "link-escapes-skill",
+    "location": "skills/experiment-arms/SKILL.md:11",
+    "proof": "../../templates/loop-card.md resolves to templates/loop-card.md in the installed plugin. The documented copy procedure preserves these sibling directories.",
+    "reported": "link '../../templates/loop-card.md' points outside the skill directory; it breaks when the skill is installed alone",
+    "verdict": "info",
+    "source_links": [
+      "https://github.com/github/lever/blob/a0acf31d730d90248c30237225442bdd991f17b2/skills/experiment-arms/SKILL.md#L11"
+    ]
+  },
+  {
+    "source": "catalog check",
+    "code": "link-escapes-skill",
+    "location": "skills/experiment-arms/SKILL.md:47",
+    "proof": "../../templates/ledger.md resolves to templates/ledger.md in the installed plugin. The documented copy procedure preserves these sibling directories.",
+    "reported": "link '../../templates/ledger.md' points outside the skill directory; it breaks when the skill is installed alone",
+    "verdict": "info",
+    "source_links": [
+      "https://github.com/github/lever/blob/a0acf31d730d90248c30237225442bdd991f17b2/skills/experiment-arms/SKILL.md#L47"
+    ]
+  },
+  {
+    "source": "catalog check",
+    "code": "link-escapes-skill",
+    "location": "skills/experiment-arms/SKILL.md:49",
+    "proof": "../../docs/autonomy.md resolves to docs/autonomy.md in the installed plugin. The documented copy procedure preserves these sibling directories.",
+    "reported": "link '../../docs/autonomy.md' points outside the skill directory; it breaks when the skill is installed alone",
+    "verdict": "info",
+    "source_links": [
+      "https://github.com/github/lever/blob/a0acf31d730d90248c30237225442bdd991f17b2/skills/experiment-arms/SKILL.md#L49"
+    ]
+  },
+  {
+    "source": "catalog check",
+    "code": "link-escapes-skill",
+    "location": "skills/experiment-arms/SKILL.md:53",
+    "proof": "../../templates/status-digest.md resolves to templates/status-digest.md in the installed plugin. The documented copy procedure preserves these sibling directories.",
+    "reported": "link '../../templates/status-digest.md' points outside the skill directory; it breaks when the skill is installed alone",
+    "verdict": "info",
+    "source_links": [
+      "https://github.com/github/lever/blob/a0acf31d730d90248c30237225442bdd991f17b2/skills/experiment-arms/SKILL.md#L53"
+    ]
+  },
+  {
+    "source": "catalog check",
+    "code": "path-missing",
+    "location": "skills/experiment-arms/SKILL.md:11",
+    "proof": "templates/loop-card.md is the visible text of a working Markdown link to ../../templates/loop-card.md. Its destination is the file supplied with the plugin.",
+    "reported": "'templates/loop-card.md' (in 'templates/loop-card.md') names no file in the skill directory (it exists from the catalog root: the skill works only from a checkout of its repository); add the file or fix the path",
+    "verdict": "false",
+    "source_links": [
+      "https://github.com/github/lever/blob/a0acf31d730d90248c30237225442bdd991f17b2/skills/experiment-arms/SKILL.md#L11"
+    ]
+  },
+  {
+    "source": "catalog check",
+    "code": "path-missing",
+    "location": "skills/experiment-arms/SKILL.md:47",
+    "proof": "templates/ledger.md is the visible text of a working Markdown link to ../../templates/ledger.md. Its destination is the file supplied with the plugin.",
+    "reported": "'templates/ledger.md' (in 'templates/ledger.md') names no file in the skill directory (it exists from the catalog root: the skill works only from a checkout of its repository); add the file or fix the path",
+    "verdict": "false",
+    "source_links": [
+      "https://github.com/github/lever/blob/a0acf31d730d90248c30237225442bdd991f17b2/skills/experiment-arms/SKILL.md#L47"
+    ]
+  },
+  {
+    "source": "catalog check",
+    "code": "path-missing",
+    "location": "skills/experiment-arms/SKILL.md:53",
+    "proof": "templates/status-digest.md is the visible text of a working Markdown link to ../../templates/status-digest.md. Its destination is the file supplied with the plugin.",
+    "reported": "'templates/status-digest.md' (in 'templates/status-digest.md') names no file in the skill directory (it exists from the catalog root: the skill works only from a checkout of its repository); add the file or fix the path",
+    "verdict": "false",
+    "source_links": [
+      "https://github.com/github/lever/blob/a0acf31d730d90248c30237225442bdd991f17b2/skills/experiment-arms/SKILL.md#L53"
+    ]
+  },
+  {
+    "source": "catalog check",
+    "code": "script-lint",
+    "location": "skills/experiment-arms/SKILL.md",
+    "proof": "The checked-in helpers invoke named git or gh commands as argument lists. Ruff correctly notices subprocesses and PATH lookup. These diagnostics alone do not establish an unsafe input.",
+    "reported": "bundled-script lint: ruff 22 (S607 x11, S603 x10, S311 x1)",
+    "verdict": "info",
+    "source_links": [
+      "https://github.com/github/lever/blob/a0acf31d730d90248c30237225442bdd991f17b2/skills/experiment-arms/SKILL.md"
+    ]
+  },
+  {
+    "source": "catalog check",
+    "code": "description-no-when",
+    "location": "skills/experiment-arms/SKILL.md:4",
+    "proof": "The description names the explicit slash command and the requests that activate this skill.",
+    "reported": "description has no 'when' clause (e.g. 'use when ...'); the model chooses the skill from the description alone",
+    "verdict": "false",
+    "source_links": [
+      "https://github.com/github/lever/blob/a0acf31d730d90248c30237225442bdd991f17b2/skills/experiment-arms/SKILL.md#L4"
+    ]
+  },
+  {
+    "source": "catalog check",
+    "code": "link-escapes-skill",
+    "location": "skills/find-the-loop/SKILL.md:18",
+    "proof": "../../templates/loop-card.md resolves to templates/loop-card.md in the installed plugin. The documented copy procedure preserves these sibling directories.",
+    "reported": "link '../../templates/loop-card.md' points outside the skill directory; it breaks when the skill is installed alone",
+    "verdict": "info",
+    "source_links": [
+      "https://github.com/github/lever/blob/a0acf31d730d90248c30237225442bdd991f17b2/skills/find-the-loop/SKILL.md#L18"
+    ]
+  },
+  {
+    "source": "catalog check",
+    "code": "link-escapes-skill",
+    "location": "skills/find-the-loop/SKILL.md:31",
+    "proof": "../../docs/modes.md resolves to docs/modes.md in the installed plugin. The documented copy procedure preserves these sibling directories.",
+    "reported": "link '../../docs/modes.md' points outside the skill directory; it breaks when the skill is installed alone",
+    "verdict": "info",
+    "source_links": [
+      "https://github.com/github/lever/blob/a0acf31d730d90248c30237225442bdd991f17b2/skills/find-the-loop/SKILL.md#L31"
+    ]
+  },
+  {
+    "source": "catalog check",
+    "code": "link-escapes-skill",
+    "location": "skills/find-the-loop/SKILL.md:51",
+    "proof": "../../docs/autonomy.md resolves to docs/autonomy.md in the installed plugin. The documented copy procedure preserves these sibling directories.",
+    "reported": "link '../../docs/autonomy.md' points outside the skill directory; it breaks when the skill is installed alone",
+    "verdict": "info",
+    "source_links": [
+      "https://github.com/github/lever/blob/a0acf31d730d90248c30237225442bdd991f17b2/skills/find-the-loop/SKILL.md#L51"
+    ]
+  },
+  {
+    "source": "catalog check",
+    "code": "link-escapes-skill",
+    "location": "skills/find-the-loop/SKILL.md:52",
+    "proof": "../../templates/ledger.md resolves to templates/ledger.md in the installed plugin. The documented copy procedure preserves these sibling directories.",
+    "reported": "link '../../templates/ledger.md' points outside the skill directory; it breaks when the skill is installed alone",
+    "verdict": "info",
+    "source_links": [
+      "https://github.com/github/lever/blob/a0acf31d730d90248c30237225442bdd991f17b2/skills/find-the-loop/SKILL.md#L52"
+    ]
+  },
+  {
+    "source": "catalog check",
+    "code": "path-missing",
+    "location": "skills/find-the-loop/SKILL.md:18",
+    "proof": "templates/loop-card.md is the visible text of a working Markdown link to ../../templates/loop-card.md. Its destination is the file supplied with the plugin.",
+    "reported": "'templates/loop-card.md' (in 'templates/loop-card.md') names no file in the skill directory (it exists from the catalog root: the skill works only from a checkout of its repository); add the file or fix the path",
+    "verdict": "false",
+    "source_links": [
+      "https://github.com/github/lever/blob/a0acf31d730d90248c30237225442bdd991f17b2/skills/find-the-loop/SKILL.md#L18"
+    ]
+  },
+  {
+    "source": "catalog check",
+    "code": "path-missing",
+    "location": "skills/find-the-loop/SKILL.md:52",
+    "proof": "templates/ledger.md is the visible text of a working Markdown link to ../../templates/ledger.md. Its destination is the file supplied with the plugin.",
+    "reported": "'templates/ledger.md' (in 'templates/ledger.md') names no file in the skill directory (it exists from the catalog root: the skill works only from a checkout of its repository); add the file or fix the path",
+    "verdict": "false",
+    "source_links": [
+      "https://github.com/github/lever/blob/a0acf31d730d90248c30237225442bdd991f17b2/skills/find-the-loop/SKILL.md#L52"
+    ]
+  },
+  {
+    "source": "catalog check",
+    "code": "link-escapes-skill",
+    "location": "skills/keep-the-pool-full/SKILL.md:60",
+    "proof": "../../docs/autonomy.md resolves to docs/autonomy.md in the installed plugin. The documented copy procedure preserves these sibling directories.",
+    "reported": "link '../../docs/autonomy.md' points outside the skill directory; it breaks when the skill is installed alone",
+    "verdict": "info",
+    "source_links": [
+      "https://github.com/github/lever/blob/a0acf31d730d90248c30237225442bdd991f17b2/skills/keep-the-pool-full/SKILL.md#L60"
+    ]
+  },
+  {
+    "source": "catalog check",
+    "code": "description-no-when",
+    "location": "skills/keep-the-pool-full/SKILL.md:4",
+    "proof": "The description names the explicit slash command and the requests that activate this skill.",
+    "reported": "description has no 'when' clause (e.g. 'use when ...'); the model chooses the skill from the description alone",
+    "verdict": "false",
+    "source_links": [
+      "https://github.com/github/lever/blob/a0acf31d730d90248c30237225442bdd991f17b2/skills/keep-the-pool-full/SKILL.md#L4"
+    ]
+  },
+  {
+    "source": "catalog check",
+    "code": "link-escapes-skill",
+    "location": "skills/landing-plan/SKILL.md:15",
+    "proof": "../experiment-arms/SKILL.md resolves to skills/experiment-arms/SKILL.md in the installed plugin. The documented copy procedure preserves these sibling directories.",
+    "reported": "link '../experiment-arms/SKILL.md' points outside the skill directory; it breaks when the skill is installed alone",
+    "verdict": "info",
+    "source_links": [
+      "https://github.com/github/lever/blob/a0acf31d730d90248c30237225442bdd991f17b2/skills/landing-plan/SKILL.md#L15"
+    ]
+  },
+  {
+    "source": "catalog check",
+    "code": "link-escapes-skill",
+    "location": "skills/landing-plan/SKILL.md:19",
+    "proof": "../pr-shepherd/SKILL.md resolves to skills/pr-shepherd/SKILL.md in the installed plugin. The documented copy procedure preserves these sibling directories.",
+    "reported": "link '../pr-shepherd/SKILL.md' points outside the skill directory; it breaks when the skill is installed alone",
+    "verdict": "info",
+    "source_links": [
+      "https://github.com/github/lever/blob/a0acf31d730d90248c30237225442bdd991f17b2/skills/landing-plan/SKILL.md#L19"
+    ]
+  },
+  {
+    "source": "catalog check",
+    "code": "link-escapes-skill",
+    "location": "skills/landing-plan/SKILL.md:21",
+    "proof": "../../docs/autonomy.md resolves to docs/autonomy.md in the installed plugin. The documented copy procedure preserves these sibling directories.",
+    "reported": "link '../../docs/autonomy.md' points outside the skill directory; it breaks when the skill is installed alone",
+    "verdict": "info",
+    "source_links": [
+      "https://github.com/github/lever/blob/a0acf31d730d90248c30237225442bdd991f17b2/skills/landing-plan/SKILL.md#L21"
+    ]
+  },
+  {
+    "source": "catalog check",
+    "code": "link-escapes-skill",
+    "location": "skills/landing-plan/SKILL.md:43",
+    "proof": "../../templates/handoff.md resolves to templates/handoff.md in the installed plugin. The documented copy procedure preserves these sibling directories.",
+    "reported": "link '../../templates/handoff.md' points outside the skill directory; it breaks when the skill is installed alone",
+    "verdict": "info",
+    "source_links": [
+      "https://github.com/github/lever/blob/a0acf31d730d90248c30237225442bdd991f17b2/skills/landing-plan/SKILL.md#L43"
+    ]
+  },
+  {
+    "source": "catalog check",
+    "code": "link-escapes-skill",
+    "location": "skills/landing-plan/SKILL.md:75",
+    "proof": "../../templates/ledger.md resolves to templates/ledger.md in the installed plugin. The documented copy procedure preserves these sibling directories.",
+    "reported": "link '../../templates/ledger.md' points outside the skill directory; it breaks when the skill is installed alone",
+    "verdict": "info",
+    "source_links": [
+      "https://github.com/github/lever/blob/a0acf31d730d90248c30237225442bdd991f17b2/skills/landing-plan/SKILL.md#L75"
+    ]
+  },
+  {
+    "source": "catalog check",
+    "code": "path-missing",
+    "location": "skills/landing-plan/SKILL.md:43",
+    "proof": "templates/handoff.md is the visible text of a working Markdown link to ../../templates/handoff.md. Its destination is the file supplied with the plugin.",
+    "reported": "'templates/handoff.md' (in 'templates/handoff.md') names no file in the skill directory (it exists from the catalog root: the skill works only from a checkout of its repository); add the file or fix the path",
+    "verdict": "false",
+    "source_links": [
+      "https://github.com/github/lever/blob/a0acf31d730d90248c30237225442bdd991f17b2/skills/landing-plan/SKILL.md#L43"
+    ]
+  },
+  {
+    "source": "catalog check",
+    "code": "script-lint",
+    "location": "skills/landing-plan/SKILL.md",
+    "proof": "The checked-in helpers invoke named git or gh commands as argument lists. Ruff correctly notices subprocesses and PATH lookup. These diagnostics alone do not establish an unsafe input.",
+    "reported": "bundled-script lint: ruff 6 (S603 x3, S607 x3)",
+    "verdict": "info",
+    "source_links": [
+      "https://github.com/github/lever/blob/a0acf31d730d90248c30237225442bdd991f17b2/skills/landing-plan/SKILL.md"
+    ]
+  },
+  {
+    "source": "catalog check",
+    "code": "description-no-when",
+    "location": "skills/landing-plan/SKILL.md:4",
+    "proof": "The description names the explicit slash command and the requests that activate this skill.",
+    "reported": "description has no 'when' clause (e.g. 'use when ...'); the model chooses the skill from the description alone",
+    "verdict": "false",
+    "source_links": [
+      "https://github.com/github/lever/blob/a0acf31d730d90248c30237225442bdd991f17b2/skills/landing-plan/SKILL.md#L4"
+    ]
+  },
+  {
+    "source": "catalog check",
+    "code": "link-escapes-skill",
+    "location": "skills/lever/SKILL.md:44",
+    "proof": "../brief/ resolves to skills/brief in the installed plugin. The documented copy procedure preserves these sibling directories.",
+    "reported": "link '../brief/' points outside the skill directory; it breaks when the skill is installed alone",
+    "verdict": "info",
+    "source_links": [
+      "https://github.com/github/lever/blob/a0acf31d730d90248c30237225442bdd991f17b2/skills/lever/SKILL.md#L44"
+    ]
+  },
+  {
+    "source": "catalog check",
+    "code": "link-escapes-skill",
+    "location": "skills/lever/SKILL.md:45",
+    "proof": "../autonomous-delivery/ resolves to skills/autonomous-delivery in the installed plugin. The documented copy procedure preserves these sibling directories.",
+    "reported": "link '../autonomous-delivery/' points outside the skill directory; it breaks when the skill is installed alone",
+    "verdict": "info",
+    "source_links": [
+      "https://github.com/github/lever/blob/a0acf31d730d90248c30237225442bdd991f17b2/skills/lever/SKILL.md#L45"
+    ]
+  },
+  {
+    "source": "catalog check",
+    "code": "link-escapes-skill",
+    "location": "skills/lever/SKILL.md:46",
+    "proof": "../refactor-pipeline/ resolves to skills/refactor-pipeline in the installed plugin. The documented copy procedure preserves these sibling directories.",
+    "reported": "link '../refactor-pipeline/' points outside the skill directory; it breaks when the skill is installed alone",
+    "verdict": "info",
+    "source_links": [
+      "https://github.com/github/lever/blob/a0acf31d730d90248c30237225442bdd991f17b2/skills/lever/SKILL.md#L46"
+    ]
+  },
+  {
+    "source": "catalog check",
+    "code": "link-escapes-skill",
+    "location": "skills/lever/SKILL.md:47",
+    "proof": "../keep-the-pool-full/ resolves to skills/keep-the-pool-full in the installed plugin. The documented copy procedure preserves these sibling directories.",
+    "reported": "link '../keep-the-pool-full/' points outside the skill directory; it breaks when the skill is installed alone",
+    "verdict": "info",
+    "source_links": [
+      "https://github.com/github/lever/blob/a0acf31d730d90248c30237225442bdd991f17b2/skills/lever/SKILL.md#L47"
+    ]
+  },
+  {
+    "source": "catalog check",
+    "code": "link-escapes-skill",
+    "location": "skills/lever/SKILL.md:48",
+    "proof": "../pr-shepherd/ resolves to skills/pr-shepherd in the installed plugin. The documented copy procedure preserves these sibling directories.",
+    "reported": "link '../pr-shepherd/' points outside the skill directory; it breaks when the skill is installed alone",
+    "verdict": "info",
+    "source_links": [
+      "https://github.com/github/lever/blob/a0acf31d730d90248c30237225442bdd991f17b2/skills/lever/SKILL.md#L48"
+    ]
+  },
+  {
+    "source": "catalog check",
+    "code": "link-escapes-skill",
+    "location": "skills/lever/SKILL.md:49",
+    "proof": "../landing-plan/ resolves to skills/landing-plan in the installed plugin. The documented copy procedure preserves these sibling directories.",
+    "reported": "link '../landing-plan/' points outside the skill directory; it breaks when the skill is installed alone",
+    "verdict": "info",
+    "source_links": [
+      "https://github.com/github/lever/blob/a0acf31d730d90248c30237225442bdd991f17b2/skills/lever/SKILL.md#L49"
+    ]
+  },
+  {
+    "source": "catalog check",
+    "code": "link-escapes-skill",
+    "location": "skills/lever/SKILL.md:50",
+    "proof": "../progress-contract/ resolves to skills/progress-contract in the installed plugin. The documented copy procedure preserves these sibling directories.",
+    "reported": "link '../progress-contract/' points outside the skill directory; it breaks when the skill is installed alone",
+    "verdict": "info",
+    "source_links": [
+      "https://github.com/github/lever/blob/a0acf31d730d90248c30237225442bdd991f17b2/skills/lever/SKILL.md#L50"
+    ]
+  },
+  {
+    "source": "catalog check",
+    "code": "link-escapes-skill",
+    "location": "skills/lever/SKILL.md:51",
+    "proof": "../find-the-loop/ resolves to skills/find-the-loop in the installed plugin. The documented copy procedure preserves these sibling directories.",
+    "reported": "link '../find-the-loop/' points outside the skill directory; it breaks when the skill is installed alone",
+    "verdict": "info",
+    "source_links": [
+      "https://github.com/github/lever/blob/a0acf31d730d90248c30237225442bdd991f17b2/skills/lever/SKILL.md#L51"
+    ]
+  },
+  {
+    "source": "catalog check",
+    "code": "link-escapes-skill",
+    "location": "skills/lever/SKILL.md:52",
+    "proof": "../experiment-arms/ resolves to skills/experiment-arms in the installed plugin. The documented copy procedure preserves these sibling directories.",
+    "reported": "link '../experiment-arms/' points outside the skill directory; it breaks when the skill is installed alone",
+    "verdict": "info",
+    "source_links": [
+      "https://github.com/github/lever/blob/a0acf31d730d90248c30237225442bdd991f17b2/skills/lever/SKILL.md#L52"
+    ]
+  },
+  {
+    "source": "catalog check",
+    "code": "link-escapes-skill",
+    "location": "skills/lever/SKILL.md:53",
+    "proof": "../cross-model-review/ resolves to skills/cross-model-review in the installed plugin. The documented copy procedure preserves these sibling directories.",
+    "reported": "link '../cross-model-review/' points outside the skill directory; it breaks when the skill is installed alone",
+    "verdict": "info",
+    "source_links": [
+      "https://github.com/github/lever/blob/a0acf31d730d90248c30237225442bdd991f17b2/skills/lever/SKILL.md#L53"
+    ]
+  },
+  {
+    "source": "catalog check",
+    "code": "link-escapes-skill",
+    "location": "skills/lever/SKILL.md:54",
+    "proof": "../automate-it/ resolves to skills/automate-it in the installed plugin. The documented copy procedure preserves these sibling directories.",
+    "reported": "link '../automate-it/' points outside the skill directory; it breaks when the skill is installed alone",
+    "verdict": "info",
+    "source_links": [
+      "https://github.com/github/lever/blob/a0acf31d730d90248c30237225442bdd991f17b2/skills/lever/SKILL.md#L54"
+    ]
+  },
+  {
+    "source": "catalog check",
+    "code": "link-escapes-skill",
+    "location": "skills/lever/SKILL.md:55",
+    "proof": "../run-health-review/ resolves to skills/run-health-review in the installed plugin. The documented copy procedure preserves these sibling directories.",
+    "reported": "link '../run-health-review/' points outside the skill directory; it breaks when the skill is installed alone",
+    "verdict": "info",
+    "source_links": [
+      "https://github.com/github/lever/blob/a0acf31d730d90248c30237225442bdd991f17b2/skills/lever/SKILL.md#L55"
+    ]
+  },
+  {
+    "source": "catalog check",
+    "code": "link-escapes-skill",
+    "location": "skills/lever/SKILL.md:56",
+    "proof": "../prompt-mirror/ resolves to skills/prompt-mirror in the installed plugin. The documented copy procedure preserves these sibling directories.",
+    "reported": "link '../prompt-mirror/' points outside the skill directory; it breaks when the skill is installed alone",
+    "verdict": "info",
+    "source_links": [
+      "https://github.com/github/lever/blob/a0acf31d730d90248c30237225442bdd991f17b2/skills/lever/SKILL.md#L56"
+    ]
+  },
+  {
+    "source": "catalog check",
+    "code": "link-escapes-skill",
+    "location": "skills/lever/SKILL.md:57",
+    "proof": "../steer-once/ resolves to skills/steer-once in the installed plugin. The documented copy procedure preserves these sibling directories.",
+    "reported": "link '../steer-once/' points outside the skill directory; it breaks when the skill is installed alone",
+    "verdict": "info",
+    "source_links": [
+      "https://github.com/github/lever/blob/a0acf31d730d90248c30237225442bdd991f17b2/skills/lever/SKILL.md#L57"
+    ]
+  },
+  {
+    "source": "catalog check",
+    "code": "link-escapes-skill",
+    "location": "skills/lever/SKILL.md:58",
+    "proof": "../autonomy-dial/ resolves to skills/autonomy-dial in the installed plugin. The documented copy procedure preserves these sibling directories.",
+    "reported": "link '../autonomy-dial/' points outside the skill directory; it breaks when the skill is installed alone",
+    "verdict": "info",
+    "source_links": [
+      "https://github.com/github/lever/blob/a0acf31d730d90248c30237225442bdd991f17b2/skills/lever/SKILL.md#L58"
+    ]
+  },
+  {
+    "source": "catalog check",
+    "code": "link-escapes-skill",
+    "location": "skills/lever/SKILL.md:59",
+    "proof": "../../docs/spend.md resolves to docs/spend.md in the installed plugin. The documented copy procedure preserves these sibling directories.",
+    "reported": "link '../../docs/spend.md' points outside the skill directory; it breaks when the skill is installed alone",
+    "verdict": "info",
+    "source_links": [
+      "https://github.com/github/lever/blob/a0acf31d730d90248c30237225442bdd991f17b2/skills/lever/SKILL.md#L59"
+    ]
+  },
+  {
+    "source": "catalog check",
+    "code": "link-escapes-skill",
+    "location": "skills/lever/SKILL.md:88",
+    "proof": "../../config/personal.example.yml resolves to config/personal.example.yml in the installed plugin. The documented copy procedure preserves these sibling directories.",
+    "reported": "link '../../config/personal.example.yml' points outside the skill directory; it breaks when the skill is installed alone",
+    "verdict": "info",
+    "source_links": [
+      "https://github.com/github/lever/blob/a0acf31d730d90248c30237225442bdd991f17b2/skills/lever/SKILL.md#L88"
+    ]
+  },
+  {
+    "source": "catalog check",
+    "code": "link-escapes-skill",
+    "location": "skills/lever/SKILL.md:92",
+    "proof": "../../config/autonomy.example.yml resolves to config/autonomy.example.yml in the installed plugin. The documented copy procedure preserves these sibling directories.",
+    "reported": "link '../../config/autonomy.example.yml' points outside the skill directory; it breaks when the skill is installed alone",
+    "verdict": "info",
+    "source_links": [
+      "https://github.com/github/lever/blob/a0acf31d730d90248c30237225442bdd991f17b2/skills/lever/SKILL.md#L92"
+    ]
+  },
+  {
+    "source": "catalog check",
+    "code": "link-escapes-skill",
+    "location": "skills/lever/SKILL.md:111",
+    "proof": "../../docs/tracking.md resolves to docs/tracking.md in the installed plugin. The documented copy procedure preserves these sibling directories.",
+    "reported": "link '../../docs/tracking.md' points outside the skill directory; it breaks when the skill is installed alone",
+    "verdict": "info",
+    "source_links": [
+      "https://github.com/github/lever/blob/a0acf31d730d90248c30237225442bdd991f17b2/skills/lever/SKILL.md#L111"
+    ]
+  },
+  {
+    "source": "catalog check",
+    "code": "link-escapes-skill",
+    "location": "skills/lever/SKILL.md:125",
+    "proof": "../../docs/examples.md resolves to docs/examples.md in the installed plugin. The documented copy procedure preserves these sibling directories.",
+    "reported": "link '../../docs/examples.md' points outside the skill directory; it breaks when the skill is installed alone",
+    "verdict": "info",
+    "source_links": [
+      "https://github.com/github/lever/blob/a0acf31d730d90248c30237225442bdd991f17b2/skills/lever/SKILL.md#L125"
+    ]
+  },
+  {
+    "source": "catalog check",
+    "code": "link-escapes-skill",
+    "location": "skills/pr-shepherd/SKILL.md:11",
+    "proof": "../../automations/pr-shepherd/ resolves to automations/pr-shepherd in the installed plugin. The documented copy procedure preserves these sibling directories.",
+    "reported": "link '../../automations/pr-shepherd/' points outside the skill directory; it breaks when the skill is installed alone",
+    "verdict": "info",
+    "source_links": [
+      "https://github.com/github/lever/blob/a0acf31d730d90248c30237225442bdd991f17b2/skills/pr-shepherd/SKILL.md#L11"
+    ]
+  },
+  {
+    "source": "catalog check",
+    "code": "link-escapes-skill",
+    "location": "skills/pr-shepherd/SKILL.md:17",
+    "proof": "../autonomous-delivery/SKILL.md resolves to skills/autonomous-delivery/SKILL.md in the installed plugin. The documented copy procedure preserves these sibling directories.",
+    "reported": "link '../autonomous-delivery/SKILL.md' points outside the skill directory; it breaks when the skill is installed alone",
+    "verdict": "info",
+    "source_links": [
+      "https://github.com/github/lever/blob/a0acf31d730d90248c30237225442bdd991f17b2/skills/pr-shepherd/SKILL.md#L17"
+    ]
+  },
+  {
+    "source": "catalog check",
+    "code": "link-escapes-skill",
+    "location": "skills/pr-shepherd/SKILL.md:20",
+    "proof": "../landing-plan/SKILL.md resolves to skills/landing-plan/SKILL.md in the installed plugin. The documented copy procedure preserves these sibling directories.",
+    "reported": "link '../landing-plan/SKILL.md' points outside the skill directory; it breaks when the skill is installed alone",
+    "verdict": "info",
+    "source_links": [
+      "https://github.com/github/lever/blob/a0acf31d730d90248c30237225442bdd991f17b2/skills/pr-shepherd/SKILL.md#L20"
+    ]
+  },
+  {
+    "source": "catalog check",
+    "code": "link-escapes-skill",
+    "location": "skills/pr-shepherd/SKILL.md:26",
+    "proof": "../../docs/autonomy.md resolves to docs/autonomy.md in the installed plugin. The documented copy procedure preserves these sibling directories.",
+    "reported": "link '../../docs/autonomy.md' points outside the skill directory; it breaks when the skill is installed alone",
+    "verdict": "info",
+    "source_links": [
+      "https://github.com/github/lever/blob/a0acf31d730d90248c30237225442bdd991f17b2/skills/pr-shepherd/SKILL.md#L26"
+    ]
+  },
+  {
+    "source": "catalog check",
+    "code": "link-escapes-skill",
+    "location": "skills/pr-shepherd/SKILL.md:26",
+    "proof": "../autonomy-dial/SKILL.md resolves to skills/autonomy-dial/SKILL.md in the installed plugin. The documented copy procedure preserves these sibling directories.",
+    "reported": "link '../autonomy-dial/SKILL.md' points outside the skill directory; it breaks when the skill is installed alone",
+    "verdict": "info",
+    "source_links": [
+      "https://github.com/github/lever/blob/a0acf31d730d90248c30237225442bdd991f17b2/skills/pr-shepherd/SKILL.md#L26"
+    ]
+  },
+  {
+    "source": "catalog check",
+    "code": "link-escapes-skill",
+    "location": "skills/pr-shepherd/SKILL.md:51",
+    "proof": "../../templates/handoff.md resolves to templates/handoff.md in the installed plugin. The documented copy procedure preserves these sibling directories.",
+    "reported": "link '../../templates/handoff.md' points outside the skill directory; it breaks when the skill is installed alone",
+    "verdict": "info",
+    "source_links": [
+      "https://github.com/github/lever/blob/a0acf31d730d90248c30237225442bdd991f17b2/skills/pr-shepherd/SKILL.md#L51"
+    ]
+  },
+  {
+    "source": "catalog check",
+    "code": "link-escapes-skill",
+    "location": "skills/pr-shepherd/SKILL.md:77",
+    "proof": "../../templates/ledger.md resolves to templates/ledger.md in the installed plugin. The documented copy procedure preserves these sibling directories.",
+    "reported": "link '../../templates/ledger.md' points outside the skill directory; it breaks when the skill is installed alone",
+    "verdict": "info",
+    "source_links": [
+      "https://github.com/github/lever/blob/a0acf31d730d90248c30237225442bdd991f17b2/skills/pr-shepherd/SKILL.md#L77"
+    ]
+  },
+  {
+    "source": "catalog check",
+    "code": "link-escapes-skill",
+    "location": "skills/pr-shepherd/SKILL.md:80",
+    "proof": "../progress-contract/SKILL.md resolves to skills/progress-contract/SKILL.md in the installed plugin. The documented copy procedure preserves these sibling directories.",
+    "reported": "link '../progress-contract/SKILL.md' points outside the skill directory; it breaks when the skill is installed alone",
+    "verdict": "info",
+    "source_links": [
+      "https://github.com/github/lever/blob/a0acf31d730d90248c30237225442bdd991f17b2/skills/pr-shepherd/SKILL.md#L80"
+    ]
+  },
+  {
+    "source": "catalog check",
+    "code": "path-missing",
+    "location": "skills/pr-shepherd/SKILL.md:51",
+    "proof": "templates/handoff.md is the visible text of a working Markdown link to ../../templates/handoff.md. Its destination is the file supplied with the plugin.",
+    "reported": "'templates/handoff.md' (in 'templates/handoff.md') names no file in the skill directory (it exists from the catalog root: the skill works only from a checkout of its repository); add the file or fix the path",
+    "verdict": "false",
+    "source_links": [
+      "https://github.com/github/lever/blob/a0acf31d730d90248c30237225442bdd991f17b2/skills/pr-shepherd/SKILL.md#L51"
+    ]
+  },
+  {
+    "source": "catalog check",
+    "code": "path-missing",
+    "location": "skills/pr-shepherd/SKILL.md:77",
+    "proof": "templates/ledger.md is the visible text of a working Markdown link to ../../templates/ledger.md. Its destination is the file supplied with the plugin.",
+    "reported": "'templates/ledger.md' (in 'templates/ledger.md') names no file in the skill directory (it exists from the catalog root: the skill works only from a checkout of its repository); add the file or fix the path",
+    "verdict": "false",
+    "source_links": [
+      "https://github.com/github/lever/blob/a0acf31d730d90248c30237225442bdd991f17b2/skills/pr-shepherd/SKILL.md#L77"
+    ]
+  },
+  {
+    "source": "catalog check",
+    "code": "link-escapes-skill",
+    "location": "skills/progress-contract/SKILL.md:9",
+    "proof": "../../templates/status-digest.md resolves to templates/status-digest.md in the installed plugin. The documented copy procedure preserves these sibling directories.",
+    "reported": "link '../../templates/status-digest.md' points outside the skill directory; it breaks when the skill is installed alone",
+    "verdict": "info",
+    "source_links": [
+      "https://github.com/github/lever/blob/a0acf31d730d90248c30237225442bdd991f17b2/skills/progress-contract/SKILL.md#L9"
+    ]
+  },
+  {
+    "source": "catalog check",
+    "code": "link-escapes-skill",
+    "location": "skills/progress-contract/SKILL.md:36",
+    "proof": "../../docs/tracking.md resolves to docs/tracking.md in the installed plugin. The documented copy procedure preserves these sibling directories.",
+    "reported": "link '../../docs/tracking.md' points outside the skill directory; it breaks when the skill is installed alone",
+    "verdict": "info",
+    "source_links": [
+      "https://github.com/github/lever/blob/a0acf31d730d90248c30237225442bdd991f17b2/skills/progress-contract/SKILL.md#L36"
+    ]
+  },
+  {
+    "source": "catalog check",
+    "code": "link-escapes-skill",
+    "location": "skills/progress-contract/SKILL.md:62",
+    "proof": "../autonomous-delivery/SKILL.md resolves to skills/autonomous-delivery/SKILL.md in the installed plugin. The documented copy procedure preserves these sibling directories.",
+    "reported": "link '../autonomous-delivery/SKILL.md' points outside the skill directory; it breaks when the skill is installed alone",
+    "verdict": "info",
+    "source_links": [
+      "https://github.com/github/lever/blob/a0acf31d730d90248c30237225442bdd991f17b2/skills/progress-contract/SKILL.md#L62"
+    ]
+  },
+  {
+    "source": "catalog check",
+    "code": "path-missing",
+    "location": "skills/progress-contract/SKILL.md:9",
+    "proof": "templates/status-digest.md is the visible text of a working Markdown link to ../../templates/status-digest.md. Its destination is the file supplied with the plugin.",
+    "reported": "'templates/status-digest.md' (in 'templates/status-digest.md') names no file in the skill directory (it exists from the catalog root: the skill works only from a checkout of its repository); add the file or fix the path",
+    "verdict": "false",
+    "source_links": [
+      "https://github.com/github/lever/blob/a0acf31d730d90248c30237225442bdd991f17b2/skills/progress-contract/SKILL.md#L9"
+    ]
+  },
+  {
+    "source": "catalog check",
+    "code": "link-escapes-skill",
+    "location": "skills/prompt-mirror/SKILL.md:9",
+    "proof": "../steer-once/SKILL.md resolves to skills/steer-once/SKILL.md in the installed plugin. The documented copy procedure preserves these sibling directories.",
+    "reported": "link '../steer-once/SKILL.md' points outside the skill directory; it breaks when the skill is installed alone",
+    "verdict": "info",
+    "source_links": [
+      "https://github.com/github/lever/blob/a0acf31d730d90248c30237225442bdd991f17b2/skills/prompt-mirror/SKILL.md#L9"
+    ]
+  },
+  {
+    "source": "catalog check",
+    "code": "link-escapes-skill",
+    "location": "skills/prompt-mirror/SKILL.md:79",
+    "proof": "../progress-contract/SKILL.md resolves to skills/progress-contract/SKILL.md in the installed plugin. The documented copy procedure preserves these sibling directories.",
+    "reported": "link '../progress-contract/SKILL.md' points outside the skill directory; it breaks when the skill is installed alone",
+    "verdict": "info",
+    "source_links": [
+      "https://github.com/github/lever/blob/a0acf31d730d90248c30237225442bdd991f17b2/skills/prompt-mirror/SKILL.md#L79"
+    ]
+  },
+  {
+    "source": "catalog check",
+    "code": "link-escapes-skill",
+    "location": "skills/prompt-mirror/SKILL.md:79",
+    "proof": "../brief/SKILL.md resolves to skills/brief/SKILL.md in the installed plugin. The documented copy procedure preserves these sibling directories.",
+    "reported": "link '../brief/SKILL.md' points outside the skill directory; it breaks when the skill is installed alone",
+    "verdict": "info",
+    "source_links": [
+      "https://github.com/github/lever/blob/a0acf31d730d90248c30237225442bdd991f17b2/skills/prompt-mirror/SKILL.md#L79"
+    ]
+  },
+  {
+    "source": "catalog check",
+    "code": "link-escapes-skill",
+    "location": "skills/prompt-mirror/SKILL.md:79",
+    "proof": "../find-the-loop/SKILL.md resolves to skills/find-the-loop/SKILL.md in the installed plugin. The documented copy procedure preserves these sibling directories.",
+    "reported": "link '../find-the-loop/SKILL.md' points outside the skill directory; it breaks when the skill is installed alone",
+    "verdict": "info",
+    "source_links": [
+      "https://github.com/github/lever/blob/a0acf31d730d90248c30237225442bdd991f17b2/skills/prompt-mirror/SKILL.md#L79"
+    ]
+  },
+  {
+    "source": "catalog check",
+    "code": "link-escapes-skill",
+    "location": "skills/prompt-mirror/SKILL.md:79",
+    "proof": "../automate-it/SKILL.md resolves to skills/automate-it/SKILL.md in the installed plugin. The documented copy procedure preserves these sibling directories.",
+    "reported": "link '../automate-it/SKILL.md' points outside the skill directory; it breaks when the skill is installed alone",
+    "verdict": "info",
+    "source_links": [
+      "https://github.com/github/lever/blob/a0acf31d730d90248c30237225442bdd991f17b2/skills/prompt-mirror/SKILL.md#L79"
+    ]
+  },
+  {
+    "source": "catalog check",
+    "code": "script-lint",
+    "location": "skills/prompt-mirror/SKILL.md",
+    "proof": "Ruff flags construction of a SQL string. The column expressions are chosen from fixed constants, and the date is bound as a parameter (mine_sessions.py lines 373\u2013380).",
+    "reported": "bundled-script lint: ruff 1 (S608 x1)",
+    "verdict": "false",
+    "source_links": [
+      "https://github.com/github/lever/blob/a0acf31d730d90248c30237225442bdd991f17b2/skills/prompt-mirror/SKILL.md"
+    ]
+  },
+  {
+    "source": "catalog check",
+    "code": "description-no-when",
+    "location": "skills/prompt-mirror/SKILL.md:4",
+    "proof": "The description names the explicit slash command and the requests that activate this skill.",
+    "reported": "description has no 'when' clause (e.g. 'use when ...'); the model chooses the skill from the description alone",
+    "verdict": "false",
+    "source_links": [
+      "https://github.com/github/lever/blob/a0acf31d730d90248c30237225442bdd991f17b2/skills/prompt-mirror/SKILL.md#L4"
+    ]
+  },
+  {
+    "source": "catalog check",
+    "code": "link-escapes-skill",
+    "location": "skills/refactor-pipeline/SKILL.md:30",
+    "proof": "../brief/SKILL.md resolves to skills/brief/SKILL.md in the installed plugin. The documented copy procedure preserves these sibling directories.",
+    "reported": "link '../brief/SKILL.md' points outside the skill directory; it breaks when the skill is installed alone",
+    "verdict": "info",
+    "source_links": [
+      "https://github.com/github/lever/blob/a0acf31d730d90248c30237225442bdd991f17b2/skills/refactor-pipeline/SKILL.md#L30"
+    ]
+  },
+  {
+    "source": "catalog check",
+    "code": "link-escapes-skill",
+    "location": "skills/refactor-pipeline/SKILL.md:30",
+    "proof": "../autonomous-delivery/SKILL.md resolves to skills/autonomous-delivery/SKILL.md in the installed plugin. The documented copy procedure preserves these sibling directories.",
+    "reported": "link '../autonomous-delivery/SKILL.md' points outside the skill directory; it breaks when the skill is installed alone",
+    "verdict": "info",
+    "source_links": [
+      "https://github.com/github/lever/blob/a0acf31d730d90248c30237225442bdd991f17b2/skills/refactor-pipeline/SKILL.md#L30"
+    ]
+  },
+  {
+    "source": "catalog check",
+    "code": "link-escapes-skill",
+    "location": "skills/refactor-pipeline/SKILL.md:31",
+    "proof": "../find-the-loop/SKILL.md resolves to skills/find-the-loop/SKILL.md in the installed plugin. The documented copy procedure preserves these sibling directories.",
+    "reported": "link '../find-the-loop/SKILL.md' points outside the skill directory; it breaks when the skill is installed alone",
+    "verdict": "info",
+    "source_links": [
+      "https://github.com/github/lever/blob/a0acf31d730d90248c30237225442bdd991f17b2/skills/refactor-pipeline/SKILL.md#L31"
+    ]
+  },
+  {
+    "source": "catalog check",
+    "code": "link-escapes-skill",
+    "location": "skills/refactor-pipeline/SKILL.md:31",
+    "proof": "../experiment-arms/SKILL.md resolves to skills/experiment-arms/SKILL.md in the installed plugin. The documented copy procedure preserves these sibling directories.",
+    "reported": "link '../experiment-arms/SKILL.md' points outside the skill directory; it breaks when the skill is installed alone",
+    "verdict": "info",
+    "source_links": [
+      "https://github.com/github/lever/blob/a0acf31d730d90248c30237225442bdd991f17b2/skills/refactor-pipeline/SKILL.md#L31"
+    ]
+  },
+  {
+    "source": "catalog check",
+    "code": "link-escapes-skill",
+    "location": "skills/refactor-pipeline/SKILL.md:32",
+    "proof": "../pr-shepherd/SKILL.md resolves to skills/pr-shepherd/SKILL.md in the installed plugin. The documented copy procedure preserves these sibling directories.",
+    "reported": "link '../pr-shepherd/SKILL.md' points outside the skill directory; it breaks when the skill is installed alone",
+    "verdict": "info",
+    "source_links": [
+      "https://github.com/github/lever/blob/a0acf31d730d90248c30237225442bdd991f17b2/skills/refactor-pipeline/SKILL.md#L32"
+    ]
+  },
+  {
+    "source": "catalog check",
+    "code": "link-escapes-skill",
+    "location": "skills/refactor-pipeline/SKILL.md:82",
+    "proof": "../../docs/autonomy.md resolves to docs/autonomy.md in the installed plugin. The documented copy procedure preserves these sibling directories.",
+    "reported": "link '../../docs/autonomy.md' points outside the skill directory; it breaks when the skill is installed alone",
+    "verdict": "info",
+    "source_links": [
+      "https://github.com/github/lever/blob/a0acf31d730d90248c30237225442bdd991f17b2/skills/refactor-pipeline/SKILL.md#L82"
+    ]
+  },
+  {
+    "source": "catalog check",
+    "code": "link-escapes-skill",
+    "location": "skills/refactor-pipeline/SKILL.md:83",
+    "proof": "../steer-once/SKILL.md resolves to skills/steer-once/SKILL.md in the installed plugin. The documented copy procedure preserves these sibling directories.",
+    "reported": "link '../steer-once/SKILL.md' points outside the skill directory; it breaks when the skill is installed alone",
+    "verdict": "info",
+    "source_links": [
+      "https://github.com/github/lever/blob/a0acf31d730d90248c30237225442bdd991f17b2/skills/refactor-pipeline/SKILL.md#L83"
+    ]
+  },
+  {
+    "source": "catalog check",
+    "code": "link-escapes-skill",
+    "location": "skills/refactor-pipeline/SKILL.md:92",
+    "proof": "../automate-it/SKILL.md resolves to skills/automate-it/SKILL.md in the installed plugin. The documented copy procedure preserves these sibling directories.",
+    "reported": "link '../automate-it/SKILL.md' points outside the skill directory; it breaks when the skill is installed alone",
+    "verdict": "info",
+    "source_links": [
+      "https://github.com/github/lever/blob/a0acf31d730d90248c30237225442bdd991f17b2/skills/refactor-pipeline/SKILL.md#L92"
+    ]
+  },
+  {
+    "source": "catalog check",
+    "code": "description-no-when",
+    "location": "skills/refactor-pipeline/SKILL.md:4",
+    "proof": "The description names the explicit slash command and the requests that activate this skill.",
+    "reported": "description has no 'when' clause (e.g. 'use when ...'); the model chooses the skill from the description alone",
+    "verdict": "false",
+    "source_links": [
+      "https://github.com/github/lever/blob/a0acf31d730d90248c30237225442bdd991f17b2/skills/refactor-pipeline/SKILL.md#L4"
+    ]
+  },
+  {
+    "source": "catalog check",
+    "code": "link-escapes-skill",
+    "location": "skills/run-health-review/SKILL.md:85",
+    "proof": "../../docs/autonomy.md resolves to docs/autonomy.md in the installed plugin. The documented copy procedure preserves these sibling directories.",
+    "reported": "link '../../docs/autonomy.md' points outside the skill directory; it breaks when the skill is installed alone",
+    "verdict": "info",
+    "source_links": [
+      "https://github.com/github/lever/blob/a0acf31d730d90248c30237225442bdd991f17b2/skills/run-health-review/SKILL.md#L85"
+    ]
+  },
+  {
+    "source": "catalog check",
+    "code": "link-escapes-skill",
+    "location": "skills/run-health-review/SKILL.md:95",
+    "proof": "../../automations/automation-health/README.md resolves to automations/automation-health/README.md in the installed plugin. The documented copy procedure preserves these sibling directories.",
+    "reported": "link '../../automations/automation-health/README.md' points outside the skill directory; it breaks when the skill is installed alone",
+    "verdict": "info",
+    "source_links": [
+      "https://github.com/github/lever/blob/a0acf31d730d90248c30237225442bdd991f17b2/skills/run-health-review/SKILL.md#L95"
+    ]
+  },
+  {
+    "source": "catalog check",
+    "code": "link-escapes-skill",
+    "location": "skills/steer-once/SKILL.md:29",
+    "proof": "../prompt-mirror/SKILL.md resolves to skills/prompt-mirror/SKILL.md in the installed plugin. The documented copy procedure preserves these sibling directories.",
+    "reported": "link '../prompt-mirror/SKILL.md' points outside the skill directory; it breaks when the skill is installed alone",
+    "verdict": "info",
+    "source_links": [
+      "https://github.com/github/lever/blob/a0acf31d730d90248c30237225442bdd991f17b2/skills/steer-once/SKILL.md#L29"
+    ]
+  },
+  {
+    "source": "catalog check",
+    "code": "link-escapes-skill",
+    "location": "skills/steer-once/SKILL.md:37",
+    "proof": "../../docs/autonomy.md resolves to docs/autonomy.md in the installed plugin. The documented copy procedure preserves these sibling directories.",
+    "reported": "link '../../docs/autonomy.md' points outside the skill directory; it breaks when the skill is installed alone",
+    "verdict": "info",
+    "source_links": [
+      "https://github.com/github/lever/blob/a0acf31d730d90248c30237225442bdd991f17b2/skills/steer-once/SKILL.md#L37"
+    ]
+  },
+  {
+    "source": "catalog check",
+    "code": "link-escapes-skill",
+    "location": "skills/steer-once/SKILL.md:68",
+    "proof": "../automate-it/SKILL.md resolves to skills/automate-it/SKILL.md in the installed plugin. The documented copy procedure preserves these sibling directories.",
+    "reported": "link '../automate-it/SKILL.md' points outside the skill directory; it breaks when the skill is installed alone",
+    "verdict": "info",
+    "source_links": [
+      "https://github.com/github/lever/blob/a0acf31d730d90248c30237225442bdd991f17b2/skills/steer-once/SKILL.md#L68"
+    ]
+  },
+  {
+    "source": "catalog check",
+    "code": "link-escapes-skill",
+    "location": "skills/steer-once/SKILL.md:114",
+    "proof": "../../templates/ledger.md resolves to templates/ledger.md in the installed plugin. The documented copy procedure preserves these sibling directories.",
+    "reported": "link '../../templates/ledger.md' points outside the skill directory; it breaks when the skill is installed alone",
+    "verdict": "info",
+    "source_links": [
+      "https://github.com/github/lever/blob/a0acf31d730d90248c30237225442bdd991f17b2/skills/steer-once/SKILL.md#L114"
+    ]
+  },
+  {
+    "source": "catalog check",
+    "code": "path-missing",
+    "location": "skills/steer-once/SKILL.md:114",
+    "proof": "templates/ledger.md is the visible text of a working Markdown link to ../../templates/ledger.md. Its destination is the file supplied with the plugin.",
+    "reported": "'templates/ledger.md' (in 'templates/ledger.md') names no file in the skill directory (it exists from the catalog root: the skill works only from a checkout of its repository); add the file or fix the path",
+    "verdict": "false",
+    "source_links": [
+      "https://github.com/github/lever/blob/a0acf31d730d90248c30237225442bdd991f17b2/skills/steer-once/SKILL.md#L114"
+    ]
+  }
+]

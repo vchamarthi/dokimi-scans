@@ -1,0 +1,21 @@
+usage: dokimi skill novelty view [-h] --novelty NOVELTY --atoms ATOMS
+                                 [--atom-verdicts FILE] [--atom-labels FILE]
+                                 [--format {html,md}] [--out OUT]
+
+options:
+  -h, --help            show this help message and exit
+  --novelty NOVELTY     novelty.json from `skill novelty analyze`
+  --atoms ATOMS         atoms.json from `skill novelty atoms`, or the <out
+                        stem>.atoms.json `skill novelty analyze` writes beside
+                        novelty.json (the one to pass with --atom-verdicts)
+  --atom-verdicts FILE  <out stem>.atom_verdicts.json written beside
+                        novelty.json by `skill novelty analyze`: colours spans
+                        by the measured outcome and category of each atom.
+                        Refused when it is another analysis's or names atoms
+                        --atoms does not hold
+  --atom-labels FILE    Your labels per atom, JSON lines or CSV (.csv) with
+                        skill, atom_id and label columns; joined to --atom-
+                        verdicts, prints the known and new shares per label.
+                        Nothing is written back
+  --format {html,md}
+  --out OUT

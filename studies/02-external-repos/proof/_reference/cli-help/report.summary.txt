@@ -1,0 +1,16 @@
+usage: dokimi report summary [-h] [--format {markdown,json,annotations,sarif}]
+                             [--out OUT]
+                             PATH [PATH ...]
+
+positional arguments:
+  PATH                  cli_output.v1 files, or directories whose *.json files
+                        are read
+
+options:
+  -h, --help            show this help message and exit
+  --format {markdown,json,annotations,sarif}
+                        markdown (job summary, PR comment, terminal), json,
+                        annotations (::error/::warning lines), or sarif (SARIF
+                        2.1.0 for code scanning in GitHub, Azure DevOps,
+                        GitLab, Jenkins)
+  --out OUT             Write to this file instead of stdout

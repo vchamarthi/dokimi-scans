@@ -1,0 +1,32 @@
+{
+  "source": "981b02c0c44058b595f3b4180002c3ae3c806d40",
+  "dokimi": "f2fe6c0e3153a6c350942d2403086a2073713cc7",
+  "cwd": "/tmp/source/dokimi",
+  "commands": [
+    {
+      "check": "provenance",
+      "argv": [
+        "python",
+        "cli.py",
+        "catalog",
+        "provenance",
+        "--root",
+        "/tmp/task5/openai__plugins",
+        "--upstream",
+        "/tmp/task5/NVIDIA__skills",
+        "--upstream",
+        "/tmp/task5/cloudflare__skills",
+        "--upstream",
+        "/tmp/task5/vercel-labs__agent-skills",
+        "--upstream",
+        "/tmp/task5/stripe__ai",
+        "--upstream",
+        "/tmp/task5/openai__skills",
+        "--format",
+        "json"
+      ],
+      "exit": 0,
+      "seconds": 1.535
+    }
+  ]
+}

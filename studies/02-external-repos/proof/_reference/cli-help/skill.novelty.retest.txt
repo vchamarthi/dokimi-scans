@@ -1,0 +1,15 @@
+usage: dokimi skill novelty retest [-h] --baseline BASELINE --retest RETEST
+                                   [--scoring {lenient,strict}]
+                                   [--out-dir OUT_DIR]
+
+options:
+  -h, --help            show this help message and exit
+  --baseline BASELINE   The baseline: a directory of `skill novelty analyze`
+                        output, or one file, read whatever its name. In a
+                        directory only files named novelty.json are read (not
+                        an --out-json under another name)
+  --retest RETEST       The retest: same items, another --seed, a fresh
+                        --cache-dir, and no DOKIMI_RESPONSE_CACHE replay (a
+                        replayed call warns)
+  --scoring {lenient,strict}
+  --out-dir OUT_DIR     Write retest.json and retest.md here

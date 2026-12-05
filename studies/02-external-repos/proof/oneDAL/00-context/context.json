@@ -1,0 +1,162 @@
+{
+ "repo": "oneDAL",
+ "upstream": "uxlfoundation/oneDAL",
+ "pinned_sha": "6d2983bd5f11c93dff3bf579a73eb7449e1191ae",
+ "pinned_date": "2026-12-01T16:30:01+01:00",
+ "tracked_files": 4122,
+ "top_extensions": [
+  [
+   ".cpp",
+   1615
+  ],
+  [
+   ".hpp",
+   712
+  ],
+  [
+   ".h",
+   628
+  ],
+  [
+   ".rst",
+   362
+  ],
+  [
+   "(none)",
+   190
+  ],
+  [
+   ".i",
+   156
+  ],
+  [
+   ".csv",
+   113
+  ],
+  [
+   ".png",
+   77
+  ],
+  [
+   ".bzl",
+   35
+  ],
+  [
+   ".md",
+   29
+  ]
+ ],
+ "test_files": 344,
+ "ci_workflows": [
+  ".github/workflows/check-intel-urls.yml",
+  ".github/workflows/ci-aarch64.yml",
+  ".github/workflows/ci-conda-recipe.yml",
+  ".github/workflows/ci-win.yml",
+  ".github/workflows/ci.yml",
+  ".github/workflows/codeql.yml",
+  ".github/workflows/comment-blocks.yml",
+  ".github/workflows/coverity.yml",
+  ".github/workflows/docker-validation-ci.yml",
+  ".github/workflows/docker-validation-nightly.yml",
+  ".github/workflows/docs-release.yml",
+  ".github/workflows/label-enforcement.yml",
+  ".github/workflows/nightly-build.yml",
+  ".github/workflows/nightly-test.yml",
+  ".github/workflows/openssf-scorecard.yml",
+  ".github/workflows/pr-checklist.yml",
+  ".github/workflows/relock-conda.yml",
+  ".github/workflows/renovate-validation.yml",
+  ".github/workflows/skywalking-eyes.yml",
+  ".github/workflows/slack-pr-notification.yml"
+ ],
+ "build_files": [
+  "MODULE.bazel",
+  "docs/Makefile",
+  "makefile"
+ ],
+ "guidance_files": [
+  {
+   "path": ".ci/AGENTS.md",
+   "bytes": 2973,
+   "sha256": "adcc1482bb3d45c02a71b9ca5ba39cd3fb6cc52b793e0e20ea6b3291866ff3ca",
+   "is_symlink": false
+  },
+  {
+   "path": ".github/AGENTS.md",
+   "bytes": 924,
+   "sha256": "d9d837df9789c2fe3c8210114ed9dbbc430ba5a51e512c24ab8fd644fb1abf46",
+   "is_symlink": false
+  },
+  {
+   "path": "AGENTS.md",
+   "bytes": 6211,
+   "sha256": "b60b3393f47a422ff41626a1d0dcab6196295ef4d830e8e0621ba09f81124ac9",
+   "is_symlink": false
+  },
+  {
+   "path": "cpp/AGENTS.md",
+   "bytes": 4781,
+   "sha256": "fc78b9a23bea00ffb087fff8d7ac92de4b61c4456e873be8f485900c7b2c3130",
+   "is_symlink": false
+  },
+  {
+   "path": "cpp/daal/AGENTS.md",
+   "bytes": 4305,
+   "sha256": "a6c95014827d353131e7e3f106d49a5ae41b65df03c4aa8d38599cf432d144ee",
+   "is_symlink": false
+  },
+  {
+   "path": "cpp/oneapi/AGENTS.md",
+   "bytes": 4451,
+   "sha256": "c428411d189a9fb49fb124558b39a6d0916e310b533baa71e71ba0d42ee543b3",
+   "is_symlink": false
+  },
+  {
+   "path": "deploy/AGENTS.md",
+   "bytes": 4413,
+   "sha256": "25ffb57419f70e9089e295d8230408a3fec55cec719e7f6cd7352322e9dd5289",
+   "is_symlink": false
+  },
+  {
+   "path": "dev/AGENTS.md",
+   "bytes": 2170,
+   "sha256": "d7ff9931ed71fa22419e38c5929ae651a28696d5a454014c7f16555ba411e860",
+   "is_symlink": false
+  },
+  {
+   "path": "dev/bazel/AGENTS.md",
+   "bytes": 8110,
+   "sha256": "dec816e28627d741a49b7c14579e28a356da4f681716496316edf58d814108fe",
+   "is_symlink": false
+  },
+  {
+   "path": "dev/make/AGENTS.md",
+   "bytes": 1006,
+   "sha256": "39e4206a19d9e61bb21ace73fa44f911cca33ae1e35a3dc360df6f82dcef74e4",
+   "is_symlink": false
+  },
+  {
+   "path": "docs/AGENTS.md",
+   "bytes": 1284,
+   "sha256": "33fc2d7587b159221d193b503c2871a37a981c233cd9da19036b6ece8eb5a399",
+   "is_symlink": false
+  },
+  {
+   "path": "examples/AGENTS.md",
+   "bytes": 1572,
+   "sha256": "51d8e60bf6423ac9818054c09df645cdc2e3260d3796537858ebf5ed9d765fd8",
+   "is_symlink": false
+  }
+ ],
+ "guidance_total_bytes": 42200,
+ "commits_since_2026-09-01": 205,
+ "ai_credited_commits": 66,
+ "reach_runs_per_harness": 23,
+ "free_check_exit_codes": {
+  "scan": 0,
+  "inspect": 0,
+  "budget": 0,
+  "reach-dryrun-claude": 0,
+  "reach-dryrun-codex": 0
+ }
+}

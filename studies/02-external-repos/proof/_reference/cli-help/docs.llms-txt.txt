@@ -1,0 +1,9 @@
+usage: dokimi docs llms-txt [-h] [--token-budget N] [--json] PATH
+
+positional arguments:
+  PATH              an llms.txt file, or a directory with llms.txt at its top
+
+options:
+  -h, --help        show this help message and exit
+  --token-budget N  Warn when the file is over ~N tokens (default 2000)
+  --json            Print cli_output.v1 on stdout (the findings under data)

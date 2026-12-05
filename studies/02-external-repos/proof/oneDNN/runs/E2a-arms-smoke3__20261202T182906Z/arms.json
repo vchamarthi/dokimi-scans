@@ -1,0 +1,616 @@
+{
+  "schema_version": "arms.v1",
+  "run_id": "20261202T182908Z-258c48df",
+  "dokimi_version": "0.2.0",
+  "generated_at": "2026-12-02T18:30:31.559979Z",
+  "library_name": "oneDNN deep learning primitives library",
+  "model": "haiku",
+  "provider": "claude-cli",
+  "harness": "arms-runner",
+  "plugin_set": "none",
+  "plugin_set_id": "sha256:e3b0c44298fc1c149afbf4c8996fb924",
+  "plugins": [],
+  "cell": "haiku|arms-runner|none",
+  "arms": [
+    "baseline",
+    "docs"
+  ],
+  "baseline_arm": "baseline",
+  "total_questions": 3,
+  "run_config": {
+    "max_tokens": null,
+    "max_iterations": 6,
+    "grounded_from_topics": false,
+    "temperature": null,
+    "seed": null
+  },
+  "grounded_from_topics": false,
+  "grounded_questions": 0,
+  "answers": [
+    {
+      "question_id": "q_002",
+      "question_text": "On Intel CPUs without native avx512_core_fp16 support, how does oneDNN's f16 data type behavior in matmul and convolution primitives differ from bf16 in terms of compute path (native vs. up-conversion to f32), accumulation data type, and the need for reorders when mixing f16 weights with f32 activations?",
+      "library_name": "oneDNN deep learning primitives library",
+      "category": null,
+      "difficulty": "advanced",
+      "persona": null,
+      "arms": {
+        "baseline": {
+          "answer": "## Short answer\n\nOn a CPU without `avx512_core_fp16`, oneDNN runs f16 by converting to f32, computing in f32, and converting the result back. bf16 takes the same general approach when `avx512_core_bf16` is absent. The main practical difference is that bf16 widening is a 16-bit shift, while f16 widening is a `vcvtph2ps`-style conversion. In both cases the accumulator is f32, and mixed-precision inputs generally require an explicit reorder. Exact kernel selection depends on the oneDNN version and ISA, so check `ONEDNN_VERBOSE` output on your build.\n\n## Comparison\n\n| Aspect | f16 (no `avx512_core_fp16`) | bf16 (no `avx512_core_bf16`) |\n|---|---|---|\n| Compute path | Up-convert f16\u2192f32 (`vcvtph2ps` or F16C/AVX-512F conversion), then f32 FMA | Up-convert bf16\u2192f32 (zero-extend + shift left 16), then f32 FMA |\n| Native fast path | `avx512_core_fp16` (Sapphire Rapids and later) | `avx512_core_bf16` (Cooper Lake, Sapphire Rapids), or AMX-BF16 |\n| Accumulation | f32 | f32 |\n| Output conversion | f32\u2192f16 (`vcvtps2ph`) on store, if dst is f16 | f32\u2192bf16 rounding on store, if dst is bf16 |\n| Conversion cost | Single conversion instruction per element | Cheap integer ops (shift/zero-extend) |\n| Numerical range | Max ~65504, 10 mantissa bits; overflow and underflow are a risk | Same range as f32, 7 mantissa bits |\n\nBecause f32 is always the accumulator in the emulated path, the precision loss comes from storing inputs and outputs in 16-bit form, not from the reduction itself.\n\n## Need for reorders\n\noneDNN's optimized kernels expect blocked weight layouts (for example `AB16b64a4b`-style packed formats), and the blocked layout is chosen by the primitive. Two consequences follow:\n\n1. **Weights should be created with `format_tag::any`** and then reordered into `pd.weights_desc()`. This reorder also performs the dtype cast, so it is the conversion point for f32\u2192f16 weights.\n2. **Mixing f16 activations with f32 weights is not silently supported.** You need one of:\n   - Cast weights to f16 with a reorder (preferred for memory and bandwidth), then run f16\u00d7f16.\n   - Cast activations to f32 with a reorder and run the f32 path.\n\nDo not assume the library will mix types for you. Pick the matching dtype and insert a reorder.\n\n## Example (C++ API, oneDNN v3.x)\n\n```cpp\n#include \"oneapi/dnnl/dnnl.hpp\"\nusing namespace dnnl;\n\nengine eng(engine::kind::cpu, 0);\nstream strm(eng);\n\nmemory::dims src_d = {M, K}, wei_d = {K, N}, dst_d = {M, N};\n\n// User-side f32 weights, plain (row-major) layout\nauto user_wei_md = memory::desc(wei_d, memory::data_type::f32, memory::format_tag::ab);\nmemory user_wei(user_wei_md, eng, wei_f32_ptr);\n\n// f16 activations and output; weights left as \"any\" so the primitive picks a layout\nauto src_md = memory::desc(src_d, memory::data_type::f16, memory::format_tag::ab);\nauto wei_md = memory::desc(wei_d, memory::data_type::f16, memory::format_tag::any);\nauto dst_md = memory::desc(dst_d, memory::data_type::f32, memory::format_tag::ab);\n\nauto pd = matmul::primitive_desc(eng, src_md, wei_md, dst_md);\n\n// Reorder performs f32 -> f16 cast and layout change in one step\nmemory wei_f16(pd.weights_desc(), eng);\nreorder(user_wei, wei_f16).execute(strm, user_wei, wei_f16);\n\n// src is f16 (user data), dst is f32 accumulated output\nmemory src(src_md, eng, src_f16_ptr);\nmemory dst(dst_md, eng, dst_f32_ptr);\n\nmatmul(pd).execute(strm, {\n    {DNNL_ARG_SRC, src},\n    {DNNL_ARG_WEIGHTS, wei_f16},\n    {DNNL_ARG_DST, dst},\n});\nstrm.wait();\n```\n\nIf you want the f32 fallback path instead, reorder `src` into an f32 memory object and build the primitive with f32 src and weights.\n\n## Checking which path you get\n\n```sh\nONEDNN_VERBOSE=1 ./your_app 2>&1 | grep -E \"matmul|convolution\"\n```\n\nThe verbose line includes the implementation name and the data types, which tells you whether the native FP16 or BF16 kernel was chosen. To test the fallback on a machine that has native support, cap the ISA with `DNNL_MAX_CPU_ISA=AVX512_CORE` (or `AVX2`), which is useful for benchmarking both paths.",
+          "raw_answer": null,
+          "model": "haiku",
+          "harness": "arms-runner",
+          "plugin_set": "none",
+          "plugin_set_id": "sha256:e3b0c44298fc1c149afbf4c8996fb924",
+          "used_system_prompt": false,
+          "replayed": false,
+          "context_chunks": [],
+          "token_usage": {
+            "prompt_tokens": 738,
+            "completion_tokens": 4664,
+            "total_tokens": 5402
+          },
+          "metrics": {
+            "prompt_tokens": 738,
+            "completion_tokens": 4664,
+            "total_tokens": 5402,
+            "reasoning_tokens": 0,
+            "cache_read_tokens": 0,
+            "cache_write_tokens": 736,
+            "cost_usd": null,
+            "latency_sec": 22.1983,
+            "ttft_sec": null,
+            "n_calls": 1,
+            "cost_known_calls": 0,
+            "role": "main",
+            "resolved_model": "claude-haiku-5-5",
+            "raw_answer_chars": 4014,
+            "final_answer_chars": 4014
+          },
+          "metadata": {
+            "arm_kind": "baseline"
+          },
+          "elapsed_sec": 22.22,
+          "judge_context_sha256": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "docs": {
+          "answer": "**Short answer:** On an Intel CPU without native FP16 arithmetic, both `f16` and `bf16` are computed by converting to `f32`, and both accumulate in `f32` by default. The main difference is support. The docs list `bf16` as functionally supported on plain AVX-512, but they list no `f16` support for plain AVX-512 at all. `f16` is only converted to `f32` on ISAs with NE_CONVERT (AVX2 with DL Boost and NE_CONVERT), so on a CPU without FP16 you may not get an `f16` kernel.\n\n## Comparison\n\n| Aspect | bf16 | f16 |\n|:--|:--|:--|\n| **Plain AVX-512 (no BF16/FP16)** | Listed as `.` (conversion to higher precision). Footnote 2: functional for validation only, and 3-4x slower than `f32`. | No entry in the table, so not listed as supported. |\n| **AVX2 + DL Boost + NE_CONVERT** | `.` (conversion) | `.` (conversion) |\n| **Compute path** | Up-converted to `f32` for math. | Up-converted to `f32` where supported. Native `f16` math only with AVX-512 FP16 or AMX-FP16, and even there footnote 3 notes `f16` may up-convert to avoid overflow. |\n| **Accumulation** | `f32` by default for floating-point primitives. | `f32` by default. Native AVX-512 FP16 instructions accumulate in `f16`, which is why oneDNN may up-convert. |\n| **Performance** | Slow fallback without hardware support. | Likely slower than `f32` when it is not native. |\n\nPer the general numerics section, a floating-point `Op` produces `f32` outputs regardless of whether the inputs are `bf16` or `f16`. Then `convert_dst_dt` converts the result to the destination type. Accumulation uses `f32` unless the `accumulation_mode` attribute says otherwise. Downconversions are not allowed by default.\n\n## Mixing f16 weights with f32 activations\n\nThe docs say that when a primitive allows mixed input types, the `Op` output is `f32` for floating-point weights. So mixed `f32` source with `f16` weights is a valid combination in principle, subject to primitive support. The provided docs do not state explicitly when a reorder is required for this case. The general oneDNN pattern is:\n\n- Create the primitive with `format_tag::any` for weights.\n- Read the kernel's preferred weights layout from the primitive descriptor.\n- Reorder your user weights into that layout only if it differs.\n\nConversion from `f16` to `f32` happens inside the kernel, so a reorder is needed for layout, not for type conversion alone. Verify this for your specific primitive.\n\n## Practical example (C++)\n\n```cpp\n#include \"oneapi/dnnl/dnnl.hpp\"\nusing namespace dnnl;\n\nengine eng(engine::kind::cpu, 0);\nstream strm(eng);\n\nmemory::dim M = 128, K = 256, N = 512;\n\nmemory::desc src_md({M, K}, memory::data_type::f32, memory::format_tag::ab);\nmemory::desc wei_user_md({K, N}, memory::data_type::f16, memory::format_tag::ab);\nmemory::desc wei_any_md({K, N}, memory::data_type::f16, memory::format_tag::any);\nmemory::desc dst_md({M, N}, memory::data_type::f32, memory::format_tag::ab);\n\ntry {\n    auto pd = matmul::primitive_desc(eng, src_md, wei_any_md, dst_md);\n\n    memory wei_user(wei_user_md, eng);  // user data is filled here\n    memory wei_opt(pd.weights_desc(), eng);\n    if (pd.weights_desc() != wei_user_md)\n        reorder(wei_user, wei_opt).execute(strm, wei_user, wei_opt);\n    // else use wei_user directly\n\n    // ... create src/dst memory, execute matmul(pd) ...\n} catch (const dnnl::error &e) {\n    if (e.status == dnnl_unimplemented) {\n        // No f16 kernel on this CPU: fall back to bf16 or f32.\n    } else {\n        throw;\n    }\n}\n```\n\n## Recommendations\n\n- On CPUs without FP16 hardware, plan for `f32` or `bf16` first. Treat `f16` as conversion-only and possibly unsupported.\n- Check `DNNL_VERBOSE=1` output to see which implementation was selected and whether it is a native or conversion-based kernel.\n- Benchmark against `f32`. The docs warn that conversion-based paths can be slower.",
+          "raw_answer": null,
+          "model": "haiku",
+          "harness": "arms-runner",
+          "plugin_set": "none",
+          "plugin_set_id": "sha256:e3b0c44298fc1c149afbf4c8996fb924",
+          "used_system_prompt": false,
+          "replayed": false,
+          "context_chunks": [
+            {
+              "source": "local",
+              "snippet": "Data Types {#dev_guide_data_types}\n==================================\n\noneDNN functionality supports a number of numerical\ndata types. IEEE single precision floating-point (`f32`) is considered\nto be \u2026",
+              "relevance_score": 0.611
+            },
+            {
+              "source": "local",
+              "snippet": "Nuances of int8 Computations {#dev_guide_int8_computations}\n===========================================================\n\n> This document uses **int8** to denote 8-bit integer no matter whether it is\n>\u2026",
+              "relevance_score": 0.543
+            },
+            {
+              "source": "local",
+              "snippet": "\nVerbose Mode {#dev_guide_verbose}\n========================================================\n\noneDNN verbose mode enables tracing the execution of oneDNN API\ncalls. This is a useful feature for collect\u2026",
+              "relevance_score": 0.543
+            }
+          ],
+          "token_usage": {
+            "prompt_tokens": 6541,
+            "completion_tokens": 3856,
+            "total_tokens": 10397
+          },
+          "metrics": {
+            "prompt_tokens": 6541,
+            "completion_tokens": 3856,
+            "total_tokens": 10397,
+            "reasoning_tokens": 0,
+            "cache_read_tokens": 0,
+            "cache_write_tokens": 6539,
+            "cost_usd": null,
+            "latency_sec": 17.9305,
+            "ttft_sec": null,
+            "n_calls": 1,
+            "cost_known_calls": 0,
+            "role": "main",
+            "resolved_model": "claude-haiku-5-5",
+            "raw_answer_chars": 3832,
+            "final_answer_chars": 3832
+          },
+          "metadata": {
+            "arm_kind": "docs",
+            "library_id": "local:<lab>/oneDNN/inputs/docs",
+            "raw_count": 5,
+            "after_rerank": 5,
+            "top_score": 0.611
+          },
+          "elapsed_sec": 17.93,
+          "judge_context_sha256": "sha256:43d955d1dc2fdf4719322b16cad370eb1cef332e42367af906213c4c53f39f61"
+        }
+      }
+    },
+    {
+      "question_id": "q_003",
+      "question_text": "When I create a matmul primitive descriptor with f4_e2m1 weights (or a reorder from f32 to f4_e2m1) on an Intel CPU, I get an unimplemented status from primitive descriptor creation; which data type combinations, memory formats, and scale/attribute settings are required for f4_e2m1 to be supported, and why would oneDNN return dnnl_unimplemented instead of falling back to a reference implementation?",
+      "library_name": "oneDNN deep learning primitives library",
+      "category": null,
+      "difficulty": "advanced",
+      "persona": null,
+      "arms": {
+        "baseline": {
+          "answer": "# Why `f4_e2m1` returns `dnnl_unimplemented` on CPU\n\noneDNN does not have a generic \"convert to f32 and compute\" fallback. The primitive descriptor iterator walks a list of implementations for the primitive (for matmul, roughly brgemm/jit, gemm, and ref). Each one checks the full problem (dtypes, formats, attributes, shapes, and the ISA of the CPU) and rejects it if it cannot handle it. If every implementation rejects the problem, you get `dnnl_unimplemented`. The reference implementation is only one entry in that list, and it accepts only the data types and attributes it was written for, so it does not catch everything.\n\nI can't verify the exact support matrix for your oneDNN version, so treat the constraints below as a checklist to confirm against the `doc/` data-type and MX-format pages of your release. The checks are the things that usually decide this for a new 4-bit type.\n\n## Required settings to check\n\n**1. Data types.** The usual pattern for 4-bit weights is:\n- `src`: bf16 or f16 (or f32, depending on the implementation)\n- `wei`: `f4_e2m1`\n- `dst`: f32, bf16, or f16\n- Weights are stored two values per byte, so the number of elements in the innermost dimension should be even.\n\nReorders from f32 to f4 require a reorder implementation that declares f32 as its source and f4_e2m1 as its destination. Not every reorder path does.\n\n**2. Scales.** MX-style f4 usually needs grouped scales. Check that:\n- The scale data type is what the implementation expects (commonly `e8m0`, with group size 32 along K).\n- The scale mask and groups are consistent with the weight shape. For a `K x N` weight with K-group 32, the mask covers dims 0 and 1 (`mask = 0b11`), and the groups are `{32, 1}`.\n- K is divisible by the group size.\n\n**3. Memory format.** Let oneDNN choose the packed format:\n- Use `format_tag::any` for the weights and query the real layout from the primitive descriptor.\n- Plain `ab`/`ba` weights for f4 may be rejected on some ISAs, so don't hard-code them.\n\n**4. Attributes and post-ops.** Remove post-ops, zero points, or other attributes you don't need while debugging. Each one narrows the set of implementations that accept the problem.\n\n## Example (C++)\n\n```cpp\n#include \"oneapi/dnnl/dnnl.hpp\"\n#include <iostream>\nusing namespace dnnl;\n\nint main() {\n    engine eng(engine::kind::cpu, 0);\n\n    const memory::dim M = 16, K = 256, N = 128;\n    const memory::dim G = 32;  // K-group for MX-style scales\n\n    memory::desc src_md({M, K}, memory::data_type::bf16, memory::format_tag::ab);\n    memory::desc wei_md({K, N}, memory::data_type::f4_e2m1, memory::format_tag::any);\n    memory::desc dst_md({M, N}, memory::data_type::f32, memory::format_tag::ab);\n\n    primitive_attr attr;\n    // mask bits: bit i = dimension i is scaled; groups give the block size per dim\n    attr.set_scales(DNNL_ARG_WEIGHTS, /*mask=*/0b11,\n                    /*groups=*/{G, 1}, memory::data_type::e8m0);\n\n    try {\n        matmul::primitive_desc pd(eng, src_md, wei_md, dst_md, attr);\n        std::cout << \"impl: \" << pd.impl_info_str() << \"\\n\";\n    } catch (const dnnl::error &e) {\n        if (e.status == dnnl_unimplemented)\n            std::cerr << \"No implementation accepts this combination.\\n\";\n        else\n            throw;\n    }\n}\n```\n\n## Diagnosing which constraint fails\n\n- **Verbose log:** run with `ONEDNN_VERBOSE=all`. Each rejected implementation is listed, and the failure reason is often printed.\n- **Bisect the problem:** remove the scales first, then the attributes. Then try an f32 or bf16 weight to confirm the shape and format are fine. If the non-f4 version works, the issue is the f4-specific part.\n- **Check the reorder separately:** create the reorder with `reorder::primitive_desc(eng, f32_md, f4_md, attr)`. If it fails, the problem is the reorder path or its scale attribute, not the matmul.\n- **Check the ISA:** f4 support is often tied to specific instruction-set paths, so note whether your CPU has AVX-512 or AMX. The verbose log shows the detected ISA.\n\n## Why not fall back?\n\nFalling back silently would mean converting 4-bit weights to a wider type. That changes the scale semantics and the numerical result, and it would hide the performance cost. oneDNN therefore reports `unimplemented` and leaves the choice to the caller. In a framework, the usual response is to dequantize the weights to bf16 or f32 and call matmul again.",
+          "raw_answer": null,
+          "model": "haiku",
+          "harness": "arms-runner",
+          "plugin_set": "none",
+          "plugin_set_id": "sha256:e3b0c44298fc1c149afbf4c8996fb924",
+          "used_system_prompt": false,
+          "replayed": false,
+          "context_chunks": [],
+          "token_usage": {
+            "prompt_tokens": 774,
+            "completion_tokens": 3965,
+            "total_tokens": 4739
+          },
+          "metrics": {
+            "prompt_tokens": 774,
+            "completion_tokens": 3965,
+            "total_tokens": 4739,
+            "reasoning_tokens": 0,
+            "cache_read_tokens": 0,
+            "cache_write_tokens": 772,
+            "cost_usd": null,
+            "latency_sec": 20.3288,
+            "ttft_sec": null,
+            "n_calls": 1,
+            "cost_known_calls": 0,
+            "role": "main",
+            "resolved_model": "claude-haiku-5-5",
+            "raw_answer_chars": 4374,
+            "final_answer_chars": 4374
+          },
+          "metadata": {
+            "arm_kind": "baseline"
+          },
+          "elapsed_sec": 20.35,
+          "judge_context_sha256": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "docs": {
+          "answer": "The context you provided is the oneDNN verbose-mode guide. It doesn't list the data types, memory formats, or scale settings that f4_e2m1 needs on CPU, so I can't give you a verified list from it. I also can't confirm the current CPU support matrix for f4_e2m1 from memory, so check the oneDNN release notes and data-type documentation for your version. The verbose output described in the guide will tell you exactly which check is failing.\n\n**Why `dnnl_unimplemented` and not a reference fallback**\n\nPrimitive creation walks a list of candidate implementations for the target engine. Each one checks the problem (data types, formats, attributes, ISA) and rejects it if unsupported. `dnnl_unimplemented` means every candidate rejected the descriptor. It doesn't mean oneDNN tried a reference path and failed. Reference implementations exist only for some primitive and data-type combinations, so a new or narrow type like f4_e2m1 can be unsupported on CPU even though the API accepts it.\n\n**Find the exact reason with verbose mode**\n\nFrom the guide, `ONEDNN_VERBOSE=dispatch` logs why each implementation was rejected, and `all` also includes creation-check messages. The guide's examples show lines like `unsupported isa` and `create:check ... inconsistent ...` with a source file and line number. Verbose output goes to stdout:\n\n```sh\nONEDNN_VERBOSE=all ./your_app | grep -E \"create:(check|dispatch)\"\n```\n\nLook for the rejection reason on the matmul or reorder line that mentions `f4_e2m1`. The file and line point to the check that failed, which tells you which requirement to fix.\n\n**Checking the error in code**\n\n```cpp\n#include \"oneapi/dnnl/dnnl.hpp\"\nusing namespace dnnl;\n\nengine eng(engine::kind::cpu, 0);\ndnnl::primitive_attr attr;\n// ... set scales/zero points for weights if you use them ...\n\ntry {\n    matmul::primitive_desc pd(eng, md_src, md_wei_f4, md_dst, attr);\n} catch (const dnnl::error &e) {\n    if (e.status == dnnl_unimplemented) {\n        // No implementation accepted this combination.\n        // Run with ONEDNN_VERBOSE=dispatch to see why.\n    }\n}\n```\n\n**What to check**\n\n1. Your oneDNN version. Support for newer low-precision types typically arrives in later releases, and CPU coverage often lags GPU coverage.\n2. The data type and format pairing. Test with the simplest case first (a plain `ab` layout, and f32 or bf16 for the other operands) to see whether the failure depends on the layout.\n3. Scales and attributes. Low-precision 4-bit formats are usually used with scales, and those scales may need a particular data type or grouping. If you set scales or zero points, try without them to see whether they are the cause.\n4. The reorder path. If the f32 to f4_e2m1 reorder fails the same way, the problem is the data type on that engine, not the matmul descriptor.\n\nIf you share your oneDNN version, the verbose line for the failing primitive, and your descriptor and attribute setup, I can help narrow down the cause.",
+          "raw_answer": null,
+          "model": "haiku",
+          "harness": "arms-runner",
+          "plugin_set": "none",
+          "plugin_set_id": "sha256:e3b0c44298fc1c149afbf4c8996fb924",
+          "used_system_prompt": false,
+          "replayed": false,
+          "context_chunks": [
+            {
+              "source": "local",
+              "snippet": "\nVerbose Mode {#dev_guide_verbose}\n========================================================\n\noneDNN verbose mode enables tracing the execution of oneDNN API\ncalls. This is a useful feature for collect\u2026",
+              "relevance_score": 0.61
+            },
+            {
+              "source": "local",
+              "snippet": "Nuances of int8 Computations {#dev_guide_int8_computations}\n===========================================================\n\n> This document uses **int8** to denote 8-bit integer no matter whether it is\n>\u2026",
+              "relevance_score": 0.551
+            },
+            {
+              "source": "local",
+              "snippet": "Understanding Memory Formats {#dev_guide_understanding_memory_formats}\n======================================================================\n\n## Introduction\n\nMost computations are about data: analyz\u2026",
+              "relevance_score": 0.537
+            }
+          ],
+          "token_usage": {
+            "prompt_tokens": 7234,
+            "completion_tokens": 2187,
+            "total_tokens": 9421
+          },
+          "metrics": {
+            "prompt_tokens": 7234,
+            "completion_tokens": 2187,
+            "total_tokens": 9421,
+            "reasoning_tokens": 0,
+            "cache_read_tokens": 0,
+            "cache_write_tokens": 7232,
+            "cost_usd": null,
+            "latency_sec": 12.0697,
+            "ttft_sec": null,
+            "n_calls": 1,
+            "cost_known_calls": 0,
+            "role": "main",
+            "resolved_model": "claude-haiku-5-5",
+            "raw_answer_chars": 2951,
+            "final_answer_chars": 2951
+          },
+          "metadata": {
+            "arm_kind": "docs",
+            "library_id": "local:<lab>/oneDNN/inputs/docs",
+            "raw_count": 5,
+            "after_rerank": 5,
+            "top_score": 0.61
+          },
+          "elapsed_sec": 12.07,
+          "judge_context_sha256": "sha256:ce728a3f89ab82f60bd45984064278483dad63d3a15ba9b90e497575f3ed1be9"
+        }
+      }
+    },
+    {
+      "question_id": "q_004",
+      "question_text": "Why does oneDNN's int8 convolution primitive require the weights memory descriptor to use format_tag::any at primitive descriptor creation, and when does this cause an extra reorder of weights that a framework should cache rather than perform on every execution?",
+      "library_name": "oneDNN deep learning primitives library",
+      "category": null,
+      "difficulty": "advanced",
+      "persona": null,
+      "arms": {
+        "baseline": {
+          "answer": "## Why `format_tag::any` for int8 weights\n\nWith `format_tag::any`, you ask oneDNN to choose the weight layout instead of fixing one. The library picks the layout after it knows the shapes, data types, post-ops, and the CPU ISA. For int8 this matters because the fast kernels need packed, interleaved weight layouts such as `OIhw4i16o4i` or `gOIhw4o4i` on AVX-512 VNNI, and AMX uses its own tile-friendly layouts. These layouts depend on the hardware and the kernel, so no single fixed tag works across platforms.\n\nIf you specify a plain tag like `oihw`, the library is limited to implementations that consume plain weights. Those are usually slower reference or GEMM-based paths, or the primitive can't be created at all for the int8 configuration you want.\n\n## Primitive descriptor creation\n\n```cpp\n#include \"oneapi/dnnl/dnnl.hpp\"\nusing namespace dnnl;\n\nengine eng(engine::kind::cpu, 0);\nstream strm(eng);\n\nmemory::dims src_dims = {N, IC, IH, IW};\nmemory::dims wei_dims = {OC, IC, KH, KW};\nmemory::dims bia_dims = {OC};\nmemory::dims dst_dims = {N, OC, OH, OW};\n\n// Activations: plain NHWC, u8\nauto src_md = memory::desc(src_dims, memory::data_type::u8, memory::format_tag::nhwc);\nauto dst_md = memory::desc(dst_dims, memory::data_type::u8, memory::format_tag::nhwc);\n\n// Weights: let the implementation decide the layout\nauto wei_any_md = memory::desc(wei_dims, memory::data_type::s8, memory::format_tag::any);\nauto bia_md = memory::desc(bia_dims, memory::data_type::f32, memory::format_tag::x);\n\nprimitive_attr attr;  // add output scales / zero points as needed\n\nauto conv_pd = convolution_forward::primitive_desc(\n        eng, prop_kind::forward_inference, algorithm::convolution_direct,\n        src_md, wei_any_md, bia_md, dst_md,\n        /*strides*/ {SH, SW}, /*pad_l*/ {PH, PW}, /*pad_r*/ {PHR, PWR}, attr);\n\n// The layout chosen by the implementation\nmemory::desc wei_impl_md = conv_pd.weights_desc();\n```\n\n## When the extra reorder happens\n\nThe framework's weights are usually in a plain layout (`oihw`). The chosen implementation layout is typically different, so you must reorder once before executing:\n\n```cpp\nmemory::desc wei_user_md(wei_dims, memory::data_type::s8, memory::format_tag::oihw);\nmemory user_wei(wei_user_md, eng, user_wei_ptr);\n\n// Allocate with the size the implementation requires\nmemory impl_wei(conv_pd.weights_desc(), eng);\n\nif (conv_pd.weights_desc() != wei_user_md) {\n    // Reorder is done by oneDNN, not hand-written packing.\n    // The reorder also handles any kernel-specific data, such as\n    // int8 compensation terms, which is why hand-packing gives wrong results.\n    reorder(user_wei, impl_wei).execute(strm, user_wei, impl_wei);\n    strm.wait();\n}\n\n// Execute with the pre-packed weights\nconvolution_forward(conv_pd).execute(strm, {\n        {DNNL_ARG_SRC, src_mem},\n        {DNNL_ARG_WEIGHTS, impl_wei},\n        {DNNL_ARG_BIAS, bia_mem},\n        {DNNL_ARG_DST, dst_mem}});\nstrm.wait();\n```\n\nNote that the buffer size comes from `conv_pd.weights_desc().get_size()` and should not be computed from `OC*IC*KH*KW`. The packed buffer can be padded or carry extra data.\n\n## Caching the reordered weights\n\nThe reorder costs roughly one full pass over the weights. Repeating it on every execution is wasteful when the weights don't change, so a framework should cache the packed buffer.\n\n**Cache it when:**\n- The model is in inference and the weights are frozen (the common case).\n- The same weights are used across many batches or iterations.\n\n**Invalidate and re-reorder when:**\n- The weights are updated (training steps, fine-tuning, loading a checkpoint).\n- The primitive descriptor changes. The implementation, and therefore the weight layout, depends on the source shape, batch size, ISA, attributes, and post-ops. A different batch size can select a different kernel with a different layout, so the cache key should include the `weights_desc()` (or at least its dims, data type, and format) along with the weight version.\n- The weight scales or zero points change, if they are baked into the reorder.\n\n**For training:** the weights change every optimizer step, so the packed copy must be regenerated after each update. Keep the plain master weights and the packed copy in sync, or reorder just before each forward pass.\n\n## Summary\n\n`format_tag::any` lets oneDNN choose the fastest int8 weight layout for the current shapes and CPU. The cost is a reorder from the framework's plain layout into that layout. Do the reorder once, store the result keyed by the primitive descriptor's `weights_desc()` and a weight version, and reuse it across executions until the weights or the descriptor change.",
+          "raw_answer": null,
+          "model": "haiku",
+          "harness": "arms-runner",
+          "plugin_set": "none",
+          "plugin_set_id": "sha256:e3b0c44298fc1c149afbf4c8996fb924",
+          "used_system_prompt": false,
+          "replayed": false,
+          "context_chunks": [],
+          "token_usage": {
+            "prompt_tokens": 710,
+            "completion_tokens": 4363,
+            "total_tokens": 5073
+          },
+          "metrics": {
+            "prompt_tokens": 710,
+            "completion_tokens": 4363,
+            "total_tokens": 5073,
+            "reasoning_tokens": 0,
+            "cache_read_tokens": 0,
+            "cache_write_tokens": 708,
+            "cost_usd": null,
+            "latency_sec": 21.3276,
+            "ttft_sec": null,
+            "n_calls": 1,
+            "cost_known_calls": 0,
+            "role": "main",
+            "resolved_model": "claude-haiku-5-5",
+            "raw_answer_chars": 4639,
+            "final_answer_chars": 4639
+          },
+          "metadata": {
+            "arm_kind": "baseline"
+          },
+          "elapsed_sec": 21.36,
+          "judge_context_sha256": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "docs": {
+          "answer": "The provided context covers blocked layouts and padding but not int8 convolution specifically, so this answer draws on general oneDNN behavior.\n\n## Why `format_tag::any` for weights\n\nWith `format_tag::any`, you describe the weights logically (`OC, IC, KH, KW`) and let oneDNN choose the physical layout when the primitive descriptor is created. The choice depends on the ISA (AVX2, AVX-512 VNNI, AMX), the data types, the shapes, and the attributes. You don't know the layout until the descriptor exists.\n\nInt8 makes this choice matter more than it does for f32. The int8 dot-product instructions (VPDPBUSD on VNNI, the AMX tile multiplies) consume groups of four consecutive input-channel values per 32-bit lane. Weights in plain `oihw` can't feed those kernels efficiently. oneDNN therefore picks a blocked layout that interleaves input channels in groups of 4, with output-channel blocks, in the spirit of the `nChw8c` blocking described in the context. The exact name varies by ISA; the `OIhw4i16o4i`-style layouts are typical.\n\nWhen `any` is used, the framework must:\n\n1. Create the primitive descriptor and query the weights layout it selected.\n2. Reorder the user's plain weights into that layout if they differ.\n3. Execute the convolution with the reordered weights.\n\nIf the framework hard-codes `oihw` instead, oneDNN either falls back to a slower implementation or performs the reorder internally on every call.\n\n## Why the reorder should be cached\n\nThe reorder is a full pass over the weights. For inference, weights are constant, so the packed copy should be computed once and reused. Repeating it per call wastes memory bandwidth and time.\n\nCache these items:\n\n- **The primitive descriptor and primitive.** Creating them triggers JIT compilation and heuristic selection, which is expensive.\n- **The packed weights buffer,** keyed to the primitive descriptor. The layout is only valid for the implementation that produced it.\n- **Forward and backward weights separately.** `backward_data` may choose a different weights layout than `forward`, so each needs its own packed copy.\n\nInvalidate the cache when shapes, ISA, attributes (scales, zero-points, post-ops), or the weights themselves change.\n\nFor training, the weights change every step, so the reorder has to run again each iteration (or be fused into the update). Keep the master weights in plain format and treat the packed copy as a per-step derived buffer.\n\n## Code example (C++ API)\n\n```cpp\n#include \"oneapi/dnnl/dnnl.hpp\"\nusing namespace dnnl;\n\nengine eng(engine::kind::cpu, 0);\nstream strm(eng);\n\nmemory::dims src_dims = {N, IC, IH, IW};\nmemory::dims wei_dims = {OC, IC, KH, KW};\nmemory::dims dst_dims = {N, OC, OH, OW};\n\n// Logical descriptors; weights layout left to oneDNN\nauto src_md = memory::desc(src_dims, memory::data_type::u8, memory::format_tag::any);\nauto wei_md = memory::desc(wei_dims, memory::data_type::s8, memory::format_tag::any);\nauto dst_md = memory::desc(dst_dims, memory::data_type::f32, memory::format_tag::any);\n\n// attr: set output/weight scales here as needed\nprimitive_attr attr;\n\nconvolution_forward::primitive_desc pd(eng, prop_kind::forward_inference,\n        algorithm::convolution_direct, src_md, wei_md, dst_md,\n        strides, padL, padR, attr);\n\n// Plain weights as the user stores them\nauto user_wei_md = memory::desc(wei_dims, memory::data_type::s8,\n        memory::format_tag::oihw);\nmemory user_wei_mem(user_wei_md, eng, user_wei_ptr);\n\n// Packed memory in the layout oneDNN selected (allocate using the desc's size)\nmemory packed_wei_mem(pd.weights_desc(), eng);\n\n// Reorder once; cache packed_wei_mem alongside pd\nif (pd.weights_desc() != user_wei_md) {\n    reorder::primitive_desc rpd(eng, user_wei_md, eng, pd.weights_desc(), attr);\n    reorder(rpd).execute(strm, user_wei_mem, packed_wei_mem);\n    strm.wait();\n}\n\n// Per-call execution uses the cached packed weights\nconvolution_forward conv(pd);\nconv.execute(strm, {\n        {DNNL_ARG_SRC, src_mem},\n        {DNNL_ARG_WEIGHTS, packed_wei_mem},\n        {DNNL_ARG_DST, dst_mem}});\nstrm.wait();\n```\n\n## Additional notes\n\n- **Buffer size.** Use `pd.weights_desc().get_size()` rather than `sizeof(s8) * OC * IC * KH * KW`. Blocked layouts can pad channels, and int8 paths can carry extra data such as compensation terms (for example, when source is s8 on an ISA whose instruction only accepts u8\u00d7s8, oneDNN folds a 128\u00b7\u03a3w term into the weights). Those details are hidden from the plain logical shape.\n- **Portability.** Packed weights are tied to the ISA and oneDNN version that produced them. Don't serialize them across machines or library versions without re-reordering.\n- **Scales.** If weights use per-channel scales, pass them via the attributes on the reorder as well, so the packed values are scaled consistently with the convolution's expectations.",
+          "raw_answer": null,
+          "model": "haiku",
+          "harness": "arms-runner",
+          "plugin_set": "none",
+          "plugin_set_id": "sha256:e3b0c44298fc1c149afbf4c8996fb924",
+          "used_system_prompt": false,
+          "replayed": false,
+          "context_chunks": [
+            {
+              "source": "local",
+              "snippet": "Understanding Memory Formats {#dev_guide_understanding_memory_formats}\n======================================================================\n\n## Introduction\n\nMost computations are about data: analyz\u2026",
+              "relevance_score": 0.64
+            },
+            {
+              "source": "local",
+              "snippet": "Nuances of int8 Computations {#dev_guide_int8_computations}\n===========================================================\n\n> This document uses **int8** to denote 8-bit integer no matter whether it is\n>\u2026",
+              "relevance_score": 0.6
+            },
+            {
+              "source": "local",
+              "snippet": "\nVerbose Mode {#dev_guide_verbose}\n========================================================\n\noneDNN verbose mode enables tracing the execution of oneDNN API\ncalls. This is a useful feature for collect\u2026",
+              "relevance_score": 0.58
+            }
+          ],
+          "token_usage": {
+            "prompt_tokens": 6623,
+            "completion_tokens": 5098,
+            "total_tokens": 11721
+          },
+          "metrics": {
+            "prompt_tokens": 6623,
+            "completion_tokens": 5098,
+            "total_tokens": 11721,
+            "reasoning_tokens": 0,
+            "cache_read_tokens": 0,
+            "cache_write_tokens": 6621,
+            "cost_usd": null,
+            "latency_sec": 25.1648,
+            "ttft_sec": null,
+            "n_calls": 1,
+            "cost_known_calls": 0,
+            "role": "main",
+            "resolved_model": "claude-haiku-5-5",
+            "raw_answer_chars": 4821,
+            "final_answer_chars": 4821
+          },
+          "metadata": {
+            "arm_kind": "docs",
+            "library_id": "local:<lab>/oneDNN/inputs/docs",
+            "raw_count": 5,
+            "after_rerank": 5,
+            "top_score": 0.64
+          },
+          "elapsed_sec": 25.17,
+          "judge_context_sha256": "sha256:1a31510020bed0312108e2cffed66d81912edb127b23c236d0919e681ea0bf2f"
+        }
+      }
+    }
+  ],
+  "cost_summary": {
+    "baseline": {
+      "n": 3,
+      "total_cost_usd": null,
+      "cost_known_n": 0,
+      "total_llm_calls": 3,
+      "prompt_tokens": 2222,
+      "completion_tokens": 12992,
+      "total_tokens": 15214,
+      "mean_latency_sec": 21.2849,
+      "mean_ttft_sec": null,
+      "cache_hit_ratio": 0.0
+    },
+    "docs": {
+      "n": 3,
+      "total_cost_usd": null,
+      "cost_known_n": 0,
+      "total_llm_calls": 3,
+      "prompt_tokens": 20398,
+      "completion_tokens": 11141,
+      "total_tokens": 31539,
+      "mean_latency_sec": 18.3883,
+      "mean_ttft_sec": null,
+      "cache_hit_ratio": 0.0
+    }
+  },
+  "agentic_usage_summary": {},
+  "skill_selection_summary": {},
+  "judge_materials": {
+    "sha256:1a31510020bed0312108e2cffed66d81912edb127b23c236d0919e681ea0bf2f": "Understanding Memory Formats {#dev_guide_understanding_memory_formats}\n======================================================================\n\n## Introduction\n\nMost computations are about data: analyzing data, adjusting data, reading and\nstoring data, generating data, etc. The DNN domain is no exception. Images,\nweights/filters, sound, and text require efficient representation in computer\nmemory to facilitate performing operations fast and in the most convenient way.\n\nThis article is devoted to **data format** -- one form of data representation\nthat describes how multidimensional arrays (nD) are stored in linear (1D) memory\naddress space and why this is important for oneDNN.\n\n@note For the purpose of this article, data *format* and *layout* are used\ninterchangeably.\n\n### Nomenclature Used\n\n- Channels are the same as feature maps\n- Upper-case letters denote the dimensions (e.g. `N`)\n- Lower-case letters denote the index (e.g. `n`, where `0 <= n < N`)\n- The notation for the activations:\n\n  *batch*         **N**,\n  *channels*      **C**,\n  *depth*         **D**,\n  *height*        **H**,\n  *width*         **W**\n\n- The notation for the weights:\n\n  *groups*            **G**,\n  *output channels*   **O**,\n  *input channels*    **I**,\n  *depth*             **D**,\n  *height*            **H**,\n  *width*             **W**\n\n## Data Formats\n\nLet's first focus on data formats for activations (images).\n\nActivations consist of channels (also called feature maps) and a spatial domain,\n1D, 2D, or 3D. The spatial domain together with channels form an image.\nDuring the training phase, images are typically grouped together in batches.\nEven if there is only one image, we still assume that there is a batch with\nbatch size equal to 1. Hence, the overall dimensionality of activations is 4D\n(**N**, **C**, **H**, and **W**) or 5D (**N**, **C**, **D**, **H**, and **W**).\n\nFor the sake of simplicity, we will use only 2D spatial in this article.\n\n### Plain Data Formats\n\nIt would be simpler to start with an example.\n\nConsider 4D activations with batch equals 2, 16 channels, and 5 x 4 spatial\ndomain. Logical representation is given in the picture below.\n![Activations](images/mem_fmt_img1.png)\n\nThe value at the position (n, c, h, w) is generated with the following formula:\n~~~\n    value(n, c, h, w) = n * CHW + c * HW + h * W + w\n~~~\n\nIn order to define how data in this 4D-tensor is laid out in memory, we need to\ndefine how to map it to a 1D tensor via an **offset** function that takes a\nlogical index (n, c, h, w) as an input and returns an address displacement to\nthe location of the value:\n~~~\n    offset : (int, int, int, int) --> int\n~~~\n\n#### NCHW\n\nLet's describe the order in which the tensor values are laid out in memory for\none of the very popular formats, **NCHW**. The `[a:?]` marks refer to the jumps\nshown in the picture below, which shows the 1D representation of an NCHW tensor\nin memory.\n\n-\n  `[a:0]`\n  First within a line, from left to right\n\n-\n  `[a:1]`\n  Then line by line from top to bottom\n\n-\n  `[a:2]`\n  Then go from one plane to another (in depth)\n\n-\n  `[a:3]`\n  And finally switch from one image in a batch (**n** = 0)\n  to another (**n** = 1)\n\nThen the offset function is:\n~~~\n    offset_nchw(n, c, h, w) = n * CHW + c * HW + h * W + w\n~~~\n\nWe use `nchw` here to denote that `w` is the inner-most dimension, meaning that\ntwo elements adjacent in memory would share the same indices of `n`, `c`,\nand `h`, and their index of `w` would be different by `1`. This is of course\ntrue only for non-border elements. On the contrary, `n` is the outermost\ndimension here, meaning that if you need to take the same pixel `(c, h, w)` but\non the next image, you have to jump over the whole image size `C*H*W`.\n\nThis data format is called **NCHW** and is used by default in BVLC\\* Caffe.\nTensorFlow\\* also supports this data format.\n\n@note It is just a coincidence that `offset_nchw()` is the same as `value()`\nin this example.\n\nOne can create memory with **NCHW** data layout using\n#dnnl_nchw of the enum type #dnnl_format_tag_t defined in\n[dnnl_types.h](https://github.com/uxlfoundation/oneDNN/blob/main/include/oneapi/dnnl/dnnl_types.h)\nfor the C API, and dnnl::memory::format_tag::nchw defined in\n[dnnl.hpp](https://github.com/uxlfoundation/oneDNN/blob/main/include/oneapi/dnnl/dnnl.hpp)\nfor the C++ API.\n\n\n#### NHWC\n\nAnother quite popular data format is **NHWC**, which uses the following offset\nfunction:\n~~~\n    offset_nhwc(n, c, h, w) = n * HWC + h * WC + w * C + c\n~~~\n\nIn this case, the inner-most dimension is channels (`[b:0]`), which is followed\nby width (`[b:1]`), height (`[b:2]`), and finally batch (`[b:3]`).\n\nFor a single image (**N** = 1), this format is very similar to how\n[BMP-file format](https://en.wikipedia.org/wiki/BMP_file_format) works,\nwhere the image is kept pixel by pixel and every pixel contains all\nrequired information about colors (for instance, three channels for 24bit BMP).\n\nNHWC is the default data format for image recognition in\n[TensorFlow](https://www.tensorflow.org/api_docs/python/tf/conv).\n\nThis layout corresponds to #dnnl_nhwc or dnnl::memory::format_tag::nhwc.\n\n\n#### CHWN\n\nThe last example here for the plain data layout is **CHWN**. This layout might be very interesting from a vectorization perspective if\nan appropriate batch size is used, but on the other hand users cannot always\nhave *good* batch size (for example, in case of real-time inference batch is\ntypically 1).\n\nThe dimensions order is (from inner-most to outer-most):\nbatch (`[c:0]`), width (`[c:1]`), height (`[c:2]`), channels (`[c:3]`).\n\nThe offset function for **CHWN** format is defined as:\n~~~\n    offset_chwn(n, c, h, w) = c * HWN + h * WN + w * N + n\n~~~\n\nThis layout corresponds to #dnnl_chwn or dnnl::memory::format_tag::chwn.\n\n![Different plain layouts](images/mem_fmt_img2.png)\n\n#### Relevant Reading\n\n[TensorFlow Doc. Shapes and Layout](https://www.tensorflow.org/performance/xla/shapes)\n\n### Generalization of the Plain Data Layout\n\n#### Strides\n\nIn the previous examples the data was kept packed or in dense form, meaning\npixels follow one another. Sometimes it might be necessary to not keep data\ncontiguous in memory. For instance, some might need to work with a sub-tensor\nwithin a bigger tensor. Sometimes it might be beneficial to artificially make\nthe data disjoint, as in case of GEMM with a non-trivial leading dimension to\nget better performance\n([see Tips 6](https://www.intel.com/content/www/us/en/developer/articles/technical/a-simple-example-to-measure-the-performance-of-an-intel-mkl-function.html)).\n\nThe following picture shows a simplified case for a 2D matrix of size\n`rows x columns` kept in row-major format where rows have some non-trivial\n(that is, not equal to the number of columns) stride.\n\n![Strides](images/strides.png)\n\nIn this case, the general offset function looks like:\n~~~\n    offset(n, c, h, w) = n * stride_n\n                       + c * stride_c\n                       + h * stride_h\n                       + w * stride_w\n~~~\n\nNote that the **NCHW**, **NHWC**, and **CHWN** formats are just special cases of\nthe format with strides. For example, for **NCHW** we have:\n~~~\n    stride_n = CHW, stride_c = HW, stride_h = W, stride_w = 1\n~~~\n\nA user can initialize a memory descriptor with strides:\n~~~cpp\n    dnnl_dims_t dims = {N, C, H, W};\n    dnnl_dims_t strides = {stride_n, stride_c, stride_h, stride_w};\n\n    dnnl_memory_desc_t md;\n    dnnl_memory_desc_create_with_strides(&md, 4, dims, dnnl_f32, strides);\n~~~\n\nStrides must be non-negative, except for #DNNL_RUNTIME_DIM_VAL denoting a\nruntime stride. A stride of a dimension of size one is never applied to\ncompute an offset, so any non-negative value is accepted for it. Other\ndimensions require a positive stride, since a zero stride would alias all\nindices of the dimension to the same memory. Broadcast is expressed by a\ndimension of size one instead.\n\n\noneDNN supports strides via blocking structure. The pseudo-code for\nthe function above is:\n~~~cpp\n    dnnl_memory_desc_t md; // memory descriptor object\n\n    // logical description, layout independent\n    int ndims = 4;                   // # dimensions\n    dnnl_dims_t dims = {N, C, H, W}; // dimensions themselves\n    dnnl_dims_t strides = {stride_n, stride_c, stride_h, stride_w};\n\n    dnnl_memory_desc_create_with_strides(&md, ndims, dims, dnnl_f32, strides);\n~~~\n\nIn particular, whenever a user creates memory with the #dnnl_nchw format,\noneDNN computes the strides and fills the structure on behalf of the\nuser.\n\n\n## Blocked Layout\n\nPlain layouts give great flexibility and are very convenient for use. That's\nwhy most of the frameworks and applications use either the **NCHW** or **NHWC**\nlayout. However, depending on the operation that is performed on data, it might\nturn out that those layouts are sub-optimal from the performance perspective.\n\nIn order to achieve better vectorization and cache reuse oneDNN\nintroduces blocked layout that splits one or several dimensions into the\nblocks of fixed size. The most popular oneDNN data format is\n**nChw16c** on AVX512+ systems and **nChw8c** on AVX2 systems. As one might\nguess from the name the only dimension that is blocked is channels and the\nblock size is either 16 in the former case or 8 in the later case.\n\nPrecisely, the offset function for **nChw8c** is:\n~~~\n    offset_nChw8c(n, c, h, w) = n * CHW\n                              + (c / 8) * HW*8\n                              + h * W*8\n                              + w * 8\n                              + (c % 8)\n~~~\n\nNote that blocks of 8 channels are kept contiguously in memory. Pixel by pixel\nthe spatial domain is covered. Then next slice covers the subsequent 8 channels\n(that is, moving from `c=0..7` to `c=8..15`). Once all channel blocks are\ncovered, the next image in the batch appears.\n\n![nChw8c format](images/mem_fmt_blk.png)\n\n@note We use lower- and uppercase letters in the formats to distinguish\nbetween the blocks (e.g. 8c) and the remaining co-dimension (**C** = channels\n/ 8).\n\nThe reason behind the format choice can be found in\n[this paper](https://arxiv.org/pdf/1602.06709v1.pdf).\n\noneDNN describes this type of memory via blocking structure as well. The\npseudo-code is:\n~~~cpp\n    dnnl_memory_desc_t md; // memory descriptor object\n\n    // logical description, layout independent\n    int ndims = 4;                   // # dimensions\n    dnnl_dims_t dims = {N, C, H, W}; // dimensions themselves\n\n    dnnl_memory_desc_create_with_tag(&md, ndims, dims, dnnl_f32, dnnl_nChw8c);\n\n    ptrdiff_t stride_n = C*H*W;\n    ptrdiff_t stride_C = H*W*8;\n    ptrdiff_t stride_h =   W*8;\n    ptrdiff_t stride_w =     8;\n\n    dnnl_dims_t strides = {stride_n, stride_C, stride_h, stride_w }; // strides between blocks\n    int inner_nblks = 1; // number of blocked dimensions;\n                         // 1, since only channels are blocked\n\n    dnnl_dims_t inner_idxs = {1}; // Only the 1st (c) dimension is blocked\n                                  // n -- 0st dim, w -- 3rd dim\n\n    dnnl_dims_t inner_blks = {8}; // This 1st dimensions is blocked by 8\n\n    dnnl_dims_t *q_strides = nullptr;\n    int *q_inner_nblks = nullptr;\n    dnnl_dims_t *q_inner_idxs = nullptr;\n    dnnl_dims_t *q_inner_blks = nullptr;\n    dnnl_memory_desc_query(md, dnnl_query_strides, &q_strides);\n    dnnl_memory_desc_query(md, dnnl_query_inner_nblks, &q_inner_nblks);\n    dnnl_memory_desc_query(md, dnnl_query_inner_idxs, &q_inner_idxs);\n    dnnl_memory_desc_query(md, dnnl_query_inner_blks, &q_inner_blks);\n\n    assert(memcmp(*q_strides, strides, DNNL_MAX_NDIMS) == 0);\n    assert(*q_inner_nblks == inner_nblks);\n    assert(memcmp(*q_inner_idxs, inner_idxs, DNNL_MAX_NDIMS) == 0);\n    assert(memcmp(*q_inner_blks, inner_blks, DNNL_MAX_NDIMS) == 0);\n~~~\n\n### What if Channels Are not Multiples of 8 (or 16)?\n\nThe blocking data layout gives a significant performance improvement for the\nconvolutions, but what to do when the number of channels is not a multiple of\nthe block size (for example, 17 channels for **nChw8c** format)?\n\nOne of the possible ways to handle that would be to use blocked layout for as\nmany channels as possible by rounding them down to a number that is a multiple\nof the block size (in this case `16 = 17 / 8 * 8`) and process the tail somehow.\nHowever, that would lead to the introduction of very special tail-processing\ncode into many oneDNN kernels.\n\nSo we came up with another solution using zero-padding. The idea is to round the\nchannels up to make them multiples of the block size and pad the resulting tail\nwith zeros (in the example above, `24 = div_up(17, 8) * 8`). Then primitives\nlike convolutions might work with a rounded-up number of channels instead of\nthe original ones and compute the correct result (adding zeros does not change\nthe result).\n\nThat enables supporting an arbitrary number of channels with almost no changes\nto the kernels. The price would be some extra computations on those zeros,\nbut either this is negligible or the performance with overheads is still higher\nthan the performance with the plain data layout.\n\nThe picture below depicts the idea. Note that some extra computations occur\nduring computation of `d0`, but that does not affect the result.\n\n![Padded format](images/mem_fmt_padded_blk.png)\n\nSome pitfalls of the given approach:\n\n- The memory size required to keep the data cannot be computed by the formula\n  `sizeof(data_type) * N * C * H * W` anymore. The actual size should always be\n  queried via dnnl_memory_desc_get_size() in C and\n  dnnl::memory::desc::get_size() in C++.\n\n- The actual zero-padding of oneDNN memory objects happen inside the\n  primitive execution functions in order to minimize its performance\n  impact. The current convention is that a primitive execution can\n  assume its inputs are properly zero padded, and should guarantee\n  its outputs are properly zero padded. If a user implements custom\n  kernels on oneDNN blocked memory objects, then they should respect this\n  convention. In particular, element-wise operations that are\n  implemented in the user's code and directly operate on oneDNN\n  blocked layout like this:\n  ~~~\n      for (int e = 0; e < phys_size; ++e)\n          x[e] = eltwise_op(x[e])\n  ~~~\n  are not safe if the data is padded with zeros and `eltwise_op(0) != 0`.\n\nRelevant oneDNN code:\n~~~cpp\n    const int block_size = 8;\n    const int C = 17;\n    const int C_padded = div_up(17, block_size) * block_size;\n\n    const int ndims = 4;\n    memory::dims dims = {N, C, H, W};\n\n    memory::desc(dims, memory::data_type::f32, memory::format_tag::nChw8c);\n\n    memory::dim expect_stride_n =  C_padded * H * W;\n    memory::dim expect_stride_C =  H * W * block_size;\n    memory::dim expect_stride_h =  W * block_size;\n    memory::dim expect_stride_w =  block_size;\n    memory::dim expect_stride_8c = 1;\n\n    const bool expect_true = true\n        && true // logical dims stay as is\n        && md.get_dims()[0] == N\n        && md.get_dims()[1] == C\n        && md.get_dims()[2] == H\n        && md",
+    "sha256:43d955d1dc2fdf4719322b16cad370eb1cef332e42367af906213c4c53f39f61": "Data Types {#dev_guide_data_types}\n==================================\n\noneDNN functionality supports a number of numerical\ndata types. IEEE single precision floating-point (`f32`) is considered\nto be the golden standard in deep learning applications and is supported\nin all the library functions. The purpose of low precision data types\nsupport is to improve performance of compute intensive operations, such as\nconvolutions, inner product, and recurrent neural network cells\nin comparison to `f32`.\n\n| Data type | Description                                                                                                                                                                             |\n|:----------|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|\n| f32       | [IEEE single precision floating-point](https://en.wikipedia.org/wiki/Single-precision_floating-point_format#IEEE_754_single-precision_binary_floating-point_format:_binary32)           |\n| bf16      | [non-IEEE 16-bit floating-point](https://www.intel.com/content/dam/develop/external/us/en/documents/bf16-hardware-numerics-definition-white-paper.pdf)                                  |\n| f16       | [IEEE half precision floating-point](https://en.wikipedia.org/wiki/Half-precision_floating-point_format#IEEE_754_half-precision_binary_floating-point_format:_binary16)                 |\n| s8/u8     | signed/unsigned 8-bit integer                                                                                                                                                           |\n| s4/u4     | signed/unsigned 4-bit integer                                                                                                                                                           |\n| s32       | signed 32-bit integer                                                                                                                                                          |\n| f64       | [IEEE double precision floating-point](https://en.wikipedia.org/wiki/Double-precision_floating-point_format#IEEE_754_double-precision_binary_floating-point_format:_binary64)           |\n| f8\\_e5m2  | [OFP8 standard 8-bit floating-point](https://www.opencompute.org/documents/ocp-8-bit-floating-point-specification-ofp8-revision-1-0-2023-06-20-pdf) with 5 exponent and 2 mantissa bits |\n| f8\\_e4m3  | [OFP8 standard 8-bit floating-point](https://www.opencompute.org/documents/ocp-8-bit-floating-point-specification-ofp8-revision-1-0-2023-06-20-pdf) with 4 exponent and 3 mantissa bits |\n| e8m0      | [MX standard 8-bit scaling type](https://www.opencompute.org/documents/ocp-microscaling-formats-mx-v1-0-spec-final-pdf)                                                                 |\n| f4\\_e2m1  | [MX standard 4-bit floating-point](https://www.opencompute.org/documents/ocp-microscaling-formats-mx-v1-0-spec-final-pdf) with 2 exponent and 1 mantissa bits                           |\n| u2        | unsigned 2-bit integer                                                                                                                                                           |\n| u3        | unsigned 3-bit integer. Flat LSB-first bit-packing is used with value i at bits [3i:3i+2], 8 values per 3 bytes                                     |\n\n## Inference and Training\n\noneDNN supports training and inference with the following data types:\n\n| Data type | Inference | Training |\n| :-------- | :-------: | :------: |\n| f64       | `+`(1)    | `+`(1)   |\n| f32       | `+`       | `+`      |\n| bf16      | `+`       | `+`      |\n| f16       | `+`       | `+`      |\n| fp8(3)    | `+`       | `+`      |\n| s8        | `+`       |          |\n| u8        | `+`       |          |\n| f4\\_e2m1  | `+`       |          |\n| s4        | `+`(2)    |          |\n| u4        | `+`(2)    |          |\n| u3        | `+`(2)    |          |\n| u2        | `+`(2)    |          |\n\nFootnotes:\n1. `f64` support is limited to matmul, convolution, reorder, layer normalization, and\n   pooling primitives on Intel GPUs.\n2. `s4`/`u4`/`u2`/`u3` data types are only supported as a storage data type for weights argument\n   in case of weight-only quantization. For more details, refer to\n   [Matmul Tutorial: weight-only quantization](@ref matmul_with_weight_only_quantization_cpp).\n3. `fp8` data type includes `f8_e5m2` and `f8_e4m3`.\n\n@note\n    Data type support may also be limited by hardware capabilities. Refer to\n    [Hardware Limitations](@ref data_types_hardware_limitations) section below\n    for details.\n\n@note\n    Using lower precision arithmetic may require changes in the deep learning\n    model implementation.\n\nSee topics for the corresponding data types details:\n * @ref dev_guide_inference_int8\n * @ref dev_guide_attributes_quantization\n * @ref dev_guide_training_bf16\n * @ref dev_guide_attributes_fpmath_mode\n * @ref matmul_with_weight_only_quantization_cpp\n * @ref matmul_f8_quantization_cpp\n\nIndividual primitives may have additional limitations with respect to data type\nby each primitive is included in the corresponding sections of the developer\nguide.\n\n## General numerical behavior of the oneDNN library\n\nDuring a primitive computation, oneDNN can use different datatypes\nthan those of the inputs/outputs. In particular, oneDNN uses wider\naccumulator datatypes (`s32` for integral computations, and `f32`/`f64` for\nfloating-point computations), and converts intermediate results to `f32`\nbefore applying post-ops (`f64` configuration does not support\npost-ops).  The following formula governs the datatypes dynamic during\na primitive computation:\n\n\\f[\n\\operatorname{convert_{dst\\_dt}} ( \\operatorname{zp_{dst}} + 1/\\operatorname{scale_{dst}} * \\operatorname{postops_{f32}} (\\operatorname{convert_{f32}} (\\operatorname{Op}(\\operatorname{src_{src\\_dt}}, \\operatorname{weights_{wei\\_dt}}, ...))))\n\\f]\n\nThe `Op` output datatype depends on the datatype of its inputs:\n- if `src`, `weights`, ... are floating-point datatype (`f32`, `f16`,\n  `bf16`, `f8_e5m2`, `f8_e4m3`, `f4_e2m1`), then the `Op` outputs `f32` elements.\n- if `src`, `weights`, ... are integral datatypes (`s8`, `u8`, `s32`), then\n  the `Op` outputs `s32` elements.\n- if the primitive allows to mix input datatypes, the `Op` outputs\n  datatype will be `s32` if its weights are an integral datatype, or `f32`\n  otherwise.\n\nThe accumulation datatype used during `Op` computation is governed by\nthe `accumulation_mode` attribute of the primitive. By default, `f32` is\nused for floating-point primitives (or `f64` for `f64` primitives) and `s32`\nis used for integral primitives.\n\nNo downconversions are allowed by default, but can be enabled using\nthe floating-point math controls described in @ref\ndev_guide_attributes_fpmath_mode.\n\nThe \\f$convert_{dst\\_dt}\\f$ conversion is guaranteed to be faithfully\nrounded but not guaranteed to be correctly rounded (the returned value\nis not always the closest one but one of the two closest representable\nvalue). In particular, some hardware platforms have no direct\nconversion instructions from `f32` data type to low-precision data types\nsuch as `f8` or `f4`, and will perform conversion through an\nintermediate data type (for example `f16` or `bf16`), which may result in\n[double rounding](https://en.wikipedia.org/wiki/Rounding#Double_rounding).\n\nConversions to integral datatypes saturate upon overflow. Conversions of\nfloating-point datatypes compliant to MXFP schemes saturate upon overflow,\nwhereas conversions to any other floating-point datatypes don't.\n\n\n### Rounding mode and denormal handling\n\noneDNN floating-point computation behavior follows the floating-point\nenvironment for the given device runtime by default. In particular,\nthe floating-point environment can control:\n- the rounding mode. It is set to round-to-nearest tie-even by default\n  on x64 systems as well as devices running on SYCL and openCL runtime.\n- the handling of denormal values. Computation on denormals are not\n  flushed to zero by default. Note denormal handling can negatively\n  impact performance on x64 systems.\n\n@note\n  For CPU devices, the default floating-point environment is defined by\n  the C and C++ standards in the following header:\n~~~cpp\n#include <fenv.h>\n~~~\n  Rounding mode can be changed globally using the `fesetround()` C function.\n\n@note\n  Most DNN applications do not require precise computations with denormal\n  numbers and flushing these denormals to zero can improve performance.\n  On x64 systems, the floating-point environment can be updated to allow\n  flushing denormals to zero as follow:\n~~~cpp\n#include <xmmintrin.h>\n_MM_SET_FLUSH_ZERO_MODE(_MM_FLUSH_ZERO_ON);\n~~~\n\n@note\n  On some hardware architectures, low-precision datatype acceleration\n  ignores floating-point environment and will flush denormal outputs\n  to zero (FTZ). In particular this is the case for Intel AMX\n  instruction set.\n\noneDNN also exposes non-standard stochastic rounding through the\n`rounding_mode` primitive attribute. More details on this attribute\ncan be found in @ref dev_guide_attributes_rounding_mode.\n\n@anchor data_types_hardware_limitations\n## Hardware Limitations\n\nWhile all the platforms oneDNN supports have hardware acceleration for\n`f32` arithmetic, that is not the case for other data types. Support\nfor low precision data types may not be available for older\nplatforms. The next sections explain limitations that exist for low\nprecision data types for Intel 64/AMD64 based processors and Intel Graphpics.\n\n### Intel 64/AMD64 Processors\n\noneDNN performance optimizations for Intel Architecture Processors are\nspecialized based on Instruction Set Architecture (ISA). The following\ntable indicates data types support for every supported ISA:\n\n| ISA                                                  | f64     | f32     | bf16    | f16     | s8/u8   | fp8     | f4_e2m1 | s4/u4    |\n| ---------------------------------------------------- | ------- | ------- | ------- | ------- | ------- | ------- | ------- | -------- |\n| Intel AVX2                                           |         | `+`     |         |         | `+`(1)  |         |         |          |\n| Intel AVX2 with Intel DL Boost (int8)                |         | `+`     |         |         | `+`     |         |         |          |\n| Intel AVX-512                                        |         | `+`     | `.`(2)  |         | `+`(1)  |         | `.`(4)  |          |\n| Intel AVX-512 with Intel DL Boost (int8)             |         | `+`     | `.`(2)  |         | `+`     |         | `.`(4)  |          |\n| Intel AVX-512 with Intel DL Boost (int8, bf16)       |         | `+`     | `+`     |         | `+`     |         | `.`(4)  |          |\n| Intel AVX2 with Intel DL Boost (int8) and NE_CONVERT |         | `+`     | `.`     | `.`     | `+`     |         |         |          |\n| Intel AVX10.1 with Intel AMX (int8, bf16)            |         | `+`     | `+`     | `.`(3)  | `+`     |         | `.`(4)  | `.`      |\n| Intel AVX10.1 with Intel AMX (int8, bf16, f16)       |         | `+`     | `+`     | `+`     | `+`     | `.`     | `.`(4)  | `.`      |\n| Intel AVX10.2                                        |         | `+`     | `+`     | `+`     | `+`     | `.`     | `.`(4)  | `.`      |\n| Intel AVX10.2 with Intel AMX (int8, bf16, fp16, fp8) |         | `+`     | `+`     | `+`     | `+`     | `+`     | `.`(4)  | `.`      |\n\nLegend:\n* `+` indicates oneDNN uses hardware-native compute support for this data type.\n* `.` indicates oneDNN supports this data type via conversion to a higher precision data type.\n\nFootnotes:\n1. See @ref dev_guide_int8_computations in the Developer Guide for additional\n   limitations related to `u8`/`s8` arithmetic.\n2. The library has functional `bf16` support on processors with\n   Intel AVX-512 Byte and Word Instructions (AVX512BW) support for validation\n   purposes. The performance of `bf16` primitives on platforms without\n   hardware acceleration for `bf16` is 3-4x lower in comparison to\n   the same operations on the `f32` data type.\n3. Intel AVX-512 `f16` instructions accumulate to `f16`. To avoid overflow, the `f16`\n   primitives might up-convert the data to `f32` before performing math operations.\n   This can lead to scenarios where an `f16` primitive may perform slower than\n   similar `f32` primitive.\n4. `f4_e2m1` weights are supported by MatMul with `f32` source and destination\n   via decompression to `f32` using Intel AVX-512. This includes MXFP4 weights\n   with `e8m0` scales for groups of 32 elements along the reduction dimension.\n\n### Intel Graphics\n\noneDNN performance optimizations for Intel Graphics are specialized based on\ndevice microarchitecture (uArch). The following uArchs and associated devices\nhave specialized optimizations in the library:\n * Xe-LPG\n   * Intel Graphics for Intel Core Ultra Series 1 processors (formerly Meteor Lake)\n * Xe-LPG+\n   * Intel Graphics for Intel Core Ultra Series 2 processors (formerly Arrow Lake)\n * Xe-HPG\n   * Intel Arc A-Series Graphics (formerly Achemist)\n   * Intel Data Center GPU Flex Series (formerly Arctic Sound)\n * Xe-HPC\n   * Intel Data Center GPU Max Series (formerly Ponte Vecchio)\n * Xe2-LPG\n   * Intel Graphics for Intel Core Ultra Series 2 processors (formerly Lunar Lake)\n * Xe2-HPG\n   * Intel Arc B-Series Graphics (formerly Battlemage)\n * Xe3-LPG\n   * Intel Graphics for Intel Core Ultra Series 3 processors (formerly Panther Lake)\n   * Intel Graphics for Intel Core Series 3 processors (code name Wildcat Lake)\n   * Intel Graphics for future Intel Core Ultra processors (code name Nova Lake S)\n * Xe3p-LPG\n   * Intel Graphics for future Intel Core Ultra processors (code name Nova Lake P)\n * Xe3p-XPC\n   * Intel GPU D-Series (formerly Crescent Island)\n\nThe following table indicates the data types support for each uArch supported by oneDNN.\n\n| uArch    | f64     | f32     | bf16    | f16     | s8/u8   | f8      | f4_e2m1 | s4/u4/u2 |\n| -------- | ------- | ------- | ------- | ------- | ------- | ------- | ------- | -------- |\n| Xe-LPG   |         | `+`     | `.`     | `+`(1)  | `+`     |         |         |          |\n| Xe-LPG+  |         | `+`     | `+`     | `+`     | `+`     |         |         |          |\n| Xe-HPG   |         | `+`     | `+`     | `+`     | `+`     | `.`     |         | `.`      |\n| Xe-HPC   | `+`     | `+`     | `+`     | `+`     | `+`     | `.`     | `.`     | `.`      |\n| Xe2-LPG  | `+`     | `+`     | `+`     | `+`     | `+`     | `.`     | `.`     | `.`      |\n| Xe2-HPG  | `+`     | `+`     | `+`     | `+`     | `+`     | `.`     | `.`     | `.`      |\n| Xe3-LPG  | `+`     | `+`     | `+`     | `+`     | `+`     | `.`     | `.`     | `.`      |\n| Xe3p-LPG | `+`     | `+`     | `+`     | `+`     | `+`     | `+`     | `.`     | `.`      |\n| Xe3p-XPC | `+`     | `+`     | `+`     | `+`     | `+`     | `+`     | `+`     | `.`      |\n\nLegend:\n* `+` ind",
+    "sha256:ce728a3f89ab82f60bd45984064278483dad63d3a15ba9b90e497575f3ed1be9": "\nVerbose Mode {#dev_guide_verbose}\n========================================================\n\noneDNN verbose mode enables tracing the execution of oneDNN API\ncalls. This is a useful feature for collecting statistics to profile\nan application or for troubleshooting API usage errors. When verbose\nmode is enabled oneDNN will print out information to `stdout`.\n\n\n## Build-Time Controls\n\nAt build-time, support for this feature is controlled via cmake option\n`ONEDNN_VERBOSE`.\n\n| CMake Option   | Supported values (defaults in bold) | Description                                    |\n|:---------------|:------------------------------------|:-----------------------------------------------|\n| ONEDNN_VERBOSE | **ON**, OFF                         | Enables [verbose mode](@ref dev_guide_verbose) |\n\n## Run-Time Controls\n\nWhen the feature is enabled at build-time, the `ONEDNN_VERBOSE`\nenvironment variable can be used to turn verbose mode on and control\nthe type of tracing information to display.\n\n| Environment variable       | Value               | Description                                       |\n|:---------------------------|:--------------------|:--------------------------------------------------|\n| `ONEDNN_VERBOSE`           | `none`              | no messages printed                               |\n| \\                          | **`error`**         | **error messages**  (default)                     |\n| \\                          | `warn`              | warning messages                                  |\n| \\                          | `check`             | primitive creation parameter checking information |\n| \\                          | `profile_create`    | primitive creation  timings                       |\n| \\                          | `profile_exec`      | primitive execution timings                       |\n| \\                          | `profile`           | primitive creation and execution timings          |\n| \\                          | `dispatch`          | primitive dispatching information                 |\n| \\                          | `all`               | enables all above flags but `none`                |\n| \\                          | `debuginfo=<level>` | enables internal debug printing (for developers)  |\n| `ONEDNN_VERBOSE_TIMESTAMP` | **0**               | **display timestamps disabled (default)**         |\n| \\                          | 1                   | display timestamps enabled                        |\n\nThe oneDNN verbose can also be managed at run-time with the following\nfunctions:\n* @ref dnnl::set_verbose\n* @ref dnnl::verbose_profiling_enabled\n\n@warning\nUser-managed SYCL or OpenCL queue must have profiling enabled for oneDNN verbose\nto report performance data:\n* `CL_QUEUE_PROFILING_ENABLE` flag for OpenCL\n* `sycl::property::queue::enable_profiling` for SYCL\nUse @ref dnnl::verbose_profiling_enabled function to query whether verbose\nprofiling mode is enabled using `ONEDNN_VERBOSE` environment variable or\n@ref dnnl::set_verbose API.\n\n@warning\nVerbose mode has non-negligible performance impact on oneDNN calls when\nenabled.\nEnabling profiling on SYCL or OpenCL queue has non-negligible application level\nperformance impact.\n\nThe verbose flags can be combined,\ne.g. `ONEDNN_VERBOSE=profile,dispatch` will enable printing both\nperformance profiling information, and information relative to why a\ngiven oneDNN primitive implementation was dispatched. In general, we\nrecommend using `ONEDNN_VERBOSE=all`, unless message printing overhead\nbecomes noticeable.\n\n`debuginfo` information is available only if the library is built with\n`ONEDNN_DEV_MODE=ON`.\n\noneDNN verbose also provides a `filter` option, which takes a regular\nexpression and applies the verbose output to matching components. Currently, the\nsupported components are `primitive`, `graph`, `gemm_api` and primitive kind\nnames. Here are some examples of usage:\n\n- `ONEDNN_VERBOSE=profile_exec,filter=graph` will print verbose of\n  compiled_partition execution profiling from graph API\n- `ONEDNN_VERBOSE=profile_exec,filter=prim` will print verbose of primitive\n  execution profiling from primitive API\n- `ONEDNN_VERBOSE=profile_exec,filter=conv\\|matmul` will print execution\n  profiling verbose of (de)convolution and matmul primitive\n- Filter won't work if the regular expression is invalid\n- Only the last one will take effect if multiple filters are specified\n\noneDNN supports the following legacy settings:\n\n| Environment variable | Value | Description                                                       |\n|:---------------------|:------|:------------------------------------------------------------------|\n| ONEDNN_VERBOSE       | 0     | no verbose output, replaced by `none`                             |\n| \\                    | 1     | primitive execution profiling timings, replaced by `profile_exec` |\n| \\                    | 2     | primitive creation and execution timings, replaced by `profile`   |\n\nThe function setting takes precedence over the environment variable.\n\n## Example\n\n### Troubleshooting primitive creation issues\n\nWhen facing functional issues, we recommend using `ONEDNN_VERBOSE=all`\nas it will provide insights on why a given primitive cannot be\ncreated.  Here is an example of output one can get when providing\nincorrect dimensions to a matmul primitive.\n\n~~~sh\nONEDNN_VERBOSE=all ./benchdnn --matmul 256x256:25x256\n~~~\n\nThis produces the following output:\n\n~~~sh\nonednn_verbose,v0,info,oneDNN v3.2.0 (commit 6afab8e57f65a8995685d97ba6f80fa6c24b87a0)\nonednn_verbose,v0,info,cpu,runtime:OpenMP,nthr:128\nonednn_verbose,v0,info,cpu,isa:Intel AVX-512 with Intel DL Boost\nonednn_verbose,v0,info,gpu,runtime:none\nonednn_verbose,v0,info,graph,backend,0:dnnl_backend\nonednn_verbose,v0,primitive,info,template:operation,engine,primitive,implementation,prop_kind,memory_descriptors,attributes,auxiliary,problem_desc,exec_time\nonednn_verbose,v0,graph,info,template:operation,engine,partition_id,partition_kind,op_names,data_formats,logical_tensors,fpmath_mode,backend,exec_time\nonednn_verbose,v0,primitive,create:check,matmul,dimension src:1 is inconsistent with weights:0,src/common/matmul.cpp:144\n~~~\n\nThe last line here shows that the matmul primitive failed to be\ncreated because of a dimension mismatch between its two operands.\n\n### Profiling a workload\n\nTo understand a full application performance, it is useful to\nbreak down performance bottlenecks.\n`ONEDNN_VERBOSE=profile` does just that and shows\n- how much time is spent in primitive creation\n- how much time is spent in each primitive execution\n- how often a given primitive is called.\n\nPlease see the profiling example [here](@ref performance_profiling_cpp), as it\nuses ONEDNN_VERBOSE output to tune oneDNN code to align with\n[best practices](@ref dev_guide_inference).\n\n#### Asynchronous Verbose Mode for GPU engines\n\nWhen oneDNN verbose mode is enabled for primitive execution profiling, the\nexecution time for synchronous runtimes is calculated based on the wall time\nmeasured before and after primitive execution.\nFor GPU runtimes, which are generally asynchronous, using synchronizing\nmethodology can lead to additional overhead due to host-to-device stream\nsynchronization on entry and on exit in the `dnnl::primitive::execute()` call.\n\nTo ensure accurate tracking of timing information for GPU runtimes, the verbose\nmode uses a non-blocking approach which prints device-measured\ntimes for primitive execution instead of relying on the wall time\nmeasurements. Asynchronous profiling is currently supported for OpenCL, SYCL\nand L0 runtimes on Intel GPUs.\n\nAsynchronous profiling is also supported for CPU runtimes using the\nAsynchronous Threadpool execution model. In this mode, execution times are\nlogged for threadpool events in a non-blocking manner, provided that\nuser-defined threadpool event interfaces are available in the build. See the\nthreadpool interface [examples](https://uxlfoundation.github.io/oneDNN/dev_guide_threadpool.html)\nfor details.\n\n@note\nSYCL Graph recording is incompatible with SYCL queue profiling. As a result,\nasynchronous verbose profiling is automatically paused for the duration of any\nSYCL graph recording session and resumed once recording completes.\n\n@note\nFor OpenCL and SYCL runtimes, asynchronous verbose profiling requires queue\nprofiling to be enabled on the stream's queue. If queue profiling is not\nenabled, verbose profiling is silently disabled for the stream and no profiling\nlogs are emitted. For SYCL, this restriction can be lifted by building with\n`-DDNNL_EXPERIMENTAL_ENABLE_SYCL_PROFILING_TAG=ON`, which uses the experimental\n`sycl_ext_oneapi_profiling_tag` extension to enable profiling on any SYCL queue\nregardless of whether queue profiling was enabled at queue creation time. Note\nthat this extension is experimental and its availability is not guaranteed\nacross all SYCL toolkit versions.\n\n@note\nFor GPU runtimes, asynchronous verbose profiling applies only to streams\ncreated while `profile_exec` is enabled; enabling it later with\n@ref dnnl::set_verbose falls back to host-measured times for existing streams.\nFor the asynchronous threadpool, it can be enabled or disabled at any time.\n\n### Understanding why a given implementation is dispatched\n\nWhen performance is lower than expected, it is usually likely due to\nthe dispatching of a lower performing implementation. Hence it can be\nuseful to understand what circumstance led oneDNN to dispatch a\nlower performance implementation. This can be observed by using\n`ONEDNN_VERBOSE=dispatch`.\n\n~~~sh\nONEDNN_VERBOSE=dispatch ./benchdnn --matmul --dt=u8:s8:f32 256x256:256x256\n~~~\n\nThis produces the following log (shortened for brevity).\n\n~~~sh\nonednn_verbose,v0,info,oneDNN v3.2.0 (commit 6afab8e57f65a8995685d97ba6f80fa6c24b87a0)\nonednn_verbose,v0,info,cpu,runtime:OpenMP,nthr:128\nonednn_verbose,v0,info,cpu,isa:Intel AVX-512 with Intel DL Boost\nonednn_verbose,v0,info,gpu,runtime:none\nonednn_verbose,v0,info,graph,backend,0:dnnl_backend\nonednn_verbose,v0,primitive,info,template:operation,engine,primitive,implementation,prop_kind,memory_descriptors,attributes,auxiliary,problem_desc,exec_time\nonednn_verbose,v0,graph,info,template:operation,engine,partition_id,partition_kind,op_names,data_formats,logical_tensors,fpmath_mode,backend,exec_time\nonednn_verbose,v0,primitive,create:dispatch,matmul,cpu,matmul,brg:avx512_core_amx_fp16,undef,src_u8:a:any:any::f0 wei_s8:a:any:any::f0 dst_f32:a:any:any::f0,,,256x256:256x256,unsupported isa,src/cpu/x64/matmul/brgemm_matmul.cpp:97\nonednn_verbose,v0,primitive,create:dispatch,matmul,cpu,matmul,brg:avx512_core_amx,undef,src_u8:a:any:any::f0 wei_s8:a:any:any::f0 dst_f32:a:any:any::f0,,,256x256:256x256,unsupported isa,src/cpu/x64/matmul/brgemm_matmul.cpp:97\nonednn_verbose,v0,primitive,create:dispatch,matmul,cpu,matmul,brg:avx512_core_fp16,undef,src_u8:a:any:any::f0 wei_s8:a:any:any::f0 dst_f32:a:any:any::f0,,,256x256:256x256,unsupported isa,src/cpu/x64/matmul/brgemm_matmul.cpp:97\nonednn_verbose,v0,primitive,create:dispatch,matmul,cpu,matmul,brg:avx512_core_bf16,undef,src_u8:a:any:any::f0 wei_s8:a:any:any::f0 dst_f32:a:any:any::f0,,,256x256:256x256,unsupported isa,src/cpu/x64/matmul/brgemm_matmul.cpp:97\n~~~\n\nAbove, we can see that the highest performance implementations were\nnot dispatched either because they required a higher ISA, or because\nthey did not support that datatype configuration.\nA complete list of verbose messages encountered in the dispatch mode\ncan be found [here](https://uxlfoundation.github.io/oneDNN/dev_guide_verbose_table.html) along with their explanation.\n\n### Enable ONEDNN_VERBOSE with timestamps\n\n~~~sh\nONEDNN_VERBOSE=profile ONEDNN_VERBOSE_TIMESTAMP=1 ./benchdnn --conv ic16ih7oc16oh7kh5ph2n\"wip\"\n~~~\n\nThis produces the following output:\n\n~~~sh\nonednn_verbose,v0,info,oneDNN v3.2.0 (commit 6afab8e57f65a8995685d97ba6f80fa6c24b87a0)\nonednn_verbose,v0,info,cpu,runtime:OpenMP,nthr:128\nonednn_verbose,v0,info,cpu,isa:Intel AVX-512 with Intel DL Boost\nonednn_verbose,v0,info,gpu,runtime:none\nonednn_verbose,v0,info,graph,backend,0:dnnl_backend\nonednn_verbose,v0,primitive,info,template:timestamp,operation,engine,primitive,implementation,prop_kind,memory_descriptors,attributes,auxiliary,problem_desc,exec_time\nonednn_verbose,v0,graph,info,template:timestamp,operation,engine,partition_id,partition_kind,op_names,data_formats,logical_tensors,fpmath_mode,backend,exec_time\nonednn_verbose,v0,1693533460193.346924,primitive,create:cache_miss,cpu,convolution,jit:avx512_core,forward_training,src_f32:a:blocked:aBcd16b::f0 wei_f32:a:blocked:ABcd16b16a::f0 bia_f32:a:blocked:a::f0 dst_f32:a:blocked:aBcd16b::f0,,alg:convolution_direct,mb2_ic16oc16_ih7oh7kh5sh1dh0ph2_iw7ow7kw5sw1dw0pw2,0.709961\nonednn_verbose,v0,1693533460194.199951,primitive,create:cache_hit,cpu,convolution,jit:avx512_core,forward_training,src_f32:a:blocked:aBcd16b::f0 wei_f32:a:blocked:ABcd16b16a::f0 bia_f32:a:blocked:a::f0 dst_f32:a:blocked:aBcd16b::f0,,alg:convolution_direct,mb2_ic16oc16_ih7oh7kh5sh1dh0ph2_iw7ow7kw5sw1dw0pw2,0.0161133\nonednn_verbose,v0,1693533460228.559082,primitive,create:cache_miss,cpu,reorder,jit:uni,undef,src_f32::blocked:abcd::f0 dst_f32::blocked:ABcd16b16a::f0,,,16x16x5x5,0.724854\nonednn_verbose,v0,1693533460229.437012,primitive,exec,cpu,reorder,jit:uni,undef,src_f32::blocked:abcd::f0 dst_f32::blocked:ABcd16b16a::f0,,,16x16x5x5,16.481\nonednn_verbose,v0,1693533460259.165039,primitive,create:cache_miss,cpu,reorder,jit:blk,undef,src_f32::blocked:abcd::f0 dst_f32::blocked:aBcd16b::f0,,,2x16x7x7,0.349854\nonednn_verbose,v0,1693533460259.586914,primitive,exec,cpu,reorder,jit:blk,undef,src_f32::blocked:abcd::f0 dst_f32::blocked:aBcd16b::f0,,,2x16x7x7,12.604\nonednn_verbose,v0,1693533460272.332031,primitive,create:cache_miss,cpu,reorder,simple:any,undef,src_f32::blocked:a::f0 dst_f32::blocked:a::f0,,,16,0.0358887\nonednn_verbose,v0,1693533460272.416992,primitive,exec,cpu,reorder,simple:any,undef,src_f32::blocked:a::f0 dst_f32::blocked:a::f0,,,16,0.052002\nonednn_verbose,v0,1693533460272.561035,primitive,exec,cpu,convolution,jit:avx512_core,forward_training,src_f32:a:blocked:aBcd16b::f0 wei_f32:a:blocked:ABcd16b16a::f0 bia_f32:a:blocked:a::f0 dst_f32:a:blocked:aBcd16b::f0,,alg:convolution_direct,mb2_ic16oc16_ih7oh7kh5sh1dh0ph2_iw7ow7kw5sw1dw0pw2,0.0878906\nonednn_verbose,v0,1693533460313.719971,primitive,create:cache_miss,cpu,reorder,jit:blk,undef,src_f32::blocked:aBcd16b::f0 dst_f32::blocked:abcd::f0,,,2x16x7x7,0.275146\nonednn_verbose,v0,1693533460314.072021,primitive,exec,cpu,reorder,jit:blk,undef,src_f32::blocked:aBcd16b::f0 dst_f32::blocked:abcd::f0,,,2x16x7x7,18.8389\n0:PASSED __REPRO: --conv ic16ih7oc16oh7kh5ph2nwip\n~~~\n\n## Decrypting the Output\n\nThe first lines of verbose information, which are denoted with `info`, contain\nthe build version and git hash, if available, as well as CPU and GPU runtimes.\nIt also includes graph API backends, the supported instruction set architecture,\nand the verbose output format template since the amount of fields may vary\ndepending on",
+    "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855": ""
+  },
+  "evaluations": [
+    {
+      "question_id": "q_002",
+      "question_text": "On Intel CPUs without native avx512_core_fp16 support, how does oneDNN's f16 data type behavior in matmul and convolution primitives differ from bf16 in terms of compute path (native vs. up-conversion to f32), accumulation data type, and the need for reorders when mixing f16 weights with f32 activations?",
+      "category": null,
+      "difficulty": "advanced",
+      "scores": {
+        "baseline": {
+          "numeric_claims": [
+            "Max ~65504 for f16: right",
+            "10 mantissa bits for f16: right",
+            "7 mantissa bits for bf16: right",
+            "bf16 widening is a 16-bit shift: right",
+            "AB16b64a4b blocked format example: plausible"
+          ],
+          "correctness": 45.0,
+          "completeness": 45.0,
+          "specificity": 60.0,
+          "code_quality": 55.0,
+          "actionability": 55.0,
+          "aggregate": 49.0,
+          "reasoning": {
+            "correctness": "The answer claims bf16 and f16 behave alike without native support, but oneDNN documents that f16 without avx512_core_fp16 is up-converted to f32 and computed there (with f32 accumulation), whereas bf16 without native support is typically not supported or only has slow reference/emulated paths, so the contrast the question asks about is blurred; the claim that mixed f16 weights with f32 activations always needs a reorder is also stated too categorically.",
+            "completeness": "It covers compute path, accumulation and reorders, but misses the key distinction that f16 falls back via f32 up-conversion while bf16 behaves differently, and does not address convolution specifically.",
+            "specificity": "It uses real oneDNN identifiers such as format_tag::any, ONEDNN_VERBOSE, DNNL_MAX_CPU_ISA and pd.weights_desc(), but the blocked-format name and the claim that DNNL_MAX_CPU_ISA=AVX512_CORE tests the fallback are only loosely accurate.",
+            "code_quality": "The example is mostly plausible oneDNN v3 code, but the description is inconsistent: it says f16 activations with f16 weights give an f32 dst, which is not guaranteed to be a supported combination, and the missing declarations (M, K, N and the pointers) mean it won't run as written.",
+            "actionability": "The user can follow the reorder pattern and verbose checking, but the conceptual guidance on f16 versus bf16 behavior is unreliable."
+          },
+          "unread_claims": [
+            4
+          ],
+          "judge_context_source": "stored",
+          "judge_context_sha256": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "docs": {
+          "numeric_claims": [
+            "bf16 on plain AVX-512 is 3-4x slower than f32: right",
+            "f16 accumulates in f16 with native AVX-512 FP16 instructions (footnote 3): right",
+            "f32 default accumulation for floating-point primitives: right"
+          ],
+          "correctness": 62.0,
+          "completeness": 55.0,
+          "specificity": 75.0,
+          "code_quality": 65.0,
+          "actionability": 62.0,
+          "aggregate": 61.2,
+          "reasoning": {
+            "correctness": "The table-based facts are accurate, but the answer says both types behave alike and that f16 may lack a kernel, while the expected answer likely states that f16 on such CPUs up-converts to f32 with f32 accumulation, and that mixing f16 weights with f32 activations needs a reorder or conversion. The claim that no reorder is needed for type conversion is speculative and likely wrong.",
+            "completeness": "It covers compute path and accumulation but hedges on the f16-weights/f32-activations reorder question, saying the docs do not state it, so the third part is only weakly answered.",
+            "specificity": "It uses real oneDNN identifiers (format_tag::any, accumulation_mode, DNNL_VERBOSE, dnnl_unimplemented, convert_dst_dt), though several are from the docs rather than precise to the question.",
+            "code_quality": "The code is plausible, but the matmul primitive_desc with f32 src, f16 weights and f32 dst may not be supported, and the snippet is incomplete since it never executes the matmul.",
+            "actionability": "The recommendations (verbose output, benchmarking, fallback) are practical, but the uncertainty about reorders limits how directly the user can apply the answer."
+          },
+          "judge_context_source": "stored",
+          "judge_context_sha256": "sha256:43d955d1dc2fdf4719322b16cad370eb1cef332e42367af906213c4c53f39f61"
+        }
+      },
+      "deltas_vs_baseline": {
+        "docs": 12.2
+      }
+    },
+    {
+      "question_id": "q_003",
+      "question_text": "When I create a matmul primitive descriptor with f4_e2m1 weights (or a reorder from f32 to f4_e2m1) on an Intel CPU, I get an unimplemented status from primitive descriptor creation; which data type combinations, memory formats, and scale/attribute settings are required for f4_e2m1 to be supported, and why would oneDNN return dnnl_unimplemented instead of falling back to a reference implementation?",
+      "category": null,
+      "difficulty": "advanced",
+      "scores": {
+        "baseline": {
+          "numeric_claims": [
+            "group size 32 along K for MX-style scales: right",
+            "mask 0b11 for K x N weights with groups {32,1}: right (mask covers dims 0 and 1)",
+            "scale data type e8m0: right",
+            "two 4-bit values per byte: right"
+          ],
+          "correctness": 55.0,
+          "completeness": 50.0,
+          "specificity": 55.0,
+          "code_quality": 55.0,
+          "actionability": 50.0,
+          "aggregate": 53.0,
+          "reasoning": {
+            "correctness": "Core points are plausible (no generic fallback, ref impl limited, e8m0 scales with groups of 32), but the answer hedges heavily and claims like 'oneDNN has no generic fallback' and the 'ONEDNN_VERBOSE=all lists rejected implementations with reasons' are partly overstated; it also doesn't state the actual supported combos (f4 mostly supported via specific reorder/matmul paths, with f4_e2m1 weights typically needing f16/bf16/f32 src and specific attributes like fpmath mode), so it is only partially accurate.",
+            " completeness": "It covers the dtype, scale, format, and fallback reasons generically but never states concrete supported combinations or the actual reason for the f32->f4 reorder failure, deferring to the docs.",
+            "specificity": "Uses real oneDNN identifiers (set_scales, format_tag::any, impl_info_str, ONEDNN_VERBOSE, e8m0) but the attribute usage is generic and no f4-specific details such as fpmath_mode or the actual implementation names are given.",
+            "code_quality": "The code is plausible and close to the v3.x API, but the set_scales signature with groups and a data type, and the matmul primitive_desc constructor with attr, are used without confirmation, and bf16 src with f4 weights and f32 dst may itself be unsupported, so it may still return unimplemented.",
+            "actionability": "The bisecting and verbose-log advice is useful, but without a definite supported combination the user may still hit unimplemented."
+          },
+          "judge_context_source": "stored",
+          "judge_context_sha256": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "docs": {
+          "numeric_claims": [],
+          "correctness": 72.0,
+          "completeness": 35.0,
+          "specificity": 65.0,
+          "code_quality": 60.0,
+          "actionability": 55.0,
+          "aggregate": 58.8,
+          "reasoning": {
+            "correctness": "The claims about verbose modes, dispatch rejection, and no automatic reference fallback are accurate. The 'create:check' and 'dispatch' grep matches the doc format, though the answer is hedged and says nothing wrong on f4 specifics.",
+            "completeness": "It does not answer the core question of which data type combinations, formats, and scale settings f4_e2m1 requires, and it defers to the docs. It does explain the unimplemented-versus-fallback reasoning in a general way.",
+            "specificity": "It uses real oneDNN identifiers (ONEDNN_VERBOSE=dispatch/all, dnnl_unimplemented, matmul::primitive_desc, dnnl::error), but gives no f4-specific details such as scale data types or the weights decompression attributes.",
+            "code_quality": "The snippet is plausible and uses the correct API shape, but it is incomplete, with md_src and the other memory descriptors undefined, and it is only a skeleton for catching the error.",
+            "actionability": "The verbose debugging steps are usable right away, but the user still lacks the concrete configuration needed to make f4_e2m1 work."
+          },
+          "judge_context_source": "stored",
+          "judge_context_sha256": "sha256:ce728a3f89ab82f60bd45984064278483dad63d3a15ba9b90e497575f3ed1be9"
+        }
+      },
+      "deltas_vs_baseline": {
+        "docs": 5.8
+      }
+    },
+    {
+      "question_id": "q_004",
+      "question_text": "Why does oneDNN's int8 convolution primitive require the weights memory descriptor to use format_tag::any at primitive descriptor creation, and when does this cause an extra reorder of weights that a framework should cache rather than perform on every execution?",
+      "category": null,
+      "difficulty": "advanced",
+      "scores": {
+        "baseline": {
+          "numeric_claims": [
+            "OIhw4i16o4i layout name on AVX-512 VNNI: right",
+            "gOIhw4o4i layout name: right (grouped variant)",
+            "reorder costs roughly one full pass over the weights: right"
+          ],
+          "correctness": 82.0,
+          "completeness": 85.0,
+          "specificity": 85.0,
+          "code_quality": 78.0,
+          "actionability": 85.0,
+          "aggregate": 82.4,
+          "reasoning": {
+            "correctness": "Core explanation is accurate (library-chosen blocked layouts, reorder once and cache, key on weights_desc), though the claim that hand-packing fails due to compensation terms is somewhat overstated and the plain-tag claim is slightly loose since some int8 implementations accept plain layouts.",
+            "completeness": "Covers why any is needed, when the reorder occurs, and cache/invalidate conditions including training and shape changes, but omits that the reorder can be skipped when the layouts already match and does not discuss runtime scales/zero-point attributes in detail.",
+            "specificity": "Uses real oneDNN identifiers such as convolution_forward::primitive_desc, weights_desc(), DNNL_ARG_WEIGHTS, and reorder, with realistic blocked-format names.",
+            "code_quality": "The code is mostly valid v3-style oneDNN, but it leaves src_mem, dst_mem, and bia_mem undefined, uses a reorder constructor and execute pattern that is slightly off, and omits the attr scales setup.",
+            "actionability": "The user can follow the steps directly: query weights_desc, reorder once, cache keyed by descriptor and weight version, and size buffers from get_size."
+          },
+          "judge_context_source": "stored",
+          "judge_context_sha256": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "docs": {
+          "numeric_claims": [
+            "groups of 4 consecutive input-channel values per 32-bit lane (VNNI): right",
+            "OIhw4i16o4i-style layouts typical: right",
+            "128\u00b7\u03a3w compensation term for s8 source on u8\u00d7s8 instructions: right",
+            "nChw8c blocking (8 channels) referenced from context: right"
+          ],
+          "correctness": 78.0,
+          "completeness": 80.0,
+          "specificity": 78.0,
+          "code_quality": 68.0,
+          "actionability": 78.0,
+          "aggregate": 76.4,
+          "reasoning": {
+            "correctness": "Core explanation (ISA-dependent blocked layout, VNNI groups of 4, compensation, caching constant weights, separate bwd layout) is accurate, but it says oneDNN may 'fall back or reorder internally on every call' when plain format is hard-coded, which is imprecise since a fixed plain tag typically yields an unsupported/slow implementation, and the 'scales' attribute advice for reorder is partly muddled.",
+            "completeness": "Covers why any is used, when the extra reorder arises, what to cache, invalidation, training vs inference, and size/portability notes; it could be sharper on the specific condition of comparing pd.weights_desc() to the user's layout.",
+            "specificity": "Uses real oneDNN identifiers (format_tag::any, pd.weights_desc(), reorder::primitive_desc, get_size, DNNL_ARG_WEIGHTS), though the int8 weights layout name is generic.",
+            "code_quality": "The example is mostly plausible but has issues: the convolution primitive_desc constructor signature order is questionable (dilations missing in the direct constructor), src_mem and dst_mem are undefined, the reorder reuses the conv attr (with scales) which may be invalid, and when layouts match packed_wei_mem is never populated with user data.",
+            "actionability": "A user can follow the pattern of querying the pd, reordering once, and caching, though the code needs fixes before it runs."
+          },
+          "judge_context_source": "stored",
+          "judge_context_sha256": "sha256:1a31510020bed0312108e2cffed66d81912edb127b23c236d0919e681ea0bf2f"
+        }
+      },
+      "deltas_vs_baseline": {
+        "docs": -6.0
+      }
+    }
+  ],
+  "summary": {
+    "per_arm": {
+      "baseline": {
+        "avg_aggregate": 61.5,
+        "n": 3,
+        "errors": 0,
+        "delta_vs_baseline": null
+      },
+      "docs": {
+        "avg_aggregate": 65.5,
+        "n": 3,
+        "errors": 0,
+        "delta_vs_baseline": 4.0,
+        "significance": {
+          "n": 3,
+          "delta_mean": 4.0,
+          "delta_std": 9.23,
+          "cohens_d": 0.433,
+          "effect": "small",
+          "ci_lo": null,
+          "ci_hi": null,
+          "ci_confidence": 0.95,
+          "ci_method": "sign_flip_inversion",
+          "exact": {
+            "delta_mean": 4.0,
+            "ci_lo": null,
+            "ci_hi": null,
+            "p_adjusted": null
+          },
+          "p": 0.75,
+          "n_changed": 3,
+          "significant": null,
+          "p_adjusted": null,
+          "significant_adjusted": null,
+          "correction": "holm",
+          "correction_family": "arms",
+          "family_size": 1,
+          "family_tested": 0
+        }
+      }
+    }
+  },
+  "judge_context_sources": {
+    "stored": 6
+  },
+  "judge_context": "treatment_material.v1",
+  "judge_model": "sonnet",
+  "judge_provider": "claude-cli",
+  "judge_temperature": null,
+  "judge_prompt_sha256": "sha256:034292bdc6b360e52d98d0f3424e48fea41c9c8ca16a44c4b938476fc85a8499",
+  "judge_metrics": {
+    "calls": 10,
+    "replayed_calls": 0,
+    "cost_known_calls": 0,
+    "cost_usd": null,
+    "prompt_tokens": 64103,
+    "completion_tokens": 5803,
+    "total_tokens": 69906,
+    "redrawn_judgements": 2
+  },
+  "judge_resolved_models": [
+    "claude-sonnet-5-5"
+  ]
+}

@@ -1,0 +1,8 @@
+usage: dokimi dashboard [-h] {generate} ...
+
+positional arguments:
+  {generate}
+    generate  Generate Markdown + JSON dashboard [free]
+
+options:
+  -h, --help  show this help message and exit

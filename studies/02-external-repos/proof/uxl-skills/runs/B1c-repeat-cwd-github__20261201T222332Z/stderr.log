@@ -1,0 +1,2 @@
+note: no .agent-eval/repo-eval.yaml in <scratch>/uxl-skills-at-import; checking the default guidance globs **/AGENTS.md, **/CLAUDE.md, .github/copilot-instructions.md, .github/instructions/*.md (pass --manifest-file to choose)
+4 guidance files, 2 scenarios, at most $0.1 each

@@ -1,0 +1,21 @@
+Loaded 9 questions from <lab>/oneTBB/inputs/questions-9.json
+Arms: baseline, docs
+Model: claude-cli/haiku, harness: arms-runner
+Plugins: none (sha256:e3b0c44298fc1c149afbf4c8996fb924)
+Running 2 arms over 9 questions (arms: baseline, docs)
+[1/9] q_003 OK
+[2/9] q_002 OK
+[3/9] q_001 OK
+[4/9] q_004 OK
+[5/9] q_005 OK
+[6/9] q_006 OK
+[7/9] q_010 OK
+[8/9] q_014 OK
+[9/9] q_012 OK
+Judging arms...
+OK Saved arms comparison: <lab>/oneTBB/runs/E2-arms-9q-rep3__20261202T183039Z/arms.json
+OK Saved arms report:     <lab>/oneTBB/runs/E2-arms-9q-rep3__20261202T183039Z/arms.md
+
+Summary (avg aggregate):
+  baseline                 76.0
+  docs                     74.3 (delta -1.6)

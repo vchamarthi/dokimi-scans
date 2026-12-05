@@ -1,0 +1,248 @@
+[
+  {
+    "source": "repo scan",
+    "code": "path",
+    "location": "agentsmd/AGENTS.md:51",
+    "verdict": "false",
+    "proof": "The sentence explicitly uses scripts/example.py as an example of how to rewrite a path; there is no claim that this file ships."
+  },
+  {
+    "source": "repo scan",
+    "code": "path",
+    "location": "agentsmd/AGENTS.md:51",
+    "verdict": "false",
+    "proof": "The sentence explicitly uses hf-datasets/scripts/example.py as an example of how to rewrite a path; there is no claim that this file ships."
+  },
+  {
+    "source": "repo scan",
+    "code": "unmatched guidance glob",
+    "location": "guidance glob matches no file: **/CLAUDE.md",
+    "verdict": "info",
+    "proof": "Git tracks agentsmd/AGENTS.md as the generated fallback and no file matching this optional convention."
+  },
+  {
+    "source": "repo scan",
+    "code": "unmatched guidance glob",
+    "location": "guidance glob matches no file: .github/copilot-instructions.md",
+    "verdict": "info",
+    "proof": "Git tracks agentsmd/AGENTS.md as the generated fallback and no file matching this optional convention."
+  },
+  {
+    "source": "repo scan",
+    "code": "unmatched guidance glob",
+    "location": "guidance glob matches no file: .github/instructions/*.md",
+    "verdict": "info",
+    "proof": "Git tracks agentsmd/AGENTS.md as the generated fallback and no file matching this optional convention."
+  },
+  {
+    "source": "repo inspect",
+    "code": "checks.lint.missing",
+    "location": ".",
+    "verdict": "info",
+    "proof": "No conventional lint target or config is present. The vendor validates generated files in .github/workflows/generate-agents.yml."
+  },
+  {
+    "source": "repo inspect",
+    "code": "checks.test.runner-unknown",
+    "location": ".",
+    "verdict": "false",
+    "proof": "The workflow .github/workflows/generate-agents.yml:58 runs scripts/test_build_skill_distribution.py, which imports unittest at line 15, defines TestCase at 46 and invokes unittest.main() at 187."
+  },
+  {
+    "source": "repo inspect",
+    "code": "instructions.missing",
+    "location": ".",
+    "verdict": "info",
+    "proof": "Root guidance is absent. README.md:17 offers the generated agentsmd/AGENTS.md as an optional fallback."
+  },
+  {
+    "source": "repo inspect",
+    "code": "safety.capability.high-risk",
+    "location": ".mcp.json",
+    "verdict": "info",
+    "proof": ".mcp.json declares the HF HTTPS MCP server. Its declaration alone does not establish an unsafe execution."
+  },
+  {
+    "source": "catalog check",
+    "code": "granularity.merge",
+    "location": "hf-cloud-sagemaker-deployment-planner / hf-cloud-serving-image-selection",
+    "verdict": "info",
+    "proof": "Deployment planning and serving-image selection concern SageMaker but produce different deliverables. Static overlap proposes a routing test. No actual misrouting was measured."
+  },
+  {
+    "source": "catalog check",
+    "code": "body-too-large",
+    "location": "skills/hf-cli/SKILL.md",
+    "raw_index": 0,
+    "verdict": "info",
+    "proof": "Independent count after the YAML delimiter: 238 lines and 32,788 characters, or approximately 8,197 tokens by the tool's estimator. This is a size advisory; model behavior was not observed."
+  },
+  {
+    "source": "catalog check",
+    "code": "pipe-to-shell",
+    "location": "skills/hf-cli/SKILL.md",
+    "raw_index": 1,
+    "verdict": "real",
+    "proof": "SKILL.md:6 pipes the live CLI installer directly to Bash. The inspected instructions contain no intervening verification."
+  },
+  {
+    "source": "catalog check",
+    "code": "install-unpinned",
+    "location": "skills/hf-cloud-python-env-setup/SKILL.md",
+    "raw_index": 0,
+    "verdict": "false",
+    "proof": "SKILL.md:14 instructs the reader to install the latest boto3 and awscli unless the user requires a version. Lines 47\u201351 implement that policy. The reported absence of pins is true, but the blanket instruction to pin each package contradicts the workflow."
+  },
+  {
+    "source": "catalog check",
+    "code": "script-lint",
+    "location": "skills/hf-cloud-python-env-setup/SKILL.md",
+    "raw_index": 1,
+    "verdict": "info",
+    "proof": "scripts/setup_env.py:68 and 103 pass explicit argv lists to subprocess.run while provisioning a local environment. The lint rule identifies an operation; that alone does not demonstrate a broken workflow."
+  },
+  {
+    "source": "catalog check",
+    "code": "script-lint",
+    "location": "skills/hf-cloud-sagemaker-iam-preflight/SKILL.md",
+    "raw_index": 0,
+    "verdict": "info",
+    "proof": "scripts/check_role.py:59\u201366 passes an explicit argument list to the aws CLI subprocess. The lint rule identifies an operation; that alone does not demonstrate a broken workflow."
+  },
+  {
+    "source": "catalog check",
+    "code": "body-too-large",
+    "location": "skills/hf-cloud-sagemaker-production-defaults/SKILL.md",
+    "raw_index": 0,
+    "verdict": "info",
+    "proof": "Independent count after the YAML delimiter: 414 lines and 26,699 characters, or approximately 6,675 tokens by the tool's estimator. This is a size advisory; model behavior was not observed."
+  },
+  {
+    "source": "catalog check",
+    "code": "script-lint",
+    "location": "skills/hf-cloud-sagemaker-production-defaults/SKILL.md",
+    "raw_index": 1,
+    "verdict": "info",
+    "proof": "scripts/teardown.py:49 passes aws_bin() and an explicit argument list to subprocess.run; invoke_endpoint.py:67 and 148 also use subprocesses. The lint rule identifies an operation; that alone does not demonstrate a broken workflow."
+  },
+  {
+    "source": "catalog check",
+    "code": "script-lint",
+    "location": "skills/hf-cloud-serving-image-selection/SKILL.md",
+    "raw_index": 0,
+    "verdict": "info",
+    "proof": "scripts/mirror_image.py performs its image-copy workflow via CLI subprocess calls. The lint rule identifies an operation; that alone does not demonstrate a broken workflow."
+  },
+  {
+    "source": "catalog check",
+    "code": "install-unpinned",
+    "location": "skills/huggingface-datasets/SKILL.md",
+    "raw_index": 0,
+    "verdict": "real",
+    "proof": "SKILL.md:83 invokes npx -y @huggingface/hub without a package version. Different install dates can resolve different releases."
+  },
+  {
+    "source": "catalog check",
+    "code": "install-unpinned",
+    "location": "skills/huggingface-gradio/SKILL.md",
+    "raw_index": 0,
+    "verdict": "real",
+    "proof": "SKILL.md:126 installs the gradio[mcp] extra without specifying a release. Different install dates can resolve different releases."
+  },
+  {
+    "source": "catalog check",
+    "code": "body-too-large",
+    "location": "skills/huggingface-lora-space-builder/SKILL.md",
+    "raw_index": 0,
+    "verdict": "info",
+    "proof": "Independent count after the YAML delimiter: 389 lines and 32,781 characters, or approximately 8,195 tokens by the tool's estimator. This is a size advisory; model behavior was not observed."
+  },
+  {
+    "source": "catalog check",
+    "code": "install-unpinned",
+    "location": "skills/huggingface-spaces/SKILL.md",
+    "raw_index": 0,
+    "verdict": "false",
+    "proof": "Mixed count. SKILL.md:14 does upgrade huggingface_hub without a version. references/3d-cuda-extensions.md:39 installs a local, version-bearing 0.1 wheel. references/requirements.md:68 describes a git+\u2026 workaround to avoid; it is not a package named git."
+  },
+  {
+    "source": "catalog check",
+    "code": "install-unpinned",
+    "location": "skills/huggingface-trackio/SKILL.md",
+    "raw_index": 0,
+    "verdict": "real",
+    "proof": "references/logging_metrics.md:11 and 13 install trackio without a release. Different install dates can resolve different releases."
+  },
+  {
+    "source": "catalog check",
+    "code": "body-too-large",
+    "location": "skills/huggingface-vision-trainer/SKILL.md",
+    "raw_index": 0,
+    "verdict": "info",
+    "proof": "Independent count after the YAML delimiter: 588 lines and 29,147 characters, or approximately 7,287 tokens by the tool's estimator. This is a size advisory; model behavior was not observed."
+  },
+  {
+    "source": "catalog check",
+    "code": "install-unpinned",
+    "location": "skills/huggingface-vision-trainer/SKILL.md",
+    "raw_index": 1,
+    "verdict": "real",
+    "proof": "references/image_classification_training_notebook.md:26 and references/finetune_sam2_trainer.md:7 name transformers, datasets and other packages without releases. Different install dates can resolve different releases."
+  },
+  {
+    "source": "catalog check",
+    "code": "script-lint",
+    "location": "skills/huggingface-vision-trainer/SKILL.md",
+    "raw_index": 2,
+    "verdict": "info",
+    "proof": "scripts/dataset_inspector.py:45 opens the URL supplied by its Datasets API helper. The lint rule identifies an operation; that alone does not demonstrate a broken workflow."
+  },
+  {
+    "source": "catalog check",
+    "code": "pipe-to-shell",
+    "location": "skills/train-sentence-transformers/SKILL.md",
+    "raw_index": 0,
+    "verdict": "real",
+    "proof": "references/hf_jobs_execution.md:9 pipes the live CLI installer directly to Bash. The inspected instructions contain no intervening verification."
+  },
+  {
+    "source": "catalog check",
+    "code": "install-unpinned",
+    "location": "skills/train-sentence-transformers/SKILL.md",
+    "raw_index": 1,
+    "verdict": "real",
+    "proof": "SKILL.md:105 installs trackio without a version and the optional installation examples in the bundle likewise resolve at install time. Different install dates can resolve different releases."
+  },
+  {
+    "source": "catalog check",
+    "code": "script-lint",
+    "location": "skills/train-sentence-transformers/SKILL.md",
+    "raw_index": 2,
+    "verdict": "info",
+    "proof": "scripts/train_cross_encoder_distillation_example.py:83\u201384 suppresses an error while displaying an optional tracking URL. The lint rule identifies an operation; that alone does not demonstrate a broken workflow."
+  },
+  {
+    "source": "catalog check",
+    "code": "body-too-large",
+    "location": "skills/transformers-js/SKILL.md",
+    "raw_index": 0,
+    "verdict": "info",
+    "proof": "Independent count after the YAML delimiter: 680 lines and 23,978 characters, or approximately 5,994 tokens by the tool's estimator. This is a size advisory; model behavior was not observed."
+  },
+  {
+    "source": "catalog check",
+    "code": "install-unpinned",
+    "location": "skills/transformers-js/SKILL.md",
+    "raw_index": 1,
+    "verdict": "real",
+    "proof": "SKILL.md:30 and 457 install @huggingface/transformers and @huggingface/tokenizers without versions. Different install dates can resolve different releases."
+  },
+  {
+    "source": "catalog check",
+    "code": "description-no-when",
+    "location": "skills/transformers-js/SKILL.md",
+    "raw_index": 2,
+    "verdict": "false",
+    "proof": "The first sentence specifies the selection case: running ML models directly in JavaScript/TypeScript. The following sentences narrow it by task, runtime and acceleration backend."
+  }
+]

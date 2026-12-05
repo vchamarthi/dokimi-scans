@@ -1,0 +1,43 @@
+usage: dokimi answers generate [-h] --product PRODUCT --questions QUESTIONS
+                               [--name NAME] [--out OUTPUT] [--model MODEL]
+                               [--provider {openai,anthropic,amazon-bedrock,google-vertex,openrouter,claude-cli,codex-cli,copilot-cli}]
+                               [--retrieval-tokens N] [--top-k TOP_K]
+                               [--rerank-threshold RERANK_THRESHOLD]
+                               [--debug-retrieval] [--concurrency CONCURRENCY]
+                               [--doc-source DOC_SOURCE]
+                               [--context7-id CONTEXT7_ID] [--ragas]
+                               [--ragas-model RAGAS_MODEL]
+                               [--ragas-provider {openai,anthropic}]
+
+options:
+  -h, --help            show this help message and exit
+  --product PRODUCT     Product name (e.g., oneTBB)
+  --questions QUESTIONS
+                        Path to questions JSON file
+  --name NAME           Run name for multi-model comparison (e.g. gpt4o). Sets
+                        output to
+                        results/{product}_{name}/answers/{product}.json
+  --out OUTPUT          Output file (default: answers/{product}.json)
+  --model MODEL         LLM model for answering
+  --provider {openai,anthropic,amazon-bedrock,google-vertex,openrouter,claude-cli,codex-cli,copilot-cli}
+  --retrieval-tokens N  Max tokens to retrieve per question
+  --top-k TOP_K         Number of docs to retrieve before reranking (default
+                        from config/products.yaml retrieval.top_k or 3)
+  --rerank-threshold RERANK_THRESHOLD
+                        Min relevance score (0-1) to keep docs
+  --debug-retrieval     Include retrieval metadata in output
+  --concurrency CONCURRENCY
+                        Parallel API calls (default: 5)
+  --doc-source DOC_SOURCE
+                        Documentation source: 'context7' (default),
+                        'local:<path>', 'url:<url>', 'none' (baseline answers
+                        only)
+  --context7-id CONTEXT7_ID
+                        Explicit Context7 library ID. Overrides auto-
+                        resolution.
+  --ragas               Run RAGAS meta-evaluation after answer generation and
+                        save alongside answers.
+  --ragas-model RAGAS_MODEL
+                        LLM for RAGAS judge (default: claude-sonnet-5-5)
+  --ragas-provider {openai,anthropic}
+                        Provider for RAGAS judge LLM (default: anthropic)

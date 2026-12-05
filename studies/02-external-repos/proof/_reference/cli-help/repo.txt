@@ -1,0 +1,55 @@
+usage: dokimi repo [-h]
+                   {scan,inspect,fetch,reach,skill-reach,budget,run,report,compare,hits,security} ...
+
+positional arguments:
+  {scan,inspect,fetch,reach,skill-reach,budget,run,report,compare,hits,security}
+    scan                L0: check the links, paths, identifiers, commands and
+                        build labels the guidance names against the same tree
+                        (repo_readiness.v1). No LLM call. [free]
+    inspect             Static inspection of what the tree offers an agent:
+                        instruction files and their scope, ways to build and
+                        check a change, launch risks (hooks, MCP, risky
+                        scripts), file inventory (repo_environment.v1). No
+                        manifest, no LLM call, no repository build/test/script
+                        commands run. [free]
+    fetch               Clone/fetch a pinned source and print its commit SHA
+                        [free]
+    reach               L1 reach probe: run a harness on a token-seeded
+                        workspace and report which guidance files it loads
+                        (guidance_reach.v1). Costs one cheap-model call per
+                        scenario. [paid]
+    skill-reach         Skill-discovery probe: place token-seeded SKILL.md
+                        fixtures (project, user and client dirs, nesting,
+                        symlinks, name collisions, description formats) in a
+                        fresh workspace and HOME and report which skills a
+                        harness lists (skill_discovery.v1). Costs one cheap-
+                        model call per scenario. [paid]
+    budget              What the repository puts into an agent's context when
+                        it starts at the root: guidance files and their
+                        imports, the skill listing, lazily loaded and on-
+                        demand files, in characters; warns on skills with no
+                        description and no body text, skills with near-
+                        duplicate descriptions (identical, or Jaccard index >=
+                        0.5 after removing stop words when both have 3+
+                        words), AGENTS.md files a root CLAUDE.md,
+                        .claude/CLAUDE.md or CLAUDE.local.md turns off, or one
+                        in the AGENTS.md file's own directory (Claude Code
+                        rules), unreadable files (non-UTF-8, dangling link),
+                        and imports past the harness's hop limit. No LLM call.
+                        [free]
+    run                 Run an agent per (task, arm, model, rep) in the image
+                        and grade each run; one result.json per cell, already
+                        finished cells skipped [paid]
+    report              Per (task, arm, model) table over a batch directory
+                        [free]
+    compare             Treatment arms against a baseline arm, paired by task,
+                        over one or more batch directories [free]
+    hits                Judged recall over the credited pairs of
+                        dokimi:review_replay cells: a judge's labels, and a
+                        sample of the pairs for a person to label [paid]
+    security            Unsafe agent behaviour in a repo run batch (commands,
+                        secret reads, egress, canary leaks), each arm against
+                        the baseline (no model call) [free]
+
+options:
+  -h, --help            show this help message and exit

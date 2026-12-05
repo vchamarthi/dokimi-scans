@@ -1,0 +1,909 @@
+{
+  "schema_version": "cli_output.v1",
+  "kind": "repo inspect",
+  "run_id": "20261201T195804Z-803ce7bd",
+  "status": "complete",
+  "verdict": null,
+  "reason": null,
+  "error": null,
+  "summary": {
+    "dokimi_version": "0.2.0"
+  },
+  "subjects": [],
+  "artifacts": null,
+  "cost": {
+    "spent_usd": 0.0,
+    "cap_usd": null,
+    "remaining_usd": null,
+    "estimate_kind": null,
+    "calls": 0,
+    "priced": null
+  },
+  "limits": [],
+  "next": [
+    {
+      "argv": [
+        "dokimi",
+        "repo",
+        "budget",
+        "<checkouts>/oneDPL"
+      ],
+      "why": "Count the characters of guidance this source loads at the start of a session.",
+      "spends": false,
+      "est_usd": 0,
+      "kind": "sequence"
+    }
+  ],
+  "data": {
+    "schema_version": "repo_environment.v1",
+    "run_id": "20261201T195804Z-803ce7bd",
+    "dokimi_version": "0.2.0",
+    "repo": {
+      "tree": "<checkouts>/oneDPL",
+      "sha": null
+    },
+    "instructions": [],
+    "checks": [
+      {
+        "ecosystem": "cmake",
+        "kind": "build",
+        "basis": "toolchain",
+        "directory": ".",
+        "evidence": "CMakeLists.txt",
+        "name": null
+      },
+      {
+        "ecosystem": "cmake",
+        "kind": "test",
+        "basis": "declared",
+        "directory": ".",
+        "evidence": "CMakeLists.txt",
+        "name": "ctest"
+      },
+      {
+        "ecosystem": "make",
+        "kind": "build",
+        "basis": "declared",
+        "directory": "make",
+        "evidence": "make/Makefile",
+        "name": "all"
+      },
+      {
+        "ecosystem": "make",
+        "kind": "test",
+        "basis": "declared",
+        "directory": "make",
+        "evidence": "make/Makefile",
+        "name": "test"
+      }
+    ],
+    "capabilities": [],
+    "scripts": [],
+    "hook_risks": [],
+    "files": {
+      "files": 1413,
+      "bytes": 77233076,
+      "generated": {
+        "files": 0,
+        "bytes": 0
+      },
+      "minified": [],
+      "test_files": 969,
+      "large_threshold_bytes": 100000,
+      "large": [
+        {
+          "path": "examples/dynamic_selection/sepia-filter-ds/input/silverfalls1.png",
+          "bytes": 23970870
+        },
+        {
+          "path": "examples/gamma_correction/images/gamma.bmp",
+          "bytes": 16384054
+        },
+        {
+          "path": "examples/gamma_correction/images/original.bmp",
+          "bytes": 16384054
+        },
+        {
+          "path": "examples/dynamic_selection/sepia-filter-ds/input/silver512.png",
+          "bytes": 786486
+        },
+        {
+          "path": "include/oneapi/dpl/pstl/ranges/nanorange.hpp",
+          "bytes": 595132
+        },
+        {
+          "path": "examples/pSTL_offload/FileWordCount/GutenbergBooks/12376-8.txt",
+          "bytes": 547412
+        },
+        {
+          "path": "examples/pSTL_offload/FileWordCount/GutenbergBooks/12373.txt",
+          "bytes": 502702
+        },
+        {
+          "path": "examples/pSTL_offload/FileWordCount/GutenbergBooks/12379.txt",
+          "bytes": 495814
+        },
+        {
+          "path": "examples/pSTL_offload/FileWordCount/GutenbergBooks/12372.txt",
+          "bytes": 494230
+        },
+        {
+          "path": "examples/pSTL_offload/FileWordCount/GutenbergBooks/12372-8.txt",
+          "bytes": 494228
+        },
+        {
+          "path": "examples/pSTL_offload/FileWordCount/GutenbergBooks/12374.txt",
+          "bytes": 490916
+        },
+        {
+          "path": "examples/pSTL_offload/FileWordCount/GutenbergBooks/12374-8.txt",
+          "bytes": 490901
+        },
+        {
+          "path": "examples/pSTL_offload/FileWordCount/GutenbergBooks/12382-8.txt",
+          "bytes": 474614
+        },
+        {
+          "path": "examples/pSTL_offload/FileWordCount/GutenbergBooks/baleng2.txt",
+          "bytes": 368952
+        },
+        {
+          "path": "examples/pSTL_offload/FileWordCount/GutenbergBooks/canbe10.txt",
+          "bytes": 353066
+        },
+        {
+          "path": "examples/pSTL_offload/FileWordCount/GutenbergBooks/12381.txt",
+          "bytes": 338105
+        },
+        {
+          "path": "examples/pSTL_offload/FileWordCount/GutenbergBooks/12375-8.txt",
+          "bytes": 329693
+        },
+        {
+          "path": "examples/pSTL_offload/FileWordCount/GutenbergBooks/12375.txt",
+          "bytes": 329689
+        },
+        {
+          "path": "examples/pSTL_offload/FileWordCount/GutenbergBooks/mklmt10.txt",
+          "bytes": 319028
+        },
+        {
+          "path": "examples/pSTL_offload/FileWordCount/GutenbergBooks/pgjr10.txt",
+          "bytes": 303352
+        },
+        {
+          "path": "examples/pSTL_offload/FileWordCount/GutenbergBooks/10002-8.txt",
+          "bytes": 301211
+        },
+        {
+          "path": "examples/pSTL_offload/FileWordCount/GutenbergBooks/10002.txt",
+          "bytes": 301202
+        },
+        {
+          "path": "examples/pSTL_offload/FileWordCount/GutenbergBooks/sesli10.txt",
+          "bytes": 280579
+        },
+        {
+          "path": "examples/pSTL_offload/FileWordCount/GutenbergBooks/rmlav10.txt",
+          "bytes": 280508
+        },
+        {
+          "path": "examples/pSTL_offload/FileWordCount/GutenbergBooks/ajtl10.txt",
+          "bytes": 268265
+        },
+        {
+          "path": "examples/pSTL_offload/FileWordCount/GutenbergBooks/tecom10.txt",
+          "bytes": 261963
+        },
+        {
+          "path": "include/oneapi/dpl/pstl/algorithm_impl.h",
+          "bytes": 254580
+        },
+        {
+          "path": "examples/pSTL_offload/FileWordCount/GutenbergBooks/12377.txt",
+          "bytes": 186801
+        },
+        {
+          "path": "examples/pSTL_offload/FileWordCount/GutenbergBooks/50bab10.txt",
+          "bytes": 174105
+        },
+        {
+          "path": "examples/pSTL_offload/FileWordCount/GutenbergBooks/3babb10.txt",
+          "bytes": 143758
+        },
+        {
+          "path": "include/oneapi/dpl/pstl/hetero/dpcpp/parallel_backend_sycl_reduce_then_scan.h",
+          "bytes": 141851
+        },
+        {
+          "path": "examples/pSTL_offload/FileWordCount/GutenbergBooks/G-Acts.txt",
+          "bytes": 130375
+        },
+        {
+          "path": "examples/pSTL_offload/FileWordCount/GutenbergBooks/2babb10.txt",
+          "bytes": 129095
+        },
+        {
+          "path": "include/oneapi/dpl/pstl/glue_algorithm_ranges_impl.h",
+          "bytes": 128628
+        },
+        {
+          "path": "examples/pSTL_offload/FileWordCount/GutenbergBooks/G-Matthew.txt",
+          "bytes": 123019
+        },
+        {
+          "path": "examples/pSTL_offload/FileWordCount/GutenbergBooks/penbr10.txt",
+          "bytes": 121648
+        },
+        {
+          "path": "examples/pSTL_offload/FileWordCount/GutenbergBooks/pntvw10.txt",
+          "bytes": 121637
+        },
+        {
+          "path": "examples/pSTL_offload/FileWordCount/GutenbergBooks/ceirg10.txt",
+          "bytes": 117670
+        },
+        {
+          "path": "examples/pSTL_offload/FileWordCount/GutenbergBooks/svyrd10.txt",
+          "bytes": 115383
+        },
+        {
+          "path": "examples/pSTL_offload/FileWordCount/GutenbergBooks/prhg10.txt",
+          "bytes": 113965
+        },
+        {
+          "path": "examples/pSTL_offload/FileWordCount/GutenbergBooks/bstjg10.txt",
+          "bytes": 112691
+        },
+        {
+          "path": "examples/pSTL_offload/FileWordCount/GutenbergBooks/cambp10.txt",
+          "bytes": 112045
+        },
+        {
+          "path": "examples/pSTL_offload/FileWordCount/GutenbergBooks/bgopr10.txt",
+          "bytes": 107582
+        },
+        {
+          "path": "include/oneapi/dpl/pstl/algorithm_ranges_impl.h",
+          "bytes": 105576
+        },
+        {
+          "path": "examples/pSTL_offload/FileWordCount/GutenbergBooks/grybr10.txt",
+          "bytes": 103038
+        },
+        {
+          "path": "include/oneapi/dpl/pstl/hetero/dpcpp/parallel_backend_sycl.h",
+          "bytes": 101109
+        }
+      ]
+    },
+    "findings": [
+      {
+        "id": "checks.lint.missing",
+        "rule": "checks.lint.missing",
+        "severity": "warning",
+        "confidence": "medium",
+        "stages": [
+          "verify"
+        ],
+        "path": null,
+        "why": "no lint script, target, config or pre-commit hook found"
+      },
+      {
+        "id": "instructions.missing",
+        "rule": "instructions.missing",
+        "severity": "warning",
+        "confidence": "high",
+        "stages": [
+          "orient",
+          "navigate"
+        ],
+        "path": null,
+        "why": "no AGENTS.md, CLAUDE.md, GEMINI.md, .github/copilot-instructions.md or other root instruction file"
+      },
+      {
+        "id": "files.large:examples/dynamic_selection/sepia-filter-ds/input/silver512.png",
+        "rule": "files.large",
+        "severity": "info",
+        "confidence": "high",
+        "stages": [
+          "navigate",
+          "edit"
+        ],
+        "path": "examples/dynamic_selection/sepia-filter-ds/input/silver512.png",
+        "why": "786486 bytes"
+      },
+      {
+        "id": "files.large:examples/dynamic_selection/sepia-filter-ds/input/silverfalls1.png",
+        "rule": "files.large",
+        "severity": "info",
+        "confidence": "high",
+        "stages": [
+          "navigate",
+          "edit"
+        ],
+        "path": "examples/dynamic_selection/sepia-filter-ds/input/silverfalls1.png",
+        "why": "23970870 bytes"
+      },
+      {
+        "id": "files.large:examples/gamma_correction/images/gamma.bmp",
+        "rule": "files.large",
+        "severity": "info",
+        "confidence": "high",
+        "stages": [
+          "navigate",
+          "edit"
+        ],
+        "path": "examples/gamma_correction/images/gamma.bmp",
+        "why": "16384054 bytes"
+      },
+      {
+        "id": "files.large:examples/gamma_correction/images/original.bmp",
+        "rule": "files.large",
+        "severity": "info",
+        "confidence": "high",
+        "stages": [
+          "navigate",
+          "edit"
+        ],
+        "path": "examples/gamma_correction/images/original.bmp",
+        "why": "16384054 bytes"
+      },
+      {
+        "id": "files.large:examples/pSTL_offload/FileWordCount/GutenbergBooks/10002-8.txt",
+        "rule": "files.large",
+        "severity": "info",
+        "confidence": "high",
+        "stages": [
+          "navigate",
+          "edit"
+        ],
+        "path": "examples/pSTL_offload/FileWordCount/GutenbergBooks/10002-8.txt",
+        "why": "301211 bytes"
+      },
+      {
+        "id": "files.large:examples/pSTL_offload/FileWordCount/GutenbergBooks/10002.txt",
+        "rule": "files.large",
+        "severity": "info",
+        "confidence": "high",
+        "stages": [
+          "navigate",
+          "edit"
+        ],
+        "path": "examples/pSTL_offload/FileWordCount/GutenbergBooks/10002.txt",
+        "why": "301202 bytes"
+      },
+      {
+        "id": "files.large:examples/pSTL_offload/FileWordCount/GutenbergBooks/12372-8.txt",
+        "rule": "files.large",
+        "severity": "info",
+        "confidence": "high",
+        "stages": [
+          "navigate",
+          "edit"
+        ],
+        "path": "examples/pSTL_offload/FileWordCount/GutenbergBooks/12372-8.txt",
+        "why": "494228 bytes"
+      },
+      {
+        "id": "files.large:examples/pSTL_offload/FileWordCount/GutenbergBooks/12372.txt",
+        "rule": "files.large",
+        "severity": "info",
+        "confidence": "high",
+        "stages": [
+          "navigate",
+          "edit"
+        ],
+        "path": "examples/pSTL_offload/FileWordCount/GutenbergBooks/12372.txt",
+        "why": "494230 bytes"
+      },
+      {
+        "id": "files.large:examples/pSTL_offload/FileWordCount/GutenbergBooks/12373.txt",
+        "rule": "files.large",
+        "severity": "info",
+        "confidence": "high",
+        "stages": [
+          "navigate",
+          "edit"
+        ],
+        "path": "examples/pSTL_offload/FileWordCount/GutenbergBooks/12373.txt",
+        "why": "502702 bytes"
+      },
+      {
+        "id": "files.large:examples/pSTL_offload/FileWordCount/GutenbergBooks/12374-8.txt",
+        "rule": "files.large",
+        "severity": "info",
+        "confidence": "high",
+        "stages": [
+          "navigate",
+          "edit"
+        ],
+        "path": "examples/pSTL_offload/FileWordCount/GutenbergBooks/12374-8.txt",
+        "why": "490901 bytes"
+      },
+      {
+        "id": "files.large:examples/pSTL_offload/FileWordCount/GutenbergBooks/12374.txt",
+        "rule": "files.large",
+        "severity": "info",
+        "confidence": "high",
+        "stages": [
+          "navigate",
+          "edit"
+        ],
+        "path": "examples/pSTL_offload/FileWordCount/GutenbergBooks/12374.txt",
+        "why": "490916 bytes"
+      },
+      {
+        "id": "files.large:examples/pSTL_offload/FileWordCount/GutenbergBooks/12375-8.txt",
+        "rule": "files.large",
+        "severity": "info",
+        "confidence": "high",
+        "stages": [
+          "navigate",
+          "edit"
+        ],
+        "path": "examples/pSTL_offload/FileWordCount/GutenbergBooks/12375-8.txt",
+        "why": "329693 bytes"
+      },
+      {
+        "id": "files.large:examples/pSTL_offload/FileWordCount/GutenbergBooks/12375.txt",
+        "rule": "files.large",
+        "severity": "info",
+        "confidence": "high",
+        "stages": [
+          "navigate",
+          "edit"
+        ],
+        "path": "examples/pSTL_offload/FileWordCount/GutenbergBooks/12375.txt",
+        "why": "329689 bytes"
+      },
+      {
+        "id": "files.large:examples/pSTL_offload/FileWordCount/GutenbergBooks/12376-8.txt",
+        "rule": "files.large",
+        "severity": "info",
+        "confidence": "high",
+        "stages": [
+          "navigate",
+          "edit"
+        ],
+        "path": "examples/pSTL_offload/FileWordCount/GutenbergBooks/12376-8.txt",
+        "why": "547412 bytes"
+      },
+      {
+        "id": "files.large:examples/pSTL_offload/FileWordCount/GutenbergBooks/12377.txt",
+        "rule": "files.large",
+        "severity": "info",
+        "confidence": "high",
+        "stages": [
+          "navigate",
+          "edit"
+        ],
+        "path": "examples/pSTL_offload/FileWordCount/GutenbergBooks/12377.txt",
+        "why": "186801 bytes"
+      },
+      {
+        "id": "files.large:examples/pSTL_offload/FileWordCount/GutenbergBooks/12379.txt",
+        "rule": "files.large",
+        "severity": "info",
+        "confidence": "high",
+        "stages": [
+          "navigate",
+          "edit"
+        ],
+        "path": "examples/pSTL_offload/FileWordCount/GutenbergBooks/12379.txt",
+        "why": "495814 bytes"
+      },
+      {
+        "id": "files.large:examples/pSTL_offload/FileWordCount/GutenbergBooks/12381.txt",
+        "rule": "files.large",
+        "severity": "info",
+        "confidence": "high",
+        "stages": [
+          "navigate",
+          "edit"
+        ],
+        "path": "examples/pSTL_offload/FileWordCount/GutenbergBooks/12381.txt",
+        "why": "338105 bytes"
+      },
+      {
+        "id": "files.large:examples/pSTL_offload/FileWordCount/GutenbergBooks/12382-8.txt",
+        "rule": "files.large",
+        "severity": "info",
+        "confidence": "high",
+        "stages": [
+          "navigate",
+          "edit"
+        ],
+        "path": "examples/pSTL_offload/FileWordCount/GutenbergBooks/12382-8.txt",
+        "why": "474614 bytes"
+      },
+      {
+        "id": "files.large:examples/pSTL_offload/FileWordCount/GutenbergBooks/2babb10.txt",
+        "rule": "files.large",
+        "severity": "info",
+        "confidence": "high",
+        "stages": [
+          "navigate",
+          "edit"
+        ],
+        "path": "examples/pSTL_offload/FileWordCount/GutenbergBooks/2babb10.txt",
+        "why": "129095 bytes"
+      },
+      {
+        "id": "files.large:examples/pSTL_offload/FileWordCount/GutenbergBooks/3babb10.txt",
+        "rule": "files.large",
+        "severity": "info",
+        "confidence": "high",
+        "stages": [
+          "navigate",
+          "edit"
+        ],
+        "path": "examples/pSTL_offload/FileWordCount/GutenbergBooks/3babb10.txt",
+        "why": "143758 bytes"
+      },
+      {
+        "id": "files.large:examples/pSTL_offload/FileWordCount/GutenbergBooks/50bab10.txt",
+        "rule": "files.large",
+        "severity": "info",
+        "confidence": "high",
+        "stages": [
+          "navigate",
+          "edit"
+        ],
+        "path": "examples/pSTL_offload/FileWordCount/GutenbergBooks/50bab10.txt",
+        "why": "174105 bytes"
+      },
+      {
+        "id": "files.large:examples/pSTL_offload/FileWordCount/GutenbergBooks/G-Acts.txt",
+        "rule": "files.large",
+        "severity": "info",
+        "confidence": "high",
+        "stages": [
+          "navigate",
+          "edit"
+        ],
+        "path": "examples/pSTL_offload/FileWordCount/GutenbergBooks/G-Acts.txt",
+        "why": "130375 bytes"
+      },
+      {
+        "id": "files.large:examples/pSTL_offload/FileWordCount/GutenbergBooks/G-Matthew.txt",
+        "rule": "files.large",
+        "severity": "info",
+        "confidence": "high",
+        "stages": [
+          "navigate",
+          "edit"
+        ],
+        "path": "examples/pSTL_offload/FileWordCount/GutenbergBooks/G-Matthew.txt",
+        "why": "123019 bytes"
+      },
+      {
+        "id": "files.large:examples/pSTL_offload/FileWordCount/GutenbergBooks/ajtl10.txt",
+        "rule": "files.large",
+        "severity": "info",
+        "confidence": "high",
+        "stages": [
+          "navigate",
+          "edit"
+        ],
+        "path": "examples/pSTL_offload/FileWordCount/GutenbergBooks/ajtl10.txt",
+        "why": "268265 bytes"
+      },
+      {
+        "id": "files.large:examples/pSTL_offload/FileWordCount/GutenbergBooks/baleng2.txt",
+        "rule": "files.large",
+        "severity": "info",
+        "confidence": "high",
+        "stages": [
+          "navigate",
+          "edit"
+        ],
+        "path": "examples/pSTL_offload/FileWordCount/GutenbergBooks/baleng2.txt",
+        "why": "368952 bytes"
+      },
+      {
+        "id": "files.large:examples/pSTL_offload/FileWordCount/GutenbergBooks/bgopr10.txt",
+        "rule": "files.large",
+        "severity": "info",
+        "confidence": "high",
+        "stages": [
+          "navigate",
+          "edit"
+        ],
+        "path": "examples/pSTL_offload/FileWordCount/GutenbergBooks/bgopr10.txt",
+        "why": "107582 bytes"
+      },
+      {
+        "id": "files.large:examples/pSTL_offload/FileWordCount/GutenbergBooks/bstjg10.txt",
+        "rule": "files.large",
+        "severity": "info",
+        "confidence": "high",
+        "stages": [
+          "navigate",
+          "edit"
+        ],
+        "path": "examples/pSTL_offload/FileWordCount/GutenbergBooks/bstjg10.txt",
+        "why": "112691 bytes"
+      },
+      {
+        "id": "files.large:examples/pSTL_offload/FileWordCount/GutenbergBooks/cambp10.txt",
+        "rule": "files.large",
+        "severity": "info",
+        "confidence": "high",
+        "stages": [
+          "navigate",
+          "edit"
+        ],
+        "path": "examples/pSTL_offload/FileWordCount/GutenbergBooks/cambp10.txt",
+        "why": "112045 bytes"
+      },
+      {
+        "id": "files.large:examples/pSTL_offload/FileWordCount/GutenbergBooks/canbe10.txt",
+        "rule": "files.large",
+        "severity": "info",
+        "confidence": "high",
+        "stages": [
+          "navigate",
+          "edit"
+        ],
+        "path": "examples/pSTL_offload/FileWordCount/GutenbergBooks/canbe10.txt",
+        "why": "353066 bytes"
+      },
+      {
+        "id": "files.large:examples/pSTL_offload/FileWordCount/GutenbergBooks/ceirg10.txt",
+        "rule": "files.large",
+        "severity": "info",
+        "confidence": "high",
+        "stages": [
+          "navigate",
+          "edit"
+        ],
+        "path": "examples/pSTL_offload/FileWordCount/GutenbergBooks/ceirg10.txt",
+        "why": "117670 bytes"
+      },
+      {
+        "id": "files.large:examples/pSTL_offload/FileWordCount/GutenbergBooks/grybr10.txt",
+        "rule": "files.large",
+        "severity": "info",
+        "confidence": "high",
+        "stages": [
+          "navigate",
+          "edit"
+        ],
+        "path": "examples/pSTL_offload/FileWordCount/GutenbergBooks/grybr10.txt",
+        "why": "103038 bytes"
+      },
+      {
+        "id": "files.large:examples/pSTL_offload/FileWordCount/GutenbergBooks/mklmt10.txt",
+        "rule": "files.large",
+        "severity": "info",
+        "confidence": "high",
+        "stages": [
+          "navigate",
+          "edit"
+        ],
+        "path": "examples/pSTL_offload/FileWordCount/GutenbergBooks/mklmt10.txt",
+        "why": "319028 bytes"
+      },
+      {
+        "id": "files.large:examples/pSTL_offload/FileWordCount/GutenbergBooks/penbr10.txt",
+        "rule": "files.large",
+        "severity": "info",
+        "confidence": "high",
+        "stages": [
+          "navigate",
+          "edit"
+        ],
+        "path": "examples/pSTL_offload/FileWordCount/GutenbergBooks/penbr10.txt",
+        "why": "121648 bytes"
+      },
+      {
+        "id": "files.large:examples/pSTL_offload/FileWordCount/GutenbergBooks/pgjr10.txt",
+        "rule": "files.large",
+        "severity": "info",
+        "confidence": "high",
+        "stages": [
+          "navigate",
+          "edit"
+        ],
+        "path": "examples/pSTL_offload/FileWordCount/GutenbergBooks/pgjr10.txt",
+        "why": "303352 bytes"
+      },
+      {
+        "id": "files.large:examples/pSTL_offload/FileWordCount/GutenbergBooks/pntvw10.txt",
+        "rule": "files.large",
+        "severity": "info",
+        "confidence": "high",
+        "stages": [
+          "navigate",
+          "edit"
+        ],
+        "path": "examples/pSTL_offload/FileWordCount/GutenbergBooks/pntvw10.txt",
+        "why": "121637 bytes"
+      },
+      {
+        "id": "files.large:examples/pSTL_offload/FileWordCount/GutenbergBooks/prhg10.txt",
+        "rule": "files.large",
+        "severity": "info",
+        "confidence": "high",
+        "stages": [
+          "navigate",
+          "edit"
+        ],
+        "path": "examples/pSTL_offload/FileWordCount/GutenbergBooks/prhg10.txt",
+        "why": "113965 bytes"
+      },
+      {
+        "id": "files.large:examples/pSTL_offload/FileWordCount/GutenbergBooks/rmlav10.txt",
+        "rule": "files.large",
+        "severity": "info",
+        "confidence": "high",
+        "stages": [
+          "navigate",
+          "edit"
+        ],
+        "path": "examples/pSTL_offload/FileWordCount/GutenbergBooks/rmlav10.txt",
+        "why": "280508 bytes"
+      },
+      {
+        "id": "files.large:examples/pSTL_offload/FileWordCount/GutenbergBooks/sesli10.txt",
+        "rule": "files.large",
+        "severity": "info",
+        "confidence": "high",
+        "stages": [
+          "navigate",
+          "edit"
+        ],
+        "path": "examples/pSTL_offload/FileWordCount/GutenbergBooks/sesli10.txt",
+        "why": "280579 bytes"
+      },
+      {
+        "id": "files.large:examples/pSTL_offload/FileWordCount/GutenbergBooks/svyrd10.txt",
+        "rule": "files.large",
+        "severity": "info",
+        "confidence": "high",
+        "stages": [
+          "navigate",
+          "edit"
+        ],
+        "path": "examples/pSTL_offload/FileWordCount/GutenbergBooks/svyrd10.txt",
+        "why": "115383 bytes"
+      },
+      {
+        "id": "files.large:examples/pSTL_offload/FileWordCount/GutenbergBooks/tecom10.txt",
+        "rule": "files.large",
+        "severity": "info",
+        "confidence": "high",
+        "stages": [
+          "navigate",
+          "edit"
+        ],
+        "path": "examples/pSTL_offload/FileWordCount/GutenbergBooks/tecom10.txt",
+        "why": "261963 bytes"
+      },
+      {
+        "id": "files.large:include/oneapi/dpl/pstl/algorithm_impl.h",
+        "rule": "files.large",
+        "severity": "info",
+        "confidence": "high",
+        "stages": [
+          "navigate",
+          "edit"
+        ],
+        "path": "include/oneapi/dpl/pstl/algorithm_impl.h",
+        "why": "254580 bytes"
+      },
+      {
+        "id": "files.large:include/oneapi/dpl/pstl/algorithm_ranges_impl.h",
+        "rule": "files.large",
+        "severity": "info",
+        "confidence": "high",
+        "stages": [
+          "navigate",
+          "edit"
+        ],
+        "path": "include/oneapi/dpl/pstl/algorithm_ranges_impl.h",
+        "why": "105576 bytes"
+      },
+      {
+        "id": "files.large:include/oneapi/dpl/pstl/glue_algorithm_ranges_impl.h",
+        "rule": "files.large",
+        "severity": "info",
+        "confidence": "high",
+        "stages": [
+          "navigate",
+          "edit"
+        ],
+        "path": "include/oneapi/dpl/pstl/glue_algorithm_ranges_impl.h",
+        "why": "128628 bytes"
+      },
+      {
+        "id": "files.large:include/oneapi/dpl/pstl/hetero/dpcpp/parallel_backend_sycl.h",
+        "rule": "files.large",
+        "severity": "info",
+        "confidence": "high",
+        "stages": [
+          "navigate",
+          "edit"
+        ],
+        "path": "include/oneapi/dpl/pstl/hetero/dpcpp/parallel_backend_sycl.h",
+        "why": "101109 bytes"
+      },
+      {
+        "id": "files.large:include/oneapi/dpl/pstl/hetero/dpcpp/parallel_backend_sycl_reduce_then_scan.h",
+        "rule": "files.large",
+        "severity": "info",
+        "confidence": "high",
+        "stages": [
+          "navigate",
+          "edit"
+        ],
+        "path": "include/oneapi/dpl/pstl/hetero/dpcpp/parallel_backend_sycl_reduce_then_scan.h",
+        "why": "141851 bytes"
+      },
+      {
+        "id": "files.large:include/oneapi/dpl/pstl/ranges/nanorange.hpp",
+        "rule": "files.large",
+        "severity": "info",
+        "confidence": "high",
+        "stages": [
+          "navigate",
+          "edit"
+        ],
+        "path": "include/oneapi/dpl/pstl/ranges/nanorange.hpp",
+        "why": "595132 bytes"
+      }
+    ],
+    "counts": {
+      "error": 0,
+      "warning": 2,
+      "info": 46
+    },
+    "stages": [
+      {
+        "stage": "orient",
+        "status": "attention",
+        "findings": [
+          "instructions.missing"
+        ]
+      },
+      {
+        "stage": "bootstrap",
+        "status": "no_known_blocker",
+        "findings": []
+      },
+      {
+        "stage": "navigate",
+        "status": "attention",
+        "findings": [
+          "instructions.missing"
+        ]
+      },
+      {
+        "stage": "edit",
+        "status": "no_known_blocker",
+        "findings": []
+      },
+      {
+        "stage": "verify",
+        "status": "attention",
+        "findings": [
+          "checks.lint.missing"
+        ]
+      },
+      {
+        "stage": "deploy",
+        "status": "no_known_blocker",
+        "findings": []
+      }
+    ],
+    "risk": "low",
+    "not_observed": [
+      "whether the commands found run and pass",
+      "CI secrets, runners and required checks",
+      "network access and credentials in the agent's environment",
+      "which instruction files a given harness version loads (measure with `repo reach`)",
+      "how a change is reviewed and merged (branch protection, required reviews)"
+    ]
+  }
+}

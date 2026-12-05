@@ -1,0 +1,17 @@
+usage: dokimi catalog list [-h] --kind {product,subject} [--registry REGISTRY]
+                           [--intents INTENTS] [--domain DOMAIN]
+                           [--subjects-root SUBJECTS_ROOT]
+
+options:
+  -h, --help            show this help message and exit
+  --kind {product,subject}
+                        What to list
+  --registry REGISTRY   Path to custom products.yaml
+  --intents INTENTS     Path to custom intents.yaml
+  --domain DOMAIN       Filter by intent domain (see `catalog intents`)
+  --subjects-root SUBJECTS_ROOT
+                        Directory holding subject descriptors (*.toml/*.json).
+                        Required with --kind subject; the descriptors live in
+                        a separate evaluation-content checkout, e.g.
+                        --subjects-root /path/to/content-
+                        repo/evaluation/subjects

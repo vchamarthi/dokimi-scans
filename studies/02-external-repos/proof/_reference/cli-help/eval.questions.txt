@@ -1,0 +1,13 @@
+usage: dokimi eval questions [-h] {generate,analyze,refine,review} ...
+
+positional arguments:
+  {generate,analyze,refine,review}
+    generate            Generate questions from personas and topics [paid]
+    analyze             Analyze question quality (difficulty + triviality)
+                        [paid]
+    refine              Refine question set: normalise, deduplicate, filter
+                        trivial, report gaps [paid]
+    review              Multi-agent panel review of question quality [paid]
+
+options:
+  -h, --help            show this help message and exit

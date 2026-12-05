@@ -1,0 +1,444 @@
+{
+  "schema_version": "skill_coverage.v1",
+  "run_id": "20261202T005836Z-013214ca",
+  "dokimi_version": "0.2.0",
+  "skill": {
+    "path": "<checkouts>/uxl-skills/skills/uxl-onedal/SKILL.md",
+    "name": "uxl-onedal",
+    "sha256": "cffc23e25f35634434c87306e8bf7c097e8405852275b753bb199245934e11d2"
+  },
+  "evals_root": "<checkouts>/uxl-skills/skills/uxl-onedal",
+  "method": "llm_static_map",
+  "label": "candidate checks: LLM-estimated, not a verified coverage score",
+  "model": {
+    "model": "sonnet",
+    "provider": "claude-cli"
+  },
+  "requirements": [
+    {
+      "id": "trig-01",
+      "section": "triggers",
+      "text": "Activate for oneDAL or scikit-learn acceleration tasks, such as choosing Extension for Scikit-learn versus native oneDAL C++ APIs.",
+      "covered": true,
+      "checks": [
+        "onedal-path-selection"
+      ],
+      "units": [
+        "onedal-path-selection"
+      ]
+    },
+    {
+      "id": "trig-02",
+      "section": "triggers",
+      "text": "Activate for oneDAL interface and mode questions: oneAPI versus DAAL, batch/online/distributed algorithms, SYCL acceleration, and table layout.",
+      "covered": true,
+      "checks": [
+        "onedal-distributed-warning"
+      ],
+      "units": [
+        "onedal-distributed-warning"
+      ]
+    },
+    {
+      "id": "trig-03",
+      "section": "triggers",
+      "text": "Activate for oneDAL model training/inference workflows, metrics validation, and performance troubleshooting.",
+      "covered": true,
+      "checks": [
+        "onedal-table-layout"
+      ],
+      "units": [
+        "onedal-table-layout"
+      ]
+    },
+    {
+      "id": "mh-01",
+      "section": "must_hold",
+      "text": "First determine whether the user wants to accelerate existing Python/scikit-learn code or write native oneDAL C++.",
+      "covered": true,
+      "checks": [
+        "onedal-path-selection"
+      ],
+      "units": [
+        "onedal-path-selection"
+      ]
+    },
+    {
+      "id": "mh-02",
+      "section": "must_hold",
+      "text": "Identify algorithm, data shape, data type, sparse/dense representation, batch/online/distributed mode, and target device before proceeding.",
+      "covered": true,
+      "checks": [
+        "onedal-path-selection"
+      ],
+      "units": [
+        "onedal-path-selection"
+      ]
+    },
+    {
+      "id": "mh-03",
+      "section": "must_hold",
+      "text": "Check that exact API and device support are current before promising a path.",
+      "covered": false,
+      "checks": [],
+      "units": []
+    },
+    {
+      "id": "mh-04",
+      "section": "must_hold",
+      "text": "Read existing tests and examples near the requested algorithm before implementing.",
+      "covered": false,
+      "checks": [],
+      "units": []
+    },
+    {
+      "id": "mh-05",
+      "section": "must_hold",
+      "text": "Recommend Extension for Scikit-learn for minimal-change acceleration of existing scikit-learn workflows.",
+      "covered": true,
+      "checks": [
+        "onedal-path-selection"
+      ],
+      "units": [
+        "onedal-path-selection"
+      ]
+    },
+    {
+      "id": "mh-06",
+      "section": "must_hold",
+      "text": "Recommend native oneAPI C++ interfaces when the user needs direct control, C++ integration, SYCL queues, or oneDAL project contributions.",
+      "covered": true,
+      "checks": [
+        "onedal-path-selection"
+      ],
+      "units": [
+        "onedal-path-selection"
+      ]
+    },
+    {
+      "id": "mh-07",
+      "section": "must_hold",
+      "text": "Mention DAAL only for legacy code maintenance or when the repo already uses that interface.",
+      "covered": false,
+      "checks": [],
+      "units": []
+    },
+    {
+      "id": "mh-08",
+      "section": "must_hold",
+      "text": "Use batch for a fully resident data set, online for incrementally arriving or non-fitting blocks, distributed only for data partitioned across a real multi-rank launch.",
+      "covered": true,
+      "checks": [
+        "onedal-distributed-warning"
+      ],
+      "units": [
+        "onedal-distributed-warning"
+      ]
+    },
+    {
+      "id": "mh-09",
+      "section": "must_hold",
+      "text": "Confirm the exact algorithm, interface, version, and device support the selected mode.",
+      "covered": false,
+      "checks": [],
+      "units": []
+    },
+    {
+      "id": "mh-10",
+      "section": "must_hold",
+      "text": "Define the analytics contract first: preprocessing, split, parameters, outputs, metrics, random seeds, and expected tolerances.",
+      "covered": true,
+      "checks": [
+        "onedal-table-layout"
+      ],
+      "units": [
+        "onedal-table-layout"
+      ]
+    },
+    {
+      "id": "mh-11",
+      "section": "must_hold",
+      "text": "Treat row/column orientation and dense/sparse layout as observable behavior when mapping data into oneDAL tables.",
+      "covered": true,
+      "checks": [
+        "onedal-table-layout"
+      ],
+      "units": [
+        "onedal-table-layout"
+      ]
+    },
+    {
+      "id": "mh-12",
+      "section": "must_hold",
+      "text": "Add a small batch reference and compare representative outputs against it.",
+      "covered": false,
+      "checks": [],
+      "units": []
+    },
+    {
+      "id": "mh-13",
+      "section": "must_hold",
+      "text": "For online work, verify chunk coverage and finalization.",
+      "covered": false,
+      "checks": [],
+      "units": []
+    },
+    {
+      "id": "mh-14",
+      "section": "must_hold",
+      "text": "For distributed work, verify partitions, rank participation, and the merged result.",
+      "covered": true,
+      "checks": [
+        "onedal-distributed-warning"
+      ],
+      "units": [
+        "onedal-distributed-warning"
+      ]
+    },
+    {
+      "id": "mh-15",
+      "section": "must_hold",
+      "text": "Benchmark only after correctness is stable, recording data size, mode, device, thread settings, conversion costs, communication, and synchronization.",
+      "covered": true,
+      "checks": [
+        "onedal-distributed-warning"
+      ],
+      "units": [
+        "onedal-distributed-warning"
+      ]
+    },
+    {
+      "id": "mh-16",
+      "section": "must_hold",
+      "text": "Match preprocessing, defaults, seeds, and metric definitions to achieve scikit-learn parity.",
+      "covered": true,
+      "checks": [
+        "onedal-path-selection"
+      ],
+      "units": [
+        "onedal-path-selection"
+      ]
+    },
+    {
+      "id": "mh-17",
+      "section": "must_hold",
+      "text": "Record whether model comparison is exact, tolerance-based, or metric-based.",
+      "covered": false,
+      "checks": [],
+      "units": []
+    },
+    {
+      "id": "mh-18",
+      "section": "must_hold",
+      "text": "Read the official-sources reference when selecting an algorithm, interface family, or current acceleration path.",
+      "covered": false,
+      "checks": [],
+      "units": []
+    },
+    {
+      "id": "mh-19",
+      "section": "must_hold",
+      "text": "Deliverable states the API path: sklearn extension, native oneAPI C++, or DAAL maintenance.",
+      "covered": false,
+      "checks": [],
+      "units": []
+    },
+    {
+      "id": "mh-20",
+      "section": "must_hold",
+      "text": "Deliverable states the algorithm, mode, and data representation.",
+      "covered": false,
+      "checks": [],
+      "units": []
+    },
+    {
+      "id": "mh-21",
+      "section": "must_hold",
+      "text": "Deliverable states the reference result and comparison method.",
+      "covered": false,
+      "checks": [],
+      "units": []
+    },
+    {
+      "id": "mh-22",
+      "section": "must_hold",
+      "text": "Deliverable states benchmark scope and which conversion costs are included.",
+      "covered": false,
+      "checks": [],
+      "units": []
+    },
+    {
+      "id": "mh-23",
+      "section": "must_hold",
+      "text": "Deliverable lists unsupported or unverified features.",
+      "covered": false,
+      "checks": [],
+      "units": []
+    },
+    {
+      "id": "fm-01",
+      "section": "failure_modes",
+      "text": "Do not treat online or distributed mode as a faster default than batch.",
+      "covered": true,
+      "checks": [
+        "onedal-distributed-warning"
+      ],
+      "units": [
+        "onedal-distributed-warning"
+      ]
+    },
+    {
+      "id": "fm-02",
+      "section": "failure_modes",
+      "text": "Do not assume every oneDAL algorithm has an optimized GPU path.",
+      "covered": false,
+      "checks": [],
+      "units": []
+    },
+    {
+      "id": "fm-03",
+      "section": "failure_modes",
+      "text": "Do not ignore that table conversion or Python boundary costs can erase acceleration.",
+      "covered": false,
+      "checks": [],
+      "units": []
+    },
+    {
+      "id": "fm-04",
+      "section": "failure_modes",
+      "text": "Do not assume online and distributed results are numerically identical to batch.",
+      "covered": false,
+      "checks": [],
+      "units": []
+    },
+    {
+      "id": "fm-05",
+      "section": "failure_modes",
+      "text": "Do not choose batch, online, or distributed from assumed performance rather than the workload.",
+      "covered": true,
+      "checks": [
+        "onedal-distributed-warning"
+      ],
+      "units": [
+        "onedal-distributed-warning"
+      ]
+    }
+  ],
+  "candidate_checks": [
+    {
+      "id": "mh-03",
+      "section": "must_hold",
+      "text": "Check that exact API and device support are current before promising a path."
+    },
+    {
+      "id": "mh-04",
+      "section": "must_hold",
+      "text": "Read existing tests and examples near the requested algorithm before implementing."
+    },
+    {
+      "id": "mh-07",
+      "section": "must_hold",
+      "text": "Mention DAAL only for legacy code maintenance or when the repo already uses that interface."
+    },
+    {
+      "id": "mh-09",
+      "section": "must_hold",
+      "text": "Confirm the exact algorithm, interface, version, and device support the selected mode."
+    },
+    {
+      "id": "mh-12",
+      "section": "must_hold",
+      "text": "Add a small batch reference and compare representative outputs against it."
+    },
+    {
+      "id": "mh-13",
+      "section": "must_hold",
+      "text": "For online work, verify chunk coverage and finalization."
+    },
+    {
+      "id": "mh-17",
+      "section": "must_hold",
+      "text": "Record whether model comparison is exact, tolerance-based, or metric-based."
+    },
+    {
+      "id": "mh-18",
+      "section": "must_hold",
+      "text": "Read the official-sources reference when selecting an algorithm, interface family, or current acceleration path."
+    },
+    {
+      "id": "mh-19",
+      "section": "must_hold",
+      "text": "Deliverable states the API path: sklearn extension, native oneAPI C++, or DAAL maintenance."
+    },
+    {
+      "id": "mh-20",
+      "section": "must_hold",
+      "text": "Deliverable states the algorithm, mode, and data representation."
+    },
+    {
+      "id": "mh-21",
+      "section": "must_hold",
+      "text": "Deliverable states the reference result and comparison method."
+    },
+    {
+      "id": "mh-22",
+      "section": "must_hold",
+      "text": "Deliverable states benchmark scope and which conversion costs are included."
+    },
+    {
+      "id": "mh-23",
+      "section": "must_hold",
+      "text": "Deliverable lists unsupported or unverified features."
+    },
+    {
+      "id": "fm-02",
+      "section": "failure_modes",
+      "text": "Do not assume every oneDAL algorithm has an optimized GPU path."
+    },
+    {
+      "id": "fm-03",
+      "section": "failure_modes",
+      "text": "Do not ignore that table conversion or Python boundary costs can erase acceleration."
+    },
+    {
+      "id": "fm-04",
+      "section": "failure_modes",
+      "text": "Do not assume online and distributed results are numerically identical to batch."
+    }
+  ],
+  "summary": {
+    "requirements": 31,
+    "covered": 15,
+    "candidate_checks": 16,
+    "by_section": {
+      "triggers": {
+        "covered": 3,
+        "total": 3
+      },
+      "must_hold": {
+        "covered": 10,
+        "total": 23
+      },
+      "failure_modes": {
+        "covered": 2,
+        "total": 5
+      }
+    },
+    "checks": 3,
+    "requirements_dropped": 0,
+    "requirements_unusable": 0,
+    "check_names_dropped": 0
+  },
+  "cost": {
+    "model": "sonnet",
+    "provider": "claude-cli",
+    "role": "coverage",
+    "llm_calls": 2,
+    "input_tokens": 4797,
+    "output_tokens": 1834,
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 4793,
+    "replayed_calls": 0,
+    "usd": null
+  }
+}

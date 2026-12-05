@@ -1,0 +1,8 @@
+usage: dokimi answers [-h] {generate} ...
+
+positional arguments:
+  {generate}
+    generate  Generate context-arm and baseline answers [paid]
+
+options:
+  -h, --help  show this help message and exit

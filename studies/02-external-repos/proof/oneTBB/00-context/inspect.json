@@ -1,0 +1,608 @@
+{
+  "schema_version": "cli_output.v1",
+  "kind": "repo inspect",
+  "run_id": "20261201T195756Z-3993022a",
+  "status": "complete",
+  "verdict": null,
+  "reason": null,
+  "error": null,
+  "summary": {
+    "dokimi_version": "0.2.0"
+  },
+  "subjects": [],
+  "artifacts": null,
+  "cost": {
+    "spent_usd": 0.0,
+    "cap_usd": null,
+    "remaining_usd": null,
+    "estimate_kind": null,
+    "calls": 0,
+    "priced": null
+  },
+  "limits": [],
+  "next": [
+    {
+      "argv": [
+        "dokimi",
+        "repo",
+        "budget",
+        "<checkouts>/oneTBB"
+      ],
+      "why": "Count the characters of guidance this source loads at the start of a session.",
+      "spends": false,
+      "est_usd": 0,
+      "kind": "sequence"
+    }
+  ],
+  "data": {
+    "schema_version": "repo_environment.v1",
+    "run_id": "20261201T195756Z-3993022a",
+    "dokimi_version": "0.2.0",
+    "repo": {
+      "tree": "<checkouts>/oneTBB",
+      "sha": null
+    },
+    "instructions": [],
+    "checks": [
+      {
+        "ecosystem": "cmake",
+        "kind": "build",
+        "basis": "toolchain",
+        "directory": ".",
+        "evidence": "CMakeLists.txt",
+        "name": null
+      },
+      {
+        "ecosystem": "cmake",
+        "kind": "test",
+        "basis": "declared",
+        "directory": ".",
+        "evidence": "CMakeLists.txt",
+        "name": "ctest"
+      },
+      {
+        "ecosystem": "bazel",
+        "kind": "build",
+        "basis": "toolchain",
+        "directory": ".",
+        "evidence": "MODULE.bazel",
+        "name": null
+      },
+      {
+        "ecosystem": "bazel",
+        "kind": "test",
+        "basis": "declared",
+        "directory": ".",
+        "evidence": "BUILD.bazel",
+        "name": "*_test rule"
+      },
+      {
+        "ecosystem": "python",
+        "kind": "build",
+        "basis": "declared",
+        "directory": "python",
+        "evidence": "python/pyproject.toml",
+        "name": "build-system"
+      }
+    ],
+    "capabilities": [],
+    "scripts": [],
+    "hook_risks": [],
+    "files": {
+      "files": 1709,
+      "bytes": 19397099,
+      "generated": {
+        "files": 0,
+        "bytes": 0
+      },
+      "minified": [],
+      "test_files": 232,
+      "large_threshold_bytes": 100000,
+      "large": [
+        {
+          "path": "examples/parallel_for/tachyon/dat/balls3.dat",
+          "bytes": 519960
+        },
+        {
+          "path": "examples/parallel_for/tachyon/dat/balls.dat",
+          "bytes": 519959
+        },
+        {
+          "path": "examples/parallel_for/tachyon/dat/teapot.dat",
+          "bytes": 463806
+        },
+        {
+          "path": "examples/parallel_for/tachyon/dat/lattice.dat",
+          "bytes": 458702
+        },
+        {
+          "path": "rfcs/supported/control_groups/speedup-chart.png",
+          "bytes": 343571
+        },
+        {
+          "path": "test/common/doctest.h",
+          "bytes": 325684
+        },
+        {
+          "path": "doc/main/reference/source/flow_graph/helper_functions/Resources/make_edges_usage.png",
+          "bytes": 289439
+        },
+        {
+          "path": "rfcs/proposed/task_group_dynamic_dependencies/assets/merge_sort.png",
+          "bytes": 282572
+        },
+        {
+          "path": "rfcs/experimental/flow_graph_node_sets/make_edges.png",
+          "bytes": 261229
+        },
+        {
+          "path": "rfcs/supported/parallel_phase_for_task_arena/parallel_phase_state_final.png",
+          "bytes": 219191
+        },
+        {
+          "path": "src/tbb/tools_api/ittnotify.h",
+          "bytes": 200092
+        },
+        {
+          "path": "rfcs/supported/parallel_phase_for_task_arena/completely_disable_new_behavior.png",
+          "bytes": 171804
+        },
+        {
+          "path": "rfcs/supported/parallel_phase_for_task_arena/parallel_phase_state_initial.png",
+          "bytes": 169595
+        },
+        {
+          "path": "rfcs/proposed/task_group_dynamic_dependencies/assets/wavefront_recursive_combined_dependencies.png",
+          "bytes": 159931
+        },
+        {
+          "path": "thread_composability_manager/src/tcm.cpp",
+          "bytes": 139032
+        },
+        {
+          "path": "thread_composability_manager/doc/resources/solving_composability_issue_with_TCM.png",
+          "bytes": 133494
+        },
+        {
+          "path": "doc/main/reference/source/Resources/parll_scan.jpg",
+          "bytes": 126730
+        },
+        {
+          "path": "include/oneapi/tbb/flow_graph.h",
+          "bytes": 126724
+        },
+        {
+          "path": "rfcs/supported/parallel_phase_for_task_arena/parallel_phase_sequence_diagram.png",
+          "bytes": 124339
+        },
+        {
+          "path": "thread_composability_manager/doc/resources/state_transitions.png",
+          "bytes": 118386
+        },
+        {
+          "path": "src/tbbmalloc/frontend.cpp",
+          "bytes": 117970
+        },
+        {
+          "path": "rfcs/supported/parallel_phase_for_task_arena/alternative_proposal.png",
+          "bytes": 111506
+        },
+        {
+          "path": "rfcs/proposed/task_group_dynamic_dependencies/assets/wavefront_recursive_eager_second_division_complete.png",
+          "bytes": 110852
+        },
+        {
+          "path": "rfcs/proposed/flow_graph_serializers/analyzed-graph-with-limiters.png",
+          "bytes": 110510
+        },
+        {
+          "path": "doc/Doxyfile.in",
+          "bytes": 108713
+        },
+        {
+          "path": "test/tbb/test_task_group.cpp",
+          "bytes": 100114
+        }
+      ]
+    },
+    "findings": [
+      {
+        "id": "checks.lint.missing",
+        "rule": "checks.lint.missing",
+        "severity": "warning",
+        "confidence": "medium",
+        "stages": [
+          "verify"
+        ],
+        "path": null,
+        "why": "no lint script, target, config or pre-commit hook found"
+      },
+      {
+        "id": "instructions.missing",
+        "rule": "instructions.missing",
+        "severity": "warning",
+        "confidence": "high",
+        "stages": [
+          "orient",
+          "navigate"
+        ],
+        "path": null,
+        "why": "no AGENTS.md, CLAUDE.md, GEMINI.md, .github/copilot-instructions.md or other root instruction file"
+      },
+      {
+        "id": "checks.typecheck.missing",
+        "rule": "checks.typecheck.missing",
+        "severity": "info",
+        "confidence": "low",
+        "stages": [
+          "verify"
+        ],
+        "path": null,
+        "why": "python code, no type-check script or config found"
+      },
+      {
+        "id": "files.large:doc/Doxyfile.in",
+        "rule": "files.large",
+        "severity": "info",
+        "confidence": "high",
+        "stages": [
+          "navigate",
+          "edit"
+        ],
+        "path": "doc/Doxyfile.in",
+        "why": "108713 bytes"
+      },
+      {
+        "id": "files.large:doc/main/reference/source/Resources/parll_scan.jpg",
+        "rule": "files.large",
+        "severity": "info",
+        "confidence": "high",
+        "stages": [
+          "navigate",
+          "edit"
+        ],
+        "path": "doc/main/reference/source/Resources/parll_scan.jpg",
+        "why": "126730 bytes"
+      },
+      {
+        "id": "files.large:doc/main/reference/source/flow_graph/helper_functions/Resources/make_edges_usage.png",
+        "rule": "files.large",
+        "severity": "info",
+        "confidence": "high",
+        "stages": [
+          "navigate",
+          "edit"
+        ],
+        "path": "doc/main/reference/source/flow_graph/helper_functions/Resources/make_edges_usage.png",
+        "why": "289439 bytes"
+      },
+      {
+        "id": "files.large:examples/parallel_for/tachyon/dat/balls.dat",
+        "rule": "files.large",
+        "severity": "info",
+        "confidence": "high",
+        "stages": [
+          "navigate",
+          "edit"
+        ],
+        "path": "examples/parallel_for/tachyon/dat/balls.dat",
+        "why": "519959 bytes"
+      },
+      {
+        "id": "files.large:examples/parallel_for/tachyon/dat/balls3.dat",
+        "rule": "files.large",
+        "severity": "info",
+        "confidence": "high",
+        "stages": [
+          "navigate",
+          "edit"
+        ],
+        "path": "examples/parallel_for/tachyon/dat/balls3.dat",
+        "why": "519960 bytes"
+      },
+      {
+        "id": "files.large:examples/parallel_for/tachyon/dat/lattice.dat",
+        "rule": "files.large",
+        "severity": "info",
+        "confidence": "high",
+        "stages": [
+          "navigate",
+          "edit"
+        ],
+        "path": "examples/parallel_for/tachyon/dat/lattice.dat",
+        "why": "458702 bytes"
+      },
+      {
+        "id": "files.large:examples/parallel_for/tachyon/dat/teapot.dat",
+        "rule": "files.large",
+        "severity": "info",
+        "confidence": "high",
+        "stages": [
+          "navigate",
+          "edit"
+        ],
+        "path": "examples/parallel_for/tachyon/dat/teapot.dat",
+        "why": "463806 bytes"
+      },
+      {
+        "id": "files.large:include/oneapi/tbb/flow_graph.h",
+        "rule": "files.large",
+        "severity": "info",
+        "confidence": "high",
+        "stages": [
+          "navigate",
+          "edit"
+        ],
+        "path": "include/oneapi/tbb/flow_graph.h",
+        "why": "126724 bytes"
+      },
+      {
+        "id": "files.large:rfcs/experimental/flow_graph_node_sets/make_edges.png",
+        "rule": "files.large",
+        "severity": "info",
+        "confidence": "high",
+        "stages": [
+          "navigate",
+          "edit"
+        ],
+        "path": "rfcs/experimental/flow_graph_node_sets/make_edges.png",
+        "why": "261229 bytes"
+      },
+      {
+        "id": "files.large:rfcs/proposed/flow_graph_serializers/analyzed-graph-with-limiters.png",
+        "rule": "files.large",
+        "severity": "info",
+        "confidence": "high",
+        "stages": [
+          "navigate",
+          "edit"
+        ],
+        "path": "rfcs/proposed/flow_graph_serializers/analyzed-graph-with-limiters.png",
+        "why": "110510 bytes"
+      },
+      {
+        "id": "files.large:rfcs/proposed/task_group_dynamic_dependencies/assets/merge_sort.png",
+        "rule": "files.large",
+        "severity": "info",
+        "confidence": "high",
+        "stages": [
+          "navigate",
+          "edit"
+        ],
+        "path": "rfcs/proposed/task_group_dynamic_dependencies/assets/merge_sort.png",
+        "why": "282572 bytes"
+      },
+      {
+        "id": "files.large:rfcs/proposed/task_group_dynamic_dependencies/assets/wavefront_recursive_combined_dependencies.png",
+        "rule": "files.large",
+        "severity": "info",
+        "confidence": "high",
+        "stages": [
+          "navigate",
+          "edit"
+        ],
+        "path": "rfcs/proposed/task_group_dynamic_dependencies/assets/wavefront_recursive_combined_dependencies.png",
+        "why": "159931 bytes"
+      },
+      {
+        "id": "files.large:rfcs/proposed/task_group_dynamic_dependencies/assets/wavefront_recursive_eager_second_division_complete.png",
+        "rule": "files.large",
+        "severity": "info",
+        "confidence": "high",
+        "stages": [
+          "navigate",
+          "edit"
+        ],
+        "path": "rfcs/proposed/task_group_dynamic_dependencies/assets/wavefront_recursive_eager_second_division_complete.png",
+        "why": "110852 bytes"
+      },
+      {
+        "id": "files.large:rfcs/supported/control_groups/speedup-chart.png",
+        "rule": "files.large",
+        "severity": "info",
+        "confidence": "high",
+        "stages": [
+          "navigate",
+          "edit"
+        ],
+        "path": "rfcs/supported/control_groups/speedup-chart.png",
+        "why": "343571 bytes"
+      },
+      {
+        "id": "files.large:rfcs/supported/parallel_phase_for_task_arena/alternative_proposal.png",
+        "rule": "files.large",
+        "severity": "info",
+        "confidence": "high",
+        "stages": [
+          "navigate",
+          "edit"
+        ],
+        "path": "rfcs/supported/parallel_phase_for_task_arena/alternative_proposal.png",
+        "why": "111506 bytes"
+      },
+      {
+        "id": "files.large:rfcs/supported/parallel_phase_for_task_arena/completely_disable_new_behavior.png",
+        "rule": "files.large",
+        "severity": "info",
+        "confidence": "high",
+        "stages": [
+          "navigate",
+          "edit"
+        ],
+        "path": "rfcs/supported/parallel_phase_for_task_arena/completely_disable_new_behavior.png",
+        "why": "171804 bytes"
+      },
+      {
+        "id": "files.large:rfcs/supported/parallel_phase_for_task_arena/parallel_phase_sequence_diagram.png",
+        "rule": "files.large",
+        "severity": "info",
+        "confidence": "high",
+        "stages": [
+          "navigate",
+          "edit"
+        ],
+        "path": "rfcs/supported/parallel_phase_for_task_arena/parallel_phase_sequence_diagram.png",
+        "why": "124339 bytes"
+      },
+      {
+        "id": "files.large:rfcs/supported/parallel_phase_for_task_arena/parallel_phase_state_final.png",
+        "rule": "files.large",
+        "severity": "info",
+        "confidence": "high",
+        "stages": [
+          "navigate",
+          "edit"
+        ],
+        "path": "rfcs/supported/parallel_phase_for_task_arena/parallel_phase_state_final.png",
+        "why": "219191 bytes"
+      },
+      {
+        "id": "files.large:rfcs/supported/parallel_phase_for_task_arena/parallel_phase_state_initial.png",
+        "rule": "files.large",
+        "severity": "info",
+        "confidence": "high",
+        "stages": [
+          "navigate",
+          "edit"
+        ],
+        "path": "rfcs/supported/parallel_phase_for_task_arena/parallel_phase_state_initial.png",
+        "why": "169595 bytes"
+      },
+      {
+        "id": "files.large:src/tbb/tools_api/ittnotify.h",
+        "rule": "files.large",
+        "severity": "info",
+        "confidence": "high",
+        "stages": [
+          "navigate",
+          "edit"
+        ],
+        "path": "src/tbb/tools_api/ittnotify.h",
+        "why": "200092 bytes"
+      },
+      {
+        "id": "files.large:src/tbbmalloc/frontend.cpp",
+        "rule": "files.large",
+        "severity": "info",
+        "confidence": "high",
+        "stages": [
+          "navigate",
+          "edit"
+        ],
+        "path": "src/tbbmalloc/frontend.cpp",
+        "why": "117970 bytes"
+      },
+      {
+        "id": "files.large:test/common/doctest.h",
+        "rule": "files.large",
+        "severity": "info",
+        "confidence": "high",
+        "stages": [
+          "navigate",
+          "edit"
+        ],
+        "path": "test/common/doctest.h",
+        "why": "325684 bytes"
+      },
+      {
+        "id": "files.large:test/tbb/test_task_group.cpp",
+        "rule": "files.large",
+        "severity": "info",
+        "confidence": "high",
+        "stages": [
+          "navigate",
+          "edit"
+        ],
+        "path": "test/tbb/test_task_group.cpp",
+        "why": "100114 bytes"
+      },
+      {
+        "id": "files.large:thread_composability_manager/doc/resources/solving_composability_issue_with_TCM.png",
+        "rule": "files.large",
+        "severity": "info",
+        "confidence": "high",
+        "stages": [
+          "navigate",
+          "edit"
+        ],
+        "path": "thread_composability_manager/doc/resources/solving_composability_issue_with_TCM.png",
+        "why": "133494 bytes"
+      },
+      {
+        "id": "files.large:thread_composability_manager/doc/resources/state_transitions.png",
+        "rule": "files.large",
+        "severity": "info",
+        "confidence": "high",
+        "stages": [
+          "navigate",
+          "edit"
+        ],
+        "path": "thread_composability_manager/doc/resources/state_transitions.png",
+        "why": "118386 bytes"
+      },
+      {
+        "id": "files.large:thread_composability_manager/src/tcm.cpp",
+        "rule": "files.large",
+        "severity": "info",
+        "confidence": "high",
+        "stages": [
+          "navigate",
+          "edit"
+        ],
+        "path": "thread_composability_manager/src/tcm.cpp",
+        "why": "139032 bytes"
+      }
+    ],
+    "counts": {
+      "error": 0,
+      "warning": 2,
+      "info": 27
+    },
+    "stages": [
+      {
+        "stage": "orient",
+        "status": "attention",
+        "findings": [
+          "instructions.missing"
+        ]
+      },
+      {
+        "stage": "bootstrap",
+        "status": "no_known_blocker",
+        "findings": []
+      },
+      {
+        "stage": "navigate",
+        "status": "attention",
+        "findings": [
+          "instructions.missing"
+        ]
+      },
+      {
+        "stage": "edit",
+        "status": "no_known_blocker",
+        "findings": []
+      },
+      {
+        "stage": "verify",
+        "status": "attention",
+        "findings": [
+          "checks.lint.missing"
+        ]
+      },
+      {
+        "stage": "deploy",
+        "status": "no_known_blocker",
+        "findings": []
+      }
+    ],
+    "risk": "low",
+    "not_observed": [
+      "whether the commands found run and pass",
+      "CI secrets, runners and required checks",
+      "network access and credentials in the agent's environment",
+      "which instruction files a given harness version loads (measure with `repo reach`)",
+      "how a change is reviewed and merged (branch protection, required reviews)"
+    ]
+  }
+}

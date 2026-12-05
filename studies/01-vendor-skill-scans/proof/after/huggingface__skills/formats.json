@@ -1,0 +1,295 @@
+{
+  "schema_version": "cli_output.v1",
+  "kind": "catalog formats",
+  "run_id": "20261202T223635Z-f87c6740",
+  "status": "complete",
+  "verdict": null,
+  "reason": null,
+  "error": null,
+  "summary": {
+    "dokimi_version": "0.2.0"
+  },
+  "subjects": [],
+  "artifacts": null,
+  "cost": {
+    "spent_usd": 0.0,
+    "cap_usd": null,
+    "remaining_usd": null,
+    "estimate_kind": null,
+    "calls": 0,
+    "priced": null
+  },
+  "limits": [],
+  "next": [],
+  "data": {
+    "root": "/tmp/task5/huggingface__skills",
+    "summary": {
+      "claude-plugin": {
+        "n": 1,
+        "loadable": 0,
+        "with_problems": 0,
+        "selected_by": {
+          "install": 1
+        },
+        "hosts": {}
+      },
+      "gemini-extension": {
+        "n": 1,
+        "loadable": 0,
+        "with_problems": 0,
+        "selected_by": {
+          "install": 1
+        },
+        "hosts": {}
+      },
+      "agent-skill": {
+        "n": 19,
+        "loadable": 19,
+        "with_problems": 0,
+        "selected_by": {
+          "description": 19
+        },
+        "hosts": {}
+      }
+    },
+    "packages": [
+      {
+        "path": ".claude-plugin/plugin.json",
+        "format": "claude-plugin",
+        "name": "huggingface-skills",
+        "selected_by": "install",
+        "loadable": false,
+        "host": null,
+        "description_chars": 146,
+        "problems": [],
+        "details": {
+          "skills": 19
+        }
+      },
+      {
+        "path": "gemini-extension.json",
+        "format": "gemini-extension",
+        "name": "huggingface-skills",
+        "selected_by": "install",
+        "loadable": false,
+        "host": null,
+        "description_chars": 43,
+        "problems": [],
+        "details": {
+          "skills": 19,
+          "context_file": "agentsmd/AGENTS.md",
+          "mcp_servers": 1
+        }
+      },
+      {
+        "path": "skills/hf-cli/SKILL.md",
+        "format": "agent-skill",
+        "name": "hf-cli",
+        "selected_by": "description",
+        "loadable": true,
+        "host": null,
+        "description_chars": 1008,
+        "problems": [],
+        "details": {}
+      },
+      {
+        "path": "skills/hf-cloud-aws-context-discovery/SKILL.md",
+        "format": "agent-skill",
+        "name": "hf-cloud-aws-context-discovery",
+        "selected_by": "description",
+        "loadable": true,
+        "host": null,
+        "description_chars": 587,
+        "problems": [],
+        "details": {}
+      },
+      {
+        "path": "skills/hf-cloud-python-env-setup/SKILL.md",
+        "format": "agent-skill",
+        "name": "hf-cloud-python-env-setup",
+        "selected_by": "description",
+        "loadable": true,
+        "host": null,
+        "description_chars": 581,
+        "problems": [],
+        "details": {}
+      },
+      {
+        "path": "skills/hf-cloud-sagemaker-deployment-planner/SKILL.md",
+        "format": "agent-skill",
+        "name": "hf-cloud-sagemaker-deployment-planner",
+        "selected_by": "description",
+        "loadable": true,
+        "host": null,
+        "description_chars": 952,
+        "problems": [],
+        "details": {}
+      },
+      {
+        "path": "skills/hf-cloud-sagemaker-iam-preflight/SKILL.md",
+        "format": "agent-skill",
+        "name": "hf-cloud-sagemaker-iam-preflight",
+        "selected_by": "description",
+        "loadable": true,
+        "host": null,
+        "description_chars": 615,
+        "problems": [],
+        "details": {}
+      },
+      {
+        "path": "skills/hf-cloud-sagemaker-production-defaults/SKILL.md",
+        "format": "agent-skill",
+        "name": "hf-cloud-sagemaker-production-defaults",
+        "selected_by": "description",
+        "loadable": true,
+        "host": null,
+        "description_chars": 722,
+        "problems": [],
+        "details": {}
+      },
+      {
+        "path": "skills/hf-cloud-serving-image-selection/SKILL.md",
+        "format": "agent-skill",
+        "name": "hf-cloud-serving-image-selection",
+        "selected_by": "description",
+        "loadable": true,
+        "host": null,
+        "description_chars": 978,
+        "problems": [],
+        "details": {}
+      },
+      {
+        "path": "skills/hf-mem/SKILL.md",
+        "format": "agent-skill",
+        "name": "hf-mem",
+        "selected_by": "description",
+        "loadable": true,
+        "host": null,
+        "description_chars": 297,
+        "problems": [],
+        "details": {}
+      },
+      {
+        "path": "skills/huggingface-datasets/SKILL.md",
+        "format": "agent-skill",
+        "name": "huggingface-datasets",
+        "selected_by": "description",
+        "loadable": true,
+        "host": null,
+        "description_chars": 189,
+        "problems": [],
+        "details": {}
+      },
+      {
+        "path": "skills/huggingface-gradio/SKILL.md",
+        "format": "agent-skill",
+        "name": "huggingface-gradio",
+        "selected_by": "description",
+        "loadable": true,
+        "host": null,
+        "description_chars": 181,
+        "problems": [],
+        "details": {}
+      },
+      {
+        "path": "skills/huggingface-lora-space-builder/SKILL.md",
+        "format": "agent-skill",
+        "name": "huggingface-lora-space-builder",
+        "selected_by": "description",
+        "loadable": true,
+        "host": null,
+        "description_chars": 748,
+        "problems": [],
+        "details": {}
+      },
+      {
+        "path": "skills/huggingface-papers/SKILL.md",
+        "format": "agent-skill",
+        "name": "huggingface-papers",
+        "selected_by": "description",
+        "loadable": true,
+        "host": null,
+        "description_chars": 319,
+        "problems": [],
+        "details": {}
+      },
+      {
+        "path": "skills/huggingface-spaces/SKILL.md",
+        "format": "agent-skill",
+        "name": "huggingface-spaces",
+        "selected_by": "description",
+        "loadable": true,
+        "host": null,
+        "description_chars": 443,
+        "problems": [],
+        "details": {}
+      },
+      {
+        "path": "skills/huggingface-trackio/SKILL.md",
+        "format": "agent-skill",
+        "name": "huggingface-trackio",
+        "selected_by": "description",
+        "loadable": true,
+        "host": null,
+        "description_chars": 314,
+        "problems": [],
+        "details": {}
+      },
+      {
+        "path": "skills/huggingface-vision-trainer/SKILL.md",
+        "format": "agent-skill",
+        "name": "huggingface-vision-trainer",
+        "selected_by": "description",
+        "loadable": true,
+        "host": null,
+        "description_chars": 775,
+        "problems": [],
+        "details": {}
+      },
+      {
+        "path": "skills/huggingface-zerogpu/SKILL.md",
+        "format": "agent-skill",
+        "name": "huggingface-zerogpu",
+        "selected_by": "description",
+        "loadable": true,
+        "host": null,
+        "description_chars": 869,
+        "problems": [],
+        "details": {}
+      },
+      {
+        "path": "skills/train-sentence-transformers/SKILL.md",
+        "format": "agent-skill",
+        "name": "train-sentence-transformers",
+        "selected_by": "description",
+        "loadable": true,
+        "host": null,
+        "description_chars": 648,
+        "problems": [],
+        "details": {}
+      },
+      {
+        "path": "skills/transformers-js/SKILL.md",
+        "format": "agent-skill",
+        "name": "transformers-js",
+        "selected_by": "description",
+        "loadable": true,
+        "host": null,
+        "description_chars": 425,
+        "problems": [],
+        "details": {}
+      },
+      {
+        "path": "skills/trl-training/SKILL.md",
+        "format": "agent-skill",
+        "name": "trl-training",
+        "selected_by": "description",
+        "loadable": true,
+        "host": null,
+        "description_chars": 196,
+        "problems": [],
+        "details": {}
+      }
+    ]
+  }
+}

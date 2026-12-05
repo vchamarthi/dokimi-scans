@@ -1,0 +1,19 @@
+{
+  "status": "invalid: skill not listed",
+  "cost_usd": 0.3643,
+  "claude_code_version": "2.1.333",
+  "max_turns_hit": 0,
+  "max_turns_no_load": 0,
+  "not_listed": [
+    "vllm-xeon-cpu"
+  ],
+  "summary": {
+    "claude_code#1": {
+      "recall": 1.0,
+      "false_trigger_rate": 0.0,
+      "misroute_rate": 0.0,
+      "n_failed": 0
+    }
+  }
+}
+wrote <lab>/optimization-zone/runs/C1-trigger-as-shipped-folder-skill__20261202T010049Z/trigger.json

@@ -1,0 +1,5 @@
+usage: dokimi catalog intents [-h] [--intents INTENTS]
+
+options:
+  -h, --help         show this help message and exit
+  --intents INTENTS  Path to custom intents.yaml

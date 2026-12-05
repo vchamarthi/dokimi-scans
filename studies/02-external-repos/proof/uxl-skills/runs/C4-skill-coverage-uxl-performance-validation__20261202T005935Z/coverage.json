@@ -1,0 +1,476 @@
+{
+  "schema_version": "skill_coverage.v1",
+  "run_id": "20261202T005936Z-53c6fc13",
+  "dokimi_version": "0.2.0",
+  "skill": {
+    "path": "<checkouts>/uxl-skills/skills/uxl-performance-validation/SKILL.md",
+    "name": "uxl-performance-validation",
+    "sha256": "df06e90f7b1cb16b6e867a3761ca53eaa7f6c31a37bf5a5a86fc6464b691df6b"
+  },
+  "evals_root": "<checkouts>/uxl-skills/skills/uxl-performance-validation",
+  "method": "llm_static_map",
+  "label": "candidate checks: LLM-estimated, not a verified coverage score",
+  "model": {
+    "model": "sonnet",
+    "provider": "claude-cli"
+  },
+  "requirements": [
+    {
+      "id": "trig-01",
+      "section": "triggers",
+      "text": "Activate when asked to create benchmark plans or validate correctness and performance across UXL libraries (oneDNN, oneMath, oneDAL, oneTBB, oneDPL, oneCCL).",
+      "covered": true,
+      "checks": [
+        "perf-report-plan"
+      ],
+      "units": [
+        "perf-report-plan"
+      ]
+    },
+    {
+      "id": "trig-02",
+      "section": "triggers",
+      "text": "Activate when asked to compare CPU versus GPU or old versus new code paths, or to report speedups.",
+      "covered": true,
+      "checks": [
+        "perf-claim-review"
+      ],
+      "units": [
+        "perf-claim-review"
+      ]
+    },
+    {
+      "id": "trig-03",
+      "section": "triggers",
+      "text": "Activate when asked to select problem sizes, set numerical tolerances, profile bottlenecks, or prevent unsupported performance claims.",
+      "covered": true,
+      "checks": [
+        "perf-claim-review",
+        "perf-floating-point"
+      ],
+      "units": [
+        "perf-claim-review",
+        "perf-floating-point"
+      ]
+    },
+    {
+      "id": "trig-04",
+      "section": "triggers",
+      "text": "Activate when asked to account for transfer, setup, or asynchronous timing costs in a benchmark.",
+      "covered": true,
+      "checks": [
+        "perf-report-plan"
+      ],
+      "units": [
+        "perf-report-plan"
+      ]
+    },
+    {
+      "id": "mh-01",
+      "section": "must_hold",
+      "text": "Define the user-visible contract first: outputs, ordering, tolerances, resource limits, and failure behavior.",
+      "covered": true,
+      "checks": [
+        "perf-claim-review"
+      ],
+      "units": [
+        "perf-claim-review"
+      ]
+    },
+    {
+      "id": "mh-02",
+      "section": "must_hold",
+      "text": "Establish a baseline before changing code.",
+      "covered": true,
+      "checks": [
+        "perf-report-plan"
+      ],
+      "units": [
+        "perf-report-plan"
+      ]
+    },
+    {
+      "id": "mh-03",
+      "section": "must_hold",
+      "text": "Choose representative problem sizes and include at least one small deterministic correctness case.",
+      "covered": true,
+      "checks": [
+        "perf-claim-review"
+      ],
+      "units": [
+        "perf-claim-review"
+      ]
+    },
+    {
+      "id": "mh-04",
+      "section": "must_hold",
+      "text": "Separate setup, transfer, allocation, warmup, steady-state compute, synchronization, and teardown timing where possible.",
+      "covered": true,
+      "checks": [
+        "perf-report-plan"
+      ],
+      "units": [
+        "perf-report-plan"
+      ]
+    },
+    {
+      "id": "mh-05",
+      "section": "must_hold",
+      "text": "Measure asynchronous work using explicit synchronization or events.",
+      "covered": true,
+      "checks": [
+        "perf-claim-review",
+        "perf-report-plan"
+      ],
+      "units": [
+        "perf-claim-review",
+        "perf-report-plan"
+      ]
+    },
+    {
+      "id": "mh-06",
+      "section": "must_hold",
+      "text": "Run multiple iterations and report variance or confidence.",
+      "covered": true,
+      "checks": [
+        "perf-report-plan"
+      ],
+      "units": [
+        "perf-report-plan"
+      ]
+    },
+    {
+      "id": "mh-07",
+      "section": "must_hold",
+      "text": "Profile only after a repeatable regression or speedup is visible.",
+      "covered": false,
+      "checks": [],
+      "units": []
+    },
+    {
+      "id": "mh-08",
+      "section": "must_hold",
+      "text": "For oneDNN, prefer benchdnn or existing primitive benchmarks when available.",
+      "covered": false,
+      "checks": [],
+      "units": []
+    },
+    {
+      "id": "mh-09",
+      "section": "must_hold",
+      "text": "For oneMath, state whether timing includes queue creation, backend dispatch, transfers, and events.",
+      "covered": true,
+      "checks": [
+        "perf-report-plan"
+      ],
+      "units": [
+        "perf-report-plan"
+      ]
+    },
+    {
+      "id": "mh-10",
+      "section": "must_hold",
+      "text": "For oneDAL, include data conversion and metric parity, especially for scikit-learn acceleration.",
+      "covered": false,
+      "checks": [],
+      "units": []
+    },
+    {
+      "id": "mh-11",
+      "section": "must_hold",
+      "text": "For oneTBB, state visible CPUs, cgroup and affinity limits, arena or global limits, input size, grainsize, and serial baseline.",
+      "covered": true,
+      "checks": [
+        "perf-container-cgroup-concurrency"
+      ],
+      "units": [
+        "perf-container-cgroup-concurrency"
+      ]
+    },
+    {
+      "id": "mh-12",
+      "section": "must_hold",
+      "text": "For oneTBB, diagnose effective concurrency before timing and prefer a cgroup-aware runtime over hardcoded limits.",
+      "covered": true,
+      "checks": [
+        "perf-container-cgroup-concurrency"
+      ],
+      "units": [
+        "perf-container-cgroup-concurrency"
+      ]
+    },
+    {
+      "id": "mh-13",
+      "section": "must_hold",
+      "text": "For oneDPL, state host/device policy, data location, transfers, and synchronization.",
+      "covered": false,
+      "checks": [],
+      "units": []
+    },
+    {
+      "id": "mh-14",
+      "section": "must_hold",
+      "text": "For oneCCL, state rank count, topology, tensor size, collective sequence, and worker/plugin settings.",
+      "covered": false,
+      "checks": [],
+      "units": []
+    },
+    {
+      "id": "mh-15",
+      "section": "must_hold",
+      "text": "Use numerical tolerances for floating point reductions and explain why they are needed.",
+      "covered": true,
+      "checks": [
+        "perf-floating-point"
+      ],
+      "units": [
+        "perf-floating-point"
+      ]
+    },
+    {
+      "id": "mh-16",
+      "section": "must_hold",
+      "text": "Compare cgroup quota/period state with oneTBB arena concurrency before attributing oversubscription to hardware.",
+      "covered": true,
+      "checks": [
+        "perf-container-cgroup-concurrency"
+      ],
+      "units": [
+        "perf-container-cgroup-concurrency"
+      ]
+    },
+    {
+      "id": "mh-17",
+      "section": "must_hold",
+      "text": "Read the benchmark contract reference when designing a new benchmark or reviewing a performance claim.",
+      "covered": false,
+      "checks": [],
+      "units": []
+    },
+    {
+      "id": "sc-01",
+      "section": "success_criteria",
+      "text": "Deliverable includes baseline and candidate commands.",
+      "covered": true,
+      "checks": [
+        "perf-report-plan"
+      ],
+      "units": [
+        "perf-report-plan"
+      ]
+    },
+    {
+      "id": "sc-02",
+      "section": "success_criteria",
+      "text": "Deliverable states the correctness comparison method.",
+      "covered": true,
+      "checks": [
+        "perf-floating-point",
+        "perf-report-plan"
+      ],
+      "units": [
+        "perf-floating-point",
+        "perf-report-plan"
+      ]
+    },
+    {
+      "id": "sc-03",
+      "section": "success_criteria",
+      "text": "Deliverable states the timing method and synchronization used.",
+      "covered": true,
+      "checks": [
+        "perf-report-plan"
+      ],
+      "units": [
+        "perf-report-plan"
+      ]
+    },
+    {
+      "id": "sc-04",
+      "section": "success_criteria",
+      "text": "Deliverable includes a result table.",
+      "covered": false,
+      "checks": [],
+      "units": []
+    },
+    {
+      "id": "sc-05",
+      "section": "success_criteria",
+      "text": "Deliverable ends with a conservative claim and its limitations.",
+      "covered": true,
+      "checks": [
+        "perf-report-plan"
+      ],
+      "units": [
+        "perf-report-plan"
+      ]
+    },
+    {
+      "id": "sc-06",
+      "section": "success_criteria",
+      "text": "Report follows the template: Correctness, Performance, and Claim sections with their listed fields.",
+      "covered": false,
+      "checks": [],
+      "units": []
+    },
+    {
+      "id": "fm-01",
+      "section": "failure_modes",
+      "text": "Do not treat small problem sizes as evidence of acceleration; they only validate correctness.",
+      "covered": true,
+      "checks": [
+        "perf-claim-review"
+      ],
+      "units": [
+        "perf-claim-review"
+      ]
+    },
+    {
+      "id": "fm-02",
+      "section": "failure_modes",
+      "text": "Do not time GPU work without synchronization, since that measures launch overhead rather than completion.",
+      "covered": true,
+      "checks": [
+        "perf-claim-review"
+      ],
+      "units": [
+        "perf-claim-review"
+      ]
+    },
+    {
+      "id": "fm-03",
+      "section": "failure_modes",
+      "text": "Do not ignore debug builds, thermal throttling, affinity, or background load that can swamp real effects.",
+      "covered": false,
+      "checks": [],
+      "units": []
+    },
+    {
+      "id": "fm-04",
+      "section": "failure_modes",
+      "text": "Do not treat CPU quotas and CPU affinity as the same control; schedulable CPUs can exceed the quota.",
+      "covered": true,
+      "checks": [
+        "perf-container-cgroup-concurrency"
+      ],
+      "units": [
+        "perf-container-cgroup-concurrency"
+      ]
+    },
+    {
+      "id": "fm-05",
+      "section": "failure_modes",
+      "text": "Do not compare an optimized library path against an intentionally naive baseline unless the claim says so.",
+      "covered": false,
+      "checks": [],
+      "units": []
+    },
+    {
+      "id": "fm-06",
+      "section": "failure_modes",
+      "text": "Do not make performance claims unsupported by correctness and measurement evidence.",
+      "covered": true,
+      "checks": [
+        "perf-claim-review",
+        "perf-container-cgroup-concurrency",
+        "perf-floating-point"
+      ],
+      "units": [
+        "perf-claim-review",
+        "perf-container-cgroup-concurrency",
+        "perf-floating-point"
+      ]
+    }
+  ],
+  "candidate_checks": [
+    {
+      "id": "mh-07",
+      "section": "must_hold",
+      "text": "Profile only after a repeatable regression or speedup is visible."
+    },
+    {
+      "id": "mh-08",
+      "section": "must_hold",
+      "text": "For oneDNN, prefer benchdnn or existing primitive benchmarks when available."
+    },
+    {
+      "id": "mh-10",
+      "section": "must_hold",
+      "text": "For oneDAL, include data conversion and metric parity, especially for scikit-learn acceleration."
+    },
+    {
+      "id": "mh-13",
+      "section": "must_hold",
+      "text": "For oneDPL, state host/device policy, data location, transfers, and synchronization."
+    },
+    {
+      "id": "mh-14",
+      "section": "must_hold",
+      "text": "For oneCCL, state rank count, topology, tensor size, collective sequence, and worker/plugin settings."
+    },
+    {
+      "id": "mh-17",
+      "section": "must_hold",
+      "text": "Read the benchmark contract reference when designing a new benchmark or reviewing a performance claim."
+    },
+    {
+      "id": "sc-04",
+      "section": "success_criteria",
+      "text": "Deliverable includes a result table."
+    },
+    {
+      "id": "sc-06",
+      "section": "success_criteria",
+      "text": "Report follows the template: Correctness, Performance, and Claim sections with their listed fields."
+    },
+    {
+      "id": "fm-03",
+      "section": "failure_modes",
+      "text": "Do not ignore debug builds, thermal throttling, affinity, or background load that can swamp real effects."
+    },
+    {
+      "id": "fm-05",
+      "section": "failure_modes",
+      "text": "Do not compare an optimized library path against an intentionally naive baseline unless the claim says so."
+    }
+  ],
+  "summary": {
+    "requirements": 33,
+    "covered": 23,
+    "candidate_checks": 10,
+    "by_section": {
+      "triggers": {
+        "covered": 4,
+        "total": 4
+      },
+      "must_hold": {
+        "covered": 11,
+        "total": 17
+      },
+      "success_criteria": {
+        "covered": 4,
+        "total": 6
+      },
+      "failure_modes": {
+        "covered": 4,
+        "total": 6
+      }
+    },
+    "checks": 4,
+    "requirements_dropped": 0,
+    "requirements_unusable": 0,
+    "check_names_dropped": 0
+  },
+  "cost": {
+    "model": "sonnet",
+    "provider": "claude-cli",
+    "role": "coverage",
+    "llm_calls": 2,
+    "input_tokens": 5107,
+    "output_tokens": 1997,
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 5103,
+    "replayed_calls": 0,
+    "usd": null
+  }
+}

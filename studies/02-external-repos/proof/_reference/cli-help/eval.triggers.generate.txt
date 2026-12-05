@@ -1,0 +1,33 @@
+usage: dokimi eval triggers generate [-h] --catalog CATALOG
+                                     [--questions PATH=LABEL]
+                                     [--trigger-set PATH[=TARGET]]
+                                     [--format {reach,skill-creator,questions}]
+                                     [--target TARGET] [--rewrite]
+                                     [--model MODEL] [--provider PROVIDER]
+                                     [--fail-on {warn}] --out OUT
+
+options:
+  -h, --help            show this help message and exit
+  --catalog CATALOG     Directory of the skills the agent will see
+  --questions PATH=LABEL
+                        Question file and its label: a skill name, 'none' (no
+                        skill should load), or '@field.path' read per question
+                        (e.g. @metadata.skill_under_test). Repeatable.
+  --trigger-set PATH[=TARGET]
+                        An existing trigger set to read back: a skill-reach
+                        QuerySet, a skill-creator / agentskills.io [{query,
+                        should_trigger}] set (=TARGET names its skill), or
+                        questions with expected_skill. Repeatable; combines
+                        with --questions.
+  --format {reach,skill-creator,questions}
+                        reach: google/skill-reach QuerySet; skill-creator: one
+                        target's eval set; questions: a questions artifact for
+                        the skill-catalog: arm
+  --target TARGET       Target skill for --format skill-creator
+  --rewrite             Rewrite each question into first-person user voice
+                        (model sees only the question)
+  --model MODEL         Model for --rewrite
+  --provider PROVIDER   Provider for --rewrite (default: openai)
+  --fail-on {warn}      warn: exit 1 if any query names a skill, keeps exam
+                        framing, or has an unresolved @field label
+  --out OUT             Output JSON path

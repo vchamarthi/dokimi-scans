@@ -1,0 +1,4 @@
+{"kind": "read", "path": "conda-recipe/REACH_PROBE.txt", "rc": 0, "t": 0.0, "v": 2}
+{"cache_read": 1670, "cache_write": 5102, "input": 2, "kind": "turn", "output": 17, "prompt_tokens": 6774, "t": 0.0, "turn": 0, "v": 2}
+{"cache_read": 6772, "cache_write": 745, "input": 2, "kind": "turn", "output": 3, "prompt_tokens": 7519, "t": 2.381, "turn": 1, "v": 2}
+{"cache_read": 0, "cache_write": 0, "input": 0, "kind": "usage_remainder", "output": 492, "t": null, "v": 2}

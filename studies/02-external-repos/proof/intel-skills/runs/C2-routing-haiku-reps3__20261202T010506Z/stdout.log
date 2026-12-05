@@ -1,0 +1,14 @@
+OK Saved all-vs-all routing: <lab>/intel-skills/runs/C2-routing-haiku-reps3__20261202T010506Z/routing.json
+all-vs-all: 35 skills in the field, 44 queries over 12 skills with queries
+lexical: dpnp-troubleshooting picked for 3 of 41 sibling queries (from dpnp-memory, dpnp-migration, dpnp-quickstart)
+lexical: dpnp-random picked for 2 of 41 sibling queries (from dpnp-interop, dpnp-quickstart)
+lexical: openvino-gpu-run picked for 2 of 40 sibling queries (from ai-inference-deploy)
+lexical: dpnp-quickstart picked for 1 of 41 sibling queries (from dpnp-migration)
+lexical: torch-xpu-bench picked for 1 of 44 sibling queries (from ai-inference-deploy)
+model: dpnp-quickstart picked for 5 of 123 sibling calls (from dpnp-troubleshooting, dpnp-memory)
+model: dpnp-troubleshooting picked for 5 of 123 sibling calls (from dpnp-quickstart, dpnp-memory)
+model: model-can-it-fit picked for 5 of 132 sibling calls (from ai-inference-deploy)
+model: openvino-gpu-run picked for 5 of 120 sibling calls (from ai-inference-deploy)
+model: dpnp-migration picked for 4 of 123 sibling calls (from dpnp-quickstart, dpnp-troubleshooting)
+noise    3 repeats per query: mean agreement 0.9394, 8 queries picked differently across repeats; selection by repeat [0.75, 0.7273, 0.75], half range 0.0114 (a crude sampling floor)
+cost     132 calls, 1153257 input / 23638 output tokens, cache read 768662 / write 384331, USD not known: a call had no price or no usage

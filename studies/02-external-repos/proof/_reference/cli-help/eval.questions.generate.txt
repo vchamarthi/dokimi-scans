@@ -1,0 +1,32 @@
+usage: dokimi eval questions generate [-h] --product PRODUCT
+                                      --personas PERSONAS [--out OUTPUT]
+                                      [--topics TOPICS] [--top-k TOP_K]
+                                      [--count COUNT] [--validate]
+                                      [--embeddings {auto,openai,local}]
+                                      [--model MODEL]
+                                      [--provider {openai,anthropic,amazon-bedrock,google-vertex,openrouter,claude-cli,codex-cli,copilot-cli}]
+                                      [--doc-source DOC_SOURCE]
+                                      [--context7-id CONTEXT7_ID]
+
+options:
+  -h, --help            show this help message and exit
+  --product PRODUCT     Product name (e.g., oneTBB)
+  --personas PERSONAS   Path to personas JSON file
+  --out OUTPUT          Output file (default: questions/{product}.json)
+  --topics TOPICS       Optional: path to topics JSON (auto-extracted if not
+                        provided)
+  --top-k TOP_K         Docs to retrieve per topic (default from config)
+  --count COUNT         Questions per topic per persona
+  --validate            Enable validation and deduplication
+  --embeddings {auto,openai,local}
+                        Embedding backend for deduplication: openai, local
+                        (sentence-transformers, no API key), or auto (openai
+                        when a key is set, else local)
+  --model MODEL         LLM model for generation
+  --provider {openai,anthropic,amazon-bedrock,google-vertex,openrouter,claude-cli,codex-cli,copilot-cli}
+  --doc-source DOC_SOURCE
+                        Documentation source for topic extraction: 'context7',
+                        'local:<path>', 'url:<url>'
+  --context7-id CONTEXT7_ID
+                        Explicit Context7 library ID. Overrides auto-
+                        resolution.

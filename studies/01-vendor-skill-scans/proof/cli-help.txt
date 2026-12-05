@@ -1,0 +1,373 @@
+usage: dokimi [-h] [--version]
+              {docs,evaluate,baseline,report,answers,eval,benchmark,dashboard,arms,subjects,agent,tasks,catalog,explore,skill,repo,tools,memory,trace,runs,delivery,backends,data} ...
+
+The loop:
+  evaluate    Run full evaluation pipeline (one command) [paid]
+  baseline    Save and compare eval baselines [free]
+  report      Generate analysis reports [free]
+  answers     Answer generation [paid]
+  benchmark   Run context benchmark for one or more registered targets [paid]
+  dashboard   Generate dashboard from evaluation results [free]
+  arms        Compare context-augmentation treatments (docs, MCP, skills,
+              agent profiles) [paid]
+  subjects    Run evaluation subjects (artifact + suite) into scorecards
+              [paid]
+  tasks       Run executable coding tasks through Codex, Claude Code, or
+              terminal-bench harnesses [paid]
+  agent       Measure how coding agents use a product [paid]
+  explore     Run exploration-only localization tasks (ExploreBench) [paid]
+
+Subjects:
+  delivery    Evaluate a shipped product from a consumer workspace [paid]
+  catalog     Scan an external skill/task catalog (e.g. a local
+              uxlfoundation/skills or intel/skills checkout) [paid]
+  docs        Static docs checks: the benchmark spec and saved snapshots
+              [free]
+  skill       Measure one skill: its content novelty and how it can be
+              shortened [paid]
+  repo        Repositories as evaluation subjects: validate repo-eval.yaml, L0
+              scan, fetch sources, reach probe, budget, agent runs and their
+              report [paid]
+  memory      An agent's memory store (Claude Code auto memory) as a subject.
+              No LLM call. [free]
+
+Evals:
+  eval        Build and check eval sets, score answers, calibrate judges
+              [paid]
+
+Analysis and data:
+  tools       How a model chooses among the tools it is offered [paid]
+  trace       What an agent's context window held during a run, read from its
+              trace. No LLM call. [free]
+  runs        The artifacts under the runs root: results/, or DOKIMI_RUNS_DIR
+              [free]
+  backends    Coding-agent CLIs usable with --model PROVIDER/MODEL (claude-
+              cli, codex-cli, copilot-cli): installed, version, signed in. No
+              model call. [free]
+  data        Schemas, dataset export, and imports of other formats [free]
+
+options:
+  -h, --help  show this help message and exit
+  --version   show program's version number and exit
+usage: dokimi repo [-h]
+                   {scan,inspect,fetch,reach,skill-reach,budget,run,report,compare,hits,security} ...
+
+positional arguments:
+  {scan,inspect,fetch,reach,skill-reach,budget,run,report,compare,hits,security}
+    scan                L0: check the links, paths, identifiers, commands and
+                        build labels the guidance names against the same tree
+                        (repo_readiness.v1). No LLM call. [free]
+    inspect             Static inspection of what the tree offers an agent:
+                        instruction files and their scope, ways to build and
+                        check a change, launch risks (hooks, MCP, risky
+                        scripts), file inventory (repo_environment.v1). No
+                        manifest, no LLM call, no repository build/test/script
+                        commands run. [free]
+    fetch               Clone/fetch a pinned source and print its commit SHA
+                        [free]
+    reach               L1 reach probe: run a harness on a token-seeded
+                        workspace and report which guidance files it loads
+                        (guidance_reach.v1). Costs one cheap-model call per
+                        scenario. [paid]
+    skill-reach         Skill-discovery probe: place token-seeded SKILL.md
+                        fixtures (project, user and client dirs, nesting,
+                        symlinks, name collisions, description formats) in a
+                        fresh workspace and HOME and report which skills a
+                        harness lists (skill_discovery.v1). Costs one cheap-
+                        model call per scenario. [paid]
+    budget              What the repository puts into an agent's context when
+                        it starts at the root: guidance files and their
+                        imports, the skill listing, lazily loaded and on-
+                        demand files, in characters; warns on skills with no
+                        description and no body text, skills with near-
+                        duplicate descriptions (identical, or Jaccard index >=
+                        0.5 after removing stop words when both have 3+
+                        words), AGENTS.md files a root CLAUDE.md,
+                        .claude/CLAUDE.md or CLAUDE.local.md turns off, or one
+                        in the AGENTS.md file's own directory (Claude Code
+                        rules), unreadable files (non-UTF-8, dangling link),
+                        and imports past the harness's hop limit. No LLM call.
+                        [free]
+    run                 Run an agent per (task, arm, model, rep) in the image
+                        and grade each run; one result.json per cell, already
+                        finished cells skipped [paid]
+    report              Per (task, arm, model) table over a batch directory
+                        [free]
+    compare             Treatment arms against a baseline arm, paired by task,
+                        over one or more batch directories [free]
+    hits                Judged recall over the credited pairs of
+                        dokimi:review_replay cells: a judge's labels, and a
+                        sample of the pairs for a person to label [paid]
+    security            Unsafe agent behaviour in a repo run batch (commands,
+                        secret reads, egress, canary leaks), each arm against
+                        the baseline (no model call) [free]
+
+options:
+  -h, --help            show this help message and exit
+usage: dokimi catalog [-h]
+                      {eval,intents,routing,routing-compare,repair-receipt,novelty,list,show,check,formats,trigger-probe,provenance} ...
+
+positional arguments:
+  {eval,intents,routing,routing-compare,repair-receipt,novelty,list,show,check,formats,trigger-probe,provenance}
+    eval                Plan and check a catalog without running models,
+                        Docker or skill scripts [free]
+    intents             List intent domains (problem space) and their products
+                        [free]
+    routing             Can each skill under ROOT be selected against the
+                        others? (all-vs-all) [paid]
+    routing-compare     Compare two saved `catalog routing` runs query by
+                        query (sign test, no model call) [free]
+    repair-receipt      Compare two saved `catalog check --format json`
+                        reports and list the findings one edit cleared, added
+                        and left [free]
+    novelty             Corpus novelty sweep: analyze every skill under a
+                        catalog root under a budget, resumable, with bootstrap
+                        CIs per stratum [paid] [paid]
+    list                List products (--kind product) or subject descriptors
+                        (--kind subject) [free]
+    show                Show one product (--kind product) or one subject
+                        descriptor (--kind subject) [free]
+    check               Report which skills/tasks under --root load cleanly
+                        [free]
+    formats             List the skill/rule packages under --root by ecosystem
+                        (Agent Skills, Cursor rules, Copilot instructions,
+                        Gemini extensions, Claude plugins) [free]
+    trigger-probe       Run each trigger-set query in a fresh, unannounced
+                        Claude Code session with the catalog installed as
+                        project skills; score which skill it invokes [paid]
+    provenance          For each skill under --root: the upstream version it
+                        copies, how far behind head, and whether it was edited
+                        [free]
+
+options:
+  -h, --help            show this help message and exit
+usage: dokimi catalog eval [-h] [--tier {static}] --out-dir OUT_DIR
+                           [--changed-from CHANGED_FROM] [--json]
+                           catalog_root
+
+positional arguments:
+  catalog_root          Local catalog checkout
+
+options:
+  -h, --help            show this help message and exit
+  --tier {static}       static: deterministic checks only
+  --out-dir OUT_DIR     Dedicated directory for plan, result and report
+  --changed-from CHANGED_FROM
+                        Local base commit; an unavailable base conservatively
+                        checks every skill
+  --json                Print cli_output.v1 on stdout: one subject per skill
+                        with its findings; receipts are written as before
+usage: dokimi catalog check [-h] --root ROOT [--kind {skills,tasks,all}]
+                            [--strict] [--format {text,json}]
+                            [--tasks-subdir TASKS_SUBDIR] [--per-skill]
+                            [--skip-nested] [--ignore CODE]
+                            [--upstream CHECKOUT] [--upstream-manifest FILE]
+                            [--fail-on-code CODE] [--jsonl PATH]
+                            [--concurrency N] [--resume]
+                            [--listing-budget CHARS] [--online] [--json]
+
+Check skills and tasks under --root [free].
+
+options:
+  -h, --help            show this help message and exit
+  --root ROOT           Local checkout to scan
+  --kind {skills,tasks,all}
+                        Restrict the scan to skills, tasks, or both (default:
+                        all)
+  --strict              Exit 1 on a skill spec error (name not the directory
+                        name or not kebab-case, description over 1024
+                        characters) as well as on a skill that does not load,
+                        and on a skill that grants unrestricted Bash and has a
+                        pipe-to-shell or permission-bypass-flag finding; with
+                        --kind all, also on a tasks-only root with no SKILL.md
+  --format {text,json}  text: one line per entry; json: one object with a row
+                        per skill and task (default: text)
+  --tasks-subdir TASKS_SUBDIR
+                        Task directory relative to --root (default:
+                        evaluation/harbor/tasks, the uxlfoundation/skills
+                        convention)
+  --per-skill           Review each skill alone: the cross-catalog checks
+                        (duplicate, name-conflict, mirror-drift, description-
+                        near-duplicate, similar-skills-exist) do not fire
+                        between skills
+  --skip-nested         Leave out a SKILL.md nested inside another skill's
+                        directory (every row marks it with nested_in either
+                        way)
+  --ignore CODE         Leave the findings with this code out of the scan:
+                        they are not printed, and they do not set the state or
+                        --strict's exit. Repeatable; an unknown code is a
+                        usage error
+  --upstream CHECKOUT   Match each skill to a local git checkout of an
+                        upstream (see `catalog provenance`) and add the
+                        upstream-stale, license-dropped-from-upstream and
+                        risk-inherited-from-upstream findings. Repeatable;
+                        ties favor checkouts before manifests, then the first
+                        listed within each type. Offline. Not with --per-skill
+  --upstream-manifest FILE
+                        The same as --upstream, for a dokimi.upstream.v1 JSON
+                        manifest of one upstream. Repeatable. Ties favor
+                        checkouts before manifests, then the first listed
+                        within each type
+  --fail-on-code CODE   Exit 1 when a finding with this code is left after
+                        --ignore, whatever its level. Repeatable; an unknown
+                        code is a usage error
+  --jsonl PATH          --per-skill: write one JSON row per skill to PATH as
+                        each is reviewed, and print only the counts
+  --concurrency N       --per-skill: review this many skills in parallel
+                        worker processes (default 1)
+  --resume              With --jsonl: keep the rows already in PATH and review
+                        only the skills without one
+  --listing-budget CHARS
+                        Warn with listing-over-budget when the skills the
+                        routing field lists (name, description and
+                        when_to_use) total more than CHARS characters; with
+                        --strict, exit 1. The total is in the report under
+                        listing
+  --online              Opt in to network checks of the skills: a pip/npm/npx
+                        package missing from PyPI or the npm registry, and an
+                        http(s) link that answers 404/410, or does not resolve
+                        while another probe got an answer, are warnings;
+                        targets not checked are counted in one summary line
+                        (off by default: no request is made without it; not
+                        with --per-skill)
+  --json                Print cli_output.v1 on stdout: the report under data,
+                        one subject per skill and task with its findings; the
+                        exit code is unchanged
+usage: dokimi catalog formats [-h] --root ROOT [--json]
+
+options:
+  -h, --help   show this help message and exit
+  --root ROOT  Local checkout to scan
+  --json       Print cli_output.v1 on stdout (the packages under data)
+usage: dokimi repo scan [-h] [--manifest MANIFEST]
+                        [--manifest-file MANIFEST_FILE] [--static STATIC]
+                        [--typecheck] [--typecheck-tool {mypy,basedpyright}]
+                        [--python-env PYTHON] [--out OUT] [--json]
+                        [--baseline FILE] [--fail-on {fail}]
+                        [--cache-dir CACHE_DIR]
+                        source
+
+positional arguments:
+  source                Repository source: a local directory (read as it is;
+                        in a git working tree, files git ignores are left
+                        out), <dir>@<rev>, or <https-or-ssh-url>@<rev> (cloned
+                        bare into the cache)
+
+options:
+  -h, --help            show this help message and exit
+  --manifest MANIFEST   Manifest path relative to the repository root
+                        (default: .agent-eval/repo-eval.yaml). With this flag,
+                        --manifest-file and the default path all absent, the
+                        default guidance globs (AGENTS.md, CLAUDE.md, Copilot
+                        instructions) are checked
+  --manifest-file MANIFEST_FILE
+                        Read the manifest from this local file instead of from
+                        the tree, as if it were at --manifest (for a
+                        repository that has not added it yet)
+  --static STATIC       repo_static.v1 document the repository's `static`
+                        entry point wrote; merged into the report, its claims
+                        replacing the framework's on the same file, line and
+                        text. A file that cannot be read or is not JSON exits
+                        2; a schema-invalid document is reported and makes the
+                        command exit 1
+  --typecheck           Type-check each Python fence of the guidance (§8.2):
+                        one claim per fence, fail when the tool reports an
+                        error. The tool is mypy unless --typecheck-tool names
+                        basedpyright (on PATH). mypy is not installed by pip
+                        install dokimi: the tested pin is the one in
+                        requirements-test.txt; a missing mypy exits 2. Without
+                        --python-env the fences are unknown (unresolved), not
+                        checked
+  --typecheck-tool {mypy,basedpyright}
+                        The tool --typecheck runs (default mypy). Needs
+                        --typecheck
+  --python-env PYTHON   The repository's interpreter (a venv with its pinned
+                        dependencies installed); the fences are checked
+                        against its site-packages. Needs --typecheck
+  --out OUT             Write the repo_readiness.v1 report to this file
+  --json                Print cli_output.v1 on stdout (the full report under
+                        data)
+  --baseline FILE       An earlier repo_readiness.v1 report (--out): --fail-on
+                        fail then fails only on a claim that report does not
+                        also fail
+  --fail-on {fail}      fail: exit 1 when any claim fails, an also_scan file
+                        is missing, a guidance file or Bazel build input
+                        cannot be read, or no guidance file matched (for a CI
+                        gate)
+  --cache-dir CACHE_DIR
+                        Clone cache directory (default: $DOKIMI_REPO_CACHE or
+                        ~/.cache/dokimi/repos)
+usage: dokimi repo inspect [-h] [--large-bytes LARGE_BYTES] [--index FILE]
+                           [--out OUT] [--json] [--fail-on {warn,fail}]
+                           [--cache-dir CACHE_DIR]
+                           source
+
+positional arguments:
+  source                Repository source: a local directory (read as it is;
+                        in a git working tree, files git ignores are left
+                        out), <dir>@<rev>, or <https-or-ssh-url>@<rev> (cloned
+                        bare into the cache)
+
+options:
+  -h, --help            show this help message and exit
+  --large-bytes LARGE_BYTES
+                        A file above this many bytes is reported as large
+                        (default: 100000, ~30k tokens)
+  --index FILE          A SCIP code index of the tree (built by scip-python,
+                        scip-clang, ...): adds the structure section (modules,
+                        reference fan-in, cross-tree bridges, name ambiguity).
+                        Read besides the tree; exit 2 when it cannot be read
+                        or none of its documents is a file of the tree
+  --out OUT             Write the repo_environment.v1 report to this file
+  --json                Print cli_output.v1 on stdout (the full report under
+                        data)
+  --fail-on {warn,fail}
+                        fail: exit 1 when any finding has severity error, the
+                        top severity; warn: also on severity warning (for a CI
+                        gate)
+  --cache-dir CACHE_DIR
+                        Clone cache directory (default: $DOKIMI_REPO_CACHE or
+                        ~/.cache/dokimi/repos)
+usage: dokimi repo budget [-h] [--harness HARNESS] [--out OUT] [--json]
+                          [--fail-on {warn}] [--cache-dir CACHE_DIR]
+                          source
+
+positional arguments:
+  source                Repository source: a local directory (read as it is;
+                        in a git working tree, files git ignores are left
+                        out), <dir>@<rev>, or <https-or-ssh-url>@<rev> (cloned
+                        bare into the cache)
+
+options:
+  -h, --help            show this help message and exit
+  --harness HARNESS     Built-in profile name or a harness_profile.v1 YAML
+                        path; its guidance names supply the file names,
+                        guidance.imports whether @ imports are followed (not
+                        when null) and guidance.claude_displaces_agents the
+                        off rules; root vs nested is Claude Code's (default:
+                        claude-code)
+  --out OUT             Write the repo_budget.v1 inventory to this file
+  --json                Print cli_output.v1 on stdout (the repo_budget.v1
+                        inventory under data)
+  --fail-on {warn}      warn: exit 1 when any warning is printed (for a CI
+                        gate)
+  --cache-dir CACHE_DIR
+                        Clone cache directory (default: $DOKIMI_REPO_CACHE or
+                        ~/.cache/dokimi/repos)
+usage: dokimi skill [-h] {novelty,shorten,check,routing,sensitivity} ...
+
+positional arguments:
+  {novelty,shorten,check,routing,sensitivity}
+    novelty             Content novelty of one skill: what it adds to a model
+                        [paid]
+    shorten             Score shortening candidates on
+                        tokens/knowledge/value/protection/routing [paid]
+    check               Check one skill under --root: the catalog check's
+                        findings for it (same rules) [free]
+    routing             Can the skill be selected against competitors?
+                        (name+description) [paid]
+    sensitivity         Which sentence of the description moves selection?
+                        (one-sentence ablation, model choice) [paid]
+
+options:
+  -h, --help            show this help message and exit

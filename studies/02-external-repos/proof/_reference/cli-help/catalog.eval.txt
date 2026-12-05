@@ -1,0 +1,16 @@
+usage: dokimi catalog eval [-h] [--tier {static}] --out-dir OUT_DIR
+                           [--changed-from CHANGED_FROM] [--json]
+                           catalog_root
+
+positional arguments:
+  catalog_root          Local catalog checkout
+
+options:
+  -h, --help            show this help message and exit
+  --tier {static}       static: deterministic checks only
+  --out-dir OUT_DIR     Dedicated directory for plan, result and report
+  --changed-from CHANGED_FROM
+                        Local base commit; an unavailable base conservatively
+                        checks every skill
+  --json                Print cli_output.v1 on stdout: one subject per skill
+                        with its findings; receipts are written as before

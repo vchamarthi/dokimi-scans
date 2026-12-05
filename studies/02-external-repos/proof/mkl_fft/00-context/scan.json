@@ -1,0 +1,1138 @@
+{
+  "schema_version": "cli_output.v1",
+  "kind": "repo scan",
+  "run_id": "20261201T195537Z-98e814d1",
+  "status": "complete",
+  "verdict": null,
+  "reason": null,
+  "error": null,
+  "summary": {
+    "dokimi_version": "0.2.0",
+    "claims": {
+      "ok": 90,
+      "unresolved": 1,
+      "fail": 0,
+      "total": 91
+    },
+    "files": 10,
+    "adapters": "pre-commit"
+  },
+  "subjects": [
+    {
+      "subject": ".github/AGENTS.md",
+      "verdict": null,
+      "findings": [
+        {
+          "level": "warn",
+          "code": "scan-warning",
+          "message": "guidance glob matches no file: **/CLAUDE.md",
+          "file": null,
+          "line": null
+        },
+        {
+          "level": "warn",
+          "code": "scan-warning",
+          "message": "guidance glob matches no file: .github/instructions/*.md",
+          "file": null,
+          "line": null
+        }
+      ]
+    },
+    {
+      "subject": ".github/copilot-instructions.md",
+      "verdict": null,
+      "findings": []
+    },
+    {
+      "subject": "AGENTS.md",
+      "verdict": null,
+      "findings": []
+    },
+    {
+      "subject": "_vendored/AGENTS.md",
+      "verdict": null,
+      "findings": []
+    },
+    {
+      "subject": "benchmarks/AGENTS.md",
+      "verdict": null,
+      "findings": []
+    },
+    {
+      "subject": "conda-recipe/AGENTS.md",
+      "verdict": null,
+      "findings": []
+    },
+    {
+      "subject": "mkl_fft/AGENTS.md",
+      "verdict": null,
+      "findings": []
+    },
+    {
+      "subject": "mkl_fft/interfaces/AGENTS.md",
+      "verdict": null,
+      "findings": []
+    },
+    {
+      "subject": "mkl_fft/src/AGENTS.md",
+      "verdict": null,
+      "findings": []
+    },
+    {
+      "subject": "mkl_fft/tests/AGENTS.md",
+      "verdict": null,
+      "findings": []
+    }
+  ],
+  "artifacts": null,
+  "cost": {
+    "spent_usd": 0.0,
+    "cap_usd": null,
+    "remaining_usd": null,
+    "estimate_kind": null,
+    "calls": 0,
+    "priced": null
+  },
+  "limits": [],
+  "next": [
+    {
+      "argv": [
+        "dokimi",
+        "repo",
+        "budget",
+        "<checkouts>/mkl_fft"
+      ],
+      "why": "Count the characters of guidance this source loads at the start of a session.",
+      "spends": false,
+      "est_usd": 0,
+      "kind": "sequence"
+    }
+  ],
+  "data": {
+    "schema_version": "repo_readiness.v1",
+    "run_id": "20261201T195537Z-98e814d1",
+    "dokimi_version": "0.2.0",
+    "repo": {
+      "id": "mkl_fft",
+      "tree": "<checkouts>/mkl_fft",
+      "sha": null,
+      "manifest": "<default>"
+    },
+    "files": [
+      ".github/AGENTS.md",
+      ".github/copilot-instructions.md",
+      "AGENTS.md",
+      "_vendored/AGENTS.md",
+      "benchmarks/AGENTS.md",
+      "conda-recipe/AGENTS.md",
+      "mkl_fft/AGENTS.md",
+      "mkl_fft/interfaces/AGENTS.md",
+      "mkl_fft/src/AGENTS.md",
+      "mkl_fft/tests/AGENTS.md"
+    ],
+    "adapters": [
+      "pre-commit"
+    ],
+    "adapters_detected": true,
+    "counts": {
+      "ok": 90,
+      "unresolved": 1,
+      "fail": 0,
+      "total": 91
+    },
+    "by_source": {
+      "framework": {
+        "ok": 90,
+        "unresolved": 1,
+        "fail": 0,
+        "total": 91
+      },
+      "repository": null
+    },
+    "by_kind": {
+      "identifier": {
+        "ok": 7,
+        "unresolved": 0,
+        "fail": 0,
+        "total": 7
+      },
+      "path": {
+        "ok": 83,
+        "unresolved": 1,
+        "fail": 0,
+        "total": 84
+      }
+    },
+    "by_file": {
+      ".github/AGENTS.md": {
+        "ok": 13,
+        "unresolved": 0,
+        "fail": 0,
+        "total": 13
+      },
+      ".github/copilot-instructions.md": {
+        "ok": 16,
+        "unresolved": 0,
+        "fail": 0,
+        "total": 16
+      },
+      "AGENTS.md": {
+        "ok": 31,
+        "unresolved": 0,
+        "fail": 0,
+        "total": 31
+      },
+      "benchmarks/AGENTS.md": {
+        "ok": 13,
+        "unresolved": 1,
+        "fail": 0,
+        "total": 14
+      },
+      "conda-recipe/AGENTS.md": {
+        "ok": 9,
+        "unresolved": 0,
+        "fail": 0,
+        "total": 9
+      },
+      "mkl_fft/AGENTS.md": {
+        "ok": 7,
+        "unresolved": 0,
+        "fail": 0,
+        "total": 7
+      },
+      "mkl_fft/interfaces/AGENTS.md": {
+        "ok": 1,
+        "unresolved": 0,
+        "fail": 0,
+        "total": 1
+      }
+    },
+    "static": null,
+    "typecheck": null,
+    "warnings": [
+      "guidance glob matches no file: **/CLAUDE.md",
+      "guidance glob matches no file: .github/instructions/*.md"
+    ],
+    "incomplete": false,
+    "incomplete_reasons": [],
+    "scan_config": {
+      "source": null,
+      "identifiers": "unresolved",
+      "identifiers_demoted": 0,
+      "ignore": [],
+      "errors": []
+    },
+    "claims": [
+      {
+        "file": ".github/AGENTS.md",
+        "line": 6,
+        "kind": "path",
+        "claim": "intel-ci.yml",
+        "status": "ok_basename",
+        "why": "bare name; 1 match(es), e.g. .github/workflows/intel-ci.yml",
+        "ctx": "- `intel-ci.yml` \u2014 Intel CI: builds and tests the conda packages of `conda-recipe` and the wheels, for the platforms and Python versions the recipe and `pyproject.toml` declare (`ci/matrix.py`); see `",
+        "source": "framework"
+      },
+      {
+        "file": ".github/AGENTS.md",
+        "line": 6,
+        "kind": "path",
+        "claim": "pyproject.toml",
+        "status": "ok",
+        "why": "pyproject.toml",
+        "ctx": "- `intel-ci.yml` \u2014 Intel CI: builds and tests the conda packages of `conda-recipe` and the wheels, for the platforms and Python versions the recipe and `pyproject.toml` declare (`ci/matrix.py`); see `",
+        "source": "framework"
+      },
+      {
+        "file": ".github/AGENTS.md",
+        "line": 6,
+        "kind": "path",
+        "claim": "ci/matrix.py",
+        "status": "ok",
+        "why": "ci/matrix.py",
+        "ctx": "- `intel-ci.yml` \u2014 Intel CI: builds and tests the conda packages of `conda-recipe` and the wheels, for the platforms and Python versions the recipe and `pyproject.toml` declare (`ci/matrix.py`); see `",
+        "source": "framework"
+      },
+      {
+        "file": ".github/AGENTS.md",
+        "line": 6,
+        "kind": "path",
+        "claim": "ci/README.md",
+        "status": "ok",
+        "why": "ci/README.md",
+        "ctx": "- `intel-ci.yml` \u2014 Intel CI: builds and tests the conda packages of `conda-recipe` and the wheels, for the platforms and Python versions the recipe and `pyproject.toml` declare (`ci/matrix.py`); see `",
+        "source": "framework"
+      },
+      {
+        "file": ".github/AGENTS.md",
+        "line": 6,
+        "kind": "path",
+        "claim": "ci/guidance.py",
+        "status": "ok",
+        "why": "ci/guidance.py",
+        "ctx": "- `intel-ci.yml` \u2014 Intel CI: builds and tests the conda packages of `conda-recipe` and the wheels, for the platforms and Python versions the recipe and `pyproject.toml` declare (`ci/matrix.py`); see `",
+        "source": "framework"
+      },
+      {
+        "file": ".github/AGENTS.md",
+        "line": 7,
+        "kind": "path",
+        "claim": "build-with-clang.yml",
+        "status": "ok_basename",
+        "why": "bare name; 1 match(es), e.g. .github/workflows/build-with-clang.yml",
+        "ctx": "- `build-with-clang.yml` \u2014 clang compatibility checks",
+        "source": "framework"
+      },
+      {
+        "file": ".github/AGENTS.md",
+        "line": 8,
+        "kind": "path",
+        "claim": "build_pip.yml",
+        "status": "ok_basename",
+        "why": "bare name; 1 match(es), e.g. .github/workflows/build_pip.yml",
+        "ctx": "- `build_pip.yml` \u2014 editable pip build pipeline",
+        "source": "framework"
+      },
+      {
+        "file": ".github/AGENTS.md",
+        "line": 9,
+        "kind": "path",
+        "claim": "build-with-standard-clang.yml",
+        "status": "ok_basename",
+        "why": "bare name; 1 match(es), e.g. .github/workflows/build-with-standard-clang.yml",
+        "ctx": "- `build-with-standard-clang.yml` \u2014 standard clang compatibility checks",
+        "source": "framework"
+      },
+      {
+        "file": ".github/AGENTS.md",
+        "line": 10,
+        "kind": "path",
+        "claim": "pre-commit.yml",
+        "status": "ok_basename",
+        "why": "bare name; 1 match(es), e.g. .github/workflows/pre-commit.yml",
+        "ctx": "- `pre-commit.yml` \u2014 lint/format checks",
+        "source": "framework"
+      },
+      {
+        "file": ".github/AGENTS.md",
+        "line": 11,
+        "kind": "path",
+        "claim": "openssf-scorecard.yml",
+        "status": "ok_basename",
+        "why": "bare name; 1 match(es), e.g. .github/workflows/openssf-scorecard.yml",
+        "ctx": "- `openssf-scorecard.yml` \u2014 security scanning",
+        "source": "framework"
+      },
+      {
+        "file": ".github/AGENTS.md",
+        "line": 14,
+        "kind": "path",
+        "claim": "intel-ci.yml",
+        "status": "ok_basename",
+        "why": "bare name; 1 match(es), e.g. .github/workflows/intel-ci.yml",
+        "ctx": "- Treat workflow YAML as canonical for platform/Python matrices, except `intel-ci.yml`, whose conda matrix is `conda-recipe/conda_build_config.yaml` and whose wheel matrix is the Python classifiers in",
+        "source": "framework"
+      },
+      {
+        "file": ".github/AGENTS.md",
+        "line": 14,
+        "kind": "path",
+        "claim": "conda-recipe/conda_build_config.yaml",
+        "status": "ok",
+        "why": "conda-recipe/conda_build_config.yaml",
+        "ctx": "- Treat workflow YAML as canonical for platform/Python matrices, except `intel-ci.yml`, whose conda matrix is `conda-recipe/conda_build_config.yaml` and whose wheel matrix is the Python classifiers in",
+        "source": "framework"
+      },
+      {
+        "file": ".github/AGENTS.md",
+        "line": 14,
+        "kind": "path",
+        "claim": "pyproject.toml",
+        "status": "ok",
+        "why": "pyproject.toml",
+        "ctx": "- Treat workflow YAML as canonical for platform/Python matrices, except `intel-ci.yml`, whose conda matrix is `conda-recipe/conda_build_config.yaml` and whose wheel matrix is the Python classifiers in",
+        "source": "framework"
+      },
+      {
+        "file": ".github/copilot-instructions.md",
+        "line": 4,
+        "kind": "identifier",
+        "claim": "mkl_fft",
+        "status": "ok",
+        "why": "`mkl_fft` found in tracked non-doc files",
+        "ctx": "You are an expert Python/C/Cython developer working on `mkl_fft` at Intel.",
+        "source": "framework"
+      },
+      {
+        "file": ".github/copilot-instructions.md",
+        "line": 9,
+        "kind": "path",
+        "claim": "AGENTS.md",
+        "status": "ok",
+        "why": "AGENTS.md",
+        "ctx": "`AGENTS.md` files provide project context.",
+        "source": "framework"
+      },
+      {
+        "file": ".github/copilot-instructions.md",
+        "line": 16,
+        "kind": "path",
+        "claim": "AGENTS.md",
+        "status": "ok",
+        "why": "AGENTS.md",
+        "ctx": "1. Read root `AGENTS.md`. If absent, stop and report.",
+        "source": "framework"
+      },
+      {
+        "file": ".github/copilot-instructions.md",
+        "line": 17,
+        "kind": "path",
+        "claim": "AGENTS.md",
+        "status": "ok",
+        "why": "AGENTS.md",
+        "ctx": "2. For each edited file, locate and follow the nearest `AGENTS.md`.",
+        "source": "framework"
+      },
+      {
+        "file": ".github/copilot-instructions.md",
+        "line": 18,
+        "kind": "path",
+        "claim": "AGENTS.md",
+        "status": "ok",
+        "why": "AGENTS.md",
+        "ctx": "3. If no local file exists, inherit from root `AGENTS.md`.",
+        "source": "framework"
+      },
+      {
+        "file": ".github/copilot-instructions.md",
+        "line": 24,
+        "kind": "path",
+        "claim": "mkl_fft/tests/",
+        "status": "ok",
+        "why": "mkl_fft/tests",
+        "ctx": "- For behavior changes: update/add tests in `mkl_fft/tests/` in the same change.",
+        "source": "framework"
+      },
+      {
+        "file": ".github/copilot-instructions.md",
+        "line": 26,
+        "kind": "path",
+        "claim": ".pre-commit-config.yaml",
+        "status": "ok",
+        "why": ".pre-commit-config.yaml",
+        "ctx": "- Run `pre-commit run --all-files` when `.pre-commit-config.yaml` is present.",
+        "source": "framework"
+      },
+      {
+        "file": ".github/copilot-instructions.md",
+        "line": 31,
+        "kind": "path",
+        "claim": "mkl_fft/src/*.c.src",
+        "status": "ok",
+        "why": "glob mkl_fft/src/*.c.src -> e.g. mkl_fft/src/mklfft.c.src",
+        "ctx": "- **C templates:** edit only `mkl_fft/src/*.c.src`; do not manually edit generated `.c` files.",
+        "source": "framework"
+      },
+      {
+        "file": ".github/copilot-instructions.md",
+        "line": 37,
+        "kind": "path",
+        "claim": "pyproject.toml",
+        "status": "ok",
+        "why": "pyproject.toml",
+        "ctx": "- Build/config: `pyproject.toml`, `meson.build`",
+        "source": "framework"
+      },
+      {
+        "file": ".github/copilot-instructions.md",
+        "line": 38,
+        "kind": "path",
+        "claim": "pyproject.toml",
+        "status": "ok",
+        "why": "pyproject.toml",
+        "ctx": "- Dependencies: `pyproject.toml`, `conda-recipe/meta.yaml`",
+        "source": "framework"
+      },
+      {
+        "file": ".github/copilot-instructions.md",
+        "line": 38,
+        "kind": "path",
+        "claim": "conda-recipe/meta.yaml",
+        "status": "ok",
+        "why": "conda-recipe/meta.yaml",
+        "ctx": "- Dependencies: `pyproject.toml`, `conda-recipe/meta.yaml`",
+        "source": "framework"
+      },
+      {
+        "file": ".github/copilot-instructions.md",
+        "line": 39,
+        "kind": "path",
+        "claim": ".github/workflows/*.{yml,yaml}",
+        "status": "ok",
+        "why": "glob .github/workflows/*.* -> e.g. .github/workflows/build-with-clang.yml",
+        "ctx": "- CI: `.github/workflows/*.{yml,yaml}`",
+        "source": "framework"
+      },
+      {
+        "file": ".github/copilot-instructions.md",
+        "line": 40,
+        "kind": "path",
+        "claim": "mkl_fft/__init__.py",
+        "status": "ok",
+        "why": "mkl_fft/__init__.py",
+        "ctx": "- API: `mkl_fft/__init__.py`, `mkl_fft/interfaces/*.py`, `mkl_fft/_pydfti.pyx` (interface wrappers are integration/patch entry points)",
+        "source": "framework"
+      },
+      {
+        "file": ".github/copilot-instructions.md",
+        "line": 40,
+        "kind": "path",
+        "claim": "mkl_fft/interfaces/*.py",
+        "status": "ok",
+        "why": "glob mkl_fft/interfaces/*.py -> e.g. mkl_fft/interfaces/__init__.py",
+        "ctx": "- API: `mkl_fft/__init__.py`, `mkl_fft/interfaces/*.py`, `mkl_fft/_pydfti.pyx` (interface wrappers are integration/patch entry points)",
+        "source": "framework"
+      },
+      {
+        "file": ".github/copilot-instructions.md",
+        "line": 40,
+        "kind": "path",
+        "claim": "mkl_fft/_pydfti.pyx",
+        "status": "ok",
+        "why": "mkl_fft/_pydfti.pyx",
+        "ctx": "- API: `mkl_fft/__init__.py`, `mkl_fft/interfaces/*.py`, `mkl_fft/_pydfti.pyx` (interface wrappers are integration/patch entry points)",
+        "source": "framework"
+      },
+      {
+        "file": ".github/copilot-instructions.md",
+        "line": 41,
+        "kind": "path",
+        "claim": "mkl_fft/tests/",
+        "status": "ok",
+        "why": "mkl_fft/tests",
+        "ctx": "- Tests: `mkl_fft/tests/`",
+        "source": "framework"
+      },
+      {
+        "file": "AGENTS.md",
+        "line": 6,
+        "kind": "identifier",
+        "claim": "mkl_fft",
+        "status": "ok",
+        "why": "`mkl_fft` found in tracked non-doc files",
+        "ctx": "`mkl_fft` is a NumPy/SciPy-compatible FFT interface backed by Intel\u00ae oneMKL.",
+        "source": "framework"
+      },
+      {
+        "file": "AGENTS.md",
+        "line": 10,
+        "kind": "path",
+        "claim": "mkl_fft/",
+        "status": "ok",
+        "why": "mkl_fft",
+        "ctx": "- **Package:** `mkl_fft/`",
+        "source": "framework"
+      },
+      {
+        "file": "AGENTS.md",
+        "line": 11,
+        "kind": "path",
+        "claim": "mkl_fft/_pydfti.pyx",
+        "status": "ok",
+        "why": "mkl_fft/_pydfti.pyx",
+        "ctx": "- **Cython bindings:** `mkl_fft/_pydfti.pyx`",
+        "source": "framework"
+      },
+      {
+        "file": "AGENTS.md",
+        "line": 12,
+        "kind": "path",
+        "claim": "mkl_fft/src/*.c.src",
+        "status": "ok",
+        "why": "glob mkl_fft/src/*.c.src -> e.g. mkl_fft/src/mklfft.c.src",
+        "ctx": "- **Template-based C backend:** `mkl_fft/src/*.c.src`",
+        "source": "framework"
+      },
+      {
+        "file": "AGENTS.md",
+        "line": 13,
+        "kind": "path",
+        "claim": "mkl_fft/interfaces/",
+        "status": "ok",
+        "why": "mkl_fft/interfaces",
+        "ctx": "- **Interface adapters:** `mkl_fft/interfaces/`",
+        "source": "framework"
+      },
+      {
+        "file": "AGENTS.md",
+        "line": 14,
+        "kind": "path",
+        "claim": "mkl_fft/tests/",
+        "status": "ok",
+        "why": "mkl_fft/tests",
+        "ctx": "- **Tests:** `mkl_fft/tests/`",
+        "source": "framework"
+      },
+      {
+        "file": "AGENTS.md",
+        "line": 15,
+        "kind": "path",
+        "claim": "_vendored/",
+        "status": "ok",
+        "why": "_vendored",
+        "ctx": "- **Vendored helpers:** `_vendored/`",
+        "source": "framework"
+      },
+      {
+        "file": "AGENTS.md",
+        "line": 16,
+        "kind": "path",
+        "claim": "conda-recipe/",
+        "status": "ok",
+        "why": "conda-recipe",
+        "ctx": "- **Packaging:** `conda-recipe/` for conda, `pyproject.toml` for wheels",
+        "source": "framework"
+      },
+      {
+        "file": "AGENTS.md",
+        "line": 16,
+        "kind": "path",
+        "claim": "pyproject.toml",
+        "status": "ok",
+        "why": "pyproject.toml",
+        "ctx": "- **Packaging:** `conda-recipe/` for conda, `pyproject.toml` for wheels",
+        "source": "framework"
+      },
+      {
+        "file": "AGENTS.md",
+        "line": 17,
+        "kind": "path",
+        "claim": "ci/",
+        "status": "ok",
+        "why": "ci",
+        "ctx": "- **Intel CI:** `ci/`, `.github/workflows/intel-ci.yml`; see `ci/README.md`",
+        "source": "framework"
+      },
+      {
+        "file": "AGENTS.md",
+        "line": 17,
+        "kind": "path",
+        "claim": ".github/workflows/intel-ci.yml",
+        "status": "ok",
+        "why": ".github/workflows/intel-ci.yml",
+        "ctx": "- **Intel CI:** `ci/`, `.github/workflows/intel-ci.yml`; see `ci/README.md`",
+        "source": "framework"
+      },
+      {
+        "file": "AGENTS.md",
+        "line": 17,
+        "kind": "path",
+        "claim": "ci/README.md",
+        "status": "ok",
+        "why": "ci/README.md",
+        "ctx": "- **Intel CI:** `ci/`, `.github/workflows/intel-ci.yml`; see `ci/README.md`",
+        "source": "framework"
+      },
+      {
+        "file": "AGENTS.md",
+        "line": 18,
+        "kind": "path",
+        "claim": "benchmarks/",
+        "status": "ok",
+        "why": "benchmarks",
+        "ctx": "- **Benchmarks:** `benchmarks/`",
+        "source": "framework"
+      },
+      {
+        "file": "AGENTS.md",
+        "line": 21,
+        "kind": "path",
+        "claim": "pyproject.toml",
+        "status": "ok",
+        "why": "pyproject.toml",
+        "ctx": "- Build system: `pyproject.toml` + `meson.build`",
+        "source": "framework"
+      },
+      {
+        "file": "AGENTS.md",
+        "line": 33,
+        "kind": "path",
+        "claim": "pyproject.toml",
+        "status": "ok",
+        "why": "pyproject.toml",
+        "ctx": "- Build/config: `pyproject.toml`, `meson.build`",
+        "source": "framework"
+      },
+      {
+        "file": "AGENTS.md",
+        "line": 34,
+        "kind": "path",
+        "claim": "pyproject.toml",
+        "status": "ok",
+        "why": "pyproject.toml",
+        "ctx": "- Dependencies: `pyproject.toml`, `conda-recipe/meta.yaml`",
+        "source": "framework"
+      },
+      {
+        "file": "AGENTS.md",
+        "line": 34,
+        "kind": "path",
+        "claim": "conda-recipe/meta.yaml",
+        "status": "ok",
+        "why": "conda-recipe/meta.yaml",
+        "ctx": "- Dependencies: `pyproject.toml`, `conda-recipe/meta.yaml`",
+        "source": "framework"
+      },
+      {
+        "file": "AGENTS.md",
+        "line": 35,
+        "kind": "path",
+        "claim": ".github/workflows/*.{yml,yaml}",
+        "status": "ok",
+        "why": "glob .github/workflows/*.* -> e.g. .github/workflows/build-with-clang.yml",
+        "ctx": "- CI/workflows: `.github/workflows/*.{yml,yaml}`",
+        "source": "framework"
+      },
+      {
+        "file": "AGENTS.md",
+        "line": 36,
+        "kind": "path",
+        "claim": "mkl_fft/__init__.py",
+        "status": "ok",
+        "why": "mkl_fft/__init__.py",
+        "ctx": "- Public API: `mkl_fft/__init__.py`, `mkl_fft/interfaces/` (including wrapper/patch adapter modules)",
+        "source": "framework"
+      },
+      {
+        "file": "AGENTS.md",
+        "line": 36,
+        "kind": "path",
+        "claim": "mkl_fft/interfaces/",
+        "status": "ok",
+        "why": "mkl_fft/interfaces",
+        "ctx": "- Public API: `mkl_fft/__init__.py`, `mkl_fft/interfaces/` (including wrapper/patch adapter modules)",
+        "source": "framework"
+      },
+      {
+        "file": "AGENTS.md",
+        "line": 37,
+        "kind": "path",
+        "claim": "mkl_fft/tests/",
+        "status": "ok",
+        "why": "mkl_fft/tests",
+        "ctx": "- Tests: `mkl_fft/tests/`",
+        "source": "framework"
+      },
+      {
+        "file": "AGENTS.md",
+        "line": 39,
+        "kind": "path",
+        "claim": ".github/copilot-instructions.md",
+        "status": "ok",
+        "why": ".github/copilot-instructions.md",
+        "ctx": "For behavior policy, see `.github/copilot-instructions.md`.",
+        "source": "framework"
+      },
+      {
+        "file": "AGENTS.md",
+        "line": 42,
+        "kind": "path",
+        "claim": "AGENTS.md",
+        "status": "ok",
+        "why": "AGENTS.md",
+        "ctx": "Use nearest local `AGENTS.md` when present:",
+        "source": "framework"
+      },
+      {
+        "file": "AGENTS.md",
+        "line": 43,
+        "kind": "path",
+        "claim": ".github/AGENTS.md",
+        "status": "ok",
+        "why": ".github/AGENTS.md",
+        "ctx": "- `.github/AGENTS.md` \u2014 CI workflows and automation policy",
+        "source": "framework"
+      },
+      {
+        "file": "AGENTS.md",
+        "line": 44,
+        "kind": "path",
+        "claim": "mkl_fft/AGENTS.md",
+        "status": "ok",
+        "why": "mkl_fft/AGENTS.md",
+        "ctx": "- `mkl_fft/AGENTS.md` \u2014 package-level implementation context",
+        "source": "framework"
+      },
+      {
+        "file": "AGENTS.md",
+        "line": 45,
+        "kind": "path",
+        "claim": "mkl_fft/interfaces/AGENTS.md",
+        "status": "ok",
+        "why": "mkl_fft/interfaces/AGENTS.md",
+        "ctx": "- `mkl_fft/interfaces/AGENTS.md` \u2014 NumPy/SciPy interface adapters",
+        "source": "framework"
+      },
+      {
+        "file": "AGENTS.md",
+        "line": 46,
+        "kind": "path",
+        "claim": "mkl_fft/src/AGENTS.md",
+        "status": "ok",
+        "why": "mkl_fft/src/AGENTS.md",
+        "ctx": "- `mkl_fft/src/AGENTS.md` \u2014 C template backend rules",
+        "source": "framework"
+      },
+      {
+        "file": "AGENTS.md",
+        "line": 47,
+        "kind": "path",
+        "claim": "mkl_fft/tests/AGENTS.md",
+        "status": "ok",
+        "why": "mkl_fft/tests/AGENTS.md",
+        "ctx": "- `mkl_fft/tests/AGENTS.md` \u2014 test scope/conventions",
+        "source": "framework"
+      },
+      {
+        "file": "AGENTS.md",
+        "line": 48,
+        "kind": "path",
+        "claim": "conda-recipe/AGENTS.md",
+        "status": "ok",
+        "why": "conda-recipe/AGENTS.md",
+        "ctx": "- `conda-recipe/AGENTS.md` \u2014 conda-forge recipe context",
+        "source": "framework"
+      },
+      {
+        "file": "AGENTS.md",
+        "line": 49,
+        "kind": "path",
+        "claim": "_vendored/AGENTS.md",
+        "status": "ok",
+        "why": "_vendored/AGENTS.md",
+        "ctx": "- `_vendored/AGENTS.md` \u2014 vendored tooling boundaries",
+        "source": "framework"
+      },
+      {
+        "file": "AGENTS.md",
+        "line": 50,
+        "kind": "path",
+        "claim": "benchmarks/AGENTS.md",
+        "status": "ok",
+        "why": "benchmarks/AGENTS.md",
+        "ctx": "- `benchmarks/AGENTS.md` \u2014 ASV performance suite",
+        "source": "framework"
+      },
+      {
+        "file": "benchmarks/AGENTS.md",
+        "line": 3,
+        "kind": "identifier",
+        "claim": "mkl_fft",
+        "status": "ok",
+        "why": "`mkl_fft` found in tracked non-doc files",
+        "ctx": "ASV performance suite for `mkl_fft`.",
+        "source": "framework"
+      },
+      {
+        "file": "benchmarks/AGENTS.md",
+        "line": 6,
+        "kind": "path",
+        "claim": "asv.conf.json",
+        "status": "ok",
+        "why": "benchmarks/asv.conf.json",
+        "ctx": "- `asv.conf.json` \u2014 ASV configuration, channels, and regression thresholds",
+        "source": "framework"
+      },
+      {
+        "file": "benchmarks/AGENTS.md",
+        "line": 7,
+        "kind": "path",
+        "claim": "benchmarks/",
+        "status": "ok",
+        "why": "benchmarks",
+        "ctx": "- `benchmarks/` \u2014 benchmark modules (`bench_fft1d`, `bench_fftnd`,",
+        "source": "framework"
+      },
+      {
+        "file": "benchmarks/AGENTS.md",
+        "line": 7,
+        "kind": "identifier",
+        "claim": "bench_fftnd",
+        "status": "ok_stem",
+        "why": "`bench_fftnd` names benchmarks/benchmarks/bench_fftnd.py (no extension)",
+        "ctx": "- `benchmarks/` \u2014 benchmark modules (`bench_fft1d`, `bench_fftnd`,",
+        "source": "framework"
+      },
+      {
+        "file": "benchmarks/AGENTS.md",
+        "line": 8,
+        "kind": "identifier",
+        "claim": "bench_interfaces",
+        "status": "ok_stem",
+        "why": "`bench_interfaces` names benchmarks/benchmarks/bench_interfaces.py (no extension)",
+        "ctx": "`bench_interfaces`, `bench_memory`) plus shared bases in `_utils.py`",
+        "source": "framework"
+      },
+      {
+        "file": "benchmarks/AGENTS.md",
+        "line": 8,
+        "kind": "identifier",
+        "claim": "bench_memory",
+        "status": "ok_stem",
+        "why": "`bench_memory` names benchmarks/benchmarks/bench_memory.py (no extension)",
+        "ctx": "`bench_interfaces`, `bench_memory`) plus shared bases in `_utils.py`",
+        "source": "framework"
+      },
+      {
+        "file": "benchmarks/AGENTS.md",
+        "line": 8,
+        "kind": "path",
+        "claim": "_utils.py",
+        "status": "ok_basename",
+        "why": "bare name; 1 match(es), e.g. benchmarks/benchmarks/_utils.py",
+        "ctx": "`bench_interfaces`, `bench_memory`) plus shared bases in `_utils.py`",
+        "source": "framework"
+      },
+      {
+        "file": "benchmarks/AGENTS.md",
+        "line": 9,
+        "kind": "path",
+        "claim": "README.md",
+        "status": "ok",
+        "why": "README.md",
+        "ctx": "- `README.md` \u2014 coverage table, threading model, and run commands",
+        "source": "framework"
+      },
+      {
+        "file": "benchmarks/AGENTS.md",
+        "line": 12,
+        "kind": "path",
+        "claim": "asv.conf.json",
+        "status": "ok",
+        "why": "benchmarks/asv.conf.json",
+        "ctx": "- Treat `asv.conf.json` as canonical for ASV settings; treat `README.md` as",
+        "source": "framework"
+      },
+      {
+        "file": "benchmarks/AGENTS.md",
+        "line": 12,
+        "kind": "path",
+        "claim": "README.md",
+        "status": "ok",
+        "why": "README.md",
+        "ctx": "- Treat `asv.conf.json` as canonical for ASV settings; treat `README.md` as",
+        "source": "framework"
+      },
+      {
+        "file": "benchmarks/AGENTS.md",
+        "line": 15,
+        "kind": "path",
+        "claim": "benchmarks/__init__.py",
+        "status": "ok",
+        "why": "benchmarks/benchmarks/__init__.py",
+        "ctx": "`benchmarks/__init__.py` and the DFTI warmup call in each `time_*` class's",
+        "source": "framework"
+      },
+      {
+        "file": "benchmarks/AGENTS.md",
+        "line": 16,
+        "kind": "path",
+        "claim": "bench_memory.py",
+        "status": "ok_basename",
+        "why": "bare name; 1 match(es), e.g. benchmarks/benchmarks/bench_memory.py",
+        "ctx": "`setup`. The `peakmem_*` classes in `bench_memory.py` inherit the base",
+        "source": "framework"
+      },
+      {
+        "file": "benchmarks/AGENTS.md",
+        "line": 17,
+        "kind": "path",
+        "claim": "_utils.py",
+        "status": "ok_basename",
+        "why": "bare name; 1 match(es), e.g. benchmarks/benchmarks/_utils.py",
+        "ctx": "`setup` from `_utils.py`, which only builds the input, so their first call",
+        "source": "framework"
+      },
+      {
+        "file": "benchmarks/AGENTS.md",
+        "line": 23,
+        "kind": "path",
+        "claim": ".asv/",
+        "status": "unresolved",
+        "why": "tried .asv, benchmarks/.asv; .gitignore:20 (`.asv/`) ignores it, so it is likely generated rather than tracked",
+        "ctx": "- Benchmark results under `.asv/` are local artifacts and are gitignored.",
+        "source": "framework"
+      },
+      {
+        "file": "conda-recipe/AGENTS.md",
+        "line": 3,
+        "kind": "identifier",
+        "claim": "mkl_fft",
+        "status": "ok",
+        "why": "`mkl_fft` found in tracked non-doc files",
+        "ctx": "The conda recipe for `mkl_fft`, built against conda-forge only.",
+        "source": "framework"
+      },
+      {
+        "file": "conda-recipe/AGENTS.md",
+        "line": 9,
+        "kind": "path",
+        "claim": "intel-ci.yml",
+        "status": "ok_basename",
+        "why": "bare name; 1 match(es), e.g. .github/workflows/intel-ci.yml",
+        "ctx": "- Align changes with how `intel-ci.yml` builds and tests the recipe (`ci/build.py`, `ci/test.py`).",
+        "source": "framework"
+      },
+      {
+        "file": "conda-recipe/AGENTS.md",
+        "line": 9,
+        "kind": "path",
+        "claim": "ci/build.py",
+        "status": "ok",
+        "why": "ci/build.py",
+        "ctx": "- Align changes with how `intel-ci.yml` builds and tests the recipe (`ci/build.py`, `ci/test.py`).",
+        "source": "framework"
+      },
+      {
+        "file": "conda-recipe/AGENTS.md",
+        "line": 9,
+        "kind": "path",
+        "claim": "ci/test.py",
+        "status": "ok",
+        "why": "ci/test.py",
+        "ctx": "- Align changes with how `intel-ci.yml` builds and tests the recipe (`ci/build.py`, `ci/test.py`).",
+        "source": "framework"
+      },
+      {
+        "file": "conda-recipe/AGENTS.md",
+        "line": 10,
+        "kind": "path",
+        "claim": "conda_build_config.yaml",
+        "status": "ok",
+        "why": "conda-recipe/conda_build_config.yaml",
+        "ctx": "- `conda_build_config.yaml`'s `python:` list is the Intel CI conda matrix, read by `ci/matrix.py`: one version per line, no selectors.",
+        "source": "framework"
+      },
+      {
+        "file": "conda-recipe/AGENTS.md",
+        "line": 10,
+        "kind": "path",
+        "claim": "ci/matrix.py",
+        "status": "ok",
+        "why": "ci/matrix.py",
+        "ctx": "- `conda_build_config.yaml`'s `python:` list is the Intel CI conda matrix, read by `ci/matrix.py`: one version per line, no selectors.",
+        "source": "framework"
+      },
+      {
+        "file": "conda-recipe/AGENTS.md",
+        "line": 11,
+        "kind": "path",
+        "claim": "intel-ci.yml",
+        "status": "ok_basename",
+        "why": "bare name; 1 match(es), e.g. .github/workflows/intel-ci.yml",
+        "ctx": "- Wheels don't come from this recipe: `intel-ci.yml` builds them from `pyproject.toml` with `ci/build.py`.",
+        "source": "framework"
+      },
+      {
+        "file": "conda-recipe/AGENTS.md",
+        "line": 11,
+        "kind": "path",
+        "claim": "pyproject.toml",
+        "status": "ok",
+        "why": "pyproject.toml",
+        "ctx": "- Wheels don't come from this recipe: `intel-ci.yml` builds them from `pyproject.toml` with `ci/build.py`.",
+        "source": "framework"
+      },
+      {
+        "file": "conda-recipe/AGENTS.md",
+        "line": 11,
+        "kind": "path",
+        "claim": "ci/build.py",
+        "status": "ok",
+        "why": "ci/build.py",
+        "ctx": "- Wheels don't come from this recipe: `intel-ci.yml` builds them from `pyproject.toml` with `ci/build.py`.",
+        "source": "framework"
+      },
+      {
+        "file": "mkl_fft/AGENTS.md",
+        "line": 6,
+        "kind": "path",
+        "claim": "__init__.py",
+        "status": "ok",
+        "why": "mkl_fft/__init__.py",
+        "ctx": "- `__init__.py` \u2014 public package API surface",
+        "source": "framework"
+      },
+      {
+        "file": "mkl_fft/AGENTS.md",
+        "line": 7,
+        "kind": "path",
+        "claim": "_pydfti.pyx",
+        "status": "ok",
+        "why": "mkl_fft/_pydfti.pyx",
+        "ctx": "- `_pydfti.pyx` \u2014 Cython bindings for DFTI interactions",
+        "source": "framework"
+      },
+      {
+        "file": "mkl_fft/AGENTS.md",
+        "line": 8,
+        "kind": "path",
+        "claim": "_mkl_fft.py",
+        "status": "ok",
+        "why": "mkl_fft/_mkl_fft.py",
+        "ctx": "- `_mkl_fft.py` / `_fft_utils.py` \u2014 runtime FFT helper logic",
+        "source": "framework"
+      },
+      {
+        "file": "mkl_fft/AGENTS.md",
+        "line": 8,
+        "kind": "path",
+        "claim": "_fft_utils.py",
+        "status": "ok",
+        "why": "mkl_fft/_fft_utils.py",
+        "ctx": "- `_mkl_fft.py` / `_fft_utils.py` \u2014 runtime FFT helper logic",
+        "source": "framework"
+      },
+      {
+        "file": "mkl_fft/AGENTS.md",
+        "line": 9,
+        "kind": "path",
+        "claim": "interfaces/",
+        "status": "ok",
+        "why": "mkl_fft/interfaces",
+        "ctx": "- `interfaces/` \u2014 NumPy/SciPy adapter modules",
+        "source": "framework"
+      },
+      {
+        "file": "mkl_fft/AGENTS.md",
+        "line": 10,
+        "kind": "path",
+        "claim": "src/",
+        "status": "ok",
+        "why": "mkl_fft/src",
+        "ctx": "- `src/` \u2014 C template backend (`*.c.src`)",
+        "source": "framework"
+      },
+      {
+        "file": "mkl_fft/AGENTS.md",
+        "line": 11,
+        "kind": "path",
+        "claim": "tests/",
+        "status": "ok",
+        "why": "mkl_fft/tests",
+        "ctx": "- `tests/` \u2014 package tests (see local AGENTS in tests)",
+        "source": "framework"
+      },
+      {
+        "file": "mkl_fft/interfaces/AGENTS.md",
+        "line": 11,
+        "kind": "path",
+        "claim": "mkl_fft/tests/",
+        "status": "ok",
+        "why": "mkl_fft/tests",
+        "ctx": "- Any user-visible behavior change here should include tests in `mkl_fft/tests/`.",
+        "source": "framework"
+      }
+    ]
+  }
+}

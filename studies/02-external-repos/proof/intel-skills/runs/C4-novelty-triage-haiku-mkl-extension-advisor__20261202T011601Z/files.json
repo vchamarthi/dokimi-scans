@@ -1,0 +1,42 @@
+[
+ {
+  "path": "meta.json",
+  "bytes": 3390,
+  "sha256": "222b20850ab9ba74efab3cdb6d3d9b21367433e27c2fec693c37695208fcd954"
+ },
+ {
+  "path": "out/annotated.md",
+  "bytes": 14447,
+  "sha256": "76462924667e97c4edca284a63f49a5dc245a735d5bb29087eee6a28e1460c0a"
+ },
+ {
+  "path": "out/novelty.atom_verdicts.json",
+  "bytes": 18163,
+  "sha256": "07e7ddbe5685cd2e6a99db9125f0f72420a67098aa5b3783202c25e469dad153"
+ },
+ {
+  "path": "out/novelty.atoms.json",
+  "bytes": 99526,
+  "sha256": "53f058ac831a2cfc80fb1569c5de797cfc75fc43672b7a3fbe7cc6eb9eb44056"
+ },
+ {
+  "path": "out/novelty.json",
+  "bytes": 35207,
+  "sha256": "cbaf786f8ade6d2a4ee75f8361619aefbebc05c61674754074e5d597923f4045"
+ },
+ {
+  "path": "out/novelty.md",
+  "bytes": 7197,
+  "sha256": "996650eeb1a51206b3a7a19804e2537d6dd619b990fedfc18d62cbe555e8caee"
+ },
+ {
+  "path": "stderr.log",
+  "bytes": 3572,
+  "sha256": "1c5643ca0dfed79ca55336e904a19865e057b84db38921eb84bd87ff293832c2"
+ },
+ {
+  "path": "stdout.log",
+  "bytes": 1426,
+  "sha256": "041bcac8ad015a1aec4f61afa4632bbc7499a461374cca27240cfd35f4054dd4"
+ }
+]

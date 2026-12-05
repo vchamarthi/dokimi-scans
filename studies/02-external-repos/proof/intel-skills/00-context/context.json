@@ -1,0 +1,287 @@
+{
+ "repo": "intel-skills",
+ "upstream": "intel/skills",
+ "pinned_sha": "5a1bc2ae67aedcbda2b7be9ec44f84d5b218e35d",
+ "pinned_date": "2026-11-30T11:06:55-08:00",
+ "tracked_files": 391,
+ "top_extensions": [
+  [
+   ".md",
+   126
+  ],
+  [
+   ".py",
+   81
+  ],
+  [
+   ".json",
+   65
+  ],
+  [
+   ".sh",
+   42
+  ],
+  [
+   "(none)",
+   22
+  ],
+  [
+   ".toml",
+   17
+  ],
+  [
+   ".yml",
+   14
+  ],
+  [
+   ".txt",
+   8
+  ],
+  [
+   ".cpp",
+   7
+  ],
+  [
+   ".yaml",
+   4
+  ]
+ ],
+ "test_files": 62,
+ "ci_workflows": [
+  ".github/workflows/codeql.yml",
+  ".github/workflows/deploy-github-page.yml",
+  ".github/workflows/harbor-smoke.yml",
+  ".github/workflows/link-rot.yml",
+  ".github/workflows/security.yml",
+  ".github/workflows/skillevaluator.yml",
+  ".github/workflows/skills-check.yml",
+  ".github/workflows/skillspector.yml",
+  ".github/workflows/upstream-sync.yml",
+  ".github/workflows/validate.yml"
+ ],
+ "build_files": [],
+ "guidance_files": [
+  {
+   "path": "skills/ai-inference-deploy/SKILL.md",
+   "bytes": 9097,
+   "sha256": "cacf20d5977b98f23c55becc9db1eaaffa2dd12e2969b979208e1d4fd2bab647",
+   "is_symlink": false
+  },
+  {
+   "path": "skills/cuda-to-xpu-migration/SKILL.md",
+   "bytes": 9592,
+   "sha256": "2ee82ad4f1c3b624692d4c8f9cf755a71ae007f2ea228f711fe02a06d8084600",
+   "is_symlink": false
+  },
+  {
+   "path": "skills/dpnp-interop/SKILL.md",
+   "bytes": 6635,
+   "sha256": "e3e0f64f8dbdbaa8554c132151148d42d09379b44b96f1d484eea7203e680ced",
+   "is_symlink": false
+  },
+  {
+   "path": "skills/dpnp-io/SKILL.md",
+   "bytes": 7286,
+   "sha256": "d763a70c56168a7135ffc9fb2f7c73e1d1cf092605881e88aae965f4c10dda7b",
+   "is_symlink": false
+  },
+  {
+   "path": "skills/dpnp-linalg-fft/SKILL.md",
+   "bytes": 6782,
+   "sha256": "5d5c8f3986999dfe47ca8b8cf42940d6978c763ccd71a8b76503645deb502667",
+   "is_symlink": false
+  },
+  {
+   "path": "skills/dpnp-memory/SKILL.md",
+   "bytes": 9921,
+   "sha256": "b3caecb00442c17c08ddcf6bbcdf1c642c45cdad181cac4e4daf3458f6481789",
+   "is_symlink": false
+  },
+  {
+   "path": "skills/dpnp-migration/SKILL.md",
+   "bytes": 10833,
+   "sha256": "cbd8286708c44e3c1ef28ba5dc547a80cece5153cb2a239e83a5f6e82f1d97d9",
+   "is_symlink": false
+  },
+  {
+   "path": "skills/dpnp-quickstart/SKILL.md",
+   "bytes": 9758,
+   "sha256": "6602cada3e03ff7ccfd395eadc2faab3071fd5481c022ccf8f3444bfbdf5db37",
+   "is_symlink": false
+  },
+  {
+   "path": "skills/dpnp-random/SKILL.md",
+   "bytes": 7098,
+   "sha256": "3f261c02b96676a152d683946192fae5edbbe8ca32325777818cb8909dc6b4a5",
+   "is_symlink": false
+  },
+  {
+   "path": "skills/dpnp-troubleshooting/SKILL.md",
+   "bytes": 7339,
+   "sha256": "7d9e6cf1c5d2698f713b26c62408c50a3bafbd0fbd1301b10214492ee7177cdf",
+   "is_symlink": false
+  },
+  {
+   "path": "skills/linux-perf/SKILL.md",
+   "bytes": 12392,
+   "sha256": "7ee3edf81a451a157e836721632ae074b796815b6990ccf962a170d3b667ba1d",
+   "is_symlink": false
+  },
+  {
+   "path": "skills/llamacpp-xpu-run/SKILL.md",
+   "bytes": 5770,
+   "sha256": "7963fde6360eeb9e03f23800d86ced3a6c930c25f64c99b234f13096f8222c51",
+   "is_symlink": false
+  },
+  {
+   "path": "skills/mkl-extension-advisor/SKILL.md",
+   "bytes": 11281,
+   "sha256": "3b9b994aedb110884eddab184d16d93b2e1f39e34f221f1059e93bc602040545",
+   "is_symlink": false
+  },
+  {
+   "path": "skills/model-can-it-fit/SKILL.md",
+   "bytes": 15287,
+   "sha256": "68eafeeaebbe20fd6af208d0ff0ce50dc4eb377c1302c8fb3aaa2a73f0e77ca2",
+   "is_symlink": false
+  },
+  {
+   "path": "skills/model-config-recommend/SKILL.md",
+   "bytes": 16816,
+   "sha256": "41f727595f70bcdc6a7c7dae42214f32c8534ecd73ebcc0e43911ed30fea9830",
+   "is_symlink": false
+  },
+  {
+   "path": "skills/onetbb-quickstart/SKILL.md",
+   "bytes": 6115,
+   "sha256": "c3dea8a78782cbe761343a570fcae89b47bf3bc14f48d1112c9adab79427d2e3",
+   "is_symlink": false
+  },
+  {
+   "path": "skills/openvino-gpu-run/SKILL.md",
+   "bytes": 6746,
+   "sha256": "9425cd0dec10f3282a6b4f2beb00761d30ae0c39f412b5378fa13a0aa10dfbd6",
+   "is_symlink": false
+  },
+  {
+   "path": "skills/performance-patterns/SKILL.md",
+   "bytes": 3632,
+   "sha256": "dd41a91f1f6102923aeeb7daf9a0cceac1d3729e07ebcf8b8d56b3bd417674ac",
+   "is_symlink": false
+  },
+  {
+   "path": "skills/phoronix-test-suite/SKILL.md",
+   "bytes": 9535,
+   "sha256": "7c04d86210c11f0d91435cc2e5fdcf97a4095a18ac0d37e177d6b08765a29bdf",
+   "is_symlink": false
+  },
+  {
+   "path": "skills/sglang-xpu-bench/SKILL.md",
+   "bytes": 14703,
+   "sha256": "a47dc2204fd98e4d7eebfe704c4aaa30418d8c7e350ffdb58edceecf7d264467",
+   "is_symlink": false
+  },
+  {
+   "path": "skills/sglang-xpu-run/SKILL.md",
+   "bytes": 24893,
+   "sha256": "0a6b448c8d05ff4d62b4bef7909291d65d6a6e81bb8d7650d0be046a9b88862a",
+   "is_symlink": false
+  },
+  {
+   "path": "skills/torch-xpu-bench/SKILL.md",
+   "bytes": 7783,
+   "sha256": "d7a7d12ea24cd00bff31a721cedf2f16f0b0d4eb5629ca887b6814ca231c90c6",
+   "is_symlink": false
+  },
+  {
+   "path": "skills/torch-xpu-profile/SKILL.md",
+   "bytes": 5327,
+   "sha256": "3f9229b37ec34943dc8f749153e2fe63f22a029583ca19ca252f2fba4d70e7b6",
+   "is_symlink": false
+  },
+  {
+   "path": "skills/torch-xpu-run/SKILL.md",
+   "bytes": 13457,
+   "sha256": "afca31e1daf805b8c874cebd418491540c600239c8a931fbb64d2575e296a514",
+   "is_symlink": false
+  },
+  {
+   "path": "skills/vllm-xpu-bench/SKILL.md",
+   "bytes": 11829,
+   "sha256": "efa39f67d9d5959d5278efd3f9ee1e253311a64532c3b86c0b1948e1bc621157",
+   "is_symlink": false
+  },
+  {
+   "path": "skills/vllm-xpu-profile/SKILL.md",
+   "bytes": 7678,
+   "sha256": "d74950f3de75f1cdf4f6d5eab04a62e9096800a2374d0b95c94f4a73dd3f2b7e",
+   "is_symlink": false
+  },
+  {
+   "path": "skills/vllm-xpu-run/SKILL.md",
+   "bytes": 11619,
+   "sha256": "df16c3ce7bff9a15899559ffb45bbad5019402251a550ed2d27f400ab479b310",
+   "is_symlink": false
+  },
+  {
+   "path": "skills/xpu-container-run/SKILL.md",
+   "bytes": 6403,
+   "sha256": "543b24fcc905dee449e274e3edfca1cc44927ad167b4a76ebd3d11eba2f034f5",
+   "is_symlink": false
+  },
+  {
+   "path": "skills/xpu-deploy-plan/SKILL.md",
+   "bytes": 7608,
+   "sha256": "a547caeb8f4d07907e75d3413591b5e2f60d679685e6545422aaca1bcaa79283",
+   "is_symlink": false
+  },
+  {
+   "path": "skills/xpu-discover/SKILL.md",
+   "bytes": 11974,
+   "sha256": "1ab4e75b7a8c9efe731b0951830297748d142683fa7590008d16dd3c28b0b819",
+   "is_symlink": false
+  },
+  {
+   "path": "skills/xpu-model-type-detect/SKILL.md",
+   "bytes": 7941,
+   "sha256": "be03424c6dc9334a7598d8005b328b41571a4da5abae9add1d57b5cc6395a9fa",
+   "is_symlink": false
+  },
+  {
+   "path": "skills/xpu-port/SKILL.md",
+   "bytes": 10061,
+   "sha256": "2214e3fe446f7474ca931497bf7c03c10532136af939d874eac321214f003827",
+   "is_symlink": false
+  },
+  {
+   "path": "skills/xpu-profile-unitrace/SKILL.md",
+   "bytes": 6015,
+   "sha256": "870054261aaa2855b5344ea81dc7d5199c54be69b5dfe436c5423eb223ed47df",
+   "is_symlink": false
+  },
+  {
+   "path": "skills/xpu-runtime-preflight/SKILL.md",
+   "bytes": 7099,
+   "sha256": "e194e429539a1b9ed32b507eafe8af6d9e52b077c12eeff89c8e385ceae2b705",
+   "is_symlink": false
+  },
+  {
+   "path": "skills/xpu-system-setup/SKILL.md",
+   "bytes": 18009,
+   "sha256": "5a3c7e684c4bffa98aebdf9dc1f62cb019a223babb8362577704461714d501b1",
+   "is_symlink": false
+  }
+ ],
+ "guidance_total_bytes": 344314,
+ "commits_since_2026-09-01": 102,
+ "ai_credited_commits": 0,
+ "reach_runs_per_harness": null,
+ "free_check_exit_codes": {
+  "scan": 0,
+  "inspect": 0,
+  "budget": 0,
+  "reach-dryrun-claude": 1,
+  "reach-dryrun-codex": 1,
+  "catalog-check": 0
+ }
+}

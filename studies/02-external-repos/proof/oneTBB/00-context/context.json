@@ -1,0 +1,81 @@
+{
+ "repo": "oneTBB",
+ "upstream": "uxlfoundation/oneTBB",
+ "pinned_sha": "136e293ea9113ce7e2dcd41fa6f8aacca8835865",
+ "pinned_date": "2026-11-30T14:53:09+01:00",
+ "tracked_files": 1709,
+ "top_extensions": [
+  [
+   ".rst",
+   522
+  ],
+  [
+   ".cpp",
+   350
+  ],
+  [
+   ".h",
+   296
+  ],
+  [
+   ".png",
+   101
+  ],
+  [
+   ".md",
+   95
+  ],
+  [
+   ".txt",
+   69
+  ],
+  [
+   ".hpp",
+   66
+  ],
+  [
+   ".cmake",
+   34
+  ],
+  [
+   ".jpg",
+   31
+  ],
+  [
+   ".def",
+   19
+  ]
+ ],
+ "test_files": 271,
+ "ci_workflows": [
+  ".github/workflows/abi.yml",
+  ".github/workflows/ci.yml",
+  ".github/workflows/codeql.yml",
+  ".github/workflows/coverity.yml",
+  ".github/workflows/issue_labeler.yml",
+  ".github/workflows/labeler.yml",
+  ".github/workflows/ossf-scorecard.yml"
+ ],
+ "build_files": [
+  "CMakeLists.txt",
+  "MODULE.bazel",
+  "doc/Makefile",
+  "examples/CMakeLists.txt",
+  "python/CMakeLists.txt",
+  "python/pyproject.toml",
+  "test/CMakeLists.txt",
+  "thread_composability_manager/CMakeLists.txt"
+ ],
+ "guidance_files": [],
+ "guidance_total_bytes": 0,
+ "commits_since_2026-09-01": 74,
+ "ai_credited_commits": 18,
+ "reach_runs_per_harness": null,
+ "free_check_exit_codes": {
+  "scan": 0,
+  "inspect": 0,
+  "budget": 0,
+  "reach-dryrun-claude": 1,
+  "reach-dryrun-codex": 1
+ }
+}

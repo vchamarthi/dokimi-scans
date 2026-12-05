@@ -1,0 +1,695 @@
+[
+  {
+    "source": "catalog check",
+    "code": "granularity.merge",
+    "location": "rocprof-compute-roofline / rocprof-compute-speed-of-light",
+    "verdict": "info",
+    "proof": "Descriptions or bodies share words or subsections (body-overlap, section-duplicate). The two names designate separate entries. Static overlap does not establish that a merge would help users."
+  },
+  {
+    "source": "catalog check",
+    "code": "granularity.merge",
+    "location": "rocprof-compute-kernel-bottleneck / rocprof-compute-torch-trace",
+    "verdict": "info",
+    "proof": "Descriptions or bodies share words or subsections (body-overlap, section-duplicate). The two names designate separate entries. Static overlap does not establish that a merge would help users."
+  },
+  {
+    "source": "catalog check",
+    "code": "granularity.merge",
+    "location": "rocprof-compute-memory / rocprof-compute-roofline",
+    "verdict": "info",
+    "proof": "Descriptions or bodies share words or subsections (body-overlap, section-duplicate). The two names designate separate entries. Static overlap does not establish that a merge would help users."
+  },
+  {
+    "source": "catalog check",
+    "code": "granularity.merge",
+    "location": "rocprof-compute-kernel-bottleneck / rocprof-compute-roofline",
+    "verdict": "info",
+    "proof": "Descriptions or bodies share words or subsections (body-overlap, section-duplicate). The two names designate separate entries. Static overlap does not establish that a merge would help users."
+  },
+  {
+    "source": "catalog check",
+    "code": "granularity.merge",
+    "location": "rocprof-compute-kernel-bottleneck / rocprof-compute-speed-of-light",
+    "verdict": "info",
+    "proof": "Descriptions or bodies share words or subsections (body-overlap, section-duplicate). The two names designate separate entries. Static overlap does not establish that a merge would help users."
+  },
+  {
+    "source": "catalog check",
+    "code": "granularity.merge",
+    "location": "rocprof-compute-kernel-bottleneck / rocprof-compute-memory",
+    "verdict": "info",
+    "proof": "Descriptions or bodies share words or subsections (body-overlap, section-duplicate). The two names designate separate entries. Static overlap does not establish that a merge would help users."
+  },
+  {
+    "source": "catalog check",
+    "code": "granularity.merge",
+    "location": "rocprof-compute-memory / rocprof-compute-speed-of-light",
+    "verdict": "info",
+    "proof": "Descriptions or bodies share words or subsections (body-overlap, section-duplicate). The two names designate separate entries. Static overlap does not establish that a merge would help users."
+  },
+  {
+    "source": "catalog check",
+    "code": "granularity.merge",
+    "location": "rocprof-compute-roofline / rocprof-compute-torch-trace",
+    "verdict": "info",
+    "proof": "Descriptions or bodies share words or subsections (body-overlap, section-duplicate). The two names designate separate entries. Static overlap does not establish that a merge would help users."
+  },
+  {
+    "source": "catalog check",
+    "code": "granularity.merge",
+    "location": "rocprof-compute-speed-of-light / rocprof-compute-torch-trace",
+    "verdict": "info",
+    "proof": "Descriptions or bodies share words or subsections (body-overlap, section-duplicate). The two names designate separate entries. Static overlap does not establish that a merge would help users."
+  },
+  {
+    "source": "catalog check",
+    "code": "granularity.merge",
+    "location": "rocprof-compute-memory / rocprof-compute-torch-trace",
+    "verdict": "info",
+    "proof": "Descriptions or bodies share words or subsections (body-overlap, section-duplicate). The two names designate separate entries. Static overlap does not establish that a merge would help users."
+  },
+  {
+    "source": "catalog check",
+    "code": "granularity.merge",
+    "location": "rocprof-compute-kernel-bottleneck / rocprof-compute-pc-sampling",
+    "verdict": "info",
+    "proof": "Descriptions or bodies share words or subsections (section-duplicate). The two names designate separate entries. Static overlap does not establish that a merge would help users."
+  },
+  {
+    "source": "catalog check",
+    "code": "granularity.merge",
+    "location": "rocprof-compute-pc-sampling / rocprof-compute-roofline",
+    "verdict": "info",
+    "proof": "Descriptions or bodies share words or subsections (section-duplicate). The two names designate separate entries. Static overlap does not establish that a merge would help users."
+  },
+  {
+    "source": "catalog check",
+    "code": "granularity.merge",
+    "location": "rocprof-compute-pc-sampling / rocprof-compute-speed-of-light",
+    "verdict": "info",
+    "proof": "Descriptions or bodies share words or subsections (section-duplicate). The two names designate separate entries. Static overlap does not establish that a merge would help users."
+  },
+  {
+    "source": "catalog check",
+    "code": "granularity.merge",
+    "location": "rocprof-compute-pc-sampling / rocprof-compute-torch-trace",
+    "verdict": "info",
+    "proof": "Descriptions or bodies share words or subsections (section-duplicate). The two names designate separate entries. Static overlap does not establish that a merge would help users."
+  },
+  {
+    "source": "catalog check",
+    "code": "granularity.merge",
+    "location": "rocprof-compute-memory / rocprof-compute-pc-sampling",
+    "verdict": "info",
+    "proof": "Descriptions or bodies share words or subsections (section-duplicate). The two names designate separate entries. Static overlap does not establish that a merge would help users."
+  },
+  {
+    "source": "catalog check",
+    "code": "granularity.split",
+    "location": "rocprof-compute-kernel-bottleneck",
+    "verdict": "info",
+    "proof": "This body has 12,153 characters. The split proposal relies on long-body, section-clusters; no measured benefit was observed."
+  },
+  {
+    "source": "repo scan",
+    "code": "missing default guidance",
+    "location": "guidance glob matches no file: **/AGENTS.md",
+    "verdict": "info",
+    "proof": "The pinned tree has skill packages but no AGENTS.md, CLAUDE.md or matching GitHub instruction file. The claim scanner therefore found no applicable input."
+  },
+  {
+    "source": "repo scan",
+    "code": "missing default guidance",
+    "location": "guidance glob matches no file: **/CLAUDE.md",
+    "verdict": "info",
+    "proof": "The pinned tree has skill packages but no AGENTS.md, CLAUDE.md or matching GitHub instruction file. The claim scanner therefore found no applicable input."
+  },
+  {
+    "source": "repo scan",
+    "code": "missing default guidance",
+    "location": "guidance glob matches no file: .github/copilot-instructions.md",
+    "verdict": "info",
+    "proof": "The pinned tree has skill packages but no AGENTS.md, CLAUDE.md or matching GitHub instruction file. The claim scanner therefore found no applicable input."
+  },
+  {
+    "source": "repo scan",
+    "code": "missing default guidance",
+    "location": "guidance glob matches no file: .github/instructions/*.md",
+    "verdict": "info",
+    "proof": "The pinned tree has skill packages but no AGENTS.md, CLAUDE.md or matching GitHub instruction file. The claim scanner therefore found no applicable input."
+  },
+  {
+    "source": "repo scan",
+    "code": "missing default guidance",
+    "location": "no guidance file to scan",
+    "verdict": "info",
+    "proof": "The pinned tree has skill packages but no AGENTS.md, CLAUDE.md or matching GitHub instruction file. The claim scanner therefore found no applicable input."
+  },
+  {
+    "source": "repo inspect",
+    "code": "checks.lint.missing",
+    "location": ".",
+    "verdict": "info",
+    "proof": "No conventional package-level lint entry is declared; catalog validation runs under .github/workflows/validate.yml."
+  },
+  {
+    "source": "repo inspect",
+    "code": "checks.test.runner-unknown",
+    "location": ".",
+    "verdict": "false",
+    "proof": ".github/workflows/validate.yml:52 and 59 runs Python test files. .github/scripts/test_federate_skills.py:31 and 68 use unittest."
+  },
+  {
+    "source": "repo inspect",
+    "code": "instructions.missing",
+    "location": ".",
+    "verdict": "info",
+    "proof": "The root has no instruction file in the documented conventions."
+  },
+  {
+    "source": "repo inspect",
+    "code": "files.large",
+    "location": "assets/banner.gif",
+    "verdict": "info",
+    "proof": "assets/banner.gif contains 492,481 bytes in the checkout. This is a size observation."
+  },
+  {
+    "source": "repo inspect",
+    "code": "files.large",
+    "location": "skills/serving-llms-on-instinct/data/recipes_cache.json",
+    "verdict": "info",
+    "proof": "skills/serving-llms-on-instinct/data/recipes_cache.json contains 696,133 bytes in the checkout. This is a size observation."
+  },
+  {
+    "source": "catalog check",
+    "code": "allowed-tools-unrestricted-bash",
+    "location": "skills/eaiapps-guided-install/SKILL.md",
+    "raw_index": 0,
+    "verdict": "info",
+    "proof": "The frontmatter declares unrestricted Bash. No source requirement establishing a narrower tool grant was identified. No commands ran."
+  },
+  {
+    "source": "catalog check",
+    "code": "bundle-file-unreferenced",
+    "location": "skills/eaiapps-guided-install/SKILL.md",
+    "raw_index": 1,
+    "verdict": "false",
+    "proof": "The only file named is the package’s governance card. README.md:128 describes its human-facing role. CONTRIBUTING.md:45 requires it and .github/scripts/check.sh:32 checks for it. Removing it would violate the catalog contract."
+  },
+  {
+    "source": "catalog check",
+    "code": "script-lint",
+    "location": "skills/eaiapps-guided-install/SKILL.md",
+    "raw_index": 2,
+    "verdict": "info",
+    "proof": "SKILL.md:26 includes assert. The summary flags reviewable operations but establishes no broken behavior."
+  },
+  {
+    "source": "catalog check",
+    "code": "allowed-tools-unrestricted-bash",
+    "location": "skills/flydsl-kernel-authoring/SKILL.md",
+    "raw_index": 0,
+    "verdict": "info",
+    "proof": "The frontmatter declares unrestricted Bash. No source requirement establishing a narrower tool grant was identified. No commands ran."
+  },
+  {
+    "source": "catalog check",
+    "code": "body-too-large",
+    "location": "skills/flydsl-kernel-authoring/SKILL.md",
+    "raw_index": 1,
+    "verdict": "info",
+    "proof": "498 non-frontmatter lines including internal blank lines and 20,840 characters; the documented heuristic is 500 lines or roughly 20,000 characters. No measured effect on users."
+  },
+  {
+    "source": "catalog check",
+    "code": "bundle-file-unreferenced",
+    "location": "skills/flydsl-kernel-authoring/SKILL.md",
+    "raw_index": 2,
+    "verdict": "false",
+    "proof": "The only file named is the package’s governance card. README.md:128 describes its human-facing role. CONTRIBUTING.md:45 requires it and .github/scripts/check.sh:32 checks for it. Removing it would violate the catalog contract."
+  },
+  {
+    "source": "catalog check",
+    "code": "allowed-tools-unrestricted-bash",
+    "location": "skills/flydsl-kernel-trace-analysis/SKILL.md",
+    "raw_index": 0,
+    "verdict": "info",
+    "proof": "The frontmatter declares unrestricted Bash. No source requirement establishing a narrower tool grant was identified. No commands ran."
+  },
+  {
+    "source": "catalog check",
+    "code": "bundle-file-unreferenced",
+    "location": "skills/flydsl-kernel-trace-analysis/SKILL.md",
+    "raw_index": 1,
+    "verdict": "false",
+    "proof": "The only file named is the package’s governance card. README.md:128 describes its human-facing role. CONTRIBUTING.md:45 requires it and .github/scripts/check.sh:32 checks for it. Removing it would violate the catalog contract."
+  },
+  {
+    "source": "catalog check",
+    "code": "script-lint",
+    "location": "skills/flydsl-kernel-trace-analysis/SKILL.md",
+    "raw_index": 2,
+    "verdict": "false",
+    "proof": "The four undefined names occur on lines 3–6 of evals/fixtures/offline/ui_output_agent_0_dispatch_3/source_0_kernel.py. Its line 1 declares it a synthetic source mapping fixture, never an executable kernel."
+  },
+  {
+    "source": "catalog check",
+    "code": "description-no-when",
+    "location": "skills/flydsl-kernel-trace-analysis/SKILL.md",
+    "raw_index": 3,
+    "verdict": "false",
+    "proof": "The description specifies profiling GPU kernels with rocprofv3, names the hardware counters and ATT trace inputs, and describes the requested stall-analysis outputs. It gives a concrete selection condition without a literal when clause."
+  },
+  {
+    "source": "catalog check",
+    "code": "install-unpinned",
+    "location": "skills/hyperloom-workload-optimizer/SKILL.md",
+    "raw_index": 0,
+    "verdict": "real",
+    "proof": "SKILL.md:67 runs pip install hyperloom-inference-optimizer without a release. It can resolve differently across install dates."
+  },
+  {
+    "source": "catalog check",
+    "code": "bundle-file-unreferenced",
+    "location": "skills/hyperloom-workload-optimizer/SKILL.md",
+    "raw_index": 1,
+    "verdict": "false",
+    "proof": "The only file named is the package’s governance card. README.md:128 describes its human-facing role. CONTRIBUTING.md:45 requires it and .github/scripts/check.sh:32 checks for it. Removing it would violate the catalog contract."
+  },
+  {
+    "source": "catalog check",
+    "code": "body-too-large",
+    "location": "skills/lemonade-router-builder/SKILL.md",
+    "raw_index": 0,
+    "verdict": "info",
+    "proof": "407 non-frontmatter lines including internal blank lines and 22,990 characters; the documented heuristic is 500 lines or roughly 20,000 characters. No measured effect on users."
+  },
+  {
+    "source": "catalog check",
+    "code": "bundle-file-unreferenced",
+    "location": "skills/lemonade-router-builder/SKILL.md",
+    "raw_index": 1,
+    "verdict": "false",
+    "proof": "The only file named is the package’s governance card. README.md:128 describes its human-facing role. CONTRIBUTING.md:45 requires it and .github/scripts/check.sh:32 checks for it. Removing it would violate the catalog contract."
+  },
+  {
+    "source": "catalog check",
+    "code": "script-lint",
+    "location": "skills/lemonade-router-builder/SKILL.md",
+    "raw_index": 2,
+    "verdict": "info",
+    "proof": "scripts/validate.py:230 includes subprocess. The summary flags reviewable operations but establishes no broken behavior."
+  },
+  {
+    "source": "catalog check",
+    "code": "body-too-large",
+    "location": "skills/local-ai-app-integration/SKILL.md",
+    "raw_index": 0,
+    "verdict": "info",
+    "proof": "459 non-frontmatter lines including internal blank lines and 23,508 characters; the documented heuristic is 500 lines or roughly 20,000 characters. No measured effect on users."
+  },
+  {
+    "source": "catalog check",
+    "code": "bundle-file-unreferenced",
+    "location": "skills/local-ai-app-integration/SKILL.md",
+    "raw_index": 1,
+    "verdict": "false",
+    "proof": "The only file named is the package’s governance card. README.md:128 describes its human-facing role. CONTRIBUTING.md:45 requires it and .github/scripts/check.sh:32 checks for it. Removing it would violate the catalog contract."
+  },
+  {
+    "source": "catalog check",
+    "code": "bundle-file-unreferenced",
+    "location": "skills/local-ai-use/SKILL.md",
+    "raw_index": 0,
+    "verdict": "false",
+    "proof": "The only file named is the package’s governance card. README.md:128 describes its human-facing role. CONTRIBUTING.md:45 requires it and .github/scripts/check.sh:32 checks for it. Removing it would violate the catalog contract."
+  },
+  {
+    "source": "catalog check",
+    "code": "script-lint",
+    "location": "skills/local-ai-use/SKILL.md",
+    "raw_index": 1,
+    "verdict": "info",
+    "proof": "scripts/setup_local_ai.py:190 includes subprocess. The summary flags reviewable operations but establishes no broken behavior."
+  },
+  {
+    "source": "catalog check",
+    "code": "bundle-file-unreferenced",
+    "location": "skills/magpie-kernel-evaluator/SKILL.md",
+    "raw_index": 0,
+    "verdict": "false",
+    "proof": "The only file named is the package’s governance card. README.md:128 describes its human-facing role. CONTRIBUTING.md:45 requires it and .github/scripts/check.sh:32 checks for it. Removing it would violate the catalog contract."
+  },
+  {
+    "source": "catalog check",
+    "code": "body-too-large",
+    "location": "skills/moat-cuda-to-rocm/SKILL.md",
+    "raw_index": 0,
+    "verdict": "info",
+    "proof": "393 non-frontmatter lines including internal blank lines and 24,927 characters; the documented heuristic is 500 lines or roughly 20,000 characters. No measured effect on users."
+  },
+  {
+    "source": "catalog check",
+    "code": "install-unpinned",
+    "location": "skills/moat-cuda-to-rocm/SKILL.md",
+    "raw_index": 1,
+    "verdict": "real",
+    "proof": "The bundled Windows and PyTorch-porting references include a versionless pip install for cmake. It can resolve differently across install dates."
+  },
+  {
+    "source": "catalog check",
+    "code": "bundle-file-unreferenced",
+    "location": "skills/moat-cuda-to-rocm/SKILL.md",
+    "raw_index": 2,
+    "verdict": "false",
+    "proof": "The only file named is the package’s governance card. README.md:128 describes its human-facing role. CONTRIBUTING.md:45 requires it and .github/scripts/check.sh:32 checks for it. Removing it would violate the catalog contract."
+  },
+  {
+    "source": "catalog check",
+    "code": "script-lint",
+    "location": "skills/moat-cuda-to-rocm/SKILL.md",
+    "raw_index": 3,
+    "verdict": "info",
+    "proof": "assets/hip_link_win.py:69 includes subprocess. The summary flags reviewable operations but establishes no broken behavior."
+  },
+  {
+    "source": "catalog check",
+    "code": "install-unpinned",
+    "location": "skills/quark-install/SKILL.md",
+    "raw_index": 0,
+    "verdict": "real",
+    "proof": "SKILL.md:62 installs amd-quark without a version for the PyPI workflow; SKILL.md:69 separately demonstrates an exact version for the native variant. It can resolve differently across install dates."
+  },
+  {
+    "source": "catalog check",
+    "code": "bundle-file-unreferenced",
+    "location": "skills/quark-install/SKILL.md",
+    "raw_index": 1,
+    "verdict": "false",
+    "proof": "The only file named is the package’s governance card. README.md:128 describes its human-facing role. CONTRIBUTING.md:45 requires it and .github/scripts/check.sh:32 checks for it. Removing it would violate the catalog contract."
+  },
+  {
+    "source": "catalog check",
+    "code": "bundle-file-unreferenced",
+    "location": "skills/quark-torch-llm-ptq/SKILL.md",
+    "raw_index": 0,
+    "verdict": "real",
+    "proof": "Mixed row. references/example-fp8-qwen3-8b.md:1–16 is an unlinked worked example for a model family listed in SKILL.md:7. It is useful to link. The other file is the required governance card and should remain."
+  },
+  {
+    "source": "catalog check",
+    "code": "pipe-to-shell",
+    "location": "skills/rocm-doctor/SKILL.md",
+    "raw_index": 0,
+    "verdict": "real",
+    "proof": "SKILL.md:93 runs downloaded installer bytes directly through a shell."
+  },
+  {
+    "source": "catalog check",
+    "code": "install-unpinned",
+    "location": "skills/rocm-doctor/SKILL.md",
+    "raw_index": 1,
+    "verdict": "false",
+    "proof": "The floating prerelease torch, torchvision and torchaudio commands occur in saved mock response payloads (e.g. evals/fixtures/rocm-current-cli-carries-on/replies.json:13,18). Pinning recorded CLI dialogue is not a fix for a vendor installation instruction."
+  },
+  {
+    "source": "catalog check",
+    "code": "bundle-file-unreferenced",
+    "location": "skills/rocm-doctor/SKILL.md",
+    "raw_index": 2,
+    "verdict": "false",
+    "proof": "The only file named is the package’s governance card. README.md:128 describes its human-facing role. CONTRIBUTING.md:45 requires it and .github/scripts/check.sh:32 checks for it. Removing it would violate the catalog contract."
+  },
+  {
+    "source": "catalog check",
+    "code": "script-lint",
+    "location": "skills/rocm-doctor/SKILL.md",
+    "raw_index": 3,
+    "verdict": "info",
+    "proof": "The skill includes bundled scripts under rocm-doctor/. The summary flags reviewable operations but establishes no broken behavior."
+  },
+  {
+    "source": "catalog check",
+    "code": "bundle-file-unreferenced",
+    "location": "skills/rocprof-compute-kernel-bottleneck/SKILL.md",
+    "raw_index": 0,
+    "verdict": "false",
+    "proof": "The only file named is the package’s governance card. README.md:128 describes its human-facing role. CONTRIBUTING.md:45 requires it and .github/scripts/check.sh:32 checks for it. Removing it would violate the catalog contract."
+  },
+  {
+    "source": "catalog check",
+    "code": "bundle-file-unreferenced",
+    "location": "skills/rocprof-compute-memory/SKILL.md",
+    "raw_index": 0,
+    "verdict": "false",
+    "proof": "The only file named is the package’s governance card. README.md:128 describes its human-facing role. CONTRIBUTING.md:45 requires it and .github/scripts/check.sh:32 checks for it. Removing it would violate the catalog contract."
+  },
+  {
+    "source": "catalog check",
+    "code": "bundle-file-unreferenced",
+    "location": "skills/rocprof-compute-pc-sampling/SKILL.md",
+    "raw_index": 0,
+    "verdict": "false",
+    "proof": "The only file named is the package’s governance card. README.md:128 describes its human-facing role. CONTRIBUTING.md:45 requires it and .github/scripts/check.sh:32 checks for it. Removing it would violate the catalog contract."
+  },
+  {
+    "source": "catalog check",
+    "code": "bundle-file-unreferenced",
+    "location": "skills/rocprof-compute-roofline/SKILL.md",
+    "raw_index": 0,
+    "verdict": "false",
+    "proof": "The only file named is the package’s governance card. README.md:128 describes its human-facing role. CONTRIBUTING.md:45 requires it and .github/scripts/check.sh:32 checks for it. Removing it would violate the catalog contract."
+  },
+  {
+    "source": "catalog check",
+    "code": "bundle-file-unreferenced",
+    "location": "skills/rocprof-compute-speed-of-light/SKILL.md",
+    "raw_index": 0,
+    "verdict": "false",
+    "proof": "The only file named is the package’s governance card. README.md:128 describes its human-facing role. CONTRIBUTING.md:45 requires it and .github/scripts/check.sh:32 checks for it. Removing it would violate the catalog contract."
+  },
+  {
+    "source": "catalog check",
+    "code": "bundle-file-unreferenced",
+    "location": "skills/rocprof-compute-torch-trace/SKILL.md",
+    "raw_index": 0,
+    "verdict": "false",
+    "proof": "The only file named is the package’s governance card. README.md:128 describes its human-facing role. CONTRIBUTING.md:45 requires it and .github/scripts/check.sh:32 checks for it. Removing it would violate the catalog contract."
+  },
+  {
+    "source": "catalog check",
+    "code": "bundle-file-unreferenced",
+    "location": "skills/rocprofiler-pc-sampling/SKILL.md",
+    "raw_index": 0,
+    "verdict": "false",
+    "proof": "The only file named is the package’s governance card. README.md:128 describes its human-facing role. CONTRIBUTING.md:45 requires it and .github/scripts/check.sh:32 checks for it. Removing it would violate the catalog contract."
+  },
+  {
+    "source": "catalog check",
+    "code": "script-lint",
+    "location": "skills/rocprofiler-pc-sampling/SKILL.md",
+    "raw_index": 1,
+    "verdict": "info",
+    "proof": "tests/test_analyze_pc_sampling.py:42 includes assert. The summary flags reviewable operations but establishes no broken behavior."
+  },
+  {
+    "source": "catalog check",
+    "code": "bundle-file-unreferenced",
+    "location": "skills/rocprofiler-systems-choosing-a-profiling-preset/SKILL.md",
+    "raw_index": 0,
+    "verdict": "false",
+    "proof": "The only file named is the package’s governance card. README.md:128 describes its human-facing role. CONTRIBUTING.md:45 requires it and .github/scripts/check.sh:32 checks for it. Removing it would violate the catalog contract."
+  },
+  {
+    "source": "catalog check",
+    "code": "bundle-file-unreferenced",
+    "location": "skills/rocprofiler-systems-discovering-profiling-options/SKILL.md",
+    "raw_index": 0,
+    "verdict": "false",
+    "proof": "The only file named is the package’s governance card. README.md:128 describes its human-facing role. CONTRIBUTING.md:45 requires it and .github/scripts/check.sh:32 checks for it. Removing it would violate the catalog contract."
+  },
+  {
+    "source": "catalog check",
+    "code": "bundle-file-unreferenced",
+    "location": "skills/rocprofiler-systems-instrumenting-binaries/SKILL.md",
+    "raw_index": 0,
+    "verdict": "false",
+    "proof": "The only file named is the package’s governance card. README.md:128 describes its human-facing role. CONTRIBUTING.md:45 requires it and .github/scripts/check.sh:32 checks for it. Removing it would violate the catalog contract."
+  },
+  {
+    "source": "catalog check",
+    "code": "allowed-tools-unrestricted-bash",
+    "location": "skills/serving-llms-on-epyc/SKILL.md",
+    "raw_index": 0,
+    "verdict": "info",
+    "proof": "The frontmatter declares unrestricted Bash. No source requirement establishing a narrower tool grant was identified. No commands ran."
+  },
+  {
+    "source": "catalog check",
+    "code": "body-too-large",
+    "location": "skills/serving-llms-on-epyc/SKILL.md",
+    "raw_index": 1,
+    "verdict": "info",
+    "proof": "407 non-frontmatter lines including internal blank lines and 21,998 characters; the documented heuristic is 500 lines or roughly 20,000 characters. No measured effect on users."
+  },
+  {
+    "source": "catalog check",
+    "code": "bundle-file-unreferenced",
+    "location": "skills/serving-llms-on-epyc/SKILL.md",
+    "raw_index": 2,
+    "verdict": "false",
+    "proof": "The only file named is the package’s governance card. README.md:128 describes its human-facing role. CONTRIBUTING.md:45 requires it and .github/scripts/check.sh:32 checks for it. Removing it would violate the catalog contract."
+  },
+  {
+    "source": "catalog check",
+    "code": "script-lint",
+    "location": "skills/serving-llms-on-epyc/SKILL.md",
+    "raw_index": 3,
+    "verdict": "unclear",
+    "proof": "The bundle contains shell-subprocess calls in scripts/cpu_tune.py:53. Ruff groups several checks in one message and does not establish a reachable unsafe input."
+  },
+  {
+    "source": "catalog check",
+    "code": "allowed-tools-unrestricted-bash",
+    "location": "skills/serving-llms-on-instinct/SKILL.md",
+    "raw_index": 0,
+    "verdict": "info",
+    "proof": "The frontmatter declares unrestricted Bash. No source requirement establishing a narrower tool grant was identified. No commands ran."
+  },
+  {
+    "source": "catalog check",
+    "code": "bundle-file-unreferenced",
+    "location": "skills/serving-llms-on-instinct/SKILL.md",
+    "raw_index": 1,
+    "verdict": "false",
+    "proof": "scripts/plan.py:207 calls the flagged detect.py; scripts/sync_recipes.py:13–14 identifies its role as the recipe-cache refresh tool. The remaining root card is required by CONTRIBUTING.md:45."
+  },
+  {
+    "source": "catalog check",
+    "code": "script-lint",
+    "location": "skills/serving-llms-on-instinct/SKILL.md",
+    "raw_index": 2,
+    "verdict": "unclear",
+    "proof": "The bundle contains shell-subprocess calls in scripts/detect.py:32. Ruff groups several checks in one message and does not establish a reachable unsafe input."
+  },
+  {
+    "source": "catalog check",
+    "code": "pipe-to-shell",
+    "location": "skills/tracelens-analysis-orchestrator/SKILL.md",
+    "raw_index": 0,
+    "verdict": "real",
+    "proof": "evals/README.md:50 runs downloaded installer bytes directly through a shell. This instruction belongs to the evaluation harness."
+  },
+  {
+    "source": "catalog check",
+    "code": "pipe-to-shell",
+    "location": "skills/tracelens-analysis-orchestrator/SKILL.md",
+    "raw_index": 1,
+    "verdict": "real",
+    "proof": "evals/eval_scripts/run_pi_analysis_in_docker.sh:511, 514, 517 runs downloaded installer bytes directly through a shell. This instruction belongs to the evaluation harness."
+  },
+  {
+    "source": "catalog check",
+    "code": "install-unpinned",
+    "location": "skills/tracelens-analysis-orchestrator/SKILL.md",
+    "raw_index": 2,
+    "verdict": "real",
+    "proof": "evals/eval_scripts/run_pi_analysis_in_docker.sh upgrades pip without a release in the evaluation environment. It can resolve differently across install dates."
+  },
+  {
+    "source": "catalog check",
+    "code": "bundle-file-unreferenced",
+    "location": "skills/tracelens-analysis-orchestrator/SKILL.md",
+    "raw_index": 3,
+    "verdict": "false",
+    "proof": "SKILL.md:48 and 57 explicitly direct the agent to agents/<name>.md and agents/*.md using the product checkout prefix, which covers the named analyzer prompts. The count is overstated and the removal advice would remove intended subagent prompts."
+  },
+  {
+    "source": "catalog check",
+    "code": "script-lint",
+    "location": "skills/tracelens-analysis-orchestrator/SKILL.md",
+    "raw_index": 4,
+    "verdict": "info",
+    "proof": "The skill includes bundled scripts under tracelens-analysis-orchestrator/. The summary flags reviewable operations but establishes no broken behavior."
+  },
+  {
+    "source": "catalog check",
+    "code": "skill-load",
+    "location": "skills/tracelens-analysis-orchestrator/evals/skills/eval-post-processing/SKILL.md",
+    "verdict": "real",
+    "proof": "This internal evaluation helper starts with a license comment. Its name and description appear below the YAML delimiter on line 7, so a parser requiring leading YAML cannot read it. Move the existing metadata; adding another block is unnecessary."
+  },
+  {
+    "source": "catalog check",
+    "code": "skill-load",
+    "location": "skills/tracelens-analysis-orchestrator/evals/skills/quality-llm-eval/SKILL.md",
+    "verdict": "real",
+    "proof": "This internal evaluation helper starts with a license comment. Its name and description appear below the YAML delimiter on line 7, so a parser requiring leading YAML cannot read it. Move the existing metadata; adding another block is unnecessary."
+  },
+  {
+    "source": "catalog check",
+    "code": "skill-load",
+    "location": "skills/tracelens-analysis-orchestrator/evals/skills/workflow-llm-eval/SKILL.md",
+    "verdict": "real",
+    "proof": "This internal evaluation helper starts with a license comment. Its name and description appear below the YAML delimiter on line 7, so a parser requiring leading YAML cannot read it. Move the existing metadata; adding another block is unnecessary."
+  },
+  {
+    "source": "catalog check",
+    "code": "bundle-file-unreferenced",
+    "location": "staging/apu-memory-tuner/SKILL.md",
+    "raw_index": 0,
+    "verdict": "false",
+    "proof": "The only file named is the package’s governance card. README.md:128 describes its human-facing role. CONTRIBUTING.md:45 requires it and .github/scripts/check.sh:32 checks for it. Removing it would violate the catalog contract."
+  },
+  {
+    "source": "catalog check",
+    "code": "script-lint",
+    "location": "staging/apu-memory-tuner/SKILL.md",
+    "raw_index": 1,
+    "verdict": "info",
+    "proof": "scripts/apply_profile.py:83 includes subprocess. The summary flags reviewable operations but establishes no broken behavior."
+  },
+  {
+    "source": "catalog formats",
+    "code": "no name",
+    "location": "skills/tracelens-analysis-orchestrator/evals/skills/eval-post-processing/SKILL.md",
+    "verdict": "info",
+    "proof": "Same misplaced metadata as the catalog-check skill-load row for this evaluation helper. Its name and description exist below the leading comment."
+  },
+  {
+    "source": "catalog formats",
+    "code": "no description",
+    "location": "skills/tracelens-analysis-orchestrator/evals/skills/eval-post-processing/SKILL.md",
+    "verdict": "info",
+    "proof": "Same misplaced metadata as the catalog-check skill-load row for this evaluation helper. Its name and description exist below the leading comment."
+  },
+  {
+    "source": "catalog formats",
+    "code": "no name",
+    "location": "skills/tracelens-analysis-orchestrator/evals/skills/quality-llm-eval/SKILL.md",
+    "verdict": "info",
+    "proof": "Same misplaced metadata as the catalog-check skill-load row for this evaluation helper. Its name and description exist below the leading comment."
+  },
+  {
+    "source": "catalog formats",
+    "code": "no description",
+    "location": "skills/tracelens-analysis-orchestrator/evals/skills/quality-llm-eval/SKILL.md",
+    "verdict": "info",
+    "proof": "Same misplaced metadata as the catalog-check skill-load row for this evaluation helper. Its name and description exist below the leading comment."
+  },
+  {
+    "source": "catalog formats",
+    "code": "no name",
+    "location": "skills/tracelens-analysis-orchestrator/evals/skills/workflow-llm-eval/SKILL.md",
+    "verdict": "info",
+    "proof": "Same misplaced metadata as the catalog-check skill-load row for this evaluation helper. Its name and description exist below the leading comment."
+  },
+  {
+    "source": "catalog formats",
+    "code": "no description",
+    "location": "skills/tracelens-analysis-orchestrator/evals/skills/workflow-llm-eval/SKILL.md",
+    "verdict": "info",
+    "proof": "Same misplaced metadata as the catalog-check skill-load row for this evaluation helper. Its name and description exist below the leading comment."
+  }
+]

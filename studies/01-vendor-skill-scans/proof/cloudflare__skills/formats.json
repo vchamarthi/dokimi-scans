@@ -1,0 +1,346 @@
+{
+  "schema_version": "cli_output.v1",
+  "kind": "catalog formats",
+  "run_id": "20261202T220118Z-46547a35",
+  "status": "complete",
+  "verdict": null,
+  "reason": null,
+  "error": null,
+  "summary": {
+    "dokimi_version": "0.2.0"
+  },
+  "subjects": [],
+  "artifacts": null,
+  "cost": {
+    "spent_usd": 0.0,
+    "cap_usd": null,
+    "remaining_usd": null,
+    "estimate_kind": null,
+    "calls": 0,
+    "priced": null
+  },
+  "limits": [],
+  "next": [],
+  "data": {
+    "root": "/tmp/task5/cloudflare__skills",
+    "summary": {
+      "claude-plugin": {
+        "n": 1,
+        "loadable": 0,
+        "with_problems": 0,
+        "selected_by": {
+          "install": 1
+        },
+        "hosts": {}
+      },
+      "cursor-rule": {
+        "n": 1,
+        "loadable": 0,
+        "with_problems": 0,
+        "selected_by": {
+          "description": 1
+        },
+        "hosts": {}
+      },
+      "agent-skill": {
+        "n": 24,
+        "loadable": 24,
+        "with_problems": 0,
+        "selected_by": {
+          "description": 24
+        },
+        "hosts": {}
+      }
+    },
+    "packages": [
+      {
+        "path": ".claude-plugin/plugin.json",
+        "format": "claude-plugin",
+        "name": "cloudflare",
+        "selected_by": "install",
+        "loadable": false,
+        "host": null,
+        "description_chars": 111,
+        "problems": [],
+        "details": {
+          "skills": 24
+        }
+      },
+      {
+        "path": "rules/workers.mdc",
+        "format": "cursor-rule",
+        "name": "workers",
+        "selected_by": "description",
+        "loadable": false,
+        "host": null,
+        "description_chars": 104,
+        "problems": [],
+        "details": {}
+      },
+      {
+        "path": "skills/agents-sdk/SKILL.md",
+        "format": "agent-skill",
+        "name": "agents-sdk",
+        "selected_by": "description",
+        "loadable": true,
+        "host": null,
+        "description_chars": 84,
+        "problems": [],
+        "details": {}
+      },
+      {
+        "path": "skills/artifacts/SKILL.md",
+        "format": "agent-skill",
+        "name": "artifacts",
+        "selected_by": "description",
+        "loadable": true,
+        "host": null,
+        "description_chars": 274,
+        "problems": [],
+        "details": {}
+      },
+      {
+        "path": "skills/basin/SKILL.md",
+        "format": "agent-skill",
+        "name": "basin",
+        "selected_by": "description",
+        "loadable": true,
+        "host": null,
+        "description_chars": 302,
+        "problems": [],
+        "details": {}
+      },
+      {
+        "path": "skills/cf-cli/SKILL.md",
+        "format": "agent-skill",
+        "name": "cf-cli",
+        "selected_by": "description",
+        "loadable": true,
+        "host": null,
+        "description_chars": 330,
+        "problems": [],
+        "details": {}
+      },
+      {
+        "path": "skills/cloudflare/SKILL.md",
+        "format": "agent-skill",
+        "name": "cloudflare",
+        "selected_by": "description",
+        "loadable": true,
+        "host": null,
+        "description_chars": 464,
+        "problems": [],
+        "details": {}
+      },
+      {
+        "path": "skills/cloudflare-app-bootstrap/SKILL.md",
+        "format": "agent-skill",
+        "name": "cloudflare-app-bootstrap",
+        "selected_by": "description",
+        "loadable": true,
+        "host": null,
+        "description_chars": 331,
+        "problems": [],
+        "details": {}
+      },
+      {
+        "path": "skills/cloudflare-email-service/SKILL.md",
+        "format": "agent-skill",
+        "name": "cloudflare-email-service",
+        "selected_by": "description",
+        "loadable": true,
+        "host": null,
+        "description_chars": 115,
+        "problems": [],
+        "details": {}
+      },
+      {
+        "path": "skills/cloudflare-one/SKILL.md",
+        "format": "agent-skill",
+        "name": "cloudflare-one",
+        "selected_by": "description",
+        "loadable": true,
+        "host": null,
+        "description_chars": 296,
+        "problems": [],
+        "details": {}
+      },
+      {
+        "path": "skills/cloudflare-one-migrations/SKILL.md",
+        "format": "agent-skill",
+        "name": "cloudflare-one-migrations",
+        "selected_by": "description",
+        "loadable": true,
+        "host": null,
+        "description_chars": 139,
+        "problems": [],
+        "details": {}
+      },
+      {
+        "path": "skills/durable-objects/SKILL.md",
+        "format": "agent-skill",
+        "name": "durable-objects",
+        "selected_by": "description",
+        "loadable": true,
+        "host": null,
+        "description_chars": 94,
+        "problems": [],
+        "details": {}
+      },
+      {
+        "path": "skills/flagship/SKILL.md",
+        "format": "agent-skill",
+        "name": "flagship",
+        "selected_by": "description",
+        "loadable": true,
+        "host": null,
+        "description_chars": 283,
+        "problems": [],
+        "details": {}
+      },
+      {
+        "path": "skills/frameworks-on-cloudflare/SKILL.md",
+        "format": "agent-skill",
+        "name": "frameworks-on-cloudflare",
+        "selected_by": "description",
+        "loadable": true,
+        "host": null,
+        "description_chars": 289,
+        "problems": [],
+        "details": {}
+      },
+      {
+        "path": "skills/gateway-workers/SKILL.md",
+        "format": "agent-skill",
+        "name": "gateway-workers",
+        "selected_by": "description",
+        "loadable": true,
+        "host": null,
+        "description_chars": 184,
+        "problems": [],
+        "details": {}
+      },
+      {
+        "path": "skills/k2/SKILL.md",
+        "format": "agent-skill",
+        "name": "k2",
+        "selected_by": "description",
+        "loadable": true,
+        "host": null,
+        "description_chars": 189,
+        "problems": [],
+        "details": {}
+      },
+      {
+        "path": "skills/nextjs-on-cloudflare/SKILL.md",
+        "format": "agent-skill",
+        "name": "nextjs-on-cloudflare",
+        "selected_by": "description",
+        "loadable": true,
+        "host": null,
+        "description_chars": 406,
+        "problems": [],
+        "details": {}
+      },
+      {
+        "path": "skills/sandbox-migrate-to-next/SKILL.md",
+        "format": "agent-skill",
+        "name": "sandbox-migrate-to-next",
+        "selected_by": "description",
+        "loadable": true,
+        "host": null,
+        "description_chars": 160,
+        "problems": [],
+        "details": {}
+      },
+      {
+        "path": "skills/sandbox-next/SKILL.md",
+        "format": "agent-skill",
+        "name": "sandbox-next",
+        "selected_by": "description",
+        "loadable": true,
+        "host": null,
+        "description_chars": 143,
+        "problems": [],
+        "details": {}
+      },
+      {
+        "path": "skills/sandbox-stable/SKILL.md",
+        "format": "agent-skill",
+        "name": "sandbox-stable",
+        "selected_by": "description",
+        "loadable": true,
+        "host": null,
+        "description_chars": 180,
+        "problems": [],
+        "details": {}
+      },
+      {
+        "path": "skills/turnstile-spin/SKILL.md",
+        "format": "agent-skill",
+        "name": "turnstile-spin",
+        "selected_by": "description",
+        "loadable": true,
+        "host": null,
+        "description_chars": 138,
+        "problems": [],
+        "details": {}
+      },
+      {
+        "path": "skills/web-perf/SKILL.md",
+        "format": "agent-skill",
+        "name": "web-perf",
+        "selected_by": "description",
+        "loadable": true,
+        "host": null,
+        "description_chars": 125,
+        "problems": [],
+        "details": {}
+      },
+      {
+        "path": "skills/workers-best-practices/SKILL.md",
+        "format": "agent-skill",
+        "name": "workers-best-practices",
+        "selected_by": "description",
+        "loadable": true,
+        "host": null,
+        "description_chars": 115,
+        "problems": [],
+        "details": {}
+      },
+      {
+        "path": "skills/workers-development/SKILL.md",
+        "format": "agent-skill",
+        "name": "workers-development",
+        "selected_by": "description",
+        "loadable": true,
+        "host": null,
+        "description_chars": 337,
+        "problems": [],
+        "details": {}
+      },
+      {
+        "path": "skills/workers-profiling/SKILL.md",
+        "format": "agent-skill",
+        "name": "workers-profiling",
+        "selected_by": "description",
+        "loadable": true,
+        "host": null,
+        "description_chars": 149,
+        "problems": [],
+        "details": {}
+      },
+      {
+        "path": "skills/wrangler/SKILL.md",
+        "format": "agent-skill",
+        "name": "wrangler",
+        "selected_by": "description",
+        "loadable": true,
+        "host": null,
+        "description_chars": 288,
+        "problems": [],
+        "details": {}
+      }
+    ]
+  }
+}

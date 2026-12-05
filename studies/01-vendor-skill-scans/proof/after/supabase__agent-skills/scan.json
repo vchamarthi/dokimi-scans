@@ -1,0 +1,279 @@
+{
+  "schema_version": "cli_output.v1",
+  "kind": "repo scan",
+  "run_id": "20261202T223706Z-a116c669",
+  "status": "complete",
+  "verdict": null,
+  "reason": null,
+  "error": null,
+  "summary": {
+    "dokimi_version": "0.2.0",
+    "claims": {
+      "ok": 11,
+      "unresolved": 1,
+      "fail": 1,
+      "total": 13
+    },
+    "files": 2,
+    "adapters": "none"
+  },
+  "subjects": [
+    {
+      "subject": "AGENTS.md",
+      "verdict": null,
+      "findings": [
+        {
+          "level": "warn",
+          "code": "fail",
+          "message": "link: `/Users/pedrorodrigues/supabase-agent-skills/.node-version`: Users/pedrorodrigues/supabase-agent-skills/.node-version does not exist",
+          "file": "AGENTS.md",
+          "line": 10
+        },
+        {
+          "level": "warn",
+          "code": "scan-warning",
+          "message": "guidance glob matches no file: .github/copilot-instructions.md",
+          "file": null,
+          "line": null
+        },
+        {
+          "level": "warn",
+          "code": "scan-warning",
+          "message": "guidance glob matches no file: .github/instructions/*.md",
+          "file": null,
+          "line": null
+        }
+      ]
+    },
+    {
+      "subject": "CLAUDE.md",
+      "verdict": null,
+      "findings": []
+    }
+  ],
+  "artifacts": null,
+  "cost": {
+    "spent_usd": 0.0,
+    "cap_usd": null,
+    "remaining_usd": null,
+    "estimate_kind": null,
+    "calls": 0,
+    "priced": null
+  },
+  "limits": [],
+  "next": [
+    {
+      "argv": [
+        "dokimi",
+        "repo",
+        "budget",
+        "/tmp/task5/supabase__agent-skills"
+      ],
+      "why": "Count the characters of guidance this source loads at the start of a session.",
+      "spends": false,
+      "est_usd": 0,
+      "kind": "sequence"
+    }
+  ],
+  "data": {
+    "schema_version": "repo_readiness.v1",
+    "run_id": "20261202T223706Z-a116c669",
+    "dokimi_version": "0.2.0",
+    "repo": {
+      "id": "supabase__agent-skills",
+      "tree": "/tmp/task5/supabase__agent-skills",
+      "sha": null,
+      "manifest": "<default>"
+    },
+    "files": [
+      "AGENTS.md",
+      "CLAUDE.md"
+    ],
+    "adapters": [],
+    "adapters_detected": true,
+    "counts": {
+      "ok": 11,
+      "unresolved": 1,
+      "fail": 1,
+      "total": 13
+    },
+    "by_source": {
+      "framework": {
+        "ok": 11,
+        "unresolved": 1,
+        "fail": 1,
+        "total": 13
+      },
+      "repository": null
+    },
+    "by_kind": {
+      "link": {
+        "ok": 0,
+        "unresolved": 0,
+        "fail": 1,
+        "total": 1
+      },
+      "path": {
+        "ok": 11,
+        "unresolved": 1,
+        "fail": 0,
+        "total": 12
+      }
+    },
+    "by_file": {
+      "AGENTS.md": {
+        "ok": 11,
+        "unresolved": 1,
+        "fail": 1,
+        "total": 13
+      }
+    },
+    "static": null,
+    "typecheck": null,
+    "warnings": [
+      "guidance glob matches no file: .github/copilot-instructions.md",
+      "guidance glob matches no file: .github/instructions/*.md"
+    ],
+    "incomplete": false,
+    "incomplete_reasons": [],
+    "scan_config": {
+      "source": null,
+      "identifiers": "unresolved",
+      "identifiers_demoted": 0,
+      "ignore": [],
+      "errors": []
+    },
+    "claims": [
+      {
+        "file": "AGENTS.md",
+        "line": 5,
+        "kind": "path",
+        "claim": "CLAUDE.md",
+        "status": "ok",
+        "why": "CLAUDE.md",
+        "ctx": "> **Note:** `CLAUDE.md` is a symlink to this file.",
+        "source": "framework"
+      },
+      {
+        "file": "AGENTS.md",
+        "line": 10,
+        "kind": "link",
+        "claim": "/Users/pedrorodrigues/supabase-agent-skills/.node-version",
+        "status": "fail",
+        "why": "Users/pedrorodrigues/supabase-agent-skills/.node-version does not exist",
+        "ctx": "Node.js version declared in [`.node-version`](/Users/pedrorodrigues/supabase-agent-skills/.node-version),",
+        "source": "framework"
+      },
+      {
+        "file": "AGENTS.md",
+        "line": 39,
+        "kind": "path",
+        "claim": "index.json",
+        "status": "unresolved",
+        "why": "tried index.json",
+        "ctx": "- When the PR is merged, GitHub Actions creates one GitHub release (tag `v{version}`) with all skill tarballs and `index.json`. Per-skill packages use `skip-github-release: true` \u2014 no separate GitHub ",
+        "source": "framework"
+      },
+      {
+        "file": "AGENTS.md",
+        "line": 39,
+        "kind": "path",
+        "claim": "SKILL.md",
+        "status": "ok_basename",
+        "why": "bare name; 2 match(es), e.g. skills/supabase-postgres-best-practices/SKILL.md",
+        "ctx": "- When the PR is merged, GitHub Actions creates one GitHub release (tag `v{version}`) with all skill tarballs and `index.json`. Per-skill packages use `skip-github-release: true` \u2014 no separate GitHub ",
+        "source": "framework"
+      },
+      {
+        "file": "AGENTS.md",
+        "line": 39,
+        "kind": "path",
+        "claim": "CHANGELOG.md",
+        "status": "ok",
+        "why": "CHANGELOG.md",
+        "ctx": "- When the PR is merged, GitHub Actions creates one GitHub release (tag `v{version}`) with all skill tarballs and `index.json`. Per-skill packages use `skip-github-release: true` \u2014 no separate GitHub ",
+        "source": "framework"
+      },
+      {
+        "file": "AGENTS.md",
+        "line": 41,
+        "kind": "path",
+        "claim": "skills/",
+        "status": "ok",
+        "why": "skills",
+        "ctx": "If you change shipped skill contents under `skills/`, make sure the change is represented with an appropriate conventional commit so it is included in the next release.",
+        "source": "framework"
+      },
+      {
+        "file": "AGENTS.md",
+        "line": 48,
+        "kind": "path",
+        "claim": "SKILL.md",
+        "status": "ok_basename",
+        "why": "bare name; 2 match(es), e.g. skills/supabase-postgres-best-practices/SKILL.md",
+        "ctx": "2. Create `SKILL.md` following the format below",
+        "source": "framework"
+      },
+      {
+        "file": "AGENTS.md",
+        "line": 49,
+        "kind": "path",
+        "claim": "references/_sections.md",
+        "status": "ok_suffix",
+        "why": "below a directory the text does not name; 1 match(es), e.g. skills/supabase-postgres-best-practices/references/_sections.md",
+        "ctx": "3. Add `references/_sections.md` defining sections",
+        "source": "framework"
+      },
+      {
+        "file": "AGENTS.md",
+        "line": 51,
+        "kind": "path",
+        "claim": "release-please-config.json",
+        "status": "ok",
+        "why": "release-please-config.json",
+        "ctx": "5. Register the skill in `release-please-config.json` as a new package and seed its version in `.release-please-manifest.json`:",
+        "source": "framework"
+      },
+      {
+        "file": "AGENTS.md",
+        "line": 51,
+        "kind": "path",
+        "claim": ".release-please-manifest.json",
+        "status": "ok",
+        "why": ".release-please-manifest.json",
+        "ctx": "5. Register the skill in `release-please-config.json` as a new package and seed its version in `.release-please-manifest.json`:",
+        "source": "framework"
+      },
+      {
+        "file": "AGENTS.md",
+        "line": 152,
+        "kind": "path",
+        "claim": "references/",
+        "status": "ok_basename",
+        "why": "bare name; 2 match(es), e.g. skills/supabase-postgres-best-practices/references",
+        "ctx": "- Keep under 500 lines; move detailed content to `references/`",
+        "source": "framework"
+      },
+      {
+        "file": "AGENTS.md",
+        "line": 198,
+        "kind": "path",
+        "claim": "references/",
+        "status": "ok_basename",
+        "why": "bare name; 2 match(es), e.g. skills/supabase-postgres-best-practices/references",
+        "ctx": "Reference files in `references/` extend skills with detailed documentation.",
+        "source": "framework"
+      },
+      {
+        "file": "AGENTS.md",
+        "line": 225,
+        "kind": "path",
+        "claim": "CHANGELOG.md",
+        "status": "ok",
+        "why": "CHANGELOG.md",
+        "ctx": "`CHANGELOG.md` is auto-generated by Release Please \u2014 do not create or edit it manually.",
+        "source": "framework"
+      }
+    ]
+  }
+}

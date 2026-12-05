@@ -1,0 +1,138 @@
+{
+ "repo": "scikit-learn-intelex",
+ "upstream": "uxlfoundation/scikit-learn-intelex",
+ "pinned_sha": "eb00a90399c210cc7854ca541d26f10f61ba7149",
+ "pinned_date": "2026-12-01T13:10:26+01:00",
+ "tracked_files": 716,
+ "top_extensions": [
+  [
+   ".py",
+   384
+  ],
+  [
+   ".csv",
+   98
+  ],
+  [
+   ".rst",
+   42
+  ],
+  [
+   ".cpp",
+   35
+  ],
+  [
+   ".hpp",
+   24
+  ],
+  [
+   ".yml",
+   21
+  ],
+  [
+   ".ipynb",
+   19
+  ],
+  [
+   ".h",
+   19
+  ],
+  [
+   ".md",
+   18
+  ],
+  [
+   "(none)",
+   11
+  ]
+ ],
+ "test_files": 168,
+ "ci_workflows": [
+  ".github/workflows/ci.yml",
+  ".github/workflows/codecov.yml",
+  ".github/workflows/docs-release.yml",
+  ".github/workflows/openssf-scorecard.yml",
+  ".github/workflows/pr-checklist.yml",
+  ".github/workflows/renovate-validation.yml",
+  ".github/workflows/skywalking-eyes.yml"
+ ],
+ "build_files": [
+  "doc/Makefile",
+  "pyproject.toml",
+  "scripts/CMakeLists.txt",
+  "setup.py"
+ ],
+ "guidance_files": [
+  {
+   "path": ".ci/AGENTS.md",
+   "bytes": 2010,
+   "sha256": "b352a12e5dbbb4ded28c66ad82945da89d7eb4123d2f00657e285ea34d1fa1e5",
+   "is_symlink": false
+  },
+  {
+   "path": "AGENTS.md",
+   "bytes": 5536,
+   "sha256": "707ec9cf825bf6a2400cc8f4e2c4fa77e86f271457ffe83417babc5cc4ea4756",
+   "is_symlink": false
+  },
+  {
+   "path": "daal4py/AGENTS.md",
+   "bytes": 6921,
+   "sha256": "cac91ed58663741a9842b3f1b1436803eefdf354d857038a72b87bc3e15d3ac7",
+   "is_symlink": false
+  },
+  {
+   "path": "doc/AGENTS.md",
+   "bytes": 1813,
+   "sha256": "9c6c312db106c0a1bdd76e9f317996c6969ed5e7c010bd47965619822896063f",
+   "is_symlink": false
+  },
+  {
+   "path": "examples/AGENTS.md",
+   "bytes": 1610,
+   "sha256": "338ebb0bb132b8424c9eedb0ab711b94354d7cacaa67d105735c9179db95d768",
+   "is_symlink": false
+  },
+  {
+   "path": "onedal/AGENTS.md",
+   "bytes": 1570,
+   "sha256": "1383154c69347222d1be9bb438dd9df53150eb42272660f7ab8462f3b8cd63a0",
+   "is_symlink": false
+  },
+  {
+   "path": "onedal/datatypes/AGENTS.md",
+   "bytes": 1610,
+   "sha256": "3e0935bb647d7566914bc5904337ebbbaffcdc5f20791f8a3a0f4278fccf2fc6",
+   "is_symlink": false
+  },
+  {
+   "path": "sklearnex/AGENTS.md",
+   "bytes": 4679,
+   "sha256": "376438b50e6da20334958e48086013e41cc9ac150d22120ed06887f0c9a49b77",
+   "is_symlink": false
+  },
+  {
+   "path": "src/AGENTS.md",
+   "bytes": 2162,
+   "sha256": "513b0c76972c04afe9e21c5aa15d487ff86a556d4e0948459202f9e9c77bb128",
+   "is_symlink": false
+  },
+  {
+   "path": "tests/AGENTS.md",
+   "bytes": 8302,
+   "sha256": "b448cbead5f794144fd3b50e06560827cb7eed754d3fd04117d69c9993c31249",
+   "is_symlink": false
+  }
+ ],
+ "guidance_total_bytes": 36213,
+ "commits_since_2026-09-01": 125,
+ "ai_credited_commits": 7,
+ "reach_runs_per_harness": 19,
+ "free_check_exit_codes": {
+  "scan": 0,
+  "inspect": 0,
+  "budget": 0,
+  "reach-dryrun-claude": 0,
+  "reach-dryrun-codex": 0
+ }
+}

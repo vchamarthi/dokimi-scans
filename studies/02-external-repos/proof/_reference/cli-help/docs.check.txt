@@ -1,0 +1,10 @@
+usage: dokimi docs check [-h] [--root ROOT] [--spec SPEC] [--out OUT_JSON]
+                         [--out-md OUT_MD] [--strict]
+
+options:
+  -h, --help       show this help message and exit
+  --root ROOT
+  --spec SPEC
+  --out OUT_JSON
+  --out-md OUT_MD
+  --strict         Enable hard gate and critical bands (exit 1 on failure)

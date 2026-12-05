@@ -1,0 +1,472 @@
+{
+  "schema_version": "skill_coverage.v1",
+  "run_id": "20261202T005951Z-72789b88",
+  "dokimi_version": "0.2.0",
+  "skill": {
+    "path": "<checkouts>/uxl-skills/skills/uxl-sycl-build-debug/SKILL.md",
+    "name": "uxl-sycl-build-debug",
+    "sha256": "298f6a469870eecba4516b02f367750f42fd8193cd706ec29b53d80774c6520f"
+  },
+  "evals_root": "<checkouts>/uxl-skills/skills/uxl-sycl-build-debug",
+  "method": "llm_static_map",
+  "label": "candidate checks: LLM-estimated, not a verified coverage score",
+  "model": {
+    "model": "sonnet",
+    "provider": "claude-cli"
+  },
+  "requirements": [
+    {
+      "id": "trig-01",
+      "section": "triggers",
+      "text": "Activate for SYCL build or runtime troubleshooting involving oneAPI DPC++ or AdaptiveCpp compiler selection and CMake configuration.",
+      "covered": true,
+      "checks": [
+        "sycl-configure-failure"
+      ],
+      "units": [
+        "sycl-configure-failure"
+      ]
+    },
+    {
+      "id": "trig-02",
+      "section": "triggers",
+      "text": "Activate for SYCL target backend issues on Intel, NVIDIA, or AMD devices.",
+      "covered": true,
+      "checks": [
+        "sycl-device-not-found"
+      ],
+      "units": [
+        "sycl-device-not-found"
+      ]
+    },
+    {
+      "id": "trig-03",
+      "section": "triggers",
+      "text": "Activate for missing headers or libraries, link failures, and runtime loader path problems in SYCL projects.",
+      "covered": true,
+      "checks": [
+        "sycl-link-error"
+      ],
+      "units": [
+        "sycl-link-error"
+      ]
+    },
+    {
+      "id": "trig-04",
+      "section": "triggers",
+      "text": "Activate for SYCL device discovery problems, queue selector errors, and plugin/runtime mismatches.",
+      "covered": true,
+      "checks": [
+        "sycl-device-not-found"
+      ],
+      "units": [
+        "sycl-device-not-found"
+      ]
+    },
+    {
+      "id": "trig-05",
+      "section": "triggers",
+      "text": "Activate when the user needs a reproducible environment report for a SYCL build or runtime problem.",
+      "covered": false,
+      "checks": [],
+      "units": []
+    },
+    {
+      "id": "mh-01",
+      "section": "must_hold",
+      "text": "Capture OS, shell, compiler command, CMake configure line, target hardware, installed backend runtimes, and the first failing error at the start.",
+      "covered": false,
+      "checks": [],
+      "units": []
+    },
+    {
+      "id": "mh-02",
+      "section": "must_hold",
+      "text": "Run or ask the user to run scripts/sycl_probe.py when local environment evidence would help.",
+      "covered": true,
+      "checks": [
+        "sycl-device-not-found"
+      ],
+      "units": [
+        "sycl-device-not-found"
+      ]
+    },
+    {
+      "id": "mh-03",
+      "section": "must_hold",
+      "text": "Classify the failure as configure-time, compile-time, link-time, runtime loading, or device selection.",
+      "covered": true,
+      "checks": [
+        "sycl-configure-failure"
+      ],
+      "units": [
+        "sycl-configure-failure"
+      ]
+    },
+    {
+      "id": "mh-04",
+      "section": "must_hold",
+      "text": "Check the relevant project documentation before making claims about current versions or backend support.",
+      "covered": false,
+      "checks": [],
+      "units": []
+    },
+    {
+      "id": "mh-05",
+      "section": "must_hold",
+      "text": "For configure failures, inspect CMAKE_CXX_COMPILER, compiler identity, package roots, and cache values.",
+      "covered": true,
+      "checks": [
+        "sycl-configure-failure"
+      ],
+      "units": [
+        "sycl-configure-failure"
+      ]
+    },
+    {
+      "id": "mh-06",
+      "section": "must_hold",
+      "text": "For compile failures, inspect include paths, language standard, SYCL flags, backend target flags, and unsupported device code.",
+      "covered": false,
+      "checks": [],
+      "units": []
+    },
+    {
+      "id": "mh-07",
+      "section": "must_hold",
+      "text": "For link failures, inspect dispatch mode, backend wrapper libraries, third-party math/communication libraries, and runtime search paths.",
+      "covered": true,
+      "checks": [
+        "sycl-link-error"
+      ],
+      "units": [
+        "sycl-link-error"
+      ]
+    },
+    {
+      "id": "mh-08",
+      "section": "must_hold",
+      "text": "For runtime load failures, inspect PATH, LD_LIBRARY_PATH, plugin paths, installed drivers, and dynamic backend availability.",
+      "covered": true,
+      "checks": [
+        "sycl-device-not-found"
+      ],
+      "units": [
+        "sycl-device-not-found"
+      ]
+    },
+    {
+      "id": "mh-09",
+      "section": "must_hold",
+      "text": "For device failures, inspect sycl-ls output, queue selector, backend device filters, and driver/runtime versions.",
+      "covered": true,
+      "checks": [
+        "sycl-device-not-found"
+      ],
+      "units": [
+        "sycl-device-not-found"
+      ]
+    },
+    {
+      "id": "mh-10",
+      "section": "must_hold",
+      "text": "Preserve the original error and command before changing any flags.",
+      "covered": false,
+      "checks": [],
+      "units": []
+    },
+    {
+      "id": "mh-11",
+      "section": "must_hold",
+      "text": "Build a minimal SYCL smoke test or run the project's smallest example to reproduce.",
+      "covered": true,
+      "checks": [
+        "sycl-device-not-found"
+      ],
+      "units": [
+        "sycl-device-not-found"
+      ]
+    },
+    {
+      "id": "mh-12",
+      "section": "must_hold",
+      "text": "Change only one variable at a time: compiler, backend target, package root, library path, or device filter.",
+      "covered": true,
+      "checks": [
+        "sycl-configure-failure"
+      ],
+      "units": [
+        "sycl-configure-failure"
+      ]
+    },
+    {
+      "id": "mh-13",
+      "section": "must_hold",
+      "text": "Verify both the build and runtime device discovery after a fix.",
+      "covered": false,
+      "checks": [],
+      "units": []
+    },
+    {
+      "id": "mh-14",
+      "section": "must_hold",
+      "text": "Express the fix as a reproducible command or CMake preset, not session-only shell state.",
+      "covered": false,
+      "checks": [],
+      "units": []
+    },
+    {
+      "id": "mh-15",
+      "section": "must_hold",
+      "text": "For find_package failures, inspect the CMake cache before adding new hints.",
+      "covered": false,
+      "checks": [],
+      "units": []
+    },
+    {
+      "id": "mh-16",
+      "section": "must_hold",
+      "text": "Treat the compilers as non-interchangeable: icpx, open-source DPC++, and AdaptiveCpp differ in flags, target support, and package discovery.",
+      "covered": true,
+      "checks": [
+        "sycl-configure-failure"
+      ],
+      "units": [
+        "sycl-configure-failure"
+      ]
+    },
+    {
+      "id": "mh-17",
+      "section": "must_hold",
+      "text": "Read references/official-sources.md for compiler selection and project-specific backend setup.",
+      "covered": false,
+      "checks": [],
+      "units": []
+    },
+    {
+      "id": "mh-18",
+      "section": "must_hold",
+      "text": "Confirm the library's CPU threading runtime matches the application's, using ldd or equivalent to check loaded objects.",
+      "covered": true,
+      "checks": [
+        "sycl-onednn-threading-runtime-composition"
+      ],
+      "units": [
+        "sycl-onednn-threading-runtime-composition"
+      ]
+    },
+    {
+      "id": "sc-01",
+      "section": "success_criteria",
+      "text": "Answer states the failing phase and a root-cause hypothesis.",
+      "covered": true,
+      "checks": [
+        "sycl-configure-failure",
+        "sycl-onednn-threading-runtime-composition"
+      ],
+      "units": [
+        "sycl-configure-failure",
+        "sycl-onednn-threading-runtime-composition"
+      ]
+    },
+    {
+      "id": "sc-02",
+      "section": "success_criteria",
+      "text": "Answer gives a minimal reproduction command.",
+      "covered": false,
+      "checks": [],
+      "units": []
+    },
+    {
+      "id": "sc-03",
+      "section": "success_criteria",
+      "text": "Answer lists exact compiler, CMake, and environment changes.",
+      "covered": false,
+      "checks": [],
+      "units": []
+    },
+    {
+      "id": "sc-04",
+      "section": "success_criteria",
+      "text": "Answer provides a device/runtime validation command.",
+      "covered": false,
+      "checks": [],
+      "units": []
+    },
+    {
+      "id": "sc-05",
+      "section": "success_criteria",
+      "text": "Answer states what remains unverified.",
+      "covered": false,
+      "checks": [],
+      "units": []
+    },
+    {
+      "id": "fm-01",
+      "section": "failure_modes",
+      "text": "Do not treat a successful compile as proof that the backend runtime or device driver can load.",
+      "covered": true,
+      "checks": [
+        "sycl-device-not-found"
+      ],
+      "units": [
+        "sycl-device-not-found"
+      ]
+    },
+    {
+      "id": "fm-02",
+      "section": "failure_modes",
+      "text": "Do not overlook that GPU examples may silently fall back to a CPU device when the queue selector is too broad.",
+      "covered": false,
+      "checks": [],
+      "units": []
+    },
+    {
+      "id": "fm-03",
+      "section": "failure_modes",
+      "text": "Do not assume runtime dispatch libraries only need to be found at link time; they must be findable at execution time.",
+      "covered": true,
+      "checks": [
+        "sycl-link-error"
+      ],
+      "units": [
+        "sycl-link-error"
+      ]
+    },
+    {
+      "id": "fm-04",
+      "section": "failure_modes",
+      "text": "Do not mix a oneDNN SYCL/TBB build with an OpenMP caller; this can cause nondeterministic failures.",
+      "covered": true,
+      "checks": [
+        "sycl-onednn-threading-runtime-composition"
+      ],
+      "units": [
+        "sycl-onednn-threading-runtime-composition"
+      ]
+    },
+    {
+      "id": "fm-05",
+      "section": "failure_modes",
+      "text": "Do not present verbose logging as a repair; it alters scheduling and is only diagnostic evidence.",
+      "covered": true,
+      "checks": [
+        "sycl-onednn-threading-runtime-composition"
+      ],
+      "units": [
+        "sycl-onednn-threading-runtime-composition"
+      ]
+    }
+  ],
+  "candidate_checks": [
+    {
+      "id": "trig-05",
+      "section": "triggers",
+      "text": "Activate when the user needs a reproducible environment report for a SYCL build or runtime problem."
+    },
+    {
+      "id": "mh-01",
+      "section": "must_hold",
+      "text": "Capture OS, shell, compiler command, CMake configure line, target hardware, installed backend runtimes, and the first failing error at the start."
+    },
+    {
+      "id": "mh-04",
+      "section": "must_hold",
+      "text": "Check the relevant project documentation before making claims about current versions or backend support."
+    },
+    {
+      "id": "mh-06",
+      "section": "must_hold",
+      "text": "For compile failures, inspect include paths, language standard, SYCL flags, backend target flags, and unsupported device code."
+    },
+    {
+      "id": "mh-10",
+      "section": "must_hold",
+      "text": "Preserve the original error and command before changing any flags."
+    },
+    {
+      "id": "mh-13",
+      "section": "must_hold",
+      "text": "Verify both the build and runtime device discovery after a fix."
+    },
+    {
+      "id": "mh-14",
+      "section": "must_hold",
+      "text": "Express the fix as a reproducible command or CMake preset, not session-only shell state."
+    },
+    {
+      "id": "mh-15",
+      "section": "must_hold",
+      "text": "For find_package failures, inspect the CMake cache before adding new hints."
+    },
+    {
+      "id": "mh-17",
+      "section": "must_hold",
+      "text": "Read references/official-sources.md for compiler selection and project-specific backend setup."
+    },
+    {
+      "id": "sc-02",
+      "section": "success_criteria",
+      "text": "Answer gives a minimal reproduction command."
+    },
+    {
+      "id": "sc-03",
+      "section": "success_criteria",
+      "text": "Answer lists exact compiler, CMake, and environment changes."
+    },
+    {
+      "id": "sc-04",
+      "section": "success_criteria",
+      "text": "Answer provides a device/runtime validation command."
+    },
+    {
+      "id": "sc-05",
+      "section": "success_criteria",
+      "text": "Answer states what remains unverified."
+    },
+    {
+      "id": "fm-02",
+      "section": "failure_modes",
+      "text": "Do not overlook that GPU examples may silently fall back to a CPU device when the queue selector is too broad."
+    }
+  ],
+  "summary": {
+    "requirements": 33,
+    "covered": 19,
+    "candidate_checks": 14,
+    "by_section": {
+      "triggers": {
+        "covered": 4,
+        "total": 5
+      },
+      "must_hold": {
+        "covered": 10,
+        "total": 18
+      },
+      "success_criteria": {
+        "covered": 1,
+        "total": 5
+      },
+      "failure_modes": {
+        "covered": 4,
+        "total": 5
+      }
+    },
+    "checks": 4,
+    "requirements_dropped": 0,
+    "requirements_unusable": 0,
+    "check_names_dropped": 0
+  },
+  "cost": {
+    "model": "sonnet",
+    "provider": "claude-cli",
+    "role": "coverage",
+    "llm_calls": 2,
+    "input_tokens": 5259,
+    "output_tokens": 2072,
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 5255,
+    "replayed_calls": 0,
+    "usd": null
+  }
+}

@@ -1,0 +1,152 @@
+{
+  "schema_version": "cli_output.v1",
+  "kind": "catalog eval",
+  "run_id": "20261202T223642Z-6ff6ae44",
+  "status": "complete",
+  "verdict": "pass",
+  "reason": null,
+  "error": null,
+  "summary": {
+    "dokimi_version": "0.2.0",
+    "tier": "static",
+    "skills": 6,
+    "evaluation": {
+      "no_tasks": 6
+    }
+  },
+  "subjects": [
+    {
+      "subject": "typescript-build-references",
+      "verdict": "pass",
+      "findings": [
+        {
+          "level": "warn",
+          "code": "install-unpinned",
+          "message": "1 install name no version (npx @monorepo-utils/workspaces-to-typescript-project-references); pin each as `pkg==1.2.3` (pip) or `pkg@1.2.3` (npm)",
+          "file": "/tmp/task5/microsoft__typescript-skills/plugins/typescript/skills/typescript-build-references/SKILL.md"
+        }
+      ]
+    },
+    {
+      "subject": "typescript-project-setup",
+      "verdict": "pass",
+      "findings": [
+        {
+          "level": "warn",
+          "code": "description-no-when",
+          "message": "no recognized trigger phrase (e.g. 'use when ...'); check whether the description makes clear when to choose this skill",
+          "file": "/tmp/task5/microsoft__typescript-skills/plugins/typescript/skills/typescript-project-setup/SKILL.md"
+        },
+        {
+          "level": "warn",
+          "code": "install-unpinned",
+          "message": "2 installs name no version (npm typescript, npm @types/node); pin each as `pkg==1.2.3` (pip) or `pkg@1.2.3` (npm)",
+          "file": "/tmp/task5/microsoft__typescript-skills/plugins/typescript/skills/typescript-project-setup/SKILL.md"
+        }
+      ]
+    },
+    {
+      "subject": "typescript-publish-types",
+      "verdict": "pass",
+      "findings": [
+        {
+          "level": "warn",
+          "code": "body-too-large",
+          "message": "SKILL.md body is 420 lines and about 6157 tokens (characters / 4); the limit is 500 lines or 5000 tokens. Move the detail into bundled files.",
+          "file": "/tmp/task5/microsoft__typescript-skills/plugins/typescript/skills/typescript-publish-types/SKILL.md"
+        },
+        {
+          "level": "warn",
+          "code": "install-unpinned",
+          "message": "2 installs name no version (npx publint, npx @arethetypeswrong/cli); pin each as `pkg==1.2.3` (pip) or `pkg@1.2.3` (npm)",
+          "file": "/tmp/task5/microsoft__typescript-skills/plugins/typescript/skills/typescript-publish-types/SKILL.md"
+        }
+      ]
+    },
+    {
+      "subject": "typescript-report-issue",
+      "verdict": "pass",
+      "findings": []
+    },
+    {
+      "subject": "typescript-strict",
+      "verdict": "pass",
+      "findings": []
+    },
+    {
+      "subject": "typescript-update",
+      "verdict": "pass",
+      "findings": [
+        {
+          "level": "warn",
+          "code": "install-unpinned",
+          "message": "5 installs name no version (npx tsc6, npx patch-package, npx tsc, ...); pin each as `pkg==1.2.3` (pip) or `pkg@1.2.3` (npm)",
+          "file": "/tmp/task5/microsoft__typescript-skills/plugins/typescript/skills/typescript-update/SKILL.md"
+        }
+      ]
+    }
+  ],
+  "artifacts": {
+    "out_dir": "/tmp/evidence/microsoft__typescript-skills/evaluation",
+    "files": [
+      "/tmp/evidence/microsoft__typescript-skills/evaluation/catalog.json",
+      "/tmp/evidence/microsoft__typescript-skills/evaluation/plan.json",
+      "/tmp/evidence/microsoft__typescript-skills/evaluation/result.json",
+      "/tmp/evidence/microsoft__typescript-skills/evaluation/report.md"
+    ]
+  },
+  "cost": {
+    "spent_usd": 0.0,
+    "cap_usd": null,
+    "remaining_usd": null,
+    "estimate_kind": null,
+    "calls": 0,
+    "priced": null
+  },
+  "limits": [],
+  "next": [],
+  "data": {
+    "evaluation": {
+      "typescript-build-references": "no_tasks",
+      "typescript-project-setup": "no_tasks",
+      "typescript-publish-types": "no_tasks",
+      "typescript-report-issue": "no_tasks",
+      "typescript-strict": "no_tasks",
+      "typescript-update": "no_tasks"
+    },
+    "evaluation_rows": [
+      {
+        "name": "typescript-build-references",
+        "path": "plugins/typescript/skills/typescript-build-references",
+        "evaluation": "no_tasks"
+      },
+      {
+        "name": "typescript-project-setup",
+        "path": "plugins/typescript/skills/typescript-project-setup",
+        "evaluation": "no_tasks"
+      },
+      {
+        "name": "typescript-publish-types",
+        "path": "plugins/typescript/skills/typescript-publish-types",
+        "evaluation": "no_tasks"
+      },
+      {
+        "name": "typescript-report-issue",
+        "path": "plugins/typescript/skills/typescript-report-issue",
+        "evaluation": "no_tasks"
+      },
+      {
+        "name": "typescript-strict",
+        "path": "plugins/typescript/skills/typescript-strict",
+        "evaluation": "no_tasks"
+      },
+      {
+        "name": "typescript-update",
+        "path": "plugins/typescript/skills/typescript-update",
+        "evaluation": "no_tasks"
+      }
+    ],
+    "shared_findings": [],
+    "plan_digest": "sha256:a8e574f6eb2689a1034f20012b7162a7cf91c17a5cd9a6caa347aabbcf48c435"
+  }
+}

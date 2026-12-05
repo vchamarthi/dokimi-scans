@@ -1,0 +1,17 @@
+usage: dokimi skill [-h] {novelty,shorten,check,routing,sensitivity} ...
+
+positional arguments:
+  {novelty,shorten,check,routing,sensitivity}
+    novelty             Content novelty of one skill: what it adds to a model
+                        [paid]
+    shorten             Score shortening candidates on
+                        tokens/knowledge/value/protection/routing [paid]
+    check               Check one skill under --root: the catalog check's
+                        findings for it (same rules) [free]
+    routing             Can the skill be selected against competitors?
+                        (name+description) [paid]
+    sensitivity         Which sentence of the description moves selection?
+                        (one-sentence ablation, model choice) [paid]
+
+options:
+  -h, --help            show this help message and exit

@@ -1,0 +1,12 @@
+usage: dokimi runs show [-h] [--json] PATH|RUN_ID
+
+positional arguments:
+  PATH|RUN_ID  The artifact: its path as runs list prints it (relative to the
+               root), or an absolute path inside the root. Or a run_id from
+               runs list, when no artifact file has that name
+
+options:
+  -h, --help   show this help message and exit
+  --json       Print cli_output.v1 on stdout (the artifact's fields, schema
+               errors and neighbours under data; for a run_id, the run's
+               artifacts)

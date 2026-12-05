@@ -1,0 +1,94 @@
+{
+  "source": "49f948faa9258a0c61caceaf225e179651397431",
+  "dokimi": "cdec9bd9edf489ca551340282cd6041053cdb859",
+  "cwd": "/tmp/task5-engine/dokimi",
+  "commands": [
+    {
+      "check": "scan",
+      "argv": [
+        "python",
+        "cli.py",
+        "repo",
+        "scan",
+        "/tmp/task5/openai__skills",
+        "--json"
+      ],
+      "exit": 0,
+      "seconds": 0.502
+    },
+    {
+      "check": "inspect",
+      "argv": [
+        "python",
+        "cli.py",
+        "repo",
+        "inspect",
+        "/tmp/task5/openai__skills",
+        "--json"
+      ],
+      "exit": 0,
+      "seconds": 0.432
+    },
+    {
+      "check": "budget",
+      "argv": [
+        "python",
+        "cli.py",
+        "repo",
+        "budget",
+        "/tmp/task5/openai__skills",
+        "--json"
+      ],
+      "exit": 0,
+      "seconds": 0.483
+    },
+    {
+      "check": "formats",
+      "argv": [
+        "python",
+        "cli.py",
+        "catalog",
+        "formats",
+        "--root",
+        "/tmp/task5/openai__skills",
+        "--json"
+      ],
+      "exit": 0,
+      "seconds": 0.482
+    },
+    {
+      "check": "check",
+      "argv": [
+        "python",
+        "cli.py",
+        "catalog",
+        "check",
+        "--root",
+        "/tmp/task5/openai__skills",
+        "--kind",
+        "skills",
+        "--strict",
+        "--json"
+      ],
+      "exit": 0,
+      "seconds": 5.842
+    },
+    {
+      "check": "eval",
+      "argv": [
+        "python",
+        "cli.py",
+        "catalog",
+        "eval",
+        "/tmp/task5/openai__skills",
+        "--tier",
+        "static",
+        "--out-dir",
+        "/tmp/evidence/baseline/openai__skills/evaluation",
+        "--json"
+      ],
+      "exit": 1,
+      "seconds": 6.181
+    }
+  ]
+}

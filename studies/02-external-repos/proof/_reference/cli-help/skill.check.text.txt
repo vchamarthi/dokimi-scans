@@ -1,0 +1,18 @@
+usage: dokimi skill check [-h] --root ROOT [--strict] [--format {text,json}]
+                          skill
+
+positional arguments:
+  skill                 The skill's name in the catalog: its skills.yaml name
+                        (its directory if the manifest omits it), or with no
+                        skills.yaml its SKILL.md frontmatter name. A skill
+                        that fails to load may be named differently
+
+options:
+  -h, --help            show this help message and exit
+  --root ROOT           Local checkout the skill is under
+  --strict              Exit 1 on a spec error of the skill as well as on one
+                        that does not load, and on a skill that grants
+                        unrestricted Bash and has a pipe-to-shell or
+                        permission-bypass-flag finding
+  --format {text,json}  text: one line for the skill; json: the catalog
+                        check's row for it

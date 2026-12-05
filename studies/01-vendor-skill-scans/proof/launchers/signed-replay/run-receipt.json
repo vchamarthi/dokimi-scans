@@ -1,0 +1,33 @@
+{
+  "repo": "<dokimi-checkout>-vendor-scan",
+  "branch": "vendor-skill-scan",
+  "commit": "4dcb4d341e2c91b457bfb9b3483520ff87ee7a38",
+  "profile": "dokimi-e2e-20261026",
+  "image": "dokimi-linux:deps-c52ceba1a2b089c9a367",
+  "network": "none",
+  "network_probe": {
+    "reached": false,
+    "detail": "1.1.1.1:443 unreachable: [Errno 101] Network is unreachable\n8.8.8.8:53 unreachable: [Errno 101] Network is unreachable"
+  },
+  "command": [
+    "bash",
+    "-ec",
+    "mkdir /tmp/task5; tar xf ../vscan_stage/repos.tar -C /tmp/task5; python ../vscan_stage/final-check.py"
+  ],
+  "container_state": {
+    "Status": "running",
+    "Running": true,
+    "Paused": false,
+    "Restarting": false,
+    "OOMKilled": false,
+    "Dead": false,
+    "Pid": 2542277,
+    "ExitCode": 0,
+    "Error": "",
+    "StartedAt": "2026-12-02T22:36:11.451934948Z",
+    "FinishedAt": "0001-01-01T00:00:00Z"
+  },
+  "memory_events": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\npeak 1206468608\n",
+  "vm_stopped": false,
+  "exit_code": 0
+}

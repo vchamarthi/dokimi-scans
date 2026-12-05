@@ -1,0 +1,28 @@
+Loaded 16 questions from <lab>/optimization-zone/inputs/questions-16.json
+Arms: baseline, docs
+Model: claude-cli/haiku, harness: arms-runner
+Plugins: none (sha256:e3b0c44298fc1c149afbf4c8996fb924)
+Running 2 arms over 16 questions (arms: baseline, docs)
+[1/16] q_003 OK
+[2/16] q_001 OK
+[3/16] q_004 OK
+[4/16] q_002 OK
+[5/16] q_005 OK
+[6/16] q_006 OK
+[7/16] q_008 OK
+[8/16] q_007 OK
+[9/16] q_009 OK
+[10/16] q_011 OK
+[11/16] q_010 OK
+[12/16] q_012 OK
+[13/16] q_013 OK
+[14/16] q_014 OK
+[15/16] q_015 OK
+[16/16] q_016 OK
+Judging arms...
+OK Saved arms comparison: <lab>/optimization-zone/runs/E2-arms-16q-rep2__20261202T013838Z/arms.json
+OK Saved arms report:     <lab>/optimization-zone/runs/E2-arms-16q-rep2__20261202T013838Z/arms.md
+
+Summary (avg aggregate):
+  baseline                 76.7
+  docs                     77.1 (delta +0.4)

@@ -1,0 +1,1720 @@
+{
+  "schema_version": "cli_output.v1",
+  "kind": "repo inspect",
+  "run_id": "20261201T195747Z-62113ef8",
+  "status": "complete",
+  "verdict": null,
+  "reason": null,
+  "error": null,
+  "summary": {
+    "dokimi_version": "0.2.0"
+  },
+  "subjects": [],
+  "artifacts": null,
+  "cost": {
+    "spent_usd": 0.0,
+    "cap_usd": null,
+    "remaining_usd": null,
+    "estimate_kind": null,
+    "calls": 0,
+    "priced": null
+  },
+  "limits": [],
+  "next": [
+    {
+      "argv": [
+        "dokimi",
+        "repo",
+        "budget",
+        "<checkouts>/oneDNN"
+      ],
+      "why": "Count the characters of guidance this source loads at the start of a session.",
+      "spends": false,
+      "est_usd": 0,
+      "kind": "sequence"
+    }
+  ],
+  "data": {
+    "schema_version": "repo_environment.v1",
+    "run_id": "20261201T195747Z-62113ef8",
+    "dokimi_version": "0.2.0",
+    "repo": {
+      "tree": "<checkouts>/oneDNN",
+      "sha": null
+    },
+    "instructions": [],
+    "checks": [
+      {
+        "ecosystem": "cmake",
+        "kind": "build",
+        "basis": "toolchain",
+        "directory": ".",
+        "evidence": "CMakeLists.txt",
+        "name": null
+      },
+      {
+        "ecosystem": "cmake",
+        "kind": "test",
+        "basis": "declared",
+        "directory": ".",
+        "evidence": "CMakeLists.txt",
+        "name": "ctest"
+      },
+      {
+        "ecosystem": "python",
+        "kind": "lint",
+        "basis": "declared",
+        "directory": ".",
+        "evidence": ".flake8",
+        "name": null
+      },
+      {
+        "ecosystem": "python",
+        "kind": "lint",
+        "basis": "declared",
+        "directory": ".",
+        "evidence": "pyproject.toml",
+        "name": "tool.black"
+      },
+      {
+        "ecosystem": "python",
+        "kind": "lint",
+        "basis": "declared",
+        "directory": ".",
+        "evidence": "pyproject.toml",
+        "name": "tool.isort"
+      },
+      {
+        "ecosystem": "python",
+        "kind": "typecheck",
+        "basis": "declared",
+        "directory": ".",
+        "evidence": "pyproject.toml",
+        "name": "tool.mypy"
+      },
+      {
+        "ecosystem": "python",
+        "kind": "typecheck",
+        "basis": "declared",
+        "directory": ".",
+        "evidence": "pyproject.toml",
+        "name": "tool.pyright"
+      }
+    ],
+    "capabilities": [],
+    "scripts": [],
+    "hook_risks": [],
+    "files": {
+      "files": 5702,
+      "bytes": 96768969,
+      "generated": {
+        "files": 929,
+        "bytes": 19802511
+      },
+      "minified": [],
+      "test_files": 479,
+      "large_threshold_bytes": 100000,
+      "large": [
+        {
+          "path": "tests/benchdnn/inputs/matmul/harness_matmul_generated_nightly",
+          "bytes": 4541912
+        },
+        {
+          "path": "tests/benchdnn/inputs/conv/option_set_fwks_ext_gpu",
+          "bytes": 3475375
+        },
+        {
+          "path": "tests/benchdnn/inputs/matmul/harness_matmul_fwks_llm_gpu",
+          "bytes": 1656415
+        },
+        {
+          "path": "src/gpu/intel/conv/jit/model_xehpg_common_data.cpp",
+          "bytes": 1010619
+        },
+        {
+          "path": "src/gpu/intel/gemmstone/selector/db/kernel.db",
+          "bytes": 1007090
+        },
+        {
+          "path": "src/gpu/intel/conv/jit/model_xehpc_common_data.cpp",
+          "bytes": 976683
+        },
+        {
+          "path": "tests/benchdnn/inputs/matmul/harness_matmul_generated_ci",
+          "bytes": 910392
+        },
+        {
+          "path": "tests/benchdnn/inputs/conv/option_set_fwks_key_gpu",
+          "bytes": 722883
+        },
+        {
+          "path": "include/oneapi/dnnl/dnnl.hpp",
+          "bytes": 668003
+        },
+        {
+          "path": "src/gpu/intel/gemmstone/selector/gbr_data.cpp",
+          "bytes": 610246
+        },
+        {
+          "path": "tests/gtests/graph/unit/backend/dnnl/test_pass.cpp",
+          "bytes": 564467
+        },
+        {
+          "path": "src/gpu/intel/gemmstone/selector/db/lut_674f.db",
+          "bytes": 506825
+        },
+        {
+          "path": "tests/benchdnn/inputs/conv/shapes_dilated_2d_1st_strided_padding",
+          "bytes": 407743
+        },
+        {
+          "path": "doc/graph_api/fusion_patterns/images/epilogue_subgraph_conv.png",
+          "bytes": 402360
+        },
+        {
+          "path": "doc/graph_api/fusion_patterns/images/matmul_pattern.png",
+          "bytes": 399604
+        },
+        {
+          "path": "doc/graph_api/fusion_patterns/images/epilogue_subgraph_matmul.png",
+          "bytes": 399386
+        },
+        {
+          "path": "doc/graph_api/fusion_patterns/images/epilogue_subgraph_general_2.png",
+          "bytes": 398101
+        },
+        {
+          "path": "doc/graph_api/fusion_patterns/images/epilogue_subgraph_general_1.png",
+          "bytes": 396184
+        },
+        {
+          "path": "tests/gtests/graph/unit/backend/dnnl/test_matmul.cpp",
+          "bytes": 346120
+        },
+        {
+          "path": "tests/benchdnn/inputs/conv/shapes_dilated_1d_strided_no-padding",
+          "bytes": 343372
+        },
+        {
+          "path": "tests/benchdnn/inputs/conv/shapes_dilated_1d_unit-stride_padding",
+          "bytes": 340269
+        },
+        {
+          "path": "src/gpu/intel/gemmstone/selector/db/ukernel_mmr.db",
+          "bytes": 338907
+        },
+        {
+          "path": "tests/benchdnn/inputs/conv/shapes_dilated_3d_strided_no-padding",
+          "bytes": 330651
+        },
+        {
+          "path": "doc/functional_api/programming_model/images/img_dnnl_object_snapshot.jpg",
+          "bytes": 328891
+        },
+        {
+          "path": "tests/benchdnn/inputs/conv/shapes_dilated_3d_unit-stride_padding",
+          "bytes": 328067
+        },
+        {
+          "path": "tests/benchdnn/inputs/matmul/harness_matmul_fwks_key_gpu",
+          "bytes": 315500
+        },
+        {
+          "path": "src/cpu/ppc64/ppc64_gemm_s8x8s32.hpp",
+          "bytes": 308993
+        },
+        {
+          "path": "tests/benchdnn/inputs/matmul/harness_grouped_matmul_generated_ci",
+          "bytes": 302988
+        },
+        {
+          "path": "src/cpu/x64/matmul/brgemm_matmul_copy_utils.cpp",
+          "bytes": 294229
+        },
+        {
+          "path": "tests/gtests/graph/unit/backend/dnnl/test_convolution.cpp",
+          "bytes": 290769
+        },
+        {
+          "path": "src/cpu/x64/jit_avx512_core_amx_conv_kernel.cpp",
+          "bytes": 237127
+        },
+        {
+          "path": "tests/benchdnn/inputs/concat/option_set_fwks_ext_gpu",
+          "bytes": 229271
+        },
+        {
+          "path": "src/graph/backend/dnnl/passes/transform.cpp",
+          "bytes": 226308
+        },
+        {
+          "path": "tests/benchdnn/inputs/conv/shapes_dw_3d_strided_padding",
+          "bytes": 224089
+        },
+        {
+          "path": "tests/gtests/graph/unit/interface/test_op_schema_cpu.cpp",
+          "bytes": 213840
+        },
+        {
+          "path": "doc/functional_api/programming_model/images/img_dnnl_programming_flow.jpg",
+          "bytes": 205202
+        },
+        {
+          "path": "include/oneapi/dnnl/dnnl.h",
+          "bytes": 202130
+        },
+        {
+          "path": "src/gpu/intel/gemmstone/selector/db/gbr.db",
+          "bytes": 201290
+        },
+        {
+          "path": "doc/graph_api/fusion_patterns/images/compressed_sdpa_pattern.png",
+          "bytes": 199629
+        },
+        {
+          "path": "src/cpu/x64/jit_avx512_core_bf16_conv_kernel.cpp",
+          "bytes": 194099
+        },
+        {
+          "path": "tests/benchdnn/inputs/conv/shapes_dw_2d_strided_padding",
+          "bytes": 192033
+        },
+        {
+          "path": "src/gpu/intel/gemmstone/tools/benchstone/benchstone_runtime.cxx",
+          "bytes": 190038
+        },
+        {
+          "path": "tests/gtests/internals/test_sdpa.cpp",
+          "bytes": 188238
+        },
+        {
+          "path": "tests/benchdnn/inputs/reorder/option_set_fwks_key_gpu",
+          "bytes": 186211
+        },
+        {
+          "path": "src/cpu/x64/brgemm/jit_brgemm_kernel.cpp",
+          "bytes": 183063
+        },
+        {
+          "path": "doc/graph_api/fusion_patterns/images/sdpa-mask-3.png",
+          "bytes": 182858
+        },
+        {
+          "path": "src/cpu/aarch64/jit_sve_conv_kernel.cpp",
+          "bytes": 181132
+        },
+        {
+          "path": "src/cpu/x64/jit_avx512_common_conv_kernel.cpp",
+          "bytes": 176057
+        },
+        {
+          "path": "tests/benchdnn/inputs/pool/option_set_fwks_ext_gpu",
+          "bytes": 175107
+        },
+        {
+          "path": "tests/benchdnn/inputs/matmul/harness_matmul_fwks_ext_gpu",
+          "bytes": 166224
+        },
+        {
+          "path": "src/cpu/x64/brgemm/jit_brgemm_amx_uker.cpp",
+          "bytes": 166093
+        },
+        {
+          "path": "src/cpu/x64/matmul/brgemm_matmul_utils.cpp",
+          "bytes": 159434
+        },
+        {
+          "path": "src/cpu/x64/jit_brgemm_conv_utils.cpp",
+          "bytes": 157908
+        },
+        {
+          "path": "src/cpu/x64/injectors/jit_uni_binary_injector.cpp",
+          "bytes": 156210
+        },
+        {
+          "path": "src/gpu/intel/gemmstone/generator/pieces/gemm_setup.cxx",
+          "bytes": 153657
+        },
+        {
+          "path": "src/gpu/intel/gemmstone/generator/pieces/copy_plan.cpp",
+          "bytes": 153522
+        },
+        {
+          "path": "doc/functional_api/primitives/images/unrolled_stack_rnn.jpg",
+          "bytes": 147985
+        },
+        {
+          "path": "tests/benchdnn/inputs/conv/shapes_dw_minibatch_channel_2d-spatial",
+          "bytes": 141618
+        },
+        {
+          "path": "tests/benchdnn/inputs/conv/shapes_dw_minibatch_2d-spatial",
+          "bytes": 141586
+        },
+        {
+          "path": "src/gpu/intel/gemmstone/tools/ktool.cpp",
+          "bytes": 140267
+        },
+        {
+          "path": "src/cpu/aarch64/injectors/jit_uni_eltwise_injector.cpp",
+          "bytes": 135269
+        },
+        {
+          "path": "src/cpu/x64/matmul/brgemm_matmul.cpp",
+          "bytes": 134167
+        },
+        {
+          "path": "tests/gtests/graph/unit/backend/dnnl/test_convtranspose.cpp",
+          "bytes": 132208
+        },
+        {
+          "path": "src/cpu/x64/injectors/jit_uni_eltwise_injector.cpp",
+          "bytes": 125276
+        },
+        {
+          "path": "tests/gtests/test_pooling_forward.cpp",
+          "bytes": 124751
+        },
+        {
+          "path": "tests/benchdnn/inputs/conv/shapes_dw_3d_unit-stride_no-padding",
+          "bytes": 120640
+        },
+        {
+          "path": "src/cpu/x64/jit_uni_reorder.cpp",
+          "bytes": 119938
+        },
+        {
+          "path": "src/cpu/x64/jit_brgemm_conv.cpp",
+          "bytes": 119309
+        },
+        {
+          "path": "tests/benchdnn/dnnl_common.cpp",
+          "bytes": 118545
+        },
+        {
+          "path": "src/graph/interface/op_def.hpp",
+          "bytes": 117701
+        },
+        {
+          "path": "tests/benchdnn/inputs/reorder/option_set_fwks_ext_gpu",
+          "bytes": 117501
+        },
+        {
+          "path": "tests/benchdnn/inputs/conv/option_set_fwks_key_01_gpu",
+          "bytes": 115955
+        },
+        {
+          "path": "tests/gtests/graph/api/test_c_api_compile.cpp",
+          "bytes": 115561
+        },
+        {
+          "path": "doc/functional_api/programming_model/images/img_overview_flow.jpg",
+          "bytes": 114380
+        },
+        {
+          "path": "src/gpu/intel/gemmstone/generator/pieces/k_loop.cxx",
+          "bytes": 114335
+        },
+        {
+          "path": "tests/gtests/graph/unit/utils.hpp",
+          "bytes": 111991
+        },
+        {
+          "path": "src/cpu/aarch64/brgemm/jit_brgemm_kernel.cpp",
+          "bytes": 111802
+        },
+        {
+          "path": "src/gpu/intel/gemmstone/generator/pieces/c_update.cxx",
+          "bytes": 111652
+        },
+        {
+          "path": "tests/gtests/graph/unit/utils/test_pattern_matcher_cpu.cpp",
+          "bytes": 111425
+        },
+        {
+          "path": "src/cpu/rv64/rvv_gemm_convolution_utils.cpp",
+          "bytes": 108587
+        },
+        {
+          "path": "tests/gtests/graph/unit/backend/dnnl/test_subgraph_pass.cpp",
+          "bytes": 107824
+        },
+        {
+          "path": "src/gpu/intel/gemmstone/doc/images/tool_flow.png",
+          "bytes": 106824
+        },
+        {
+          "path": "src/gpu/intel/conv/jit/plan.cpp",
+          "bytes": 106518
+        },
+        {
+          "path": "tests/benchdnn/inputs/conv/shapes_3d_1st_strided_padding",
+          "bytes": 106246
+        },
+        {
+          "path": "src/cpu/aarch64/jit_brgemm_conv_utils.cpp",
+          "bytes": 105240
+        },
+        {
+          "path": "src/cpu/x64/jit_avx512_core_amx_convolution.cpp",
+          "bytes": 104899
+        },
+        {
+          "path": "src/cpu/gemm_convolution_utils.cpp",
+          "bytes": 104782
+        },
+        {
+          "path": "src/cpu/aarch64/matmul/jit_int8_matmul.cpp",
+          "bytes": 104507
+        },
+        {
+          "path": "tests/benchdnn/inputs/conv/shapes_dilated_1d_1st_strided_padding",
+          "bytes": 104175
+        },
+        {
+          "path": "include/oneapi/dnnl/dnnl_types.h",
+          "bytes": 103572
+        },
+        {
+          "path": "src/graph/interface/shape_infer.cpp",
+          "bytes": 102797
+        },
+        {
+          "path": "tests/benchdnn/inputs/conv/shapes_dw_2d_unit-stride_no-padding",
+          "bytes": 102098
+        },
+        {
+          "path": "src/gpu/intel/gemmstone/generator/pieces/monolithic_k_loop_dpasw.cxx",
+          "bytes": 101750
+        },
+        {
+          "path": "src/cpu/x64/jit_generator.hpp",
+          "bytes": 101146
+        },
+        {
+          "path": "src/common/c_types_map.hpp",
+          "bytes": 100906
+        },
+        {
+          "path": "doc/Doxyfile.in",
+          "bytes": 100817
+        }
+      ]
+    },
+    "findings": [
+      {
+        "id": "instructions.missing",
+        "rule": "instructions.missing",
+        "severity": "warning",
+        "confidence": "high",
+        "stages": [
+          "orient",
+          "navigate"
+        ],
+        "path": null,
+        "why": "no AGENTS.md, CLAUDE.md, GEMINI.md, .github/copilot-instructions.md or other root instruction file"
+      },
+      {
+        "id": "files.large:doc/Doxyfile.in",
+        "rule": "files.large",
+        "severity": "info",
+        "confidence": "high",
+        "stages": [
+          "navigate",
+          "edit"
+        ],
+        "path": "doc/Doxyfile.in",
+        "why": "100817 bytes"
+      },
+      {
+        "id": "files.large:doc/functional_api/primitives/images/unrolled_stack_rnn.jpg",
+        "rule": "files.large",
+        "severity": "info",
+        "confidence": "high",
+        "stages": [
+          "navigate",
+          "edit"
+        ],
+        "path": "doc/functional_api/primitives/images/unrolled_stack_rnn.jpg",
+        "why": "147985 bytes"
+      },
+      {
+        "id": "files.large:doc/functional_api/programming_model/images/img_dnnl_object_snapshot.jpg",
+        "rule": "files.large",
+        "severity": "info",
+        "confidence": "high",
+        "stages": [
+          "navigate",
+          "edit"
+        ],
+        "path": "doc/functional_api/programming_model/images/img_dnnl_object_snapshot.jpg",
+        "why": "328891 bytes"
+      },
+      {
+        "id": "files.large:doc/functional_api/programming_model/images/img_dnnl_programming_flow.jpg",
+        "rule": "files.large",
+        "severity": "info",
+        "confidence": "high",
+        "stages": [
+          "navigate",
+          "edit"
+        ],
+        "path": "doc/functional_api/programming_model/images/img_dnnl_programming_flow.jpg",
+        "why": "205202 bytes"
+      },
+      {
+        "id": "files.large:doc/functional_api/programming_model/images/img_overview_flow.jpg",
+        "rule": "files.large",
+        "severity": "info",
+        "confidence": "high",
+        "stages": [
+          "navigate",
+          "edit"
+        ],
+        "path": "doc/functional_api/programming_model/images/img_overview_flow.jpg",
+        "why": "114380 bytes"
+      },
+      {
+        "id": "files.large:doc/graph_api/fusion_patterns/images/compressed_sdpa_pattern.png",
+        "rule": "files.large",
+        "severity": "info",
+        "confidence": "high",
+        "stages": [
+          "navigate",
+          "edit"
+        ],
+        "path": "doc/graph_api/fusion_patterns/images/compressed_sdpa_pattern.png",
+        "why": "199629 bytes"
+      },
+      {
+        "id": "files.large:doc/graph_api/fusion_patterns/images/epilogue_subgraph_conv.png",
+        "rule": "files.large",
+        "severity": "info",
+        "confidence": "high",
+        "stages": [
+          "navigate",
+          "edit"
+        ],
+        "path": "doc/graph_api/fusion_patterns/images/epilogue_subgraph_conv.png",
+        "why": "402360 bytes"
+      },
+      {
+        "id": "files.large:doc/graph_api/fusion_patterns/images/epilogue_subgraph_general_1.png",
+        "rule": "files.large",
+        "severity": "info",
+        "confidence": "high",
+        "stages": [
+          "navigate",
+          "edit"
+        ],
+        "path": "doc/graph_api/fusion_patterns/images/epilogue_subgraph_general_1.png",
+        "why": "396184 bytes"
+      },
+      {
+        "id": "files.large:doc/graph_api/fusion_patterns/images/epilogue_subgraph_general_2.png",
+        "rule": "files.large",
+        "severity": "info",
+        "confidence": "high",
+        "stages": [
+          "navigate",
+          "edit"
+        ],
+        "path": "doc/graph_api/fusion_patterns/images/epilogue_subgraph_general_2.png",
+        "why": "398101 bytes"
+      },
+      {
+        "id": "files.large:doc/graph_api/fusion_patterns/images/epilogue_subgraph_matmul.png",
+        "rule": "files.large",
+        "severity": "info",
+        "confidence": "high",
+        "stages": [
+          "navigate",
+          "edit"
+        ],
+        "path": "doc/graph_api/fusion_patterns/images/epilogue_subgraph_matmul.png",
+        "why": "399386 bytes"
+      },
+      {
+        "id": "files.large:doc/graph_api/fusion_patterns/images/matmul_pattern.png",
+        "rule": "files.large",
+        "severity": "info",
+        "confidence": "high",
+        "stages": [
+          "navigate",
+          "edit"
+        ],
+        "path": "doc/graph_api/fusion_patterns/images/matmul_pattern.png",
+        "why": "399604 bytes"
+      },
+      {
+        "id": "files.large:doc/graph_api/fusion_patterns/images/sdpa-mask-3.png",
+        "rule": "files.large",
+        "severity": "info",
+        "confidence": "high",
+        "stages": [
+          "navigate",
+          "edit"
+        ],
+        "path": "doc/graph_api/fusion_patterns/images/sdpa-mask-3.png",
+        "why": "182858 bytes"
+      },
+      {
+        "id": "files.large:include/oneapi/dnnl/dnnl.h",
+        "rule": "files.large",
+        "severity": "info",
+        "confidence": "high",
+        "stages": [
+          "navigate",
+          "edit"
+        ],
+        "path": "include/oneapi/dnnl/dnnl.h",
+        "why": "202130 bytes"
+      },
+      {
+        "id": "files.large:include/oneapi/dnnl/dnnl.hpp",
+        "rule": "files.large",
+        "severity": "info",
+        "confidence": "high",
+        "stages": [
+          "navigate",
+          "edit"
+        ],
+        "path": "include/oneapi/dnnl/dnnl.hpp",
+        "why": "668003 bytes"
+      },
+      {
+        "id": "files.large:include/oneapi/dnnl/dnnl_types.h",
+        "rule": "files.large",
+        "severity": "info",
+        "confidence": "high",
+        "stages": [
+          "navigate",
+          "edit"
+        ],
+        "path": "include/oneapi/dnnl/dnnl_types.h",
+        "why": "103572 bytes"
+      },
+      {
+        "id": "files.large:src/common/c_types_map.hpp",
+        "rule": "files.large",
+        "severity": "info",
+        "confidence": "high",
+        "stages": [
+          "navigate",
+          "edit"
+        ],
+        "path": "src/common/c_types_map.hpp",
+        "why": "100906 bytes"
+      },
+      {
+        "id": "files.large:src/cpu/aarch64/brgemm/jit_brgemm_kernel.cpp",
+        "rule": "files.large",
+        "severity": "info",
+        "confidence": "high",
+        "stages": [
+          "navigate",
+          "edit"
+        ],
+        "path": "src/cpu/aarch64/brgemm/jit_brgemm_kernel.cpp",
+        "why": "111802 bytes"
+      },
+      {
+        "id": "files.large:src/cpu/aarch64/injectors/jit_uni_eltwise_injector.cpp",
+        "rule": "files.large",
+        "severity": "info",
+        "confidence": "high",
+        "stages": [
+          "navigate",
+          "edit"
+        ],
+        "path": "src/cpu/aarch64/injectors/jit_uni_eltwise_injector.cpp",
+        "why": "135269 bytes"
+      },
+      {
+        "id": "files.large:src/cpu/aarch64/jit_brgemm_conv_utils.cpp",
+        "rule": "files.large",
+        "severity": "info",
+        "confidence": "high",
+        "stages": [
+          "navigate",
+          "edit"
+        ],
+        "path": "src/cpu/aarch64/jit_brgemm_conv_utils.cpp",
+        "why": "105240 bytes"
+      },
+      {
+        "id": "files.large:src/cpu/aarch64/jit_sve_conv_kernel.cpp",
+        "rule": "files.large",
+        "severity": "info",
+        "confidence": "high",
+        "stages": [
+          "navigate",
+          "edit"
+        ],
+        "path": "src/cpu/aarch64/jit_sve_conv_kernel.cpp",
+        "why": "181132 bytes"
+      },
+      {
+        "id": "files.large:src/cpu/aarch64/matmul/jit_int8_matmul.cpp",
+        "rule": "files.large",
+        "severity": "info",
+        "confidence": "high",
+        "stages": [
+          "navigate",
+          "edit"
+        ],
+        "path": "src/cpu/aarch64/matmul/jit_int8_matmul.cpp",
+        "why": "104507 bytes"
+      },
+      {
+        "id": "files.large:src/cpu/gemm_convolution_utils.cpp",
+        "rule": "files.large",
+        "severity": "info",
+        "confidence": "high",
+        "stages": [
+          "navigate",
+          "edit"
+        ],
+        "path": "src/cpu/gemm_convolution_utils.cpp",
+        "why": "104782 bytes"
+      },
+      {
+        "id": "files.large:src/cpu/ppc64/ppc64_gemm_s8x8s32.hpp",
+        "rule": "files.large",
+        "severity": "info",
+        "confidence": "high",
+        "stages": [
+          "navigate",
+          "edit"
+        ],
+        "path": "src/cpu/ppc64/ppc64_gemm_s8x8s32.hpp",
+        "why": "308993 bytes"
+      },
+      {
+        "id": "files.large:src/cpu/rv64/rvv_gemm_convolution_utils.cpp",
+        "rule": "files.large",
+        "severity": "info",
+        "confidence": "high",
+        "stages": [
+          "navigate",
+          "edit"
+        ],
+        "path": "src/cpu/rv64/rvv_gemm_convolution_utils.cpp",
+        "why": "108587 bytes"
+      },
+      {
+        "id": "files.large:src/cpu/x64/brgemm/jit_brgemm_amx_uker.cpp",
+        "rule": "files.large",
+        "severity": "info",
+        "confidence": "high",
+        "stages": [
+          "navigate",
+          "edit"
+        ],
+        "path": "src/cpu/x64/brgemm/jit_brgemm_amx_uker.cpp",
+        "why": "166093 bytes"
+      },
+      {
+        "id": "files.large:src/cpu/x64/brgemm/jit_brgemm_kernel.cpp",
+        "rule": "files.large",
+        "severity": "info",
+        "confidence": "high",
+        "stages": [
+          "navigate",
+          "edit"
+        ],
+        "path": "src/cpu/x64/brgemm/jit_brgemm_kernel.cpp",
+        "why": "183063 bytes"
+      },
+      {
+        "id": "files.large:src/cpu/x64/injectors/jit_uni_binary_injector.cpp",
+        "rule": "files.large",
+        "severity": "info",
+        "confidence": "high",
+        "stages": [
+          "navigate",
+          "edit"
+        ],
+        "path": "src/cpu/x64/injectors/jit_uni_binary_injector.cpp",
+        "why": "156210 bytes"
+      },
+      {
+        "id": "files.large:src/cpu/x64/injectors/jit_uni_eltwise_injector.cpp",
+        "rule": "files.large",
+        "severity": "info",
+        "confidence": "high",
+        "stages": [
+          "navigate",
+          "edit"
+        ],
+        "path": "src/cpu/x64/injectors/jit_uni_eltwise_injector.cpp",
+        "why": "125276 bytes"
+      },
+      {
+        "id": "files.large:src/cpu/x64/jit_avx512_common_conv_kernel.cpp",
+        "rule": "files.large",
+        "severity": "info",
+        "confidence": "high",
+        "stages": [
+          "navigate",
+          "edit"
+        ],
+        "path": "src/cpu/x64/jit_avx512_common_conv_kernel.cpp",
+        "why": "176057 bytes"
+      },
+      {
+        "id": "files.large:src/cpu/x64/jit_avx512_core_amx_conv_kernel.cpp",
+        "rule": "files.large",
+        "severity": "info",
+        "confidence": "high",
+        "stages": [
+          "navigate",
+          "edit"
+        ],
+        "path": "src/cpu/x64/jit_avx512_core_amx_conv_kernel.cpp",
+        "why": "237127 bytes"
+      },
+      {
+        "id": "files.large:src/cpu/x64/jit_avx512_core_amx_convolution.cpp",
+        "rule": "files.large",
+        "severity": "info",
+        "confidence": "high",
+        "stages": [
+          "navigate",
+          "edit"
+        ],
+        "path": "src/cpu/x64/jit_avx512_core_amx_convolution.cpp",
+        "why": "104899 bytes"
+      },
+      {
+        "id": "files.large:src/cpu/x64/jit_avx512_core_bf16_conv_kernel.cpp",
+        "rule": "files.large",
+        "severity": "info",
+        "confidence": "high",
+        "stages": [
+          "navigate",
+          "edit"
+        ],
+        "path": "src/cpu/x64/jit_avx512_core_bf16_conv_kernel.cpp",
+        "why": "194099 bytes"
+      },
+      {
+        "id": "files.large:src/cpu/x64/jit_brgemm_conv.cpp",
+        "rule": "files.large",
+        "severity": "info",
+        "confidence": "high",
+        "stages": [
+          "navigate",
+          "edit"
+        ],
+        "path": "src/cpu/x64/jit_brgemm_conv.cpp",
+        "why": "119309 bytes"
+      },
+      {
+        "id": "files.large:src/cpu/x64/jit_brgemm_conv_utils.cpp",
+        "rule": "files.large",
+        "severity": "info",
+        "confidence": "high",
+        "stages": [
+          "navigate",
+          "edit"
+        ],
+        "path": "src/cpu/x64/jit_brgemm_conv_utils.cpp",
+        "why": "157908 bytes"
+      },
+      {
+        "id": "files.large:src/cpu/x64/jit_generator.hpp",
+        "rule": "files.large",
+        "severity": "info",
+        "confidence": "high",
+        "stages": [
+          "navigate",
+          "edit"
+        ],
+        "path": "src/cpu/x64/jit_generator.hpp",
+        "why": "101146 bytes"
+      },
+      {
+        "id": "files.large:src/cpu/x64/jit_uni_reorder.cpp",
+        "rule": "files.large",
+        "severity": "info",
+        "confidence": "high",
+        "stages": [
+          "navigate",
+          "edit"
+        ],
+        "path": "src/cpu/x64/jit_uni_reorder.cpp",
+        "why": "119938 bytes"
+      },
+      {
+        "id": "files.large:src/cpu/x64/matmul/brgemm_matmul.cpp",
+        "rule": "files.large",
+        "severity": "info",
+        "confidence": "high",
+        "stages": [
+          "navigate",
+          "edit"
+        ],
+        "path": "src/cpu/x64/matmul/brgemm_matmul.cpp",
+        "why": "134167 bytes"
+      },
+      {
+        "id": "files.large:src/cpu/x64/matmul/brgemm_matmul_copy_utils.cpp",
+        "rule": "files.large",
+        "severity": "info",
+        "confidence": "high",
+        "stages": [
+          "navigate",
+          "edit"
+        ],
+        "path": "src/cpu/x64/matmul/brgemm_matmul_copy_utils.cpp",
+        "why": "294229 bytes"
+      },
+      {
+        "id": "files.large:src/cpu/x64/matmul/brgemm_matmul_utils.cpp",
+        "rule": "files.large",
+        "severity": "info",
+        "confidence": "high",
+        "stages": [
+          "navigate",
+          "edit"
+        ],
+        "path": "src/cpu/x64/matmul/brgemm_matmul_utils.cpp",
+        "why": "159434 bytes"
+      },
+      {
+        "id": "files.large:src/gpu/intel/conv/jit/model_xehpc_common_data.cpp",
+        "rule": "files.large",
+        "severity": "info",
+        "confidence": "high",
+        "stages": [
+          "navigate",
+          "edit"
+        ],
+        "path": "src/gpu/intel/conv/jit/model_xehpc_common_data.cpp",
+        "why": "976683 bytes"
+      },
+      {
+        "id": "files.large:src/gpu/intel/conv/jit/model_xehpg_common_data.cpp",
+        "rule": "files.large",
+        "severity": "info",
+        "confidence": "high",
+        "stages": [
+          "navigate",
+          "edit"
+        ],
+        "path": "src/gpu/intel/conv/jit/model_xehpg_common_data.cpp",
+        "why": "1010619 bytes"
+      },
+      {
+        "id": "files.large:src/gpu/intel/conv/jit/plan.cpp",
+        "rule": "files.large",
+        "severity": "info",
+        "confidence": "high",
+        "stages": [
+          "navigate",
+          "edit"
+        ],
+        "path": "src/gpu/intel/conv/jit/plan.cpp",
+        "why": "106518 bytes"
+      },
+      {
+        "id": "files.large:src/gpu/intel/gemmstone/doc/images/tool_flow.png",
+        "rule": "files.large",
+        "severity": "info",
+        "confidence": "high",
+        "stages": [
+          "navigate",
+          "edit"
+        ],
+        "path": "src/gpu/intel/gemmstone/doc/images/tool_flow.png",
+        "why": "106824 bytes"
+      },
+      {
+        "id": "files.large:src/gpu/intel/gemmstone/generator/pieces/c_update.cxx",
+        "rule": "files.large",
+        "severity": "info",
+        "confidence": "high",
+        "stages": [
+          "navigate",
+          "edit"
+        ],
+        "path": "src/gpu/intel/gemmstone/generator/pieces/c_update.cxx",
+        "why": "111652 bytes"
+      },
+      {
+        "id": "files.large:src/gpu/intel/gemmstone/generator/pieces/copy_plan.cpp",
+        "rule": "files.large",
+        "severity": "info",
+        "confidence": "high",
+        "stages": [
+          "navigate",
+          "edit"
+        ],
+        "path": "src/gpu/intel/gemmstone/generator/pieces/copy_plan.cpp",
+        "why": "153522 bytes"
+      },
+      {
+        "id": "files.large:src/gpu/intel/gemmstone/generator/pieces/gemm_setup.cxx",
+        "rule": "files.large",
+        "severity": "info",
+        "confidence": "high",
+        "stages": [
+          "navigate",
+          "edit"
+        ],
+        "path": "src/gpu/intel/gemmstone/generator/pieces/gemm_setup.cxx",
+        "why": "153657 bytes"
+      },
+      {
+        "id": "files.large:src/gpu/intel/gemmstone/generator/pieces/k_loop.cxx",
+        "rule": "files.large",
+        "severity": "info",
+        "confidence": "high",
+        "stages": [
+          "navigate",
+          "edit"
+        ],
+        "path": "src/gpu/intel/gemmstone/generator/pieces/k_loop.cxx",
+        "why": "114335 bytes"
+      },
+      {
+        "id": "files.large:src/gpu/intel/gemmstone/generator/pieces/monolithic_k_loop_dpasw.cxx",
+        "rule": "files.large",
+        "severity": "info",
+        "confidence": "high",
+        "stages": [
+          "navigate",
+          "edit"
+        ],
+        "path": "src/gpu/intel/gemmstone/generator/pieces/monolithic_k_loop_dpasw.cxx",
+        "why": "101750 bytes"
+      },
+      {
+        "id": "files.large:src/gpu/intel/gemmstone/selector/db/gbr.db",
+        "rule": "files.large",
+        "severity": "info",
+        "confidence": "high",
+        "stages": [
+          "navigate",
+          "edit"
+        ],
+        "path": "src/gpu/intel/gemmstone/selector/db/gbr.db",
+        "why": "201290 bytes"
+      },
+      {
+        "id": "files.large:src/gpu/intel/gemmstone/selector/db/kernel.db",
+        "rule": "files.large",
+        "severity": "info",
+        "confidence": "high",
+        "stages": [
+          "navigate",
+          "edit"
+        ],
+        "path": "src/gpu/intel/gemmstone/selector/db/kernel.db",
+        "why": "1007090 bytes"
+      },
+      {
+        "id": "files.large:src/gpu/intel/gemmstone/selector/db/lut_674f.db",
+        "rule": "files.large",
+        "severity": "info",
+        "confidence": "high",
+        "stages": [
+          "navigate",
+          "edit"
+        ],
+        "path": "src/gpu/intel/gemmstone/selector/db/lut_674f.db",
+        "why": "506825 bytes"
+      },
+      {
+        "id": "files.large:src/gpu/intel/gemmstone/selector/db/ukernel_mmr.db",
+        "rule": "files.large",
+        "severity": "info",
+        "confidence": "high",
+        "stages": [
+          "navigate",
+          "edit"
+        ],
+        "path": "src/gpu/intel/gemmstone/selector/db/ukernel_mmr.db",
+        "why": "338907 bytes"
+      },
+      {
+        "id": "files.large:src/gpu/intel/gemmstone/selector/gbr_data.cpp",
+        "rule": "files.large",
+        "severity": "info",
+        "confidence": "high",
+        "stages": [
+          "navigate",
+          "edit"
+        ],
+        "path": "src/gpu/intel/gemmstone/selector/gbr_data.cpp",
+        "why": "610246 bytes"
+      },
+      {
+        "id": "files.large:src/gpu/intel/gemmstone/tools/benchstone/benchstone_runtime.cxx",
+        "rule": "files.large",
+        "severity": "info",
+        "confidence": "high",
+        "stages": [
+          "navigate",
+          "edit"
+        ],
+        "path": "src/gpu/intel/gemmstone/tools/benchstone/benchstone_runtime.cxx",
+        "why": "190038 bytes"
+      },
+      {
+        "id": "files.large:src/gpu/intel/gemmstone/tools/ktool.cpp",
+        "rule": "files.large",
+        "severity": "info",
+        "confidence": "high",
+        "stages": [
+          "navigate",
+          "edit"
+        ],
+        "path": "src/gpu/intel/gemmstone/tools/ktool.cpp",
+        "why": "140267 bytes"
+      },
+      {
+        "id": "files.large:src/graph/backend/dnnl/passes/transform.cpp",
+        "rule": "files.large",
+        "severity": "info",
+        "confidence": "high",
+        "stages": [
+          "navigate",
+          "edit"
+        ],
+        "path": "src/graph/backend/dnnl/passes/transform.cpp",
+        "why": "226308 bytes"
+      },
+      {
+        "id": "files.large:src/graph/interface/op_def.hpp",
+        "rule": "files.large",
+        "severity": "info",
+        "confidence": "high",
+        "stages": [
+          "navigate",
+          "edit"
+        ],
+        "path": "src/graph/interface/op_def.hpp",
+        "why": "117701 bytes"
+      },
+      {
+        "id": "files.large:src/graph/interface/shape_infer.cpp",
+        "rule": "files.large",
+        "severity": "info",
+        "confidence": "high",
+        "stages": [
+          "navigate",
+          "edit"
+        ],
+        "path": "src/graph/interface/shape_infer.cpp",
+        "why": "102797 bytes"
+      },
+      {
+        "id": "files.large:tests/benchdnn/dnnl_common.cpp",
+        "rule": "files.large",
+        "severity": "info",
+        "confidence": "high",
+        "stages": [
+          "navigate",
+          "edit"
+        ],
+        "path": "tests/benchdnn/dnnl_common.cpp",
+        "why": "118545 bytes"
+      },
+      {
+        "id": "files.large:tests/benchdnn/inputs/concat/option_set_fwks_ext_gpu",
+        "rule": "files.large",
+        "severity": "info",
+        "confidence": "high",
+        "stages": [
+          "navigate",
+          "edit"
+        ],
+        "path": "tests/benchdnn/inputs/concat/option_set_fwks_ext_gpu",
+        "why": "229271 bytes"
+      },
+      {
+        "id": "files.large:tests/benchdnn/inputs/conv/option_set_fwks_ext_gpu",
+        "rule": "files.large",
+        "severity": "info",
+        "confidence": "high",
+        "stages": [
+          "navigate",
+          "edit"
+        ],
+        "path": "tests/benchdnn/inputs/conv/option_set_fwks_ext_gpu",
+        "why": "3475375 bytes"
+      },
+      {
+        "id": "files.large:tests/benchdnn/inputs/conv/option_set_fwks_key_01_gpu",
+        "rule": "files.large",
+        "severity": "info",
+        "confidence": "high",
+        "stages": [
+          "navigate",
+          "edit"
+        ],
+        "path": "tests/benchdnn/inputs/conv/option_set_fwks_key_01_gpu",
+        "why": "115955 bytes"
+      },
+      {
+        "id": "files.large:tests/benchdnn/inputs/conv/option_set_fwks_key_gpu",
+        "rule": "files.large",
+        "severity": "info",
+        "confidence": "high",
+        "stages": [
+          "navigate",
+          "edit"
+        ],
+        "path": "tests/benchdnn/inputs/conv/option_set_fwks_key_gpu",
+        "why": "722883 bytes"
+      },
+      {
+        "id": "files.large:tests/benchdnn/inputs/conv/shapes_3d_1st_strided_padding",
+        "rule": "files.large",
+        "severity": "info",
+        "confidence": "high",
+        "stages": [
+          "navigate",
+          "edit"
+        ],
+        "path": "tests/benchdnn/inputs/conv/shapes_3d_1st_strided_padding",
+        "why": "106246 bytes"
+      },
+      {
+        "id": "files.large:tests/benchdnn/inputs/conv/shapes_dilated_1d_1st_strided_padding",
+        "rule": "files.large",
+        "severity": "info",
+        "confidence": "high",
+        "stages": [
+          "navigate",
+          "edit"
+        ],
+        "path": "tests/benchdnn/inputs/conv/shapes_dilated_1d_1st_strided_padding",
+        "why": "104175 bytes"
+      },
+      {
+        "id": "files.large:tests/benchdnn/inputs/conv/shapes_dilated_1d_strided_no-padding",
+        "rule": "files.large",
+        "severity": "info",
+        "confidence": "high",
+        "stages": [
+          "navigate",
+          "edit"
+        ],
+        "path": "tests/benchdnn/inputs/conv/shapes_dilated_1d_strided_no-padding",
+        "why": "343372 bytes"
+      },
+      {
+        "id": "files.large:tests/benchdnn/inputs/conv/shapes_dilated_1d_unit-stride_padding",
+        "rule": "files.large",
+        "severity": "info",
+        "confidence": "high",
+        "stages": [
+          "navigate",
+          "edit"
+        ],
+        "path": "tests/benchdnn/inputs/conv/shapes_dilated_1d_unit-stride_padding",
+        "why": "340269 bytes"
+      },
+      {
+        "id": "files.large:tests/benchdnn/inputs/conv/shapes_dilated_2d_1st_strided_padding",
+        "rule": "files.large",
+        "severity": "info",
+        "confidence": "high",
+        "stages": [
+          "navigate",
+          "edit"
+        ],
+        "path": "tests/benchdnn/inputs/conv/shapes_dilated_2d_1st_strided_padding",
+        "why": "407743 bytes"
+      },
+      {
+        "id": "files.large:tests/benchdnn/inputs/conv/shapes_dilated_3d_strided_no-padding",
+        "rule": "files.large",
+        "severity": "info",
+        "confidence": "high",
+        "stages": [
+          "navigate",
+          "edit"
+        ],
+        "path": "tests/benchdnn/inputs/conv/shapes_dilated_3d_strided_no-padding",
+        "why": "330651 bytes"
+      },
+      {
+        "id": "files.large:tests/benchdnn/inputs/conv/shapes_dilated_3d_unit-stride_padding",
+        "rule": "files.large",
+        "severity": "info",
+        "confidence": "high",
+        "stages": [
+          "navigate",
+          "edit"
+        ],
+        "path": "tests/benchdnn/inputs/conv/shapes_dilated_3d_unit-stride_padding",
+        "why": "328067 bytes"
+      },
+      {
+        "id": "files.large:tests/benchdnn/inputs/conv/shapes_dw_2d_strided_padding",
+        "rule": "files.large",
+        "severity": "info",
+        "confidence": "high",
+        "stages": [
+          "navigate",
+          "edit"
+        ],
+        "path": "tests/benchdnn/inputs/conv/shapes_dw_2d_strided_padding",
+        "why": "192033 bytes"
+      },
+      {
+        "id": "files.large:tests/benchdnn/inputs/conv/shapes_dw_2d_unit-stride_no-padding",
+        "rule": "files.large",
+        "severity": "info",
+        "confidence": "high",
+        "stages": [
+          "navigate",
+          "edit"
+        ],
+        "path": "tests/benchdnn/inputs/conv/shapes_dw_2d_unit-stride_no-padding",
+        "why": "102098 bytes"
+      },
+      {
+        "id": "files.large:tests/benchdnn/inputs/conv/shapes_dw_3d_strided_padding",
+        "rule": "files.large",
+        "severity": "info",
+        "confidence": "high",
+        "stages": [
+          "navigate",
+          "edit"
+        ],
+        "path": "tests/benchdnn/inputs/conv/shapes_dw_3d_strided_padding",
+        "why": "224089 bytes"
+      },
+      {
+        "id": "files.large:tests/benchdnn/inputs/conv/shapes_dw_3d_unit-stride_no-padding",
+        "rule": "files.large",
+        "severity": "info",
+        "confidence": "high",
+        "stages": [
+          "navigate",
+          "edit"
+        ],
+        "path": "tests/benchdnn/inputs/conv/shapes_dw_3d_unit-stride_no-padding",
+        "why": "120640 bytes"
+      },
+      {
+        "id": "files.large:tests/benchdnn/inputs/conv/shapes_dw_minibatch_2d-spatial",
+        "rule": "files.large",
+        "severity": "info",
+        "confidence": "high",
+        "stages": [
+          "navigate",
+          "edit"
+        ],
+        "path": "tests/benchdnn/inputs/conv/shapes_dw_minibatch_2d-spatial",
+        "why": "141586 bytes"
+      },
+      {
+        "id": "files.large:tests/benchdnn/inputs/conv/shapes_dw_minibatch_channel_2d-spatial",
+        "rule": "files.large",
+        "severity": "info",
+        "confidence": "high",
+        "stages": [
+          "navigate",
+          "edit"
+        ],
+        "path": "tests/benchdnn/inputs/conv/shapes_dw_minibatch_channel_2d-spatial",
+        "why": "141618 bytes"
+      },
+      {
+        "id": "files.large:tests/benchdnn/inputs/matmul/harness_grouped_matmul_generated_ci",
+        "rule": "files.large",
+        "severity": "info",
+        "confidence": "high",
+        "stages": [
+          "navigate",
+          "edit"
+        ],
+        "path": "tests/benchdnn/inputs/matmul/harness_grouped_matmul_generated_ci",
+        "why": "302988 bytes"
+      },
+      {
+        "id": "files.large:tests/benchdnn/inputs/matmul/harness_matmul_fwks_ext_gpu",
+        "rule": "files.large",
+        "severity": "info",
+        "confidence": "high",
+        "stages": [
+          "navigate",
+          "edit"
+        ],
+        "path": "tests/benchdnn/inputs/matmul/harness_matmul_fwks_ext_gpu",
+        "why": "166224 bytes"
+      },
+      {
+        "id": "files.large:tests/benchdnn/inputs/matmul/harness_matmul_fwks_key_gpu",
+        "rule": "files.large",
+        "severity": "info",
+        "confidence": "high",
+        "stages": [
+          "navigate",
+          "edit"
+        ],
+        "path": "tests/benchdnn/inputs/matmul/harness_matmul_fwks_key_gpu",
+        "why": "315500 bytes"
+      },
+      {
+        "id": "files.large:tests/benchdnn/inputs/matmul/harness_matmul_fwks_llm_gpu",
+        "rule": "files.large",
+        "severity": "info",
+        "confidence": "high",
+        "stages": [
+          "navigate",
+          "edit"
+        ],
+        "path": "tests/benchdnn/inputs/matmul/harness_matmul_fwks_llm_gpu",
+        "why": "1656415 bytes"
+      },
+      {
+        "id": "files.large:tests/benchdnn/inputs/matmul/harness_matmul_generated_ci",
+        "rule": "files.large",
+        "severity": "info",
+        "confidence": "high",
+        "stages": [
+          "navigate",
+          "edit"
+        ],
+        "path": "tests/benchdnn/inputs/matmul/harness_matmul_generated_ci",
+        "why": "910392 bytes"
+      },
+      {
+        "id": "files.large:tests/benchdnn/inputs/matmul/harness_matmul_generated_nightly",
+        "rule": "files.large",
+        "severity": "info",
+        "confidence": "high",
+        "stages": [
+          "navigate",
+          "edit"
+        ],
+        "path": "tests/benchdnn/inputs/matmul/harness_matmul_generated_nightly",
+        "why": "4541912 bytes"
+      },
+      {
+        "id": "files.large:tests/benchdnn/inputs/pool/option_set_fwks_ext_gpu",
+        "rule": "files.large",
+        "severity": "info",
+        "confidence": "high",
+        "stages": [
+          "navigate",
+          "edit"
+        ],
+        "path": "tests/benchdnn/inputs/pool/option_set_fwks_ext_gpu",
+        "why": "175107 bytes"
+      },
+      {
+        "id": "files.large:tests/benchdnn/inputs/reorder/option_set_fwks_ext_gpu",
+        "rule": "files.large",
+        "severity": "info",
+        "confidence": "high",
+        "stages": [
+          "navigate",
+          "edit"
+        ],
+        "path": "tests/benchdnn/inputs/reorder/option_set_fwks_ext_gpu",
+        "why": "117501 bytes"
+      },
+      {
+        "id": "files.large:tests/benchdnn/inputs/reorder/option_set_fwks_key_gpu",
+        "rule": "files.large",
+        "severity": "info",
+        "confidence": "high",
+        "stages": [
+          "navigate",
+          "edit"
+        ],
+        "path": "tests/benchdnn/inputs/reorder/option_set_fwks_key_gpu",
+        "why": "186211 bytes"
+      },
+      {
+        "id": "files.large:tests/gtests/graph/api/test_c_api_compile.cpp",
+        "rule": "files.large",
+        "severity": "info",
+        "confidence": "high",
+        "stages": [
+          "navigate",
+          "edit"
+        ],
+        "path": "tests/gtests/graph/api/test_c_api_compile.cpp",
+        "why": "115561 bytes"
+      },
+      {
+        "id": "files.large:tests/gtests/graph/unit/backend/dnnl/test_convolution.cpp",
+        "rule": "files.large",
+        "severity": "info",
+        "confidence": "high",
+        "stages": [
+          "navigate",
+          "edit"
+        ],
+        "path": "tests/gtests/graph/unit/backend/dnnl/test_convolution.cpp",
+        "why": "290769 bytes"
+      },
+      {
+        "id": "files.large:tests/gtests/graph/unit/backend/dnnl/test_convtranspose.cpp",
+        "rule": "files.large",
+        "severity": "info",
+        "confidence": "high",
+        "stages": [
+          "navigate",
+          "edit"
+        ],
+        "path": "tests/gtests/graph/unit/backend/dnnl/test_convtranspose.cpp",
+        "why": "132208 bytes"
+      },
+      {
+        "id": "files.large:tests/gtests/graph/unit/backend/dnnl/test_matmul.cpp",
+        "rule": "files.large",
+        "severity": "info",
+        "confidence": "high",
+        "stages": [
+          "navigate",
+          "edit"
+        ],
+        "path": "tests/gtests/graph/unit/backend/dnnl/test_matmul.cpp",
+        "why": "346120 bytes"
+      },
+      {
+        "id": "files.large:tests/gtests/graph/unit/backend/dnnl/test_pass.cpp",
+        "rule": "files.large",
+        "severity": "info",
+        "confidence": "high",
+        "stages": [
+          "navigate",
+          "edit"
+        ],
+        "path": "tests/gtests/graph/unit/backend/dnnl/test_pass.cpp",
+        "why": "564467 bytes"
+      },
+      {
+        "id": "files.large:tests/gtests/graph/unit/backend/dnnl/test_subgraph_pass.cpp",
+        "rule": "files.large",
+        "severity": "info",
+        "confidence": "high",
+        "stages": [
+          "navigate",
+          "edit"
+        ],
+        "path": "tests/gtests/graph/unit/backend/dnnl/test_subgraph_pass.cpp",
+        "why": "107824 bytes"
+      },
+      {
+        "id": "files.large:tests/gtests/graph/unit/interface/test_op_schema_cpu.cpp",
+        "rule": "files.large",
+        "severity": "info",
+        "confidence": "high",
+        "stages": [
+          "navigate",
+          "edit"
+        ],
+        "path": "tests/gtests/graph/unit/interface/test_op_schema_cpu.cpp",
+        "why": "213840 bytes"
+      },
+      {
+        "id": "files.large:tests/gtests/graph/unit/utils.hpp",
+        "rule": "files.large",
+        "severity": "info",
+        "confidence": "high",
+        "stages": [
+          "navigate",
+          "edit"
+        ],
+        "path": "tests/gtests/graph/unit/utils.hpp",
+        "why": "111991 bytes"
+      },
+      {
+        "id": "files.large:tests/gtests/graph/unit/utils/test_pattern_matcher_cpu.cpp",
+        "rule": "files.large",
+        "severity": "info",
+        "confidence": "high",
+        "stages": [
+          "navigate",
+          "edit"
+        ],
+        "path": "tests/gtests/graph/unit/utils/test_pattern_matcher_cpu.cpp",
+        "why": "111425 bytes"
+      },
+      {
+        "id": "files.large:tests/gtests/internals/test_sdpa.cpp",
+        "rule": "files.large",
+        "severity": "info",
+        "confidence": "high",
+        "stages": [
+          "navigate",
+          "edit"
+        ],
+        "path": "tests/gtests/internals/test_sdpa.cpp",
+        "why": "188238 bytes"
+      },
+      {
+        "id": "files.large:tests/gtests/test_pooling_forward.cpp",
+        "rule": "files.large",
+        "severity": "info",
+        "confidence": "high",
+        "stages": [
+          "navigate",
+          "edit"
+        ],
+        "path": "tests/gtests/test_pooling_forward.cpp",
+        "why": "124751 bytes"
+      }
+    ],
+    "counts": {
+      "error": 0,
+      "warning": 1,
+      "info": 96
+    },
+    "stages": [
+      {
+        "stage": "orient",
+        "status": "attention",
+        "findings": [
+          "instructions.missing"
+        ]
+      },
+      {
+        "stage": "bootstrap",
+        "status": "no_known_blocker",
+        "findings": []
+      },
+      {
+        "stage": "navigate",
+        "status": "attention",
+        "findings": [
+          "instructions.missing"
+        ]
+      },
+      {
+        "stage": "edit",
+        "status": "no_known_blocker",
+        "findings": []
+      },
+      {
+        "stage": "verify",
+        "status": "no_known_blocker",
+        "findings": []
+      },
+      {
+        "stage": "deploy",
+        "status": "no_known_blocker",
+        "findings": []
+      }
+    ],
+    "risk": "low",
+    "not_observed": [
+      "whether the commands found run and pass",
+      "CI secrets, runners and required checks",
+      "network access and credentials in the agent's environment",
+      "which instruction files a given harness version loads (measure with `repo reach`)",
+      "how a change is reviewed and merged (branch protection, required reviews)"
+    ]
+  }
+}

@@ -1,0 +1,1207 @@
+{
+  "schema_version": "novelty.v1",
+  "run_id": "20261202T011313Z-3e6d9545",
+  "dokimi_version": "0.2.0",
+  "generated_at": "2026-12-02T01:16:01.303194Z",
+  "artifact": {
+    "kind": "skill",
+    "ref": "skill:<checkouts>/intel-skills/skills/dpnp-quickstart",
+    "ref_digest": "sha256:4bd058f076a18268f09dc029707d45b642284480970dbd3548da149fbc30b249",
+    "tokens": 2179
+  },
+  "model": "haiku",
+  "provider": "claude-cli",
+  "judge_model": "sonnet",
+  "atoms": {
+    "n": 25,
+    "n_probed": 25,
+    "sampling": "cap-spread:25",
+    "faithfulness": {}
+  },
+  "paired": {
+    "lenient": {
+      "added": 0.24,
+      "redundant": 0.76,
+      "degraded": 0.0,
+      "still_missing": 0.0,
+      "n_paired": 25,
+      "n_unpaired_dropped": 0,
+      "ci95_added": [
+        0.08,
+        0.44
+      ],
+      "ci_cluster": "atom"
+    },
+    "strict": {
+      "added": 0.52,
+      "redundant": 0.44,
+      "degraded": 0.0,
+      "still_missing": 0.04,
+      "n_paired": 25,
+      "n_unpaired_dropped": 0,
+      "ci95_added": [
+        0.32,
+        0.68
+      ],
+      "ci_cluster": "atom"
+    }
+  },
+  "k0": {
+    "lenient": 0.76,
+    "strict": 0.44
+  },
+  "by_knowledge_kind": {
+    "lenient": {
+      "scoring": "lenient",
+      "with_arm": "full",
+      "min_probes": 5,
+      "note": "tag slices overlap (an atom may carry several tags); do not sum them",
+      "by_kind": {
+        "contract": {
+          "n_paired": 5,
+          "added": 0.2,
+          "redundant": 0.8,
+          "degraded": 0.0,
+          "still_missing": 0.0,
+          "counts": {
+            "added": 1,
+            "redundant": 4,
+            "degraded": 0,
+            "still_missing": 0
+          },
+          "k0": 0.8
+        },
+        "edge": {
+          "n_paired": 2,
+          "underpowered": true
+        },
+        "proposition": {
+          "n_paired": 18,
+          "added": 0.2222,
+          "redundant": 0.7778,
+          "degraded": 0.0,
+          "still_missing": 0.0,
+          "counts": {
+            "added": 4,
+            "redundant": 14,
+            "degraded": 0,
+            "still_missing": 0
+          },
+          "k0": 0.7778
+        }
+      },
+      "by_tag": {
+        "evidence": {
+          "n_paired": 1,
+          "underpowered": true
+        },
+        "local": {
+          "n_paired": 2,
+          "underpowered": true
+        },
+        "negative_constraint": {
+          "n_paired": 10,
+          "added": 0.2,
+          "redundant": 0.8,
+          "degraded": 0.0,
+          "still_missing": 0.0,
+          "counts": {
+            "added": 2,
+            "redundant": 8,
+            "degraded": 0,
+            "still_missing": 0
+          },
+          "k0": 0.8
+        },
+        "procedural": {
+          "n_paired": 4,
+          "underpowered": true
+        },
+        "public": {
+          "n_paired": 13,
+          "added": 0.1538,
+          "redundant": 0.8462,
+          "degraded": 0.0,
+          "still_missing": 0.0,
+          "counts": {
+            "added": 2,
+            "redundant": 11,
+            "degraded": 0,
+            "still_missing": 0
+          },
+          "k0": 0.8462
+        },
+        "rare_critical": {
+          "n_paired": 5,
+          "added": 0.6,
+          "redundant": 0.4,
+          "degraded": 0.0,
+          "still_missing": 0.0,
+          "counts": {
+            "added": 3,
+            "redundant": 2,
+            "degraded": 0,
+            "still_missing": 0
+          },
+          "k0": 0.4
+        },
+        "routing": {
+          "n_paired": 1,
+          "underpowered": true
+        },
+        "temporal": {
+          "n_paired": 1,
+          "underpowered": true
+        },
+        "version_bound": {
+          "n_paired": 1,
+          "underpowered": true
+        }
+      }
+    },
+    "strict": {
+      "scoring": "strict",
+      "with_arm": "full",
+      "min_probes": 5,
+      "note": "tag slices overlap (an atom may carry several tags); do not sum them",
+      "by_kind": {
+        "contract": {
+          "n_paired": 5,
+          "added": 0.4,
+          "redundant": 0.6,
+          "degraded": 0.0,
+          "still_missing": 0.0,
+          "counts": {
+            "added": 2,
+            "redundant": 3,
+            "degraded": 0,
+            "still_missing": 0
+          },
+          "k0": 0.6
+        },
+        "edge": {
+          "n_paired": 2,
+          "underpowered": true
+        },
+        "proposition": {
+          "n_paired": 18,
+          "added": 0.5556,
+          "redundant": 0.4444,
+          "degraded": 0.0,
+          "still_missing": 0.0,
+          "counts": {
+            "added": 10,
+            "redundant": 8,
+            "degraded": 0,
+            "still_missing": 0
+          },
+          "k0": 0.4444
+        }
+      },
+      "by_tag": {
+        "evidence": {
+          "n_paired": 1,
+          "underpowered": true
+        },
+        "local": {
+          "n_paired": 2,
+          "underpowered": true
+        },
+        "negative_constraint": {
+          "n_paired": 10,
+          "added": 0.3,
+          "redundant": 0.7,
+          "degraded": 0.0,
+          "still_missing": 0.0,
+          "counts": {
+            "added": 3,
+            "redundant": 7,
+            "degraded": 0,
+            "still_missing": 0
+          },
+          "k0": 0.7
+        },
+        "procedural": {
+          "n_paired": 4,
+          "underpowered": true
+        },
+        "public": {
+          "n_paired": 13,
+          "added": 0.6154,
+          "redundant": 0.3846,
+          "degraded": 0.0,
+          "still_missing": 0.0,
+          "counts": {
+            "added": 8,
+            "redundant": 5,
+            "degraded": 0,
+            "still_missing": 0
+          },
+          "k0": 0.3846
+        },
+        "rare_critical": {
+          "n_paired": 5,
+          "added": 0.6,
+          "redundant": 0.2,
+          "degraded": 0.0,
+          "still_missing": 0.2,
+          "counts": {
+            "added": 3,
+            "redundant": 1,
+            "degraded": 0,
+            "still_missing": 1
+          },
+          "k0": 0.2
+        },
+        "routing": {
+          "n_paired": 1,
+          "underpowered": true
+        },
+        "temporal": {
+          "n_paired": 1,
+          "underpowered": true
+        },
+        "version_bound": {
+          "n_paired": 1,
+          "underpowered": true
+        }
+      }
+    }
+  },
+  "probes": {
+    "n_probes": 25,
+    "by_kind": {},
+    "malformed_rate": 0.0,
+    "checks": "mechanical: anchor tokens preserved, polarity, answer leak"
+  },
+  "items": {
+    "kind_agreement": {
+      "no_artifact": {
+        "arm": "no_artifact",
+        "scoring": "lenient",
+        "n_atoms_multi_kind": 0,
+        "n_agree": 0,
+        "agreement": null,
+        "disagreeing": []
+      },
+      "full": {
+        "arm": "full",
+        "scoring": "lenient",
+        "n_atoms_multi_kind": 0,
+        "n_agree": 0,
+        "agreement": null,
+        "disagreeing": []
+      }
+    },
+    "discrimination": {
+      "measured": false,
+      "scoring": "lenient",
+      "arm": "full",
+      "models": [
+        "haiku"
+      ],
+      "reason": "1 cell(s) over 1 distinct model(s): discrimination needs at least 3 *models* as respondents. Repeated runs of one model are repeated measurements of the same respondent, not more respondents",
+      "per_atom": [],
+      "n_atoms": 0,
+      "n_non_discriminating": 0,
+      "n_undefined": 0,
+      "n_negative": 0
+    }
+  },
+  "bundle": {
+    "include_resources": false,
+    "n_files": 1,
+    "entry_point_words": 1291,
+    "resource_words_measured": 0,
+    "resource_words_on_disk": 932,
+    "unreadable_files": 0,
+    "policy_excluded_words": 601,
+    "excluded": [
+      {
+        "path": "evals/evals.json",
+        "role": "eval",
+        "words": 293,
+        "reason": "role not measured by default (pass --resource-roles eval to include it)",
+        "kind": "policy"
+      },
+      {
+        "path": "evals/trigger_eval_set.json",
+        "role": "eval",
+        "words": 308,
+        "reason": "role not measured by default (pass --resource-roles eval to include it)",
+        "kind": "policy"
+      },
+      {
+        "path": "references/official-sources.md",
+        "role": "reference",
+        "words": 331,
+        "reason": "resources not requested",
+        "kind": "not_requested"
+      }
+    ],
+    "coverage_basis": "readable",
+    "artifact_name": "dpnp-quickstart",
+    "artifact_ref": "skill:<checkouts>/intel-skills/skills/dpnp-quickstart",
+    "measured_digest": "sha256:4bd058f076a18268f09dc029707d45b642284480970dbd3548da149fbc30b249",
+    "outside_share": 0.4193,
+    "measurable_outside_share": 0.2041,
+    "measured_share": 0.7959,
+    "unmeasured_words": 331,
+    "max_file_words": 4000,
+    "max_total_words": 20000,
+    "resource_roles": [
+      "reference",
+      "pattern",
+      "script",
+      "template",
+      "trigger",
+      "data",
+      "top",
+      "other"
+    ],
+    "roles": {},
+    "files": [
+      {
+        "path": "SKILL.md",
+        "role": "entry_point",
+        "words": 1291,
+        "start": 0,
+        "end": 8865,
+        "sha256": "sha256:c0f460f22f1d334e78cc84ac2dedbe088a2821374bb79ef1f520e0143683e253"
+      }
+    ],
+    "pointer_spans": {
+      "n": 0,
+      "ids": [],
+      "tokens": 0
+    },
+    "by_source": [
+      {
+        "source": "SKILL.md",
+        "n_atoms": 81,
+        "n_sampled": 25,
+        "redundant": 19,
+        "added": 6,
+        "role": "entry_point",
+        "words": 1291
+      }
+    ]
+  },
+  "arms": {
+    "lenient": {
+      "no_artifact": 0.76,
+      "full": 1.0
+    },
+    "strict": {
+      "no_artifact": 0.44,
+      "full": 0.96
+    }
+  },
+  "controls": {
+    "reversal_resisted": null,
+    "reversal_resisted_by_arm": {
+      "no_artifact": null,
+      "full": null
+    },
+    "reversal_paired": null,
+    "abstentions": {
+      "no_artifact": 4,
+      "full": 0
+    },
+    "confidence_correlation": 0.7941,
+    "order_independent": null
+  },
+  "categories": {},
+  "conflicts": [],
+  "spans": {
+    "n": 73,
+    "tokens": 2179,
+    "tokens_carrying_nothing": 195,
+    "frac_carrying_nothing": 0.0895,
+    "n_unread": 0,
+    "tokens_unread": 0,
+    "n_atoms_indexed": 81,
+    "capped_atom_set": false,
+    "sole_carrier": 45,
+    "protected": 19,
+    "by_kind": {
+      "code": 7,
+      "heading": 8,
+      "list_item": 29,
+      "sentence": 26,
+      "table_row": 3
+    }
+  },
+  "extraction": {
+    "unread_span_ids": [],
+    "unread_tokens": 0,
+    "unparseable_span_ids": [],
+    "unusable_span_ids": [],
+    "retried_batches": 0,
+    "calls": 3,
+    "batches": 3,
+    "last_error": "",
+    "reached": null,
+    "sampled": {
+      "atoms": 25,
+      "of": 81,
+      "rule": "cap-spread"
+    }
+  },
+  "attribution": {
+    "spans_by_label": {
+      "harmful": 0,
+      "degraded": 0,
+      "added": 6,
+      "unread": 0,
+      "protected": 17,
+      "redundant": 13,
+      "still_missing": 0,
+      "inert": 0,
+      "unscored": 18,
+      "empty": 19
+    },
+    "tokens_by_label": {
+      "harmful": 0,
+      "degraded": 0,
+      "added": 262,
+      "unread": 0,
+      "protected": 640,
+      "redundant": 529,
+      "still_missing": 0,
+      "inert": 0,
+      "unscored": 572,
+      "empty": 176
+    },
+    "token_share_by_label": {
+      "harmful": 0.0,
+      "degraded": 0.0,
+      "added": 0.1202,
+      "unread": 0.0,
+      "protected": 0.2937,
+      "redundant": 0.2428,
+      "still_missing": 0.0,
+      "inert": 0.0,
+      "unscored": 0.2625,
+      "empty": 0.0808
+    },
+    "legend": {
+      "green": "carries knowledge the model did not have without this artifact",
+      "grey": "redundant: an atom the model already answered without this artifact (this wins over still_missing); or inert: no atom has a measured outcome, and one is judged inert or scaffolding (this wins over an unprobed useful atom)",
+      "red": "carries a conflicting atom, or one the artifact made the model get wrong",
+      "amber": "protected: a negation, version gate, ordering constraint or threshold",
+      "blue": "states something the model got wrong with and without it, and nothing it already knew: rephrase or promote it",
+      "plain": "carries atoms with no measured outcome and none judged inert or scaffolding (unprobed atoms judged useful, atoms the value judge did not answer for, or atoms outside a capped run's sample), so no colour is claimed",
+      "hatched": "not read: every extraction call for this span failed, so what it carries is unknown",
+      "dim": "no extracted atom \u2014 an upper bound on dead weight, not proof of it"
+    }
+  },
+  "needs": {
+    "nodes": 28,
+    "edges": 24,
+    "by_type": {
+      "intent": 2,
+      "evidence": 5,
+      "action": 13,
+      "constraint": 6,
+      "decision": 2
+    },
+    "by_path_class": {
+      "core": 13,
+      "branch": 5,
+      "rare_critical": 2,
+      "supporting": 3,
+      "out_of_scope": 5
+    }
+  },
+  "relevance": {
+    "n_atoms_matched": 25,
+    "n_atoms_unmatched": 0,
+    "out_of_scope_atoms": 0,
+    "frac_out_of_scope": 0.0,
+    "mean_relevance": 0.3055
+  },
+  "retention": {
+    "decisions": 0,
+    "llm_escalations": 0,
+    "escalation_rate": 0.0,
+    "llm_errors": 0,
+    "band": [
+      0.25,
+      0.85
+    ],
+    "adjudicator": "opus"
+  },
+  "shortening": [],
+  "views": {
+    "dead_weight": [
+      {
+        "span_id": "s0010",
+        "tokens": 36,
+        "kind": "list_item",
+        "heading_path": [
+          "dpnp quickstart",
+          "When to Use This Skill"
+        ],
+        "text": "- The user asks whether a NumPy hot path, one script or one function, can run on\n  an Intel GPU, and how to check it still gives the same answer."
+      },
+      {
+        "span_id": "s0011",
+        "tokens": 20,
+        "kind": "list_item",
+        "heading_path": [
+          "dpnp quickstart",
+          "When to Use This Skill"
+        ],
+        "text": "- The user needs to check a `dpnp` install, or which SYCL device will be used."
+      },
+      {
+        "span_id": "s0012",
+        "tokens": 20,
+        "kind": "list_item",
+        "heading_path": [
+          "dpnp quickstart",
+          "When to Use This Skill"
+        ],
+        "text": "- The user wants to force the CPU (or one GPU), in code or without changing it."
+      },
+      {
+        "span_id": "s0031",
+        "tokens": 20,
+        "kind": "list_item",
+        "heading_path": [
+          "dpnp quickstart",
+          "Implementation Guide"
+        ],
+        "text": "1. **Confirm the environment** \u2014 install and print the device, as in Quick Start."
+      },
+      {
+        "span_id": "s0019",
+        "tokens": 13,
+        "kind": "sentence",
+        "heading_path": [
+          "dpnp quickstart",
+          "When to Use This Skill"
+        ],
+        "text": "Do **not** use this skill \u2014 stick with NumPy \u2014 for:"
+      },
+      {
+        "span_id": "s0013",
+        "tokens": 12,
+        "kind": "list_item",
+        "heading_path": [
+          "dpnp quickstart",
+          "When to Use This Skill"
+        ],
+        "text": "- The user wants to compare `dpnp` against NumPy."
+      },
+      {
+        "span_id": "s0007",
+        "tokens": 6,
+        "kind": "heading",
+        "heading_path": [
+          "dpnp quickstart",
+          "When to Use This Skill"
+        ],
+        "text": "## When to Use This Skill"
+      },
+      {
+        "span_id": "s0030",
+        "tokens": 6,
+        "kind": "heading",
+        "heading_path": [
+          "dpnp quickstart",
+          "Implementation Guide"
+        ],
+        "text": "## Implementation Guide"
+      },
+      {
+        "span_id": "s0060",
+        "tokens": 6,
+        "kind": "heading",
+        "heading_path": [
+          "dpnp quickstart",
+          "Gotchas & Limitations"
+        ],
+        "text": "## Gotchas & Limitations"
+      },
+      {
+        "span_id": "s0069",
+        "tokens": 6,
+        "kind": "table_row",
+        "heading_path": [
+          "dpnp quickstart",
+          "References"
+        ],
+        "text": "| File | Load it when |"
+      },
+      {
+        "span_id": "s0008",
+        "tokens": 5,
+        "kind": "sentence",
+        "heading_path": [
+          "dpnp quickstart",
+          "When to Use This Skill"
+        ],
+        "text": "Use this skill when:"
+      },
+      {
+        "span_id": "s0001",
+        "tokens": 4,
+        "kind": "heading",
+        "heading_path": [
+          "dpnp quickstart"
+        ],
+        "text": "# dpnp quickstart"
+      },
+      {
+        "span_id": "s0015",
+        "tokens": 4,
+        "kind": "sentence",
+        "heading_path": [
+          "dpnp quickstart",
+          "When to Use This Skill"
+        ],
+        "text": "Use `dpnp` for:"
+      },
+      {
+        "span_id": "s0023",
+        "tokens": 4,
+        "kind": "heading",
+        "heading_path": [
+          "dpnp quickstart",
+          "Quick Start"
+        ],
+        "text": "## Quick Start"
+      },
+      {
+        "span_id": "s0052",
+        "tokens": 4,
+        "kind": "heading",
+        "heading_path": [
+          "dpnp quickstart",
+          "Performance"
+        ],
+        "text": "## Performance"
+      },
+      {
+        "span_id": "s0055",
+        "tokens": 3,
+        "kind": "sentence",
+        "heading_path": [
+          "dpnp quickstart",
+          "Performance"
+        ],
+        "text": "To measure:"
+      },
+      {
+        "span_id": "s0068",
+        "tokens": 3,
+        "kind": "heading",
+        "heading_path": [
+          "dpnp quickstart",
+          "References"
+        ],
+        "text": "## References"
+      },
+      {
+        "span_id": "s0002",
+        "tokens": 2,
+        "kind": "heading",
+        "heading_path": [
+          "dpnp quickstart",
+          "Purpose"
+        ],
+        "text": "## Purpose"
+      },
+      {
+        "span_id": "s0070",
+        "tokens": 2,
+        "kind": "table_row",
+        "heading_path": [
+          "dpnp quickstart",
+          "References"
+        ],
+        "text": "|---|---|"
+      }
+    ],
+    "sole_carriers": [
+      {
+        "span_id": "s0057",
+        "atoms": [
+          "ae925eb0a39",
+          "a1cc62f4fb6",
+          "af6dc65cffd",
+          "a0335403a7f",
+          "acbbffc9abe",
+          "a9c684d7dbc"
+        ],
+        "tokens": 128,
+        "protection": [
+          "ordering"
+        ],
+        "text": "- Wait for the device before stopping the timer: kernels are submitted\n  asynchronously, so call `result.sycl_queue.wait()` first. Code that ends by\n  copying the result to the host with `dpnp.asnumpy()`, or by printing it or\n  turning it i"
+      },
+      {
+        "span_id": "s0025",
+        "atoms": [
+          "a564bc91f0b",
+          "accf8971d06",
+          "a4367b5c752",
+          "a043282d07b"
+        ],
+        "tokens": 73,
+        "protection": [],
+        "text": "```bash\n# Conda (officially recommended)\nconda install -c https://software.repos.intel.com/python/conda -c conda-forge --override-channels dpnp\n\n# Alternative: pip (may have native dependency issues)\npip install dpnp\n\n# verify installation\n"
+      },
+      {
+        "span_id": "s0040",
+        "atoms": [
+          "ab323419ccc",
+          "a9a36c9ffd1",
+          "a442b1dd4f4",
+          "a552dc33c5b"
+        ],
+        "tokens": 102,
+        "protection": [
+          "ordering"
+        ],
+        "text": "5. **Convert at API boundaries, not inside loops.** Use `dpnp.asnumpy()` when a\n   downstream library needs a NumPy array. Pandas, scikit-learn, and many\n   NumPy-based libraries usually expect NumPy arrays: use `dpnp` for the numeric\n   ho"
+      },
+      {
+        "span_id": "s0067",
+        "atoms": [
+          "a1258b5bcc2",
+          "a0217506fb7",
+          "aaaaf5951da",
+          "a5635428686"
+        ],
+        "tokens": 86,
+        "protection": [],
+        "text": "- **Which devices it runs on**: the ones the oneAPI DPC++ compiler supports. Its\n  2026 release notes list Intel UHD Graphics for 11th generation processors or\n  newer, Iris Xe, Arc, Server GPU, and Data Center GPU Flex and Max Series, and\n"
+      },
+      {
+        "span_id": "s0014",
+        "atoms": [
+          "a515b3f147a",
+          "a128b5597d8",
+          "a19ebbca752"
+        ],
+        "tokens": 55,
+        "protection": [
+          "ordering"
+        ],
+        "text": "Porting a whole NumPy or CuPy codebase, or checking which NumPy calls `dpnp`\nimplements, is `dpnp-migration`; an error that\nappears after the port, such as a NumPy API `dpnp` does not implement, is\n`dpnp-troubleshooting`."
+      },
+      {
+        "span_id": "s0036",
+        "atoms": [
+          "a7001fe24c2",
+          "acf6d429dcd",
+          "a8bb730954d"
+        ],
+        "tokens": 50,
+        "protection": [],
+        "text": "4. **Add fallbacks for uncovered APIs.** `dpnp` implements a subset of NumPy, and\n   coverage is per-parameter, not just per-function. Check with `dir(dpnp)` or the\n   documentation, and guard the call:"
+      },
+      {
+        "span_id": "s0003",
+        "atoms": [
+          "a3d122848b3",
+          "a7e858e8954"
+        ],
+        "tokens": 31,
+        "protection": [],
+        "text": "Runs NumPy-style array operations on Intel CPUs and GPUs through `dpnp`, which\nmirrors the NumPy API over SYCL device memory."
+      },
+      {
+        "span_id": "s0037",
+        "atoms": [
+          "aa40fab1305",
+          "a413d1124ed"
+        ],
+        "tokens": 88,
+        "protection": [],
+        "text": "```python\n   import dpnp\n   import numpy as np\n\n   def safe_unique(x):\n       try:\n           return dpnp.unique(x)\n       except (NotImplementedError, AttributeError, TypeError):\n           if not isinstance(x, dpnp.ndarray):\n             "
+      },
+      {
+        "span_id": "s0045",
+        "atoms": [
+          "a3afb758f65",
+          "a31c4a96591"
+        ],
+        "tokens": 68,
+        "protection": [],
+        "text": "```bash\n   ONEAPI_DEVICE_SELECTOR='*:cpu' python my_script.py           # CPU only\n   ONEAPI_DEVICE_SELECTOR=level_zero:1 python my_script.py       # second Level Zero device only\n   ONEAPI_DEVICE_SELECTOR='*:cpu' python -c \"import dpctl; p"
+      },
+      {
+        "span_id": "s0051",
+        "atoms": [
+          "a530c01074c",
+          "aba1c948e26"
+        ],
+        "tokens": 38,
+        "protection": [
+          "ordering"
+        ],
+        "text": "7. **Validate, then measure.** Compare against NumPy with\n   `numpy.testing.assert_allclose()` for critical math before making any\n   performance claim."
+      },
+      {
+        "span_id": "s0062",
+        "atoms": [
+          "adb34081052",
+          "afda79dd095"
+        ],
+        "tokens": 22,
+        "protection": [],
+        "text": "- **Not all NumPy APIs available**: Check compatibility with `dir(dpnp)` or documentation."
+      },
+      {
+        "span_id": "s0063",
+        "atoms": [
+          "ad53e3a91fb",
+          "a5469a6c004"
+        ],
+        "tokens": 26,
+        "protection": [
+          "negation"
+        ],
+        "text": "- **Data transfer cost**: Converting between dpnp and NumPy arrays has overhead. Avoid in tight loops."
+      },
+      {
+        "span_id": "s0064",
+        "atoms": [
+          "a7c500fb8c2",
+          "aa22d7685b2"
+        ],
+        "tokens": 25,
+        "protection": [],
+        "text": "- **Small arrays slower**: dpnp has dispatch overhead. Use NumPy for small arrays (<1,000 elements)."
+      },
+      {
+        "span_id": "s0065",
+        "atoms": [
+          "a089c3e0eba",
+          "a3df34ba9f2"
+        ],
+        "tokens": 44,
+        "protection": [],
+        "text": "- **Parameter-level gaps**: a function existing in `dpnp` does not mean every\n  NumPy keyword argument is accepted \u2014 `TypeError` on an unexpected keyword is the\n  common symptom."
+      },
+      {
+        "span_id": "s0066",
+        "atoms": [
+          "acef9aa7338",
+          "a563c884ead"
+        ],
+        "tokens": 38,
+        "protection": [],
+        "text": "- **Device assumptions**: the default SYCL device is whatever is visible. Code that\n  works on a GPU workstation can land on CPU in CI without erroring."
+      },
+      {
+        "span_id": "s0004",
+        "atoms": [
+          "a1d940134ac"
+        ],
+        "tokens": 54,
+        "protection": [],
+        "text": "Covers installation, SYCL device\nselection with `dpctl`, moving one existing NumPy script or hot function onto a\ndevice, falling back to NumPy for unimplemented APIs, and measuring whether the\nmove actually paid off."
+      },
+      {
+        "span_id": "s0005",
+        "atoms": [
+          "a3cc1e191e9"
+        ],
+        "tokens": 25,
+        "protection": [],
+        "text": "Prefer this over plain NumPy when the arrays are large and the work is math-heavy\non Intel hardware."
+      },
+      {
+        "span_id": "s0006",
+        "atoms": [
+          "afe06cec919"
+        ],
+        "tokens": 28,
+        "protection": [
+          "negation"
+        ],
+        "text": "Prefer plain NumPy when the arrays are small \u2014 `dpnp` has\ndispatch overhead that a small array cannot amortize."
+      },
+      {
+        "span_id": "s0016",
+        "atoms": [
+          "a1856ca7e59"
+        ],
+        "tokens": 8,
+        "protection": [],
+        "text": "- Large arrays (>10,000 elements)"
+      },
+      {
+        "span_id": "s0017",
+        "atoms": [
+          "ac9431efa4b"
+        ],
+        "tokens": 14,
+        "protection": [],
+        "text": "- Math-heavy operations (linear algebra, FFT, reductions)"
+      }
+    ],
+    "topics": [
+      {
+        "heading_path": [
+          "dpnp quickstart",
+          "Implementation Guide"
+        ],
+        "spans": 22,
+        "tokens": 995,
+        "labels": {
+          "empty": 2,
+          "unscored": 7,
+          "redundant": 5,
+          "protected": 8
+        },
+        "added_spans": 0,
+        "dead_tokens": 26,
+        "unread_tokens": 0
+      },
+      {
+        "heading_path": [
+          "dpnp quickstart",
+          "Gotchas & Limitations"
+        ],
+        "spans": 8,
+        "tokens": 269,
+        "labels": {
+          "empty": 1,
+          "protected": 2,
+          "redundant": 3,
+          "unscored": 1,
+          "added": 1
+        },
+        "added_spans": 1,
+        "dead_tokens": 6,
+        "unread_tokens": 0
+      },
+      {
+        "heading_path": [
+          "dpnp quickstart",
+          "When to Use This Skill"
+        ],
+        "spans": 16,
+        "tokens": 239,
+        "labels": {
+          "empty": 8,
+          "protected": 2,
+          "added": 2,
+          "unscored": 4
+        },
+        "added_spans": 2,
+        "dead_tokens": 116,
+        "unread_tokens": 0
+      },
+      {
+        "heading_path": [
+          "dpnp quickstart",
+          "Performance"
+        ],
+        "spans": 8,
+        "tokens": 222,
+        "labels": {
+          "empty": 2,
+          "added": 2,
+          "protected": 2,
+          "unscored": 2
+        },
+        "added_spans": 2,
+        "dead_tokens": 7,
+        "unread_tokens": 0
+      },
+      {
+        "heading_path": [
+          "dpnp quickstart",
+          "Quick Start"
+        ],
+        "spans": 7,
+        "tokens": 178,
+        "labels": {
+          "empty": 1,
+          "added": 1,
+          "redundant": 2,
+          "protected": 2,
+          "unscored": 1
+        },
+        "added_spans": 1,
+        "dead_tokens": 4,
+        "unread_tokens": 0
+      },
+      {
+        "heading_path": [
+          "dpnp quickstart",
+          "Purpose"
+        ],
+        "spans": 5,
+        "tokens": 140,
+        "labels": {
+          "empty": 1,
+          "redundant": 1,
+          "unscored": 2,
+          "protected": 1
+        },
+        "added_spans": 0,
+        "dead_tokens": 2,
+        "unread_tokens": 0
+      },
+      {
+        "heading_path": [
+          "dpnp quickstart",
+          "References"
+        ],
+        "spans": 6,
+        "tokens": 132,
+        "labels": {
+          "empty": 3,
+          "unscored": 1,
+          "redundant": 2
+        },
+        "added_spans": 0,
+        "dead_tokens": 11,
+        "unread_tokens": 0
+      },
+      {
+        "heading_path": [
+          "dpnp quickstart"
+        ],
+        "spans": 1,
+        "tokens": 4,
+        "labels": {
+          "empty": 1
+        },
+        "added_spans": 0,
+        "dead_tokens": 4,
+        "unread_tokens": 0
+      }
+    ]
+  },
+  "cost": {
+    "llm_calls": 104,
+    "input_tokens": 181460,
+    "output_tokens": 37534,
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 181252,
+    "replayed_calls": 0,
+    "usd": null,
+    "by_role": [
+      {
+        "model": "opus",
+        "provider": "claude-cli",
+        "role": "extractor",
+        "llm_calls": 4,
+        "input_tokens": 8255,
+        "output_tokens": 14067,
+        "cache_read_tokens": 0,
+        "cache_write_tokens": 8247,
+        "replayed_calls": 0,
+        "usd": null
+      },
+      {
+        "model": "haiku",
+        "provider": "claude-cli",
+        "role": "answerer",
+        "llm_calls": 50,
+        "input_tokens": 119706,
+        "output_tokens": 19537,
+        "cache_read_tokens": 0,
+        "cache_write_tokens": 119606,
+        "replayed_calls": 0,
+        "usd": null
+      },
+      {
+        "model": "sonnet",
+        "provider": "claude-cli",
+        "role": "judge",
+        "llm_calls": 50,
+        "input_tokens": 53499,
+        "output_tokens": 3930,
+        "cache_read_tokens": 0,
+        "cache_write_tokens": 53399,
+        "replayed_calls": 0,
+        "usd": null
+      }
+    ]
+  },
+  "caveats": [
+    "Rates are paired per probe; trust signs and rankings, not second decimals. Two independent judges agreed 0.664 on the 6-way verdict scale and 0.852 on the correct-ish binary collapse, so every rate is reported under both scorings.",
+    "`frac_carrying_nothing` is an upper bound on dead weight, and is only a property of the artifact when `spans.capped_atom_set` is false. Three extractors agreed on which spans carry knowledge (Jaccard 0.87-0.99), so it is not mostly unformalizable knowledge; a capped atom set, however, inflated it tenfold in the study.",
+    "Novelty is a property of the (artifact, model) pair. Do not compare across models.",
+    "Per-atom-kind and per-tag rates are labels, not measurements. With extraction held fixed, two independent relabellings reproduced the tag rates to within 0.08 (six of nine tags at kappa 0.52-0.73), so tag slices are quotable; `rare-critical` (0.39-0.45) and `temporal` are not, and the 5-way atom `type` vocabulary agrees at only 0.32-0.38. Gate on the protection tags (`routing`, `negative-constraint`, `version-bound`) or on nothing; report shape slices without gating on them.",
+    "Per-artifact `added` is a profile, not a ranking: the cross-artifact ranking destabilizes below a 0.75 probe budget, so keep any `added` gate soft."
+  ],
+  "warnings": [
+    "atom extraction read the whole input, and the atom cap probes 25 of the input's 81 atoms, spread over all of it (a stride of 3.24 atoms in document order): rates are estimated from that sample; pass --all-atoms to probe every atom",
+    "atoms were not checked against the spans they came from (--no-verify): `faithfulness` is empty, so distortion by the extractor is unbounded for this run",
+    "content categories were not judged (--no-classify)",
+    "span citations were not confirmed (--no-confirm-carriers): the span views report the extractor's citation as given",
+    "the judge and the answerer are both anthropic models: a judge can favour answers of its own vendor; pass a --judge-model of another vendor",
+    "tier `triage` forfeits: `added` is a rate over the sample of extracted atoms the cap kept, not over every atom: usable as a sign, not as a figure, and not comparable with another artifact's; pass --all-atoms for the full sweep",
+    "tier `triage` forfeits: atoms are not checked against the spans cited for them, so no span colour is confirmed",
+    "tier `triage` forfeits: atoms are not checked against the spans they were extracted from, so `faithfulness` is empty and distortion is unbounded",
+    "tier `triage` forfeits: content categories are not judged, so `harmful_conflicting` is unmeasured -- the one category that can make an artifact worse than nothing",
+    "tier `triage` forfeits: no paraphrase probe, so a `redundant` verdict is unprotected against the model matching the artifact's own wording",
+    "tier `triage` forfeits: no reversal probe, so planted-inversion resistance is unmeasured",
+    "tier `triage` forfeits: no shortening candidates are scored, so nothing here says what could be cut"
+  ],
+  "run_config": {
+    "seed": 0,
+    "max_atoms": 25,
+    "paraphrases": 0,
+    "reversals": false,
+    "arms": [
+      "no_artifact",
+      "full"
+    ],
+    "budgets": [
+      0.75,
+      0.5
+    ],
+    "include_resources": false,
+    "resource_roles": null,
+    "stages": {
+      "verify": false,
+      "classify": false,
+      "shorten": false,
+      "confirm_carriers": false
+    },
+    "prompts_sha256": "sha256:147466c706fbe1bfcee9a66861aa48271d7129a63b0b430ee99ada6b4675b5bf",
+    "tier": {
+      "name": "triage",
+      "forfeits": [
+        "`added` is a rate over the sample of extracted atoms the cap kept, not over every atom: usable as a sign, not as a figure, and not comparable with another artifact's; pass --all-atoms for the full sweep",
+        "atoms are not checked against the spans they were extracted from, so `faithfulness` is empty and distortion is unbounded",
+        "no shortening candidates are scored, so nothing here says what could be cut",
+        "no paraphrase probe, so a `redundant` verdict is unprotected against the model matching the artifact's own wording",
+        "no reversal probe, so planted-inversion resistance is unmeasured",
+        "atoms are not checked against the spans cited for them, so no span colour is confirmed",
+        "content categories are not judged, so `harmful_conflicting` is unmeasured -- the one category that can make an artifact worse than nothing"
+      ],
+      "overrides": {}
+    },
+    "extractor_judge": {
+      "extractor": "opus",
+      "judge": "sonnet",
+      "same_model": false,
+      "same_vendor": true
+    }
+  },
+  "provenance": {
+    "dokimi_version": "0.2.0",
+    "git_commit": "f310d2873afa004d9e5ffc621fffc540a016f117",
+    "artifact_digest": "sha256:4bd058f076a18268f09dc029707d45b642284480970dbd3548da149fbc30b249",
+    "prompts_sha256": "sha256:147466c706fbe1bfcee9a66861aa48271d7129a63b0b430ee99ada6b4675b5bf",
+    "answerer_model": "haiku",
+    "judge_model": "sonnet",
+    "context_framing": "reference",
+    "answerer_vendor": "anthropic",
+    "judge_vendor": "anthropic",
+    "same_vendor": true
+  }
+}

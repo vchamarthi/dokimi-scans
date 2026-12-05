@@ -1,0 +1,9 @@
+usage: dokimi data schema [-h] {list,show} ...
+
+positional arguments:
+  {list,show}
+    list       List the schema kinds [free]
+    show       Print one schema kind as JSON [free]
+
+options:
+  -h, --help   show this help message and exit

@@ -1,0 +1,10 @@
+usage: dokimi docs compare [-h] --baseline FILE --candidate CANDIDATE
+                           [--spec SPEC] [--out OUT_JSON] [--out-md OUT_MD]
+
+options:
+  -h, --help            show this help message and exit
+  --baseline FILE       The snapshot to compare against (the baseline)
+  --candidate CANDIDATE
+  --spec SPEC           Spec file for regression thresholds
+  --out OUT_JSON
+  --out-md OUT_MD

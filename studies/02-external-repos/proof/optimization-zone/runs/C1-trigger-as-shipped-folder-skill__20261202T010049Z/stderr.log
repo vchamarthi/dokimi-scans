@@ -1,0 +1,7 @@
+amx-check: claude_code#1=vllm-xeon-cpu
+numa-pin: claude_code#1=vllm-xeon-cpu
+kv-cache-env: claude_code#1=vllm-xeon-cpu
+serve-llama: claude_code#1=vllm-xeon-cpu
+neg-cuda: claude_code#1=-
+neg-numpy: claude_code#1=-
+catalog skills Claude Code did not list: vllm-xeon-cpu

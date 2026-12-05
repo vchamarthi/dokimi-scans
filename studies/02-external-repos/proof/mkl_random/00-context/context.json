@@ -1,0 +1,139 @@
+{
+ "repo": "mkl_random",
+ "upstream": "IntelPython/mkl_random",
+ "pinned_sha": "9043cf89a148d0f6ca2dc404687743b874fa8b80",
+ "pinned_date": "2026-11-28T12:11:30+01:00",
+ "tracked_files": 118,
+ "top_extensions": [
+  [
+   ".py",
+   43
+  ],
+  [
+   ".md",
+   20
+  ],
+  [
+   ".rst",
+   17
+  ],
+  [
+   ".yml",
+   14
+  ],
+  [
+   "(none)",
+   7
+  ],
+  [
+   ".yaml",
+   3
+  ],
+  [
+   ".h",
+   3
+  ],
+  [
+   ".txt",
+   2
+  ],
+  [
+   ".bat",
+   2
+  ],
+  [
+   ".cpp",
+   2
+  ]
+ ],
+ "test_files": 10,
+ "ci_workflows": [
+  ".github/workflows/build-docs.yml",
+  ".github/workflows/build-with-clang.yml",
+  ".github/workflows/build-with-standard-clang.yml",
+  ".github/workflows/build_pip.yml",
+  ".github/workflows/coverity.yml",
+  ".github/workflows/intel-ci.yml",
+  ".github/workflows/openssf-scorecard.yml",
+  ".github/workflows/pre-commit.yml",
+  ".github/workflows/zizmor.yml"
+ ],
+ "build_files": [
+  "docs/Makefile",
+  "meson.build",
+  "pyproject.toml"
+ ],
+ "guidance_files": [
+  {
+   "path": ".github/AGENTS.md",
+   "bytes": 1926,
+   "sha256": "1c7464ef4502234348034b283e5df5ac22940f011539c53beb160711085277c7",
+   "is_symlink": false
+  },
+  {
+   "path": ".github/copilot-instructions.md",
+   "bytes": 1832,
+   "sha256": "ff33dd3804cd6b1d141b0c06e8dc9ff3383ac6cde4813cbdee43d86e6d6e98c7",
+   "is_symlink": false
+  },
+  {
+   "path": "AGENTS.md",
+   "bytes": 3474,
+   "sha256": "1dd4565fd46790c1f968883aff4f34f5a7b7a2ebc9a2ce7e74f4c4f9421c76e2",
+   "is_symlink": false
+  },
+  {
+   "path": "benchmarks/AGENTS.md",
+   "bytes": 997,
+   "sha256": "09969a9579c795149ba842a1206945226365dac8607958114a6ed49760921d7b",
+   "is_symlink": false
+  },
+  {
+   "path": "conda-recipe/AGENTS.md",
+   "bytes": 1011,
+   "sha256": "bfebc39b9dc000fbed7bff86196a8377e1be0b3bacf0caade0b5986ea94a61f6",
+   "is_symlink": false
+  },
+  {
+   "path": "docs/AGENTS.md",
+   "bytes": 701,
+   "sha256": "6865477d636b8e423c964937db2125cf4ac5e931715e9caedacff7aa4a90cd14",
+   "is_symlink": false
+  },
+  {
+   "path": "mkl_random/AGENTS.md",
+   "bytes": 2379,
+   "sha256": "d92ac653f5911e3c111d3fd34cd01a08bfabff2a6232e44c9bde56473e8c4a6f",
+   "is_symlink": false
+  },
+  {
+   "path": "mkl_random/interfaces/AGENTS.md",
+   "bytes": 645,
+   "sha256": "0686e59c1179a5674e9d9429c6ea2f9704701fb24adcee7edb488d9756b7bd82",
+   "is_symlink": false
+  },
+  {
+   "path": "mkl_random/src/AGENTS.md",
+   "bytes": 713,
+   "sha256": "df7bda9219aae2db221766e538f201a5f34caf62c198613cb5beb6e148806c71",
+   "is_symlink": false
+  },
+  {
+   "path": "mkl_random/tests/AGENTS.md",
+   "bytes": 1254,
+   "sha256": "ce1a31b0ae7c3650e2bc2210e2fc045974fc513545b8bdda0aea81a6487f164a",
+   "is_symlink": false
+  }
+ ],
+ "guidance_total_bytes": 14932,
+ "commits_since_2026-09-01": 256,
+ "ai_credited_commits": 3,
+ "reach_runs_per_harness": 17,
+ "free_check_exit_codes": {
+  "scan": 0,
+  "inspect": 0,
+  "budget": 0,
+  "reach-dryrun-claude": 0,
+  "reach-dryrun-codex": 0
+ }
+}

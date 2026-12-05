@@ -1,0 +1,457 @@
+{
+  "schema_version": "skill_coverage.v1",
+  "run_id": "20261202T005904Z-d4b4a7c2",
+  "dokimi_version": "0.2.0",
+  "skill": {
+    "path": "<checkouts>/uxl-skills/skills/uxl-onedpl/SKILL.md",
+    "name": "uxl-onedpl",
+    "sha256": "ba9aa5eae6cca11881bcf8043f855978f1e61df397890bf00e42e73b88f322ee"
+  },
+  "evals_root": "<checkouts>/uxl-skills/skills/uxl-onedpl",
+  "method": "llm_static_map",
+  "label": "candidate checks: LLM-estimated, not a verified coverage score",
+  "model": {
+    "model": "sonnet",
+    "provider": "claude-cli"
+  },
+  "requirements": [
+    {
+      "id": "trig-01",
+      "section": "triggers",
+      "text": "Activate for oneAPI DPC++ Library (oneDPL) work, including migrating C++ standard algorithms to oneDPL parallel algorithms.",
+      "covered": true,
+      "checks": [
+        "onedpl-porting"
+      ],
+      "units": [
+        "onedpl-porting"
+      ]
+    },
+    {
+      "id": "trig-02",
+      "section": "triggers",
+      "text": "Activate for questions about host or device execution policies, SYCL queues and devices, and device policy construction in oneDPL.",
+      "covered": true,
+      "checks": [
+        "onedpl-policy-choice"
+      ],
+      "units": [
+        "onedpl-policy-choice"
+      ]
+    },
+    {
+      "id": "trig-03",
+      "section": "triggers",
+      "text": "Activate for oneDPL iterator and data movement constraints, and parallel STL behavior.",
+      "covered": false,
+      "checks": [],
+      "units": []
+    },
+    {
+      "id": "trig-04",
+      "section": "triggers",
+      "text": "Activate for oneDPL backend selection through oneTBB, OpenMP or SYCL.",
+      "covered": false,
+      "checks": [],
+      "units": []
+    },
+    {
+      "id": "trig-05",
+      "section": "triggers",
+      "text": "Activate for CUDA or GPU device policy troubleshooting in oneDPL, and for algorithm correctness or performance validation.",
+      "covered": true,
+      "checks": [
+        "onedpl-device-sync"
+      ],
+      "units": [
+        "onedpl-device-sync"
+      ]
+    },
+    {
+      "id": "mh-01",
+      "section": "must_hold",
+      "text": "First decide whether the work should run on host parallel policies or SYCL device policies.",
+      "covered": true,
+      "checks": [
+        "onedpl-policy-choice"
+      ],
+      "units": [
+        "onedpl-policy-choice"
+      ]
+    },
+    {
+      "id": "mh-02",
+      "section": "must_hold",
+      "text": "Identify the algorithm, iterator category, data ownership, memory model, queue/device selection and required ordering before implementing.",
+      "covered": true,
+      "checks": [
+        "onedpl-device-sync",
+        "onedpl-policy-choice"
+      ],
+      "units": [
+        "onedpl-device-sync",
+        "onedpl-policy-choice"
+      ]
+    },
+    {
+      "id": "mh-03",
+      "section": "must_hold",
+      "text": "Check current docs or releases for exact algorithm and device support and known issues before promising portability.",
+      "covered": false,
+      "checks": [],
+      "units": []
+    },
+    {
+      "id": "mh-04",
+      "section": "must_hold",
+      "text": "Read existing tests and CMake configuration to learn the project's policy and backend conventions.",
+      "covered": false,
+      "checks": [],
+      "units": []
+    },
+    {
+      "id": "mh-05",
+      "section": "must_hold",
+      "text": "Use host policies when data is on the host and CPU parallelism suffices.",
+      "covered": true,
+      "checks": [
+        "onedpl-policy-choice"
+      ],
+      "units": [
+        "onedpl-policy-choice"
+      ]
+    },
+    {
+      "id": "mh-06",
+      "section": "must_hold",
+      "text": "Use device policies when the algorithm should run on a SYCL device and data movement is explicit or already managed.",
+      "covered": true,
+      "checks": [
+        "onedpl-policy-choice"
+      ],
+      "units": [
+        "onedpl-policy-choice"
+      ]
+    },
+    {
+      "id": "mh-07",
+      "section": "must_hold",
+      "text": "Construct policies from a known queue when the application already owns device selection and dependencies.",
+      "covered": true,
+      "checks": [
+        "onedpl-porting"
+      ],
+      "units": [
+        "onedpl-porting"
+      ]
+    },
+    {
+      "id": "mh-08",
+      "section": "must_hold",
+      "text": "Preserve the serial or standard-library contract first, including stability, ordering and exception expectations.",
+      "covered": true,
+      "checks": [
+        "onedpl-policy-choice",
+        "onedpl-porting",
+        "onedpl-stable-ordering"
+      ],
+      "units": [
+        "onedpl-policy-choice",
+        "onedpl-porting",
+        "onedpl-stable-ordering"
+      ]
+    },
+    {
+      "id": "mh-09",
+      "section": "must_hold",
+      "text": "Make data location and lifetime explicit: host memory, USM, buffers, or project wrapper types.",
+      "covered": true,
+      "checks": [
+        "onedpl-device-sync"
+      ],
+      "units": [
+        "onedpl-device-sync"
+      ]
+    },
+    {
+      "id": "mh-10",
+      "section": "must_hold",
+      "text": "Select includes and namespaces from the current oneDPL docs.",
+      "covered": false,
+      "checks": [],
+      "units": []
+    },
+    {
+      "id": "mh-11",
+      "section": "must_hold",
+      "text": "Add a small correctness test comparing results against serial std behavior.",
+      "covered": true,
+      "checks": [
+        "onedpl-policy-choice",
+        "onedpl-porting",
+        "onedpl-stable-ordering"
+      ],
+      "units": [
+        "onedpl-policy-choice",
+        "onedpl-porting",
+        "onedpl-stable-ordering"
+      ]
+    },
+    {
+      "id": "mh-12",
+      "section": "must_hold",
+      "text": "Add device-specific tests only when a suitable SYCL device exists in CI or the user's environment.",
+      "covered": false,
+      "checks": [],
+      "units": []
+    },
+    {
+      "id": "mh-13",
+      "section": "must_hold",
+      "text": "Benchmark only after correctness is established, and state data transfer and queue synchronization costs.",
+      "covered": true,
+      "checks": [
+        "onedpl-porting"
+      ],
+      "units": [
+        "onedpl-porting"
+      ]
+    },
+    {
+      "id": "mh-14",
+      "section": "must_hold",
+      "text": "Synchronize asynchronous device work before reading results on the host.",
+      "covered": true,
+      "checks": [
+        "onedpl-device-sync"
+      ],
+      "units": [
+        "onedpl-device-sync"
+      ]
+    },
+    {
+      "id": "mh-15",
+      "section": "must_hold",
+      "text": "Output must state the algorithm and execution policy used.",
+      "covered": false,
+      "checks": [],
+      "units": []
+    },
+    {
+      "id": "mh-16",
+      "section": "must_hold",
+      "text": "Output must state data location, iterator constraints and queue ownership.",
+      "covered": false,
+      "checks": [],
+      "units": []
+    },
+    {
+      "id": "mh-17",
+      "section": "must_hold",
+      "text": "Output must identify synchronization points.",
+      "covered": true,
+      "checks": [
+        "onedpl-device-sync"
+      ],
+      "units": [
+        "onedpl-device-sync"
+      ]
+    },
+    {
+      "id": "mh-18",
+      "section": "must_hold",
+      "text": "Output must include a serial/reference correctness test.",
+      "covered": true,
+      "checks": [
+        "onedpl-policy-choice",
+        "onedpl-porting",
+        "onedpl-stable-ordering"
+      ],
+      "units": [
+        "onedpl-policy-choice",
+        "onedpl-porting",
+        "onedpl-stable-ordering"
+      ]
+    },
+    {
+      "id": "mh-19",
+      "section": "must_hold",
+      "text": "Output must state device and backend assumptions.",
+      "covered": true,
+      "checks": [
+        "onedpl-policy-choice"
+      ],
+      "units": [
+        "onedpl-policy-choice"
+      ]
+    },
+    {
+      "id": "mh-20",
+      "section": "must_hold",
+      "text": "Consult the referenced official sources for execution policies, device policy construction and current release notes.",
+      "covered": false,
+      "checks": [],
+      "units": []
+    },
+    {
+      "id": "oos-01",
+      "section": "out_of_scope",
+      "text": "Do not require a SYCL-capable device for host-only work unless the project configuration already does.",
+      "covered": false,
+      "checks": [],
+      "units": []
+    },
+    {
+      "id": "fm-01",
+      "section": "failure_modes",
+      "text": "Do not use device algorithms with unsupported iterator categories or data access patterns.",
+      "covered": true,
+      "checks": [
+        "onedpl-porting"
+      ],
+      "units": [
+        "onedpl-porting"
+      ]
+    },
+    {
+      "id": "fm-02",
+      "section": "failure_modes",
+      "text": "Do not read device results on the host before asynchronous work is synchronized.",
+      "covered": true,
+      "checks": [
+        "onedpl-device-sync"
+      ],
+      "units": [
+        "onedpl-device-sync"
+      ]
+    },
+    {
+      "id": "fm-03",
+      "section": "failure_modes",
+      "text": "Do not assume stable ordering unless the chosen algorithm promises it.",
+      "covered": true,
+      "checks": [
+        "onedpl-stable-ordering"
+      ],
+      "units": [
+        "onedpl-stable-ordering"
+      ]
+    },
+    {
+      "id": "fm-04",
+      "section": "failure_modes",
+      "text": "Do not write device lambdas as if ordinary host C++ lambda rules apply; device lambda restrictions differ.",
+      "covered": true,
+      "checks": [
+        "onedpl-porting"
+      ],
+      "units": [
+        "onedpl-porting"
+      ]
+    },
+    {
+      "id": "fm-05",
+      "section": "failure_modes",
+      "text": "Do not recommend device execution for tiny ranges without noting transfer and launch overhead may make it slower.",
+      "covered": false,
+      "checks": [],
+      "units": []
+    }
+  ],
+  "candidate_checks": [
+    {
+      "id": "trig-03",
+      "section": "triggers",
+      "text": "Activate for oneDPL iterator and data movement constraints, and parallel STL behavior."
+    },
+    {
+      "id": "trig-04",
+      "section": "triggers",
+      "text": "Activate for oneDPL backend selection through oneTBB, OpenMP or SYCL."
+    },
+    {
+      "id": "mh-03",
+      "section": "must_hold",
+      "text": "Check current docs or releases for exact algorithm and device support and known issues before promising portability."
+    },
+    {
+      "id": "mh-04",
+      "section": "must_hold",
+      "text": "Read existing tests and CMake configuration to learn the project's policy and backend conventions."
+    },
+    {
+      "id": "mh-10",
+      "section": "must_hold",
+      "text": "Select includes and namespaces from the current oneDPL docs."
+    },
+    {
+      "id": "mh-12",
+      "section": "must_hold",
+      "text": "Add device-specific tests only when a suitable SYCL device exists in CI or the user's environment."
+    },
+    {
+      "id": "mh-15",
+      "section": "must_hold",
+      "text": "Output must state the algorithm and execution policy used."
+    },
+    {
+      "id": "mh-16",
+      "section": "must_hold",
+      "text": "Output must state data location, iterator constraints and queue ownership."
+    },
+    {
+      "id": "mh-20",
+      "section": "must_hold",
+      "text": "Consult the referenced official sources for execution policies, device policy construction and current release notes."
+    },
+    {
+      "id": "oos-01",
+      "section": "out_of_scope",
+      "text": "Do not require a SYCL-capable device for host-only work unless the project configuration already does."
+    },
+    {
+      "id": "fm-05",
+      "section": "failure_modes",
+      "text": "Do not recommend device execution for tiny ranges without noting transfer and launch overhead may make it slower."
+    }
+  ],
+  "summary": {
+    "requirements": 31,
+    "covered": 20,
+    "candidate_checks": 11,
+    "by_section": {
+      "triggers": {
+        "covered": 3,
+        "total": 5
+      },
+      "out_of_scope": {
+        "covered": 0,
+        "total": 1
+      },
+      "must_hold": {
+        "covered": 13,
+        "total": 20
+      },
+      "failure_modes": {
+        "covered": 4,
+        "total": 5
+      }
+    },
+    "checks": 4,
+    "requirements_dropped": 0,
+    "requirements_unusable": 0,
+    "check_names_dropped": 0
+  },
+  "cost": {
+    "model": "sonnet",
+    "provider": "claude-cli",
+    "role": "coverage",
+    "llm_calls": 2,
+    "input_tokens": 4672,
+    "output_tokens": 1858,
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 4668,
+    "replayed_calls": 0,
+    "usd": null
+  }
+}

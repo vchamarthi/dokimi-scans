@@ -1,0 +1,10 @@
+usage: dokimi tools [-h] {preference} ...
+
+positional arguments:
+  {preference}
+    preference  Two equal tools per request: how much a name, wording or
+                position moves the model's first-turn choice
+                (tool_preference.v1). One call per item and rep. [paid]
+
+options:
+  -h, --help    show this help message and exit

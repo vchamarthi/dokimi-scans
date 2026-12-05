@@ -1,0 +1,31 @@
+usage: dokimi repo inspect [-h] [--large-bytes LARGE_BYTES] [--index FILE]
+                           [--out OUT] [--json] [--fail-on {warn,fail}]
+                           [--cache-dir CACHE_DIR]
+                           source
+
+positional arguments:
+  source                Repository source: a local directory (read as it is;
+                        in a git working tree, files git ignores are left
+                        out), <dir>@<rev>, or <https-or-ssh-url>@<rev> (cloned
+                        bare into the cache)
+
+options:
+  -h, --help            show this help message and exit
+  --large-bytes LARGE_BYTES
+                        A file above this many bytes is reported as large
+                        (default: 100000, ~30k tokens)
+  --index FILE          A SCIP code index of the tree (built by scip-python,
+                        scip-clang, ...): adds the structure section (modules,
+                        reference fan-in, cross-tree bridges, name ambiguity).
+                        Read besides the tree; exit 2 when it cannot be read
+                        or none of its documents is a file of the tree
+  --out OUT             Write the repo_environment.v1 report to this file
+  --json                Print cli_output.v1 on stdout (the full report under
+                        data)
+  --fail-on {warn,fail}
+                        fail: exit 1 when any finding has severity error, the
+                        top severity; warn: also on severity warning (for a CI
+                        gate)
+  --cache-dir CACHE_DIR
+                        Clone cache directory (default: $DOKIMI_REPO_CACHE or
+                        ~/.cache/dokimi/repos)

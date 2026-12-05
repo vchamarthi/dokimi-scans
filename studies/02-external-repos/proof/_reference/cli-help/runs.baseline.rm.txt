@@ -1,0 +1,9 @@
+usage: dokimi runs baseline rm [-h] [--json] NAME
+
+positional arguments:
+  NAME        The baseline, as runs baseline list prints it
+
+options:
+  -h, --help  show this help message and exit
+  --json      Print cli_output.v1 on stdout (the baseline and the run it held
+              under data)

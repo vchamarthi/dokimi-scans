@@ -1,0 +1,1286 @@
+{
+  "schema_version": "cli_output.v1",
+  "kind": "repo inspect",
+  "run_id": "20261201T195652Z-5b23b69a",
+  "status": "complete",
+  "verdict": null,
+  "reason": null,
+  "error": null,
+  "summary": {
+    "dokimi_version": "0.2.0"
+  },
+  "subjects": [],
+  "artifacts": null,
+  "cost": {
+    "spent_usd": 0.0,
+    "cap_usd": null,
+    "remaining_usd": null,
+    "estimate_kind": null,
+    "calls": 0,
+    "priced": null
+  },
+  "limits": [],
+  "next": [
+    {
+      "argv": [
+        "dokimi",
+        "repo",
+        "budget",
+        "<checkouts>/oneDAL"
+      ],
+      "why": "Count the characters of guidance this source loads at the start of a session.",
+      "spends": false,
+      "est_usd": 0,
+      "kind": "sequence"
+    }
+  ],
+  "data": {
+    "schema_version": "repo_environment.v1",
+    "run_id": "20261201T195652Z-5b23b69a",
+    "dokimi_version": "0.2.0",
+    "repo": {
+      "tree": "<checkouts>/oneDAL",
+      "sha": null
+    },
+    "instructions": [
+      {
+        "path": ".ci/AGENTS.md",
+        "harnesses": [
+          "codex",
+          "github-copilot",
+          "cursor",
+          "windsurf",
+          "cline",
+          "generic"
+        ],
+        "scope": "path-specific",
+        "activation": "path-scoped",
+        "directory": ".ci",
+        "mode": null,
+        "legacy": false,
+        "local_private": false,
+        "size_bytes": 2973,
+        "notes": []
+      },
+      {
+        "path": ".github/AGENTS.md",
+        "harnesses": [
+          "codex",
+          "github-copilot",
+          "cursor",
+          "windsurf",
+          "cline",
+          "generic"
+        ],
+        "scope": "path-specific",
+        "activation": "path-scoped",
+        "directory": ".github",
+        "mode": null,
+        "legacy": false,
+        "local_private": false,
+        "size_bytes": 924,
+        "notes": []
+      },
+      {
+        "path": "AGENTS.md",
+        "harnesses": [
+          "codex",
+          "github-copilot",
+          "cursor",
+          "windsurf",
+          "cline",
+          "generic",
+          "claude-code"
+        ],
+        "scope": "root",
+        "activation": "always",
+        "directory": null,
+        "mode": null,
+        "legacy": false,
+        "local_private": false,
+        "size_bytes": 6211,
+        "notes": []
+      },
+      {
+        "path": "cpp/AGENTS.md",
+        "harnesses": [
+          "codex",
+          "github-copilot",
+          "cursor",
+          "windsurf",
+          "cline",
+          "generic"
+        ],
+        "scope": "path-specific",
+        "activation": "path-scoped",
+        "directory": "cpp",
+        "mode": null,
+        "legacy": false,
+        "local_private": false,
+        "size_bytes": 4781,
+        "notes": []
+      },
+      {
+        "path": "cpp/daal/AGENTS.md",
+        "harnesses": [
+          "codex",
+          "github-copilot",
+          "cursor",
+          "windsurf",
+          "cline",
+          "generic"
+        ],
+        "scope": "path-specific",
+        "activation": "path-scoped",
+        "directory": "cpp/daal",
+        "mode": null,
+        "legacy": false,
+        "local_private": false,
+        "size_bytes": 4305,
+        "notes": []
+      },
+      {
+        "path": "cpp/oneapi/AGENTS.md",
+        "harnesses": [
+          "codex",
+          "github-copilot",
+          "cursor",
+          "windsurf",
+          "cline",
+          "generic"
+        ],
+        "scope": "path-specific",
+        "activation": "path-scoped",
+        "directory": "cpp/oneapi",
+        "mode": null,
+        "legacy": false,
+        "local_private": false,
+        "size_bytes": 4451,
+        "notes": []
+      },
+      {
+        "path": "deploy/AGENTS.md",
+        "harnesses": [
+          "codex",
+          "github-copilot",
+          "cursor",
+          "windsurf",
+          "cline",
+          "generic"
+        ],
+        "scope": "path-specific",
+        "activation": "path-scoped",
+        "directory": "deploy",
+        "mode": null,
+        "legacy": false,
+        "local_private": false,
+        "size_bytes": 4413,
+        "notes": []
+      },
+      {
+        "path": "dev/AGENTS.md",
+        "harnesses": [
+          "codex",
+          "github-copilot",
+          "cursor",
+          "windsurf",
+          "cline",
+          "generic"
+        ],
+        "scope": "path-specific",
+        "activation": "path-scoped",
+        "directory": "dev",
+        "mode": null,
+        "legacy": false,
+        "local_private": false,
+        "size_bytes": 2170,
+        "notes": []
+      },
+      {
+        "path": "dev/bazel/AGENTS.md",
+        "harnesses": [
+          "codex",
+          "github-copilot",
+          "cursor",
+          "windsurf",
+          "cline",
+          "generic"
+        ],
+        "scope": "path-specific",
+        "activation": "path-scoped",
+        "directory": "dev/bazel",
+        "mode": null,
+        "legacy": false,
+        "local_private": false,
+        "size_bytes": 8110,
+        "notes": []
+      },
+      {
+        "path": "dev/make/AGENTS.md",
+        "harnesses": [
+          "codex",
+          "github-copilot",
+          "cursor",
+          "windsurf",
+          "cline",
+          "generic"
+        ],
+        "scope": "path-specific",
+        "activation": "path-scoped",
+        "directory": "dev/make",
+        "mode": null,
+        "legacy": false,
+        "local_private": false,
+        "size_bytes": 1006,
+        "notes": []
+      },
+      {
+        "path": "docs/AGENTS.md",
+        "harnesses": [
+          "codex",
+          "github-copilot",
+          "cursor",
+          "windsurf",
+          "cline",
+          "generic"
+        ],
+        "scope": "path-specific",
+        "activation": "path-scoped",
+        "directory": "docs",
+        "mode": null,
+        "legacy": false,
+        "local_private": false,
+        "size_bytes": 1284,
+        "notes": []
+      },
+      {
+        "path": "examples/AGENTS.md",
+        "harnesses": [
+          "codex",
+          "github-copilot",
+          "cursor",
+          "windsurf",
+          "cline",
+          "generic"
+        ],
+        "scope": "path-specific",
+        "activation": "path-scoped",
+        "directory": "examples",
+        "mode": null,
+        "legacy": false,
+        "local_private": false,
+        "size_bytes": 1572,
+        "notes": []
+      }
+    ],
+    "checks": [
+      {
+        "ecosystem": "cmake",
+        "kind": "build",
+        "basis": "toolchain",
+        "directory": ".",
+        "evidence": "examples/daal/cpp/CMakeLists.txt",
+        "name": null
+      },
+      {
+        "ecosystem": "bazel",
+        "kind": "build",
+        "basis": "toolchain",
+        "directory": ".",
+        "evidence": "MODULE.bazel",
+        "name": null
+      },
+      {
+        "ecosystem": "bazel",
+        "kind": "test",
+        "basis": "declared",
+        "directory": ".",
+        "evidence": "cpp/daal/BUILD",
+        "name": "*_test rule"
+      },
+      {
+        "ecosystem": "pre-commit",
+        "kind": "lint",
+        "basis": "declared",
+        "directory": ".",
+        "evidence": ".pre-commit-config.yaml",
+        "name": "buildifier"
+      },
+      {
+        "ecosystem": "pre-commit",
+        "kind": "lint",
+        "basis": "declared",
+        "directory": ".",
+        "evidence": ".pre-commit-config.yaml",
+        "name": "clang-format"
+      },
+      {
+        "ecosystem": "pre-commit",
+        "kind": "lint",
+        "basis": "declared",
+        "directory": ".",
+        "evidence": ".pre-commit-config.yaml",
+        "name": "editorconfig-checker"
+      },
+      {
+        "ecosystem": "pre-commit",
+        "kind": "lint",
+        "basis": "declared",
+        "directory": ".",
+        "evidence": ".pre-commit-config.yaml",
+        "name": "no-cpu-list-macros-in-per-cpu-tus"
+      },
+      {
+        "ecosystem": "pre-commit",
+        "kind": "lint",
+        "basis": "declared",
+        "directory": ".",
+        "evidence": ".pre-commit-config.yaml",
+        "name": "starlark-policy"
+      }
+    ],
+    "capabilities": [],
+    "scripts": [],
+    "hook_risks": [],
+    "files": {
+      "files": 4122,
+      "bytes": 45927336,
+      "generated": {
+        "files": 30,
+        "bytes": 64913
+      },
+      "minified": [],
+      "test_files": 272,
+      "large_threshold_bytes": 100000,
+      "large": [
+        {
+          "path": "data/qr.csv",
+          "bytes": 2704958
+        },
+        {
+          "path": "data/svd.csv",
+          "bytes": 2704958
+        },
+        {
+          "path": "data/dbscan_dense.csv",
+          "bytes": 2117973
+        },
+        {
+          "path": "docs/dalapi/doxypy/parser/compound.py",
+          "bytes": 1976538
+        },
+        {
+          "path": "data/kmeans_csr_train_data.csv",
+          "bytes": 658980
+        },
+        {
+          "path": "data/kmeans_csr.csv",
+          "bytes": 593725
+        },
+        {
+          "path": "data/binary_cls_train.csv",
+          "bytes": 582986
+        },
+        {
+          "path": "data/kmeans_init_dense.csv",
+          "bytes": 548828
+        },
+        {
+          "path": "data/kmeans_dense_train_data.csv",
+          "bytes": 525079
+        },
+        {
+          "path": "data/knn_regression_train_data.csv",
+          "bytes": 510049
+        },
+        {
+          "path": "data/df_classification_train_data.csv",
+          "bytes": 509342
+        },
+        {
+          "path": "data/k_nearest_neighbors_train_data.csv",
+          "bytes": 471038
+        },
+        {
+          "path": "docs/source/daal/algorithms/kmeans/images/kmeans-distributed-init-parallelPlus-methods.png",
+          "bytes": 297806
+        },
+        {
+          "path": "data/hdbscan_dense.csv",
+          "bytes": 280581
+        },
+        {
+          "path": "data/svm_multi_class_train_sparse_data.csv",
+          "bytes": 233731
+        },
+        {
+          "path": "data/svm_two_class_train_sparse_data.csv",
+          "bytes": 232126
+        },
+        {
+          "path": "docs/source/daal/algorithms/kmeans/images/kmeans-distributed-init-step-2-parallelPlus-methods.png",
+          "bytes": 225697
+        },
+        {
+          "path": "docs/source/daal/algorithms/svd/images/svd-distributed-step-1.png",
+          "bytes": 206559
+        },
+        {
+          "path": "data/knn_regression_test_data.csv",
+          "bytes": 204023
+        },
+        {
+          "path": "docs/source/daal/algorithms/kmeans/images/kmeans-distributed-init-plusPlus-methods.png",
+          "bytes": 200693
+        },
+        {
+          "path": "docs/source/daal/algorithms/kmeans/images/kmeans-distributed-init-step-2-plusPlus-methods.png",
+          "bytes": 189356
+        },
+        {
+          "path": "docs/source/daal/algorithms/svd/images/svd-distributed-step-3.png",
+          "bytes": 182910
+        },
+        {
+          "path": "docs/source/daal/algorithms/qr/without-pivoting/images/qr-without-pivoting-distributed-step-1.png",
+          "bytes": 176593
+        },
+        {
+          "path": "docs/source/daal/algorithms/kmeans/images/kmeans-distributed-init-step-1-parallelPlus-methods.png",
+          "bytes": 173075
+        },
+        {
+          "path": "docs/source/daal/algorithms/qr/without-pivoting/images/qr-without-pivoting-distributed-step-3.png",
+          "bytes": 172410
+        },
+        {
+          "path": "docs/source/daal/algorithms/kmeans/images/kmeans-distributed-init-step-1-plusPlus-methods.png",
+          "bytes": 161105
+        },
+        {
+          "path": "docs/source/daal/algorithms/kmeans/images/kmeans-distributed-init-step-5-parallelPlus-methods.png",
+          "bytes": 156257
+        },
+        {
+          "path": "docs/source/daal/algorithms/kmeans/images/kmeans-distributed-init-step-4-plusPlus-methods.png",
+          "bytes": 155741
+        },
+        {
+          "path": "docs/source/daal/algorithms/implicit_als/images/implicit-als-distributed-init-step-1.png",
+          "bytes": 153658
+        },
+        {
+          "path": "docs/source/daal/algorithms/svd/images/svd-distributed-step-2.png",
+          "bytes": 151736
+        },
+        {
+          "path": "data/binary_cls_test.csv",
+          "bytes": 145777
+        },
+        {
+          "path": "data/svm_multi_class_test_csr.csv",
+          "bytes": 129589
+        },
+        {
+          "path": "data/svm_multi_class_train_csr.csv",
+          "bytes": 129449
+        },
+        {
+          "path": "docs/source/daal/algorithms/qr/without-pivoting/images/qr-without-pivoting-distributed-step-2.png",
+          "bytes": 129051
+        },
+        {
+          "path": "docs/source/daal/algorithms/implicit_als/images/implicit-als-distributed-init-general-scheme.png",
+          "bytes": 128697
+        },
+        {
+          "path": "data/linear_regression_train.csv",
+          "bytes": 128642
+        },
+        {
+          "path": "cpp/oneapi/dal/algo/subgraph_isomorphism/test/batch.cpp",
+          "bytes": 127892
+        },
+        {
+          "path": "docs/source/daal/algorithms/implicit_als/images/implicit-als-distributed-init-step-2.png",
+          "bytes": 123853
+        },
+        {
+          "path": "docs/source/daal/algorithms/linear_ridge_regression/images/distributed-step-1.png",
+          "bytes": 122301
+        },
+        {
+          "path": "data/k_nearest_neighbors_test_data.csv",
+          "bytes": 117769
+        },
+        {
+          "path": "docs/source/onedal/build_app/images/LibraryDirectories.jpg",
+          "bytes": 115761
+        },
+        {
+          "path": "docs/source/onedal/build_app/images/MSVSPlatformToolset.jpg",
+          "bytes": 115019
+        },
+        {
+          "path": "data/svm_multi_class_test_sparse_data.csv",
+          "bytes": 114974
+        },
+        {
+          "path": "data/lbfgs.csv",
+          "bytes": 114534
+        },
+        {
+          "path": "data/svm_two_class_test_sparse_data.csv",
+          "bytes": 114520
+        },
+        {
+          "path": "docs/source/_static/e2eframeworks.png",
+          "bytes": 113946
+        },
+        {
+          "path": "docs/doxygen/oneapi/Doxyfile",
+          "bytes": 113922
+        },
+        {
+          "path": "docs/source/daal/usage/images/distributed-1.png",
+          "bytes": 113199
+        },
+        {
+          "path": "docs/source/daal/algorithms/kmeans/images/kmeans-distributed-computation-step-1.png",
+          "bytes": 111879
+        },
+        {
+          "path": "docs/source/daal/algorithms/kmeans/images/kmeans-distributed-init-step-4-parallelPlus-methods.png",
+          "bytes": 108816
+        },
+        {
+          "path": "data/distance.csv",
+          "bytes": 105049
+        },
+        {
+          "path": "docs/doxygen/doxygen_conf_cpp.txt",
+          "bytes": 103278
+        },
+        {
+          "path": "docs/doxygen/doxygen_conf_cpp_web.txt",
+          "bytes": 103206
+        },
+        {
+          "path": "docs/doxygen/doxygen_conf_cpp_examples.txt",
+          "bytes": 103001
+        },
+        {
+          "path": "cpp/oneapi/dal/algo/decision_forest/backend/gpu/train_kernel_hist_impl_dpc.cpp",
+          "bytes": 101565
+        }
+      ]
+    },
+    "findings": [
+      {
+        "id": "files.large:cpp/oneapi/dal/algo/decision_forest/backend/gpu/train_kernel_hist_impl_dpc.cpp",
+        "rule": "files.large",
+        "severity": "info",
+        "confidence": "high",
+        "stages": [
+          "navigate",
+          "edit"
+        ],
+        "path": "cpp/oneapi/dal/algo/decision_forest/backend/gpu/train_kernel_hist_impl_dpc.cpp",
+        "why": "101565 bytes"
+      },
+      {
+        "id": "files.large:cpp/oneapi/dal/algo/subgraph_isomorphism/test/batch.cpp",
+        "rule": "files.large",
+        "severity": "info",
+        "confidence": "high",
+        "stages": [
+          "navigate",
+          "edit"
+        ],
+        "path": "cpp/oneapi/dal/algo/subgraph_isomorphism/test/batch.cpp",
+        "why": "127892 bytes"
+      },
+      {
+        "id": "files.large:data/binary_cls_test.csv",
+        "rule": "files.large",
+        "severity": "info",
+        "confidence": "high",
+        "stages": [
+          "navigate",
+          "edit"
+        ],
+        "path": "data/binary_cls_test.csv",
+        "why": "145777 bytes"
+      },
+      {
+        "id": "files.large:data/binary_cls_train.csv",
+        "rule": "files.large",
+        "severity": "info",
+        "confidence": "high",
+        "stages": [
+          "navigate",
+          "edit"
+        ],
+        "path": "data/binary_cls_train.csv",
+        "why": "582986 bytes"
+      },
+      {
+        "id": "files.large:data/dbscan_dense.csv",
+        "rule": "files.large",
+        "severity": "info",
+        "confidence": "high",
+        "stages": [
+          "navigate",
+          "edit"
+        ],
+        "path": "data/dbscan_dense.csv",
+        "why": "2117973 bytes"
+      },
+      {
+        "id": "files.large:data/df_classification_train_data.csv",
+        "rule": "files.large",
+        "severity": "info",
+        "confidence": "high",
+        "stages": [
+          "navigate",
+          "edit"
+        ],
+        "path": "data/df_classification_train_data.csv",
+        "why": "509342 bytes"
+      },
+      {
+        "id": "files.large:data/distance.csv",
+        "rule": "files.large",
+        "severity": "info",
+        "confidence": "high",
+        "stages": [
+          "navigate",
+          "edit"
+        ],
+        "path": "data/distance.csv",
+        "why": "105049 bytes"
+      },
+      {
+        "id": "files.large:data/hdbscan_dense.csv",
+        "rule": "files.large",
+        "severity": "info",
+        "confidence": "high",
+        "stages": [
+          "navigate",
+          "edit"
+        ],
+        "path": "data/hdbscan_dense.csv",
+        "why": "280581 bytes"
+      },
+      {
+        "id": "files.large:data/k_nearest_neighbors_test_data.csv",
+        "rule": "files.large",
+        "severity": "info",
+        "confidence": "high",
+        "stages": [
+          "navigate",
+          "edit"
+        ],
+        "path": "data/k_nearest_neighbors_test_data.csv",
+        "why": "117769 bytes"
+      },
+      {
+        "id": "files.large:data/k_nearest_neighbors_train_data.csv",
+        "rule": "files.large",
+        "severity": "info",
+        "confidence": "high",
+        "stages": [
+          "navigate",
+          "edit"
+        ],
+        "path": "data/k_nearest_neighbors_train_data.csv",
+        "why": "471038 bytes"
+      },
+      {
+        "id": "files.large:data/kmeans_csr.csv",
+        "rule": "files.large",
+        "severity": "info",
+        "confidence": "high",
+        "stages": [
+          "navigate",
+          "edit"
+        ],
+        "path": "data/kmeans_csr.csv",
+        "why": "593725 bytes"
+      },
+      {
+        "id": "files.large:data/kmeans_csr_train_data.csv",
+        "rule": "files.large",
+        "severity": "info",
+        "confidence": "high",
+        "stages": [
+          "navigate",
+          "edit"
+        ],
+        "path": "data/kmeans_csr_train_data.csv",
+        "why": "658980 bytes"
+      },
+      {
+        "id": "files.large:data/kmeans_dense_train_data.csv",
+        "rule": "files.large",
+        "severity": "info",
+        "confidence": "high",
+        "stages": [
+          "navigate",
+          "edit"
+        ],
+        "path": "data/kmeans_dense_train_data.csv",
+        "why": "525079 bytes"
+      },
+      {
+        "id": "files.large:data/kmeans_init_dense.csv",
+        "rule": "files.large",
+        "severity": "info",
+        "confidence": "high",
+        "stages": [
+          "navigate",
+          "edit"
+        ],
+        "path": "data/kmeans_init_dense.csv",
+        "why": "548828 bytes"
+      },
+      {
+        "id": "files.large:data/knn_regression_test_data.csv",
+        "rule": "files.large",
+        "severity": "info",
+        "confidence": "high",
+        "stages": [
+          "navigate",
+          "edit"
+        ],
+        "path": "data/knn_regression_test_data.csv",
+        "why": "204023 bytes"
+      },
+      {
+        "id": "files.large:data/knn_regression_train_data.csv",
+        "rule": "files.large",
+        "severity": "info",
+        "confidence": "high",
+        "stages": [
+          "navigate",
+          "edit"
+        ],
+        "path": "data/knn_regression_train_data.csv",
+        "why": "510049 bytes"
+      },
+      {
+        "id": "files.large:data/lbfgs.csv",
+        "rule": "files.large",
+        "severity": "info",
+        "confidence": "high",
+        "stages": [
+          "navigate",
+          "edit"
+        ],
+        "path": "data/lbfgs.csv",
+        "why": "114534 bytes"
+      },
+      {
+        "id": "files.large:data/linear_regression_train.csv",
+        "rule": "files.large",
+        "severity": "info",
+        "confidence": "high",
+        "stages": [
+          "navigate",
+          "edit"
+        ],
+        "path": "data/linear_regression_train.csv",
+        "why": "128642 bytes"
+      },
+      {
+        "id": "files.large:data/qr.csv",
+        "rule": "files.large",
+        "severity": "info",
+        "confidence": "high",
+        "stages": [
+          "navigate",
+          "edit"
+        ],
+        "path": "data/qr.csv",
+        "why": "2704958 bytes"
+      },
+      {
+        "id": "files.large:data/svd.csv",
+        "rule": "files.large",
+        "severity": "info",
+        "confidence": "high",
+        "stages": [
+          "navigate",
+          "edit"
+        ],
+        "path": "data/svd.csv",
+        "why": "2704958 bytes"
+      },
+      {
+        "id": "files.large:data/svm_multi_class_test_csr.csv",
+        "rule": "files.large",
+        "severity": "info",
+        "confidence": "high",
+        "stages": [
+          "navigate",
+          "edit"
+        ],
+        "path": "data/svm_multi_class_test_csr.csv",
+        "why": "129589 bytes"
+      },
+      {
+        "id": "files.large:data/svm_multi_class_test_sparse_data.csv",
+        "rule": "files.large",
+        "severity": "info",
+        "confidence": "high",
+        "stages": [
+          "navigate",
+          "edit"
+        ],
+        "path": "data/svm_multi_class_test_sparse_data.csv",
+        "why": "114974 bytes"
+      },
+      {
+        "id": "files.large:data/svm_multi_class_train_csr.csv",
+        "rule": "files.large",
+        "severity": "info",
+        "confidence": "high",
+        "stages": [
+          "navigate",
+          "edit"
+        ],
+        "path": "data/svm_multi_class_train_csr.csv",
+        "why": "129449 bytes"
+      },
+      {
+        "id": "files.large:data/svm_multi_class_train_sparse_data.csv",
+        "rule": "files.large",
+        "severity": "info",
+        "confidence": "high",
+        "stages": [
+          "navigate",
+          "edit"
+        ],
+        "path": "data/svm_multi_class_train_sparse_data.csv",
+        "why": "233731 bytes"
+      },
+      {
+        "id": "files.large:data/svm_two_class_test_sparse_data.csv",
+        "rule": "files.large",
+        "severity": "info",
+        "confidence": "high",
+        "stages": [
+          "navigate",
+          "edit"
+        ],
+        "path": "data/svm_two_class_test_sparse_data.csv",
+        "why": "114520 bytes"
+      },
+      {
+        "id": "files.large:data/svm_two_class_train_sparse_data.csv",
+        "rule": "files.large",
+        "severity": "info",
+        "confidence": "high",
+        "stages": [
+          "navigate",
+          "edit"
+        ],
+        "path": "data/svm_two_class_train_sparse_data.csv",
+        "why": "232126 bytes"
+      },
+      {
+        "id": "files.large:docs/dalapi/doxypy/parser/compound.py",
+        "rule": "files.large",
+        "severity": "info",
+        "confidence": "high",
+        "stages": [
+          "navigate",
+          "edit"
+        ],
+        "path": "docs/dalapi/doxypy/parser/compound.py",
+        "why": "1976538 bytes"
+      },
+      {
+        "id": "files.large:docs/doxygen/doxygen_conf_cpp.txt",
+        "rule": "files.large",
+        "severity": "info",
+        "confidence": "high",
+        "stages": [
+          "navigate",
+          "edit"
+        ],
+        "path": "docs/doxygen/doxygen_conf_cpp.txt",
+        "why": "103278 bytes"
+      },
+      {
+        "id": "files.large:docs/doxygen/doxygen_conf_cpp_examples.txt",
+        "rule": "files.large",
+        "severity": "info",
+        "confidence": "high",
+        "stages": [
+          "navigate",
+          "edit"
+        ],
+        "path": "docs/doxygen/doxygen_conf_cpp_examples.txt",
+        "why": "103001 bytes"
+      },
+      {
+        "id": "files.large:docs/doxygen/doxygen_conf_cpp_web.txt",
+        "rule": "files.large",
+        "severity": "info",
+        "confidence": "high",
+        "stages": [
+          "navigate",
+          "edit"
+        ],
+        "path": "docs/doxygen/doxygen_conf_cpp_web.txt",
+        "why": "103206 bytes"
+      },
+      {
+        "id": "files.large:docs/doxygen/oneapi/Doxyfile",
+        "rule": "files.large",
+        "severity": "info",
+        "confidence": "high",
+        "stages": [
+          "navigate",
+          "edit"
+        ],
+        "path": "docs/doxygen/oneapi/Doxyfile",
+        "why": "113922 bytes"
+      },
+      {
+        "id": "files.large:docs/source/_static/e2eframeworks.png",
+        "rule": "files.large",
+        "severity": "info",
+        "confidence": "high",
+        "stages": [
+          "navigate",
+          "edit"
+        ],
+        "path": "docs/source/_static/e2eframeworks.png",
+        "why": "113946 bytes"
+      },
+      {
+        "id": "files.large:docs/source/daal/algorithms/implicit_als/images/implicit-als-distributed-init-general-scheme.png",
+        "rule": "files.large",
+        "severity": "info",
+        "confidence": "high",
+        "stages": [
+          "navigate",
+          "edit"
+        ],
+        "path": "docs/source/daal/algorithms/implicit_als/images/implicit-als-distributed-init-general-scheme.png",
+        "why": "128697 bytes"
+      },
+      {
+        "id": "files.large:docs/source/daal/algorithms/implicit_als/images/implicit-als-distributed-init-step-1.png",
+        "rule": "files.large",
+        "severity": "info",
+        "confidence": "high",
+        "stages": [
+          "navigate",
+          "edit"
+        ],
+        "path": "docs/source/daal/algorithms/implicit_als/images/implicit-als-distributed-init-step-1.png",
+        "why": "153658 bytes"
+      },
+      {
+        "id": "files.large:docs/source/daal/algorithms/implicit_als/images/implicit-als-distributed-init-step-2.png",
+        "rule": "files.large",
+        "severity": "info",
+        "confidence": "high",
+        "stages": [
+          "navigate",
+          "edit"
+        ],
+        "path": "docs/source/daal/algorithms/implicit_als/images/implicit-als-distributed-init-step-2.png",
+        "why": "123853 bytes"
+      },
+      {
+        "id": "files.large:docs/source/daal/algorithms/kmeans/images/kmeans-distributed-computation-step-1.png",
+        "rule": "files.large",
+        "severity": "info",
+        "confidence": "high",
+        "stages": [
+          "navigate",
+          "edit"
+        ],
+        "path": "docs/source/daal/algorithms/kmeans/images/kmeans-distributed-computation-step-1.png",
+        "why": "111879 bytes"
+      },
+      {
+        "id": "files.large:docs/source/daal/algorithms/kmeans/images/kmeans-distributed-init-parallelPlus-methods.png",
+        "rule": "files.large",
+        "severity": "info",
+        "confidence": "high",
+        "stages": [
+          "navigate",
+          "edit"
+        ],
+        "path": "docs/source/daal/algorithms/kmeans/images/kmeans-distributed-init-parallelPlus-methods.png",
+        "why": "297806 bytes"
+      },
+      {
+        "id": "files.large:docs/source/daal/algorithms/kmeans/images/kmeans-distributed-init-plusPlus-methods.png",
+        "rule": "files.large",
+        "severity": "info",
+        "confidence": "high",
+        "stages": [
+          "navigate",
+          "edit"
+        ],
+        "path": "docs/source/daal/algorithms/kmeans/images/kmeans-distributed-init-plusPlus-methods.png",
+        "why": "200693 bytes"
+      },
+      {
+        "id": "files.large:docs/source/daal/algorithms/kmeans/images/kmeans-distributed-init-step-1-parallelPlus-methods.png",
+        "rule": "files.large",
+        "severity": "info",
+        "confidence": "high",
+        "stages": [
+          "navigate",
+          "edit"
+        ],
+        "path": "docs/source/daal/algorithms/kmeans/images/kmeans-distributed-init-step-1-parallelPlus-methods.png",
+        "why": "173075 bytes"
+      },
+      {
+        "id": "files.large:docs/source/daal/algorithms/kmeans/images/kmeans-distributed-init-step-1-plusPlus-methods.png",
+        "rule": "files.large",
+        "severity": "info",
+        "confidence": "high",
+        "stages": [
+          "navigate",
+          "edit"
+        ],
+        "path": "docs/source/daal/algorithms/kmeans/images/kmeans-distributed-init-step-1-plusPlus-methods.png",
+        "why": "161105 bytes"
+      },
+      {
+        "id": "files.large:docs/source/daal/algorithms/kmeans/images/kmeans-distributed-init-step-2-parallelPlus-methods.png",
+        "rule": "files.large",
+        "severity": "info",
+        "confidence": "high",
+        "stages": [
+          "navigate",
+          "edit"
+        ],
+        "path": "docs/source/daal/algorithms/kmeans/images/kmeans-distributed-init-step-2-parallelPlus-methods.png",
+        "why": "225697 bytes"
+      },
+      {
+        "id": "files.large:docs/source/daal/algorithms/kmeans/images/kmeans-distributed-init-step-2-plusPlus-methods.png",
+        "rule": "files.large",
+        "severity": "info",
+        "confidence": "high",
+        "stages": [
+          "navigate",
+          "edit"
+        ],
+        "path": "docs/source/daal/algorithms/kmeans/images/kmeans-distributed-init-step-2-plusPlus-methods.png",
+        "why": "189356 bytes"
+      },
+      {
+        "id": "files.large:docs/source/daal/algorithms/kmeans/images/kmeans-distributed-init-step-4-parallelPlus-methods.png",
+        "rule": "files.large",
+        "severity": "info",
+        "confidence": "high",
+        "stages": [
+          "navigate",
+          "edit"
+        ],
+        "path": "docs/source/daal/algorithms/kmeans/images/kmeans-distributed-init-step-4-parallelPlus-methods.png",
+        "why": "108816 bytes"
+      },
+      {
+        "id": "files.large:docs/source/daal/algorithms/kmeans/images/kmeans-distributed-init-step-4-plusPlus-methods.png",
+        "rule": "files.large",
+        "severity": "info",
+        "confidence": "high",
+        "stages": [
+          "navigate",
+          "edit"
+        ],
+        "path": "docs/source/daal/algorithms/kmeans/images/kmeans-distributed-init-step-4-plusPlus-methods.png",
+        "why": "155741 bytes"
+      },
+      {
+        "id": "files.large:docs/source/daal/algorithms/kmeans/images/kmeans-distributed-init-step-5-parallelPlus-methods.png",
+        "rule": "files.large",
+        "severity": "info",
+        "confidence": "high",
+        "stages": [
+          "navigate",
+          "edit"
+        ],
+        "path": "docs/source/daal/algorithms/kmeans/images/kmeans-distributed-init-step-5-parallelPlus-methods.png",
+        "why": "156257 bytes"
+      },
+      {
+        "id": "files.large:docs/source/daal/algorithms/linear_ridge_regression/images/distributed-step-1.png",
+        "rule": "files.large",
+        "severity": "info",
+        "confidence": "high",
+        "stages": [
+          "navigate",
+          "edit"
+        ],
+        "path": "docs/source/daal/algorithms/linear_ridge_regression/images/distributed-step-1.png",
+        "why": "122301 bytes"
+      },
+      {
+        "id": "files.large:docs/source/daal/algorithms/qr/without-pivoting/images/qr-without-pivoting-distributed-step-1.png",
+        "rule": "files.large",
+        "severity": "info",
+        "confidence": "high",
+        "stages": [
+          "navigate",
+          "edit"
+        ],
+        "path": "docs/source/daal/algorithms/qr/without-pivoting/images/qr-without-pivoting-distributed-step-1.png",
+        "why": "176593 bytes"
+      },
+      {
+        "id": "files.large:docs/source/daal/algorithms/qr/without-pivoting/images/qr-without-pivoting-distributed-step-2.png",
+        "rule": "files.large",
+        "severity": "info",
+        "confidence": "high",
+        "stages": [
+          "navigate",
+          "edit"
+        ],
+        "path": "docs/source/daal/algorithms/qr/without-pivoting/images/qr-without-pivoting-distributed-step-2.png",
+        "why": "129051 bytes"
+      },
+      {
+        "id": "files.large:docs/source/daal/algorithms/qr/without-pivoting/images/qr-without-pivoting-distributed-step-3.png",
+        "rule": "files.large",
+        "severity": "info",
+        "confidence": "high",
+        "stages": [
+          "navigate",
+          "edit"
+        ],
+        "path": "docs/source/daal/algorithms/qr/without-pivoting/images/qr-without-pivoting-distributed-step-3.png",
+        "why": "172410 bytes"
+      },
+      {
+        "id": "files.large:docs/source/daal/algorithms/svd/images/svd-distributed-step-1.png",
+        "rule": "files.large",
+        "severity": "info",
+        "confidence": "high",
+        "stages": [
+          "navigate",
+          "edit"
+        ],
+        "path": "docs/source/daal/algorithms/svd/images/svd-distributed-step-1.png",
+        "why": "206559 bytes"
+      },
+      {
+        "id": "files.large:docs/source/daal/algorithms/svd/images/svd-distributed-step-2.png",
+        "rule": "files.large",
+        "severity": "info",
+        "confidence": "high",
+        "stages": [
+          "navigate",
+          "edit"
+        ],
+        "path": "docs/source/daal/algorithms/svd/images/svd-distributed-step-2.png",
+        "why": "151736 bytes"
+      },
+      {
+        "id": "files.large:docs/source/daal/algorithms/svd/images/svd-distributed-step-3.png",
+        "rule": "files.large",
+        "severity": "info",
+        "confidence": "high",
+        "stages": [
+          "navigate",
+          "edit"
+        ],
+        "path": "docs/source/daal/algorithms/svd/images/svd-distributed-step-3.png",
+        "why": "182910 bytes"
+      },
+      {
+        "id": "files.large:docs/source/daal/usage/images/distributed-1.png",
+        "rule": "files.large",
+        "severity": "info",
+        "confidence": "high",
+        "stages": [
+          "navigate",
+          "edit"
+        ],
+        "path": "docs/source/daal/usage/images/distributed-1.png",
+        "why": "113199 bytes"
+      },
+      {
+        "id": "files.large:docs/source/onedal/build_app/images/LibraryDirectories.jpg",
+        "rule": "files.large",
+        "severity": "info",
+        "confidence": "high",
+        "stages": [
+          "navigate",
+          "edit"
+        ],
+        "path": "docs/source/onedal/build_app/images/LibraryDirectories.jpg",
+        "why": "115761 bytes"
+      },
+      {
+        "id": "files.large:docs/source/onedal/build_app/images/MSVSPlatformToolset.jpg",
+        "rule": "files.large",
+        "severity": "info",
+        "confidence": "high",
+        "stages": [
+          "navigate",
+          "edit"
+        ],
+        "path": "docs/source/onedal/build_app/images/MSVSPlatformToolset.jpg",
+        "why": "115019 bytes"
+      }
+    ],
+    "counts": {
+      "error": 0,
+      "warning": 0,
+      "info": 55
+    },
+    "stages": [
+      {
+        "stage": "orient",
+        "status": "no_known_blocker",
+        "findings": []
+      },
+      {
+        "stage": "bootstrap",
+        "status": "no_known_blocker",
+        "findings": []
+      },
+      {
+        "stage": "navigate",
+        "status": "no_known_blocker",
+        "findings": []
+      },
+      {
+        "stage": "edit",
+        "status": "no_known_blocker",
+        "findings": []
+      },
+      {
+        "stage": "verify",
+        "status": "no_known_blocker",
+        "findings": []
+      },
+      {
+        "stage": "deploy",
+        "status": "no_known_blocker",
+        "findings": []
+      }
+    ],
+    "risk": "low",
+    "not_observed": [
+      "whether the commands found run and pass",
+      "CI secrets, runners and required checks",
+      "network access and credentials in the agent's environment",
+      "which instruction files a given harness version loads (measure with `repo reach`)",
+      "how a change is reviewed and merged (branch protection, required reviews)"
+    ]
+  }
+}

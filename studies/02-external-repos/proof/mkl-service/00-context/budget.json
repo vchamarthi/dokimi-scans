@@ -1,0 +1,78 @@
+{
+  "schema_version": "cli_output.v1",
+  "kind": "repo budget",
+  "run_id": "20261201T195604Z-5b6e68be",
+  "status": "complete",
+  "verdict": null,
+  "reason": null,
+  "error": null,
+  "summary": {
+    "dokimi_version": "0.2.0"
+  },
+  "subjects": [],
+  "artifacts": null,
+  "cost": {
+    "spent_usd": 0.0,
+    "cap_usd": null,
+    "remaining_usd": null,
+    "estimate_kind": null,
+    "calls": 0,
+    "priced": null
+  },
+  "limits": [],
+  "next": [],
+  "data": {
+    "schema_version": "repo_budget.v1",
+    "run_id": "20261201T195604Z-5b6e68be",
+    "dokimi_version": "0.2.0",
+    "tree": "<checkouts>/mkl-service",
+    "entries": [
+      {
+        "path": ".github/AGENTS.md",
+        "kind": "guidance",
+        "when": "lazy",
+        "chars": 5262
+      },
+      {
+        "path": "AGENTS.md",
+        "kind": "guidance",
+        "when": "start",
+        "chars": 5858
+      },
+      {
+        "path": "conda-recipe/AGENTS.md",
+        "kind": "guidance",
+        "when": "lazy",
+        "chars": 886
+      },
+      {
+        "path": "examples/AGENTS.md",
+        "kind": "guidance",
+        "when": "lazy",
+        "chars": 665
+      },
+      {
+        "path": "mkl/AGENTS.md",
+        "kind": "guidance",
+        "when": "lazy",
+        "chars": 7530
+      },
+      {
+        "path": "mkl/tests/AGENTS.md",
+        "kind": "guidance",
+        "when": "lazy",
+        "chars": 5383
+      }
+    ],
+    "totals": {
+      "start": 5858,
+      "lazy": 19726,
+      "on demand": 0,
+      "off": 0
+    },
+    "skills": 0,
+    "duplicate_skills": [],
+    "mcp_servers": [],
+    "warnings": []
+  }
+}

@@ -1,0 +1,67 @@
+{
+  "schema_version": "questions.v2",
+  "product": "oneTBB C++ threading library",
+  "generated_at": "2026-12-02T18:28:44.899592Z",
+  "model": "sonnet",
+  "provider": "claude-cli",
+  "total_questions": 3,
+  "questions": [
+    {
+      "question": "When nesting an inner tbb::parallel_for inside an outer tbb::parallel_for in oneTBB, what is the difference between parallelizing both loops versus parallelizing only the outer loop and keeping the inner loop serial, and how does the work-stealing scheduler and task_arena behavior affect which approach performs better?",
+      "personas": [
+        "cpp_dev"
+      ],
+      "difficulty": "intermediate",
+      "topics": [
+        "and\ninner loop over"
+      ],
+      "metadata": {
+        "generated_for_persona": "C++ application developer",
+        "model": "sonnet",
+        "provider": "claude-cli"
+      },
+      "id": "q_001",
+      "provenance": {
+        "source": "generated:dokimi-questions-persona@0.2.0"
+      }
+    },
+    {
+      "question": "What is the difference between cancelling work via task_group_context::cancel_group_execution() and throwing an exception from within a parallel_for body in oneTBB, and how does each affect whether sibling tasks and nested algorithms in the same context keep running?",
+      "personas": [
+        "cpp_dev"
+      ],
+      "difficulty": "intermediate",
+      "topics": [
+        "objects. Cancelling a"
+      ],
+      "metadata": {
+        "generated_for_persona": "C++ application developer",
+        "model": "sonnet",
+        "provider": "claude-cli"
+      },
+      "id": "q_002",
+      "provenance": {
+        "source": "generated:dokimi-questions-persona@0.2.0"
+      }
+    },
+    {
+      "question": "What does tbb::task_arena::constraints::max_threads_per_core do in oneTBB, and when would I set it to 1 instead of leaving it at the default on a hyperthreaded CPU?",
+      "personas": [
+        "cpp_dev"
+      ],
+      "difficulty": "intermediate",
+      "topics": [
+        "constraints::max_threads_per_core"
+      ],
+      "metadata": {
+        "generated_for_persona": "C++ application developer",
+        "model": "sonnet",
+        "provider": "claude-cli"
+      },
+      "id": "q_003",
+      "provenance": {
+        "source": "generated:dokimi-questions-persona@0.2.0"
+      }
+    }
+  ]
+}

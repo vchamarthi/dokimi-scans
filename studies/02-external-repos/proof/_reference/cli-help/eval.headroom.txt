@@ -1,0 +1,20 @@
+usage: dokimi eval headroom [-h] [--baseline-arm NO_SKILL_ARM]
+                            [--ceiling CEILING] [--floor FLOOR]
+                            [--min-reps MIN_REPS] [--out OUTPUT]
+                            arms [arms ...]
+
+positional arguments:
+  arms                  arms.v1 JSON, one per repetition of the question set
+
+options:
+  -h, --help            show this help message and exit
+  --baseline-arm NO_SKILL_ARM
+                        Arm read as the no-skill control (default: the
+                        baseline the runs declare)
+  --ceiling CEILING     Flag an item when the no-skill arm scores at least
+                        this, 0-1 (default 0.9)
+  --floor FLOOR         Flag an item when every arm scores at most this, 0-1
+                        (default 0.0)
+  --min-reps MIN_REPS   Items with fewer runs than this are provisional
+                        (default 3)
+  --out OUTPUT          headroom.v1 JSON to write

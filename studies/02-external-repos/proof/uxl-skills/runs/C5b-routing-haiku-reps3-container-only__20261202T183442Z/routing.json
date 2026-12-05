@@ -1,0 +1,1192 @@
+{
+  "mode": "all_vs_all",
+  "queries_by_skill": "uxl-skills/inputs/queries-by-skill.json",
+  "n_candidates": 8,
+  "result": {
+    "n_skills": 8,
+    "n_queries": 33,
+    "shared_queries": {
+      "shared": 0,
+      "total": 33
+    },
+    "tied_groups": [],
+    "lexical": {
+      "confusion": {
+        "uxl-oneccl": {
+          "uxl-oneccl": 3,
+          "uxl-onednn": 1
+        },
+        "uxl-onedal": {
+          "uxl-onedal": 3
+        },
+        "uxl-onednn": {
+          "(none)": 1,
+          "uxl-onednn": 3
+        },
+        "uxl-onedpl": {
+          "uxl-onedpl": 4
+        },
+        "uxl-onemath": {
+          "uxl-onedpl": 1,
+          "uxl-onemath": 4
+        },
+        "uxl-onetbb": {
+          "uxl-oneccl": 1,
+          "uxl-onetbb": 3,
+          "uxl-performance-validation": 1
+        },
+        "uxl-performance-validation": {
+          "uxl-onedpl": 1,
+          "uxl-onemath": 1,
+          "uxl-onetbb": 1,
+          "uxl-performance-validation": 1
+        },
+        "uxl-sycl-build-debug": {
+          "uxl-onednn": 1,
+          "uxl-onemath": 1,
+          "uxl-sycl-build-debug": 2
+        }
+      },
+      "own_rate": {
+        "uxl-oneccl": 0.75,
+        "uxl-onedal": 1.0,
+        "uxl-onednn": 0.75,
+        "uxl-onedpl": 1.0,
+        "uxl-onemath": 0.8,
+        "uxl-onetbb": 0.6,
+        "uxl-performance-validation": 0.25,
+        "uxl-sycl-build-debug": 0.5
+      },
+      "n_scored": {
+        "uxl-oneccl": 4,
+        "uxl-onedal": 3,
+        "uxl-onednn": 4,
+        "uxl-onedpl": 4,
+        "uxl-onemath": 5,
+        "uxl-onetbb": 5,
+        "uxl-performance-validation": 4,
+        "uxl-sycl-build-debug": 4
+      },
+      "n_unscored": {},
+      "attractors": [
+        {
+          "skill": "uxl-onednn",
+          "wrongly_picked": 2,
+          "sibling_queries": 29,
+          "rate": 0.069,
+          "from": [
+            "uxl-oneccl",
+            "uxl-sycl-build-debug"
+          ]
+        },
+        {
+          "skill": "uxl-onedpl",
+          "wrongly_picked": 2,
+          "sibling_queries": 29,
+          "rate": 0.069,
+          "from": [
+            "uxl-onemath",
+            "uxl-performance-validation"
+          ]
+        },
+        {
+          "skill": "uxl-onemath",
+          "wrongly_picked": 2,
+          "sibling_queries": 28,
+          "rate": 0.0714,
+          "from": [
+            "uxl-performance-validation",
+            "uxl-sycl-build-debug"
+          ]
+        },
+        {
+          "skill": "uxl-oneccl",
+          "wrongly_picked": 1,
+          "sibling_queries": 29,
+          "rate": 0.0345,
+          "from": [
+            "uxl-onetbb"
+          ]
+        },
+        {
+          "skill": "uxl-onetbb",
+          "wrongly_picked": 1,
+          "sibling_queries": 28,
+          "rate": 0.0357,
+          "from": [
+            "uxl-performance-validation"
+          ]
+        },
+        {
+          "skill": "uxl-performance-validation",
+          "wrongly_picked": 1,
+          "sibling_queries": 29,
+          "rate": 0.0345,
+          "from": [
+            "uxl-onetbb"
+          ]
+        }
+      ],
+      "note": "(none) counts a query no card shares a word with; in the model arm it also counts an abstention. (tie) counts a query on which two or more other cards tie for the top score, so no field order decides it. A query with no content word, and a failed model call, is not scored: it is in neither the confusion matrix nor any rate (see n_unscored).",
+      "per_query": [
+        {
+          "query": "Triage a distributed training job where allreduce hangs on four ranks.",
+          "gold": "uxl-oneccl",
+          "rank": 1,
+          "picked": "uxl-oneccl",
+          "scores": {
+            "uxl-oneccl": 4.353627160152183,
+            "uxl-onedal": 2.6153637679967896,
+            "uxl-onednn": 0.0,
+            "uxl-onedpl": 0.0,
+            "uxl-onemath": 0.0,
+            "uxl-onetbb": 0.0,
+            "uxl-performance-validation": 0.0,
+            "uxl-sycl-build-debug": 0.0
+          }
+        },
+        {
+          "query": "Choose between oneCCL C++ API and NCCL-like C API for a new example.",
+          "gold": "uxl-oneccl",
+          "rank": 1,
+          "picked": "uxl-oneccl",
+          "scores": {
+            "uxl-oneccl": 10.496802483219799,
+            "uxl-onedal": 0.0,
+            "uxl-onednn": 0.0,
+            "uxl-onedpl": 0.0,
+            "uxl-onemath": 2.6153637679967896,
+            "uxl-onetbb": 0.0,
+            "uxl-performance-validation": 1.688167380000737,
+            "uxl-sycl-build-debug": 0.0
+          }
+        },
+        {
+          "query": "Review code that submits async allreduce then immediately consumes the destination buffer.",
+          "gold": "uxl-oneccl",
+          "rank": 1,
+          "picked": "uxl-oneccl",
+          "scores": {
+            "uxl-oneccl": 1.791759469228055,
+            "uxl-onedal": 0.0,
+            "uxl-onednn": 0.0,
+            "uxl-onedpl": 0.0,
+            "uxl-onemath": 0.0,
+            "uxl-onetbb": 0.0,
+            "uxl-performance-validation": 1.688167380000737,
+            "uxl-sycl-build-debug": 0.0
+          }
+        },
+        {
+          "query": "Review a topology alltoallv implementation where the final peer has count zero and the code still derives its send, receive, and in-place temporary pointers from cumulative offsets.",
+          "gold": "uxl-oneccl",
+          "rank": 2,
+          "picked": "uxl-onednn",
+          "scores": {
+            "uxl-oneccl": 1.791759469228055,
+            "uxl-onedal": 0.0,
+            "uxl-onednn": 1.9958839657223904,
+            "uxl-onedpl": 0.0,
+            "uxl-onemath": 0.0,
+            "uxl-onetbb": 0.0,
+            "uxl-performance-validation": 1.688167380000737,
+            "uxl-sycl-build-debug": 0.0
+          }
+        },
+        {
+          "query": "Decide whether an existing sklearn KMeans script should use scikit-learn-intelex or native oneDAL C++.",
+          "gold": "uxl-onedal",
+          "rank": 1,
+          "picked": "uxl-onedal",
+          "scores": {
+            "uxl-oneccl": 0.0,
+            "uxl-onedal": 10.044981988657295,
+            "uxl-onednn": 0.0,
+            "uxl-onedpl": 0.0,
+            "uxl-onemath": 0.0,
+            "uxl-onetbb": 0.0,
+            "uxl-performance-validation": 0.0,
+            "uxl-sycl-build-debug": 0.0
+          }
+        },
+        {
+          "query": "Review a proposal to switch a batch PCA workflow to distributed mode for speed.",
+          "gold": "uxl-onedal",
+          "rank": 1,
+          "picked": "uxl-onedal",
+          "scores": {
+            "uxl-oneccl": 3.0726933146901194,
+            "uxl-onedal": 3.1368562841384042,
+            "uxl-onednn": 0.0,
+            "uxl-onedpl": 0.0,
+            "uxl-onemath": 0.0,
+            "uxl-onetbb": 0.0,
+            "uxl-performance-validation": 0.0,
+            "uxl-sycl-build-debug": 0.0
+          }
+        },
+        {
+          "query": "Debug changed model quality after converting input arrays to oneDAL tables.",
+          "gold": "uxl-onedal",
+          "rank": 1,
+          "picked": "uxl-onedal",
+          "scores": {
+            "uxl-oneccl": 0.0,
+            "uxl-onedal": 4.849765076233282,
+            "uxl-onednn": 0.0,
+            "uxl-onedpl": 0.0,
+            "uxl-onemath": 0.0,
+            "uxl-onetbb": 0.0,
+            "uxl-performance-validation": 0.0,
+            "uxl-sycl-build-debug": 1.791759469228055
+          }
+        },
+        {
+          "query": "Plan a oneDNN matmul integration for fp32 tensors on CPU, including memory descriptors, correctness validation, and when to use benchdnn.",
+          "gold": "uxl-onednn",
+          "rank": 1,
+          "picked": "uxl-onednn",
+          "scores": {
+            "uxl-oneccl": 1.2809338454620642,
+            "uxl-onedal": 0.7076212516157213,
+            "uxl-onednn": 11.227954033959103,
+            "uxl-onedpl": 1.707459401270973,
+            "uxl-onemath": 0.0,
+            "uxl-onetbb": 1.7582907924082676,
+            "uxl-performance-validation": 3.2959955902250337,
+            "uxl-sycl-build-debug": 0.0
+          }
+        },
+        {
+          "query": "Review a proposal to fuse convolution, bias, and ReLU before there is an unfused reference test.",
+          "gold": "uxl-onednn",
+          "rank": 8,
+          "picked": "(none)",
+          "scores": {
+            "uxl-oneccl": 0.0,
+            "uxl-onedal": 0.0,
+            "uxl-onednn": 0.0,
+            "uxl-onedpl": 0.0,
+            "uxl-onemath": 0.0,
+            "uxl-onetbb": 0.0,
+            "uxl-performance-validation": 0.0,
+            "uxl-sycl-build-debug": 0.0
+          }
+        },
+        {
+          "query": "Triage a oneDNN performance regression after a layout change introduced extra reorders.",
+          "gold": "uxl-onednn",
+          "rank": 1,
+          "picked": "uxl-onednn",
+          "scores": {
+            "uxl-oneccl": 0.32542240043462795,
+            "uxl-onedal": 2.1613921639247806,
+            "uxl-onednn": 3.1238764565335866,
+            "uxl-onedpl": 0.3393029767564842,
+            "uxl-onemath": 0.0,
+            "uxl-onetbb": 0.28984991131829213,
+            "uxl-performance-validation": 0.5244903157188142,
+            "uxl-sycl-build-debug": 0.0
+          }
+        },
+        {
+          "query": "Triage a fused-convolution benchdnn case that passes correctness mode but crashes in run and simulation modes.",
+          "gold": "uxl-onednn",
+          "rank": 1,
+          "picked": "uxl-onednn",
+          "scores": {
+            "uxl-oneccl": 1.791759469228055,
+            "uxl-onedal": 0.0,
+            "uxl-onednn": 3.0479424667096677,
+            "uxl-onedpl": 0.9847467011610772,
+            "uxl-onemath": 0.0,
+            "uxl-onetbb": 0.0,
+            "uxl-performance-validation": 0.8898567620770333,
+            "uxl-sycl-build-debug": 0.0
+          }
+        },
+        {
+          "query": "Decide whether to use host execution policies or a SYCL device policy for sorting a vector.",
+          "gold": "uxl-onedpl",
+          "rank": 1,
+          "picked": "uxl-onedpl",
+          "scores": {
+            "uxl-oneccl": 0.492476485097794,
+            "uxl-onedal": 0.5027602168051725,
+            "uxl-onednn": 0.0,
+            "uxl-onedpl": 9.587298644526776,
+            "uxl-onemath": 1.6781527490839885,
+            "uxl-onetbb": 0.0,
+            "uxl-performance-validation": 0.0,
+            "uxl-sycl-build-debug": 1.6479994446948427
+          }
+        },
+        {
+          "query": "Debug wrong results after a device algorithm writes data that is immediately read on host.",
+          "gold": "uxl-onedpl",
+          "rank": 1,
+          "picked": "uxl-onedpl",
+          "scores": {
+            "uxl-oneccl": 0.0,
+            "uxl-onedal": 1.3076818839983948,
+            "uxl-onednn": 0.0,
+            "uxl-onedpl": 7.230302130771344,
+            "uxl-onemath": 0.9641835449883399,
+            "uxl-onetbb": 0.0,
+            "uxl-performance-validation": 0.0,
+            "uxl-sycl-build-debug": 2.7362210780689065
+          }
+        },
+        {
+          "query": "Port a std::transform plus std::reduce sequence to oneDPL on GPU.",
+          "gold": "uxl-onedpl",
+          "rank": 1,
+          "picked": "uxl-onedpl",
+          "scores": {
+            "uxl-oneccl": 0.0,
+            "uxl-onedal": 0.0,
+            "uxl-onednn": 0.0,
+            "uxl-onedpl": 3.972273731991745,
+            "uxl-onemath": 0.0,
+            "uxl-onetbb": 1.5958991223893606,
+            "uxl-performance-validation": 1.2068755717415593,
+            "uxl-sycl-build-debug": 0.0
+          }
+        },
+        {
+          "query": "Review a host-parallel key sort when equal-key records must retain arrival order.",
+          "gold": "uxl-onedpl",
+          "rank": 1,
+          "picked": "uxl-onedpl",
+          "scores": {
+            "uxl-oneccl": 0.0,
+            "uxl-onedal": 0.0,
+            "uxl-onednn": 0.0,
+            "uxl-onedpl": 3.2037560627100774,
+            "uxl-onemath": 0.0,
+            "uxl-onetbb": 1.9986201844088949,
+            "uxl-performance-validation": 0.0,
+            "uxl-sycl-build-debug": 0.0
+          }
+        },
+        {
+          "query": "Choose between runtime dispatch and compile-time dispatch for an app that runs BLAS GEMM on CPU and NVIDIA GPU.",
+          "gold": "uxl-onemath",
+          "rank": 1,
+          "picked": "uxl-onemath",
+          "scores": {
+            "uxl-oneccl": 0.0,
+            "uxl-onedal": 0.0,
+            "uxl-onednn": 0.0,
+            "uxl-onedpl": 1.3355708341310624,
+            "uxl-onemath": 14.358844224908843,
+            "uxl-onetbb": 1.1409127368488021,
+            "uxl-performance-validation": 2.9599421098544934,
+            "uxl-sycl-build-debug": 3.4158235878988386
+          }
+        },
+        {
+          "query": "Diagnose a CMake build that cannot find oneMath after the user switched from icpx to clang++.",
+          "gold": "uxl-onemath",
+          "rank": 1,
+          "picked": "uxl-onemath",
+          "scores": {
+            "uxl-oneccl": 0.0,
+            "uxl-onedal": 0.0,
+            "uxl-onednn": 0.0,
+            "uxl-onedpl": 0.0,
+            "uxl-onemath": 3.905290340210402,
+            "uxl-onetbb": 0.0,
+            "uxl-performance-validation": 0.0,
+            "uxl-sycl-build-debug": 3.8405902300735715
+          }
+        },
+        {
+          "query": "Advise whether RNG should be called from host code or inside a SYCL kernel.",
+          "gold": "uxl-onemath",
+          "rank": 2,
+          "picked": "uxl-onedpl",
+          "scores": {
+            "uxl-oneccl": 0.492476485097794,
+            "uxl-onedal": 0.5027602168051725,
+            "uxl-onednn": 0.0,
+            "uxl-onedpl": 2.5928997885891465,
+            "uxl-onemath": 2.543143604235658,
+            "uxl-onetbb": 0.0,
+            "uxl-performance-validation": 1.688167380000737,
+            "uxl-sycl-build-debug": 0.7035378358539914
+          }
+        },
+        {
+          "query": "Plan adding a new BLAS backend wrapper for a third-party library.",
+          "gold": "uxl-onemath",
+          "rank": 1,
+          "picked": "uxl-onemath",
+          "scores": {
+            "uxl-oneccl": 0.492476485097794,
+            "uxl-onedal": 0.5027602168051725,
+            "uxl-onednn": 1.6006399021088709,
+            "uxl-onedpl": 1.4982292922583031,
+            "uxl-onemath": 4.4696046133465845,
+            "uxl-onetbb": 0.0,
+            "uxl-performance-validation": 1.688167380000737,
+            "uxl-sycl-build-debug": 0.0
+          }
+        },
+        {
+          "query": "Triage an app that links ONEMATH::onemath successfully but fails at runtime when selecting an NVIDIA GPU.",
+          "gold": "uxl-onemath",
+          "rank": 1,
+          "picked": "uxl-onemath",
+          "scores": {
+            "uxl-oneccl": 0.0,
+            "uxl-onedal": 0.0,
+            "uxl-onednn": 0.0,
+            "uxl-onedpl": 1.3355708341310624,
+            "uxl-onemath": 7.810580680420804,
+            "uxl-onetbb": 1.1409127368488021,
+            "uxl-performance-validation": 2.4137511434831187,
+            "uxl-sycl-build-debug": 3.4158235878988386
+          }
+        },
+        {
+          "query": "Parallelize a CPU loop that writes to a shared histogram.",
+          "gold": "uxl-onetbb",
+          "rank": 2,
+          "picked": "uxl-performance-validation",
+          "scores": {
+            "uxl-oneccl": 0.0,
+            "uxl-onedal": 0.0,
+            "uxl-onednn": 0.0,
+            "uxl-onedpl": 0.0,
+            "uxl-onemath": 0.0,
+            "uxl-onetbb": 1.1409127368488021,
+            "uxl-performance-validation": 1.753066538112934,
+            "uxl-sycl-build-debug": 0.0
+          }
+        },
+        {
+          "query": "Choose a oneTBB pattern for a three-stage image pipeline with bounded I/O and CPU-heavy processing.",
+          "gold": "uxl-onetbb",
+          "rank": 1,
+          "picked": "uxl-onetbb",
+          "scores": {
+            "uxl-oneccl": 0.0,
+            "uxl-onedal": 0.0,
+            "uxl-onednn": 0.0,
+            "uxl-onedpl": 1.3355708341310624,
+            "uxl-onemath": 0.0,
+            "uxl-onetbb": 4.419232432382366,
+            "uxl-performance-validation": 1.753066538112934,
+            "uxl-sycl-build-debug": 0.0
+          }
+        },
+        {
+          "query": "Diagnose slower performance after adding oneTBB inside an app that already owns a thread pool.",
+          "gold": "uxl-onetbb",
+          "rank": 2,
+          "picked": "uxl-oneccl",
+          "scores": {
+            "uxl-oneccl": 2.1171818696626827,
+            "uxl-onedal": 0.33221776378477097,
+            "uxl-onednn": 0.3624958384588261,
+            "uxl-onedpl": 1.6748738108875465,
+            "uxl-onemath": 0.0,
+            "uxl-onetbb": 1.9722704844624959,
+            "uxl-performance-validation": 0.5244903157188142,
+            "uxl-sycl-build-debug": 0.0
+          }
+        },
+        {
+          "query": "Repair a multi-stage flow graph where each admitted job owns a scarce scratch lease, individual stages can fail, and failures sometimes strand capacity so later jobs hang.",
+          "gold": "uxl-onetbb",
+          "rank": 1,
+          "picked": "uxl-onetbb",
+          "scores": {
+            "uxl-oneccl": 0.0,
+            "uxl-onedal": 0.0,
+            "uxl-onednn": 1.4268630177298944,
+            "uxl-onedpl": 0.0,
+            "uxl-onemath": 0.0,
+            "uxl-onetbb": 2.7368118592381627,
+            "uxl-performance-validation": 0.0,
+            "uxl-sycl-build-debug": 1.791759469228055
+          }
+        },
+        {
+          "query": "Investigate a cheap parallel loop that regressed with grainsize 1 and whose timings also change when the process spans NUMA nodes.",
+          "gold": "uxl-onetbb",
+          "rank": 1,
+          "picked": "uxl-onetbb",
+          "scores": {
+            "uxl-oneccl": 1.791759469228055,
+            "uxl-onedal": 0.0,
+            "uxl-onednn": 0.0,
+            "uxl-onedpl": 1.3355708341310624,
+            "uxl-onemath": 0.0,
+            "uxl-onetbb": 3.5945193067982553,
+            "uxl-performance-validation": 0.0,
+            "uxl-sycl-build-debug": 0.0
+          }
+        },
+        {
+          "query": "Review a claim that a GPU path is faster based on one tiny input and no synchronization.",
+          "gold": "uxl-performance-validation",
+          "rank": 2,
+          "picked": "uxl-onedpl",
+          "scores": {
+            "uxl-oneccl": 0.0,
+            "uxl-onedal": 0.0,
+            "uxl-onednn": 0.0,
+            "uxl-onedpl": 1.3355708341310624,
+            "uxl-onemath": 0.0,
+            "uxl-onetbb": 0.0,
+            "uxl-performance-validation": 1.2068755717415593,
+            "uxl-sycl-build-debug": 0.0
+          }
+        },
+        {
+          "query": "Design a benchmark report for a oneMath backend change.",
+          "gold": "uxl-performance-validation",
+          "rank": 2,
+          "picked": "uxl-onemath",
+          "scores": {
+            "uxl-oneccl": 0.0,
+            "uxl-onedal": 0.0,
+            "uxl-onednn": 1.0520585009872774,
+            "uxl-onedpl": 0.9847467011610772,
+            "uxl-onemath": 3.966844396541412,
+            "uxl-onetbb": 0.0,
+            "uxl-performance-validation": 1.688167380000737,
+            "uxl-sycl-build-debug": 0.0
+          }
+        },
+        {
+          "query": "Handle different floating point reduction results between CPU and GPU implementations.",
+          "gold": "uxl-performance-validation",
+          "rank": 1,
+          "picked": "uxl-performance-validation",
+          "scores": {
+            "uxl-oneccl": 0.0,
+            "uxl-onedal": 0.0,
+            "uxl-onednn": 0.0,
+            "uxl-onedpl": 1.3355708341310624,
+            "uxl-onemath": 0.0,
+            "uxl-onetbb": 1.1409127368488021,
+            "uxl-performance-validation": 2.9599421098544934,
+            "uxl-sycl-build-debug": 0.0
+          }
+        },
+        {
+          "query": "Triage a oneTBB service that slows down in a Docker container configured with --cpus=2 even though the process reports eight online CPUs.",
+          "gold": "uxl-performance-validation",
+          "rank": 6,
+          "picked": "uxl-onetbb",
+          "scores": {
+            "uxl-oneccl": 1.791759469228055,
+            "uxl-onedal": 1.8291744001400094,
+            "uxl-onednn": 0.0,
+            "uxl-onedpl": 1.3355708341310624,
+            "uxl-onemath": 0.0,
+            "uxl-onetbb": 2.823333309993006,
+            "uxl-performance-validation": 1.2068755717415593,
+            "uxl-sycl-build-debug": 1.791759469228055
+          }
+        },
+        {
+          "query": "Diagnose a CMake configure failure after changing CMAKE_CXX_COMPILER from icpx to clang++.",
+          "gold": "uxl-sycl-build-debug",
+          "rank": 1,
+          "picked": "uxl-sycl-build-debug",
+          "scores": {
+            "uxl-oneccl": 0.0,
+            "uxl-onedal": 0.0,
+            "uxl-onednn": 0.0,
+            "uxl-onedpl": 0.0,
+            "uxl-onemath": 2.6153637679967896,
+            "uxl-onetbb": 0.0,
+            "uxl-performance-validation": 0.0,
+            "uxl-sycl-build-debug": 4.353627160152183
+          }
+        },
+        {
+          "query": "Debug a sample that builds but cannot find a GPU at runtime.",
+          "gold": "uxl-sycl-build-debug",
+          "rank": 1,
+          "picked": "uxl-sycl-build-debug",
+          "scores": {
+            "uxl-oneccl": 0.0,
+            "uxl-onedal": 0.0,
+            "uxl-onednn": 0.0,
+            "uxl-onedpl": 1.3355708341310624,
+            "uxl-onemath": 1.3076818839983948,
+            "uxl-onetbb": 0.0,
+            "uxl-performance-validation": 1.2068755717415593,
+            "uxl-sycl-build-debug": 3.926649211664829
+          }
+        },
+        {
+          "query": "Troubleshoot unresolved symbols when linking a oneMath compile-time dispatch example.",
+          "gold": "uxl-sycl-build-debug",
+          "rank": 8,
+          "picked": "uxl-onemath",
+          "scores": {
+            "uxl-oneccl": 0.0,
+            "uxl-onedal": 0.0,
+            "uxl-onednn": 0.0,
+            "uxl-onedpl": 0.0,
+            "uxl-onemath": 11.743480456912055,
+            "uxl-onetbb": 0.0,
+            "uxl-performance-validation": 0.0,
+            "uxl-sycl-build-debug": 0.0
+          }
+        },
+        {
+          "query": "Diagnose a oneDNN CPU example that intermittently crashes when the library was built for the SYCL/TBB CPU runtime but the application also enables OpenMP. The example becomes stable when oneDNN verbose logging is enabled.",
+          "gold": "uxl-sycl-build-debug",
+          "rank": 5,
+          "picked": "uxl-onednn",
+          "scores": {
+            "uxl-oneccl": 0.984952970195588,
+            "uxl-onedal": 1.005520433610345,
+            "uxl-onednn": 6.071342637271115,
+            "uxl-onedpl": 3.1063823796863725,
+            "uxl-onemath": 2.524411304899216,
+            "uxl-onetbb": 3.877724596086965,
+            "uxl-performance-validation": 3.506133076225868,
+            "uxl-sycl-build-debug": 2.8384275782907658
+          }
+        }
+      ]
+    },
+    "model": {
+      "confusion": {
+        "uxl-oneccl": {
+          "uxl-oneccl": 12
+        },
+        "uxl-onedal": {
+          "uxl-onedal": 9
+        },
+        "uxl-onednn": {
+          "uxl-onednn": 12
+        },
+        "uxl-onedpl": {
+          "uxl-onedpl": 12
+        },
+        "uxl-onemath": {
+          "uxl-onemath": 15
+        },
+        "uxl-onetbb": {
+          "uxl-onetbb": 15
+        },
+        "uxl-performance-validation": {
+          "uxl-performance-validation": 12
+        },
+        "uxl-sycl-build-debug": {
+          "uxl-onednn": 3,
+          "uxl-onemath": 3,
+          "uxl-sycl-build-debug": 6
+        }
+      },
+      "own_rate": {
+        "uxl-oneccl": 1.0,
+        "uxl-onedal": 1.0,
+        "uxl-onednn": 1.0,
+        "uxl-onedpl": 1.0,
+        "uxl-onemath": 1.0,
+        "uxl-onetbb": 1.0,
+        "uxl-performance-validation": 1.0,
+        "uxl-sycl-build-debug": 0.5
+      },
+      "n_scored": {
+        "uxl-oneccl": 12,
+        "uxl-onedal": 9,
+        "uxl-onednn": 12,
+        "uxl-onedpl": 12,
+        "uxl-onemath": 15,
+        "uxl-onetbb": 15,
+        "uxl-performance-validation": 12,
+        "uxl-sycl-build-debug": 12
+      },
+      "n_unscored": {},
+      "attractors": [
+        {
+          "skill": "uxl-onednn",
+          "wrongly_picked": 3,
+          "sibling_queries": 87,
+          "rate": 0.0345,
+          "from": [
+            "uxl-sycl-build-debug"
+          ]
+        },
+        {
+          "skill": "uxl-onemath",
+          "wrongly_picked": 3,
+          "sibling_queries": 84,
+          "rate": 0.0357,
+          "from": [
+            "uxl-sycl-build-debug"
+          ]
+        }
+      ],
+      "note": "(none) counts a query no card shares a word with; in the model arm it also counts an abstention. (tie) counts a query on which two or more other cards tie for the top score, so no field order decides it. A query with no content word, and a failed model call, is not scored: it is in neither the confusion matrix nor any rate (see n_unscored).",
+      "model": "haiku",
+      "seed": 0,
+      "repeats": 3,
+      "noise": {
+        "n_repeats": 3,
+        "mean_agreement": 1.0,
+        "unstable_queries": 0,
+        "selection_rate_by_repeat": [
+          0.9394,
+          0.9394,
+          0.9394
+        ],
+        "n_queries_compared": 33,
+        "half_range": 0.0,
+        "per_query": [
+          {
+            "query": "Triage a distributed training job where allreduce hangs on four ranks.",
+            "modal_pick": "uxl-oneccl",
+            "agreement": 1.0,
+            "picks": [
+              "uxl-oneccl",
+              "uxl-oneccl",
+              "uxl-oneccl"
+            ],
+            "n_correct": 3,
+            "gold": "uxl-oneccl"
+          },
+          {
+            "query": "Choose between oneCCL C++ API and NCCL-like C API for a new example.",
+            "modal_pick": "uxl-oneccl",
+            "agreement": 1.0,
+            "picks": [
+              "uxl-oneccl",
+              "uxl-oneccl",
+              "uxl-oneccl"
+            ],
+            "n_correct": 3,
+            "gold": "uxl-oneccl"
+          },
+          {
+            "query": "Review code that submits async allreduce then immediately consumes the destination buffer.",
+            "modal_pick": "uxl-oneccl",
+            "agreement": 1.0,
+            "picks": [
+              "uxl-oneccl",
+              "uxl-oneccl",
+              "uxl-oneccl"
+            ],
+            "n_correct": 3,
+            "gold": "uxl-oneccl"
+          },
+          {
+            "query": "Review a topology alltoallv implementation where the final peer has count zero and the code still derives its send, receive, and in-place temporary pointers from cumulative offsets.",
+            "modal_pick": "uxl-oneccl",
+            "agreement": 1.0,
+            "picks": [
+              "uxl-oneccl",
+              "uxl-oneccl",
+              "uxl-oneccl"
+            ],
+            "n_correct": 3,
+            "gold": "uxl-oneccl"
+          },
+          {
+            "query": "Decide whether an existing sklearn KMeans script should use scikit-learn-intelex or native oneDAL C++.",
+            "modal_pick": "uxl-onedal",
+            "agreement": 1.0,
+            "picks": [
+              "uxl-onedal",
+              "uxl-onedal",
+              "uxl-onedal"
+            ],
+            "n_correct": 3,
+            "gold": "uxl-onedal"
+          },
+          {
+            "query": "Review a proposal to switch a batch PCA workflow to distributed mode for speed.",
+            "modal_pick": "uxl-onedal",
+            "agreement": 1.0,
+            "picks": [
+              "uxl-onedal",
+              "uxl-onedal",
+              "uxl-onedal"
+            ],
+            "n_correct": 3,
+            "gold": "uxl-onedal"
+          },
+          {
+            "query": "Debug changed model quality after converting input arrays to oneDAL tables.",
+            "modal_pick": "uxl-onedal",
+            "agreement": 1.0,
+            "picks": [
+              "uxl-onedal",
+              "uxl-onedal",
+              "uxl-onedal"
+            ],
+            "n_correct": 3,
+            "gold": "uxl-onedal"
+          },
+          {
+            "query": "Plan a oneDNN matmul integration for fp32 tensors on CPU, including memory descriptors, correctness validation, and when to use benchdnn.",
+            "modal_pick": "uxl-onednn",
+            "agreement": 1.0,
+            "picks": [
+              "uxl-onednn",
+              "uxl-onednn",
+              "uxl-onednn"
+            ],
+            "n_correct": 3,
+            "gold": "uxl-onednn"
+          },
+          {
+            "query": "Review a proposal to fuse convolution, bias, and ReLU before there is an unfused reference test.",
+            "modal_pick": "uxl-onednn",
+            "agreement": 1.0,
+            "picks": [
+              "uxl-onednn",
+              "uxl-onednn",
+              "uxl-onednn"
+            ],
+            "n_correct": 3,
+            "gold": "uxl-onednn"
+          },
+          {
+            "query": "Triage a oneDNN performance regression after a layout change introduced extra reorders.",
+            "modal_pick": "uxl-onednn",
+            "agreement": 1.0,
+            "picks": [
+              "uxl-onednn",
+              "uxl-onednn",
+              "uxl-onednn"
+            ],
+            "n_correct": 3,
+            "gold": "uxl-onednn"
+          },
+          {
+            "query": "Triage a fused-convolution benchdnn case that passes correctness mode but crashes in run and simulation modes.",
+            "modal_pick": "uxl-onednn",
+            "agreement": 1.0,
+            "picks": [
+              "uxl-onednn",
+              "uxl-onednn",
+              "uxl-onednn"
+            ],
+            "n_correct": 3,
+            "gold": "uxl-onednn"
+          },
+          {
+            "query": "Decide whether to use host execution policies or a SYCL device policy for sorting a vector.",
+            "modal_pick": "uxl-onedpl",
+            "agreement": 1.0,
+            "picks": [
+              "uxl-onedpl",
+              "uxl-onedpl",
+              "uxl-onedpl"
+            ],
+            "n_correct": 3,
+            "gold": "uxl-onedpl"
+          },
+          {
+            "query": "Debug wrong results after a device algorithm writes data that is immediately read on host.",
+            "modal_pick": "uxl-onedpl",
+            "agreement": 1.0,
+            "picks": [
+              "uxl-onedpl",
+              "uxl-onedpl",
+              "uxl-onedpl"
+            ],
+            "n_correct": 3,
+            "gold": "uxl-onedpl"
+          },
+          {
+            "query": "Port a std::transform plus std::reduce sequence to oneDPL on GPU.",
+            "modal_pick": "uxl-onedpl",
+            "agreement": 1.0,
+            "picks": [
+              "uxl-onedpl",
+              "uxl-onedpl",
+              "uxl-onedpl"
+            ],
+            "n_correct": 3,
+            "gold": "uxl-onedpl"
+          },
+          {
+            "query": "Review a host-parallel key sort when equal-key records must retain arrival order.",
+            "modal_pick": "uxl-onedpl",
+            "agreement": 1.0,
+            "picks": [
+              "uxl-onedpl",
+              "uxl-onedpl",
+              "uxl-onedpl"
+            ],
+            "n_correct": 3,
+            "gold": "uxl-onedpl"
+          },
+          {
+            "query": "Choose between runtime dispatch and compile-time dispatch for an app that runs BLAS GEMM on CPU and NVIDIA GPU.",
+            "modal_pick": "uxl-onemath",
+            "agreement": 1.0,
+            "picks": [
+              "uxl-onemath",
+              "uxl-onemath",
+              "uxl-onemath"
+            ],
+            "n_correct": 3,
+            "gold": "uxl-onemath"
+          },
+          {
+            "query": "Diagnose a CMake build that cannot find oneMath after the user switched from icpx to clang++.",
+            "modal_pick": "uxl-onemath",
+            "agreement": 1.0,
+            "picks": [
+              "uxl-onemath",
+              "uxl-onemath",
+              "uxl-onemath"
+            ],
+            "n_correct": 3,
+            "gold": "uxl-onemath"
+          },
+          {
+            "query": "Advise whether RNG should be called from host code or inside a SYCL kernel.",
+            "modal_pick": "uxl-onemath",
+            "agreement": 1.0,
+            "picks": [
+              "uxl-onemath",
+              "uxl-onemath",
+              "uxl-onemath"
+            ],
+            "n_correct": 3,
+            "gold": "uxl-onemath"
+          },
+          {
+            "query": "Plan adding a new BLAS backend wrapper for a third-party library.",
+            "modal_pick": "uxl-onemath",
+            "agreement": 1.0,
+            "picks": [
+              "uxl-onemath",
+              "uxl-onemath",
+              "uxl-onemath"
+            ],
+            "n_correct": 3,
+            "gold": "uxl-onemath"
+          },
+          {
+            "query": "Triage an app that links ONEMATH::onemath successfully but fails at runtime when selecting an NVIDIA GPU.",
+            "modal_pick": "uxl-onemath",
+            "agreement": 1.0,
+            "picks": [
+              "uxl-onemath",
+              "uxl-onemath",
+              "uxl-onemath"
+            ],
+            "n_correct": 3,
+            "gold": "uxl-onemath"
+          },
+          {
+            "query": "Parallelize a CPU loop that writes to a shared histogram.",
+            "modal_pick": "uxl-onetbb",
+            "agreement": 1.0,
+            "picks": [
+              "uxl-onetbb",
+              "uxl-onetbb",
+              "uxl-onetbb"
+            ],
+            "n_correct": 3,
+            "gold": "uxl-onetbb"
+          },
+          {
+            "query": "Choose a oneTBB pattern for a three-stage image pipeline with bounded I/O and CPU-heavy processing.",
+            "modal_pick": "uxl-onetbb",
+            "agreement": 1.0,
+            "picks": [
+              "uxl-onetbb",
+              "uxl-onetbb",
+              "uxl-onetbb"
+            ],
+            "n_correct": 3,
+            "gold": "uxl-onetbb"
+          },
+          {
+            "query": "Diagnose slower performance after adding oneTBB inside an app that already owns a thread pool.",
+            "modal_pick": "uxl-onetbb",
+            "agreement": 1.0,
+            "picks": [
+              "uxl-onetbb",
+              "uxl-onetbb",
+              "uxl-onetbb"
+            ],
+            "n_correct": 3,
+            "gold": "uxl-onetbb"
+          },
+          {
+            "query": "Repair a multi-stage flow graph where each admitted job owns a scarce scratch lease, individual stages can fail, and failures sometimes strand capacity so later jobs hang.",
+            "modal_pick": "uxl-onetbb",
+            "agreement": 1.0,
+            "picks": [
+              "uxl-onetbb",
+              "uxl-onetbb",
+              "uxl-onetbb"
+            ],
+            "n_correct": 3,
+            "gold": "uxl-onetbb"
+          },
+          {
+            "query": "Investigate a cheap parallel loop that regressed with grainsize 1 and whose timings also change when the process spans NUMA nodes.",
+            "modal_pick": "uxl-onetbb",
+            "agreement": 1.0,
+            "picks": [
+              "uxl-onetbb",
+              "uxl-onetbb",
+              "uxl-onetbb"
+            ],
+            "n_correct": 3,
+            "gold": "uxl-onetbb"
+          },
+          {
+            "query": "Review a claim that a GPU path is faster based on one tiny input and no synchronization.",
+            "modal_pick": "uxl-performance-validation",
+            "agreement": 1.0,
+            "picks": [
+              "uxl-performance-validation",
+              "uxl-performance-validation",
+              "uxl-performance-validation"
+            ],
+            "n_correct": 3,
+            "gold": "uxl-performance-validation"
+          },
+          {
+            "query": "Design a benchmark report for a oneMath backend change.",
+            "modal_pick": "uxl-performance-validation",
+            "agreement": 1.0,
+            "picks": [
+              "uxl-performance-validation",
+              "uxl-performance-validation",
+              "uxl-performance-validation"
+            ],
+            "n_correct": 3,
+            "gold": "uxl-performance-validation"
+          },
+          {
+            "query": "Handle different floating point reduction results between CPU and GPU implementations.",
+            "modal_pick": "uxl-performance-validation",
+            "agreement": 1.0,
+            "picks": [
+              "uxl-performance-validation",
+              "uxl-performance-validation",
+              "uxl-performance-validation"
+            ],
+            "n_correct": 3,
+            "gold": "uxl-performance-validation"
+          },
+          {
+            "query": "Triage a oneTBB service that slows down in a Docker container configured with --cpus=2 even though the process reports eight online CPUs.",
+            "modal_pick": "uxl-performance-validation",
+            "agreement": 1.0,
+            "picks": [
+              "uxl-performance-validation",
+              "uxl-performance-validation",
+              "uxl-performance-validation"
+            ],
+            "n_correct": 3,
+            "gold": "uxl-performance-validation"
+          },
+          {
+            "query": "Diagnose a CMake configure failure after changing CMAKE_CXX_COMPILER from icpx to clang++.",
+            "modal_pick": "uxl-sycl-build-debug",
+            "agreement": 1.0,
+            "picks": [
+              "uxl-sycl-build-debug",
+              "uxl-sycl-build-debug",
+              "uxl-sycl-build-debug"
+            ],
+            "n_correct": 3,
+            "gold": "uxl-sycl-build-debug"
+          },
+          {
+            "query": "Debug a sample that builds but cannot find a GPU at runtime.",
+            "modal_pick": "uxl-sycl-build-debug",
+            "agreement": 1.0,
+            "picks": [
+              "uxl-sycl-build-debug",
+              "uxl-sycl-build-debug",
+              "uxl-sycl-build-debug"
+            ],
+            "n_correct": 3,
+            "gold": "uxl-sycl-build-debug"
+          },
+          {
+            "query": "Troubleshoot unresolved symbols when linking a oneMath compile-time dispatch example.",
+            "modal_pick": "uxl-onemath",
+            "agreement": 1.0,
+            "picks": [
+              "uxl-onemath",
+              "uxl-onemath",
+              "uxl-onemath"
+            ],
+            "n_correct": 0,
+            "gold": "uxl-sycl-build-debug"
+          },
+          {
+            "query": "Diagnose a oneDNN CPU example that intermittently crashes when the library was built for the SYCL/TBB CPU runtime but the application also enables OpenMP. The example becomes stable when oneDNN verbose logging is enabled.",
+            "modal_pick": "uxl-onednn",
+            "agreement": 1.0,
+            "picks": [
+              "uxl-onednn",
+              "uxl-onednn",
+              "uxl-onednn"
+            ],
+            "n_correct": 0,
+            "gold": "uxl-sycl-build-debug"
+          }
+        ]
+      },
+      "n_failed": 0,
+      "n_abstained": 0,
+      "first_error": null
+    }
+  },
+  "field": {
+    "include_disabled": false,
+    "include_invalid": false,
+    "keep_copies_under": null,
+    "competitors": [
+      "uxl-oneccl",
+      "uxl-onedal",
+      "uxl-onednn",
+      "uxl-onedpl",
+      "uxl-onemath",
+      "uxl-onetbb",
+      "uxl-performance-validation",
+      "uxl-sycl-build-debug"
+    ],
+    "left_out": [],
+    "spec_warnings": [],
+    "dropped_queries": []
+  },
+  "cost": {
+    "llm_calls": 99,
+    "input_tokens": 187047,
+    "output_tokens": 13368,
+    "cache_read_tokens": 124566,
+    "cache_write_tokens": 62283,
+    "replayed_calls": 0,
+    "usd": null,
+    "by_role": [
+      {
+        "model": "haiku",
+        "provider": "claude-cli",
+        "role": "selector",
+        "llm_calls": 99,
+        "input_tokens": 187047,
+        "output_tokens": 13368,
+        "cache_read_tokens": 124566,
+        "cache_write_tokens": 62283,
+        "replayed_calls": 0,
+        "usd": null
+      }
+    ]
+  }
+}

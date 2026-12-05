@@ -1,0 +1,7 @@
+Loaded 2 personas from <lab>/oneTBB/inputs/personas.json
+Extracting seed topics for oneTBB C++ threading library...
+✓ Extracted 20 seed topics
+Generating questions using claude-cli/sonnet...
+✓ Generated 16 questions
+
+✅ Saved 16 questions to <lab>/oneTBB/runs/E1-questions-generate__20261202T182802Z/questions.json

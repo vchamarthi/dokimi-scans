@@ -1,0 +1,8 @@
+usage: dokimi delivery report [-h] [--json] result
+
+positional arguments:
+  result
+
+options:
+  -h, --help  show this help message and exit
+  --json

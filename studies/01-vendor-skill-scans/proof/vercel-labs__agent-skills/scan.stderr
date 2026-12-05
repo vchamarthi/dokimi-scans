@@ -1,0 +1,1 @@
+note: no .agent-eval/repo-eval.yaml in /tmp/task5/vercel-labs__agent-skills; checking the default guidance globs **/AGENTS.md, **/CLAUDE.md, .github/copilot-instructions.md, .github/instructions/*.md (pass --manifest-file to choose)

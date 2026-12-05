@@ -1,0 +1,40 @@
+usage: dokimi catalog trigger-probe [-h] --catalog CATALOG
+                                    --trigger-set TRIGGER_SET
+                                    [--target TARGET] [--model MODEL]
+                                    [--reps N] [--max-turns MAX_TURNS]
+                                    [--timeout TIMEOUT]
+                                    [--concurrency CONCURRENCY]
+                                    [--limit LIMIT]
+                                    [--listing-budget-fraction LISTING_BUDGET_FRACTION]
+                                    [--sealed] [--claude CLAUDE]
+                                    [--no-known-positive] --out OUT
+
+options:
+  -h, --help            show this help message and exit
+  --catalog CATALOG     Directory of skills, installed as .claude/skills
+  --trigger-set TRIGGER_SET
+                        skill-reach QuerySet, skill-creator set (with
+                        --target) or questions with expected_skill
+  --target TARGET       Target skill of a skill-creator set
+  --model MODEL         --model passed to claude (default: the harness
+                        default)
+  --reps N              Fresh runs per query (default: 1)
+  --max-turns MAX_TURNS
+                        claude --max-turns (default: 3); every run that hit it
+                        is counted in max_turns_hit, those without a Skill
+                        call (scored as no load) also in max_turns_no_load
+  --timeout TIMEOUT     Seconds per run (default: 300)
+  --concurrency CONCURRENCY
+                        Queries run at once (default: 4)
+  --limit LIMIT         Only the first N labelled queries
+  --listing-budget-fraction LISTING_BUDGET_FRACTION
+                        skillListingBudgetFraction for the run (default: the
+                        harness's own, 0.01)
+  --sealed              Switch off bundled skills as the docker-claude arms do
+                        (default: stock harness)
+  --claude CLAUDE       claude executable (default: claude)
+  --no-known-positive   Skip the known-positive guard: one explicit run that
+                        must load a catalog skill before the labelled queries;
+                        a failed guard exits 1 with an 'invalid: ...' or
+                        'error: ...' status
+  --out OUT             Output JSON path

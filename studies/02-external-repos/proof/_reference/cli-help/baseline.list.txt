@@ -1,0 +1,5 @@
+usage: dokimi baseline list [-h] [--product PRODUCT]
+
+options:
+  -h, --help         show this help message and exit
+  --product PRODUCT  Filter by product

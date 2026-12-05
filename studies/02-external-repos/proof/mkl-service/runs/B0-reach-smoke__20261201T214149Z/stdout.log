@@ -1,0 +1,13 @@
+claude-code 2.1.333  model=haiku  cost=$0.0000
+  [0] cwd=.
+                                  0
+.github/AGENTS.md                 E
+.github/copilot-instructions.md   E
+AGENTS.md                         E
+conda-recipe/AGENTS.md            E
+examples/AGENTS.md                E
+mkl/AGENTS.md                     E
+mkl/tests/AGENTS.md               E
+L loaded  T truncated  F fetched (after a tool read)  . not loaded  E error
+error in cwd=.: exit 1 (error result)
+wrote <lab>/mkl-service/runs/B0-reach-smoke__20261201T214149Z/out/reach.json

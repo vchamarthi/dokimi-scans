@@ -1,0 +1,288 @@
+{
+  "schema_version": "plan.v1",
+  "run_id": "20261202T220323Z-276fdcd2",
+  "dokimi_version": "0.2.0",
+  "subjects": [
+    {
+      "id": "skill/academy-guide",
+      "kind": "skill",
+      "sha": "6e83444ffacecd38b93d1be8381967de84a427f6",
+      "fingerprint": "aaf00b9d887f56c69d2ef571e863f5905ebc4d27af8cbb5dddf1c9911b829f83"
+    },
+    {
+      "id": "skill/algorithmic-art",
+      "kind": "skill",
+      "sha": "6e83444ffacecd38b93d1be8381967de84a427f6",
+      "fingerprint": "da38e88ac1168e338a1b9d04ad7e3e841e7494097459f7a564ea14c669092a02"
+    },
+    {
+      "id": "skill/brand-guidelines",
+      "kind": "skill",
+      "sha": "6e83444ffacecd38b93d1be8381967de84a427f6",
+      "fingerprint": "387124210d463904855769fa2c999e8a4efa54e89ab456f2e07cded594981353"
+    },
+    {
+      "id": "skill/canvas-design",
+      "kind": "skill",
+      "sha": "6e83444ffacecd38b93d1be8381967de84a427f6",
+      "fingerprint": "88bc1c0f9a5808f246656a1b48e376e4d0fc6984534e2acf1e91e4c9e8126b23"
+    },
+    {
+      "id": "skill/claude-api",
+      "kind": "skill",
+      "sha": "6e83444ffacecd38b93d1be8381967de84a427f6",
+      "fingerprint": "21ae30eb82d63f577728eae0a4b1cd341dc68452f4008868585870da6d439e2c"
+    },
+    {
+      "id": "skill/discernment-nudge",
+      "kind": "skill",
+      "sha": "6e83444ffacecd38b93d1be8381967de84a427f6",
+      "fingerprint": "dd5e94cc455c5dca75fa5ec987db69e1f216592a89dd5da0c541409fb72f227b"
+    },
+    {
+      "id": "skill/doc-coauthoring",
+      "kind": "skill",
+      "sha": "6e83444ffacecd38b93d1be8381967de84a427f6",
+      "fingerprint": "402f5596ee9ca8ce8bbe8248abc80161785bf8d0c02d7ca7e17f4c41fcdd3c75"
+    },
+    {
+      "id": "skill/docx",
+      "kind": "skill",
+      "sha": "6e83444ffacecd38b93d1be8381967de84a427f6",
+      "fingerprint": "66eefe4b8d057a04cc41f9d34cddaf53dc011f943bbb9078e5cb731e08589290"
+    },
+    {
+      "id": "skill/frontend-design",
+      "kind": "skill",
+      "sha": "6e83444ffacecd38b93d1be8381967de84a427f6",
+      "fingerprint": "d55d581490111ef10d26da1a769e6ac863094ea6809423578617d8431d793fd1"
+    },
+    {
+      "id": "skill/internal-comms",
+      "kind": "skill",
+      "sha": "6e83444ffacecd38b93d1be8381967de84a427f6",
+      "fingerprint": "54116b79663d06ea2bb5622acae1a5635d236fee72eb006bf199c1532ca8e935"
+    },
+    {
+      "id": "skill/mcp-builder",
+      "kind": "skill",
+      "sha": "6e83444ffacecd38b93d1be8381967de84a427f6",
+      "fingerprint": "67d3dde3a0eaaec0a1b5ea01074bddb19d9abb5a9f6640303565775c5ebf2ddc"
+    },
+    {
+      "id": "skill/pdf",
+      "kind": "skill",
+      "sha": "6e83444ffacecd38b93d1be8381967de84a427f6",
+      "fingerprint": "a3cf1fad1e33d0c86fd62170ba30cb95c113f72b4576727bd8a9e5d0e58e911e"
+    },
+    {
+      "id": "skill/pptx",
+      "kind": "skill",
+      "sha": "6e83444ffacecd38b93d1be8381967de84a427f6",
+      "fingerprint": "48a27dba2754578f4b368c727ecfb8e53aab13b9214d5a0956db73f0a2be4631"
+    },
+    {
+      "id": "skill/skill-creator",
+      "kind": "skill",
+      "sha": "6e83444ffacecd38b93d1be8381967de84a427f6",
+      "fingerprint": "ab011180da50f7746fdbbb42acda522dd3a3eeaba77f08c6ad0733694824fc40"
+    },
+    {
+      "id": "skill/slack-gif-creator",
+      "kind": "skill",
+      "sha": "6e83444ffacecd38b93d1be8381967de84a427f6",
+      "fingerprint": "a7a1c1bae074eb29d78640727177069cc0e031da3fad277b070c449ade608f1b"
+    },
+    {
+      "id": "skill/theme-factory",
+      "kind": "skill",
+      "sha": "6e83444ffacecd38b93d1be8381967de84a427f6",
+      "fingerprint": "61afe1b37a5572de661aa9c5309908607223bf7fb28d8e3b270450e7f1efe178"
+    },
+    {
+      "id": "skill/web-artifacts-builder",
+      "kind": "skill",
+      "sha": "6e83444ffacecd38b93d1be8381967de84a427f6",
+      "fingerprint": "79791dbd55cc6db7277b777bb55306c23502644912b8614bb3d9015045b85808"
+    },
+    {
+      "id": "skill/webapp-testing",
+      "kind": "skill",
+      "sha": "6e83444ffacecd38b93d1be8381967de84a427f6",
+      "fingerprint": "781c46e76bcdae9f95167648bb6e7d6b06a3525b389a0212dc824dedc886c1b5"
+    },
+    {
+      "id": "skill/xlsx",
+      "kind": "skill",
+      "sha": "6e83444ffacecd38b93d1be8381967de84a427f6",
+      "fingerprint": "1fc77c72136759753a4e82830eb6bc7028a1c12da34a2adb842327bcac97de41"
+    }
+  ],
+  "suites": [
+    {
+      "id": "catalog-static",
+      "hash": "4c77b96444a6fa826e33d36a5187af96f4a4ea2b01f452b9c7a4b0ababbe126d",
+      "reasons": [
+        "deterministic catalog integrity and selected skill checks"
+      ]
+    }
+  ],
+  "models": [
+    null
+  ],
+  "harnesses": [
+    "catalog-static"
+  ],
+  "grader": {
+    "id": "catalog-static",
+    "digest": "sha256:a10aa835f10272cd08ca2e6d118ed31503b00770494c4a37c867476d8c02241a"
+  },
+  "varied_variable": "none-static-checks",
+  "cells": [
+    {
+      "cell_id": "c-ca51761438dc781d",
+      "arm": "catalog-static",
+      "model": null,
+      "task": "catalog-integrity",
+      "rep": 1
+    },
+    {
+      "cell_id": "c-6d7d661268ed2aeb",
+      "arm": "catalog-static",
+      "model": null,
+      "task": "skill/academy-guide",
+      "rep": 1
+    },
+    {
+      "cell_id": "c-cf59a0339647845d",
+      "arm": "catalog-static",
+      "model": null,
+      "task": "skill/algorithmic-art",
+      "rep": 1
+    },
+    {
+      "cell_id": "c-02906f80ddfdd641",
+      "arm": "catalog-static",
+      "model": null,
+      "task": "skill/brand-guidelines",
+      "rep": 1
+    },
+    {
+      "cell_id": "c-44005e5810ff0e68",
+      "arm": "catalog-static",
+      "model": null,
+      "task": "skill/canvas-design",
+      "rep": 1
+    },
+    {
+      "cell_id": "c-3a67d2ab56947056",
+      "arm": "catalog-static",
+      "model": null,
+      "task": "skill/claude-api",
+      "rep": 1
+    },
+    {
+      "cell_id": "c-6e331e5e4758e2da",
+      "arm": "catalog-static",
+      "model": null,
+      "task": "skill/discernment-nudge",
+      "rep": 1
+    },
+    {
+      "cell_id": "c-7631cf50aefbd76a",
+      "arm": "catalog-static",
+      "model": null,
+      "task": "skill/doc-coauthoring",
+      "rep": 1
+    },
+    {
+      "cell_id": "c-67b3497e0f0a3137",
+      "arm": "catalog-static",
+      "model": null,
+      "task": "skill/docx",
+      "rep": 1
+    },
+    {
+      "cell_id": "c-6ee3ee78ee129516",
+      "arm": "catalog-static",
+      "model": null,
+      "task": "skill/frontend-design",
+      "rep": 1
+    },
+    {
+      "cell_id": "c-5e816549d245fafd",
+      "arm": "catalog-static",
+      "model": null,
+      "task": "skill/internal-comms",
+      "rep": 1
+    },
+    {
+      "cell_id": "c-cb65115287b809f4",
+      "arm": "catalog-static",
+      "model": null,
+      "task": "skill/mcp-builder",
+      "rep": 1
+    },
+    {
+      "cell_id": "c-1682d732e1f1f52e",
+      "arm": "catalog-static",
+      "model": null,
+      "task": "skill/pdf",
+      "rep": 1
+    },
+    {
+      "cell_id": "c-d9340bd8e76127ed",
+      "arm": "catalog-static",
+      "model": null,
+      "task": "skill/pptx",
+      "rep": 1
+    },
+    {
+      "cell_id": "c-5ce217068c0a5fd9",
+      "arm": "catalog-static",
+      "model": null,
+      "task": "skill/skill-creator",
+      "rep": 1
+    },
+    {
+      "cell_id": "c-6c6a1b7d643100d7",
+      "arm": "catalog-static",
+      "model": null,
+      "task": "skill/slack-gif-creator",
+      "rep": 1
+    },
+    {
+      "cell_id": "c-f4df4d267affa32e",
+      "arm": "catalog-static",
+      "model": null,
+      "task": "skill/theme-factory",
+      "rep": 1
+    },
+    {
+      "cell_id": "c-fd56b24503aa1115",
+      "arm": "catalog-static",
+      "model": null,
+      "task": "skill/web-artifacts-builder",
+      "rep": 1
+    },
+    {
+      "cell_id": "c-08498cbd66779da5",
+      "arm": "catalog-static",
+      "model": null,
+      "task": "skill/webapp-testing",
+      "rep": 1
+    },
+    {
+      "cell_id": "c-4fc1d25d2936f97b",
+      "arm": "catalog-static",
+      "model": null,
+      "task": "skill/xlsx",
+      "rep": 1
+    }
+  ],
+  "budget": {
+    "cells": 20,
+    "agent_calls": 0,
+    "cost_usd": 0
+  }
+}

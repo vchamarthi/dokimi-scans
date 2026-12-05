@@ -1,0 +1,10 @@
+usage: dokimi eval personas [-h] {discover,validate} ...
+
+positional arguments:
+  {discover,validate}
+    discover           Discover personas from a GitHub repo or product
+                       description [paid]
+    validate           Validate and approve persona file [free]
+
+options:
+  -h, --help           show this help message and exit

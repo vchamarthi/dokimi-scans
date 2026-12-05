@@ -1,0 +1,29 @@
+usage: dokimi eval score panel [-h] --answers ANSWERS --product PRODUCT
+                               [--out OUTPUT] [--model MODEL]
+                               [--provider {openai,openai-codex,anthropic,amazon-bedrock,google-vertex,openrouter,claude-cli,codex-cli,copilot-cli}]
+                               [--roles ROLES] [--judge-configs JUDGE_CONFIGS]
+                               [--concurrency CONCURRENCY] [--limit LIMIT]
+                               [--judge-temperature JUDGE_TEMPERATURE]
+
+options:
+  -h, --help            show this help message and exit
+  --answers ANSWERS     Path to answers JSON file
+  --product PRODUCT     Product name (e.g., oneTBB)
+  --out OUTPUT          Output file (default: eval/{product}_panel.json)
+  --model MODEL         Default LLM model for all judges
+  --provider {openai,openai-codex,anthropic,amazon-bedrock,google-vertex,openrouter,claude-cli,codex-cli,copilot-cli}
+  --roles ROLES         Comma-separated judge roles (default:
+                        technical_expert,developer_advocate,doc_reviewer)
+  --judge-configs JUDGE_CONFIGS
+                        Per-role model config (overrides
+                        --model/--provider/--roles). Format:
+                        'role:model:provider,...' e.g.
+                        'technical_expert:claude-
+                        sonnet-5-5:anthropic,developer_advocate:claude-opus-5-
+                        5:anthropic,doc_reviewer:gemini-2.0-flash:google'
+  --concurrency CONCURRENCY
+                        Parallel judge API calls (default: 6)
+  --limit LIMIT         Evaluate only first N answers (useful for testing)
+  --judge-temperature JUDGE_TEMPERATURE
+                        Sampling temperature for every panel judge, recorded
+                        as judge_temperature

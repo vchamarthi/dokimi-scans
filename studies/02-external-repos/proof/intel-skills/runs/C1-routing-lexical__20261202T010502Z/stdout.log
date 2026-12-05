@@ -1,0 +1,7 @@
+OK Saved all-vs-all routing: <lab>/intel-skills/runs/C1-routing-lexical__20261202T010502Z/routing.json
+all-vs-all: 35 skills in the field, 44 queries over 12 skills with queries
+lexical: dpnp-troubleshooting picked for 3 of 41 sibling queries (from dpnp-memory, dpnp-migration, dpnp-quickstart)
+lexical: dpnp-random picked for 2 of 41 sibling queries (from dpnp-interop, dpnp-quickstart)
+lexical: openvino-gpu-run picked for 2 of 40 sibling queries (from ai-inference-deploy)
+lexical: dpnp-quickstart picked for 1 of 41 sibling queries (from dpnp-migration)
+lexical: torch-xpu-bench picked for 1 of 44 sibling queries (from ai-inference-deploy)

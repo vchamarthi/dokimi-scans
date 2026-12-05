@@ -1,0 +1,8 @@
+usage: dokimi subjects evidence [-h] [--out OUT] scorecard
+
+positional arguments:
+  scorecard   subject_scorecard JSON written by `subjects run`
+
+options:
+  -h, --help  show this help message and exit
+  --out OUT   Output file (default: skill-evidence.json next to the scorecard)

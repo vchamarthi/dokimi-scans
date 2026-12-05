@@ -1,0 +1,4 @@
+Judge response unparseable (attempt 1/3): Judge score 'completeness' is not a number: 'It covers dtypes, scales, formats, attributes, and the fallback rationale, but gives no definitive supported combinations, leaving the user with a checklist rather than the actual requirements.'
+Judge response unparseable (attempt 2/3): Missing keys in judge response: {'correctness'}
+Judge response unparseable (attempt 1/3): Expecting ',' delimiter: line 10 column 343 (char 512)
+Judge response unparseable (attempt 2/3): Expecting ',' delimiter: line 10 column 323 (char 492)

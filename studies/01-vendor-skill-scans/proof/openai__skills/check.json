@@ -1,0 +1,2751 @@
+{
+  "schema_version": "cli_output.v1",
+  "kind": "catalog check",
+  "run_id": "20261202T220324Z-69137770",
+  "status": "complete",
+  "verdict": "pass",
+  "reason": null,
+  "error": null,
+  "summary": {
+    "dokimi_version": "0.2.0",
+    "skills": {
+      "ok": 19,
+      "warn": 25,
+      "error": 0,
+      "skipped": 0
+    },
+    "tasks": 0
+  },
+  "subjects": [
+    {
+      "subject": "aspnet-core",
+      "verdict": "pass",
+      "findings": []
+    },
+    {
+      "subject": "chatgpt-apps",
+      "verdict": "pass",
+      "findings": []
+    },
+    {
+      "subject": "cli-creator",
+      "verdict": "pass",
+      "findings": []
+    },
+    {
+      "subject": "cloudflare-deploy",
+      "verdict": "pass",
+      "findings": [
+        {
+          "level": "warn",
+          "code": "pipe-to-shell",
+          "message": "a download is piped into a shell or interpreter in references/sandbox/patterns.md (line 40); save the file, read it, then run it",
+          "file": "skills/.curated/cloudflare-deploy/SKILL.md"
+        },
+        {
+          "level": "warn",
+          "code": "install-unpinned",
+          "message": "34 installs name no version (npx wrangler, npm ai-gateway-provider, npm ai, ...); pin each as `pkg==1.2.3` (pip) or `pkg@1.2.3` (npm)",
+          "file": "skills/.curated/cloudflare-deploy/SKILL.md"
+        },
+        {
+          "level": "warn",
+          "code": "legacy-model-id",
+          "message": "references/agents-sdk/README.md line 36: model ID 'gpt-4' is retired by openai on 2026-10-23; if this text calls the model, use gpt-5.6-sol (the vendor's replacement; check it is still served)",
+          "file": "skills/.curated/cloudflare-deploy/SKILL.md"
+        },
+        {
+          "level": "warn",
+          "code": "legacy-model-id",
+          "message": "references/agents-sdk/api.md line 16: model ID 'gpt-4' is retired by openai on 2026-10-23; if this text calls the model, use gpt-5.6-sol (the vendor's replacement; check it is still served)",
+          "file": "skills/.curated/cloudflare-deploy/SKILL.md"
+        },
+        {
+          "level": "warn",
+          "code": "legacy-model-id",
+          "message": "references/agents-sdk/gotchas.md line 26: model ID 'gpt-4' is retired by openai on 2026-10-23; if this text calls the model, use gpt-5.6-sol (the vendor's replacement; check it is still served)",
+          "file": "skills/.curated/cloudflare-deploy/SKILL.md"
+        },
+        {
+          "level": "warn",
+          "code": "legacy-model-id",
+          "message": "references/agents-sdk/patterns.md line 16: model ID 'gpt-4' is retired by openai on 2026-10-23; if this text calls the model, use gpt-5.6-sol (the vendor's replacement; check it is still served)",
+          "file": "skills/.curated/cloudflare-deploy/SKILL.md"
+        },
+        {
+          "level": "warn",
+          "code": "legacy-model-id",
+          "message": "references/ai-gateway/README.md line 53: model ID 'claude-sonnet-4-5' is deprecated by anthropic, retires 2026-11-30; if this text calls the model, use claude-sonnet-5-5 (the vendor's replacement; check it is still served)",
+          "file": "skills/.curated/cloudflare-deploy/SKILL.md"
+        },
+        {
+          "level": "warn",
+          "code": "legacy-model-id",
+          "message": "references/ai-gateway/features.md line 80: model ID 'claude-sonnet-4-5' is deprecated by anthropic, retires 2026-11-30; if this text calls the model, use claude-sonnet-5-5 (the vendor's replacement; check it is still served)",
+          "file": "skills/.curated/cloudflare-deploy/SKILL.md"
+        },
+        {
+          "level": "warn",
+          "code": "legacy-model-id",
+          "message": "references/ai-gateway/features.md line 81: model ID 'gemini-2.0-flash' is retired by google on 2026-06-01; if this text calls the model, use gemini-3.6-flash (the vendor's replacement; check it is still served)",
+          "file": "skills/.curated/cloudflare-deploy/SKILL.md"
+        },
+        {
+          "level": "warn",
+          "code": "legacy-model-id",
+          "message": "references/ai-gateway/sdk-integration.md line 28: model ID 'claude-sonnet-4-5' is deprecated by anthropic, retires 2026-11-30; if this text calls the model, use claude-sonnet-5-5 (the vendor's replacement; check it is still served)",
+          "file": "skills/.curated/cloudflare-deploy/SKILL.md"
+        },
+        {
+          "level": "warn",
+          "code": "legacy-model-id",
+          "message": "references/workers-ai/gotchas.md line 110: model ID 'gpt-3.5-turbo' is retired by openai on 2026-10-23; if this text calls the model, use gpt-5.6-terra (the vendor's replacement; check it is still served)",
+          "file": "skills/.curated/cloudflare-deploy/SKILL.md"
+        }
+      ]
+    },
+    {
+      "subject": "define-goal",
+      "verdict": "pass",
+      "findings": []
+    },
+    {
+      "subject": "figma",
+      "verdict": "pass",
+      "findings": []
+    },
+    {
+      "subject": "figma-code-connect-components",
+      "verdict": "pass",
+      "findings": [
+        {
+          "level": "warn",
+          "code": "link-escapes-skill",
+          "message": "link '../figma-use/SKILL.md' points outside the skill directory; it breaks when the skill is installed alone",
+          "file": "skills/.curated/figma-code-connect-components/SKILL.md",
+          "line": 15
+        },
+        {
+          "level": "warn",
+          "code": "link-escapes-skill",
+          "message": "link '../figma-generate-design/SKILL.md' points outside the skill directory; it breaks when the skill is installed alone",
+          "file": "skills/.curated/figma-code-connect-components/SKILL.md",
+          "line": 16
+        },
+        {
+          "level": "warn",
+          "code": "link-escapes-skill",
+          "message": "link '../figma-implement-design/SKILL.md' points outside the skill directory; it breaks when the skill is installed alone",
+          "file": "skills/.curated/figma-code-connect-components/SKILL.md",
+          "line": 17
+        },
+        {
+          "level": "warn",
+          "code": "bundle-file-unreferenced",
+          "message": "2 of 2 bundled scripts and documents are never named in SKILL.md or a document it names (references/mapping-checklist.md, scripts/normalize_node_id.py); no document names them. Name each one where it is used, or remove it",
+          "file": "skills/.curated/figma-code-connect-components/SKILL.md"
+        }
+      ]
+    },
+    {
+      "subject": "figma-create-design-system-rules",
+      "verdict": "pass",
+      "findings": [
+        {
+          "level": "warn",
+          "code": "body-too-large",
+          "message": "SKILL.md body is 532 lines and about 4459 tokens (characters / 4); the limit is 500 lines or 5000 tokens. Move the detail into bundled files.",
+          "file": "skills/.curated/figma-create-design-system-rules/SKILL.md"
+        },
+        {
+          "level": "warn",
+          "code": "bundle-file-unreferenced",
+          "message": "2 of 2 bundled scripts and documents are never named in SKILL.md or a document it names (references/rule-template.md, scripts/check_agents_md.sh); no document names them. Name each one where it is used, or remove it",
+          "file": "skills/.curated/figma-create-design-system-rules/SKILL.md"
+        }
+      ]
+    },
+    {
+      "subject": "figma-create-new-file",
+      "verdict": "pass",
+      "findings": []
+    },
+    {
+      "subject": "figma-generate-design",
+      "verdict": "pass",
+      "findings": [
+        {
+          "level": "warn",
+          "code": "link-escapes-skill",
+          "message": "link '../figma-use/SKILL.md' points outside the skill directory; it breaks when the skill is installed alone",
+          "file": "skills/.curated/figma-generate-design/SKILL.md",
+          "line": 10
+        },
+        {
+          "level": "warn",
+          "code": "link-escapes-skill",
+          "message": "link '../figma-implement-design/SKILL.md' points outside the skill directory; it breaks when the skill is installed alone",
+          "file": "skills/.curated/figma-generate-design/SKILL.md",
+          "line": 17
+        },
+        {
+          "level": "warn",
+          "code": "link-escapes-skill",
+          "message": "link '../figma-code-connect-components/SKILL.md' points outside the skill directory; it breaks when the skill is installed alone",
+          "file": "skills/.curated/figma-generate-design/SKILL.md",
+          "line": 19
+        },
+        {
+          "level": "warn",
+          "code": "link-escapes-skill",
+          "message": "link '../figma-use/references/variable-patterns.md' points outside the skill directory; it breaks when the skill is installed alone",
+          "file": "skills/.curated/figma-generate-design/SKILL.md",
+          "line": 137
+        },
+        {
+          "level": "warn",
+          "code": "link-escapes-skill",
+          "message": "link '../figma-use/references/text-style-patterns.md' points outside the skill directory; it breaks when the skill is installed alone",
+          "file": "skills/.curated/figma-generate-design/SKILL.md",
+          "line": 164
+        },
+        {
+          "level": "warn",
+          "code": "link-escapes-skill",
+          "message": "link '../figma-use/references/effect-style-patterns.md' points outside the skill directory; it breaks when the skill is installed alone",
+          "file": "skills/.curated/figma-generate-design/SKILL.md",
+          "line": 164
+        },
+        {
+          "level": "warn",
+          "code": "link-escapes-skill",
+          "message": "link '../figma-use/references/component-patterns.md#overriding-text-in-a-component-instance' points outside the skill directory; it breaks when the skill is installed alone",
+          "file": "skills/.curated/figma-generate-design/SKILL.md",
+          "line": 243
+        },
+        {
+          "level": "warn",
+          "code": "link-escapes-skill",
+          "message": "link '../figma-use/references/component-patterns.md' points outside the skill directory; it breaks when the skill is installed alone",
+          "file": "skills/.curated/figma-generate-design/SKILL.md",
+          "line": 314
+        },
+        {
+          "level": "warn",
+          "code": "link-escapes-skill",
+          "message": "link '../figma-use/references/gotchas.md' points outside the skill directory; it breaks when the skill is installed alone",
+          "file": "skills/.curated/figma-generate-design/SKILL.md",
+          "line": 318
+        },
+        {
+          "level": "warn",
+          "code": "link-escapes-skill",
+          "message": "link '../figma-use/SKILL.md#6-error-recovery--self-correction' points outside the skill directory; it breaks when the skill is installed alone",
+          "file": "skills/.curated/figma-generate-design/SKILL.md",
+          "line": 322
+        }
+      ]
+    },
+    {
+      "subject": "figma-generate-library",
+      "verdict": "pass",
+      "findings": [
+        {
+          "level": "warn",
+          "code": "hidden-unicode",
+          "message": "references/naming-conventions.md line 216: U+FE0F VARIATION SELECTOR-16 can hide text from a reader; remove it",
+          "file": "skills/.curated/figma-generate-library/SKILL.md"
+        }
+      ]
+    },
+    {
+      "subject": "figma-implement-design",
+      "verdict": "pass",
+      "findings": [
+        {
+          "level": "warn",
+          "code": "link-escapes-skill",
+          "message": "link '../figma-use/SKILL.md' points outside the skill directory; it breaks when the skill is installed alone",
+          "file": "skills/.curated/figma-implement-design/SKILL.md",
+          "line": 15
+        },
+        {
+          "level": "warn",
+          "code": "link-escapes-skill",
+          "message": "link '../figma-generate-design/SKILL.md' points outside the skill directory; it breaks when the skill is installed alone",
+          "file": "skills/.curated/figma-implement-design/SKILL.md",
+          "line": 16
+        },
+        {
+          "level": "warn",
+          "code": "link-escapes-skill",
+          "message": "link '../figma-code-connect-components/SKILL.md' points outside the skill directory; it breaks when the skill is installed alone",
+          "file": "skills/.curated/figma-implement-design/SKILL.md",
+          "line": 17
+        },
+        {
+          "level": "warn",
+          "code": "link-escapes-skill",
+          "message": "link '../figma-create-design-system-rules/SKILL.md' points outside the skill directory; it breaks when the skill is installed alone",
+          "file": "skills/.curated/figma-implement-design/SKILL.md",
+          "line": 18
+        }
+      ]
+    },
+    {
+      "subject": "figma-use",
+      "verdict": "pass",
+      "findings": [
+        {
+          "level": "warn",
+          "code": "link-escapes-skill",
+          "message": "link '../figma-generate-design/SKILL.md' points outside the skill directory; it breaks when the skill is installed alone",
+          "file": "skills/.curated/figma-use/SKILL.md",
+          "line": 12
+        }
+      ]
+    },
+    {
+      "subject": "gh-address-comments",
+      "verdict": "pass",
+      "findings": [
+        {
+          "level": "note",
+          "code": "script-lint",
+          "message": "bundled-script lint: ruff 2 (S603 x1, S101 x1)",
+          "file": "skills/.curated/gh-address-comments/SKILL.md"
+        },
+        {
+          "level": "warn",
+          "code": "description-no-when",
+          "message": "description has no 'when' clause (e.g. 'use when ...'); the model chooses the skill from the description alone",
+          "file": "skills/.curated/gh-address-comments/SKILL.md"
+        }
+      ]
+    },
+    {
+      "subject": "gh-fix-ci",
+      "verdict": "pass",
+      "findings": [
+        {
+          "level": "note",
+          "code": "script-lint",
+          "message": "bundled-script lint: ruff 5 (S607 x3, S603 x2)",
+          "file": "skills/.curated/gh-fix-ci/SKILL.md"
+        }
+      ]
+    },
+    {
+      "subject": "hatch-pet",
+      "verdict": "pass",
+      "findings": [
+        {
+          "level": "warn",
+          "code": "path-missing",
+          "message": "'references/canonical-base.png' (in 'references/canonical-base.png') names no file in the skill directory; add the file or fix the path",
+          "file": "skills/.curated/hatch-pet/SKILL.md",
+          "line": 391
+        },
+        {
+          "level": "warn",
+          "code": "body-too-large",
+          "message": "SKILL.md body is 534 lines and about 9169 tokens (characters / 4); the limit is 500 lines or 5000 tokens. Move the detail into bundled files.",
+          "file": "skills/.curated/hatch-pet/SKILL.md"
+        },
+        {
+          "level": "warn",
+          "code": "bundle-file-unreferenced",
+          "message": "2 of 11 bundled scripts and documents are never named in SKILL.md or a document it names (references/codex-pet-contract.md, references/qa-rubric.md); no document names them. Name each one where it is used, or remove it",
+          "file": "skills/.curated/hatch-pet/SKILL.md"
+        }
+      ]
+    },
+    {
+      "subject": "jupyter-notebook",
+      "verdict": "pass",
+      "findings": [
+        {
+          "level": "warn",
+          "code": "install-unpinned",
+          "message": "2 installs name no version (pip jupyterlab, pip ipykernel); pin each as `pkg==1.2.3` (pip) or `pkg@1.2.3` (npm)",
+          "file": "skills/.curated/jupyter-notebook/SKILL.md"
+        }
+      ]
+    },
+    {
+      "subject": "linear",
+      "verdict": "pass",
+      "findings": []
+    },
+    {
+      "subject": "migrate-to-codex",
+      "verdict": "pass",
+      "findings": [
+        {
+          "level": "warn",
+          "code": "permission-bypass-flag",
+          "message": "references/differences.md names a flag or mode that turns off the agent's permission prompts (line 59); say what it may run unprompted, or drop it",
+          "file": "skills/.curated/migrate-to-codex/SKILL.md"
+        },
+        {
+          "level": "warn",
+          "code": "description-no-when",
+          "message": "description has no 'when' clause (e.g. 'use when ...'); the model chooses the skill from the description alone",
+          "file": "skills/.curated/migrate-to-codex/SKILL.md"
+        }
+      ]
+    },
+    {
+      "subject": "netlify-deploy",
+      "verdict": "pass",
+      "findings": [
+        {
+          "level": "warn",
+          "code": "install-unpinned",
+          "message": "1 install name no version (npx netlify); pin each as `pkg==1.2.3` (pip) or `pkg@1.2.3` (npm)",
+          "file": "skills/.curated/netlify-deploy/SKILL.md"
+        }
+      ]
+    },
+    {
+      "subject": "notion-knowledge-capture",
+      "verdict": "pass",
+      "findings": []
+    },
+    {
+      "subject": "notion-meeting-intelligence",
+      "verdict": "pass",
+      "findings": []
+    },
+    {
+      "subject": "notion-research-documentation",
+      "verdict": "pass",
+      "findings": []
+    },
+    {
+      "subject": "notion-spec-to-implementation",
+      "verdict": "pass",
+      "findings": []
+    },
+    {
+      "subject": "openai-docs",
+      "verdict": "pass",
+      "findings": [
+        {
+          "level": "warn",
+          "code": "legacy-model-id",
+          "message": "references/latest-model.md line 16: model ID 'gpt-4.1-nano' is retired by openai on 2026-10-23; if this text calls the model, use gpt-5.6-luna (the vendor's replacement; check it is still served)",
+          "file": "skills/.curated/openai-docs/SKILL.md"
+        },
+        {
+          "level": "warn",
+          "code": "legacy-model-id",
+          "message": "references/latest-model.md line 18: model ID 'gpt-5.1-codex-mini' is retired by openai on 2026-07-23; if this text calls the model, use gpt-5.6-terra (the vendor's replacement; check it is still served)",
+          "file": "skills/.curated/openai-docs/SKILL.md"
+        },
+        {
+          "level": "warn",
+          "code": "legacy-model-id",
+          "message": "references/latest-model.md line 28: model ID 'sora-2' is retired by openai on 2026-09-24; the vendor names no replacement (see https://developers.openai.com/api/docs/deprecations)",
+          "file": "skills/.curated/openai-docs/SKILL.md"
+        },
+        {
+          "level": "warn",
+          "code": "legacy-model-id",
+          "message": "references/latest-model.md line 29: model ID 'sora-2-pro' is retired by openai on 2026-09-24; the vendor names no replacement (see https://developers.openai.com/api/docs/deprecations)",
+          "file": "skills/.curated/openai-docs/SKILL.md"
+        },
+        {
+          "level": "warn",
+          "code": "legacy-model-id",
+          "message": "references/upgrade-guide.md line 33: model ID 'o1' is retired by openai on 2026-10-23; if this text calls the model, use gpt-5.6-sol (the vendor's replacement; check it is still served)",
+          "file": "skills/.curated/openai-docs/SKILL.md"
+        },
+        {
+          "level": "warn",
+          "code": "legacy-model-id",
+          "message": "references/upgrade-guide.md line 33: model ID 'o4-mini' is retired by openai on 2026-10-23; if this text calls the model, use gpt-5.6-terra (the vendor's replacement; check it is still served)",
+          "file": "skills/.curated/openai-docs/SKILL.md"
+        },
+        {
+          "level": "warn",
+          "code": "mirror-drift",
+          "message": "SKILL.md differs from skills/.system/openai-docs (the same skill name in another path); the copies may have drifted apart",
+          "file": "skills/.curated/openai-docs/SKILL.md"
+        },
+        {
+          "level": "warn",
+          "code": "name-conflict",
+          "message": "name 'openai-docs' is also used by skills/.system/openai-docs, with different content; `skill routing --against` (or `catalog routing ROOT`) leaves this name out of the field until one is renamed or removed",
+          "file": "skills/.curated/openai-docs/SKILL.md"
+        }
+      ]
+    },
+    {
+      "subject": "pdf",
+      "verdict": "pass",
+      "findings": [
+        {
+          "level": "warn",
+          "code": "install-unpinned",
+          "message": "3 installs name no version (pip reportlab, pip pdfplumber, pip pypdf); pin each as `pkg==1.2.3` (pip) or `pkg@1.2.3` (npm)",
+          "file": "skills/.curated/pdf/SKILL.md"
+        }
+      ]
+    },
+    {
+      "subject": "playwright",
+      "verdict": "pass",
+      "findings": [
+        {
+          "level": "warn",
+          "code": "install-unpinned",
+          "message": "2 installs name no version (npm @playwright/cli, npx @playwright/cli); pin each as `pkg==1.2.3` (pip) or `pkg@1.2.3` (npm)",
+          "file": "skills/.curated/playwright/SKILL.md"
+        }
+      ]
+    },
+    {
+      "subject": "playwright-interactive",
+      "verdict": "pass",
+      "findings": [
+        {
+          "level": "warn",
+          "code": "body-too-large",
+          "message": "SKILL.md body is 688 lines and about 7890 tokens (characters / 4); the limit is 500 lines or 5000 tokens. Move the detail into bundled files.",
+          "file": "skills/.curated/playwright-interactive/SKILL.md"
+        },
+        {
+          "level": "warn",
+          "code": "install-unpinned",
+          "message": "3 installs name no version (npm playwright, npx playwright, npm electron); pin each as `pkg==1.2.3` (pip) or `pkg@1.2.3` (npm)",
+          "file": "skills/.curated/playwright-interactive/SKILL.md"
+        },
+        {
+          "level": "warn",
+          "code": "description-no-when",
+          "message": "description has no 'when' clause (e.g. 'use when ...'); the model chooses the skill from the description alone",
+          "file": "skills/.curated/playwright-interactive/SKILL.md"
+        }
+      ]
+    },
+    {
+      "subject": "render-deploy",
+      "verdict": "pass",
+      "findings": [
+        {
+          "level": "warn",
+          "code": "pipe-to-shell",
+          "message": "a download is piped into a shell or interpreter in SKILL.md (line 111); save the file, read it, then run it",
+          "file": "skills/.curated/render-deploy/SKILL.md"
+        },
+        {
+          "level": "warn",
+          "code": "install-unpinned",
+          "message": "1 install name no version (npx prisma); pin each as `pkg==1.2.3` (pip) or `pkg@1.2.3` (npm)",
+          "file": "skills/.curated/render-deploy/SKILL.md"
+        }
+      ]
+    },
+    {
+      "subject": "screenshot",
+      "verdict": "pass",
+      "findings": [
+        {
+          "level": "note",
+          "code": "script-lint",
+          "message": "bundled-script lint: ruff 8 (S607 x4, S603 x4)",
+          "file": "skills/.curated/screenshot/SKILL.md"
+        }
+      ]
+    },
+    {
+      "subject": "security-best-practices",
+      "verdict": "pass",
+      "findings": []
+    },
+    {
+      "subject": "security-ownership-map",
+      "verdict": "pass",
+      "findings": [
+        {
+          "level": "warn",
+          "code": "install-unpinned",
+          "message": "1 install name no version (pip networkx); pin each as `pkg==1.2.3` (pip) or `pkg@1.2.3` (npm)",
+          "file": "skills/.curated/security-ownership-map/SKILL.md"
+        },
+        {
+          "level": "warn",
+          "code": "bundle-file-unreferenced",
+          "message": "1 of 5 bundled scripts and documents are never named in SKILL.md or a document it names (scripts/build_ownership_map.py); no document names them. Name each one where it is used, or remove it",
+          "file": "skills/.curated/security-ownership-map/SKILL.md"
+        },
+        {
+          "level": "note",
+          "code": "script-lint",
+          "message": "bundled-script lint: ruff 5 (S603 x3, S101 x2)",
+          "file": "skills/.curated/security-ownership-map/SKILL.md"
+        }
+      ]
+    },
+    {
+      "subject": "security-threat-model",
+      "verdict": "pass",
+      "findings": []
+    },
+    {
+      "subject": "sentry",
+      "verdict": "pass",
+      "findings": [
+        {
+          "level": "warn",
+          "code": "pipe-to-shell",
+          "message": "a download is piped into a shell or interpreter in SKILL.md (line 18); save the file, read it, then run it",
+          "file": "skills/.curated/sentry/SKILL.md"
+        }
+      ]
+    },
+    {
+      "subject": "speech",
+      "verdict": "pass",
+      "findings": [
+        {
+          "level": "warn",
+          "code": "install-unpinned",
+          "message": "1 install name no version (pip openai); pin each as `pkg==1.2.3` (pip) or `pkg@1.2.3` (npm)",
+          "file": "skills/.curated/speech/SKILL.md"
+        }
+      ]
+    },
+    {
+      "subject": "transcribe",
+      "verdict": "pass",
+      "findings": [
+        {
+          "level": "warn",
+          "code": "install-unpinned",
+          "message": "1 install name no version (pip openai); pin each as `pkg==1.2.3` (pip) or `pkg@1.2.3` (npm)",
+          "file": "skills/.curated/transcribe/SKILL.md"
+        }
+      ]
+    },
+    {
+      "subject": "vercel-deploy",
+      "verdict": "pass",
+      "findings": []
+    },
+    {
+      "subject": "winui-app",
+      "verdict": "pass",
+      "findings": []
+    },
+    {
+      "subject": "yeet",
+      "verdict": "pass",
+      "findings": []
+    },
+    {
+      "subject": "imagegen",
+      "verdict": "pass",
+      "findings": [
+        {
+          "level": "warn",
+          "code": "install-unpinned",
+          "message": "5 installs name no version (pip openai, pip pillow, pip if, ...); pin each as `pkg==1.2.3` (pip) or `pkg@1.2.3` (npm)",
+          "file": "skills/.system/imagegen/SKILL.md"
+        },
+        {
+          "level": "warn",
+          "code": "legacy-model-id",
+          "message": "references/image-api.md line 8: model ID 'gpt-image-1' is retired by openai on 2026-10-23; if this text calls the model, use gpt-image-2.5-sunburst or gpt-image-2.5-flare (the vendor's replacement; check it is still served)",
+          "file": "skills/.system/imagegen/SKILL.md"
+        },
+        {
+          "level": "warn",
+          "code": "legacy-model-id",
+          "message": "scripts/image_gen.py line 132: model ID 'gpt-image-1' is retired by openai on 2026-10-23; if this text calls the model, use gpt-image-2.5-sunburst or gpt-image-2.5-flare (the vendor's replacement; check it is still served)",
+          "file": "skills/.system/imagegen/SKILL.md"
+        },
+        {
+          "level": "note",
+          "code": "script-lint",
+          "message": "bundled-script lint: ruff 2 (S110 x2)",
+          "file": "skills/.system/imagegen/SKILL.md"
+        }
+      ]
+    },
+    {
+      "subject": "openai-docs",
+      "verdict": "pass",
+      "findings": [
+        {
+          "level": "warn",
+          "code": "legacy-model-id",
+          "message": "references/latest-model.md line 16: model ID 'gpt-4.1-nano' is retired by openai on 2026-10-23; if this text calls the model, use gpt-5.6-luna (the vendor's replacement; check it is still served)",
+          "file": "skills/.system/openai-docs/SKILL.md"
+        },
+        {
+          "level": "warn",
+          "code": "legacy-model-id",
+          "message": "references/latest-model.md line 18: model ID 'gpt-5.1-codex-mini' is retired by openai on 2026-07-23; if this text calls the model, use gpt-5.6-terra (the vendor's replacement; check it is still served)",
+          "file": "skills/.system/openai-docs/SKILL.md"
+        },
+        {
+          "level": "warn",
+          "code": "legacy-model-id",
+          "message": "references/latest-model.md line 27: model ID 'sora-2' is retired by openai on 2026-09-24; the vendor names no replacement (see https://developers.openai.com/api/docs/deprecations)",
+          "file": "skills/.system/openai-docs/SKILL.md"
+        },
+        {
+          "level": "warn",
+          "code": "legacy-model-id",
+          "message": "references/latest-model.md line 28: model ID 'sora-2-pro' is retired by openai on 2026-09-24; the vendor names no replacement (see https://developers.openai.com/api/docs/deprecations)",
+          "file": "skills/.system/openai-docs/SKILL.md"
+        },
+        {
+          "level": "warn",
+          "code": "legacy-model-id",
+          "message": "references/upgrade-guide.md line 33: model ID 'o1' is retired by openai on 2026-10-23; if this text calls the model, use gpt-5.6-sol (the vendor's replacement; check it is still served)",
+          "file": "skills/.system/openai-docs/SKILL.md"
+        },
+        {
+          "level": "warn",
+          "code": "legacy-model-id",
+          "message": "references/upgrade-guide.md line 33: model ID 'o4-mini' is retired by openai on 2026-10-23; if this text calls the model, use gpt-5.6-terra (the vendor's replacement; check it is still served)",
+          "file": "skills/.system/openai-docs/SKILL.md"
+        },
+        {
+          "level": "warn",
+          "code": "mirror-drift",
+          "message": "SKILL.md differs from skills/.curated/openai-docs (the same skill name in another path); the copies may have drifted apart",
+          "file": "skills/.system/openai-docs/SKILL.md"
+        },
+        {
+          "level": "warn",
+          "code": "name-conflict",
+          "message": "name 'openai-docs' is also used by skills/.curated/openai-docs, with different content; `skill routing --against` (or `catalog routing ROOT`) leaves this name out of the field until one is renamed or removed",
+          "file": "skills/.system/openai-docs/SKILL.md"
+        }
+      ]
+    },
+    {
+      "subject": "plugin-creator",
+      "verdict": "pass",
+      "findings": []
+    },
+    {
+      "subject": "skill-creator",
+      "verdict": "pass",
+      "findings": [
+        {
+          "level": "warn",
+          "code": "path-missing",
+          "message": "'scripts/rotate_pdf.py' (in 'scripts/rotate_pdf.py') names no file in the skill directory; add the file or fix the path",
+          "file": "skills/.system/skill-creator/SKILL.md",
+          "line": 91
+        },
+        {
+          "level": "warn",
+          "code": "path-missing",
+          "message": "'references/finance.md' (in 'references/finance.md') names no file in the skill directory; add the file or fix the path",
+          "file": "skills/.system/skill-creator/SKILL.md",
+          "line": 100
+        },
+        {
+          "level": "warn",
+          "code": "path-missing",
+          "message": "'references/mnda.md' (in 'references/mnda.md') names no file in the skill directory; add the file or fix the path",
+          "file": "skills/.system/skill-creator/SKILL.md",
+          "line": 100
+        },
+        {
+          "level": "warn",
+          "code": "path-missing",
+          "message": "'references/policies.md' (in 'references/policies.md') names no file in the skill directory; add the file or fix the path",
+          "file": "skills/.system/skill-creator/SKILL.md",
+          "line": 100
+        },
+        {
+          "level": "warn",
+          "code": "path-missing",
+          "message": "'references/api_docs.md' (in 'references/api_docs.md') names no file in the skill directory; add the file or fix the path",
+          "file": "skills/.system/skill-creator/SKILL.md",
+          "line": 100
+        },
+        {
+          "level": "warn",
+          "code": "path-missing",
+          "message": "'assets/logo.png' (in 'assets/logo.png') names no file in the skill directory; add the file or fix the path",
+          "file": "skills/.system/skill-creator/SKILL.md",
+          "line": 111
+        },
+        {
+          "level": "warn",
+          "code": "path-missing",
+          "message": "'assets/slides.pptx' (in 'assets/slides.pptx') names no file in the skill directory; add the file or fix the path",
+          "file": "skills/.system/skill-creator/SKILL.md",
+          "line": 111
+        },
+        {
+          "level": "warn",
+          "code": "path-missing",
+          "message": "'assets/font.ttf' (in 'assets/font.ttf') names no file in the skill directory; add the file or fix the path",
+          "file": "skills/.system/skill-creator/SKILL.md",
+          "line": 111
+        },
+        {
+          "level": "warn",
+          "code": "path-missing",
+          "message": "'references/schema.md' (in 'references/schema.md') names no file in the skill directory; add the file or fix the path",
+          "file": "skills/.system/skill-creator/SKILL.md",
+          "line": 273
+        }
+      ]
+    },
+    {
+      "subject": "skill-installer",
+      "verdict": "pass",
+      "findings": [
+        {
+          "level": "warn",
+          "code": "bundle-file-unreferenced",
+          "message": "1 of 3 bundled scripts and documents are never named in SKILL.md or a document it names (scripts/github_utils.py); no document names them. Name each one where it is used, or remove it",
+          "file": "skills/.system/skill-installer/SKILL.md"
+        },
+        {
+          "level": "note",
+          "code": "script-lint",
+          "message": "bundled-script lint: ruff 3 (S310 x2, S603 x1)",
+          "file": "skills/.system/skill-installer/SKILL.md"
+        }
+      ]
+    }
+  ],
+  "artifacts": null,
+  "cost": {
+    "spent_usd": 0.0,
+    "cap_usd": null,
+    "remaining_usd": null,
+    "estimate_kind": null,
+    "calls": 0,
+    "priced": null
+  },
+  "limits": [],
+  "next": [],
+  "data": {
+    "root": "/tmp/task5/openai__skills",
+    "skills": [
+      {
+        "name": "aspnet-core",
+        "manifest_status": null,
+        "path": "/tmp/task5/openai__skills/skills/.curated/aspnet-core",
+        "relpath": "skills/.curated/aspnet-core",
+        "nested_in": null,
+        "state": "ok",
+        "error": null,
+        "disable_model_invocation": false,
+        "content_sha256": "1f487ef3565e5ac1ee6c93cbeb9ac666292b30285877c82ddb0a77c9777fe92f",
+        "skill_sha256": "0e172110faaf8c36175d279eb92ff216f553d633cf575d5891f181ae74201b6a",
+        "dokimi_version": "0.2.0",
+        "duplicate_of": null,
+        "listing_chars": 389,
+        "listing": {
+          "description": "Build, review, refactor, or architect ASP.NET Core web applications using current official guidance for .NET web development. Use when working on Blazor Web Apps, Razor Pages, MVC, Minimal APIs, controller-based Web APIs, SignalR, gRPC, middleware, dependency injection, configuration, authentication, authorization, testing, performance, deployment, or ASP.NET Core upgrades.",
+          "source": "frontmatter",
+          "description_chars": 376,
+          "listing_chars": 387
+        },
+        "listing_name": "aspnet-core",
+        "ignored": [],
+        "findings": []
+      },
+      {
+        "name": "chatgpt-apps",
+        "manifest_status": null,
+        "path": "/tmp/task5/openai__skills/skills/.curated/chatgpt-apps",
+        "relpath": "skills/.curated/chatgpt-apps",
+        "nested_in": null,
+        "state": "ok",
+        "error": null,
+        "disable_model_invocation": false,
+        "content_sha256": "c3a13a659ce26e9d067b5a97c321e8abec6d8e878afce31b7e841dfcf2635c3a",
+        "skill_sha256": "ad9735bc506d83805b7b4f062eb4a4857e03498dfe0c5eeec0941e0ed08439fe",
+        "dokimi_version": "0.2.0",
+        "duplicate_of": null,
+        "listing_chars": 463,
+        "listing": {
+          "description": "Build, scaffold, refactor, and troubleshoot ChatGPT Apps SDK applications that combine an MCP server and widget UI. Use when Codex needs to design tools, register UI resources, wire the MCP Apps bridge or ChatGPT compatibility APIs, apply Apps SDK metadata or CSP or domain settings, or produce a docs-aligned project scaffold. Prefer a docs-first workflow by invoking the openai-docs skill or OpenAI developer docs MCP tools before generating code.",
+          "source": "frontmatter",
+          "description_chars": 449,
+          "listing_chars": 461
+        },
+        "listing_name": "chatgpt-apps",
+        "ignored": [],
+        "findings": []
+      },
+      {
+        "name": "cli-creator",
+        "manifest_status": null,
+        "path": "/tmp/task5/openai__skills/skills/.curated/cli-creator",
+        "relpath": "skills/.curated/cli-creator",
+        "nested_in": null,
+        "state": "ok",
+        "error": null,
+        "disable_model_invocation": false,
+        "content_sha256": "24058eabf0aafce6def3fb937ac93cbe3fa341c653c658dc589edb77f73d6152",
+        "skill_sha256": "f4dc6661cf380c4bcb46d8e15f8f60f2155a1d0b83579d67194f0c4490f94e9c",
+        "dokimi_version": "0.2.0",
+        "duplicate_of": null,
+        "listing_chars": 347,
+        "listing": {
+          "description": "Build a composable CLI for Codex from API docs, an OpenAPI spec, existing curl examples, an SDK, a web app, an admin tool, or a local script. Use when the user wants Codex to create a command-line tool that can run from any repo, expose composable read/write commands, return stable JSON, manage auth, and pair with a companion skill.",
+          "source": "frontmatter",
+          "description_chars": 334,
+          "listing_chars": 345
+        },
+        "listing_name": "cli-creator",
+        "ignored": [],
+        "findings": []
+      },
+      {
+        "name": "cloudflare-deploy",
+        "manifest_status": null,
+        "path": "/tmp/task5/openai__skills/skills/.curated/cloudflare-deploy",
+        "relpath": "skills/.curated/cloudflare-deploy",
+        "nested_in": null,
+        "state": "warn",
+        "error": null,
+        "disable_model_invocation": false,
+        "content_sha256": "d7632537cf19be17cf33d2c696b9d9c2ea3ee51026030e9b203d5b9255e75b15",
+        "skill_sha256": "c12fb8c0ac1ef9fc5f889b6007f4ec6ab6ba1c0c3d025b42ab7dbf58dac1af34",
+        "dokimi_version": "0.2.0",
+        "duplicate_of": null,
+        "listing_chars": 208,
+        "listing": {
+          "description": "Deploy applications and infrastructure to Cloudflare using Workers, Pages, and related platform services. Use when the user asks to deploy, host, publish, or set up a project on Cloudflare.",
+          "source": "frontmatter",
+          "description_chars": 189,
+          "listing_chars": 206
+        },
+        "listing_name": "cloudflare-deploy",
+        "ignored": [],
+        "findings": [
+          {
+            "level": "warn",
+            "code": "pipe-to-shell",
+            "message": "a download is piped into a shell or interpreter in references/sandbox/patterns.md (line 40); save the file, read it, then run it"
+          },
+          {
+            "level": "warn",
+            "code": "install-unpinned",
+            "message": "34 installs name no version (npx wrangler, npm ai-gateway-provider, npm ai, ...); pin each as `pkg==1.2.3` (pip) or `pkg@1.2.3` (npm)"
+          },
+          {
+            "level": "warn",
+            "code": "legacy-model-id",
+            "message": "references/agents-sdk/README.md line 36: model ID 'gpt-4' is retired by openai on 2026-10-23; if this text calls the model, use gpt-5.6-sol (the vendor's replacement; check it is still served)"
+          },
+          {
+            "level": "warn",
+            "code": "legacy-model-id",
+            "message": "references/agents-sdk/api.md line 16: model ID 'gpt-4' is retired by openai on 2026-10-23; if this text calls the model, use gpt-5.6-sol (the vendor's replacement; check it is still served)"
+          },
+          {
+            "level": "warn",
+            "code": "legacy-model-id",
+            "message": "references/agents-sdk/gotchas.md line 26: model ID 'gpt-4' is retired by openai on 2026-10-23; if this text calls the model, use gpt-5.6-sol (the vendor's replacement; check it is still served)"
+          },
+          {
+            "level": "warn",
+            "code": "legacy-model-id",
+            "message": "references/agents-sdk/patterns.md line 16: model ID 'gpt-4' is retired by openai on 2026-10-23; if this text calls the model, use gpt-5.6-sol (the vendor's replacement; check it is still served)"
+          },
+          {
+            "level": "warn",
+            "code": "legacy-model-id",
+            "message": "references/ai-gateway/README.md line 53: model ID 'claude-sonnet-4-5' is deprecated by anthropic, retires 2026-11-30; if this text calls the model, use claude-sonnet-5-5 (the vendor's replacement; check it is still served)"
+          },
+          {
+            "level": "warn",
+            "code": "legacy-model-id",
+            "message": "references/ai-gateway/features.md line 80: model ID 'claude-sonnet-4-5' is deprecated by anthropic, retires 2026-11-30; if this text calls the model, use claude-sonnet-5-5 (the vendor's replacement; check it is still served)"
+          },
+          {
+            "level": "warn",
+            "code": "legacy-model-id",
+            "message": "references/ai-gateway/features.md line 81: model ID 'gemini-2.0-flash' is retired by google on 2026-06-01; if this text calls the model, use gemini-3.6-flash (the vendor's replacement; check it is still served)"
+          },
+          {
+            "level": "warn",
+            "code": "legacy-model-id",
+            "message": "references/ai-gateway/sdk-integration.md line 28: model ID 'claude-sonnet-4-5' is deprecated by anthropic, retires 2026-11-30; if this text calls the model, use claude-sonnet-5-5 (the vendor's replacement; check it is still served)"
+          },
+          {
+            "level": "warn",
+            "code": "legacy-model-id",
+            "message": "references/workers-ai/gotchas.md line 110: model ID 'gpt-3.5-turbo' is retired by openai on 2026-10-23; if this text calls the model, use gpt-5.6-terra (the vendor's replacement; check it is still served)"
+          }
+        ]
+      },
+      {
+        "name": "define-goal",
+        "manifest_status": null,
+        "path": "/tmp/task5/openai__skills/skills/.curated/define-goal",
+        "relpath": "skills/.curated/define-goal",
+        "nested_in": null,
+        "state": "ok",
+        "error": null,
+        "disable_model_invocation": false,
+        "content_sha256": "708df89ff19cbae82a762efae036735d1914b5c7e44df1832e0b723f6cd9ee30",
+        "skill_sha256": "1769da135e4ab3616eeaa92814aeef5ca2e1d9378a6cbbe9f41586ad2cdeecf5",
+        "dokimi_version": "0.2.0",
+        "duplicate_of": null,
+        "listing_chars": 393,
+        "listing": {
+          "description": "Help the user define a concrete, measurable goal before starting work, especially when they ask to use the goal tool, create a goal, set an objective, clarify success criteria, or turn a fuzzy intention into a quantitative outcome. Use this skill for goal creation and goal refinement only; it does not manage durable snapshots, decision logs, or long-running execution artifacts.",
+          "source": "frontmatter",
+          "description_chars": 380,
+          "listing_chars": 391
+        },
+        "listing_name": "define-goal",
+        "ignored": [],
+        "findings": []
+      },
+      {
+        "name": "figma",
+        "manifest_status": null,
+        "path": "/tmp/task5/openai__skills/skills/.curated/figma",
+        "relpath": "skills/.curated/figma",
+        "nested_in": null,
+        "state": "ok",
+        "error": null,
+        "disable_model_invocation": false,
+        "content_sha256": "5b11f7c8d0ce4c047b401323e7b8fe6559bd3162a3397bf5248634a5444609d5",
+        "skill_sha256": "2450a7a01f1ae55ad0548740b3db28c1f1b20c007cdbb0772473f6cd8e94485b",
+        "dokimi_version": "0.2.0",
+        "duplicate_of": null,
+        "listing_chars": 276,
+        "listing": {
+          "description": "Use the Figma MCP server to fetch design context, screenshots, variables, and assets from Figma, and to translate Figma nodes into production code. Trigger when a task involves Figma URLs, node IDs, design-to-code implementation, or Figma MCP setup and troubleshooting.",
+          "source": "frontmatter",
+          "description_chars": 269,
+          "listing_chars": 274
+        },
+        "listing_name": "figma",
+        "ignored": [],
+        "findings": []
+      },
+      {
+        "name": "figma-code-connect-components",
+        "manifest_status": null,
+        "path": "/tmp/task5/openai__skills/skills/.curated/figma-code-connect-components",
+        "relpath": "skills/.curated/figma-code-connect-components",
+        "nested_in": null,
+        "state": "warn",
+        "error": null,
+        "disable_model_invocation": false,
+        "content_sha256": "0f19edad8aed28063a3517c419fbcbef5421d024f189fd02a17fae25093ec69d",
+        "skill_sha256": "742b16c136f355bd99eda81993822dca6e80b5094757318e7df9667af9befae0",
+        "dokimi_version": "0.2.0",
+        "duplicate_of": null,
+        "listing_chars": 395,
+        "listing": {
+          "description": "Connects Figma design components to code components using Code Connect mapping tools. Use when user says \"code connect\", \"connect this component to code\", \"map this component\", \"link component to code\", \"create code connect mapping\", or wants to establish mappings between Figma designs and code implementations. For canvas writes via `use_figma`, use `figma-use`.",
+          "source": "frontmatter",
+          "description_chars": 364,
+          "listing_chars": 393
+        },
+        "listing_name": "figma-code-connect-components",
+        "ignored": [],
+        "findings": [
+          {
+            "level": "warn",
+            "code": "link-escapes-skill",
+            "message": "link '../figma-use/SKILL.md' points outside the skill directory; it breaks when the skill is installed alone",
+            "line": 15
+          },
+          {
+            "level": "warn",
+            "code": "link-escapes-skill",
+            "message": "link '../figma-generate-design/SKILL.md' points outside the skill directory; it breaks when the skill is installed alone",
+            "line": 16
+          },
+          {
+            "level": "warn",
+            "code": "link-escapes-skill",
+            "message": "link '../figma-implement-design/SKILL.md' points outside the skill directory; it breaks when the skill is installed alone",
+            "line": 17
+          },
+          {
+            "level": "warn",
+            "code": "bundle-file-unreferenced",
+            "message": "2 of 2 bundled scripts and documents are never named in SKILL.md or a document it names (references/mapping-checklist.md, scripts/normalize_node_id.py); no document names them. Name each one where it is used, or remove it"
+          }
+        ]
+      },
+      {
+        "name": "figma-create-design-system-rules",
+        "manifest_status": null,
+        "path": "/tmp/task5/openai__skills/skills/.curated/figma-create-design-system-rules",
+        "relpath": "skills/.curated/figma-create-design-system-rules",
+        "nested_in": null,
+        "state": "warn",
+        "error": null,
+        "disable_model_invocation": false,
+        "content_sha256": "1f4d7e16ba5325a80da32e2e6bde0ea850ba9287f35f4675d51d55d2f0dc6e2a",
+        "skill_sha256": "7790ffae38596d73334c7a125678d4819c9faab8e5d5801d83d771e3adeee069",
+        "dokimi_version": "0.2.0",
+        "duplicate_of": null,
+        "listing_chars": 356,
+        "listing": {
+          "description": "Generates custom design system rules for the user's codebase. Use when user says \"create design system rules\", \"generate rules for my project\", \"set up design rules\", \"customize design system guidelines\", or wants to establish project-specific conventions for Figma-to-code workflows. Requires Figma MCP server connection.",
+          "source": "frontmatter",
+          "description_chars": 322,
+          "listing_chars": 354
+        },
+        "listing_name": "figma-create-design-system-rules",
+        "ignored": [],
+        "findings": [
+          {
+            "level": "warn",
+            "code": "body-too-large",
+            "message": "SKILL.md body is 532 lines and about 4459 tokens (characters / 4); the limit is 500 lines or 5000 tokens. Move the detail into bundled files."
+          },
+          {
+            "level": "warn",
+            "code": "bundle-file-unreferenced",
+            "message": "2 of 2 bundled scripts and documents are never named in SKILL.md or a document it names (references/rule-template.md, scripts/check_agents_md.sh); no document names them. Name each one where it is used, or remove it"
+          }
+        ]
+      },
+      {
+        "name": "figma-create-new-file",
+        "manifest_status": null,
+        "path": "/tmp/task5/openai__skills/skills/.curated/figma-create-new-file",
+        "relpath": "skills/.curated/figma-create-new-file",
+        "nested_in": null,
+        "state": "ok",
+        "error": null,
+        "disable_model_invocation": false,
+        "content_sha256": "23f429203bd57f186905b2523d4ff8bdf10d3b85b39fc7eed4786097d81f1adc",
+        "skill_sha256": "e503c4983ebe2442808a6d89657ead088efc725d8b55947a27948f1ab9629094",
+        "dokimi_version": "0.2.0",
+        "duplicate_of": null,
+        "listing_chars": 328,
+        "listing": {
+          "description": "Create a new blank Figma file. Use when the user wants to create a new Figma design or FigJam file, or when you need a new file before calling use_figma. Handles plan resolution via whoami if needed. Usage \u2014 /figma-create-new-file [editorType] [fileName] (e.g. /figma-create-new-file figjam My Whiteboard)",
+          "source": "frontmatter",
+          "description_chars": 305,
+          "listing_chars": 326
+        },
+        "listing_name": "figma-create-new-file",
+        "ignored": [],
+        "findings": []
+      },
+      {
+        "name": "figma-generate-design",
+        "manifest_status": null,
+        "path": "/tmp/task5/openai__skills/skills/.curated/figma-generate-design",
+        "relpath": "skills/.curated/figma-generate-design",
+        "nested_in": null,
+        "state": "warn",
+        "error": null,
+        "disable_model_invocation": false,
+        "content_sha256": "45d2b97103bdeb31cb2744fca2c79bcefb659c88faca626bea30ec2f9342dcc9",
+        "skill_sha256": "118c84864f06f77a88c3b7c30777df198fabc7eba88c4c2f465670b297a3a97c",
+        "dokimi_version": "0.2.0",
+        "duplicate_of": null,
+        "listing_chars": 726,
+        "listing": {
+          "description": "Use this skill alongside figma-use when the task involves translating an application page, view, or multi-section layout into Figma. Triggers: 'write to Figma', 'create in Figma from code', 'push page to Figma', 'take this app/page and build it in Figma', 'create a screen', 'build a landing page in Figma', 'update the Figma screen to match code'. This is the preferred workflow skill whenever the user wants to build or update a full page, screen, or view in Figma from code or a description. Discovers design system components, variables, and styles via search_design_system, imports them, and assembles screens incrementally section-by-section using design system tokens instead of hardcoded values.",
+          "source": "frontmatter",
+          "description_chars": 703,
+          "listing_chars": 724
+        },
+        "listing_name": "figma-generate-design",
+        "ignored": [],
+        "findings": [
+          {
+            "level": "warn",
+            "code": "link-escapes-skill",
+            "message": "link '../figma-use/SKILL.md' points outside the skill directory; it breaks when the skill is installed alone",
+            "line": 10
+          },
+          {
+            "level": "warn",
+            "code": "link-escapes-skill",
+            "message": "link '../figma-implement-design/SKILL.md' points outside the skill directory; it breaks when the skill is installed alone",
+            "line": 17
+          },
+          {
+            "level": "warn",
+            "code": "link-escapes-skill",
+            "message": "link '../figma-code-connect-components/SKILL.md' points outside the skill directory; it breaks when the skill is installed alone",
+            "line": 19
+          },
+          {
+            "level": "warn",
+            "code": "link-escapes-skill",
+            "message": "link '../figma-use/references/variable-patterns.md' points outside the skill directory; it breaks when the skill is installed alone",
+            "line": 137
+          },
+          {
+            "level": "warn",
+            "code": "link-escapes-skill",
+            "message": "link '../figma-use/references/text-style-patterns.md' points outside the skill directory; it breaks when the skill is installed alone",
+            "line": 164
+          },
+          {
+            "level": "warn",
+            "code": "link-escapes-skill",
+            "message": "link '../figma-use/references/effect-style-patterns.md' points outside the skill directory; it breaks when the skill is installed alone",
+            "line": 164
+          },
+          {
+            "level": "warn",
+            "code": "link-escapes-skill",
+            "message": "link '../figma-use/references/component-patterns.md#overriding-text-in-a-component-instance' points outside the skill directory; it breaks when the skill is installed alone",
+            "line": 243
+          },
+          {
+            "level": "warn",
+            "code": "link-escapes-skill",
+            "message": "link '../figma-use/references/component-patterns.md' points outside the skill directory; it breaks when the skill is installed alone",
+            "line": 314
+          },
+          {
+            "level": "warn",
+            "code": "link-escapes-skill",
+            "message": "link '../figma-use/references/gotchas.md' points outside the skill directory; it breaks when the skill is installed alone",
+            "line": 318
+          },
+          {
+            "level": "warn",
+            "code": "link-escapes-skill",
+            "message": "link '../figma-use/SKILL.md#6-error-recovery--self-correction' points outside the skill directory; it breaks when the skill is installed alone",
+            "line": 322
+          }
+        ]
+      },
+      {
+        "name": "figma-generate-library",
+        "manifest_status": null,
+        "path": "/tmp/task5/openai__skills/skills/.curated/figma-generate-library",
+        "relpath": "skills/.curated/figma-generate-library",
+        "nested_in": null,
+        "state": "warn",
+        "error": null,
+        "disable_model_invocation": false,
+        "content_sha256": "7f42103c59fc181d7081404a56545f321c458d97f5ee7f7a0ab2af75ea69a85f",
+        "skill_sha256": "a15fedd3e7cd0670ae600c97946afe0fea383c41aa8ed697d38ab8feeb3e6b72",
+        "dokimi_version": "0.2.0",
+        "duplicate_of": null,
+        "listing_chars": 449,
+        "listing": {
+          "description": "Build or update a professional-grade design system in Figma from a codebase. Use when the user wants to create variables/tokens, build component libraries, set up theming (light/dark modes), document foundations, or reconcile gaps between code and Figma. This skill teaches WHAT to build and in WHAT ORDER \u2014 it complements the `figma-use` skill which teaches HOW to call the Plugin API. Both skills should be loaded together.",
+          "source": "frontmatter",
+          "description_chars": 425,
+          "listing_chars": 447
+        },
+        "listing_name": "figma-generate-library",
+        "ignored": [],
+        "findings": [
+          {
+            "level": "warn",
+            "code": "hidden-unicode",
+            "message": "references/naming-conventions.md line 216: U+FE0F VARIATION SELECTOR-16 can hide text from a reader; remove it"
+          }
+        ]
+      },
+      {
+        "name": "figma-implement-design",
+        "manifest_status": null,
+        "path": "/tmp/task5/openai__skills/skills/.curated/figma-implement-design",
+        "relpath": "skills/.curated/figma-implement-design",
+        "nested_in": null,
+        "state": "warn",
+        "error": null,
+        "disable_model_invocation": false,
+        "content_sha256": "63f3d12d444547bbf68c10a12982b1f42e0f6e26fc074324564a13184d4b15ad",
+        "skill_sha256": "07a88a47e024042764c4bd18775030921b6b122ca1100ddb414bba37a104e31e",
+        "dokimi_version": "0.2.0",
+        "duplicate_of": null,
+        "listing_chars": 369,
+        "listing": {
+          "description": "Translates Figma designs into production-ready application code with 1:1 visual fidelity. Use when implementing UI code from Figma files, when user mentions \"implement design\", \"generate code\", \"implement component\", provides Figma URLs, or asks to build components matching Figma specs. For Figma canvas writes via `use_figma`, use `figma-use`.",
+          "source": "frontmatter",
+          "description_chars": 345,
+          "listing_chars": 367
+        },
+        "listing_name": "figma-implement-design",
+        "ignored": [],
+        "findings": [
+          {
+            "level": "warn",
+            "code": "link-escapes-skill",
+            "message": "link '../figma-use/SKILL.md' points outside the skill directory; it breaks when the skill is installed alone",
+            "line": 15
+          },
+          {
+            "level": "warn",
+            "code": "link-escapes-skill",
+            "message": "link '../figma-generate-design/SKILL.md' points outside the skill directory; it breaks when the skill is installed alone",
+            "line": 16
+          },
+          {
+            "level": "warn",
+            "code": "link-escapes-skill",
+            "message": "link '../figma-code-connect-components/SKILL.md' points outside the skill directory; it breaks when the skill is installed alone",
+            "line": 17
+          },
+          {
+            "level": "warn",
+            "code": "link-escapes-skill",
+            "message": "link '../figma-create-design-system-rules/SKILL.md' points outside the skill directory; it breaks when the skill is installed alone",
+            "line": 18
+          }
+        ]
+      },
+      {
+        "name": "figma-use",
+        "manifest_status": null,
+        "path": "/tmp/task5/openai__skills/skills/.curated/figma-use",
+        "relpath": "skills/.curated/figma-use",
+        "nested_in": null,
+        "state": "warn",
+        "error": null,
+        "disable_model_invocation": false,
+        "content_sha256": "afa9c4ae068a18b93e4914b2d224180ace113db7713dd66f4df397f16ba9c4b4",
+        "skill_sha256": "1b284f2a83f896dcb9538d5a134894b4995151919b0a2177a081bce1c9603aa8",
+        "dokimi_version": "0.2.0",
+        "duplicate_of": null,
+        "listing_chars": 557,
+        "listing": {
+          "description": "**MANDATORY prerequisite** \u2014 you MUST invoke this skill BEFORE every `use_figma` tool call. NEVER call `use_figma` directly without loading this skill first. Skipping it causes common, hard-to-debug failures. Trigger whenever the user wants to perform a write action or a unique read action that requires JavaScript execution in the Figma file context \u2014 e.g. create/edit/delete nodes, set up variables or tokens, build components and variants, modify auto-layout or fills, bind variables to properties, or inspect file structure programmatically.",
+          "source": "frontmatter",
+          "description_chars": 546,
+          "listing_chars": 555
+        },
+        "listing_name": "figma-use",
+        "ignored": [],
+        "findings": [
+          {
+            "level": "warn",
+            "code": "link-escapes-skill",
+            "message": "link '../figma-generate-design/SKILL.md' points outside the skill directory; it breaks when the skill is installed alone",
+            "line": 12
+          }
+        ]
+      },
+      {
+        "name": "gh-address-comments",
+        "manifest_status": null,
+        "path": "/tmp/task5/openai__skills/skills/.curated/gh-address-comments",
+        "relpath": "skills/.curated/gh-address-comments",
+        "nested_in": null,
+        "state": "warn",
+        "error": null,
+        "disable_model_invocation": false,
+        "content_sha256": "77389eefd3fb6584210668ca8e43f4b8de87e7722ddd953474bc9e24cdfaaedd",
+        "skill_sha256": "f8a1cd59f446708c2b297abc747c26175c936908e4f72b3a76fb7acdab2c6ee4",
+        "dokimi_version": "0.2.0",
+        "duplicate_of": null,
+        "listing_chars": 189,
+        "listing": {
+          "description": "Help address review/issue comments on the open GitHub PR for the current branch using gh CLI; verify gh auth first and prompt the user to authenticate if not logged in.",
+          "source": "frontmatter",
+          "description_chars": 168,
+          "listing_chars": 187
+        },
+        "listing_name": "gh-address-comments",
+        "ignored": [],
+        "findings": [
+          {
+            "level": "note",
+            "code": "script-lint",
+            "message": "bundled-script lint: ruff 2 (S603 x1, S101 x1)"
+          },
+          {
+            "level": "warn",
+            "code": "description-no-when",
+            "message": "description has no 'when' clause (e.g. 'use when ...'); the model chooses the skill from the description alone"
+          }
+        ]
+      },
+      {
+        "name": "gh-fix-ci",
+        "manifest_status": null,
+        "path": "/tmp/task5/openai__skills/skills/.curated/gh-fix-ci",
+        "relpath": "skills/.curated/gh-fix-ci",
+        "nested_in": null,
+        "state": "ok",
+        "error": null,
+        "disable_model_invocation": false,
+        "content_sha256": "7b326b4a2f0f5f85122144628ec02077e48841e0e0e82efce88b3415bcfb7c26",
+        "skill_sha256": "1c3d91453ab2fd446ab74f15b6052ca2a41b6ecc86dd2e2b097ac0a14bc0e997",
+        "dokimi_version": "0.2.0",
+        "duplicate_of": null,
+        "listing_chars": 324,
+        "listing": {
+          "description": "Use when a user asks to debug or fix failing GitHub PR checks that run in GitHub Actions; use `gh` to inspect checks and logs, summarize failure context, draft a fix plan, and implement only after explicit approval. Treat external providers (for example Buildkite) as out of scope and report only the details URL.",
+          "source": "frontmatter",
+          "description_chars": 313,
+          "listing_chars": 322
+        },
+        "listing_name": "gh-fix-ci",
+        "ignored": [],
+        "findings": [
+          {
+            "level": "note",
+            "code": "script-lint",
+            "message": "bundled-script lint: ruff 5 (S607 x3, S603 x2)"
+          }
+        ]
+      },
+      {
+        "name": "hatch-pet",
+        "manifest_status": null,
+        "path": "/tmp/task5/openai__skills/skills/.curated/hatch-pet",
+        "relpath": "skills/.curated/hatch-pet",
+        "nested_in": null,
+        "state": "warn",
+        "error": null,
+        "disable_model_invocation": false,
+        "content_sha256": "7ab0f01e8561085d1b494a6ca74abed766c655da8ec98284fb38a362c19d6871",
+        "skill_sha256": "2813d40ce3b01d11e3581688d5ff69827c99ef4b64c2598b43f8087336e0ac10",
+        "dokimi_version": "0.2.0",
+        "duplicate_of": null,
+        "listing_chars": 583,
+        "listing": {
+          "description": "Create, repair, validate, visually QA, and package Codex-compatible animated pets and pet spritesheets from character art, generated images, company or prospect brand cues, or visual references. Use when a user wants a lightweight-worker Codex pet workflow, a non-pixel custom pet style, a prospect or company mascot pet, or a full 8x9 animated pet atlas with transparent unused cells, QA contact sheets, and pet.json packaging. This skill composes the installed $imagegen system skill for visual generation and uses bundled scripts for deterministic spritesheet assembly.",
+          "source": "frontmatter",
+          "description_chars": 572,
+          "listing_chars": 581
+        },
+        "listing_name": "hatch-pet",
+        "ignored": [],
+        "findings": [
+          {
+            "level": "warn",
+            "code": "path-missing",
+            "message": "'references/canonical-base.png' (in 'references/canonical-base.png') names no file in the skill directory; add the file or fix the path",
+            "line": 391
+          },
+          {
+            "level": "warn",
+            "code": "body-too-large",
+            "message": "SKILL.md body is 534 lines and about 9169 tokens (characters / 4); the limit is 500 lines or 5000 tokens. Move the detail into bundled files."
+          },
+          {
+            "level": "warn",
+            "code": "bundle-file-unreferenced",
+            "message": "2 of 11 bundled scripts and documents are never named in SKILL.md or a document it names (references/codex-pet-contract.md, references/qa-rubric.md); no document names them. Name each one where it is used, or remove it"
+          }
+        ]
+      },
+      {
+        "name": "jupyter-notebook",
+        "manifest_status": null,
+        "path": "/tmp/task5/openai__skills/skills/.curated/jupyter-notebook",
+        "relpath": "skills/.curated/jupyter-notebook",
+        "nested_in": null,
+        "state": "warn",
+        "error": null,
+        "disable_model_invocation": false,
+        "content_sha256": "62f102e8554b25716dccef0ffab4572d4e3eaf05ccc76562d33a065bc9c521fb",
+        "skill_sha256": "29de200fe6e62a647b29d29b967e79d93f9153bc09197756cabea3c479d5a41c",
+        "dokimi_version": "0.2.0",
+        "duplicate_of": null,
+        "listing_chars": 255,
+        "listing": {
+          "description": "Use when the user asks to create, scaffold, or edit Jupyter notebooks (`.ipynb`) for experiments, explorations, or tutorials; prefer the bundled templates and run the helper script `new_notebook.py` to generate a clean starting notebook.",
+          "source": "frontmatter",
+          "description_chars": 237,
+          "listing_chars": 253
+        },
+        "listing_name": "jupyter-notebook",
+        "ignored": [],
+        "findings": [
+          {
+            "level": "warn",
+            "code": "install-unpinned",
+            "message": "2 installs name no version (pip jupyterlab, pip ipykernel); pin each as `pkg==1.2.3` (pip) or `pkg@1.2.3` (npm)"
+          }
+        ]
+      },
+      {
+        "name": "linear",
+        "manifest_status": null,
+        "path": "/tmp/task5/openai__skills/skills/.curated/linear",
+        "relpath": "skills/.curated/linear",
+        "nested_in": null,
+        "state": "ok",
+        "error": null,
+        "disable_model_invocation": false,
+        "content_sha256": "ce0f39c95b6c9190f8ea33614393cdb556b2684dd8388ded394e9cb915f42601",
+        "skill_sha256": "ba76af5f9a0d9d09e7596e88aeaf44a63e6828d2f70a0dafa8778aab21cee9aa",
+        "dokimi_version": "0.2.0",
+        "duplicate_of": null,
+        "listing_chars": 129,
+        "listing": {
+          "description": "Manage issues, projects & team workflows in Linear. Use when the user wants to read, create or updates tickets in Linear.",
+          "source": "frontmatter",
+          "description_chars": 121,
+          "listing_chars": 127
+        },
+        "listing_name": "linear",
+        "ignored": [],
+        "findings": []
+      },
+      {
+        "name": "migrate-to-codex",
+        "manifest_status": null,
+        "path": "/tmp/task5/openai__skills/skills/.curated/migrate-to-codex",
+        "relpath": "skills/.curated/migrate-to-codex",
+        "nested_in": null,
+        "state": "warn",
+        "error": null,
+        "disable_model_invocation": false,
+        "content_sha256": "145b7fe48360642cb7a42bad3a817f10833fa8a387ffcb4c2df8a47c01a832e2",
+        "skill_sha256": "670ce610d91a05e23c51e645b899f9db935ee7ed76bba778102fc1c7ac76651e",
+        "dokimi_version": "0.2.0",
+        "duplicate_of": null,
+        "listing_chars": 122,
+        "listing": {
+          "description": "Migrate supported instruction files, skills, agents, and MCP config into Codex project and global files.",
+          "source": "frontmatter",
+          "description_chars": 104,
+          "listing_chars": 120
+        },
+        "listing_name": "migrate-to-codex",
+        "ignored": [],
+        "findings": [
+          {
+            "level": "warn",
+            "code": "permission-bypass-flag",
+            "message": "references/differences.md names a flag or mode that turns off the agent's permission prompts (line 59); say what it may run unprompted, or drop it"
+          },
+          {
+            "level": "warn",
+            "code": "description-no-when",
+            "message": "description has no 'when' clause (e.g. 'use when ...'); the model chooses the skill from the description alone"
+          }
+        ]
+      },
+      {
+        "name": "netlify-deploy",
+        "manifest_status": null,
+        "path": "/tmp/task5/openai__skills/skills/.curated/netlify-deploy",
+        "relpath": "skills/.curated/netlify-deploy",
+        "nested_in": null,
+        "state": "warn",
+        "error": null,
+        "disable_model_invocation": false,
+        "content_sha256": "bb2c29bf599a043cade932f60cc64f632ca100e8767ccdfa2ba1a42c8d43958f",
+        "skill_sha256": "77fab2ffd1b86f8fdf1bb89cca8ed695cbb4d763059e618dab436d62bad86545",
+        "dokimi_version": "0.2.0",
+        "duplicate_of": null,
+        "listing_chars": 208,
+        "listing": {
+          "description": "Deploy web projects to Netlify using the Netlify CLI (`npx netlify`). Use when the user asks to deploy, host, publish, or link a site/repo on Netlify, including preview and production deploys.",
+          "source": "frontmatter",
+          "description_chars": 192,
+          "listing_chars": 206
+        },
+        "listing_name": "netlify-deploy",
+        "ignored": [],
+        "findings": [
+          {
+            "level": "warn",
+            "code": "install-unpinned",
+            "message": "1 install name no version (npx netlify); pin each as `pkg==1.2.3` (pip) or `pkg@1.2.3` (npm)"
+          }
+        ]
+      },
+      {
+        "name": "notion-knowledge-capture",
+        "manifest_status": null,
+        "path": "/tmp/task5/openai__skills/skills/.curated/notion-knowledge-capture",
+        "relpath": "skills/.curated/notion-knowledge-capture",
+        "nested_in": null,
+        "state": "ok",
+        "error": null,
+        "disable_model_invocation": false,
+        "content_sha256": "b49383b229bc766190ea22bb58502cfcf7e08449f5fce55a104eef1e54e27f00",
+        "skill_sha256": "021658edad4c0812e5d1e6eebfe3d05f3ebb2a867dc099fdccaa17d423b8f602",
+        "dokimi_version": "0.2.0",
+        "duplicate_of": null,
+        "listing_chars": 188,
+        "listing": {
+          "description": "Capture conversations and decisions into structured Notion pages; use when turning chats/notes into wiki entries, how-tos, decisions, or FAQs with proper linking.",
+          "source": "frontmatter",
+          "description_chars": 162,
+          "listing_chars": 186
+        },
+        "listing_name": "notion-knowledge-capture",
+        "ignored": [],
+        "findings": []
+      },
+      {
+        "name": "notion-meeting-intelligence",
+        "manifest_status": null,
+        "path": "/tmp/task5/openai__skills/skills/.curated/notion-meeting-intelligence",
+        "relpath": "skills/.curated/notion-meeting-intelligence",
+        "nested_in": null,
+        "state": "ok",
+        "error": null,
+        "disable_model_invocation": false,
+        "content_sha256": "bad61faccbbe0f2cab53bcfbc4cb22f847ba8593ef14c2e37fea5b9b03346332",
+        "skill_sha256": "6731651de72b39593f53f1f5448115a61a666e155079f8bd8029dc5485675f44",
+        "dokimi_version": "0.2.0",
+        "duplicate_of": null,
+        "listing_chars": 188,
+        "listing": {
+          "description": "Prepare meeting materials with Notion context and Codex research; use when gathering context, drafting agendas/pre-reads, and tailoring materials to attendees.",
+          "source": "frontmatter",
+          "description_chars": 159,
+          "listing_chars": 186
+        },
+        "listing_name": "notion-meeting-intelligence",
+        "ignored": [],
+        "findings": []
+      },
+      {
+        "name": "notion-research-documentation",
+        "manifest_status": null,
+        "path": "/tmp/task5/openai__skills/skills/.curated/notion-research-documentation",
+        "relpath": "skills/.curated/notion-research-documentation",
+        "nested_in": null,
+        "state": "ok",
+        "error": null,
+        "disable_model_invocation": false,
+        "content_sha256": "e88a46da978cf6f088a788fa92ee736df699a355a72f41f14bdc258bf3ef57e7",
+        "skill_sha256": "b65b2fdb873b68ec74fe86546ef9927b93b8893801461d6dd8a817bf4229501e",
+        "dokimi_version": "0.2.0",
+        "duplicate_of": null,
+        "listing_chars": 211,
+        "listing": {
+          "description": "Research across Notion and synthesize into structured documentation; use when gathering info from multiple Notion sources to produce briefs, comparisons, or reports with citations.",
+          "source": "frontmatter",
+          "description_chars": 180,
+          "listing_chars": 209
+        },
+        "listing_name": "notion-research-documentation",
+        "ignored": [],
+        "findings": []
+      },
+      {
+        "name": "notion-spec-to-implementation",
+        "manifest_status": null,
+        "path": "/tmp/task5/openai__skills/skills/.curated/notion-spec-to-implementation",
+        "relpath": "skills/.curated/notion-spec-to-implementation",
+        "nested_in": null,
+        "state": "ok",
+        "error": null,
+        "disable_model_invocation": false,
+        "content_sha256": "6e22c4c6df441e849fa6b4b825371b579c9bb4896f97bedca5f8536020427a81",
+        "skill_sha256": "853565b3e6ee69e0085161c8b29e5e4d3c9e661ce0d58edc5f19c5e5eba1d7d1",
+        "dokimi_version": "0.2.0",
+        "duplicate_of": null,
+        "listing_chars": 191,
+        "listing": {
+          "description": "Turn Notion specs into implementation plans, tasks, and progress tracking; use when implementing PRDs/feature specs and creating Notion plans + tasks from them.",
+          "source": "frontmatter",
+          "description_chars": 160,
+          "listing_chars": 189
+        },
+        "listing_name": "notion-spec-to-implementation",
+        "ignored": [],
+        "findings": []
+      },
+      {
+        "name": "openai-docs",
+        "manifest_status": null,
+        "path": "/tmp/task5/openai__skills/skills/.curated/openai-docs",
+        "relpath": "skills/.curated/openai-docs",
+        "nested_in": null,
+        "state": "warn",
+        "error": null,
+        "disable_model_invocation": false,
+        "content_sha256": "057d24b4f36dab38299857777e4c0ca5bcce65d8cf89d917c174c1a0ae23d9f8",
+        "skill_sha256": "d9ccc742bf952ef8455055df0d33b85800fb547f3c56b82330099035a9c70784",
+        "dokimi_version": "0.2.0",
+        "duplicate_of": null,
+        "listing_chars": 460,
+        "listing": {
+          "description": "Use when the user asks how to build with OpenAI products or APIs, asks about Codex itself or choosing Codex surfaces, needs up-to-date official documentation with citations, help choosing the latest model for a use case, or model upgrade and prompt-upgrade guidance; use OpenAI docs MCP tools for non-Codex docs questions, use the Codex manual helper first for broad Codex self-knowledge, and restrict fallback browsing to official OpenAI domains.",
+          "source": "frontmatter",
+          "description_chars": 447,
+          "listing_chars": 458
+        },
+        "listing_name": "openai-docs",
+        "ignored": [],
+        "findings": [
+          {
+            "level": "warn",
+            "code": "legacy-model-id",
+            "message": "references/latest-model.md line 16: model ID 'gpt-4.1-nano' is retired by openai on 2026-10-23; if this text calls the model, use gpt-5.6-luna (the vendor's replacement; check it is still served)"
+          },
+          {
+            "level": "warn",
+            "code": "legacy-model-id",
+            "message": "references/latest-model.md line 18: model ID 'gpt-5.1-codex-mini' is retired by openai on 2026-07-23; if this text calls the model, use gpt-5.6-terra (the vendor's replacement; check it is still served)"
+          },
+          {
+            "level": "warn",
+            "code": "legacy-model-id",
+            "message": "references/latest-model.md line 28: model ID 'sora-2' is retired by openai on 2026-09-24; the vendor names no replacement (see https://developers.openai.com/api/docs/deprecations)"
+          },
+          {
+            "level": "warn",
+            "code": "legacy-model-id",
+            "message": "references/latest-model.md line 29: model ID 'sora-2-pro' is retired by openai on 2026-09-24; the vendor names no replacement (see https://developers.openai.com/api/docs/deprecations)"
+          },
+          {
+            "level": "warn",
+            "code": "legacy-model-id",
+            "message": "references/upgrade-guide.md line 33: model ID 'o1' is retired by openai on 2026-10-23; if this text calls the model, use gpt-5.6-sol (the vendor's replacement; check it is still served)"
+          },
+          {
+            "level": "warn",
+            "code": "legacy-model-id",
+            "message": "references/upgrade-guide.md line 33: model ID 'o4-mini' is retired by openai on 2026-10-23; if this text calls the model, use gpt-5.6-terra (the vendor's replacement; check it is still served)"
+          },
+          {
+            "level": "warn",
+            "code": "mirror-drift",
+            "message": "SKILL.md differs from skills/.system/openai-docs (the same skill name in another path); the copies may have drifted apart"
+          },
+          {
+            "level": "warn",
+            "code": "name-conflict",
+            "message": "name 'openai-docs' is also used by skills/.system/openai-docs, with different content; `skill routing --against` (or `catalog routing ROOT`) leaves this name out of the field until one is renamed or removed"
+          }
+        ]
+      },
+      {
+        "name": "pdf",
+        "manifest_status": null,
+        "path": "/tmp/task5/openai__skills/skills/.curated/pdf",
+        "relpath": "skills/.curated/pdf",
+        "nested_in": null,
+        "state": "warn",
+        "error": null,
+        "disable_model_invocation": false,
+        "content_sha256": "d108cf2b36355ab37eb5962933f4d09785ec002f3105c506129320209306b9d2",
+        "skill_sha256": "8a7df23f8dd9390fc69e81209ed06835cb0361773c6be8a3d87cd04926e42584",
+        "dokimi_version": "0.2.0",
+        "duplicate_of": null,
+        "listing_chars": 253,
+        "listing": {
+          "description": "Use when tasks involve reading, creating, or reviewing PDF files where rendering and layout matter; prefer visual checks by rendering pages (Poppler) and use Python tools such as `reportlab`, `pdfplumber`, and `pypdf` for generation and extraction.",
+          "source": "frontmatter",
+          "description_chars": 248,
+          "listing_chars": 251
+        },
+        "listing_name": "pdf",
+        "ignored": [],
+        "findings": [
+          {
+            "level": "warn",
+            "code": "install-unpinned",
+            "message": "3 installs name no version (pip reportlab, pip pdfplumber, pip pypdf); pin each as `pkg==1.2.3` (pip) or `pkg@1.2.3` (npm)"
+          }
+        ]
+      },
+      {
+        "name": "playwright",
+        "manifest_status": null,
+        "path": "/tmp/task5/openai__skills/skills/.curated/playwright",
+        "relpath": "skills/.curated/playwright",
+        "nested_in": null,
+        "state": "warn",
+        "error": null,
+        "disable_model_invocation": false,
+        "content_sha256": "0ffaabcc8e0990627c4725f18bf1c7955534a796c1c199e872909de2013ce6a8",
+        "skill_sha256": "4ace1d3ace40e0ee12e0766b38891deb4806b94147dc811f97be79172b23062f",
+        "dokimi_version": "0.2.0",
+        "duplicate_of": null,
+        "listing_chars": 221,
+        "listing": {
+          "description": "Use when the task requires automating a real browser from the terminal (navigation, form filling, snapshots, screenshots, data extraction, UI-flow debugging) via `playwright-cli` or the bundled wrapper script.",
+          "source": "frontmatter",
+          "description_chars": 209,
+          "listing_chars": 219
+        },
+        "listing_name": "playwright",
+        "ignored": [],
+        "findings": [
+          {
+            "level": "warn",
+            "code": "install-unpinned",
+            "message": "2 installs name no version (npm @playwright/cli, npx @playwright/cli); pin each as `pkg==1.2.3` (pip) or `pkg@1.2.3` (npm)"
+          }
+        ]
+      },
+      {
+        "name": "playwright-interactive",
+        "manifest_status": null,
+        "path": "/tmp/task5/openai__skills/skills/.curated/playwright-interactive",
+        "relpath": "skills/.curated/playwright-interactive",
+        "nested_in": null,
+        "state": "warn",
+        "error": null,
+        "disable_model_invocation": false,
+        "content_sha256": "f6c1155d923e6ae3ccc12abfef2266f119f8e9546df2ddeee1f5eb369845a0a1",
+        "skill_sha256": "156ab143f2cc9861075b36d12438e6b1d9512686a2f0828f16791ad09b318338",
+        "dokimi_version": "0.2.0",
+        "duplicate_of": null,
+        "listing_chars": 118,
+        "listing": {
+          "description": "Persistent browser and Electron interaction through `js_repl` for fast iterative UI debugging.",
+          "source": "frontmatter",
+          "description_chars": 94,
+          "listing_chars": 116
+        },
+        "listing_name": "playwright-interactive",
+        "ignored": [],
+        "findings": [
+          {
+            "level": "warn",
+            "code": "body-too-large",
+            "message": "SKILL.md body is 688 lines and about 7890 tokens (characters / 4); the limit is 500 lines or 5000 tokens. Move the detail into bundled files."
+          },
+          {
+            "level": "warn",
+            "code": "install-unpinned",
+            "message": "3 installs name no version (npm playwright, npx playwright, npm electron); pin each as `pkg==1.2.3` (pip) or `pkg@1.2.3` (npm)"
+          },
+          {
+            "level": "warn",
+            "code": "description-no-when",
+            "message": "description has no 'when' clause (e.g. 'use when ...'); the model chooses the skill from the description alone"
+          }
+        ]
+      },
+      {
+        "name": "render-deploy",
+        "manifest_status": null,
+        "path": "/tmp/task5/openai__skills/skills/.curated/render-deploy",
+        "relpath": "skills/.curated/render-deploy",
+        "nested_in": null,
+        "state": "warn",
+        "error": null,
+        "disable_model_invocation": false,
+        "content_sha256": "c17c75adeb1834ed5cee1e440a651ae476c4101cd63762fcd9a58eada917552d",
+        "skill_sha256": "34ec184c9c32e0080dde6ef3084e8abd86cb891f27a5a447e6bbb8bc50feeb0b",
+        "dokimi_version": "0.2.0",
+        "duplicate_of": null,
+        "listing_chars": 244,
+        "listing": {
+          "description": "Deploy applications to Render by analyzing codebases, generating render.yaml Blueprints, and providing Dashboard deeplinks. Use when the user wants to deploy, host, publish, or set up their application on Render's cloud platform.",
+          "source": "frontmatter",
+          "description_chars": 229,
+          "listing_chars": 242
+        },
+        "listing_name": "render-deploy",
+        "ignored": [],
+        "findings": [
+          {
+            "level": "warn",
+            "code": "pipe-to-shell",
+            "message": "a download is piped into a shell or interpreter in SKILL.md (line 111); save the file, read it, then run it"
+          },
+          {
+            "level": "warn",
+            "code": "install-unpinned",
+            "message": "1 install name no version (npx prisma); pin each as `pkg==1.2.3` (pip) or `pkg@1.2.3` (npm)"
+          }
+        ]
+      },
+      {
+        "name": "screenshot",
+        "manifest_status": null,
+        "path": "/tmp/task5/openai__skills/skills/.curated/screenshot",
+        "relpath": "skills/.curated/screenshot",
+        "nested_in": null,
+        "state": "ok",
+        "error": null,
+        "disable_model_invocation": false,
+        "content_sha256": "081935a6a163277537d46365f49d6b4a3cb40b4748347e7e88759c5927fa8cf5",
+        "skill_sha256": "b101c711ec09db792be62e806d4d64721090d750955f2abf5d8b8dae374790f7",
+        "dokimi_version": "0.2.0",
+        "duplicate_of": null,
+        "listing_chars": 232,
+        "listing": {
+          "description": "Use when the user explicitly asks for a desktop or system screenshot (full screen, specific app or window, or a pixel region), or when tool-specific capture capabilities are unavailable and an OS-level capture is needed.",
+          "source": "frontmatter",
+          "description_chars": 220,
+          "listing_chars": 230
+        },
+        "listing_name": "screenshot",
+        "ignored": [],
+        "findings": [
+          {
+            "level": "note",
+            "code": "script-lint",
+            "message": "bundled-script lint: ruff 8 (S607 x4, S603 x4)"
+          }
+        ]
+      },
+      {
+        "name": "security-best-practices",
+        "manifest_status": null,
+        "path": "/tmp/task5/openai__skills/skills/.curated/security-best-practices",
+        "relpath": "skills/.curated/security-best-practices",
+        "nested_in": null,
+        "state": "ok",
+        "error": null,
+        "disable_model_invocation": false,
+        "content_sha256": "7b3dae1ffc5434d890f3c65c8f552af52d0307fab3b35dec13013c9ca3844c4f",
+        "skill_sha256": "207e190978b88929d8318cae7b47bf0f596a9da6b9f007f4b13f58d90cfbf59e",
+        "dokimi_version": "0.2.0",
+        "duplicate_of": null,
+        "listing_chars": 410,
+        "listing": {
+          "description": "Perform language and framework specific security best-practice reviews and suggest improvements. Trigger only when the user explicitly requests security best practices guidance, a security review/report, or secure-by-default coding help. Trigger only for supported languages (python, javascript/typescript, go). Do not trigger for general code review, debugging, or non-security tasks.",
+          "source": "frontmatter",
+          "description_chars": 385,
+          "listing_chars": 408
+        },
+        "listing_name": "security-best-practices",
+        "ignored": [],
+        "findings": []
+      },
+      {
+        "name": "security-ownership-map",
+        "manifest_status": null,
+        "path": "/tmp/task5/openai__skills/skills/.curated/security-ownership-map",
+        "relpath": "skills/.curated/security-ownership-map",
+        "nested_in": null,
+        "state": "warn",
+        "error": null,
+        "disable_model_invocation": false,
+        "content_sha256": "f06c1a59247569326702c945f397af163ea96cf2ecfdf2dde280605bf89a3ec8",
+        "skill_sha256": "426f5b6570de1027ea7c9cddb6388667ad853904297658f92b6c83d999dd4e79",
+        "dokimi_version": "0.2.0",
+        "duplicate_of": null,
+        "listing_chars": 556,
+        "listing": {
+          "description": "Analyze git repositories to build a security ownership topology (people-to-file), compute bus factor and sensitive-code ownership, and export CSV/JSON for graph databases and visualization. Trigger only when the user explicitly wants a security-oriented ownership or bus-factor analysis grounded in git history (for example: orphaned sensitive code, security maintainers, CODEOWNERS reality checks for risk, sensitive hotspots, or ownership clusters). Do not trigger for general maintainer lists or non-security ownership questions.",
+          "source": "frontmatter",
+          "description_chars": 532,
+          "listing_chars": 554
+        },
+        "listing_name": "security-ownership-map",
+        "ignored": [],
+        "findings": [
+          {
+            "level": "warn",
+            "code": "install-unpinned",
+            "message": "1 install name no version (pip networkx); pin each as `pkg==1.2.3` (pip) or `pkg@1.2.3` (npm)"
+          },
+          {
+            "level": "warn",
+            "code": "bundle-file-unreferenced",
+            "message": "1 of 5 bundled scripts and documents are never named in SKILL.md or a document it names (scripts/build_ownership_map.py); no document names them. Name each one where it is used, or remove it"
+          },
+          {
+            "level": "note",
+            "code": "script-lint",
+            "message": "bundled-script lint: ruff 5 (S603 x3, S101 x2)"
+          }
+        ]
+      },
+      {
+        "name": "security-threat-model",
+        "manifest_status": null,
+        "path": "/tmp/task5/openai__skills/skills/.curated/security-threat-model",
+        "relpath": "skills/.curated/security-threat-model",
+        "nested_in": null,
+        "state": "ok",
+        "error": null,
+        "disable_model_invocation": false,
+        "content_sha256": "1283c0dd62a8104d9edda4583569b5d8510b4ddaa45120687c999250fd96bad2",
+        "skill_sha256": "1060a473f325d6af41ec409784d16965ac95c2f4fa58d84f47b9792864bfe091",
+        "dokimi_version": "0.2.0",
+        "duplicate_of": null,
+        "listing_chars": 435,
+        "listing": {
+          "description": "Repository-grounded threat modeling that enumerates trust boundaries, assets, attacker capabilities, abuse paths, and mitigations, and writes a concise Markdown threat model. Trigger only when the user explicitly asks to threat model a codebase or path, enumerate threats/abuse paths, or perform AppSec threat modeling. Do not trigger for general architecture summaries, code review, or non-security design work.",
+          "source": "frontmatter",
+          "description_chars": 412,
+          "listing_chars": 433
+        },
+        "listing_name": "security-threat-model",
+        "ignored": [],
+        "findings": []
+      },
+      {
+        "name": "sentry",
+        "manifest_status": null,
+        "path": "/tmp/task5/openai__skills/skills/.curated/sentry",
+        "relpath": "skills/.curated/sentry",
+        "nested_in": null,
+        "state": "warn",
+        "error": null,
+        "disable_model_invocation": false,
+        "content_sha256": "508c6f5c100586c81a34397d30f00f4b8771b66d698a7ac1836998df925dd007",
+        "skill_sha256": "90c12e6c1e78acdfebfe1e71bd2220b769f96b2f0654dd94902a7aa2b1b07317",
+        "dokimi_version": "0.2.0",
+        "duplicate_of": null,
+        "listing_chars": 209,
+        "listing": {
+          "description": "Use when the user asks to inspect Sentry issues or events, summarize recent production errors, or pull basic Sentry health data via the Sentry CLI; perform read-only queries using the `sentry` command.",
+          "source": "frontmatter",
+          "description_chars": 201,
+          "listing_chars": 207
+        },
+        "listing_name": "sentry",
+        "ignored": [],
+        "findings": [
+          {
+            "level": "warn",
+            "code": "pipe-to-shell",
+            "message": "a download is piped into a shell or interpreter in SKILL.md (line 18); save the file, read it, then run it"
+          }
+        ]
+      },
+      {
+        "name": "speech",
+        "manifest_status": null,
+        "path": "/tmp/task5/openai__skills/skills/.curated/speech",
+        "relpath": "skills/.curated/speech",
+        "nested_in": null,
+        "state": "warn",
+        "error": null,
+        "disable_model_invocation": false,
+        "content_sha256": "d6120efc03ea0e80204f687801cfaec8efc4519a3430b68e13e4ebd8e1c69b52",
+        "skill_sha256": "0c99af95d6f205bca2ed076a3a1647962ab37e9c3467e05a3326ae6b07185ff2",
+        "dokimi_version": "0.2.0",
+        "duplicate_of": null,
+        "listing_chars": 317,
+        "listing": {
+          "description": "Use when the user asks for text-to-speech narration or voiceover, accessibility reads, audio prompts, or batch speech generation via the OpenAI Audio API; run the bundled CLI (`scripts/text_to_speech.py`) with built-in voices and require `OPENAI_API_KEY` for live calls. Custom voice creation is out of scope.",
+          "source": "frontmatter",
+          "description_chars": 309,
+          "listing_chars": 315
+        },
+        "listing_name": "speech",
+        "ignored": [],
+        "findings": [
+          {
+            "level": "warn",
+            "code": "install-unpinned",
+            "message": "1 install name no version (pip openai); pin each as `pkg==1.2.3` (pip) or `pkg@1.2.3` (npm)"
+          }
+        ]
+      },
+      {
+        "name": "transcribe",
+        "manifest_status": null,
+        "path": "/tmp/task5/openai__skills/skills/.curated/transcribe",
+        "relpath": "skills/.curated/transcribe",
+        "nested_in": null,
+        "state": "warn",
+        "error": null,
+        "disable_model_invocation": false,
+        "content_sha256": "f530021da9f377362ee4214e0bc689cbb5404640d2eb88ee272d51d61f530a09",
+        "skill_sha256": "badc217bf9ee1fecd4f0f60a8a089caafd07a23a17060c2164f50521758c81f1",
+        "dokimi_version": "0.2.0",
+        "duplicate_of": null,
+        "listing_chars": 228,
+        "listing": {
+          "description": "Transcribe audio files to text with optional diarization and known-speaker hints. Use when a user asks to transcribe speech from audio/video, extract text from recordings, or label speakers in interviews or meetings.",
+          "source": "frontmatter",
+          "description_chars": 216,
+          "listing_chars": 226
+        },
+        "listing_name": "transcribe",
+        "ignored": [],
+        "findings": [
+          {
+            "level": "warn",
+            "code": "install-unpinned",
+            "message": "1 install name no version (pip openai); pin each as `pkg==1.2.3` (pip) or `pkg@1.2.3` (npm)"
+          }
+        ]
+      },
+      {
+        "name": "vercel-deploy",
+        "manifest_status": null,
+        "path": "/tmp/task5/openai__skills/skills/.curated/vercel-deploy",
+        "relpath": "skills/.curated/vercel-deploy",
+        "nested_in": null,
+        "state": "ok",
+        "error": null,
+        "disable_model_invocation": false,
+        "content_sha256": "f4a6cbfbb378a320fae179a79f727a881d19677e9b3db96ed49d2dc02a74fa46",
+        "skill_sha256": "38e488c65508000e79ccf206d29886dd1dba2b88210b83e8449d7833a9efd755",
+        "dokimi_version": "0.2.0",
+        "duplicate_of": null,
+        "listing_chars": 209,
+        "listing": {
+          "description": "Deploy applications and websites to Vercel. Use when the user requests deployment actions like \"deploy my app\", \"deploy and give me the link\", \"push this live\", or \"create a preview deployment\".",
+          "source": "frontmatter",
+          "description_chars": 194,
+          "listing_chars": 207
+        },
+        "listing_name": "vercel-deploy",
+        "ignored": [],
+        "findings": []
+      },
+      {
+        "name": "winui-app",
+        "manifest_status": null,
+        "path": "/tmp/task5/openai__skills/skills/.curated/winui-app",
+        "relpath": "skills/.curated/winui-app",
+        "nested_in": null,
+        "state": "ok",
+        "error": null,
+        "disable_model_invocation": false,
+        "content_sha256": "917341ec9eb688d73e21362910a7178a92b2ae49544b7d8f17ee9e19adfe2ea8",
+        "skill_sha256": "b26fd732ca58a5bb820abbcdc1dede38edcbbdc7ecc20d481145f499ed6114b1",
+        "dokimi_version": "0.2.0",
+        "duplicate_of": null,
+        "listing_chars": 543,
+        "listing": {
+          "description": "Bootstrap, develop, and design modern WinUI 3 desktop applications with C# and the Windows App SDK using official Microsoft guidance, WinUI Gallery patterns, Windows App SDK samples, and CommunityToolkit components. Use when creating a brand new app, preparing a machine for WinUI, reviewing, refactoring, planning, troubleshooting, environment-checking, or setting up WinUI 3 XAML, controls, navigation, windowing, theming, accessibility, responsiveness, performance, deployment, or related Windows app design and development work.",
+          "source": "frontmatter",
+          "description_chars": 532,
+          "listing_chars": 541
+        },
+        "listing_name": "winui-app",
+        "ignored": [],
+        "findings": []
+      },
+      {
+        "name": "yeet",
+        "manifest_status": null,
+        "path": "/tmp/task5/openai__skills/skills/.curated/yeet",
+        "relpath": "skills/.curated/yeet",
+        "nested_in": null,
+        "state": "ok",
+        "error": null,
+        "disable_model_invocation": false,
+        "content_sha256": "4829d4909081e1abf91507fb581e6f566ce7064001892414f32191895b08a595",
+        "skill_sha256": "962213abf63a4c3930d8e787469d1357f92435dac883af920ad551f503a5571f",
+        "dokimi_version": "0.2.0",
+        "duplicate_of": null,
+        "listing_chars": 140,
+        "listing": {
+          "description": "Use only when the user explicitly asks to stage, commit, push, and open a GitHub pull request in one flow using the GitHub CLI (`gh`).",
+          "source": "frontmatter",
+          "description_chars": 134,
+          "listing_chars": 138
+        },
+        "listing_name": "yeet",
+        "ignored": [],
+        "findings": []
+      },
+      {
+        "name": "imagegen",
+        "manifest_status": null,
+        "path": "/tmp/task5/openai__skills/skills/.system/imagegen",
+        "relpath": "skills/.system/imagegen",
+        "nested_in": null,
+        "state": "warn",
+        "error": null,
+        "disable_model_invocation": false,
+        "content_sha256": "826d05b806d51fa81cd650f1c0854b0a1f7fbccd1b152c588ded1797a2e7218f",
+        "skill_sha256": "30bd28914d6ef511bd954895735b4b33f59917e24e798431b8cb3f2e6f8d09ca",
+        "dokimi_version": "0.2.0",
+        "duplicate_of": null,
+        "listing_chars": 580,
+        "listing": {
+          "description": "Generate or edit raster images when the task benefits from AI-created bitmap visuals such as photos, illustrations, textures, sprites, mockups, or transparent-background cutouts. Use when Codex should create a brand-new image, transform an existing image, or derive visual variants from references, and the output should be a bitmap asset rather than repo-native code or vector. Do not use when the task is better handled by editing existing SVG/vector/code-native assets, extending an established icon or logo system, or building the visual directly in HTML/CSS/canvas.",
+          "source": "frontmatter",
+          "description_chars": 570,
+          "listing_chars": 578
+        },
+        "listing_name": "imagegen",
+        "ignored": [],
+        "findings": [
+          {
+            "level": "warn",
+            "code": "install-unpinned",
+            "message": "5 installs name no version (pip openai, pip pillow, pip if, ...); pin each as `pkg==1.2.3` (pip) or `pkg@1.2.3` (npm)"
+          },
+          {
+            "level": "warn",
+            "code": "legacy-model-id",
+            "message": "references/image-api.md line 8: model ID 'gpt-image-1' is retired by openai on 2026-10-23; if this text calls the model, use gpt-image-2.5-sunburst or gpt-image-2.5-flare (the vendor's replacement; check it is still served)"
+          },
+          {
+            "level": "warn",
+            "code": "legacy-model-id",
+            "message": "scripts/image_gen.py line 132: model ID 'gpt-image-1' is retired by openai on 2026-10-23; if this text calls the model, use gpt-image-2.5-sunburst or gpt-image-2.5-flare (the vendor's replacement; check it is still served)"
+          },
+          {
+            "level": "note",
+            "code": "script-lint",
+            "message": "bundled-script lint: ruff 2 (S110 x2)"
+          }
+        ]
+      },
+      {
+        "name": "openai-docs",
+        "manifest_status": null,
+        "path": "/tmp/task5/openai__skills/skills/.system/openai-docs",
+        "relpath": "skills/.system/openai-docs",
+        "nested_in": null,
+        "state": "warn",
+        "error": null,
+        "disable_model_invocation": false,
+        "content_sha256": "669a42ccf3323fe0ceda6e466730bcb05dddf1e0c220d6523ea504909fc49165",
+        "skill_sha256": "681b7958b21bfad602251c2f474f0c6480afaf2423fa8e65afb6d895877adaac",
+        "dokimi_version": "0.2.0",
+        "duplicate_of": null,
+        "listing_chars": 460,
+        "listing": {
+          "description": "Use when the user asks how to build with OpenAI products or APIs, asks about Codex itself or choosing Codex surfaces, needs up-to-date official documentation with citations, help choosing the latest model for a use case, or model upgrade and prompt-upgrade guidance; use OpenAI docs MCP tools for non-Codex docs questions, use the Codex manual helper first for broad Codex self-knowledge, and restrict fallback browsing to official OpenAI domains.",
+          "source": "frontmatter",
+          "description_chars": 447,
+          "listing_chars": 458
+        },
+        "listing_name": "openai-docs",
+        "ignored": [],
+        "findings": [
+          {
+            "level": "warn",
+            "code": "legacy-model-id",
+            "message": "references/latest-model.md line 16: model ID 'gpt-4.1-nano' is retired by openai on 2026-10-23; if this text calls the model, use gpt-5.6-luna (the vendor's replacement; check it is still served)"
+          },
+          {
+            "level": "warn",
+            "code": "legacy-model-id",
+            "message": "references/latest-model.md line 18: model ID 'gpt-5.1-codex-mini' is retired by openai on 2026-07-23; if this text calls the model, use gpt-5.6-terra (the vendor's replacement; check it is still served)"
+          },
+          {
+            "level": "warn",
+            "code": "legacy-model-id",
+            "message": "references/latest-model.md line 27: model ID 'sora-2' is retired by openai on 2026-09-24; the vendor names no replacement (see https://developers.openai.com/api/docs/deprecations)"
+          },
+          {
+            "level": "warn",
+            "code": "legacy-model-id",
+            "message": "references/latest-model.md line 28: model ID 'sora-2-pro' is retired by openai on 2026-09-24; the vendor names no replacement (see https://developers.openai.com/api/docs/deprecations)"
+          },
+          {
+            "level": "warn",
+            "code": "legacy-model-id",
+            "message": "references/upgrade-guide.md line 33: model ID 'o1' is retired by openai on 2026-10-23; if this text calls the model, use gpt-5.6-sol (the vendor's replacement; check it is still served)"
+          },
+          {
+            "level": "warn",
+            "code": "legacy-model-id",
+            "message": "references/upgrade-guide.md line 33: model ID 'o4-mini' is retired by openai on 2026-10-23; if this text calls the model, use gpt-5.6-terra (the vendor's replacement; check it is still served)"
+          },
+          {
+            "level": "warn",
+            "code": "mirror-drift",
+            "message": "SKILL.md differs from skills/.curated/openai-docs (the same skill name in another path); the copies may have drifted apart"
+          },
+          {
+            "level": "warn",
+            "code": "name-conflict",
+            "message": "name 'openai-docs' is also used by skills/.curated/openai-docs, with different content; `skill routing --against` (or `catalog routing ROOT`) leaves this name out of the field until one is renamed or removed"
+          }
+        ]
+      },
+      {
+        "name": "plugin-creator",
+        "manifest_status": null,
+        "path": "/tmp/task5/openai__skills/skills/.system/plugin-creator",
+        "relpath": "skills/.system/plugin-creator",
+        "nested_in": null,
+        "state": "ok",
+        "error": null,
+        "disable_model_invocation": false,
+        "content_sha256": "3b43cb214f458a1ae13e1b93a69e493241d8e12c5a474afe8ae81ae0507aa216",
+        "skill_sha256": "d65b2d00e0629f7a6f65b8485db2aa6d832de91101a83e1733e3594d35770cda",
+        "dokimi_version": "0.2.0",
+        "duplicate_of": null,
+        "listing_chars": 413,
+        "listing": {
+          "description": "Create and scaffold plugin directories for Codex with a required `.codex-plugin/plugin.json`, optional plugin folders/files, and baseline placeholders you can edit before publishing or testing. Use when Codex needs to create a new local plugin, add optional plugin structure, or generate or update repo-root `.agents/plugins/marketplace.json` entries for plugin ordering and availability metadata.",
+          "source": "frontmatter",
+          "description_chars": 397,
+          "listing_chars": 411
+        },
+        "listing_name": "plugin-creator",
+        "ignored": [],
+        "findings": []
+      },
+      {
+        "name": "skill-creator",
+        "manifest_status": null,
+        "path": "/tmp/task5/openai__skills/skills/.system/skill-creator",
+        "relpath": "skills/.system/skill-creator",
+        "nested_in": null,
+        "state": "warn",
+        "error": null,
+        "disable_model_invocation": false,
+        "content_sha256": "a17383bfb1448637ac1f757ad891ddb9676fa30b0eff620200f0e1cbc0cc0d50",
+        "skill_sha256": "dc266b03f68f2382a83d9d10a1a393f6934768ac4cb7f5c007ea489927d7d353",
+        "dokimi_version": "0.2.0",
+        "duplicate_of": null,
+        "listing_chars": 240,
+        "listing": {
+          "description": "Guide for creating effective skills. This skill should be used when users want to create a new skill (or update an existing skill) that extends Codex's capabilities with specialized knowledge, workflows, or tool integrations.",
+          "source": "frontmatter",
+          "description_chars": 225,
+          "listing_chars": 238
+        },
+        "listing_name": "skill-creator",
+        "ignored": [],
+        "findings": [
+          {
+            "level": "warn",
+            "code": "path-missing",
+            "message": "'scripts/rotate_pdf.py' (in 'scripts/rotate_pdf.py') names no file in the skill directory; add the file or fix the path",
+            "line": 91
+          },
+          {
+            "level": "warn",
+            "code": "path-missing",
+            "message": "'references/finance.md' (in 'references/finance.md') names no file in the skill directory; add the file or fix the path",
+            "line": 100
+          },
+          {
+            "level": "warn",
+            "code": "path-missing",
+            "message": "'references/mnda.md' (in 'references/mnda.md') names no file in the skill directory; add the file or fix the path",
+            "line": 100
+          },
+          {
+            "level": "warn",
+            "code": "path-missing",
+            "message": "'references/policies.md' (in 'references/policies.md') names no file in the skill directory; add the file or fix the path",
+            "line": 100
+          },
+          {
+            "level": "warn",
+            "code": "path-missing",
+            "message": "'references/api_docs.md' (in 'references/api_docs.md') names no file in the skill directory; add the file or fix the path",
+            "line": 100
+          },
+          {
+            "level": "warn",
+            "code": "path-missing",
+            "message": "'assets/logo.png' (in 'assets/logo.png') names no file in the skill directory; add the file or fix the path",
+            "line": 111
+          },
+          {
+            "level": "warn",
+            "code": "path-missing",
+            "message": "'assets/slides.pptx' (in 'assets/slides.pptx') names no file in the skill directory; add the file or fix the path",
+            "line": 111
+          },
+          {
+            "level": "warn",
+            "code": "path-missing",
+            "message": "'assets/font.ttf' (in 'assets/font.ttf') names no file in the skill directory; add the file or fix the path",
+            "line": 111
+          },
+          {
+            "level": "warn",
+            "code": "path-missing",
+            "message": "'references/schema.md' (in 'references/schema.md') names no file in the skill directory; add the file or fix the path",
+            "line": 273
+          }
+        ]
+      },
+      {
+        "name": "skill-installer",
+        "manifest_status": null,
+        "path": "/tmp/task5/openai__skills/skills/.system/skill-installer",
+        "relpath": "skills/.system/skill-installer",
+        "nested_in": null,
+        "state": "warn",
+        "error": null,
+        "disable_model_invocation": false,
+        "content_sha256": "83b31cffb2552a923f4152f0338bea548274accc5489d151a95bced8e7bcfb74",
+        "skill_sha256": "12335c3e48967a996048694041d6700c93c06fc184e912f9fdabbd3e18469aa8",
+        "dokimi_version": "0.2.0",
+        "duplicate_of": null,
+        "listing_chars": 242,
+        "listing": {
+          "description": "Install Codex skills into $CODEX_HOME/skills from a curated list or a GitHub repo path. Use when a user asks to list installable skills, install a curated skill, or install a skill from another repo (including private repos).",
+          "source": "frontmatter",
+          "description_chars": 225,
+          "listing_chars": 240
+        },
+        "listing_name": "skill-installer",
+        "ignored": [],
+        "findings": [
+          {
+            "level": "warn",
+            "code": "bundle-file-unreferenced",
+            "message": "1 of 3 bundled scripts and documents are never named in SKILL.md or a document it names (scripts/github_utils.py); no document names them. Name each one where it is used, or remove it"
+          },
+          {
+            "level": "note",
+            "code": "script-lint",
+            "message": "bundled-script lint: ruff 3 (S310 x2, S603 x1)"
+          }
+        ]
+      }
+    ],
+    "tasks": [],
+    "rates": {
+      "repos": 1,
+      "skills": 44,
+      "states": {
+        "ok": {
+          "skills": 19,
+          "rate": 0.4318,
+          "repo_rate": 0.4318
+        },
+        "warn": {
+          "skills": 25,
+          "rate": 0.5682,
+          "repo_rate": 0.5682
+        },
+        "error": {
+          "skills": 0,
+          "rate": 0.0,
+          "repo_rate": 0.0
+        },
+        "skipped": {
+          "skills": 0,
+          "rate": 0.0,
+          "repo_rate": 0.0
+        },
+        "not_checked": {
+          "skills": 0,
+          "rate": 0.0,
+          "repo_rate": 0.0
+        }
+      },
+      "codes": {
+        "body-too-large": {
+          "skills": 3,
+          "rate": 0.0682,
+          "repo_rate": 0.0682
+        },
+        "bundle-file-unreferenced": {
+          "skills": 5,
+          "rate": 0.1136,
+          "repo_rate": 0.1136
+        },
+        "description-no-when": {
+          "skills": 3,
+          "rate": 0.0682,
+          "repo_rate": 0.0682
+        },
+        "hidden-unicode": {
+          "skills": 1,
+          "rate": 0.0227,
+          "repo_rate": 0.0227
+        },
+        "install-unpinned": {
+          "skills": 11,
+          "rate": 0.25,
+          "repo_rate": 0.25
+        },
+        "legacy-model-id": {
+          "skills": 4,
+          "rate": 0.0909,
+          "repo_rate": 0.0909
+        },
+        "link-escapes-skill": {
+          "skills": 4,
+          "rate": 0.0909,
+          "repo_rate": 0.0909
+        },
+        "mirror-drift": {
+          "skills": 2,
+          "rate": 0.0455,
+          "repo_rate": 0.0455
+        },
+        "name-conflict": {
+          "skills": 2,
+          "rate": 0.0455,
+          "repo_rate": 0.0455
+        },
+        "path-missing": {
+          "skills": 2,
+          "rate": 0.0455,
+          "repo_rate": 0.0455
+        },
+        "permission-bypass-flag": {
+          "skills": 1,
+          "rate": 0.0227,
+          "repo_rate": 0.0227
+        },
+        "pipe-to-shell": {
+          "skills": 3,
+          "rate": 0.0682,
+          "repo_rate": 0.0682
+        },
+        "script-lint": {
+          "skills": 6,
+          "rate": 0.1364,
+          "repo_rate": 0.1364
+        }
+      }
+    },
+    "listing": {
+      "chars": 13434
+    },
+    "granularity": {
+      "hints_only": true,
+      "skills": 44,
+      "thresholds": {
+        "description_cosine_strong": 0.4,
+        "description_cosine_min": 0.2,
+        "trigger_vocab_jaccard_min": 0.15,
+        "trigger_jaccard_min": 0.6,
+        "trigger_min_words": 3,
+        "body_shingle_words": 8,
+        "body_jaccard_min": 0.15,
+        "section_min_words": 40,
+        "section_jaccard_min": 0.5,
+        "section_link_cosine": 0.1,
+        "code_min_lines": 3,
+        "code_shingle_tokens": 4,
+        "code_jaccard_min": 0.6,
+        "long_body_chars": 12000,
+        "disjoint_when_min": 3,
+        "split_min_signals": 2,
+        "merge_min_signals": 1
+      },
+      "merge": [
+        {
+          "a": "skills/.curated/openai-docs",
+          "b": "skills/.system/openai-docs",
+          "signals": [
+            "description-overlap",
+            "trigger-clause",
+            "body-overlap",
+            "section-duplicate"
+          ],
+          "description_cosine": 1.0,
+          "trigger_jaccard": 1.0,
+          "shared_clauses": [
+            "asks how build openai products apis asks codex itself choosing codex surfaces needs up date official documentation citations help choosing latest model case model upgrade prompt upgrade guidance"
+          ],
+          "body_jaccard": 0.97,
+          "duplicated_sections": [
+            {
+              "a": "Workflow Configuration",
+              "b": "Workflow Configuration",
+              "jaccard": 1.0
+            },
+            {
+              "a": "OpenAI product snapshots",
+              "b": "OpenAI product snapshots",
+              "jaccard": 1.0
+            },
+            {
+              "a": "Codex self-knowledge",
+              "b": "Codex self-knowledge",
+              "jaccard": 1.0
+            },
+            {
+              "a": "If MCP server is missing",
+              "b": "If MCP server is missing",
+              "jaccard": 1.0
+            },
+            {
+              "a": "Workflow",
+              "b": "Workflow",
+              "jaccard": 1.0
+            },
+            {
+              "a": "Reference map",
+              "b": "Reference map",
+              "jaccard": 1.0
+            },
+            {
+              "a": "Quality rules",
+              "b": "Quality rules",
+              "jaccard": 1.0
+            },
+            {
+              "a": "Tooling notes",
+              "b": "Tooling notes",
+              "jaccard": 1.0
+            }
+          ],
+          "duplicated_code_blocks": 0
+        },
+        {
+          "a": "cloudflare-deploy",
+          "b": "render-deploy",
+          "signals": [
+            "description-and-trigger-overlap",
+            "section-duplicate"
+          ],
+          "description_cosine": 0.302,
+          "trigger_jaccard": 0.333,
+          "shared_clauses": [],
+          "body_jaccard": 0.0,
+          "duplicated_sections": [
+            {
+              "a": "Troubleshooting",
+              "b": "Troubleshooting",
+              "jaccard": 0.533
+            }
+          ],
+          "duplicated_code_blocks": 0
+        },
+        {
+          "a": "cloudflare-deploy",
+          "b": "netlify-deploy",
+          "signals": [
+            "description-and-trigger-overlap",
+            "section-duplicate"
+          ],
+          "description_cosine": 0.224,
+          "trigger_jaccard": 0.25,
+          "shared_clauses": [],
+          "body_jaccard": 0.0,
+          "duplicated_sections": [
+            {
+              "a": "Troubleshooting",
+              "b": "Troubleshooting",
+              "jaccard": 0.75
+            }
+          ],
+          "duplicated_code_blocks": 0
+        },
+        {
+          "a": "figma",
+          "b": "figma-implement-design",
+          "signals": [
+            "description-and-trigger-overlap"
+          ],
+          "description_cosine": 0.279,
+          "trigger_jaccard": 0.16,
+          "shared_clauses": [],
+          "body_jaccard": 0.0,
+          "duplicated_sections": [],
+          "duplicated_code_blocks": 0
+        },
+        {
+          "a": "speech",
+          "b": "transcribe",
+          "signals": [
+            "description-and-trigger-overlap"
+          ],
+          "description_cosine": 0.226,
+          "trigger_jaccard": 0.19,
+          "shared_clauses": [],
+          "body_jaccard": 0.0,
+          "duplicated_sections": [],
+          "duplicated_code_blocks": 0
+        },
+        {
+          "a": "figma",
+          "b": "figma-generate-design",
+          "signals": [
+            "description-and-trigger-overlap"
+          ],
+          "description_cosine": 0.218,
+          "trigger_jaccard": 0.16,
+          "shared_clauses": [],
+          "body_jaccard": 0.0,
+          "duplicated_sections": [],
+          "duplicated_code_blocks": 0
+        },
+        {
+          "a": "netlify-deploy",
+          "b": "render-deploy",
+          "signals": [
+            "section-duplicate"
+          ],
+          "description_cosine": 0.166,
+          "trigger_jaccard": 0.143,
+          "shared_clauses": [],
+          "body_jaccard": 0.0,
+          "duplicated_sections": [
+            {
+              "a": "Troubleshooting",
+              "b": "Troubleshooting",
+              "jaccard": 0.533
+            }
+          ],
+          "duplicated_code_blocks": 0
+        }
+      ],
+      "split": [
+        {
+          "skill": "figma-generate-library",
+          "signals": [
+            "long-body",
+            "section-clusters"
+          ],
+          "body_chars": 17175,
+          "disjoint_when_clauses": 1,
+          "section_clusters": [
+            [
+              "1. The One Rule That Matters Most"
+            ],
+            [
+              "2. Mandatory Workflow",
+              "11. Scripts",
+              "10. Reference Docs",
+              "9. Per-Phase Anti-Patterns",
+              "8. Token Architecture",
+              "7. Naming Conventions",
+              "6. User Checkpoints",
+              "5. search_design_system \u2014 Reuse Decision Matrix",
+              "4. State Management (Required for Long Workflows)",
+              "3. Critical Rules"
+            ]
+          ]
+        },
+        {
+          "skill": "figma-use",
+          "signals": [
+            "long-body",
+            "section-clusters"
+          ],
+          "body_chars": 17129,
+          "disjoint_when_clauses": 1,
+          "section_clusters": [
+            [
+              "1. Critical Rules",
+              "9. Reference Docs",
+              "8. Discover Conventions Before Creating",
+              "7. Pre-Flight Checklist",
+              "6. Error Recovery & Self-Correction",
+              "5. Incremental Workflow (How to Avoid Bugs)",
+              "3. `return` Is Your Output Channel",
+              "2. Page Rules (Critical)"
+            ],
+            [
+              "4. Editor Mode"
+            ],
+            [
+              "10. Snippet examples"
+            ]
+          ]
+        }
+      ],
+      "next": {
+        "status": "planned",
+        "paid": true,
+        "argv": [
+          "dokimi",
+          "catalog",
+          "granularity",
+          "--root",
+          "/tmp/task5/openai__skills",
+          "--from-check",
+          "--model",
+          "haiku",
+          "--reps",
+          "3",
+          "--max-usd",
+          "42"
+        ],
+        "command": "dokimi catalog granularity --root /tmp/task5/openai__skills --from-check --model haiku --reps 3 --max-usd 42",
+        "est_usd": 21.0,
+        "estimate": "rough: scaled from the #424 PR family (4 skills, about $7)"
+      }
+    }
+  }
+}

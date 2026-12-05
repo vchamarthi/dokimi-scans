@@ -1,0 +1,13 @@
+OK Saved all-vs-all routing: <lab>/intel-skills/runs/C5-routing-haiku-reps3-after-dpnp-boundaries__20261202T183120Z/routing.json
+all-vs-all: 40 skills in the field, 44 queries over 12 skills with queries
+lexical: openvino-gpu-run picked for 3 of 40 sibling queries (from ai-inference-deploy)
+lexical: dpnp-quickstart picked for 2 of 41 sibling queries (from dpnp-migration, dpnp-troubleshooting)
+lexical: dpnp-random picked for 2 of 41 sibling queries (from dpnp-interop, dpnp-quickstart)
+lexical: dpnp-troubleshooting picked for 2 of 41 sibling queries (from dpnp-memory, dpnp-quickstart)
+model: model-can-it-fit picked for 6 of 132 sibling calls (from ai-inference-deploy)
+model: dpnp-quickstart picked for 5 of 123 sibling calls (from dpnp-memory, dpnp-troubleshooting, dpnp-migration)
+model: dpnp-troubleshooting picked for 5 of 123 sibling calls (from dpnp-quickstart, dpnp-memory, dpnp-migration)
+model: dpnp-migration picked for 3 of 123 sibling calls (from dpnp-quickstart)
+model: llamacpp-xpu-run picked for 3 of 132 sibling calls (from ai-inference-deploy)
+noise    3 repeats per query: mean agreement 0.9621, 4 queries picked differently across repeats; selection by repeat [0.7273, 0.7727, 0.7727], half range 0.0227 (a crude sampling floor)
+cost     132 calls, 1363665 input / 22844 output tokens, cache read 908934 / write 454467, USD not known: a call had no price or no usage

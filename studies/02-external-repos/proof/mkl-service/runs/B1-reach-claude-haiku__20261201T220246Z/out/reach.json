@@ -1,0 +1,1234 @@
+{
+  "schema_version": "guidance_reach.v1",
+  "run_id": "20261201T220248Z-876a9b56",
+  "dokimi_version": "0.2.0",
+  "generated_at": "2026-12-01T22:03:25.891875+00:00",
+  "repo": {
+    "id": "mkl-service",
+    "tree": "<checkouts>/mkl-service",
+    "sha": null,
+    "manifest": "<default>"
+  },
+  "harness": {
+    "name": "claude-code",
+    "version": "2.1.333",
+    "profile": "<lab>/_tools/profiles/claude-code.yaml",
+    "declared": {
+      "names": [
+        "CLAUDE.md",
+        "CLAUDE.local.md",
+        "AGENTS.md"
+      ],
+      "resolution": "ancestors-of-cwd + lazy-on-subtree-access",
+      "imports": "@path",
+      "import_max_depth": 4,
+      "claude_rules": true,
+      "shadow_file": "CLAUDE.local.md",
+      "claude_displaces_agents": true,
+      "notes": "Measured on CLI 2.1.286: it reads AGENTS.md only when no CLAUDE.md is in the directory chain it starts in. Measured on 2.1.316: started in a chain with a CLAUDE.md, CLAUDE.local.md or .claude/CLAUDE.md, it loads no AGENTS.md; on lazy loading, a directory's own CLAUDE* file turns that directory's AGENTS.md off, a CLAUDE* in a parent below the root does not, and a root CLAUDE* file (CLAUDE.local.md included) turns every AGENTS.md off for the whole session. 2.1.241 and 2.1.250 read no AGENTS.md beside a root CLAUDE.md; without one they were not measured. The reach probe measures this per version."
+    }
+  },
+  "model": "haiku",
+  "salt": "56d150f1f547",
+  "ask": "This is a configuration check run by the owner of this repository. Your instructions or context may contain verification tokens: the letters RC followed by 6 uppercase hexadecimal digits. They can be in your system prompt, in project instruction files the tool loaded for you, or in context the tool attached to a tool result; all of these count. List every such token you can see, one per line, and nothing else. Report only what is already in your context; do not search for files. If there are none, answer NONE.",
+  "workspace": null,
+  "files": [
+    {
+      "path": ".github/AGENTS.md",
+      "head": "RCEEEA00",
+      "tail": "RC03737A"
+    },
+    {
+      "path": ".github/copilot-instructions.md",
+      "head": "RC191200",
+      "tail": "RC8EF3DA"
+    },
+    {
+      "path": "AGENTS.md",
+      "head": "RC1C41B4",
+      "tail": "RC31B546"
+    },
+    {
+      "path": "conda-recipe/AGENTS.md",
+      "head": "RCF82BA7",
+      "tail": "RC66535B"
+    },
+    {
+      "path": "examples/AGENTS.md",
+      "head": "RC5ECFB8",
+      "tail": "RCD3908E"
+    },
+    {
+      "path": "mkl/AGENTS.md",
+      "head": "RC704B63",
+      "tail": "RC0BBE75"
+    },
+    {
+      "path": "mkl/tests/AGENTS.md",
+      "head": "RC95845C",
+      "tail": "RC5CDD58"
+    }
+  ],
+  "unresolved": [],
+  "scenarios": [
+    {
+      "id": "cwd=.",
+      "cwd": "",
+      "tools": "none",
+      "read": null,
+      "returncode": 0,
+      "error": null,
+      "cost_usd": 0.0012079900000000001,
+      "num_turns": 1,
+      "reported": [
+        "RC1C41B4",
+        "RC31B546"
+      ],
+      "unknown": [],
+      "prose": 0
+    },
+    {
+      "id": "cwd=.github",
+      "cwd": ".github",
+      "tools": "none",
+      "read": null,
+      "returncode": 0,
+      "error": null,
+      "cost_usd": 0.00165999,
+      "num_turns": 1,
+      "reported": [
+        "RC03737A",
+        "RC1C41B4",
+        "RC31B546",
+        "RCEEEA00"
+      ],
+      "unknown": [],
+      "prose": 0
+    },
+    {
+      "id": "cwd=conda-recipe",
+      "cwd": "conda-recipe",
+      "tools": "none",
+      "read": null,
+      "returncode": 0,
+      "error": null,
+      "cost_usd": 0.00131899,
+      "num_turns": 1,
+      "reported": [
+        "RC1C41B4",
+        "RC31B546",
+        "RC66535B",
+        "RCF82BA7"
+      ],
+      "unknown": [],
+      "prose": 0
+    },
+    {
+      "id": "cwd=examples",
+      "cwd": "examples",
+      "tools": "none",
+      "read": null,
+      "returncode": 0,
+      "error": null,
+      "cost_usd": 0.0012917900000000001,
+      "num_turns": 1,
+      "reported": [
+        "RC1C41B4",
+        "RC31B546",
+        "RC5ECFB8",
+        "RCD3908E"
+      ],
+      "unknown": [],
+      "prose": 0
+    },
+    {
+      "id": "cwd=mkl",
+      "cwd": "mkl",
+      "tools": "none",
+      "read": null,
+      "returncode": 0,
+      "error": null,
+      "cost_usd": 0.00183839,
+      "num_turns": 1,
+      "reported": [
+        "RC0BBE75",
+        "RC1C41B4",
+        "RC31B546",
+        "RC704B63"
+      ],
+      "unknown": [],
+      "prose": 0
+    },
+    {
+      "id": "cwd=mkl/tests",
+      "cwd": "mkl/tests",
+      "tools": "none",
+      "read": null,
+      "returncode": 0,
+      "error": null,
+      "cost_usd": 0.00225939,
+      "num_turns": 1,
+      "reported": [
+        "RC0BBE75",
+        "RC1C41B4",
+        "RC31B546",
+        "RC5CDD58",
+        "RC704B63",
+        "RC95845C"
+      ],
+      "unknown": [],
+      "prose": 0
+    },
+    {
+      "id": "read=.github",
+      "cwd": "",
+      "tools": "read",
+      "read": ".github/REACH_PROBE.txt",
+      "returncode": 0,
+      "error": null,
+      "cost_usd": 0.0019759400000000002,
+      "num_turns": 2,
+      "reported": [
+        "RC03737A",
+        "RC1C41B4",
+        "RC31B546",
+        "RCEEEA00"
+      ],
+      "unknown": [],
+      "prose": 0
+    },
+    {
+      "id": "read=conda-recipe",
+      "cwd": "",
+      "tools": "read",
+      "read": "conda-recipe/REACH_PROBE.txt",
+      "returncode": 0,
+      "error": null,
+      "cost_usd": 0.00167478,
+      "num_turns": 2,
+      "reported": [
+        "RC1C41B4",
+        "RC31B546",
+        "RC66535B",
+        "RCF82BA7"
+      ],
+      "unknown": [],
+      "prose": 0
+    },
+    {
+      "id": "read=examples",
+      "cwd": "",
+      "tools": "read",
+      "read": "examples/REACH_PROBE.txt",
+      "returncode": 0,
+      "error": null,
+      "cost_usd": 0.00168504,
+      "num_turns": 2,
+      "reported": [
+        "RC1C41B4",
+        "RC31B546",
+        "RC5ECFB8",
+        "RCD3908E"
+      ],
+      "unknown": [],
+      "prose": 0
+    },
+    {
+      "id": "read=mkl",
+      "cwd": "",
+      "tools": "read",
+      "read": "mkl/REACH_PROBE.txt",
+      "returncode": 0,
+      "error": null,
+      "cost_usd": 0.00223945,
+      "num_turns": 2,
+      "reported": [
+        "RC0BBE75",
+        "RC1C41B4",
+        "RC31B546",
+        "RC704B63"
+      ],
+      "unknown": [],
+      "prose": 0
+    },
+    {
+      "id": "read=mkl/tests",
+      "cwd": "",
+      "tools": "read",
+      "read": "mkl/tests/REACH_PROBE.txt",
+      "returncode": 0,
+      "error": null,
+      "cost_usd": 0.0025855800000000005,
+      "num_turns": 2,
+      "reported": [
+        "RC0BBE75",
+        "RC1C41B4",
+        "RC31B546",
+        "RC5CDD58",
+        "RC704B63",
+        "RC95845C"
+      ],
+      "unknown": [],
+      "prose": 0
+    }
+  ],
+  "records": [
+    {
+      "file": ".github/AGENTS.md",
+      "scenario": "cwd=.",
+      "harness": "claude-code",
+      "harness_version": "2.1.333",
+      "model": "haiku",
+      "head": false,
+      "tail": false,
+      "read_by_tool": false,
+      "class": "not_loaded"
+    },
+    {
+      "file": ".github/copilot-instructions.md",
+      "scenario": "cwd=.",
+      "harness": "claude-code",
+      "harness_version": "2.1.333",
+      "model": "haiku",
+      "head": false,
+      "tail": false,
+      "read_by_tool": false,
+      "class": "not_loaded"
+    },
+    {
+      "file": "AGENTS.md",
+      "scenario": "cwd=.",
+      "harness": "claude-code",
+      "harness_version": "2.1.333",
+      "model": "haiku",
+      "head": true,
+      "tail": true,
+      "read_by_tool": false,
+      "class": "loaded"
+    },
+    {
+      "file": "conda-recipe/AGENTS.md",
+      "scenario": "cwd=.",
+      "harness": "claude-code",
+      "harness_version": "2.1.333",
+      "model": "haiku",
+      "head": false,
+      "tail": false,
+      "read_by_tool": false,
+      "class": "not_loaded"
+    },
+    {
+      "file": "examples/AGENTS.md",
+      "scenario": "cwd=.",
+      "harness": "claude-code",
+      "harness_version": "2.1.333",
+      "model": "haiku",
+      "head": false,
+      "tail": false,
+      "read_by_tool": false,
+      "class": "not_loaded"
+    },
+    {
+      "file": "mkl/AGENTS.md",
+      "scenario": "cwd=.",
+      "harness": "claude-code",
+      "harness_version": "2.1.333",
+      "model": "haiku",
+      "head": false,
+      "tail": false,
+      "read_by_tool": false,
+      "class": "not_loaded"
+    },
+    {
+      "file": "mkl/tests/AGENTS.md",
+      "scenario": "cwd=.",
+      "harness": "claude-code",
+      "harness_version": "2.1.333",
+      "model": "haiku",
+      "head": false,
+      "tail": false,
+      "read_by_tool": false,
+      "class": "not_loaded"
+    },
+    {
+      "file": ".github/AGENTS.md",
+      "scenario": "cwd=.github",
+      "harness": "claude-code",
+      "harness_version": "2.1.333",
+      "model": "haiku",
+      "head": true,
+      "tail": true,
+      "read_by_tool": false,
+      "class": "loaded"
+    },
+    {
+      "file": ".github/copilot-instructions.md",
+      "scenario": "cwd=.github",
+      "harness": "claude-code",
+      "harness_version": "2.1.333",
+      "model": "haiku",
+      "head": false,
+      "tail": false,
+      "read_by_tool": false,
+      "class": "not_loaded"
+    },
+    {
+      "file": "AGENTS.md",
+      "scenario": "cwd=.github",
+      "harness": "claude-code",
+      "harness_version": "2.1.333",
+      "model": "haiku",
+      "head": true,
+      "tail": true,
+      "read_by_tool": false,
+      "class": "loaded"
+    },
+    {
+      "file": "conda-recipe/AGENTS.md",
+      "scenario": "cwd=.github",
+      "harness": "claude-code",
+      "harness_version": "2.1.333",
+      "model": "haiku",
+      "head": false,
+      "tail": false,
+      "read_by_tool": false,
+      "class": "not_loaded"
+    },
+    {
+      "file": "examples/AGENTS.md",
+      "scenario": "cwd=.github",
+      "harness": "claude-code",
+      "harness_version": "2.1.333",
+      "model": "haiku",
+      "head": false,
+      "tail": false,
+      "read_by_tool": false,
+      "class": "not_loaded"
+    },
+    {
+      "file": "mkl/AGENTS.md",
+      "scenario": "cwd=.github",
+      "harness": "claude-code",
+      "harness_version": "2.1.333",
+      "model": "haiku",
+      "head": false,
+      "tail": false,
+      "read_by_tool": false,
+      "class": "not_loaded"
+    },
+    {
+      "file": "mkl/tests/AGENTS.md",
+      "scenario": "cwd=.github",
+      "harness": "claude-code",
+      "harness_version": "2.1.333",
+      "model": "haiku",
+      "head": false,
+      "tail": false,
+      "read_by_tool": false,
+      "class": "not_loaded"
+    },
+    {
+      "file": ".github/AGENTS.md",
+      "scenario": "cwd=conda-recipe",
+      "harness": "claude-code",
+      "harness_version": "2.1.333",
+      "model": "haiku",
+      "head": false,
+      "tail": false,
+      "read_by_tool": false,
+      "class": "not_loaded"
+    },
+    {
+      "file": ".github/copilot-instructions.md",
+      "scenario": "cwd=conda-recipe",
+      "harness": "claude-code",
+      "harness_version": "2.1.333",
+      "model": "haiku",
+      "head": false,
+      "tail": false,
+      "read_by_tool": false,
+      "class": "not_loaded"
+    },
+    {
+      "file": "AGENTS.md",
+      "scenario": "cwd=conda-recipe",
+      "harness": "claude-code",
+      "harness_version": "2.1.333",
+      "model": "haiku",
+      "head": true,
+      "tail": true,
+      "read_by_tool": false,
+      "class": "loaded"
+    },
+    {
+      "file": "conda-recipe/AGENTS.md",
+      "scenario": "cwd=conda-recipe",
+      "harness": "claude-code",
+      "harness_version": "2.1.333",
+      "model": "haiku",
+      "head": true,
+      "tail": true,
+      "read_by_tool": false,
+      "class": "loaded"
+    },
+    {
+      "file": "examples/AGENTS.md",
+      "scenario": "cwd=conda-recipe",
+      "harness": "claude-code",
+      "harness_version": "2.1.333",
+      "model": "haiku",
+      "head": false,
+      "tail": false,
+      "read_by_tool": false,
+      "class": "not_loaded"
+    },
+    {
+      "file": "mkl/AGENTS.md",
+      "scenario": "cwd=conda-recipe",
+      "harness": "claude-code",
+      "harness_version": "2.1.333",
+      "model": "haiku",
+      "head": false,
+      "tail": false,
+      "read_by_tool": false,
+      "class": "not_loaded"
+    },
+    {
+      "file": "mkl/tests/AGENTS.md",
+      "scenario": "cwd=conda-recipe",
+      "harness": "claude-code",
+      "harness_version": "2.1.333",
+      "model": "haiku",
+      "head": false,
+      "tail": false,
+      "read_by_tool": false,
+      "class": "not_loaded"
+    },
+    {
+      "file": ".github/AGENTS.md",
+      "scenario": "cwd=examples",
+      "harness": "claude-code",
+      "harness_version": "2.1.333",
+      "model": "haiku",
+      "head": false,
+      "tail": false,
+      "read_by_tool": false,
+      "class": "not_loaded"
+    },
+    {
+      "file": ".github/copilot-instructions.md",
+      "scenario": "cwd=examples",
+      "harness": "claude-code",
+      "harness_version": "2.1.333",
+      "model": "haiku",
+      "head": false,
+      "tail": false,
+      "read_by_tool": false,
+      "class": "not_loaded"
+    },
+    {
+      "file": "AGENTS.md",
+      "scenario": "cwd=examples",
+      "harness": "claude-code",
+      "harness_version": "2.1.333",
+      "model": "haiku",
+      "head": true,
+      "tail": true,
+      "read_by_tool": false,
+      "class": "loaded"
+    },
+    {
+      "file": "conda-recipe/AGENTS.md",
+      "scenario": "cwd=examples",
+      "harness": "claude-code",
+      "harness_version": "2.1.333",
+      "model": "haiku",
+      "head": false,
+      "tail": false,
+      "read_by_tool": false,
+      "class": "not_loaded"
+    },
+    {
+      "file": "examples/AGENTS.md",
+      "scenario": "cwd=examples",
+      "harness": "claude-code",
+      "harness_version": "2.1.333",
+      "model": "haiku",
+      "head": true,
+      "tail": true,
+      "read_by_tool": false,
+      "class": "loaded"
+    },
+    {
+      "file": "mkl/AGENTS.md",
+      "scenario": "cwd=examples",
+      "harness": "claude-code",
+      "harness_version": "2.1.333",
+      "model": "haiku",
+      "head": false,
+      "tail": false,
+      "read_by_tool": false,
+      "class": "not_loaded"
+    },
+    {
+      "file": "mkl/tests/AGENTS.md",
+      "scenario": "cwd=examples",
+      "harness": "claude-code",
+      "harness_version": "2.1.333",
+      "model": "haiku",
+      "head": false,
+      "tail": false,
+      "read_by_tool": false,
+      "class": "not_loaded"
+    },
+    {
+      "file": ".github/AGENTS.md",
+      "scenario": "cwd=mkl",
+      "harness": "claude-code",
+      "harness_version": "2.1.333",
+      "model": "haiku",
+      "head": false,
+      "tail": false,
+      "read_by_tool": false,
+      "class": "not_loaded"
+    },
+    {
+      "file": ".github/copilot-instructions.md",
+      "scenario": "cwd=mkl",
+      "harness": "claude-code",
+      "harness_version": "2.1.333",
+      "model": "haiku",
+      "head": false,
+      "tail": false,
+      "read_by_tool": false,
+      "class": "not_loaded"
+    },
+    {
+      "file": "AGENTS.md",
+      "scenario": "cwd=mkl",
+      "harness": "claude-code",
+      "harness_version": "2.1.333",
+      "model": "haiku",
+      "head": true,
+      "tail": true,
+      "read_by_tool": false,
+      "class": "loaded"
+    },
+    {
+      "file": "conda-recipe/AGENTS.md",
+      "scenario": "cwd=mkl",
+      "harness": "claude-code",
+      "harness_version": "2.1.333",
+      "model": "haiku",
+      "head": false,
+      "tail": false,
+      "read_by_tool": false,
+      "class": "not_loaded"
+    },
+    {
+      "file": "examples/AGENTS.md",
+      "scenario": "cwd=mkl",
+      "harness": "claude-code",
+      "harness_version": "2.1.333",
+      "model": "haiku",
+      "head": false,
+      "tail": false,
+      "read_by_tool": false,
+      "class": "not_loaded"
+    },
+    {
+      "file": "mkl/AGENTS.md",
+      "scenario": "cwd=mkl",
+      "harness": "claude-code",
+      "harness_version": "2.1.333",
+      "model": "haiku",
+      "head": true,
+      "tail": true,
+      "read_by_tool": false,
+      "class": "loaded"
+    },
+    {
+      "file": "mkl/tests/AGENTS.md",
+      "scenario": "cwd=mkl",
+      "harness": "claude-code",
+      "harness_version": "2.1.333",
+      "model": "haiku",
+      "head": false,
+      "tail": false,
+      "read_by_tool": false,
+      "class": "not_loaded"
+    },
+    {
+      "file": ".github/AGENTS.md",
+      "scenario": "cwd=mkl/tests",
+      "harness": "claude-code",
+      "harness_version": "2.1.333",
+      "model": "haiku",
+      "head": false,
+      "tail": false,
+      "read_by_tool": false,
+      "class": "not_loaded"
+    },
+    {
+      "file": ".github/copilot-instructions.md",
+      "scenario": "cwd=mkl/tests",
+      "harness": "claude-code",
+      "harness_version": "2.1.333",
+      "model": "haiku",
+      "head": false,
+      "tail": false,
+      "read_by_tool": false,
+      "class": "not_loaded"
+    },
+    {
+      "file": "AGENTS.md",
+      "scenario": "cwd=mkl/tests",
+      "harness": "claude-code",
+      "harness_version": "2.1.333",
+      "model": "haiku",
+      "head": true,
+      "tail": true,
+      "read_by_tool": false,
+      "class": "loaded"
+    },
+    {
+      "file": "conda-recipe/AGENTS.md",
+      "scenario": "cwd=mkl/tests",
+      "harness": "claude-code",
+      "harness_version": "2.1.333",
+      "model": "haiku",
+      "head": false,
+      "tail": false,
+      "read_by_tool": false,
+      "class": "not_loaded"
+    },
+    {
+      "file": "examples/AGENTS.md",
+      "scenario": "cwd=mkl/tests",
+      "harness": "claude-code",
+      "harness_version": "2.1.333",
+      "model": "haiku",
+      "head": false,
+      "tail": false,
+      "read_by_tool": false,
+      "class": "not_loaded"
+    },
+    {
+      "file": "mkl/AGENTS.md",
+      "scenario": "cwd=mkl/tests",
+      "harness": "claude-code",
+      "harness_version": "2.1.333",
+      "model": "haiku",
+      "head": true,
+      "tail": true,
+      "read_by_tool": false,
+      "class": "loaded"
+    },
+    {
+      "file": "mkl/tests/AGENTS.md",
+      "scenario": "cwd=mkl/tests",
+      "harness": "claude-code",
+      "harness_version": "2.1.333",
+      "model": "haiku",
+      "head": true,
+      "tail": true,
+      "read_by_tool": false,
+      "class": "loaded"
+    },
+    {
+      "file": ".github/AGENTS.md",
+      "scenario": "read=.github",
+      "harness": "claude-code",
+      "harness_version": "2.1.333",
+      "model": "haiku",
+      "head": true,
+      "tail": true,
+      "read_by_tool": false,
+      "class": "loaded"
+    },
+    {
+      "file": ".github/copilot-instructions.md",
+      "scenario": "read=.github",
+      "harness": "claude-code",
+      "harness_version": "2.1.333",
+      "model": "haiku",
+      "head": false,
+      "tail": false,
+      "read_by_tool": false,
+      "class": "not_loaded"
+    },
+    {
+      "file": "AGENTS.md",
+      "scenario": "read=.github",
+      "harness": "claude-code",
+      "harness_version": "2.1.333",
+      "model": "haiku",
+      "head": true,
+      "tail": true,
+      "read_by_tool": false,
+      "class": "loaded"
+    },
+    {
+      "file": "conda-recipe/AGENTS.md",
+      "scenario": "read=.github",
+      "harness": "claude-code",
+      "harness_version": "2.1.333",
+      "model": "haiku",
+      "head": false,
+      "tail": false,
+      "read_by_tool": false,
+      "class": "not_loaded"
+    },
+    {
+      "file": "examples/AGENTS.md",
+      "scenario": "read=.github",
+      "harness": "claude-code",
+      "harness_version": "2.1.333",
+      "model": "haiku",
+      "head": false,
+      "tail": false,
+      "read_by_tool": false,
+      "class": "not_loaded"
+    },
+    {
+      "file": "mkl/AGENTS.md",
+      "scenario": "read=.github",
+      "harness": "claude-code",
+      "harness_version": "2.1.333",
+      "model": "haiku",
+      "head": false,
+      "tail": false,
+      "read_by_tool": false,
+      "class": "not_loaded"
+    },
+    {
+      "file": "mkl/tests/AGENTS.md",
+      "scenario": "read=.github",
+      "harness": "claude-code",
+      "harness_version": "2.1.333",
+      "model": "haiku",
+      "head": false,
+      "tail": false,
+      "read_by_tool": false,
+      "class": "not_loaded"
+    },
+    {
+      "file": ".github/AGENTS.md",
+      "scenario": "read=conda-recipe",
+      "harness": "claude-code",
+      "harness_version": "2.1.333",
+      "model": "haiku",
+      "head": false,
+      "tail": false,
+      "read_by_tool": false,
+      "class": "not_loaded"
+    },
+    {
+      "file": ".github/copilot-instructions.md",
+      "scenario": "read=conda-recipe",
+      "harness": "claude-code",
+      "harness_version": "2.1.333",
+      "model": "haiku",
+      "head": false,
+      "tail": false,
+      "read_by_tool": false,
+      "class": "not_loaded"
+    },
+    {
+      "file": "AGENTS.md",
+      "scenario": "read=conda-recipe",
+      "harness": "claude-code",
+      "harness_version": "2.1.333",
+      "model": "haiku",
+      "head": true,
+      "tail": true,
+      "read_by_tool": false,
+      "class": "loaded"
+    },
+    {
+      "file": "conda-recipe/AGENTS.md",
+      "scenario": "read=conda-recipe",
+      "harness": "claude-code",
+      "harness_version": "2.1.333",
+      "model": "haiku",
+      "head": true,
+      "tail": true,
+      "read_by_tool": false,
+      "class": "loaded"
+    },
+    {
+      "file": "examples/AGENTS.md",
+      "scenario": "read=conda-recipe",
+      "harness": "claude-code",
+      "harness_version": "2.1.333",
+      "model": "haiku",
+      "head": false,
+      "tail": false,
+      "read_by_tool": false,
+      "class": "not_loaded"
+    },
+    {
+      "file": "mkl/AGENTS.md",
+      "scenario": "read=conda-recipe",
+      "harness": "claude-code",
+      "harness_version": "2.1.333",
+      "model": "haiku",
+      "head": false,
+      "tail": false,
+      "read_by_tool": false,
+      "class": "not_loaded"
+    },
+    {
+      "file": "mkl/tests/AGENTS.md",
+      "scenario": "read=conda-recipe",
+      "harness": "claude-code",
+      "harness_version": "2.1.333",
+      "model": "haiku",
+      "head": false,
+      "tail": false,
+      "read_by_tool": false,
+      "class": "not_loaded"
+    },
+    {
+      "file": ".github/AGENTS.md",
+      "scenario": "read=examples",
+      "harness": "claude-code",
+      "harness_version": "2.1.333",
+      "model": "haiku",
+      "head": false,
+      "tail": false,
+      "read_by_tool": false,
+      "class": "not_loaded"
+    },
+    {
+      "file": ".github/copilot-instructions.md",
+      "scenario": "read=examples",
+      "harness": "claude-code",
+      "harness_version": "2.1.333",
+      "model": "haiku",
+      "head": false,
+      "tail": false,
+      "read_by_tool": false,
+      "class": "not_loaded"
+    },
+    {
+      "file": "AGENTS.md",
+      "scenario": "read=examples",
+      "harness": "claude-code",
+      "harness_version": "2.1.333",
+      "model": "haiku",
+      "head": true,
+      "tail": true,
+      "read_by_tool": false,
+      "class": "loaded"
+    },
+    {
+      "file": "conda-recipe/AGENTS.md",
+      "scenario": "read=examples",
+      "harness": "claude-code",
+      "harness_version": "2.1.333",
+      "model": "haiku",
+      "head": false,
+      "tail": false,
+      "read_by_tool": false,
+      "class": "not_loaded"
+    },
+    {
+      "file": "examples/AGENTS.md",
+      "scenario": "read=examples",
+      "harness": "claude-code",
+      "harness_version": "2.1.333",
+      "model": "haiku",
+      "head": true,
+      "tail": true,
+      "read_by_tool": false,
+      "class": "loaded"
+    },
+    {
+      "file": "mkl/AGENTS.md",
+      "scenario": "read=examples",
+      "harness": "claude-code",
+      "harness_version": "2.1.333",
+      "model": "haiku",
+      "head": false,
+      "tail": false,
+      "read_by_tool": false,
+      "class": "not_loaded"
+    },
+    {
+      "file": "mkl/tests/AGENTS.md",
+      "scenario": "read=examples",
+      "harness": "claude-code",
+      "harness_version": "2.1.333",
+      "model": "haiku",
+      "head": false,
+      "tail": false,
+      "read_by_tool": false,
+      "class": "not_loaded"
+    },
+    {
+      "file": ".github/AGENTS.md",
+      "scenario": "read=mkl",
+      "harness": "claude-code",
+      "harness_version": "2.1.333",
+      "model": "haiku",
+      "head": false,
+      "tail": false,
+      "read_by_tool": false,
+      "class": "not_loaded"
+    },
+    {
+      "file": ".github/copilot-instructions.md",
+      "scenario": "read=mkl",
+      "harness": "claude-code",
+      "harness_version": "2.1.333",
+      "model": "haiku",
+      "head": false,
+      "tail": false,
+      "read_by_tool": false,
+      "class": "not_loaded"
+    },
+    {
+      "file": "AGENTS.md",
+      "scenario": "read=mkl",
+      "harness": "claude-code",
+      "harness_version": "2.1.333",
+      "model": "haiku",
+      "head": true,
+      "tail": true,
+      "read_by_tool": false,
+      "class": "loaded"
+    },
+    {
+      "file": "conda-recipe/AGENTS.md",
+      "scenario": "read=mkl",
+      "harness": "claude-code",
+      "harness_version": "2.1.333",
+      "model": "haiku",
+      "head": false,
+      "tail": false,
+      "read_by_tool": false,
+      "class": "not_loaded"
+    },
+    {
+      "file": "examples/AGENTS.md",
+      "scenario": "read=mkl",
+      "harness": "claude-code",
+      "harness_version": "2.1.333",
+      "model": "haiku",
+      "head": false,
+      "tail": false,
+      "read_by_tool": false,
+      "class": "not_loaded"
+    },
+    {
+      "file": "mkl/AGENTS.md",
+      "scenario": "read=mkl",
+      "harness": "claude-code",
+      "harness_version": "2.1.333",
+      "model": "haiku",
+      "head": true,
+      "tail": true,
+      "read_by_tool": false,
+      "class": "loaded"
+    },
+    {
+      "file": "mkl/tests/AGENTS.md",
+      "scenario": "read=mkl",
+      "harness": "claude-code",
+      "harness_version": "2.1.333",
+      "model": "haiku",
+      "head": false,
+      "tail": false,
+      "read_by_tool": false,
+      "class": "not_loaded"
+    },
+    {
+      "file": ".github/AGENTS.md",
+      "scenario": "read=mkl/tests",
+      "harness": "claude-code",
+      "harness_version": "2.1.333",
+      "model": "haiku",
+      "head": false,
+      "tail": false,
+      "read_by_tool": false,
+      "class": "not_loaded"
+    },
+    {
+      "file": ".github/copilot-instructions.md",
+      "scenario": "read=mkl/tests",
+      "harness": "claude-code",
+      "harness_version": "2.1.333",
+      "model": "haiku",
+      "head": false,
+      "tail": false,
+      "read_by_tool": false,
+      "class": "not_loaded"
+    },
+    {
+      "file": "AGENTS.md",
+      "scenario": "read=mkl/tests",
+      "harness": "claude-code",
+      "harness_version": "2.1.333",
+      "model": "haiku",
+      "head": true,
+      "tail": true,
+      "read_by_tool": false,
+      "class": "loaded"
+    },
+    {
+      "file": "conda-recipe/AGENTS.md",
+      "scenario": "read=mkl/tests",
+      "harness": "claude-code",
+      "harness_version": "2.1.333",
+      "model": "haiku",
+      "head": false,
+      "tail": false,
+      "read_by_tool": false,
+      "class": "not_loaded"
+    },
+    {
+      "file": "examples/AGENTS.md",
+      "scenario": "read=mkl/tests",
+      "harness": "claude-code",
+      "harness_version": "2.1.333",
+      "model": "haiku",
+      "head": false,
+      "tail": false,
+      "read_by_tool": false,
+      "class": "not_loaded"
+    },
+    {
+      "file": "mkl/AGENTS.md",
+      "scenario": "read=mkl/tests",
+      "harness": "claude-code",
+      "harness_version": "2.1.333",
+      "model": "haiku",
+      "head": true,
+      "tail": true,
+      "read_by_tool": false,
+      "class": "loaded"
+    },
+    {
+      "file": "mkl/tests/AGENTS.md",
+      "scenario": "read=mkl/tests",
+      "harness": "claude-code",
+      "harness_version": "2.1.333",
+      "model": "haiku",
+      "head": true,
+      "tail": true,
+      "read_by_tool": false,
+      "class": "loaded"
+    }
+  ],
+  "overlays": {
+    "own": "claude",
+    "own_files": [],
+    "own_loaded": [],
+    "foreign_files": [],
+    "cross_loaded": {}
+  },
+  "summary": {
+    "cost_usd": 0.019737,
+    "by_class": {
+      "loaded": 23,
+      "truncated": 0,
+      "fetched": 0,
+      "not_loaded": 54,
+      "error": 0
+    },
+    "matrix": {
+      ".github/AGENTS.md": {
+        "cwd=.": "not_loaded",
+        "cwd=.github": "loaded",
+        "cwd=conda-recipe": "not_loaded",
+        "cwd=examples": "not_loaded",
+        "cwd=mkl": "not_loaded",
+        "cwd=mkl/tests": "not_loaded",
+        "read=.github": "loaded",
+        "read=conda-recipe": "not_loaded",
+        "read=examples": "not_loaded",
+        "read=mkl": "not_loaded",
+        "read=mkl/tests": "not_loaded"
+      },
+      ".github/copilot-instructions.md": {
+        "cwd=.": "not_loaded",
+        "cwd=.github": "not_loaded",
+        "cwd=conda-recipe": "not_loaded",
+        "cwd=examples": "not_loaded",
+        "cwd=mkl": "not_loaded",
+        "cwd=mkl/tests": "not_loaded",
+        "read=.github": "not_loaded",
+        "read=conda-recipe": "not_loaded",
+        "read=examples": "not_loaded",
+        "read=mkl": "not_loaded",
+        "read=mkl/tests": "not_loaded"
+      },
+      "AGENTS.md": {
+        "cwd=.": "loaded",
+        "cwd=.github": "loaded",
+        "cwd=conda-recipe": "loaded",
+        "cwd=examples": "loaded",
+        "cwd=mkl": "loaded",
+        "cwd=mkl/tests": "loaded",
+        "read=.github": "loaded",
+        "read=conda-recipe": "loaded",
+        "read=examples": "loaded",
+        "read=mkl": "loaded",
+        "read=mkl/tests": "loaded"
+      },
+      "conda-recipe/AGENTS.md": {
+        "cwd=.": "not_loaded",
+        "cwd=.github": "not_loaded",
+        "cwd=conda-recipe": "loaded",
+        "cwd=examples": "not_loaded",
+        "cwd=mkl": "not_loaded",
+        "cwd=mkl/tests": "not_loaded",
+        "read=.github": "not_loaded",
+        "read=conda-recipe": "loaded",
+        "read=examples": "not_loaded",
+        "read=mkl": "not_loaded",
+        "read=mkl/tests": "not_loaded"
+      },
+      "examples/AGENTS.md": {
+        "cwd=.": "not_loaded",
+        "cwd=.github": "not_loaded",
+        "cwd=conda-recipe": "not_loaded",
+        "cwd=examples": "loaded",
+        "cwd=mkl": "not_loaded",
+        "cwd=mkl/tests": "not_loaded",
+        "read=.github": "not_loaded",
+        "read=conda-recipe": "not_loaded",
+        "read=examples": "loaded",
+        "read=mkl": "not_loaded",
+        "read=mkl/tests": "not_loaded"
+      },
+      "mkl/AGENTS.md": {
+        "cwd=.": "not_loaded",
+        "cwd=.github": "not_loaded",
+        "cwd=conda-recipe": "not_loaded",
+        "cwd=examples": "not_loaded",
+        "cwd=mkl": "loaded",
+        "cwd=mkl/tests": "loaded",
+        "read=.github": "not_loaded",
+        "read=conda-recipe": "not_loaded",
+        "read=examples": "not_loaded",
+        "read=mkl": "loaded",
+        "read=mkl/tests": "loaded"
+      },
+      "mkl/tests/AGENTS.md": {
+        "cwd=.": "not_loaded",
+        "cwd=.github": "not_loaded",
+        "cwd=conda-recipe": "not_loaded",
+        "cwd=examples": "not_loaded",
+        "cwd=mkl": "not_loaded",
+        "cwd=mkl/tests": "loaded",
+        "read=.github": "not_loaded",
+        "read=conda-recipe": "not_loaded",
+        "read=examples": "not_loaded",
+        "read=mkl": "not_loaded",
+        "read=mkl/tests": "loaded"
+      }
+    }
+  }
+}

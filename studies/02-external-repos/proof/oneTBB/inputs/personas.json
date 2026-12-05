@@ -1,0 +1,4 @@
+{"schema_version":"personas.v1","product":"oneTBB C++ threading library","generated_at":"2026-12-02T00:00:00Z","model":"hand-written","provider":"none",
+"personas":[
+{"id":"cpp_dev","name":"C++ application developer","description":"Parallelizes loops and pipelines in a C++ application with oneTBB.","skill_level":"intermediate","concerns":["parallel_for and parallel_reduce","pipelines","concurrent containers and mutexes"],"typical_questions":["How do I choose a grain size for parallel_for?"]},
+{"id":"perf_engineer","name":"Performance engineer","description":"Tunes oneTBB-based code on multi-core servers.","skill_level":"advanced","concerns":["partitioners and cache affinity","task arenas and work isolation","scalable memory allocation"],"typical_questions":["When does affinity_partitioner beat auto_partitioner?"]}]}

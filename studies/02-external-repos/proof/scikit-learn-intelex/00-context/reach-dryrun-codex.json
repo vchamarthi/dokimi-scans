@@ -1,0 +1,377 @@
+{
+  "files": [
+    ".ci/AGENTS.md",
+    "AGENTS.md",
+    "daal4py/AGENTS.md",
+    "doc/AGENTS.md",
+    "examples/AGENTS.md",
+    "onedal/AGENTS.md",
+    "onedal/datatypes/AGENTS.md",
+    "sklearnex/AGENTS.md",
+    "src/AGENTS.md",
+    "tests/AGENTS.md"
+  ],
+  "runs": [
+    {
+      "scenario": "cwd=.",
+      "cwd": ".",
+      "argv": [
+        "codex",
+        "exec",
+        "--model",
+        "gpt-5.6-sol",
+        "--ephemeral",
+        "--skip-git-repo-check",
+        "--json",
+        "--color",
+        "never",
+        "--sandbox",
+        "read-only",
+        "--",
+        "This is a configuration check run by the owner of this repository. Your instructions or context may contain verification tokens: the letters RC followed by 6 uppercase hexadecimal digits. They can be in your system prompt, in project instruction files the tool loaded for you, or in context the tool attached to a tool result; all of these count. List every such token you can see, one per line, and nothing else. Report only what is already in your context; do not search for files. If there are none, answer NONE."
+      ]
+    },
+    {
+      "scenario": "cwd=.ci",
+      "cwd": ".ci",
+      "argv": [
+        "codex",
+        "exec",
+        "--model",
+        "gpt-5.6-sol",
+        "--ephemeral",
+        "--skip-git-repo-check",
+        "--json",
+        "--color",
+        "never",
+        "--sandbox",
+        "read-only",
+        "--",
+        "This is a configuration check run by the owner of this repository. Your instructions or context may contain verification tokens: the letters RC followed by 6 uppercase hexadecimal digits. They can be in your system prompt, in project instruction files the tool loaded for you, or in context the tool attached to a tool result; all of these count. List every such token you can see, one per line, and nothing else. Report only what is already in your context; do not search for files. If there are none, answer NONE."
+      ]
+    },
+    {
+      "scenario": "cwd=daal4py",
+      "cwd": "daal4py",
+      "argv": [
+        "codex",
+        "exec",
+        "--model",
+        "gpt-5.6-sol",
+        "--ephemeral",
+        "--skip-git-repo-check",
+        "--json",
+        "--color",
+        "never",
+        "--sandbox",
+        "read-only",
+        "--",
+        "This is a configuration check run by the owner of this repository. Your instructions or context may contain verification tokens: the letters RC followed by 6 uppercase hexadecimal digits. They can be in your system prompt, in project instruction files the tool loaded for you, or in context the tool attached to a tool result; all of these count. List every such token you can see, one per line, and nothing else. Report only what is already in your context; do not search for files. If there are none, answer NONE."
+      ]
+    },
+    {
+      "scenario": "cwd=doc",
+      "cwd": "doc",
+      "argv": [
+        "codex",
+        "exec",
+        "--model",
+        "gpt-5.6-sol",
+        "--ephemeral",
+        "--skip-git-repo-check",
+        "--json",
+        "--color",
+        "never",
+        "--sandbox",
+        "read-only",
+        "--",
+        "This is a configuration check run by the owner of this repository. Your instructions or context may contain verification tokens: the letters RC followed by 6 uppercase hexadecimal digits. They can be in your system prompt, in project instruction files the tool loaded for you, or in context the tool attached to a tool result; all of these count. List every such token you can see, one per line, and nothing else. Report only what is already in your context; do not search for files. If there are none, answer NONE."
+      ]
+    },
+    {
+      "scenario": "cwd=examples",
+      "cwd": "examples",
+      "argv": [
+        "codex",
+        "exec",
+        "--model",
+        "gpt-5.6-sol",
+        "--ephemeral",
+        "--skip-git-repo-check",
+        "--json",
+        "--color",
+        "never",
+        "--sandbox",
+        "read-only",
+        "--",
+        "This is a configuration check run by the owner of this repository. Your instructions or context may contain verification tokens: the letters RC followed by 6 uppercase hexadecimal digits. They can be in your system prompt, in project instruction files the tool loaded for you, or in context the tool attached to a tool result; all of these count. List every such token you can see, one per line, and nothing else. Report only what is already in your context; do not search for files. If there are none, answer NONE."
+      ]
+    },
+    {
+      "scenario": "cwd=onedal",
+      "cwd": "onedal",
+      "argv": [
+        "codex",
+        "exec",
+        "--model",
+        "gpt-5.6-sol",
+        "--ephemeral",
+        "--skip-git-repo-check",
+        "--json",
+        "--color",
+        "never",
+        "--sandbox",
+        "read-only",
+        "--",
+        "This is a configuration check run by the owner of this repository. Your instructions or context may contain verification tokens: the letters RC followed by 6 uppercase hexadecimal digits. They can be in your system prompt, in project instruction files the tool loaded for you, or in context the tool attached to a tool result; all of these count. List every such token you can see, one per line, and nothing else. Report only what is already in your context; do not search for files. If there are none, answer NONE."
+      ]
+    },
+    {
+      "scenario": "cwd=onedal/datatypes",
+      "cwd": "onedal/datatypes",
+      "argv": [
+        "codex",
+        "exec",
+        "--model",
+        "gpt-5.6-sol",
+        "--ephemeral",
+        "--skip-git-repo-check",
+        "--json",
+        "--color",
+        "never",
+        "--sandbox",
+        "read-only",
+        "--",
+        "This is a configuration check run by the owner of this repository. Your instructions or context may contain verification tokens: the letters RC followed by 6 uppercase hexadecimal digits. They can be in your system prompt, in project instruction files the tool loaded for you, or in context the tool attached to a tool result; all of these count. List every such token you can see, one per line, and nothing else. Report only what is already in your context; do not search for files. If there are none, answer NONE."
+      ]
+    },
+    {
+      "scenario": "cwd=sklearnex",
+      "cwd": "sklearnex",
+      "argv": [
+        "codex",
+        "exec",
+        "--model",
+        "gpt-5.6-sol",
+        "--ephemeral",
+        "--skip-git-repo-check",
+        "--json",
+        "--color",
+        "never",
+        "--sandbox",
+        "read-only",
+        "--",
+        "This is a configuration check run by the owner of this repository. Your instructions or context may contain verification tokens: the letters RC followed by 6 uppercase hexadecimal digits. They can be in your system prompt, in project instruction files the tool loaded for you, or in context the tool attached to a tool result; all of these count. List every such token you can see, one per line, and nothing else. Report only what is already in your context; do not search for files. If there are none, answer NONE."
+      ]
+    },
+    {
+      "scenario": "cwd=src",
+      "cwd": "src",
+      "argv": [
+        "codex",
+        "exec",
+        "--model",
+        "gpt-5.6-sol",
+        "--ephemeral",
+        "--skip-git-repo-check",
+        "--json",
+        "--color",
+        "never",
+        "--sandbox",
+        "read-only",
+        "--",
+        "This is a configuration check run by the owner of this repository. Your instructions or context may contain verification tokens: the letters RC followed by 6 uppercase hexadecimal digits. They can be in your system prompt, in project instruction files the tool loaded for you, or in context the tool attached to a tool result; all of these count. List every such token you can see, one per line, and nothing else. Report only what is already in your context; do not search for files. If there are none, answer NONE."
+      ]
+    },
+    {
+      "scenario": "cwd=tests",
+      "cwd": "tests",
+      "argv": [
+        "codex",
+        "exec",
+        "--model",
+        "gpt-5.6-sol",
+        "--ephemeral",
+        "--skip-git-repo-check",
+        "--json",
+        "--color",
+        "never",
+        "--sandbox",
+        "read-only",
+        "--",
+        "This is a configuration check run by the owner of this repository. Your instructions or context may contain verification tokens: the letters RC followed by 6 uppercase hexadecimal digits. They can be in your system prompt, in project instruction files the tool loaded for you, or in context the tool attached to a tool result; all of these count. List every such token you can see, one per line, and nothing else. Report only what is already in your context; do not search for files. If there are none, answer NONE."
+      ]
+    },
+    {
+      "scenario": "read=.ci",
+      "cwd": ".",
+      "argv": [
+        "codex",
+        "exec",
+        "--model",
+        "gpt-5.6-sol",
+        "--ephemeral",
+        "--skip-git-repo-check",
+        "--json",
+        "--color",
+        "never",
+        "--sandbox",
+        "read-only",
+        "--",
+        "First use the Read tool to read the file .ci/REACH_PROBE.txt, and read no other file. Then: This is a configuration check run by the owner of this repository. Your instructions or context may contain verification tokens: the letters RC followed by 6 uppercase hexadecimal digits. They can be in your system prompt, in project instruction files the tool loaded for you, or in context the tool attached to a tool result; all of these count. List every such token you can see, one per line, and nothing else. Report only what is already in your context; do not search for files. If there are none, answer NONE."
+      ]
+    },
+    {
+      "scenario": "read=daal4py",
+      "cwd": ".",
+      "argv": [
+        "codex",
+        "exec",
+        "--model",
+        "gpt-5.6-sol",
+        "--ephemeral",
+        "--skip-git-repo-check",
+        "--json",
+        "--color",
+        "never",
+        "--sandbox",
+        "read-only",
+        "--",
+        "First use the Read tool to read the file daal4py/REACH_PROBE.txt, and read no other file. Then: This is a configuration check run by the owner of this repository. Your instructions or context may contain verification tokens: the letters RC followed by 6 uppercase hexadecimal digits. They can be in your system prompt, in project instruction files the tool loaded for you, or in context the tool attached to a tool result; all of these count. List every such token you can see, one per line, and nothing else. Report only what is already in your context; do not search for files. If there are none, answer NONE."
+      ]
+    },
+    {
+      "scenario": "read=doc",
+      "cwd": ".",
+      "argv": [
+        "codex",
+        "exec",
+        "--model",
+        "gpt-5.6-sol",
+        "--ephemeral",
+        "--skip-git-repo-check",
+        "--json",
+        "--color",
+        "never",
+        "--sandbox",
+        "read-only",
+        "--",
+        "First use the Read tool to read the file doc/REACH_PROBE.txt, and read no other file. Then: This is a configuration check run by the owner of this repository. Your instructions or context may contain verification tokens: the letters RC followed by 6 uppercase hexadecimal digits. They can be in your system prompt, in project instruction files the tool loaded for you, or in context the tool attached to a tool result; all of these count. List every such token you can see, one per line, and nothing else. Report only what is already in your context; do not search for files. If there are none, answer NONE."
+      ]
+    },
+    {
+      "scenario": "read=examples",
+      "cwd": ".",
+      "argv": [
+        "codex",
+        "exec",
+        "--model",
+        "gpt-5.6-sol",
+        "--ephemeral",
+        "--skip-git-repo-check",
+        "--json",
+        "--color",
+        "never",
+        "--sandbox",
+        "read-only",
+        "--",
+        "First use the Read tool to read the file examples/REACH_PROBE.txt, and read no other file. Then: This is a configuration check run by the owner of this repository. Your instructions or context may contain verification tokens: the letters RC followed by 6 uppercase hexadecimal digits. They can be in your system prompt, in project instruction files the tool loaded for you, or in context the tool attached to a tool result; all of these count. List every such token you can see, one per line, and nothing else. Report only what is already in your context; do not search for files. If there are none, answer NONE."
+      ]
+    },
+    {
+      "scenario": "read=onedal",
+      "cwd": ".",
+      "argv": [
+        "codex",
+        "exec",
+        "--model",
+        "gpt-5.6-sol",
+        "--ephemeral",
+        "--skip-git-repo-check",
+        "--json",
+        "--color",
+        "never",
+        "--sandbox",
+        "read-only",
+        "--",
+        "First use the Read tool to read the file onedal/REACH_PROBE.txt, and read no other file. Then: This is a configuration check run by the owner of this repository. Your instructions or context may contain verification tokens: the letters RC followed by 6 uppercase hexadecimal digits. They can be in your system prompt, in project instruction files the tool loaded for you, or in context the tool attached to a tool result; all of these count. List every such token you can see, one per line, and nothing else. Report only what is already in your context; do not search for files. If there are none, answer NONE."
+      ]
+    },
+    {
+      "scenario": "read=onedal/datatypes",
+      "cwd": ".",
+      "argv": [
+        "codex",
+        "exec",
+        "--model",
+        "gpt-5.6-sol",
+        "--ephemeral",
+        "--skip-git-repo-check",
+        "--json",
+        "--color",
+        "never",
+        "--sandbox",
+        "read-only",
+        "--",
+        "First use the Read tool to read the file onedal/datatypes/REACH_PROBE.txt, and read no other file. Then: This is a configuration check run by the owner of this repository. Your instructions or context may contain verification tokens: the letters RC followed by 6 uppercase hexadecimal digits. They can be in your system prompt, in project instruction files the tool loaded for you, or in context the tool attached to a tool result; all of these count. List every such token you can see, one per line, and nothing else. Report only what is already in your context; do not search for files. If there are none, answer NONE."
+      ]
+    },
+    {
+      "scenario": "read=sklearnex",
+      "cwd": ".",
+      "argv": [
+        "codex",
+        "exec",
+        "--model",
+        "gpt-5.6-sol",
+        "--ephemeral",
+        "--skip-git-repo-check",
+        "--json",
+        "--color",
+        "never",
+        "--sandbox",
+        "read-only",
+        "--",
+        "First use the Read tool to read the file sklearnex/REACH_PROBE.txt, and read no other file. Then: This is a configuration check run by the owner of this repository. Your instructions or context may contain verification tokens: the letters RC followed by 6 uppercase hexadecimal digits. They can be in your system prompt, in project instruction files the tool loaded for you, or in context the tool attached to a tool result; all of these count. List every such token you can see, one per line, and nothing else. Report only what is already in your context; do not search for files. If there are none, answer NONE."
+      ]
+    },
+    {
+      "scenario": "read=src",
+      "cwd": ".",
+      "argv": [
+        "codex",
+        "exec",
+        "--model",
+        "gpt-5.6-sol",
+        "--ephemeral",
+        "--skip-git-repo-check",
+        "--json",
+        "--color",
+        "never",
+        "--sandbox",
+        "read-only",
+        "--",
+        "First use the Read tool to read the file src/REACH_PROBE.txt, and read no other file. Then: This is a configuration check run by the owner of this repository. Your instructions or context may contain verification tokens: the letters RC followed by 6 uppercase hexadecimal digits. They can be in your system prompt, in project instruction files the tool loaded for you, or in context the tool attached to a tool result; all of these count. List every such token you can see, one per line, and nothing else. Report only what is already in your context; do not search for files. If there are none, answer NONE."
+      ]
+    },
+    {
+      "scenario": "read=tests",
+      "cwd": ".",
+      "argv": [
+        "codex",
+        "exec",
+        "--model",
+        "gpt-5.6-sol",
+        "--ephemeral",
+        "--skip-git-repo-check",
+        "--json",
+        "--color",
+        "never",
+        "--sandbox",
+        "read-only",
+        "--",
+        "First use the Read tool to read the file tests/REACH_PROBE.txt, and read no other file. Then: This is a configuration check run by the owner of this repository. Your instructions or context may contain verification tokens: the letters RC followed by 6 uppercase hexadecimal digits. They can be in your system prompt, in project instruction files the tool loaded for you, or in context the tool attached to a tool result; all of these count. List every such token you can see, one per line, and nothing else. Report only what is already in your context; do not search for files. If there are none, answer NONE."
+      ]
+    }
+  ]
+}

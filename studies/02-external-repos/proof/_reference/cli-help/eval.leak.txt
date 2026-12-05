@@ -1,0 +1,29 @@
+usage: dokimi eval leak [-h] [--allow TERM] [--allow-file FILE]
+                        [--min-fraction F] [--verbatim-words N] [--split FILE]
+                        [--lock FILE] [--relock] [--proposer FILE]
+                        [--out FILE]
+                        skill questions
+
+positional arguments:
+  skill               skill directory, or its SKILL.md
+  questions           questions JSON with grading blocks (from `eval import`)
+
+options:
+  -h, --help          show this help message and exit
+  --allow TERM        a term that may appear in both the skill and the answers
+                      (repeatable)
+  --allow-file FILE   allowlist, one term per line; blank lines and lines
+                      starting with # are skipped
+  --min-fraction F    flag an item when this share of its answer n-grams is in
+                      the skill, in (0, 1] (default 0.1)
+  --verbatim-words N  flag an item on any run of this many words copied from
+                      its expected text, whatever the share (default 12)
+  --split FILE        split JSON {"dev": [ids], "val": [ids], "test": [ids]};
+                      checked against the lock
+  --lock FILE         split lock JSON (default: the split file's name with
+                      .lock.json; created at first use)
+  --relock            overwrite the split's lock with this split when it
+                      differs; the report keeps the old digest
+  --proposer FILE     JSON list of the question ids the proposer sees; a test
+                      id here blocks the run
+  --out FILE          leak.v1 JSON to write

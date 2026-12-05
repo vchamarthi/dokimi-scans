@@ -1,0 +1,26 @@
+usage: dokimi repo budget [-h] [--harness HARNESS] [--out OUT] [--json]
+                          [--fail-on {warn}] [--cache-dir CACHE_DIR]
+                          source
+
+positional arguments:
+  source                Repository source: a local directory (read as it is;
+                        in a git working tree, files git ignores are left
+                        out), <dir>@<rev>, or <https-or-ssh-url>@<rev> (cloned
+                        bare into the cache)
+
+options:
+  -h, --help            show this help message and exit
+  --harness HARNESS     Built-in profile name or a harness_profile.v1 YAML
+                        path; its guidance names supply the file names,
+                        guidance.imports whether @ imports are followed (not
+                        when null) and guidance.claude_displaces_agents the
+                        off rules; root vs nested is Claude Code's (default:
+                        claude-code)
+  --out OUT             Write the repo_budget.v1 inventory to this file
+  --json                Print cli_output.v1 on stdout (the repo_budget.v1
+                        inventory under data)
+  --fail-on {warn}      warn: exit 1 when any warning is printed (for a CI
+                        gate)
+  --cache-dir CACHE_DIR
+                        Clone cache directory (default: $DOKIMI_REPO_CACHE or
+                        ~/.cache/dokimi/repos)

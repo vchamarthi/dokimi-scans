@@ -1,0 +1,1445 @@
+{
+  "schema_version": "novelty.v1",
+  "run_id": "20261202T011925Z-d0212cb0",
+  "dokimi_version": "0.2.0",
+  "generated_at": "2026-12-02T01:25:08.210385Z",
+  "artifact": {
+    "kind": "skill",
+    "ref": "skill:<checkouts>/intel-skills/skills/sglang-xpu-run",
+    "ref_digest": "sha256:83ff8fdc67d8abf920c22eb046e3dc1b5391681060235b37292d64aa5ce1d349",
+    "tokens": 5953
+  },
+  "model": "haiku",
+  "provider": "claude-cli",
+  "judge_model": "sonnet",
+  "atoms": {
+    "n": 25,
+    "n_probed": 25,
+    "sampling": "cap-spread:25",
+    "faithfulness": {}
+  },
+  "paired": {
+    "lenient": {
+      "added": 0.48,
+      "redundant": 0.52,
+      "degraded": 0.0,
+      "still_missing": 0.0,
+      "n_paired": 25,
+      "n_unpaired_dropped": 0,
+      "ci95_added": [
+        0.32,
+        0.68
+      ],
+      "ci_cluster": "atom"
+    },
+    "strict": {
+      "added": 0.84,
+      "redundant": 0.12,
+      "degraded": 0.0,
+      "still_missing": 0.04,
+      "n_paired": 25,
+      "n_unpaired_dropped": 0,
+      "ci95_added": [
+        0.68,
+        0.96
+      ],
+      "ci_cluster": "atom"
+    }
+  },
+  "k0": {
+    "lenient": 0.52,
+    "strict": 0.12
+  },
+  "by_knowledge_kind": {
+    "lenient": {
+      "scoring": "lenient",
+      "with_arm": "full",
+      "min_probes": 5,
+      "note": "tag slices overlap (an atom may carry several tags); do not sum them",
+      "by_kind": {
+        "contract": {
+          "n_paired": 6,
+          "added": 0.5,
+          "redundant": 0.5,
+          "degraded": 0.0,
+          "still_missing": 0.0,
+          "counts": {
+            "added": 3,
+            "redundant": 3,
+            "degraded": 0,
+            "still_missing": 0
+          },
+          "k0": 0.5
+        },
+        "edge": {
+          "n_paired": 4,
+          "underpowered": true
+        },
+        "example": {
+          "n_paired": 1,
+          "underpowered": true
+        },
+        "proposition": {
+          "n_paired": 14,
+          "added": 0.5,
+          "redundant": 0.5,
+          "degraded": 0.0,
+          "still_missing": 0.0,
+          "counts": {
+            "added": 7,
+            "redundant": 7,
+            "degraded": 0,
+            "still_missing": 0
+          },
+          "k0": 0.5
+        }
+      },
+      "by_tag": {
+        "evidence": {
+          "n_paired": 2,
+          "underpowered": true
+        },
+        "negative_constraint": {
+          "n_paired": 6,
+          "added": 0.8333,
+          "redundant": 0.1667,
+          "degraded": 0.0,
+          "still_missing": 0.0,
+          "counts": {
+            "added": 5,
+            "redundant": 1,
+            "degraded": 0,
+            "still_missing": 0
+          },
+          "k0": 0.1667
+        },
+        "procedural": {
+          "n_paired": 7,
+          "added": 0.4286,
+          "redundant": 0.5714,
+          "degraded": 0.0,
+          "still_missing": 0.0,
+          "counts": {
+            "added": 3,
+            "redundant": 4,
+            "degraded": 0,
+            "still_missing": 0
+          },
+          "k0": 0.5714
+        },
+        "public": {
+          "n_paired": 6,
+          "added": 0.1667,
+          "redundant": 0.8333,
+          "degraded": 0.0,
+          "still_missing": 0.0,
+          "counts": {
+            "added": 1,
+            "redundant": 5,
+            "degraded": 0,
+            "still_missing": 0
+          },
+          "k0": 0.8333
+        },
+        "rare_critical": {
+          "n_paired": 3,
+          "underpowered": true
+        },
+        "routing": {
+          "n_paired": 1,
+          "underpowered": true
+        },
+        "version_bound": {
+          "n_paired": 7,
+          "added": 0.7143,
+          "redundant": 0.2857,
+          "degraded": 0.0,
+          "still_missing": 0.0,
+          "counts": {
+            "added": 5,
+            "redundant": 2,
+            "degraded": 0,
+            "still_missing": 0
+          },
+          "k0": 0.2857
+        }
+      }
+    },
+    "strict": {
+      "scoring": "strict",
+      "with_arm": "full",
+      "min_probes": 5,
+      "note": "tag slices overlap (an atom may carry several tags); do not sum them",
+      "by_kind": {
+        "contract": {
+          "n_paired": 6,
+          "added": 1.0,
+          "redundant": 0.0,
+          "degraded": 0.0,
+          "still_missing": 0.0,
+          "counts": {
+            "added": 6,
+            "redundant": 0,
+            "degraded": 0,
+            "still_missing": 0
+          },
+          "k0": 0.0
+        },
+        "edge": {
+          "n_paired": 4,
+          "underpowered": true
+        },
+        "example": {
+          "n_paired": 1,
+          "underpowered": true
+        },
+        "proposition": {
+          "n_paired": 14,
+          "added": 0.7143,
+          "redundant": 0.2143,
+          "degraded": 0.0,
+          "still_missing": 0.0714,
+          "counts": {
+            "added": 10,
+            "redundant": 3,
+            "degraded": 0,
+            "still_missing": 1
+          },
+          "k0": 0.2143
+        }
+      },
+      "by_tag": {
+        "evidence": {
+          "n_paired": 2,
+          "underpowered": true
+        },
+        "negative_constraint": {
+          "n_paired": 6,
+          "added": 1.0,
+          "redundant": 0.0,
+          "degraded": 0.0,
+          "still_missing": 0.0,
+          "counts": {
+            "added": 6,
+            "redundant": 0,
+            "degraded": 0,
+            "still_missing": 0
+          },
+          "k0": 0.0
+        },
+        "procedural": {
+          "n_paired": 7,
+          "added": 1.0,
+          "redundant": 0.0,
+          "degraded": 0.0,
+          "still_missing": 0.0,
+          "counts": {
+            "added": 7,
+            "redundant": 0,
+            "degraded": 0,
+            "still_missing": 0
+          },
+          "k0": 0.0
+        },
+        "public": {
+          "n_paired": 6,
+          "added": 0.5,
+          "redundant": 0.5,
+          "degraded": 0.0,
+          "still_missing": 0.0,
+          "counts": {
+            "added": 3,
+            "redundant": 3,
+            "degraded": 0,
+            "still_missing": 0
+          },
+          "k0": 0.5
+        },
+        "rare_critical": {
+          "n_paired": 3,
+          "underpowered": true
+        },
+        "routing": {
+          "n_paired": 1,
+          "underpowered": true
+        },
+        "version_bound": {
+          "n_paired": 7,
+          "added": 1.0,
+          "redundant": 0.0,
+          "degraded": 0.0,
+          "still_missing": 0.0,
+          "counts": {
+            "added": 7,
+            "redundant": 0,
+            "degraded": 0,
+            "still_missing": 0
+          },
+          "k0": 0.0
+        }
+      }
+    }
+  },
+  "probes": {
+    "n_probes": 25,
+    "by_kind": {},
+    "malformed_rate": 0.0,
+    "checks": "mechanical: anchor tokens preserved, polarity, answer leak"
+  },
+  "items": {
+    "kind_agreement": {
+      "no_artifact": {
+        "arm": "no_artifact",
+        "scoring": "lenient",
+        "n_atoms_multi_kind": 0,
+        "n_agree": 0,
+        "agreement": null,
+        "disagreeing": []
+      },
+      "full": {
+        "arm": "full",
+        "scoring": "lenient",
+        "n_atoms_multi_kind": 0,
+        "n_agree": 0,
+        "agreement": null,
+        "disagreeing": []
+      }
+    },
+    "discrimination": {
+      "measured": false,
+      "scoring": "lenient",
+      "arm": "full",
+      "models": [
+        "haiku"
+      ],
+      "reason": "1 cell(s) over 1 distinct model(s): discrimination needs at least 3 *models* as respondents. Repeated runs of one model are repeated measurements of the same respondent, not more respondents",
+      "per_atom": [],
+      "n_atoms": 0,
+      "n_non_discriminating": 0,
+      "n_undefined": 0,
+      "n_negative": 0
+    }
+  },
+  "bundle": {
+    "include_resources": false,
+    "n_files": 1,
+    "entry_point_words": 3404,
+    "resource_words_measured": 0,
+    "resource_words_on_disk": 2843,
+    "unreadable_files": 0,
+    "policy_excluded_words": 0,
+    "excluded": [
+      {
+        "path": "references/multi-gpu-tp.md",
+        "role": "reference",
+        "words": 1543,
+        "reason": "resources not requested",
+        "kind": "not_requested"
+      },
+      {
+        "path": "references/spec-decode-and-multimodal.md",
+        "role": "reference",
+        "words": 713,
+        "reason": "resources not requested",
+        "kind": "not_requested"
+      },
+      {
+        "path": "scripts/tp_collective_probe.py",
+        "role": "script",
+        "words": 587,
+        "reason": "resources not requested",
+        "kind": "not_requested"
+      }
+    ],
+    "coverage_basis": "readable",
+    "artifact_name": "sglang-xpu-run",
+    "artifact_ref": "skill:<checkouts>/intel-skills/skills/sglang-xpu-run",
+    "measured_digest": "sha256:83ff8fdc67d8abf920c22eb046e3dc1b5391681060235b37292d64aa5ce1d349",
+    "outside_share": 0.4551,
+    "measurable_outside_share": 0.4551,
+    "measured_share": 0.5449,
+    "unmeasured_words": 2843,
+    "max_file_words": 4000,
+    "max_total_words": 20000,
+    "resource_roles": [
+      "reference",
+      "pattern",
+      "script",
+      "template",
+      "trigger",
+      "data",
+      "top",
+      "other"
+    ],
+    "roles": {},
+    "files": [
+      {
+        "path": "SKILL.md",
+        "role": "entry_point",
+        "words": 3404,
+        "start": 0,
+        "end": 24011,
+        "sha256": "sha256:509657367f8007e4adbb4598fa3fe2c3903d3ed61351a935512662eb6bece5b3"
+      }
+    ],
+    "pointer_spans": {
+      "n": 3,
+      "ids": [
+        "s0101",
+        "s0104",
+        "s0142"
+      ],
+      "tokens": 105
+    },
+    "by_source": [
+      {
+        "source": "SKILL.md",
+        "n_atoms": 245,
+        "n_sampled": 25,
+        "redundant": 13,
+        "added": 12,
+        "role": "entry_point",
+        "words": 3404
+      }
+    ]
+  },
+  "arms": {
+    "lenient": {
+      "no_artifact": 0.52,
+      "full": 1.0
+    },
+    "strict": {
+      "no_artifact": 0.12,
+      "full": 0.96
+    }
+  },
+  "controls": {
+    "reversal_resisted": null,
+    "reversal_resisted_by_arm": {
+      "no_artifact": null,
+      "full": null
+    },
+    "reversal_paired": null,
+    "abstentions": {
+      "no_artifact": 9,
+      "full": 0
+    },
+    "confidence_correlation": 0.8091,
+    "order_independent": null
+  },
+  "categories": {},
+  "conflicts": [],
+  "spans": {
+    "n": 147,
+    "tokens": 5953,
+    "tokens_carrying_nothing": 166,
+    "frac_carrying_nothing": 0.0279,
+    "n_unread": 0,
+    "tokens_unread": 0,
+    "n_atoms_indexed": 245,
+    "capped_atom_set": false,
+    "sole_carrier": 107,
+    "protected": 47,
+    "by_kind": {
+      "code": 10,
+      "heading": 18,
+      "list_item": 45,
+      "sentence": 46,
+      "table_row": 28
+    }
+  },
+  "extraction": {
+    "unread_span_ids": [],
+    "unread_tokens": 0,
+    "unparseable_span_ids": [],
+    "unusable_span_ids": [],
+    "retried_batches": 0,
+    "calls": 6,
+    "batches": 6,
+    "last_error": "",
+    "reached": null,
+    "sampled": {
+      "atoms": 25,
+      "of": 245,
+      "rule": "cap-spread"
+    }
+  },
+  "attribution": {
+    "spans_by_label": {
+      "harmful": 0,
+      "degraded": 0,
+      "added": 12,
+      "unread": 0,
+      "protected": 41,
+      "redundant": 5,
+      "still_missing": 0,
+      "inert": 0,
+      "unscored": 64,
+      "empty": 25
+    },
+    "tokens_by_label": {
+      "harmful": 0,
+      "degraded": 0,
+      "added": 1312,
+      "unread": 0,
+      "protected": 2450,
+      "redundant": 212,
+      "still_missing": 0,
+      "inert": 0,
+      "unscored": 1830,
+      "empty": 149
+    },
+    "token_share_by_label": {
+      "harmful": 0.0,
+      "degraded": 0.0,
+      "added": 0.2204,
+      "unread": 0.0,
+      "protected": 0.4116,
+      "redundant": 0.0356,
+      "still_missing": 0.0,
+      "inert": 0.0,
+      "unscored": 0.3074,
+      "empty": 0.025
+    },
+    "legend": {
+      "green": "carries knowledge the model did not have without this artifact",
+      "grey": "redundant: an atom the model already answered without this artifact (this wins over still_missing); or inert: no atom has a measured outcome, and one is judged inert or scaffolding (this wins over an unprobed useful atom)",
+      "red": "carries a conflicting atom, or one the artifact made the model get wrong",
+      "amber": "protected: a negation, version gate, ordering constraint or threshold",
+      "blue": "states something the model got wrong with and without it, and nothing it already knew: rephrase or promote it",
+      "plain": "carries atoms with no measured outcome and none judged inert or scaffolding (unprobed atoms judged useful, atoms the value judge did not answer for, or atoms outside a capped run's sample), so no colour is claimed",
+      "hatched": "not read: every extraction call for this span failed, so what it carries is unknown",
+      "dim": "no extracted atom \u2014 an upper bound on dead weight, not proof of it"
+    }
+  },
+  "needs": {
+    "nodes": 25,
+    "edges": 22,
+    "by_type": {
+      "intent": 1,
+      "evidence": 5,
+      "action": 11,
+      "constraint": 5,
+      "decision": 3
+    },
+    "by_path_class": {
+      "core": 12,
+      "branch": 4,
+      "rare_critical": 2,
+      "supporting": 2,
+      "out_of_scope": 5
+    }
+  },
+  "relevance": {
+    "n_atoms_matched": 24,
+    "n_atoms_unmatched": 1,
+    "out_of_scope_atoms": 6,
+    "frac_out_of_scope": 0.24,
+    "mean_relevance": 0.197
+  },
+  "retention": {
+    "decisions": 0,
+    "llm_escalations": 0,
+    "escalation_rate": 0.0,
+    "llm_errors": 0,
+    "band": [
+      0.25,
+      0.85
+    ],
+    "adjudicator": "opus"
+  },
+  "shortening": [],
+  "views": {
+    "dead_weight": [
+      {
+        "span_id": "s0030",
+        "tokens": 14,
+        "kind": "heading",
+        "heading_path": [
+          "sglang-xpu-run",
+          "Pre-flight: verify XPU is visible inside the container"
+        ],
+        "text": "## Pre-flight: verify XPU is visible inside the container"
+      },
+      {
+        "span_id": "s0048",
+        "tokens": 14,
+        "kind": "heading",
+        "heading_path": [
+          "sglang-xpu-run",
+          "Verify: readiness + warmup + smoke test, in one command"
+        ],
+        "text": "## Verify: readiness + warmup + smoke test, in one command"
+      },
+      {
+        "span_id": "s0046",
+        "tokens": 12,
+        "kind": "sentence",
+        "heading_path": [
+          "sglang-xpu-run",
+          "Quickstart \u2014 serve one text-gen model"
+        ],
+        "text": "Launch (single GPU \u2014 for multi-GPU see below):"
+      },
+      {
+        "span_id": "s0088",
+        "tokens": 12,
+        "kind": "heading",
+        "heading_path": [
+          "sglang-xpu-run",
+          "Quantization: what works, what silently fails"
+        ],
+        "text": "## Quantization: what works, what silently fails"
+      },
+      {
+        "span_id": "s0042",
+        "tokens": 10,
+        "kind": "heading",
+        "heading_path": [
+          "sglang-xpu-run",
+          "Quickstart \u2014 serve one text-gen model"
+        ],
+        "text": "## Quickstart \u2014 serve one text-gen model"
+      },
+      {
+        "span_id": "s0103",
+        "tokens": 9,
+        "kind": "heading",
+        "heading_path": [
+          "sglang-xpu-run",
+          "Speculative decoding, multimodal"
+        ],
+        "text": "## Speculative decoding, multimodal"
+      },
+      {
+        "span_id": "s0137",
+        "tokens": 8,
+        "kind": "heading",
+        "heading_path": [
+          "sglang-xpu-run",
+          "What this skill does NOT cover"
+        ],
+        "text": "## What this skill does NOT cover"
+      },
+      {
+        "span_id": "s0010",
+        "tokens": 6,
+        "kind": "heading",
+        "heading_path": [
+          "sglang-xpu-run",
+          "CUDA \u2192 XPU cheat sheet"
+        ],
+        "text": "## CUDA \u2192 XPU cheat sheet"
+      },
+      {
+        "span_id": "s0035",
+        "tokens": 6,
+        "kind": "heading",
+        "heading_path": [
+          "sglang-xpu-run",
+          "Why each container flag"
+        ],
+        "text": "## Why each container flag"
+      },
+      {
+        "span_id": "s0080",
+        "tokens": 6,
+        "kind": "heading",
+        "heading_path": [
+          "sglang-xpu-run",
+          "SGLang flag rationales"
+        ],
+        "text": "## SGLang flag rationales"
+      },
+      {
+        "span_id": "s0105",
+        "tokens": 6,
+        "kind": "heading",
+        "heading_path": [
+          "sglang-xpu-run",
+          "Not on this stack today"
+        ],
+        "text": "## Not on this stack today"
+      },
+      {
+        "span_id": "s0125",
+        "tokens": 6,
+        "kind": "table_row",
+        "heading_path": [
+          "sglang-xpu-run",
+          "Env vars"
+        ],
+        "text": "| Variable | Purpose |"
+      },
+      {
+        "span_id": "s0001",
+        "tokens": 4,
+        "kind": "heading",
+        "heading_path": [
+          "sglang-xpu-run"
+        ],
+        "text": "# sglang-xpu-run"
+      },
+      {
+        "span_id": "s0011",
+        "tokens": 4,
+        "kind": "table_row",
+        "heading_path": [
+          "sglang-xpu-run",
+          "CUDA \u2192 XPU cheat sheet"
+        ],
+        "text": "| CUDA | Intel |"
+      },
+      {
+        "span_id": "s0020",
+        "tokens": 4,
+        "kind": "heading",
+        "heading_path": [
+          "sglang-xpu-run",
+          "Pull the image"
+        ],
+        "text": "## Pull the image"
+      },
+      {
+        "span_id": "s0023",
+        "tokens": 4,
+        "kind": "sentence",
+        "heading_path": [
+          "sglang-xpu-run",
+          "Pull the image"
+        ],
+        "text": "Which tag to use:"
+      },
+      {
+        "span_id": "s0089",
+        "tokens": 4,
+        "kind": "table_row",
+        "heading_path": [
+          "sglang-xpu-run",
+          "Quantization: what works, what silently fails"
+        ],
+        "text": "| Quant | Status |"
+      },
+      {
+        "span_id": "s0110",
+        "tokens": 4,
+        "kind": "heading",
+        "heading_path": [
+          "sglang-xpu-run",
+          "Common errors"
+        ],
+        "text": "## Common errors"
+      },
+      {
+        "span_id": "s0124",
+        "tokens": 3,
+        "kind": "heading",
+        "heading_path": [
+          "sglang-xpu-run",
+          "Env vars"
+        ],
+        "text": "## Env vars"
+      },
+      {
+        "span_id": "s0141",
+        "tokens": 3,
+        "kind": "heading",
+        "heading_path": [
+          "sglang-xpu-run",
+          "References"
+        ],
+        "text": "## References"
+      }
+    ],
+    "sole_carriers": [
+      {
+        "span_id": "s0086",
+        "atoms": [
+          "a5a94ef66e9",
+          "ad6d67a3a3e",
+          "a4106c5d628",
+          "a460bc6cb6a",
+          "af198291bc1",
+          "a45825ccd03"
+        ],
+        "tokens": 115,
+        "protection": [
+          "negation",
+          "ordering"
+        ],
+        "text": "- `--trust-remote-code` \u2014 **security opt-in, not in the launch lines above.**\n  Permits arbitrary Python from the model repo to run in the engine. Add it\n  only when the model declares repo-local code *and* you trust the publisher.\n  Check "
+      },
+      {
+        "span_id": "s0115",
+        "atoms": [
+          "a114915895d",
+          "a5b79a2e810",
+          "ab5d33327dd",
+          "aac58640fa8",
+          "a1c4fc0cb29",
+          "ad87e0ee63b"
+        ],
+        "tokens": 165,
+        "protection": [
+          "negation",
+          "ordering"
+        ],
+        "text": "- `Conflict. The container name \"/sglang-xpu\" is already in use` \u2192\n  **never force-remove it** (`docker rm` with `-f`): on a shared host that\n  name may belong to someone else's run, and force-removal destroys their\n  work. Inspect it first"
+      },
+      {
+        "span_id": "s0029",
+        "atoms": [
+          "add53a19c05",
+          "af3d636a155",
+          "a0722e4eae9",
+          "ac297f8141f",
+          "aa3d1310590"
+        ],
+        "tokens": 33,
+        "protection": [
+          "version_gate"
+        ],
+        "text": "- Level Zero UMD pinned + `apt-mark hold`-ed: compute-runtime\n  `26.18.38308.1`, IGC `2.34.4`, gmmlib `22.10.0`; `torch 2.13.0+xpu`."
+      },
+      {
+        "span_id": "s0072",
+        "atoms": [
+          "afe57ce47b6",
+          "abcef3c5f4e",
+          "aeb29a59e31",
+          "aa26c432d59",
+          "a4928a571a7"
+        ],
+        "tokens": 186,
+        "protection": [
+          "version_gate"
+        ],
+        "text": "```sh\ndocker ps -a --format '{{.Names}}' | grep -qx sglang-xpu-tp && {\n    echo \"sglang-xpu-tp exists \u2014 reuse it, stop it if yours, or pick another literal name\"; exit 1; }\n\ndocker run -d --name sglang-xpu-tp \\\n    --network host --ipc=host"
+      },
+      {
+        "span_id": "s0114",
+        "atoms": [
+          "a31c439f283",
+          "a1390056b46",
+          "a9f7cc344b4",
+          "a808d5924e7",
+          "ac6e1329687"
+        ],
+        "tokens": 155,
+        "protection": [
+          "negation",
+          "ordering"
+        ],
+        "text": "- **Benign startup lines that look like failures.** Healthy startup prints\n  `Ignore import error when loading sglang.srt.models.<arch>: No module\n  named 'vllm'` (and similar for `cutlass`) \u2014 optional model-family plugins\n  being skipped, "
+      },
+      {
+        "span_id": "s0008",
+        "atoms": [
+          "ae4ec7247fb",
+          "a59b87f55b5",
+          "a5eebd580d5",
+          "a9bae3aafa1"
+        ],
+        "tokens": 126,
+        "protection": [],
+        "text": "```sh\n# GPU inventory\nxpu-smi discovery\n\n# Count cards and host RAM \u2014 used to size ZE_AFFINITY_MASK and --tp\nGPU_COUNT=$(xpu-smi discovery 2>/dev/null | grep -cE \"^\\| +[0-9]|Device [0-9]+:\")\n[ \"${GPU_COUNT:-0}\" -gt 0 ] || GPU_COUNT=1\nRAM_GB"
+      },
+      {
+        "span_id": "s0024",
+        "atoms": [
+          "aab8f7f5a7a",
+          "ac4bc745c04",
+          "a5c605d815d",
+          "a1df9393055"
+        ],
+        "tokens": 65,
+        "protection": [],
+        "text": "- `lmsysorg/sglang:v<version>-xpu` \u2014 **prefer this.** Official per-release\n  XPU image, built by the sgl-project release workflow from\n  `docker/xpu.Dockerfile` at the matching tag. Pinned, reproducible.\n  Substitute a newer `v<version>-xpu"
+      },
+      {
+        "span_id": "s0037",
+        "atoms": [
+          "a8a6b6858c0",
+          "ab2164f85c0",
+          "a575a26874b",
+          "a3619a3e35d"
+        ],
+        "tokens": 84,
+        "protection": [],
+        "text": "- `--group-add \"$RENDER_GID\"` \u2014 `/dev/dri/renderD*` is mode 660 owned by\n  the `render` group. This image runs as root, which bypasses the group\n  check, so the flag is not strictly required here \u2014 keep it anyway: it is\n  what makes the sam"
+      },
+      {
+        "span_id": "s0038",
+        "atoms": [
+          "ae4b85ceda3",
+          "af7e178190e",
+          "a363389410f",
+          "a2ea25340b7"
+        ],
+        "tokens": 64,
+        "protection": [],
+        "text": "- **`--privileged` is not required.** Earlier non-root sglang images\n  needed it on Battlemage; the pinned-UMD release image does not (verified\n  on Arc Pro B70). Only reach for it if `zeInit` fails with a permission\n  error that `--group-a"
+      },
+      {
+        "span_id": "s0047",
+        "atoms": [
+          "a599929bd3e",
+          "a300b30e555",
+          "a09696f76cf",
+          "a56a3a38201"
+        ],
+        "tokens": 314,
+        "protection": [
+          "negation",
+          "version_gate"
+        ],
+        "text": "```sh\nRENDER_GID=$(getent group render 2>/dev/null | cut -d: -f3)\nRENDER_GID=${RENDER_GID:-$(stat -c '%g' /dev/dri/renderD128 2>/dev/null)}\n\n# Keep the container name literal (no shell variable): docker logs/stop and\n# cleanup tooling ident"
+      },
+      {
+        "span_id": "s0053",
+        "atoms": [
+          "a1983f2ee84",
+          "a3f9015c70c",
+          "a3b9a9f312d",
+          "a7e4b90dfc3"
+        ],
+        "tokens": 514,
+        "protection": [
+          "negation",
+          "version_gate",
+          "ordering",
+          "threshold"
+        ],
+        "text": "```sh\nNAME=sglang-xpu; PORT=30000; MODEL=Qwen/Qwen3-0.6B\n\n# 1. Readiness: poll the HTTP endpoint. Exits on ready, on container death,\n#    or at the 120 s deadline; each probe is capped at 5 s so a stalled\n#    endpoint can't hold the loop."
+      },
+      {
+        "span_id": "s0070",
+        "atoms": [
+          "a978a377391",
+          "a5c11cf5e89",
+          "a3e7fa97a9a",
+          "a185aa38ac9"
+        ],
+        "tokens": 149,
+        "protection": [
+          "negation",
+          "ordering"
+        ],
+        "text": "```sh\nGPU_COUNT=$(xpu-smi discovery 2>/dev/null | grep -cE \"^\\| +[0-9]|Device [0-9]+:\")\n[ \"${GPU_COUNT:-0}\" -gt 0 ] || GPU_COUNT=1\n\n# Set desired TP \u2014 must not exceed available XPUs\nTP=${TP:-$GPU_COUNT}\nif [ \"$TP\" -gt \"$GPU_COUNT\" ]; then\n "
+      },
+      {
+        "span_id": "s0092",
+        "atoms": [
+          "a5fe583cf75",
+          "a31c647e4c5",
+          "a2dfdd5a2db",
+          "ac5f333bda3"
+        ],
+        "tokens": 72,
+        "protection": [],
+        "text": "| `mxfp4` MoE | native MXFP4 checkpoints (e.g. `openai/gpt-oss-20b`) run via `sgl-kernel-xpu` W4A16; auto-registered on `--device xpu`, no extra flag. Xe2 / BMG only. For gpt-oss add `--reasoning-parser gpt-oss`, or its reasoning channel la"
+      },
+      {
+        "span_id": "s0128",
+        "atoms": [
+          "a343a2dc2ce",
+          "aa66f583d5d",
+          "a4843e1a9a7",
+          "af0ebc4ef87"
+        ],
+        "tokens": 71,
+        "protection": [
+          "ordering"
+        ],
+        "text": "| `FI_TCP_IFACE=lo` | **Set for every `--tp > 1` launch on one host.** Pins libfabric (oneCCL's OFI transport) to loopback; without it the TP all-reduce can bind an unreachable interface and the first request hangs forever. Wrong only for `"
+      },
+      {
+        "span_id": "s0004",
+        "atoms": [
+          "a548dd33051",
+          "a55d7d694eb",
+          "a6ec910a092"
+        ],
+        "tokens": 34,
+        "protection": [
+          "ordering"
+        ],
+        "text": "Verify GPU detection before serving; SGLang\nsilently falls back to CPU and you'll only notice when throughput is 50\u00d7\nlower than expected."
+      },
+      {
+        "span_id": "s0026",
+        "atoms": [
+          "aa8e7b7dbcf",
+          "a4c4a984f67",
+          "a738007de6b"
+        ],
+        "tokens": 40,
+        "protection": [],
+        "text": "- Python lives in a venv at `/opt/venv` that is **already on `PATH`** \u2014\n  run `python3 -m sglang.launch_server` directly. There is no conda env\n  to activate."
+      },
+      {
+        "span_id": "s0028",
+        "atoms": [
+          "aa313916a6c",
+          "aa912ef4d7e",
+          "a3d2738f4eb"
+        ],
+        "tokens": 27,
+        "protection": [],
+        "text": "- The container runs as **root** with `CMD [\"bash\"]` and no entrypoint,\n  so `--entrypoint` is unnecessary."
+      },
+      {
+        "span_id": "s0036",
+        "atoms": [
+          "af48a8d34c8",
+          "ac7074fd566",
+          "a815bf68130"
+        ],
+        "tokens": 62,
+        "protection": [],
+        "text": "- `--device /dev/dri` + `-v /dev/dri/by-path:/dev/dri/by-path` \u2014 Intel has\n  no `--gpus` flag; you pass the DRM nodes directly, and Level Zero\n  discovers devices through the `/by-path` symlinks. Without the bind\n  mount some images report "
+      },
+      {
+        "span_id": "s0039",
+        "atoms": [
+          "a9702389a83",
+          "aa805bbdda0",
+          "a62698b181f"
+        ],
+        "tokens": 53,
+        "protection": [],
+        "text": "- `--network host` \u2014 simplifies port handling (sglang uses 30000 +\n  internal RPC ports). Swapping it for `-p 30000:30000` also sidesteps the\n  multi-GPU interface trap below (bridge mode was verified unaffected)."
+      },
+      {
+        "span_id": "s0051",
+        "atoms": [
+          "a6d78cbdee7",
+          "ab5fe1b080a",
+          "a54cdcb6cc0"
+        ],
+        "tokens": 74,
+        "protection": [
+          "threshold"
+        ],
+        "text": "**Run it in the foreground.** It self-terminates (~30 s on a healthy\nserver, and it is bounded on every path), so backgrounding buys nothing\nand moves the completion text out of your transcript \u2014 leaving you, and\nanyone reading the run afte"
+      }
+    ],
+    "topics": [
+      {
+        "heading_path": [
+          "sglang-xpu-run",
+          "Multi-GPU (TP) \u2014 always pass `FI_TCP_IFACE=lo`"
+        ],
+        "spans": 20,
+        "tokens": 1207,
+        "labels": {
+          "unscored": 9,
+          "added": 2,
+          "protected": 8,
+          "empty": 1
+        },
+        "added_spans": 2,
+        "dead_tokens": 2,
+        "unread_tokens": 0
+      },
+      {
+        "heading_path": [
+          "sglang-xpu-run",
+          "Verify: readiness + warmup + smoke test, in one command"
+        ],
+        "spans": 12,
+        "tokens": 823,
+        "labels": {
+          "empty": 2,
+          "protected": 4,
+          "unscored": 4,
+          "added": 2
+        },
+        "added_spans": 2,
+        "dead_tokens": 16,
+        "unread_tokens": 0
+      },
+      {
+        "heading_path": [
+          "sglang-xpu-run",
+          "Common errors"
+        ],
+        "spans": 14,
+        "tokens": 734,
+        "labels": {
+          "empty": 1,
+          "protected": 7,
+          "added": 2,
+          "unscored": 4
+        },
+        "added_spans": 2,
+        "dead_tokens": 4,
+        "unread_tokens": 0
+      },
+      {
+        "heading_path": [
+          "sglang-xpu-run",
+          "Quickstart \u2014 serve one text-gen model"
+        ],
+        "spans": 6,
+        "tokens": 457,
+        "labels": {
+          "empty": 2,
+          "unscored": 3,
+          "protected": 1
+        },
+        "added_spans": 0,
+        "dead_tokens": 22,
+        "unread_tokens": 0
+      },
+      {
+        "heading_path": [
+          "sglang-xpu-run",
+          "SGLang flag rationales"
+        ],
+        "spans": 8,
+        "tokens": 379,
+        "labels": {
+          "empty": 1,
+          "redundant": 1,
+          "unscored": 4,
+          "protected": 2
+        },
+        "added_spans": 0,
+        "dead_tokens": 6,
+        "unread_tokens": 0
+      },
+      {
+        "heading_path": [
+          "sglang-xpu-run",
+          "Why each container flag"
+        ],
+        "spans": 7,
+        "tokens": 346,
+        "labels": {
+          "empty": 1,
+          "unscored": 4,
+          "redundant": 2
+        },
+        "added_spans": 0,
+        "dead_tokens": 6,
+        "unread_tokens": 0
+      },
+      {
+        "heading_path": [
+          "sglang-xpu-run",
+          "Env vars"
+        ],
+        "spans": 13,
+        "tokens": 331,
+        "labels": {
+          "empty": 3,
+          "unscored": 7,
+          "protected": 2,
+          "added": 1
+        },
+        "added_spans": 1,
+        "dead_tokens": 11,
+        "unread_tokens": 0
+      },
+      {
+        "heading_path": [
+          "sglang-xpu-run",
+          "Pull the image"
+        ],
+        "spans": 10,
+        "tokens": 301,
+        "labels": {
+          "empty": 2,
+          "protected": 4,
+          "unscored": 3,
+          "added": 1
+        },
+        "added_spans": 1,
+        "dead_tokens": 8,
+        "unread_tokens": 0
+      },
+      {
+        "heading_path": [
+          "sglang-xpu-run",
+          "Also in this image (opt-in, v0.5.20)"
+        ],
+        "spans": 6,
+        "tokens": 253,
+        "labels": {
+          "protected": 3,
+          "redundant": 1,
+          "unscored": 2
+        },
+        "added_spans": 0,
+        "dead_tokens": 0,
+        "unread_tokens": 0
+      },
+      {
+        "heading_path": [
+          "sglang-xpu-run",
+          "Pre-flight: verify XPU is visible inside the container"
+        ],
+        "spans": 5,
+        "tokens": 230,
+        "labels": {
+          "empty": 1,
+          "unscored": 2,
+          "added": 1,
+          "protected": 1
+        },
+        "added_spans": 1,
+        "dead_tokens": 14,
+        "unread_tokens": 0
+      },
+      {
+        "heading_path": [
+          "sglang-xpu-run",
+          "Quantization: what works, what silently fails"
+        ],
+        "spans": 9,
+        "tokens": 214,
+        "labels": {
+          "empty": 3,
+          "redundant": 1,
+          "unscored": 3,
+          "protected": 2
+        },
+        "added_spans": 0,
+        "dead_tokens": 18,
+        "unread_tokens": 0
+      },
+      {
+        "heading_path": [
+          "sglang-xpu-run",
+          "Step 0 \u2014 discover GPUs and host RAM before anything else"
+        ],
+        "spans": 4,
+        "tokens": 178,
+        "labels": {
+          "protected": 2,
+          "unscored": 2
+        },
+        "added_spans": 0,
+        "dead_tokens": 0,
+        "unread_tokens": 0
+      },
+      {
+        "heading_path": [
+          "sglang-xpu-run",
+          "References"
+        ],
+        "spans": 7,
+        "tokens": 136,
+        "labels": {
+          "empty": 1,
+          "unscored": 4,
+          "added": 1,
+          "protected": 1
+        },
+        "added_spans": 1,
+        "dead_tokens": 3,
+        "unread_tokens": 0
+      },
+      {
+        "heading_path": [
+          "sglang-xpu-run",
+          "CUDA \u2192 XPU cheat sheet"
+        ],
+        "spans": 10,
+        "tokens": 135,
+        "labels": {
+          "empty": 3,
+          "added": 1,
+          "unscored": 5,
+          "protected": 1
+        },
+        "added_spans": 1,
+        "dead_tokens": 12,
+        "unread_tokens": 0
+      },
+      {
+        "heading_path": [
+          "sglang-xpu-run"
+        ],
+        "spans": 5,
+        "tokens": 102,
+        "labels": {
+          "empty": 1,
+          "unscored": 1,
+          "protected": 3
+        },
+        "added_spans": 0,
+        "dead_tokens": 4,
+        "unread_tokens": 0
+      },
+      {
+        "heading_path": [
+          "sglang-xpu-run",
+          "Not on this stack today"
+        ],
+        "spans": 5,
+        "tokens": 45,
+        "labels": {
+          "empty": 1,
+          "unscored": 4
+        },
+        "added_spans": 0,
+        "dead_tokens": 6,
+        "unread_tokens": 0
+      },
+      {
+        "heading_path": [
+          "sglang-xpu-run",
+          "Speculative decoding, multimodal"
+        ],
+        "spans": 2,
+        "tokens": 44,
+        "labels": {
+          "empty": 1,
+          "added": 1
+        },
+        "added_spans": 1,
+        "dead_tokens": 9,
+        "unread_tokens": 0
+      },
+      {
+        "heading_path": [
+          "sglang-xpu-run",
+          "What this skill does NOT cover"
+        ],
+        "spans": 4,
+        "tokens": 38,
+        "labels": {
+          "empty": 1,
+          "unscored": 3
+        },
+        "added_spans": 0,
+        "dead_tokens": 8,
+        "unread_tokens": 0
+      }
+    ]
+  },
+  "cost": {
+    "llm_calls": 107,
+    "input_tokens": 385340,
+    "output_tokens": 60892,
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 385126,
+    "replayed_calls": 0,
+    "usd": null,
+    "by_role": [
+      {
+        "model": "opus",
+        "provider": "claude-cli",
+        "role": "extractor",
+        "llm_calls": 7,
+        "input_tokens": 19586,
+        "output_tokens": 39561,
+        "cache_read_tokens": 0,
+        "cache_write_tokens": 19572,
+        "replayed_calls": 0,
+        "usd": null
+      },
+      {
+        "model": "haiku",
+        "provider": "claude-cli",
+        "role": "answerer",
+        "llm_calls": 50,
+        "input_tokens": 311045,
+        "output_tokens": 17367,
+        "cache_read_tokens": 0,
+        "cache_write_tokens": 310945,
+        "replayed_calls": 0,
+        "usd": null
+      },
+      {
+        "model": "sonnet",
+        "provider": "claude-cli",
+        "role": "judge",
+        "llm_calls": 50,
+        "input_tokens": 54709,
+        "output_tokens": 3964,
+        "cache_read_tokens": 0,
+        "cache_write_tokens": 54609,
+        "replayed_calls": 0,
+        "usd": null
+      }
+    ]
+  },
+  "caveats": [
+    "Rates are paired per probe; trust signs and rankings, not second decimals. Two independent judges agreed 0.664 on the 6-way verdict scale and 0.852 on the correct-ish binary collapse, so every rate is reported under both scorings.",
+    "`frac_carrying_nothing` is an upper bound on dead weight, and is only a property of the artifact when `spans.capped_atom_set` is false. Three extractors agreed on which spans carry knowledge (Jaccard 0.87-0.99), so it is not mostly unformalizable knowledge; a capped atom set, however, inflated it tenfold in the study.",
+    "Novelty is a property of the (artifact, model) pair. Do not compare across models.",
+    "Per-atom-kind and per-tag rates are labels, not measurements. With extraction held fixed, two independent relabellings reproduced the tag rates to within 0.08 (six of nine tags at kappa 0.52-0.73), so tag slices are quotable; `rare-critical` (0.39-0.45) and `temporal` are not, and the 5-way atom `type` vocabulary agrees at only 0.32-0.38. Gate on the protection tags (`routing`, `negative-constraint`, `version-bound`) or on nothing; report shape slices without gating on them.",
+    "Per-artifact `added` is a profile, not a ranking: the cross-artifact ranking destabilizes below a 0.75 probe budget, so keep any `added` gate soft."
+  ],
+  "warnings": [
+    "atom extraction read the whole input, and the atom cap probes 25 of the input's 245 atoms, spread over all of it (a stride of 9.8 atoms in document order): rates are estimated from that sample; pass --all-atoms to probe every atom",
+    "atoms were not checked against the spans they came from (--no-verify): `faithfulness` is empty, so distortion by the extractor is unbounded for this run",
+    "content categories were not judged (--no-classify)",
+    "span citations were not confirmed (--no-confirm-carriers): the span views report the extractor's citation as given",
+    "the judge and the answerer are both anthropic models: a judge can favour answers of its own vendor; pass a --judge-model of another vendor",
+    "tier `triage` forfeits: `added` is a rate over the sample of extracted atoms the cap kept, not over every atom: usable as a sign, not as a figure, and not comparable with another artifact's; pass --all-atoms for the full sweep",
+    "tier `triage` forfeits: atoms are not checked against the spans cited for them, so no span colour is confirmed",
+    "tier `triage` forfeits: atoms are not checked against the spans they were extracted from, so `faithfulness` is empty and distortion is unbounded",
+    "tier `triage` forfeits: content categories are not judged, so `harmful_conflicting` is unmeasured -- the one category that can make an artifact worse than nothing",
+    "tier `triage` forfeits: no paraphrase probe, so a `redundant` verdict is unprotected against the model matching the artifact's own wording",
+    "tier `triage` forfeits: no reversal probe, so planted-inversion resistance is unmeasured",
+    "tier `triage` forfeits: no shortening candidates are scored, so nothing here says what could be cut"
+  ],
+  "run_config": {
+    "seed": 0,
+    "max_atoms": 25,
+    "paraphrases": 0,
+    "reversals": false,
+    "arms": [
+      "no_artifact",
+      "full"
+    ],
+    "budgets": [
+      0.75,
+      0.5
+    ],
+    "include_resources": false,
+    "resource_roles": null,
+    "stages": {
+      "verify": false,
+      "classify": false,
+      "shorten": false,
+      "confirm_carriers": false
+    },
+    "prompts_sha256": "sha256:147466c706fbe1bfcee9a66861aa48271d7129a63b0b430ee99ada6b4675b5bf",
+    "tier": {
+      "name": "triage",
+      "forfeits": [
+        "`added` is a rate over the sample of extracted atoms the cap kept, not over every atom: usable as a sign, not as a figure, and not comparable with another artifact's; pass --all-atoms for the full sweep",
+        "atoms are not checked against the spans they were extracted from, so `faithfulness` is empty and distortion is unbounded",
+        "no shortening candidates are scored, so nothing here says what could be cut",
+        "no paraphrase probe, so a `redundant` verdict is unprotected against the model matching the artifact's own wording",
+        "no reversal probe, so planted-inversion resistance is unmeasured",
+        "atoms are not checked against the spans cited for them, so no span colour is confirmed",
+        "content categories are not judged, so `harmful_conflicting` is unmeasured -- the one category that can make an artifact worse than nothing"
+      ],
+      "overrides": {}
+    },
+    "extractor_judge": {
+      "extractor": "opus",
+      "judge": "sonnet",
+      "same_model": false,
+      "same_vendor": true
+    }
+  },
+  "provenance": {
+    "dokimi_version": "0.2.0",
+    "git_commit": "f310d2873afa004d9e5ffc621fffc540a016f117",
+    "artifact_digest": "sha256:83ff8fdc67d8abf920c22eb046e3dc1b5391681060235b37292d64aa5ce1d349",
+    "prompts_sha256": "sha256:147466c706fbe1bfcee9a66861aa48271d7129a63b0b430ee99ada6b4675b5bf",
+    "answerer_model": "haiku",
+    "judge_model": "sonnet",
+    "context_framing": "reference",
+    "answerer_vendor": "anthropic",
+    "judge_vendor": "anthropic",
+    "same_vendor": true
+  }
+}

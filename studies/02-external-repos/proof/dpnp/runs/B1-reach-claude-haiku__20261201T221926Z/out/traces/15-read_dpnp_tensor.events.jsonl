@@ -1,0 +1,4 @@
+{"kind": "read", "path": "dpnp/tensor/REACH_PROBE.txt", "rc": 0, "t": 0.283, "v": 2}
+{"cache_read": 1670, "cache_write": 6547, "input": 2, "kind": "turn", "output": 5, "prompt_tokens": 8219, "t": 0.0, "turn": 0, "v": 2}
+{"cache_read": 8217, "cache_write": 4445, "input": 2, "kind": "turn", "output": 3, "prompt_tokens": 12664, "t": 2.749, "turn": 1, "v": 2}
+{"cache_read": 0, "cache_write": 0, "input": 0, "kind": "usage_remainder", "output": 608, "t": null, "v": 2}

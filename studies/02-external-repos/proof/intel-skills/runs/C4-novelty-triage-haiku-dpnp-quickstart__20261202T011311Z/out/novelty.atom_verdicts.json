@@ -1,0 +1,604 @@
+{
+  "schema_version": "novelty_atoms.v1",
+  "run_id": "20261202T011313Z-3e6d9545",
+  "dokimi_version": "0.2.0",
+  "artifact_ref": "skill:<checkouts>/intel-skills/skills/dpnp-quickstart",
+  "ref_digest": "sha256:4bd058f076a18268f09dc029707d45b642284480970dbd3548da149fbc30b249",
+  "model": "haiku",
+  "analysis_digest": "sha256:e9df6aa2924c8d69db82cb28f7d2e3b8ca299fc5aee7f0ceb8cb89aea2566cac",
+  "with_arm": "full",
+  "conflicts": [],
+  "atoms": [
+    {
+      "id": "a7e858e8954",
+      "statement": "dpnp runs NumPy-style array operations on Intel CPUs and GPUs.",
+      "question": "On what hardware does dpnp run NumPy-style array operations?",
+      "answer": "Intel CPUs and GPUs.",
+      "kind": "proposition",
+      "tags": [
+        "public"
+      ],
+      "span_ids": [
+        "s0003"
+      ],
+      "faithfulness": "unchecked",
+      "needed": null,
+      "scaffolding": null,
+      "conflict": null,
+      "conflict_why": null,
+      "outcome": {
+        "lenient": "redundant",
+        "strict": "added"
+      },
+      "category": null
+    },
+    {
+      "id": "afe06cec919",
+      "statement": "Prefer plain NumPy over dpnp when arrays are small, because dpnp has dispatch overhead that a small array cannot amortize.",
+      "question": "Why should plain NumPy be preferred over dpnp for small arrays?",
+      "answer": "dpnp has dispatch overhead that a small array cannot amortize.",
+      "kind": "proposition",
+      "tags": [
+        "public",
+        "negative_constraint"
+      ],
+      "span_ids": [
+        "s0006"
+      ],
+      "faithfulness": "unchecked",
+      "needed": null,
+      "scaffolding": null,
+      "conflict": null,
+      "conflict_why": null,
+      "outcome": {
+        "lenient": "redundant",
+        "strict": "redundant"
+      },
+      "category": null
+    },
+    {
+      "id": "a1856ca7e59",
+      "statement": "Use dpnp for large arrays of more than 10,000 elements.",
+      "question": "Above what array size is dpnp recommended?",
+      "answer": ">10,000 elements",
+      "kind": "proposition",
+      "tags": [
+        "public",
+        "rare_critical"
+      ],
+      "span_ids": [
+        "s0016"
+      ],
+      "faithfulness": "unchecked",
+      "needed": null,
+      "scaffolding": null,
+      "conflict": null,
+      "conflict_why": null,
+      "outcome": {
+        "lenient": "added",
+        "strict": "added"
+      },
+      "category": null
+    },
+    {
+      "id": "a12d7eaa51d",
+      "statement": "Do not use dpnp for small arrays of fewer than 1,000 elements; stick with NumPy.",
+      "question": "Below what array size should NumPy be used instead of dpnp?",
+      "answer": "<1,000 elements",
+      "kind": "proposition",
+      "tags": [
+        "public",
+        "negative_constraint",
+        "rare_critical"
+      ],
+      "span_ids": [
+        "s0020"
+      ],
+      "faithfulness": "unchecked",
+      "needed": null,
+      "scaffolding": null,
+      "conflict": null,
+      "conflict_why": null,
+      "outcome": {
+        "lenient": "added",
+        "strict": "added"
+      },
+      "category": null
+    },
+    {
+      "id": "ac0f3131095",
+      "statement": "Run the environment check first, before changing any user code.",
+      "question": "When should the dpnp environment check be run relative to changing user code?",
+      "answer": "First, before changing any user code.",
+      "kind": "contract",
+      "tags": [
+        "local",
+        "procedural"
+      ],
+      "span_ids": [
+        "s0024"
+      ],
+      "faithfulness": "unchecked",
+      "needed": null,
+      "scaffolding": null,
+      "conflict": null,
+      "conflict_why": null,
+      "outcome": {
+        "lenient": "added",
+        "strict": "added"
+      },
+      "category": null
+    },
+    {
+      "id": "a4367b5c752",
+      "statement": "dpnp can alternatively be installed with pip install dpnp, which may have native dependency issues.",
+      "question": "What is the caveat of installing dpnp with pip?",
+      "answer": "It may have native dependency issues.",
+      "kind": "proposition",
+      "tags": [
+        "public"
+      ],
+      "span_ids": [
+        "s0025"
+      ],
+      "faithfulness": "unchecked",
+      "needed": null,
+      "scaffolding": null,
+      "conflict": null,
+      "conflict_why": null,
+      "outcome": {
+        "lenient": "redundant",
+        "strict": "added"
+      },
+      "category": null
+    },
+    {
+      "id": "a3638cb40e7",
+      "statement": "Do not claim GPU execution if the printed device is a CPU device.",
+      "question": "If printing a dpnp array's sycl_device shows a CPU device, may you claim the code runs on the GPU?",
+      "answer": "No; do not claim GPU execution when the output shows a CPU device.",
+      "kind": "contract",
+      "tags": [
+        "negative_constraint",
+        "evidence"
+      ],
+      "span_ids": [
+        "s0028",
+        "s0029"
+      ],
+      "faithfulness": "unchecked",
+      "needed": null,
+      "scaffolding": null,
+      "conflict": null,
+      "conflict_why": null,
+      "outcome": {
+        "lenient": "redundant",
+        "strict": "redundant"
+      },
+      "category": null
+    },
+    {
+      "id": "ad538620019",
+      "statement": "In dpnp, array creation, reductions, and linear algebra keep their NumPy spelling (e.g., zeros, ones, linspace, sum, mean, std, dot, random.randn).",
+      "question": "Do dpnp array creation, reduction, and linear algebra functions use the same names as NumPy?",
+      "answer": "Yes; they keep their NumPy spelling (e.g., zeros, ones, linspace, sum, mean, std, dot, random.randn).",
+      "kind": "proposition",
+      "tags": [
+        "public"
+      ],
+      "span_ids": [
+        "s0034",
+        "s0035"
+      ],
+      "faithfulness": "unchecked",
+      "needed": null,
+      "scaffolding": null,
+      "conflict": null,
+      "conflict_why": null,
+      "outcome": {
+        "lenient": "redundant",
+        "strict": "redundant"
+      },
+      "category": null
+    },
+    {
+      "id": "a8bb730954d",
+      "statement": "To check whether dpnp covers an API, use dir(dpnp) or the documentation.",
+      "question": "How can you check whether dpnp supports a given NumPy function?",
+      "answer": "Check with dir(dpnp) or the dpnp documentation.",
+      "kind": "proposition",
+      "tags": [
+        "public",
+        "procedural"
+      ],
+      "span_ids": [
+        "s0036"
+      ],
+      "faithfulness": "unchecked",
+      "needed": null,
+      "scaffolding": null,
+      "conflict": null,
+      "conflict_why": null,
+      "outcome": {
+        "lenient": "redundant",
+        "strict": "redundant"
+      },
+      "category": null
+    },
+    {
+      "id": "adee4230989",
+      "statement": "AttributeError covers the case where dpnp lacks a function altogether.",
+      "question": "Which exception is raised when calling a function that dpnp does not provide at all?",
+      "answer": "AttributeError.",
+      "kind": "proposition",
+      "tags": [
+        "public"
+      ],
+      "span_ids": [
+        "s0038"
+      ],
+      "faithfulness": "unchecked",
+      "needed": null,
+      "scaffolding": null,
+      "conflict": null,
+      "conflict_why": null,
+      "outcome": {
+        "lenient": "redundant",
+        "strict": "redundant"
+      },
+      "category": null
+    },
+    {
+      "id": "a442b1dd4f4",
+      "statement": "Pandas, scikit-learn, and many NumPy-based libraries usually expect NumPy arrays.",
+      "question": "Do pandas and scikit-learn generally accept dpnp arrays directly?",
+      "answer": "They usually expect NumPy arrays; convert once with asnumpy() before calling them.",
+      "kind": "proposition",
+      "tags": [
+        "public"
+      ],
+      "span_ids": [
+        "s0040"
+      ],
+      "faithfulness": "unchecked",
+      "needed": null,
+      "scaffolding": null,
+      "conflict": null,
+      "conflict_why": null,
+      "outcome": {
+        "lenient": "redundant",
+        "strict": "added"
+      },
+      "category": null
+    },
+    {
+      "id": "aaa06ac05f9",
+      "statement": "Device allocation can be pinned with the device= argument or by reusing an existing array's queue via sycl_queue=.",
+      "question": "How do you pin which device a dpnp array is allocated on?",
+      "answer": "Pass device= (e.g., device=\"cpu\") or reuse an existing array's queue with sycl_queue=x.sycl_queue.",
+      "kind": "proposition",
+      "tags": [
+        "public",
+        "procedural"
+      ],
+      "span_ids": [
+        "s0041",
+        "s0042"
+      ],
+      "faithfulness": "unchecked",
+      "needed": null,
+      "scaffolding": null,
+      "conflict": null,
+      "conflict_why": null,
+      "outcome": {
+        "lenient": "redundant",
+        "strict": "added"
+      },
+      "category": null
+    },
+    {
+      "id": "a589747c831",
+      "statement": "With ONEAPI_DEVICE_SELECTOR set, the SYCL runtime only sees the named devices, so the default device and every device= lookup resolve among them.",
+      "question": "How does ONEAPI_DEVICE_SELECTOR affect the default device and device= lookups?",
+      "answer": "The runtime only sees the selected devices, so both resolve among those devices only.",
+      "kind": "proposition",
+      "tags": [
+        "public"
+      ],
+      "span_ids": [
+        "s0044"
+      ],
+      "faithfulness": "unchecked",
+      "needed": null,
+      "scaffolding": null,
+      "conflict": null,
+      "conflict_why": null,
+      "outcome": {
+        "lenient": "redundant",
+        "strict": "added"
+      },
+      "category": null
+    },
+    {
+      "id": "ac3191475e5",
+      "statement": "Write the CPU selector as '*:cpu', not opencl:cpu; after pip install dpnp, naming the OpenCL backend can leave no device at all.",
+      "question": "After pip install dpnp, why should the CPU selector be '*:cpu' rather than opencl:cpu?",
+      "answer": "Naming the OpenCL backend (opencl:cpu) can leave no device at all.",
+      "kind": "contract",
+      "tags": [
+        "public",
+        "negative_constraint",
+        "rare_critical"
+      ],
+      "span_ids": [
+        "s0046"
+      ],
+      "faithfulness": "unchecked",
+      "needed": null,
+      "scaffolding": null,
+      "conflict": null,
+      "conflict_why": null,
+      "outcome": {
+        "lenient": "redundant",
+        "strict": "redundant"
+      },
+      "category": null
+    },
+    {
+      "id": "a1b523c32d5",
+      "statement": "Code that may run under a selector should name a device by type (device=\"gpu\") rather than by index, since visible devices may not keep their numbers.",
+      "question": "When code may run under ONEAPI_DEVICE_SELECTOR, should devices be named by index or by type?",
+      "answer": "By type (e.g., device=\"gpu\"), since visible devices may not keep their index numbers.",
+      "kind": "contract",
+      "tags": [
+        "public",
+        "negative_constraint"
+      ],
+      "span_ids": [
+        "s0049"
+      ],
+      "faithfulness": "unchecked",
+      "needed": null,
+      "scaffolding": null,
+      "conflict": null,
+      "conflict_why": null,
+      "outcome": {
+        "lenient": "redundant",
+        "strict": "added"
+      },
+      "category": null
+    },
+    {
+      "id": "a75c66a20a2",
+      "statement": "No verified benchmark numbers ship with the dpnp skill yet.",
+      "question": "Does the dpnp usage skill ship with verified benchmark numbers?",
+      "answer": "No, not yet.",
+      "kind": "proposition",
+      "tags": [
+        "local",
+        "temporal",
+        "negative_constraint"
+      ],
+      "span_ids": [
+        "s0053"
+      ],
+      "faithfulness": "unchecked",
+      "needed": null,
+      "scaffolding": null,
+      "conflict": null,
+      "conflict_why": null,
+      "outcome": {
+        "lenient": "added",
+        "strict": "added"
+      },
+      "category": null
+    },
+    {
+      "id": "ad9ecf7d739",
+      "statement": "dpnp performs JIT compilation on first execution, so the first run is slow.",
+      "question": "Why is the first execution of a dpnp operation slow?",
+      "answer": "JIT compilation happens on first execution.",
+      "kind": "proposition",
+      "tags": [],
+      "span_ids": [
+        "s0061",
+        "s0056"
+      ],
+      "faithfulness": "unchecked",
+      "needed": null,
+      "scaffolding": null,
+      "conflict": null,
+      "conflict_why": null,
+      "outcome": {
+        "lenient": "redundant",
+        "strict": "added"
+      },
+      "category": null
+    },
+    {
+      "id": "af6dc65cffd",
+      "statement": "Copying a dpnp result to the host with `dpnp.asnumpy()` waits for the kernels itself, so no extra wait is needed.",
+      "question": "Does code that ends with `dpnp.asnumpy()` need an explicit `sycl_queue.wait()` before stopping the timer?",
+      "answer": "No; the copy waits for the kernels itself.",
+      "kind": "proposition",
+      "tags": [],
+      "span_ids": [
+        "s0057"
+      ],
+      "faithfulness": "unchecked",
+      "needed": null,
+      "scaffolding": null,
+      "conflict": null,
+      "conflict_why": null,
+      "outcome": {
+        "lenient": "redundant",
+        "strict": "redundant"
+      },
+      "category": null
+    },
+    {
+      "id": "a9c684d7dbc",
+      "statement": "A NumPy call that converts a dpnp array argument to a NumPy array, such as saving it to a file, raises `TypeError`.",
+      "question": "What happens when a dpnp array is passed to a NumPy call that converts its argument to a NumPy array, such as saving it to a file?",
+      "answer": "It raises `TypeError`.",
+      "kind": "edge",
+      "tags": [
+        "rare_critical"
+      ],
+      "span_ids": [
+        "s0057"
+      ],
+      "faithfulness": "unchecked",
+      "needed": null,
+      "scaffolding": null,
+      "conflict": null,
+      "conflict_why": null,
+      "outcome": {
+        "lenient": "added",
+        "strict": "added"
+      },
+      "category": null
+    },
+    {
+      "id": "adb34081052",
+      "statement": "Not all NumPy APIs are available in dpnp.",
+      "question": "Does dpnp implement every NumPy API?",
+      "answer": "No, not all NumPy APIs are available.",
+      "kind": "proposition",
+      "tags": [
+        "negative_constraint"
+      ],
+      "span_ids": [
+        "s0062"
+      ],
+      "faithfulness": "unchecked",
+      "needed": null,
+      "scaffolding": null,
+      "conflict": null,
+      "conflict_why": null,
+      "outcome": {
+        "lenient": "redundant",
+        "strict": "redundant"
+      },
+      "category": null
+    },
+    {
+      "id": "a5469a6c004",
+      "statement": "Avoid converting between dpnp and NumPy arrays in tight loops.",
+      "question": "Where should conversions between dpnp and NumPy arrays be avoided?",
+      "answer": "In tight loops.",
+      "kind": "proposition",
+      "tags": [
+        "negative_constraint"
+      ],
+      "span_ids": [
+        "s0063"
+      ],
+      "faithfulness": "unchecked",
+      "needed": null,
+      "scaffolding": null,
+      "conflict": null,
+      "conflict_why": null,
+      "outcome": {
+        "lenient": "redundant",
+        "strict": "redundant"
+      },
+      "category": null
+    },
+    {
+      "id": "a089c3e0eba",
+      "statement": "A function existing in `dpnp` does not mean every NumPy keyword argument is accepted.",
+      "question": "If a function exists in dpnp, does it accept every keyword argument of its NumPy counterpart?",
+      "answer": "No, not necessarily.",
+      "kind": "proposition",
+      "tags": [
+        "negative_constraint"
+      ],
+      "span_ids": [
+        "s0065"
+      ],
+      "faithfulness": "unchecked",
+      "needed": null,
+      "scaffolding": null,
+      "conflict": null,
+      "conflict_why": null,
+      "outcome": {
+        "lenient": "redundant",
+        "strict": "redundant"
+      },
+      "category": null
+    },
+    {
+      "id": "a563c884ead",
+      "statement": "dpnp code that works on a GPU workstation can run on CPU in CI without erroring.",
+      "question": "Will dpnp code written on a GPU workstation raise an error if CI has no GPU?",
+      "answer": "No; it can land on CPU without erroring.",
+      "kind": "edge",
+      "tags": [
+        "rare_critical"
+      ],
+      "span_ids": [
+        "s0066"
+      ],
+      "faithfulness": "unchecked",
+      "needed": null,
+      "scaffolding": null,
+      "conflict": null,
+      "conflict_why": null,
+      "outcome": {
+        "lenient": "redundant",
+        "strict": "still_missing"
+      },
+      "category": null
+    },
+    {
+      "id": "a5635428686",
+      "statement": "Supported devices should be checked in the release notes of the installed oneAPI DPC++ compiler release.",
+      "question": "Where should dpnp device support be checked for a given installation?",
+      "answer": "In the release notes of the installed oneAPI DPC++ compiler release.",
+      "kind": "proposition",
+      "tags": [
+        "procedural",
+        "version_bound"
+      ],
+      "span_ids": [
+        "s0067"
+      ],
+      "faithfulness": "unchecked",
+      "needed": null,
+      "scaffolding": null,
+      "conflict": null,
+      "conflict_why": null,
+      "outcome": {
+        "lenient": "added",
+        "strict": "added"
+      },
+      "category": null
+    },
+    {
+      "id": "ae8371a44ff",
+      "statement": "Whether dpnp is available for the user's platform should not be answered from memory.",
+      "question": "Should the question of whether dpnp is available for a user's platform be answered from memory?",
+      "answer": "No; check upstream documentation.",
+      "kind": "contract",
+      "tags": [
+        "negative_constraint",
+        "routing"
+      ],
+      "span_ids": [
+        "s0072",
+        "s0073"
+      ],
+      "faithfulness": "unchecked",
+      "needed": null,
+      "scaffolding": null,
+      "conflict": null,
+      "conflict_why": null,
+      "outcome": {
+        "lenient": "redundant",
+        "strict": "redundant"
+      },
+      "category": null
+    }
+  ]
+}

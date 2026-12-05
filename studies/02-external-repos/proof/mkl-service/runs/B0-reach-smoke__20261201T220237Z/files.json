@@ -1,0 +1,32 @@
+[
+ {
+  "path": "meta.json",
+  "bytes": 3172,
+  "sha256": "df3f607b8f1d545702f5a33c8ac8a0f39f2ed90d6b1569046a925b9c1f52ff58"
+ },
+ {
+  "path": "out/reach.json",
+  "bytes": 5857,
+  "sha256": "8b0ac3a9fccb79156e69bd843cd0db52be6b34e7b172c0dc2b454d720e14cd88"
+ },
+ {
+  "path": "out/traces/00-cwd_..events.jsonl",
+  "bytes": 242,
+  "sha256": "c61c88684821c5c60e83b88c061f38a04c6bd3a894b0f710f19eec77177dee3f"
+ },
+ {
+  "path": "out/traces/00-cwd_..stdout",
+  "bytes": 6877,
+  "sha256": "75a2167578b4f988c0d66206773838d05ee47eb5491300f43d43753e9c782838"
+ },
+ {
+  "path": "stderr.log",
+  "bytes": 329,
+  "sha256": "472b3d50e36ba84c02746ac36df9eb09023fb0c613384cc0b16ca82ead4ee21c"
+ },
+ {
+  "path": "stdout.log",
+  "bytes": 555,
+  "sha256": "ee8403f834f8d41f00d803048410cf94c4dd26288a342025edaa45977ec9ce6c"
+ }
+]

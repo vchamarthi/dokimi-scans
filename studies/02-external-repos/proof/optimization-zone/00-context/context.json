@@ -1,0 +1,72 @@
+{
+ "repo": "optimization-zone",
+ "upstream": "intel/optimization-zone",
+ "pinned_sha": "1e772a445fd09dfdf22dd1f8e891887ad1905959",
+ "pinned_date": "2026-12-01T10:21:06-08:00",
+ "tracked_files": 136,
+ "top_extensions": [
+  [
+   ".md",
+   62
+  ],
+  [
+   ".png",
+   26
+  ],
+  [
+   ".csv",
+   22
+  ],
+  [
+   ".yml",
+   8
+  ],
+  [
+   ".jpg",
+   6
+  ],
+  [
+   ".sh",
+   5
+  ],
+  [
+   ".txt",
+   2
+  ],
+  [
+   ".svg",
+   2
+  ],
+  [
+   ".conf",
+   2
+  ],
+  [
+   ".sst",
+   1
+  ]
+ ],
+ "test_files": 1,
+ "ci_workflows": [],
+ "build_files": [],
+ "guidance_files": [
+  {
+   "path": "software/vllm/skill/SKILL.md",
+   "bytes": 10242,
+   "sha256": "f348db044bb7716185b1ea23f75a49c8f82cd1451c9d703d8b038408a9e0bb02",
+   "is_symlink": false
+  }
+ ],
+ "guidance_total_bytes": 10242,
+ "commits_since_2026-09-01": 27,
+ "ai_credited_commits": 0,
+ "reach_runs_per_harness": null,
+ "free_check_exit_codes": {
+  "scan": 0,
+  "inspect": 0,
+  "budget": 0,
+  "reach-dryrun-claude": 1,
+  "reach-dryrun-codex": 1,
+  "catalog-check": 0
+ }
+}

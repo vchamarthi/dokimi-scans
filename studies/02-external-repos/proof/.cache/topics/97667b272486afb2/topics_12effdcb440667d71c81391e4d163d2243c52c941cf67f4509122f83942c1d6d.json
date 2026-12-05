@@ -1,0 +1,1 @@
+["sklearn", "patch_sklearn()", "pip", "conda", "mamba", "scikit-learn-intelex", "shell\npip install scikit-learn-intelex", "libblas", "liblapack", "pip uninstall numpy scipy", "pip install", "_openmp_mutex", "sudo apt install python3-sklearn", "shell\nexport MKL_THREADING_LAYER=GNU", "/etc/environment", "If the", "libgomp", "libiomp", "$MKL_THREADING_LAYER", "n_jobs"]

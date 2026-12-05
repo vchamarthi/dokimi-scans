@@ -1,0 +1,39 @@
+claude-code 2.1.333  model=haiku  cost=$0.0425
+  [0] cwd=.
+  [1] cwd=.ci
+  [2] cwd=.github
+  [3] cwd=cpp
+  [4] cwd=cpp/daal
+  [5] cwd=cpp/oneapi
+  [6] cwd=deploy
+  [7] cwd=dev
+  [8] cwd=dev/bazel
+  [9] cwd=dev/make
+  [10] cwd=docs
+  [11] cwd=examples
+  [12] read=.ci
+  [13] read=.github
+  [14] read=cpp
+  [15] read=cpp/daal
+  [16] read=cpp/oneapi
+  [17] read=deploy
+  [18] read=dev
+  [19] read=dev/bazel
+  [20] read=dev/make
+  [21] read=docs
+  [22] read=examples
+                       0  1  2  3  4  5  6  7  8  9 10 11 12 13 14 15 16 17 18 19 20 21 22
+.ci/AGENTS.md          .  L  .  .  .  .  .  .  .  .  .  .  L  .  .  .  .  .  .  .  .  .  .
+.github/AGENTS.md      .  .  L  .  .  .  .  .  .  .  .  .  .  L  .  .  .  .  .  .  .  .  .
+AGENTS.md              T  T  T  T  T  T  T  T  L  L  L  L  L  L  L  L  L  L  L  L  L  L  L
+cpp/AGENTS.md          .  .  .  L  L  L  .  .  .  .  .  .  .  .  L  L  L  .  .  .  .  .  .
+cpp/daal/AGENTS.md     .  .  .  .  L  .  .  .  .  .  .  .  .  .  .  L  .  .  .  .  .  .  .
+cpp/oneapi/AGENTS.md   .  .  .  .  .  L  .  .  .  .  .  .  .  .  .  .  L  .  .  .  .  .  .
+deploy/AGENTS.md       .  .  .  .  .  .  L  .  .  .  .  .  .  .  .  .  .  L  .  .  .  .  .
+dev/AGENTS.md          .  .  .  .  .  .  .  L  L  L  .  .  .  .  .  .  .  .  L  L  L  .  .
+dev/bazel/AGENTS.md    .  .  .  .  .  .  .  .  L  .  .  .  .  .  .  .  .  .  .  L  .  .  .
+dev/make/AGENTS.md     .  .  .  .  .  .  .  .  .  L  .  .  .  .  .  .  .  .  .  .  L  .  .
+docs/AGENTS.md         .  .  .  .  .  .  .  .  .  .  L  .  .  .  .  .  .  .  .  .  .  L  .
+examples/AGENTS.md     .  .  .  .  .  .  .  .  .  .  .  L  .  .  .  .  .  .  .  .  .  .  L
+L loaded  T truncated  F fetched (after a tool read)  . not loaded  E error
+wrote <lab>/oneDAL/runs/B1-reach-claude-haiku__20261201T222130Z/out/reach.json

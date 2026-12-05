@@ -1,0 +1,5 @@
+usage: dokimi eval personas validate [-h] --file FILE
+
+options:
+  -h, --help   show this help message and exit
+  --file FILE  Persona JSON file to approve

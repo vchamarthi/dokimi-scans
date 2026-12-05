@@ -1,0 +1,7 @@
+OK Saved novelty artifact: <lab>/intel-skills/runs/C4-novelty-triage-haiku-sglang-xpu-run__20261202T011924Z/out/novelty.json
+OK Saved novelty report:   <lab>/intel-skills/runs/C4-novelty-triage-haiku-sglang-xpu-run__20261202T011924Z/out/novelty.md
+OK Saved annotated view:   <lab>/intel-skills/runs/C4-novelty-triage-haiku-sglang-xpu-run__20261202T011924Z/out/annotated.md
+OK Saved atom verdicts:    <lab>/intel-skills/runs/C4-novelty-triage-haiku-sglang-xpu-run__20261202T011924Z/out/novelty.atom_verdicts.json
+OK Saved atoms:            <lab>/intel-skills/runs/C4-novelty-triage-haiku-sglang-xpu-run__20261202T011924Z/out/novelty.atoms.json
+added: 0.48 (lenient) / 0.84 (strict), already knew: 0.52, degraded: 0.0, dead tokens: 0.0279
+coverage: 54% of the artifact's readable words went into the input (entry point only); the cap probed 25 of the input's 245 atoms, spread over all of it (a stride of 9.8 atoms in document order)

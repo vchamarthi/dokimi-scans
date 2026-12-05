@@ -1,0 +1,35 @@
+usage: dokimi eval judge wording [-h] --answers ANSWERS [--product PRODUCT]
+                                 [--bases BASES] [--variants VARIANTS]
+                                 [--wordings WORDINGS] [--redraws REDRAWS]
+                                 [--seed SEED] [--min-accuracy MIN_ACCURACY]
+                                 [--strict] [--judge-model JUDGE_MODEL]
+                                 [--judge-provider {openai,anthropic,google,google-vertex,openrouter,amazon-bedrock,claude-cli,codex-cli,copilot-cli}]
+                                 [--judge-temperature JUDGE_TEMPERATURE]
+                                 [--concurrency CONCURRENCY] [--out OUTPUT]
+
+options:
+  -h, --help            show this help message and exit
+  --answers ANSWERS     Path to answers JSON file
+  --product PRODUCT     Library name (default: read from answers file)
+  --bases BASES         Base answers to degrade (default: 20)
+  --variants VARIANTS   Comma-separated degradations (default: all)
+  --wordings WORDINGS   Comma-separated rewrites (default: all)
+  --redraws REDRAWS     Re-draws of the original prompt, shown as a noise
+                        floor; the FRAGILE flag is a paired test against the
+                        original and does not use them (default: 1)
+  --seed SEED
+  --min-accuracy MIN_ACCURACY
+  --strict              Exit 1 when any variant is FRAGILE or a condition has
+                        no scored pair
+  --judge-model JUDGE_MODEL
+                        Judge model (default: the default judge for --judge-
+                        provider that is not the answerer's family: claude-
+                        sonnet-5-5 on anthropic and amazon-bedrock, opus on
+                        claude-cli (sonnet when the answerer is opus),
+                        gpt-6.1-sol on openai; other providers need this flag)
+  --judge-provider {openai,anthropic,google,google-vertex,openrouter,amazon-bedrock,claude-cli,codex-cli,copilot-cli}
+  --judge-temperature JUDGE_TEMPERATURE
+                        Judge sampling temperature, recorded as
+                        judge_temperature in the output
+  --concurrency CONCURRENCY
+  --out OUTPUT          Output JSON report path

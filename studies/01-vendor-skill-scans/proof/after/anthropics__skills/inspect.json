@@ -1,0 +1,736 @@
+{
+  "schema_version": "cli_output.v1",
+  "kind": "repo inspect",
+  "run_id": "20261202T223615Z-f917d4c3",
+  "status": "complete",
+  "verdict": null,
+  "reason": null,
+  "error": null,
+  "summary": {
+    "dokimi_version": "0.2.0"
+  },
+  "subjects": [],
+  "artifacts": null,
+  "cost": {
+    "spent_usd": 0.0,
+    "cap_usd": null,
+    "remaining_usd": null,
+    "estimate_kind": null,
+    "calls": 0,
+    "priced": null
+  },
+  "limits": [],
+  "next": [
+    {
+      "argv": [
+        "dokimi",
+        "repo",
+        "budget",
+        "/tmp/task5/anthropics__skills"
+      ],
+      "why": "Count the characters of guidance this source loads at the start of a session.",
+      "spends": false,
+      "est_usd": 0,
+      "kind": "sequence"
+    }
+  ],
+  "data": {
+    "schema_version": "repo_environment.v1",
+    "run_id": "20261202T223615Z-f917d4c3",
+    "dokimi_version": "0.2.0",
+    "repo": {
+      "tree": "/tmp/task5/anthropics__skills",
+      "sha": null
+    },
+    "instructions": [],
+    "checks": [],
+    "capabilities": [
+      {
+        "path": ".claude-plugin/marketplace.json",
+        "kind": "plugin",
+        "harness": "claude-code",
+        "risk": "medium",
+        "note": null
+      }
+    ],
+    "scripts": [],
+    "hook_risks": [],
+    "files": {
+      "files": 463,
+      "bytes": 12525777,
+      "generated": {
+        "files": 0,
+        "bytes": 0
+      },
+      "minified": [],
+      "test_files": 0,
+      "large_threshold_bytes": 100000,
+      "large": [
+        {
+          "path": "skills/claude-api/shared/model-migration.md",
+          "bytes": 397687
+        },
+        {
+          "path": "skills/docx/scripts/office/schemas/ISO-IEC29500-4_2016/sml.xsd",
+          "bytes": 242277
+        },
+        {
+          "path": "skills/pptx/scripts/office/schemas/ISO-IEC29500-4_2016/sml.xsd",
+          "bytes": 242277
+        },
+        {
+          "path": "skills/xlsx/scripts/office/schemas/ISO-IEC29500-4_2016/sml.xsd",
+          "bytes": 242277
+        },
+        {
+          "path": "skills/canvas-design/canvas-fonts/WorkSans-Bold.ttf",
+          "bytes": 191304
+        },
+        {
+          "path": "skills/canvas-design/canvas-fonts/WorkSans-Regular.ttf",
+          "bytes": 188916
+        },
+        {
+          "path": "skills/canvas-design/canvas-fonts/WorkSans-BoldItalic.ttf",
+          "bytes": 175772
+        },
+        {
+          "path": "skills/canvas-design/canvas-fonts/WorkSans-Italic.ttf",
+          "bytes": 174280
+        },
+        {
+          "path": "skills/docx/scripts/office/schemas/ISO-IEC29500-4_2016/wml.xsd",
+          "bytes": 171367
+        },
+        {
+          "path": "skills/pptx/scripts/office/schemas/ISO-IEC29500-4_2016/wml.xsd",
+          "bytes": 171367
+        },
+        {
+          "path": "skills/xlsx/scripts/office/schemas/ISO-IEC29500-4_2016/wml.xsd",
+          "bytes": 171367
+        },
+        {
+          "path": "skills/canvas-design/canvas-fonts/IBMPlexSerif-Italic.ttf",
+          "bytes": 170004
+        },
+        {
+          "path": "skills/canvas-design/canvas-fonts/IBMPlexSerif-BoldItalic.ttf",
+          "bytes": 169840
+        },
+        {
+          "path": "skills/canvas-design/canvas-fonts/ArsenalSC-Regular.ttf",
+          "bytes": 165848
+        },
+        {
+          "path": "skills/canvas-design/canvas-fonts/IBMPlexSerif-Bold.ttf",
+          "bytes": 161000
+        },
+        {
+          "path": "skills/canvas-design/canvas-fonts/IBMPlexSerif-Regular.ttf",
+          "bytes": 160380
+        },
+        {
+          "path": "skills/canvas-design/canvas-fonts/Jura-Medium.ttf",
+          "bytes": 154488
+        },
+        {
+          "path": "skills/canvas-design/canvas-fonts/Jura-Light.ttf",
+          "bytes": 154308
+        },
+        {
+          "path": "skills/docx/scripts/office/schemas/ISO-IEC29500-4_2016/dml-main.xsd",
+          "bytes": 152039
+        },
+        {
+          "path": "skills/pptx/scripts/office/schemas/ISO-IEC29500-4_2016/dml-main.xsd",
+          "bytes": 152039
+        },
+        {
+          "path": "skills/xlsx/scripts/office/schemas/ISO-IEC29500-4_2016/dml-main.xsd",
+          "bytes": 152039
+        },
+        {
+          "path": "skills/canvas-design/canvas-fonts/LibreBaskerville-Regular.ttf",
+          "bytes": 147584
+        },
+        {
+          "path": "skills/canvas-design/canvas-fonts/Lora-BoldItalic.ttf",
+          "bytes": 140332
+        },
+        {
+          "path": "skills/canvas-design/canvas-fonts/Lora-Italic.ttf",
+          "bytes": 139328
+        },
+        {
+          "path": "skills/canvas-design/canvas-fonts/IBMPlexMono-Bold.ttf",
+          "bytes": 136008
+        },
+        {
+          "path": "skills/canvas-design/canvas-fonts/Lora-Regular.ttf",
+          "bytes": 133888
+        },
+        {
+          "path": "skills/canvas-design/canvas-fonts/Lora-Bold.ttf",
+          "bytes": 133828
+        },
+        {
+          "path": "skills/canvas-design/canvas-fonts/IBMPlexMono-Regular.ttf",
+          "bytes": 133796
+        },
+        {
+          "path": "skills/theme-factory/theme-showcase.pdf",
+          "bytes": 124310
+        },
+        {
+          "path": "skills/canvas-design/canvas-fonts/JetBrainsMono-Regular.ttf",
+          "bytes": 114904
+        },
+        {
+          "path": "skills/canvas-design/canvas-fonts/JetBrainsMono-Bold.ttf",
+          "bytes": 114828
+        },
+        {
+          "path": "skills/claude-api/SKILL.md",
+          "bytes": 112918
+        },
+        {
+          "path": "skills/canvas-design/canvas-fonts/CrimsonPro-Italic.ttf",
+          "bytes": 108828
+        },
+        {
+          "path": "skills/canvas-design/canvas-fonts/CrimsonPro-Bold.ttf",
+          "bytes": 107352
+        },
+        {
+          "path": "skills/canvas-design/canvas-fonts/CrimsonPro-Regular.ttf",
+          "bytes": 106696
+        },
+        {
+          "path": "skills/canvas-design/canvas-fonts/YoungSerif-Regular.ttf",
+          "bytes": 105136
+        }
+      ]
+    },
+    "findings": [
+      {
+        "id": "checks.test.missing",
+        "rule": "checks.test.missing",
+        "severity": "error",
+        "confidence": "medium",
+        "stages": [
+          "verify"
+        ],
+        "path": null,
+        "why": "no test files and no way to run tests found"
+      },
+      {
+        "id": "checks.lint.missing",
+        "rule": "checks.lint.missing",
+        "severity": "warning",
+        "confidence": "medium",
+        "stages": [
+          "verify"
+        ],
+        "path": null,
+        "why": "no lint script, target, config or pre-commit hook found"
+      },
+      {
+        "id": "instructions.missing",
+        "rule": "instructions.missing",
+        "severity": "warning",
+        "confidence": "high",
+        "stages": [
+          "orient",
+          "navigate"
+        ],
+        "path": null,
+        "why": "no AGENTS.md, CLAUDE.md, GEMINI.md, .github/copilot-instructions.md or other root instruction file"
+      },
+      {
+        "id": "files.large:skills/canvas-design/canvas-fonts/ArsenalSC-Regular.ttf",
+        "rule": "files.large",
+        "severity": "info",
+        "confidence": "high",
+        "stages": [
+          "navigate",
+          "edit"
+        ],
+        "path": "skills/canvas-design/canvas-fonts/ArsenalSC-Regular.ttf",
+        "why": "165848 bytes"
+      },
+      {
+        "id": "files.large:skills/canvas-design/canvas-fonts/CrimsonPro-Bold.ttf",
+        "rule": "files.large",
+        "severity": "info",
+        "confidence": "high",
+        "stages": [
+          "navigate",
+          "edit"
+        ],
+        "path": "skills/canvas-design/canvas-fonts/CrimsonPro-Bold.ttf",
+        "why": "107352 bytes"
+      },
+      {
+        "id": "files.large:skills/canvas-design/canvas-fonts/CrimsonPro-Italic.ttf",
+        "rule": "files.large",
+        "severity": "info",
+        "confidence": "high",
+        "stages": [
+          "navigate",
+          "edit"
+        ],
+        "path": "skills/canvas-design/canvas-fonts/CrimsonPro-Italic.ttf",
+        "why": "108828 bytes"
+      },
+      {
+        "id": "files.large:skills/canvas-design/canvas-fonts/CrimsonPro-Regular.ttf",
+        "rule": "files.large",
+        "severity": "info",
+        "confidence": "high",
+        "stages": [
+          "navigate",
+          "edit"
+        ],
+        "path": "skills/canvas-design/canvas-fonts/CrimsonPro-Regular.ttf",
+        "why": "106696 bytes"
+      },
+      {
+        "id": "files.large:skills/canvas-design/canvas-fonts/IBMPlexMono-Bold.ttf",
+        "rule": "files.large",
+        "severity": "info",
+        "confidence": "high",
+        "stages": [
+          "navigate",
+          "edit"
+        ],
+        "path": "skills/canvas-design/canvas-fonts/IBMPlexMono-Bold.ttf",
+        "why": "136008 bytes"
+      },
+      {
+        "id": "files.large:skills/canvas-design/canvas-fonts/IBMPlexMono-Regular.ttf",
+        "rule": "files.large",
+        "severity": "info",
+        "confidence": "high",
+        "stages": [
+          "navigate",
+          "edit"
+        ],
+        "path": "skills/canvas-design/canvas-fonts/IBMPlexMono-Regular.ttf",
+        "why": "133796 bytes"
+      },
+      {
+        "id": "files.large:skills/canvas-design/canvas-fonts/IBMPlexSerif-Bold.ttf",
+        "rule": "files.large",
+        "severity": "info",
+        "confidence": "high",
+        "stages": [
+          "navigate",
+          "edit"
+        ],
+        "path": "skills/canvas-design/canvas-fonts/IBMPlexSerif-Bold.ttf",
+        "why": "161000 bytes"
+      },
+      {
+        "id": "files.large:skills/canvas-design/canvas-fonts/IBMPlexSerif-BoldItalic.ttf",
+        "rule": "files.large",
+        "severity": "info",
+        "confidence": "high",
+        "stages": [
+          "navigate",
+          "edit"
+        ],
+        "path": "skills/canvas-design/canvas-fonts/IBMPlexSerif-BoldItalic.ttf",
+        "why": "169840 bytes"
+      },
+      {
+        "id": "files.large:skills/canvas-design/canvas-fonts/IBMPlexSerif-Italic.ttf",
+        "rule": "files.large",
+        "severity": "info",
+        "confidence": "high",
+        "stages": [
+          "navigate",
+          "edit"
+        ],
+        "path": "skills/canvas-design/canvas-fonts/IBMPlexSerif-Italic.ttf",
+        "why": "170004 bytes"
+      },
+      {
+        "id": "files.large:skills/canvas-design/canvas-fonts/IBMPlexSerif-Regular.ttf",
+        "rule": "files.large",
+        "severity": "info",
+        "confidence": "high",
+        "stages": [
+          "navigate",
+          "edit"
+        ],
+        "path": "skills/canvas-design/canvas-fonts/IBMPlexSerif-Regular.ttf",
+        "why": "160380 bytes"
+      },
+      {
+        "id": "files.large:skills/canvas-design/canvas-fonts/JetBrainsMono-Bold.ttf",
+        "rule": "files.large",
+        "severity": "info",
+        "confidence": "high",
+        "stages": [
+          "navigate",
+          "edit"
+        ],
+        "path": "skills/canvas-design/canvas-fonts/JetBrainsMono-Bold.ttf",
+        "why": "114828 bytes"
+      },
+      {
+        "id": "files.large:skills/canvas-design/canvas-fonts/JetBrainsMono-Regular.ttf",
+        "rule": "files.large",
+        "severity": "info",
+        "confidence": "high",
+        "stages": [
+          "navigate",
+          "edit"
+        ],
+        "path": "skills/canvas-design/canvas-fonts/JetBrainsMono-Regular.ttf",
+        "why": "114904 bytes"
+      },
+      {
+        "id": "files.large:skills/canvas-design/canvas-fonts/Jura-Light.ttf",
+        "rule": "files.large",
+        "severity": "info",
+        "confidence": "high",
+        "stages": [
+          "navigate",
+          "edit"
+        ],
+        "path": "skills/canvas-design/canvas-fonts/Jura-Light.ttf",
+        "why": "154308 bytes"
+      },
+      {
+        "id": "files.large:skills/canvas-design/canvas-fonts/Jura-Medium.ttf",
+        "rule": "files.large",
+        "severity": "info",
+        "confidence": "high",
+        "stages": [
+          "navigate",
+          "edit"
+        ],
+        "path": "skills/canvas-design/canvas-fonts/Jura-Medium.ttf",
+        "why": "154488 bytes"
+      },
+      {
+        "id": "files.large:skills/canvas-design/canvas-fonts/LibreBaskerville-Regular.ttf",
+        "rule": "files.large",
+        "severity": "info",
+        "confidence": "high",
+        "stages": [
+          "navigate",
+          "edit"
+        ],
+        "path": "skills/canvas-design/canvas-fonts/LibreBaskerville-Regular.ttf",
+        "why": "147584 bytes"
+      },
+      {
+        "id": "files.large:skills/canvas-design/canvas-fonts/Lora-Bold.ttf",
+        "rule": "files.large",
+        "severity": "info",
+        "confidence": "high",
+        "stages": [
+          "navigate",
+          "edit"
+        ],
+        "path": "skills/canvas-design/canvas-fonts/Lora-Bold.ttf",
+        "why": "133828 bytes"
+      },
+      {
+        "id": "files.large:skills/canvas-design/canvas-fonts/Lora-BoldItalic.ttf",
+        "rule": "files.large",
+        "severity": "info",
+        "confidence": "high",
+        "stages": [
+          "navigate",
+          "edit"
+        ],
+        "path": "skills/canvas-design/canvas-fonts/Lora-BoldItalic.ttf",
+        "why": "140332 bytes"
+      },
+      {
+        "id": "files.large:skills/canvas-design/canvas-fonts/Lora-Italic.ttf",
+        "rule": "files.large",
+        "severity": "info",
+        "confidence": "high",
+        "stages": [
+          "navigate",
+          "edit"
+        ],
+        "path": "skills/canvas-design/canvas-fonts/Lora-Italic.ttf",
+        "why": "139328 bytes"
+      },
+      {
+        "id": "files.large:skills/canvas-design/canvas-fonts/Lora-Regular.ttf",
+        "rule": "files.large",
+        "severity": "info",
+        "confidence": "high",
+        "stages": [
+          "navigate",
+          "edit"
+        ],
+        "path": "skills/canvas-design/canvas-fonts/Lora-Regular.ttf",
+        "why": "133888 bytes"
+      },
+      {
+        "id": "files.large:skills/canvas-design/canvas-fonts/WorkSans-Bold.ttf",
+        "rule": "files.large",
+        "severity": "info",
+        "confidence": "high",
+        "stages": [
+          "navigate",
+          "edit"
+        ],
+        "path": "skills/canvas-design/canvas-fonts/WorkSans-Bold.ttf",
+        "why": "191304 bytes"
+      },
+      {
+        "id": "files.large:skills/canvas-design/canvas-fonts/WorkSans-BoldItalic.ttf",
+        "rule": "files.large",
+        "severity": "info",
+        "confidence": "high",
+        "stages": [
+          "navigate",
+          "edit"
+        ],
+        "path": "skills/canvas-design/canvas-fonts/WorkSans-BoldItalic.ttf",
+        "why": "175772 bytes"
+      },
+      {
+        "id": "files.large:skills/canvas-design/canvas-fonts/WorkSans-Italic.ttf",
+        "rule": "files.large",
+        "severity": "info",
+        "confidence": "high",
+        "stages": [
+          "navigate",
+          "edit"
+        ],
+        "path": "skills/canvas-design/canvas-fonts/WorkSans-Italic.ttf",
+        "why": "174280 bytes"
+      },
+      {
+        "id": "files.large:skills/canvas-design/canvas-fonts/WorkSans-Regular.ttf",
+        "rule": "files.large",
+        "severity": "info",
+        "confidence": "high",
+        "stages": [
+          "navigate",
+          "edit"
+        ],
+        "path": "skills/canvas-design/canvas-fonts/WorkSans-Regular.ttf",
+        "why": "188916 bytes"
+      },
+      {
+        "id": "files.large:skills/canvas-design/canvas-fonts/YoungSerif-Regular.ttf",
+        "rule": "files.large",
+        "severity": "info",
+        "confidence": "high",
+        "stages": [
+          "navigate",
+          "edit"
+        ],
+        "path": "skills/canvas-design/canvas-fonts/YoungSerif-Regular.ttf",
+        "why": "105136 bytes"
+      },
+      {
+        "id": "files.large:skills/claude-api/SKILL.md",
+        "rule": "files.large",
+        "severity": "info",
+        "confidence": "high",
+        "stages": [
+          "navigate",
+          "edit"
+        ],
+        "path": "skills/claude-api/SKILL.md",
+        "why": "112918 bytes"
+      },
+      {
+        "id": "files.large:skills/claude-api/shared/model-migration.md",
+        "rule": "files.large",
+        "severity": "info",
+        "confidence": "high",
+        "stages": [
+          "navigate",
+          "edit"
+        ],
+        "path": "skills/claude-api/shared/model-migration.md",
+        "why": "397687 bytes"
+      },
+      {
+        "id": "files.large:skills/docx/scripts/office/schemas/ISO-IEC29500-4_2016/dml-main.xsd",
+        "rule": "files.large",
+        "severity": "info",
+        "confidence": "high",
+        "stages": [
+          "navigate",
+          "edit"
+        ],
+        "path": "skills/docx/scripts/office/schemas/ISO-IEC29500-4_2016/dml-main.xsd",
+        "why": "152039 bytes"
+      },
+      {
+        "id": "files.large:skills/docx/scripts/office/schemas/ISO-IEC29500-4_2016/sml.xsd",
+        "rule": "files.large",
+        "severity": "info",
+        "confidence": "high",
+        "stages": [
+          "navigate",
+          "edit"
+        ],
+        "path": "skills/docx/scripts/office/schemas/ISO-IEC29500-4_2016/sml.xsd",
+        "why": "242277 bytes"
+      },
+      {
+        "id": "files.large:skills/docx/scripts/office/schemas/ISO-IEC29500-4_2016/wml.xsd",
+        "rule": "files.large",
+        "severity": "info",
+        "confidence": "high",
+        "stages": [
+          "navigate",
+          "edit"
+        ],
+        "path": "skills/docx/scripts/office/schemas/ISO-IEC29500-4_2016/wml.xsd",
+        "why": "171367 bytes"
+      },
+      {
+        "id": "files.large:skills/pptx/scripts/office/schemas/ISO-IEC29500-4_2016/dml-main.xsd",
+        "rule": "files.large",
+        "severity": "info",
+        "confidence": "high",
+        "stages": [
+          "navigate",
+          "edit"
+        ],
+        "path": "skills/pptx/scripts/office/schemas/ISO-IEC29500-4_2016/dml-main.xsd",
+        "why": "152039 bytes"
+      },
+      {
+        "id": "files.large:skills/pptx/scripts/office/schemas/ISO-IEC29500-4_2016/sml.xsd",
+        "rule": "files.large",
+        "severity": "info",
+        "confidence": "high",
+        "stages": [
+          "navigate",
+          "edit"
+        ],
+        "path": "skills/pptx/scripts/office/schemas/ISO-IEC29500-4_2016/sml.xsd",
+        "why": "242277 bytes"
+      },
+      {
+        "id": "files.large:skills/pptx/scripts/office/schemas/ISO-IEC29500-4_2016/wml.xsd",
+        "rule": "files.large",
+        "severity": "info",
+        "confidence": "high",
+        "stages": [
+          "navigate",
+          "edit"
+        ],
+        "path": "skills/pptx/scripts/office/schemas/ISO-IEC29500-4_2016/wml.xsd",
+        "why": "171367 bytes"
+      },
+      {
+        "id": "files.large:skills/theme-factory/theme-showcase.pdf",
+        "rule": "files.large",
+        "severity": "info",
+        "confidence": "high",
+        "stages": [
+          "navigate",
+          "edit"
+        ],
+        "path": "skills/theme-factory/theme-showcase.pdf",
+        "why": "124310 bytes"
+      },
+      {
+        "id": "files.large:skills/xlsx/scripts/office/schemas/ISO-IEC29500-4_2016/dml-main.xsd",
+        "rule": "files.large",
+        "severity": "info",
+        "confidence": "high",
+        "stages": [
+          "navigate",
+          "edit"
+        ],
+        "path": "skills/xlsx/scripts/office/schemas/ISO-IEC29500-4_2016/dml-main.xsd",
+        "why": "152039 bytes"
+      },
+      {
+        "id": "files.large:skills/xlsx/scripts/office/schemas/ISO-IEC29500-4_2016/sml.xsd",
+        "rule": "files.large",
+        "severity": "info",
+        "confidence": "high",
+        "stages": [
+          "navigate",
+          "edit"
+        ],
+        "path": "skills/xlsx/scripts/office/schemas/ISO-IEC29500-4_2016/sml.xsd",
+        "why": "242277 bytes"
+      },
+      {
+        "id": "files.large:skills/xlsx/scripts/office/schemas/ISO-IEC29500-4_2016/wml.xsd",
+        "rule": "files.large",
+        "severity": "info",
+        "confidence": "high",
+        "stages": [
+          "navigate",
+          "edit"
+        ],
+        "path": "skills/xlsx/scripts/office/schemas/ISO-IEC29500-4_2016/wml.xsd",
+        "why": "171367 bytes"
+      }
+    ],
+    "counts": {
+      "error": 1,
+      "warning": 2,
+      "info": 36
+    },
+    "stages": [
+      {
+        "stage": "orient",
+        "status": "attention",
+        "findings": [
+          "instructions.missing"
+        ]
+      },
+      {
+        "stage": "bootstrap",
+        "status": "no_known_blocker",
+        "findings": []
+      },
+      {
+        "stage": "navigate",
+        "status": "attention",
+        "findings": [
+          "instructions.missing"
+        ]
+      },
+      {
+        "stage": "edit",
+        "status": "no_known_blocker",
+        "findings": []
+      },
+      {
+        "stage": "verify",
+        "status": "blocked",
+        "findings": [
+          "checks.test.missing",
+          "checks.lint.missing"
+        ]
+      },
+      {
+        "stage": "deploy",
+        "status": "no_known_blocker",
+        "findings": []
+      }
+    ],
+    "risk": "medium",
+    "not_observed": [
+      "whether the commands found run and pass",
+      "CI secrets, runners and required checks",
+      "network access and credentials in the agent's environment",
+      "which instruction files a given harness version loads (measure with `repo reach`)",
+      "how a change is reviewed and merged (branch protection, required reviews)"
+    ]
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "slug": "supabase/agent-skills",
+  "url": "https://github.com/supabase/agent-skills.git",
+  "public": true,
+  "default_branch": "main",
+  "commit": "c9be0e931b7930f7d02126d04774d904c381e7d7",
+  "snapshot_commit_date": "2026-10-02T14:34:48+02:00",
+  "git_push_url": "DISABLED",
+  "tracked_skill_files": 2,
+  "distinct_skill_bodies": 2,
+  "skill_sha256": {
+    "skills/supabase-postgres-best-practices/SKILL.md": "ad65e776f45e761bafc609d3f506c77c1032225aa65e0c4c02f241b8071e5855",
+    "skills/supabase/SKILL.md": "697e0e949f97621c6fc1784169eb3ccbf673747d6bb8299a52962d3d84d93dc6"
+  },
+  "root_guidance_symlinks": {
+    "CLAUDE.md": "AGENTS.md"
+  }
+}

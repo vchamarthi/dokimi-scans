@@ -1,0 +1,36 @@
+usage: dokimi eval tasks [-h] {list,generate} ...
+
+positional arguments:
+  {list,generate}
+    list           List task metadata (terminal-bench, or exploration tasks)
+                   [free]
+    generate       Write repository tasks from a source, no LLM: --from graph
+                   writes dokimi:graph_enum tasks (which files or functions
+                   reference a function, which classes derive from a class)
+                   with gold from a SCIP code index; --from replay writes one
+                   dokimi:review_replay task per merged pull request of a
+                   threads file; --from prs writes one dokimi:hidden_tests
+                   task per merged pull request of a pull request file (its
+                   description as the prompt, its test files hidden until
+                   grading, the rest of its diff as the oracle); --from
+                   history writes the same tasks from the bug-fix commits of
+                   the revision's first-parent history, no pull request file
+                   needed. Exits 2 on a usage error, among them a malformed
+                   source, an unpinned remote, a local source that is not a
+                   directory or a --cache-dir that is not a usable directory
+                   (so is a $DOKIMI_REPO_CACHE, without the flag). With graph,
+                   also 2 on an index that does not read or matches no file of
+                   the source, and 1 when no target of the index gave a task,
+                   the tasks cannot be written or the source cannot be
+                   resolved at the revision. With replay or prs, 1 when no
+                   pull request gave a task, a task cannot be written, the
+                   source cannot be opened, or the threads or pull request
+                   file, the manifest or the prompt file cannot be used. With
+                   history, 2 on an unpinned source or a --subject that is
+                   empty or not a regular expression, and 1 when no commit
+                   gave a task, a task cannot be written, the source is a
+                   shallow clone, or the source's history, the manifest or the
+                   prompt file cannot be used [free]
+
+options:
+  -h, --help       show this help message and exit

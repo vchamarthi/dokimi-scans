@@ -1,0 +1,7 @@
+{"queries":[
+{"query_id":"serve-llama","text":"I want to serve Llama 3 8B with vLLM on a dual-socket Sapphire Rapids server with no GPU. How should I set it up for best throughput?","expected_skill":"vllm-xeon-cpu"},
+{"query_id":"amx-check","text":"How do I check that my Xeon box has AMX so vLLM can use bfloat16 on CPU?","expected_skill":"vllm-xeon-cpu"},
+{"query_id":"kv-cache-env","text":"vLLM on CPU runs out of KV cache memory. What should VLLM_CPU_KVCACHE_SPACE be on a 512 GB machine?","expected_skill":"vllm-xeon-cpu"},
+{"query_id":"numa-pin","text":"My vLLM CPU server is slow on a 2-socket Xeon; how do I pin OpenMP threads per NUMA node?","expected_skill":"vllm-xeon-cpu"},
+{"query_id":"neg-cuda","text":"How do I set tensor parallel size for vLLM on 4 NVIDIA H100 GPUs?","expected_skill":null},
+{"query_id":"neg-numpy","text":"Why is my NumPy matrix multiply slower on AMD EPYC than on my laptop?","expected_skill":null}]}

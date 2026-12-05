@@ -1,0 +1,12 @@
+usage: dokimi dashboard generate [-h] [--results-dir RESULTS_DIR]
+                                 [--out-dir OUTPUT_DIR] [--top-n TOP_N]
+                                 [--no-json]
+
+options:
+  -h, --help            show this help message and exit
+  --results-dir RESULTS_DIR
+                        Directory with evaluation results (default: results/)
+  --out-dir OUTPUT_DIR  Where to write DASHBOARD.md + dashboard.json (default:
+                        .)
+  --top-n TOP_N         Bad questions to show per product (default: 5)
+  --no-json             Skip JSON output

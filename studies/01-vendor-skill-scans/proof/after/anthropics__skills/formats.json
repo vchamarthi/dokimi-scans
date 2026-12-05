@@ -1,0 +1,264 @@
+{
+  "schema_version": "cli_output.v1",
+  "kind": "catalog formats",
+  "run_id": "20261202T223615Z-8d4654d3",
+  "status": "complete",
+  "verdict": null,
+  "reason": null,
+  "error": null,
+  "summary": {
+    "dokimi_version": "0.2.0"
+  },
+  "subjects": [],
+  "artifacts": null,
+  "cost": {
+    "spent_usd": 0.0,
+    "cap_usd": null,
+    "remaining_usd": null,
+    "estimate_kind": null,
+    "calls": 0,
+    "priced": null
+  },
+  "limits": [],
+  "next": [],
+  "data": {
+    "root": "/tmp/task5/anthropics__skills",
+    "summary": {
+      "agent-skill": {
+        "n": 20,
+        "loadable": 19,
+        "with_problems": 2,
+        "selected_by": {
+          "description": 20
+        },
+        "hosts": {}
+      }
+    },
+    "packages": [
+      {
+        "path": "skills/academy-guide/SKILL.md",
+        "format": "agent-skill",
+        "name": "academy-guide",
+        "selected_by": "description",
+        "loadable": true,
+        "host": null,
+        "description_chars": 993,
+        "problems": [],
+        "details": {}
+      },
+      {
+        "path": "skills/algorithmic-art/SKILL.md",
+        "format": "agent-skill",
+        "name": "algorithmic-art",
+        "selected_by": "description",
+        "loadable": true,
+        "host": null,
+        "description_chars": 324,
+        "problems": [],
+        "details": {}
+      },
+      {
+        "path": "skills/brand-guidelines/SKILL.md",
+        "format": "agent-skill",
+        "name": "brand-guidelines",
+        "selected_by": "description",
+        "loadable": true,
+        "host": null,
+        "description_chars": 236,
+        "problems": [],
+        "details": {}
+      },
+      {
+        "path": "skills/canvas-design/SKILL.md",
+        "format": "agent-skill",
+        "name": "canvas-design",
+        "selected_by": "description",
+        "loadable": true,
+        "host": null,
+        "description_chars": 289,
+        "problems": [],
+        "details": {}
+      },
+      {
+        "path": "skills/claude-api/SKILL.md",
+        "format": "agent-skill",
+        "name": "claude-api",
+        "selected_by": "description",
+        "loadable": true,
+        "host": null,
+        "description_chars": 1068,
+        "problems": [
+          "description is 1068 chars, over 1024"
+        ],
+        "details": {}
+      },
+      {
+        "path": "skills/discernment-nudge/SKILL.md",
+        "format": "agent-skill",
+        "name": "discernment-nudge",
+        "selected_by": "description",
+        "loadable": true,
+        "host": null,
+        "description_chars": 984,
+        "problems": [],
+        "details": {}
+      },
+      {
+        "path": "skills/doc-coauthoring/SKILL.md",
+        "format": "agent-skill",
+        "name": "doc-coauthoring",
+        "selected_by": "description",
+        "loadable": true,
+        "host": null,
+        "description_chars": 428,
+        "problems": [],
+        "details": {}
+      },
+      {
+        "path": "skills/docx/SKILL.md",
+        "format": "agent-skill",
+        "name": "docx",
+        "selected_by": "description",
+        "loadable": true,
+        "host": null,
+        "description_chars": 835,
+        "problems": [],
+        "details": {}
+      },
+      {
+        "path": "skills/frontend-design/SKILL.md",
+        "format": "agent-skill",
+        "name": "frontend-design",
+        "selected_by": "description",
+        "loadable": true,
+        "host": null,
+        "description_chars": 204,
+        "problems": [],
+        "details": {}
+      },
+      {
+        "path": "skills/internal-comms/SKILL.md",
+        "format": "agent-skill",
+        "name": "internal-comms",
+        "selected_by": "description",
+        "loadable": true,
+        "host": null,
+        "description_chars": 329,
+        "problems": [],
+        "details": {}
+      },
+      {
+        "path": "skills/mcp-builder/SKILL.md",
+        "format": "agent-skill",
+        "name": "mcp-builder",
+        "selected_by": "description",
+        "loadable": true,
+        "host": null,
+        "description_chars": 277,
+        "problems": [],
+        "details": {}
+      },
+      {
+        "path": "skills/pdf/SKILL.md",
+        "format": "agent-skill",
+        "name": "pdf",
+        "selected_by": "description",
+        "loadable": true,
+        "host": null,
+        "description_chars": 437,
+        "problems": [],
+        "details": {}
+      },
+      {
+        "path": "skills/pptx/SKILL.md",
+        "format": "agent-skill",
+        "name": "pptx",
+        "selected_by": "description",
+        "loadable": true,
+        "host": null,
+        "description_chars": 732,
+        "problems": [],
+        "details": {}
+      },
+      {
+        "path": "skills/skill-creator/SKILL.md",
+        "format": "agent-skill",
+        "name": "skill-creator",
+        "selected_by": "description",
+        "loadable": true,
+        "host": null,
+        "description_chars": 319,
+        "problems": [],
+        "details": {}
+      },
+      {
+        "path": "skills/slack-gif-creator/SKILL.md",
+        "format": "agent-skill",
+        "name": "slack-gif-creator",
+        "selected_by": "description",
+        "loadable": true,
+        "host": null,
+        "description_chars": 227,
+        "problems": [],
+        "details": {}
+      },
+      {
+        "path": "skills/theme-factory/SKILL.md",
+        "format": "agent-skill",
+        "name": "theme-factory",
+        "selected_by": "description",
+        "loadable": true,
+        "host": null,
+        "description_chars": 262,
+        "problems": [],
+        "details": {}
+      },
+      {
+        "path": "skills/web-artifacts-builder/SKILL.md",
+        "format": "agent-skill",
+        "name": "web-artifacts-builder",
+        "selected_by": "description",
+        "loadable": true,
+        "host": null,
+        "description_chars": 288,
+        "problems": [],
+        "details": {}
+      },
+      {
+        "path": "skills/webapp-testing/SKILL.md",
+        "format": "agent-skill",
+        "name": "webapp-testing",
+        "selected_by": "description",
+        "loadable": true,
+        "host": null,
+        "description_chars": 204,
+        "problems": [],
+        "details": {}
+      },
+      {
+        "path": "skills/xlsx/SKILL.md",
+        "format": "agent-skill",
+        "name": "xlsx",
+        "selected_by": "description",
+        "loadable": true,
+        "host": null,
+        "description_chars": 948,
+        "problems": [],
+        "details": {}
+      },
+      {
+        "path": "template/SKILL.md",
+        "format": "agent-skill",
+        "name": "template-skill",
+        "selected_by": "description",
+        "loadable": false,
+        "host": null,
+        "description_chars": 68,
+        "problems": [
+          "name 'template-skill' differs from its directory 'template'"
+        ],
+        "details": {}
+      }
+    ]
+  }
+}

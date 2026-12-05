@@ -1,0 +1,84 @@
+usage: dokimi eval tasks generate [-h] --from {graph,history,prs,replay}
+                                  [--threads FILE] [--prs FILE]
+                                  [--manifest MANIFEST]
+                                  [--manifest-file MANIFEST_FILE]
+                                  [--window WINDOW] [--max-lines MAX_LINES]
+                                  [--commits N] [--subject REGEX]
+                                  [--prompt-file PROMPT_FILE] [--index FILE]
+                                  --out-dir OUT [--references N] [--derives N]
+                                  [--seed SEED] [--max-turns MAX_TURNS]
+                                  [--force] [--dry-run]
+                                  [--cache-dir CACHE_DIR]
+                                  source
+
+positional arguments:
+  source                Repository source: a local directory, <dir>@<rev> or
+                        <https-or-ssh-url>@<rev> (cloned bare into the cache).
+                        --from graph needs <rev>, the revision the index was
+                        built from, and its full SHA is the base of every
+                        graph task; history reads the first-parent commits of
+                        <rev>, each task's base the commit's parent; replay
+                        and prs read the pull requests' commits from the
+                        source's git history, and a task's base is the merge
+                        base of a revision of its pull request with the base
+                        branch as it merged (mergeCommit^1)
+
+options:
+  -h, --help            show this help message and exit
+  --from {graph,history,prs,replay}
+                        What the tasks are built from: graph (a code index),
+                        history (the source's commits), prs (a pull request
+                        file) or replay (a threads file)
+  --threads FILE        --from replay: JSON holding the merged pull requests
+                        with their reviewThreads, as the query in the contract
+                        (§4.6) returns them; pages of --paginate --slurp are
+                        read too
+  --prs FILE            --from prs: JSON holding the merged pull requests, as
+                        the query in the contract (§4.8) returns them; pages
+                        of --paginate --slurp are read too
+  --manifest MANIFEST   --from replay, prs or history: manifest path relative
+                        to the repository root (default .agent-eval/repo-
+                        eval.yaml): its guidance globs and eval_dir are left
+                        out of every task
+  --manifest-file MANIFEST_FILE
+                        --from replay, prs or history: read the manifest from
+                        this local file instead of from the tree
+  --window WINDOW       --from replay: task.json `window`, and how near a
+                        thread's line a later commit of the PR must change the
+                        file for `addressed` (default 5)
+  --max-lines MAX_LINES
+                        --from prs or history: skip a pull request or commit
+                        whose diff outside its tests and the left-out files
+                        adds and removes more lines than this (default 400)
+  --commits N           --from history: read the newest N first-parent commits
+                        of the revision, merges left out (default 300)
+  --subject REGEX       --from history: the commits whose subject this
+                        matches, case-insensitive (default: fix, bug, regress,
+                        crash, wrong, ... ; '.' takes every commit); a revert,
+                        fixup!, squash! or amend! commit is never one
+  --prompt-file PROMPT_FILE
+                        --from replay: the agent's prompt (default: a review
+                        prompt asking for the findings JSON); --from prs: the
+                        instruction after the PR's title and description
+                        (default: implement the change; its tests are hidden);
+                        --from history: the same, after the commit's subject
+                        and message
+  --index FILE          A SCIP code index of the source at its revision (scip-
+                        python, scip-clang, ...); dokimi never builds one
+  --out-dir OUT         Directory that gets one <task id>/ per task, usually
+                        the manifest's `tasks`
+  --references N        Reference tasks to write (default 9); about half with
+                        a name other symbols share
+  --derives N           Direct-subclass tasks to write (default 3)
+  --seed SEED           Seed of the choice among the candidates (default 7)
+  --max-turns MAX_TURNS
+                        task.json max_turns (default 40)
+  --force               Rewrite a task directory that has a task.json
+                        (default: keep it and its edits); with prs or history,
+                        a pull request's task from the other source is kept
+                        even so
+  --dry-run             --from graph or history: print the chosen tasks
+                        without writing them
+  --cache-dir CACHE_DIR
+                        Clone cache directory (default: $DOKIMI_REPO_CACHE or
+                        ~/.cache/dokimi/repos)

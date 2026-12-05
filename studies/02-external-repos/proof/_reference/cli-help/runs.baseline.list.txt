@@ -1,0 +1,5 @@
+usage: dokimi runs baseline list [-h] [--json]
+
+options:
+  -h, --help  show this help message and exit
+  --json      Print cli_output.v1 on stdout (the baselines under data)

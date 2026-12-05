@@ -1,0 +1,10 @@
+usage: dokimi baseline [-h] {save,list,compare} ...
+
+positional arguments:
+  {save,list,compare}
+    save               Save an eval result as a named baseline [free]
+    list               List saved baselines [free]
+    compare            Compare eval result vs saved baseline [free]
+
+options:
+  -h, --help           show this help message and exit

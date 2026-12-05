@@ -1,0 +1,87 @@
+{
+ "repo": "dpctl",
+ "upstream": "IntelPython/dpctl",
+ "pinned_sha": "4db44191fb9b9a91d617d8fd8337b6aebf828d8e",
+ "pinned_date": "2026-11-10T09:21:39-08:00",
+ "tracked_files": 393,
+ "top_extensions": [
+  [
+   ".py",
+   97
+  ],
+  [
+   ".cpp",
+   49
+  ],
+  [
+   ".rst",
+   41
+  ],
+  [
+   ".h",
+   30
+  ],
+  [
+   ".md",
+   21
+  ],
+  [
+   ".txt",
+   19
+  ],
+  [
+   ".spv",
+   17
+  ],
+  [
+   "(none)",
+   15
+  ],
+  [
+   ".cmake",
+   14
+  ],
+  [
+   ".pxd",
+   14
+  ]
+ ],
+ "test_files": 84,
+ "ci_workflows": [
+  ".github/workflows/Windows-IntelLLVM_3.22.cmake",
+  ".github/workflows/Windows-IntelLLVM_3.26.cmake",
+  ".github/workflows/backfill-docs.yml",
+  ".github/workflows/bump-sycl-deps.yml",
+  ".github/workflows/conda-package-cf.yml",
+  ".github/workflows/conda-package.yml",
+  ".github/workflows/coverity.yml",
+  ".github/workflows/generate-coverage.yaml",
+  ".github/workflows/generate-docs.yml",
+  ".github/workflows/openssf-scorecard.yml",
+  ".github/workflows/os-llvm-sycl-build-windows.yml",
+  ".github/workflows/os-llvm-sycl-build.yml",
+  ".github/workflows/pre-commit.yml",
+  ".github/workflows/run-tests-from-dppy-bits.yaml",
+  ".github/workflows/zizmor.yml"
+ ],
+ "build_files": [
+  "CMakeLists.txt",
+  "docs/CMakeLists.txt",
+  "dpctl/CMakeLists.txt",
+  "libsyclinterface/CMakeLists.txt",
+  "pyproject.toml",
+  "setup.py"
+ ],
+ "guidance_files": [],
+ "guidance_total_bytes": 0,
+ "commits_since_2026-09-01": 134,
+ "ai_credited_commits": 0,
+ "reach_runs_per_harness": null,
+ "free_check_exit_codes": {
+  "scan": 0,
+  "inspect": 0,
+  "budget": 0,
+  "reach-dryrun-claude": 1,
+  "reach-dryrun-codex": 1
+ }
+}

@@ -1,0 +1,21 @@
+usage: dokimi eval score reference [-h] --answers ANSWERS
+                                   --questions QUESTIONS -o OUTPUT
+                                   [--judge-model JUDGE_MODEL]
+                                   [--judge-provider {openai,anthropic,google,google-vertex,openrouter,amazon-bedrock,claude-cli,codex-cli,copilot-cli}]
+                                   [--no-judge] [--concurrency CONCURRENCY]
+
+options:
+  -h, --help            show this help message and exit
+  --answers ANSWERS     answers.v1 or arms output JSON
+  --questions QUESTIONS
+                        Questions JSON from `eval import`
+  -o, --out OUTPUT      eval.v1 (answers) or arms (arms run) JSON to write
+  --judge-model JUDGE_MODEL
+                        Judge model (default: the default judge for --judge-
+                        provider that is not the answerer's family: claude-
+                        sonnet-5-5 on anthropic and amazon-bedrock, opus on
+                        claude-cli (sonnet when the answerer is opus),
+                        gpt-6.1-sol on openai; other providers need this flag)
+  --judge-provider {openai,anthropic,google,google-vertex,openrouter,amazon-bedrock,claude-cli,codex-cli,copilot-cli}
+  --no-judge            Leave judge checks unscored (no model calls)
+  --concurrency CONCURRENCY

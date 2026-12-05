@@ -1,0 +1,4 @@
+{"schema_version":"personas.v1","product":"NumPy, scikit-learn and XGBoost on Intel Xeon","generated_at":"2026-12-02T00:00:00Z","model":"hand-written","provider":"none",
+"personas":[
+{"id":"ml_engineer","name":"ML engineer","description":"Trains and serves scikit-learn and XGBoost models on Intel Xeon servers.","skill_level":"intermediate","concerns":["training speed","inference latency","which build or library to install"],"typical_questions":["How do I make XGBoost training faster on a Xeon server?"]},
+{"id":"perf_engineer","name":"Performance engineer","description":"Tunes Python numerical workloads on multi-socket Xeon systems.","skill_level":"advanced","concerns":["threads and NUMA","BLAS backend","memory allocation"],"typical_questions":["How should I set threads for NumPy on a two-socket server?"]}]}

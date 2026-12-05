@@ -1,0 +1,314 @@
+{
+  "schema_version": "questions.v2",
+  "product": "NumPy, scikit-learn and XGBoost on Intel Xeon",
+  "generated_at": "2026-12-02T01:33:34.152896Z",
+  "model": "sonnet",
+  "provider": "claude-cli",
+  "total_questions": 16,
+  "questions": [
+    {
+      "question": "On an Intel Xeon server, what is the difference between installing scikit-learn via plain `pip install scikit-learn` versus installing `scikit-learn-intelex` and using `patch_sklearn()`, and which one gives faster training for algorithms like KMeans and RandomForest?",
+      "personas": [
+        "ml_engineer"
+      ],
+      "difficulty": "intermediate",
+      "topics": [
+        "pip"
+      ],
+      "metadata": {
+        "generated_for_persona": "ML engineer",
+        "model": "sonnet",
+        "provider": "claude-cli"
+      },
+      "id": "q_001",
+      "provenance": {
+        "source": "generated:dokimi-questions-persona@0.2.0"
+      }
+    },
+    {
+      "question": "On an Intel Xeon server, how does installing scikit-learn via `sudo apt install python3-sklearn` compare to `pip install scikit-learn` or the Intel Extension for Scikit-learn (scikit-learn-intelex) in terms of training speed and inference latency for estimators like RandomForestClassifier and KMeans, and which NumPy BLAS backend (OpenBLAS vs MKL) does each option end up using?",
+      "personas": [
+        "ml_engineer"
+      ],
+      "difficulty": "intermediate",
+      "topics": [
+        "sudo apt install python3-sklearn"
+      ],
+      "metadata": {
+        "generated_for_persona": "ML engineer",
+        "model": "sonnet",
+        "provider": "claude-cli"
+      },
+      "id": "q_002",
+      "provenance": {
+        "source": "generated:dokimi-questions-persona@0.2.0"
+      }
+    },
+    {
+      "question": "After calling patch_sklearn() from Intel Extension for Scikit-learn on a Xeon server, what speedups can I expect for KMeans and RandomForestClassifier training compared to stock scikit-learn, and which estimators or parameter settings silently fall back to the original implementation with no speedup?",
+      "personas": [
+        "ml_engineer"
+      ],
+      "difficulty": "intermediate",
+      "topics": [
+        "patch_sklearn()"
+      ],
+      "metadata": {
+        "generated_for_persona": "ML engineer",
+        "model": "sonnet",
+        "provider": "claude-cli"
+      },
+      "id": "q_003",
+      "provenance": {
+        "source": "generated:dokimi-questions-persona@0.2.0"
+      }
+    },
+    {
+      "question": "What is scikit-learn-intelex, and when does calling patch_sklearn() before importing scikit-learn estimators actually change which backend is used for algorithms like KMeans or RandomForest on an Intel Xeon server?",
+      "personas": [
+        "ml_engineer"
+      ],
+      "difficulty": "intermediate",
+      "topics": [
+        "scikit-learn-intelex"
+      ],
+      "metadata": {
+        "generated_for_persona": "ML engineer",
+        "model": "sonnet",
+        "provider": "claude-cli"
+      },
+      "id": "q_004",
+      "provenance": {
+        "source": "generated:dokimi-questions-persona@0.2.0"
+      }
+    },
+    {
+      "question": "After running pip uninstall numpy scipy to replace the default PyPI wheels with Intel-optimized builds (MKL-linked NumPy/SciPy from conda's defaults or Intel channel), what differences in training speed and inference latency should I expect for scikit-learn and XGBoost on a Xeon server compared with the OpenBLAS-based pip wheels, and which of the two builds should I install for each library?",
+      "personas": [
+        "ml_engineer"
+      ],
+      "difficulty": "intermediate",
+      "topics": [
+        "pip uninstall numpy scipy"
+      ],
+      "metadata": {
+        "generated_for_persona": "ML engineer",
+        "model": "sonnet",
+        "provider": "claude-cli"
+      },
+      "id": "q_005",
+      "provenance": {
+        "source": "generated:dokimi-questions-persona@0.2.0"
+      }
+    },
+    {
+      "question": "After installing scikit-learn and XGBoost alongside an MKL-linked NumPy on an Intel Xeon server, I get the error 'Intel MKL FATAL ERROR: Cannot load libmkl_intel_thread.so' or 'Error: mkl-service + Intel(R) MKL: MKL_THREADING_LAYER=INTEL is incompatible with libgomp.so.1 library' when importing sklearn and then training XGBoost \u2014 why does this happen, and how should I set $MKL_THREADING_LAYER (e.g., GNU vs INTEL vs SEQUENTIAL) to fix it without losing multi-threaded training performance?",
+      "personas": [
+        "ml_engineer"
+      ],
+      "difficulty": "intermediate",
+      "topics": [
+        "$MKL_THREADING_LAYER"
+      ],
+      "metadata": {
+        "generated_for_persona": "ML engineer",
+        "model": "sonnet",
+        "provider": "claude-cli"
+      },
+      "id": "q_006",
+      "provenance": {
+        "source": "generated:dokimi-questions-persona@0.2.0"
+      }
+    },
+    {
+      "question": "Why would I use mamba instead of conda to create an environment when installing Intel-optimized NumPy, scikit-learn (with scikit-learn-intelex) and XGBoost on an Intel Xeon server, and does the choice of solver affect which build (MKL vs OpenBLAS) of NumPy gets installed?",
+      "personas": [
+        "ml_engineer"
+      ],
+      "difficulty": "intermediate",
+      "topics": [
+        "mamba"
+      ],
+      "metadata": {
+        "generated_for_persona": "ML engineer",
+        "model": "sonnet",
+        "provider": "claude-cli"
+      },
+      "id": "q_007",
+      "provenance": {
+        "source": "generated:dokimi-questions-persona@0.2.0"
+      }
+    },
+    {
+      "question": "What is the Intel Extension for Scikit-learn (sklearnex) and why would patching scikit-learn with it speed up estimators like KMeans or SVC on Intel Xeon compared to the stock scikit-learn build installed from PyPI?",
+      "personas": [
+        "ml_engineer"
+      ],
+      "difficulty": "intermediate",
+      "topics": [
+        "sklearn"
+      ],
+      "metadata": {
+        "generated_for_persona": "ML engineer",
+        "model": "sonnet",
+        "provider": "claude-cli"
+      },
+      "id": "q_008",
+      "provenance": {
+        "source": "generated:dokimi-questions-persona@0.2.0"
+      }
+    },
+    {
+      "question": "On a dual-socket Xeon, how does NumPy's linalg.svd and linalg.eigh behave when linked against OpenBLAS's bundled liblapack versus Intel MKL's LAPACK implementation in terms of thread scaling across NUMA nodes, and how do the settings of OPENBLAS_NUM_THREADS and MKL_NUM_THREADS/MKL_DYNAMIC differ in their effect on scikit-learn's PCA(svd_solver='full') performance?",
+      "personas": [
+        "perf_engineer"
+      ],
+      "difficulty": "advanced",
+      "topics": [
+        "liblapack"
+      ],
+      "metadata": {
+        "generated_for_persona": "Performance engineer",
+        "model": "sonnet",
+        "provider": "claude-cli"
+      },
+      "id": "q_009",
+      "provenance": {
+        "source": "generated:dokimi-questions-persona@0.2.0"
+      }
+    },
+    {
+      "question": "When installing NumPy, scikit-learn and XGBoost into a mamba environment on a dual-socket Xeon, how does the BLAS backend selected via the conda-forge `libblas=*=*mkl` build variant compare to `libblas=*=*openblas` in terms of thread behavior (MKL_NUM_THREADS vs OPENBLAS_NUM_THREADS), NUMA-aware thread affinity, and interaction with XGBoost's separate OpenMP runtime (libgomp vs Intel libiomp5) when all three libraries are loaded in the same process?",
+      "personas": [
+        "perf_engineer"
+      ],
+      "difficulty": "advanced",
+      "topics": [
+        "mamba"
+      ],
+      "metadata": {
+        "generated_for_persona": "Performance engineer",
+        "model": "sonnet",
+        "provider": "claude-cli"
+      },
+      "id": "q_010",
+      "provenance": {
+        "source": "generated:dokimi-questions-persona@0.2.0"
+      }
+    },
+    {
+      "question": "On a dual-socket Xeon, how does scikit-learn's RandomForestClassifier with n_jobs=-1 (joblib threading backend) compare to XGBoost's XGBClassifier with n_jobs=-1 (OpenMP threads) in terms of thread placement and NUMA locality, and why might oversubscription occur when NumPy's BLAS backend (MKL vs OpenBLAS) also spawns its own threads inside the same process?",
+      "personas": [
+        "perf_engineer"
+      ],
+      "difficulty": "advanced",
+      "topics": [
+        "n_jobs"
+      ],
+      "metadata": {
+        "generated_for_persona": "Performance engineer",
+        "model": "sonnet",
+        "provider": "claude-cli"
+      },
+      "id": "q_011",
+      "provenance": {
+        "source": "generated:dokimi-questions-persona@0.2.0"
+      }
+    },
+    {
+      "question": "On a dual-socket Xeon server, my scikit-learn RandomForestClassifier with n_jobs=-1 runs slower than with n_jobs=16 and top shows heavy oversubscription when NumPy is linked against OpenBLAS but XGBoost uses its own OpenMP runtime (libgomp vs libiomp5); how do I diagnose this thread conflict with threadpoolctl and which environment variables (OMP_NUM_THREADS, OPENBLAS_NUM_THREADS, KMP_AFFINITY) must be set to pin threads per NUMA node and avoid it?",
+      "personas": [
+        "perf_engineer"
+      ],
+      "difficulty": "advanced",
+      "topics": [
+        "sklearn"
+      ],
+      "metadata": {
+        "generated_for_persona": "Performance engineer",
+        "model": "sonnet",
+        "provider": "claude-cli"
+      },
+      "id": "q_012",
+      "provenance": {
+        "source": "generated:dokimi-questions-persona@0.2.0"
+      }
+    },
+    {
+      "question": "When installing NumPy via pip wheels (which bundle OpenBLAS) versus installing an MKL-linked NumPy through conda or pip's mkl packages on a dual-socket Xeon, how do thread placement and NUMA behavior differ, and how do OPENBLAS_NUM_THREADS/OPENBLAS_CORETYPE compare with MKL_NUM_THREADS/KMP_AFFINITY for controlling BLAS threading in scikit-learn and XGBoost workloads?",
+      "personas": [
+        "perf_engineer"
+      ],
+      "difficulty": "advanced",
+      "topics": [
+        "pip"
+      ],
+      "metadata": {
+        "generated_for_persona": "Performance engineer",
+        "model": "sonnet",
+        "provider": "claude-cli"
+      },
+      "id": "q_013",
+      "provenance": {
+        "source": "generated:dokimi-questions-persona@0.2.0"
+      }
+    },
+    {
+      "question": "When setting OMP_NUM_THREADS, OPENBLAS_NUM_THREADS, MKL_NUM_THREADS and KMP_AFFINITY in /etc/environment on a dual-socket Xeon, what happens to thread oversubscription and NUMA locality when a scikit-learn pipeline calls NumPy BLAS routines (via MKL or OpenBLAS) and XGBoost's OpenMP-based hist tree method in the same process, and what speedup or slowdown should I expect compared to pinning threads to a single socket with numactl?",
+      "personas": [
+        "perf_engineer"
+      ],
+      "difficulty": "advanced",
+      "topics": [
+        "/etc/environment"
+      ],
+      "metadata": {
+        "generated_for_persona": "Performance engineer",
+        "model": "sonnet",
+        "provider": "claude-cli"
+      },
+      "id": "q_014",
+      "provenance": {
+        "source": "generated:dokimi-questions-persona@0.2.0"
+      }
+    },
+    {
+      "question": "When XGBoost (built against libgomp) and scikit-learn's OpenMP-based estimators (e.g., HistGradientBoosting) run in the same process alongside NumPy using OpenBLAS or MKL on a dual-socket Xeon, how does libgomp's GOMP_CPU_AFFINITY/OMP_PROC_BIND behavior differ from Intel's libiomp5 (KMP_AFFINITY), and what are the performance and oversubscription implications of having both runtimes loaded versus standardizing on one?",
+      "personas": [
+        "perf_engineer"
+      ],
+      "difficulty": "advanced",
+      "topics": [
+        "libgomp"
+      ],
+      "metadata": {
+        "generated_for_persona": "Performance engineer",
+        "model": "sonnet",
+        "provider": "claude-cli"
+      },
+      "id": "q_015",
+      "provenance": {
+        "source": "generated:dokimi-questions-persona@0.2.0"
+      }
+    },
+    {
+      "question": "When I install scikit-learn via `sudo apt install python3-sklearn` on a dual-socket Xeon, which BLAS/LAPACK backend (e.g., OpenBLAS vs. reference BLAS via update-alternatives) does the system NumPy link against, and how much slowdown in multi-threaded operations like KMeans or PCA should I expect versus a pip/conda install using MKL or bundled OpenBLAS, and how do OMP_NUM_THREADS, OPENBLAS_NUM_THREADS, and threadpoolctl interact with NUMA placement in this setup?",
+      "personas": [
+        "perf_engineer"
+      ],
+      "difficulty": "advanced",
+      "topics": [
+        "sudo apt install python3-sklearn"
+      ],
+      "metadata": {
+        "generated_for_persona": "Performance engineer",
+        "model": "sonnet",
+        "provider": "claude-cli"
+      },
+      "id": "q_016",
+      "provenance": {
+        "source": "generated:dokimi-questions-persona@0.2.0"
+      }
+    }
+  ]
+}

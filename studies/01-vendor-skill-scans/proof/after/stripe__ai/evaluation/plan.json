@@ -1,0 +1,184 @@
+{
+  "schema_version": "plan.v1",
+  "run_id": "20261202T223701Z-0fdc9e37",
+  "dokimi_version": "0.2.0",
+  "subjects": [
+    {
+      "id": "skill/connect-recommend",
+      "kind": "skill",
+      "sha": "18b34650dd46dfe366d6c07e8f6eaad4f41ed8f8",
+      "fingerprint": "5748cd8f6f412df965bdbda7e5b3e1d98c93dc87b6c0b25f6e68b9e8b63f3030"
+    },
+    {
+      "id": "skill/connect-required-verification-information",
+      "kind": "skill",
+      "sha": "18b34650dd46dfe366d6c07e8f6eaad4f41ed8f8",
+      "fingerprint": "1aea33d6661967da66ea09b355364d5fb01db2fa4863aff30b4162c983915ad0"
+    },
+    {
+      "id": "skill/metronome",
+      "kind": "skill",
+      "sha": "18b34650dd46dfe366d6c07e8f6eaad4f41ed8f8",
+      "fingerprint": "1b610dad50b82f1d6ad0eabcccaf701c8942f92922909fbc5b9af9fc6a0841ff"
+    },
+    {
+      "id": "skill/stripe-apps",
+      "kind": "skill",
+      "sha": "18b34650dd46dfe366d6c07e8f6eaad4f41ed8f8",
+      "fingerprint": "d2a388fcb6ff3df90aef8c9bfdd3cca365f3ecff7b954e080c1ed04579fa9efd"
+    },
+    {
+      "id": "skill/stripe-best-practices",
+      "kind": "skill",
+      "sha": "18b34650dd46dfe366d6c07e8f6eaad4f41ed8f8",
+      "fingerprint": "f5bb9476fc572155821d492971625222391c460b52d2bd664bb4045e86d8c945"
+    },
+    {
+      "id": "skill/stripe-bfcm-dashboard",
+      "kind": "skill",
+      "sha": "18b34650dd46dfe366d6c07e8f6eaad4f41ed8f8",
+      "fingerprint": "3091f4eaf2ace15ead9852ea95322b42d4b0d011c4debab65045ff967eefef8a"
+    },
+    {
+      "id": "skill/stripe-directory",
+      "kind": "skill",
+      "sha": "18b34650dd46dfe366d6c07e8f6eaad4f41ed8f8",
+      "fingerprint": "d28070fb45ba50fb645ec31b1de14fe2441df9206f6d34162870df31318da271"
+    },
+    {
+      "id": "skill/stripe-docs",
+      "kind": "skill",
+      "sha": "18b34650dd46dfe366d6c07e8f6eaad4f41ed8f8",
+      "fingerprint": "ec45c1404946c0a3546efbc93ec8176459106beea7600a0e236a29d7f8879d15"
+    },
+    {
+      "id": "skill/stripe-implementation-planner",
+      "kind": "skill",
+      "sha": "18b34650dd46dfe366d6c07e8f6eaad4f41ed8f8",
+      "fingerprint": "c9b1d3b91481a1211308b619dd02f4409583ab151d764e9ed3644dc194252363"
+    },
+    {
+      "id": "skill/stripe-pay",
+      "kind": "skill",
+      "sha": "18b34650dd46dfe366d6c07e8f6eaad4f41ed8f8",
+      "fingerprint": "f8baade159ed2def5210033d10644f91471d79a2db3ac0df593d1b4fb8eb06fc"
+    },
+    {
+      "id": "skill/stripe-projects",
+      "kind": "skill",
+      "sha": "18b34650dd46dfe366d6c07e8f6eaad4f41ed8f8",
+      "fingerprint": "e4db8f0efe6271072fd0531f48f2e485b62987c61ab4e7e5aead3c73e4d1a900"
+    }
+  ],
+  "suites": [
+    {
+      "id": "catalog-static",
+      "hash": "949d4bec1cc521247006ceb639914bb6536650bfe116b2d072acf59e749809f1",
+      "reasons": [
+        "deterministic catalog integrity and selected skill checks"
+      ]
+    }
+  ],
+  "models": [
+    null
+  ],
+  "harnesses": [
+    "catalog-static"
+  ],
+  "grader": {
+    "id": "catalog-static",
+    "digest": "sha256:f8e3c559e4aa9072ebe7f9328d4e149e856a97c8556b42126e635621cb91a7a8"
+  },
+  "varied_variable": "none-static-checks",
+  "cells": [
+    {
+      "cell_id": "c-ca51761438dc781d",
+      "arm": "catalog-static",
+      "model": null,
+      "task": "catalog-integrity",
+      "rep": 1
+    },
+    {
+      "cell_id": "c-70074cee94a1f9fe",
+      "arm": "catalog-static",
+      "model": null,
+      "task": "skill/connect-recommend",
+      "rep": 1
+    },
+    {
+      "cell_id": "c-bd838606b97ad8eb",
+      "arm": "catalog-static",
+      "model": null,
+      "task": "skill/connect-required-verification-information",
+      "rep": 1
+    },
+    {
+      "cell_id": "c-176e1e8e9c18db8c",
+      "arm": "catalog-static",
+      "model": null,
+      "task": "skill/metronome",
+      "rep": 1
+    },
+    {
+      "cell_id": "c-c75fbd7d15de3ebd",
+      "arm": "catalog-static",
+      "model": null,
+      "task": "skill/stripe-apps",
+      "rep": 1
+    },
+    {
+      "cell_id": "c-55ab200b615a45a5",
+      "arm": "catalog-static",
+      "model": null,
+      "task": "skill/stripe-best-practices",
+      "rep": 1
+    },
+    {
+      "cell_id": "c-f3652f0ff93f41ab",
+      "arm": "catalog-static",
+      "model": null,
+      "task": "skill/stripe-bfcm-dashboard",
+      "rep": 1
+    },
+    {
+      "cell_id": "c-ddd8dd937f9152eb",
+      "arm": "catalog-static",
+      "model": null,
+      "task": "skill/stripe-directory",
+      "rep": 1
+    },
+    {
+      "cell_id": "c-b890fb02aa9f198c",
+      "arm": "catalog-static",
+      "model": null,
+      "task": "skill/stripe-docs",
+      "rep": 1
+    },
+    {
+      "cell_id": "c-80e478e928067b37",
+      "arm": "catalog-static",
+      "model": null,
+      "task": "skill/stripe-implementation-planner",
+      "rep": 1
+    },
+    {
+      "cell_id": "c-72eab122e7b1e3cc",
+      "arm": "catalog-static",
+      "model": null,
+      "task": "skill/stripe-pay",
+      "rep": 1
+    },
+    {
+      "cell_id": "c-ce35d25a6f76c337",
+      "arm": "catalog-static",
+      "model": null,
+      "task": "skill/stripe-projects",
+      "rep": 1
+    }
+  ],
+  "budget": {
+    "cells": 12,
+    "agent_calls": 0,
+    "cost_usd": 0
+  }
+}

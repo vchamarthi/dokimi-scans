@@ -1,0 +1,15 @@
+{
+  "estimate_only": true,
+  "artifact": null,
+  "model": "haiku",
+  "provider": "claude-cli",
+  "n_candidates": 8,
+  "n_queries": 33,
+  "n_queries_sent": 33,
+  "n_calls": 99,
+  "input_tokens": 121089,
+  "chars_per_input_token": 2.6,
+  "output_tokens_per_call": 150,
+  "output_tokens": 14850,
+  "expected_usd": null
+}

@@ -1,0 +1,22 @@
+usage: dokimi repo hits judge [-h] --judge PROVIDER/MODEL [--labels FILE]
+                              [--max-usd X] [--dry-run] [--json]
+                              batch_dir
+
+positional arguments:
+  batch_dir             <out>/<batch> of `repo run`
+
+options:
+  -h, --help            show this help message and exit
+  --judge PROVIDER/MODEL
+                        The judge; refused when it runs the model of any
+                        answer of the batch
+  --labels FILE         A `repo hits sheet` file with `label` filled in:
+                        report agreement and Cohen's kappa per arm and answer
+                        model between the person and the judge
+  --max-usd X           Start no new judge call once this much has been spent
+                        (exit 3 if a cell was left); after a judge reply with
+                        no known price no further call starts, since the cap
+                        cannot be enforced (drop --max-usd to run unmetered)
+  --dry-run             Count the pairs and estimate the cost at list price;
+                        make no call
+  --json                Print cli_output.v1 on stdout (the summary under data)

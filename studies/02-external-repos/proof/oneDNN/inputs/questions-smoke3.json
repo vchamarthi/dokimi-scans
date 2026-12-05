@@ -1,0 +1,67 @@
+{
+  "schema_version": "questions.v2",
+  "product": "oneDNN deep learning primitives library",
+  "generated_at": "2026-12-02T18:28:49.845137Z",
+  "model": "sonnet",
+  "provider": "claude-cli",
+  "total_questions": 3,
+  "questions": [
+    {
+      "question": "On Intel CPUs without native avx512_core_fp16 support, how does oneDNN's f16 data type behavior in matmul and convolution primitives differ from bf16 in terms of compute path (native vs. up-conversion to f32), accumulation data type, and the need for reorders when mixing f16 weights with f32 activations?",
+      "personas": [
+        "framework_dev"
+      ],
+      "difficulty": "advanced",
+      "topics": [
+        "|\n| f16       |"
+      ],
+      "metadata": {
+        "generated_for_persona": "Framework developer",
+        "model": "sonnet",
+        "provider": "claude-cli"
+      },
+      "id": "q_002",
+      "provenance": {
+        "source": "generated:dokimi-questions-persona@0.2.0"
+      }
+    },
+    {
+      "question": "When I create a matmul primitive descriptor with f4_e2m1 weights (or a reorder from f32 to f4_e2m1) on an Intel CPU, I get an unimplemented status from primitive descriptor creation; which data type combinations, memory formats, and scale/attribute settings are required for f4_e2m1 to be supported, and why would oneDNN return dnnl_unimplemented instead of falling back to a reference implementation?",
+      "personas": [
+        "framework_dev"
+      ],
+      "difficulty": "advanced",
+      "topics": [
+        "|          |\n| f4\\_e2m1  |"
+      ],
+      "metadata": {
+        "generated_for_persona": "Framework developer",
+        "model": "sonnet",
+        "provider": "claude-cli"
+      },
+      "id": "q_003",
+      "provenance": {
+        "source": "generated:dokimi-questions-persona@0.2.0"
+      }
+    },
+    {
+      "question": "Why does oneDNN's int8 convolution primitive require the weights memory descriptor to use format_tag::any at primitive descriptor creation, and when does this cause an extra reorder of weights that a framework should cache rather than perform on every execution?",
+      "personas": [
+        "framework_dev"
+      ],
+      "difficulty": "advanced",
+      "topics": [
+        "(2)    |          |\n| u2        |"
+      ],
+      "metadata": {
+        "generated_for_persona": "Framework developer",
+        "model": "sonnet",
+        "provider": "claude-cli"
+      },
+      "id": "q_004",
+      "provenance": {
+        "source": "generated:dokimi-questions-persona@0.2.0"
+      }
+    }
+  ]
+}

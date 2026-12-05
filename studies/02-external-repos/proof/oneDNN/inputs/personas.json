@@ -1,0 +1,4 @@
+{"schema_version":"personas.v1","product":"oneDNN deep learning primitives library","generated_at":"2026-12-02T00:00:00Z","model":"hand-written","provider":"none",
+"personas":[
+{"id":"framework_dev","name":"Framework developer","description":"Integrates oneDNN primitives into a deep learning framework on Intel CPUs.","skill_level":"advanced","concerns":["memory formats and reorders","data types and int8 quantization","primitive creation cost"],"typical_questions":["When should I let oneDNN pick the memory format with format_tag::any?"]},
+{"id":"perf_engineer","name":"Performance engineer","description":"Profiles and tunes inference workloads that call oneDNN on Xeon servers.","skill_level":"intermediate","concerns":["verbose output","ISA dispatch control","threading settings and profilers"],"typical_questions":["How do I see which kernel oneDNN picked for a convolution?"]}]}

@@ -1,0 +1,12 @@
+NOTE: 34% of this artifact's words are in 1 bundled files that will not be measured; pass --include-resources to measure them
+Tier `triage`: classify_content=False, confirm_carriers=False, max_atoms=25, paraphrases=0, reversals=False, shorten_artifact=False, verify_faithfulness=False
+  forfeits: `added` is a rate over the sample of extracted atoms the cap kept, not over every atom: usable as a sign, not as a figure, and not comparable with another artifact's; pass --all-atoms for the full sweep
+  forfeits: atoms are not checked against the spans they were extracted from, so `faithfulness` is empty and distortion is unbounded
+  forfeits: no shortening candidates are scored, so nothing here says what could be cut
+  forfeits: no paraphrase probe, so a `redundant` verdict is unprotected against the model matching the artifact's own wording
+  forfeits: no reversal probe, so planted-inversion resistance is unmeasured
+  forfeits: atoms are not checked against the spans cited for them, so no span colour is confirmed
+  forfeits: content categories are not judged, so `harmful_conflicting` is unmeasured -- the one category that can make an artifact worse than nothing
+The USD estimate is unavailable: no list price in the litellm price map for answerer (haiku), extractor (sonnet), judge (sonnet)
+Estimate only, nothing was measured. ~4 calls per paired probe is the measured shape; batch sizes and retries move the real figure.
+expected_usd prices the calls by role at list prices, from a token profile fitted on measured runs: a longer artifact or longer answers cost more, and a model with no price gives null. Pass --max-usd to stop the run at a dollar figure.

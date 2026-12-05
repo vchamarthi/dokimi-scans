@@ -1,0 +1,29 @@
+claude-code 2.1.333  model=haiku  cost=$0.0223
+  [0] cwd=.
+  [1] cwd=.github
+  [2] cwd=_vendored
+  [3] cwd=benchmarks
+  [4] cwd=conda-recipe
+  [5] cwd=mkl_umath
+  [6] cwd=mkl_umath/src
+  [7] cwd=mkl_umath/tests
+  [8] read=.github
+  [9] read=_vendored
+  [10] read=benchmarks
+  [11] read=conda-recipe
+  [12] read=mkl_umath
+  [13] read=mkl_umath/src
+  [14] read=mkl_umath/tests
+                                  0  1  2  3  4  5  6  7  8  9 10 11 12 13 14
+.github/AGENTS.md                 .  L  .  .  .  .  .  .  L  .  .  .  .  .  .
+.github/copilot-instructions.md   .  .  .  .  .  .  .  .  .  .  .  .  .  .  .
+AGENTS.md                         L  L  L  T  T  L  L  L  L  L  L  L  L  L  L
+_vendored/AGENTS.md               .  .  L  .  .  .  .  .  .  L  .  .  .  .  .
+benchmarks/AGENTS.md              .  .  .  T  .  .  .  .  .  .  L  .  .  .  .
+conda-recipe/AGENTS.md            .  .  .  .  L  .  .  .  .  .  .  L  .  .  .
+mkl_umath/AGENTS.md               .  .  .  .  .  L  L  L  .  .  .  .  L  L  L
+mkl_umath/src/AGENTS.md           .  .  .  .  .  .  L  .  .  .  .  .  .  L  .
+mkl_umath/tests/AGENTS.md         .  .  .  .  .  .  .  L  .  .  .  .  .  .  L
+L loaded  T truncated  F fetched (after a tool read)  . not loaded  E error
+warning: cwd=. answered with 15 words besides tokens; read its trace before trusting its not_loaded cells
+wrote <lab>/mkl_umath/runs/B1-reach-claude-haiku__20261201T221633Z/out/reach.json

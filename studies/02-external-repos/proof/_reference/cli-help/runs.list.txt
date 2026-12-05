@@ -1,0 +1,10 @@
+usage: dokimi runs list [-h] [--kind KIND] [--subject SUBJECT] [--json]
+
+options:
+  -h, --help         show this help message and exit
+  --kind KIND        Only artifacts of this kind (eval, arms, novelty, ...);
+                     repeatable
+  --subject SUBJECT  Only artifacts whose subject is exactly this (a product,
+                     a repo id, a skill ref)
+  --json             Print cli_output.v1 on stdout (the artifacts, the runs
+                     and the skip counts under data)

@@ -1,0 +1,3767 @@
+{
+  "schema_version": "cli_output.v1",
+  "kind": "catalog check",
+  "run_id": "20261202T223656Z-5cfaae74",
+  "status": "complete",
+  "verdict": "pass",
+  "reason": null,
+  "error": null,
+  "summary": {
+    "dokimi_version": "0.2.0",
+    "skills": {
+      "ok": 5,
+      "warn": 72,
+      "error": 0,
+      "skipped": 0
+    },
+    "tasks": 0
+  },
+  "subjects": [
+    {
+      "subject": "connect-recommend",
+      "verdict": "pass",
+      "findings": [
+        {
+          "level": "warn",
+          "code": "body-too-large",
+          "message": "SKILL.md body is 343 lines and about 5389 tokens (characters / 4); the limit is 500 lines or 5000 tokens. Move the detail into bundled files.",
+          "file": "providers/agent-plugins/plugin/skills/connect-recommend/SKILL.md"
+        },
+        {
+          "level": "warn",
+          "code": "duplicate",
+          "message": "SKILL.md is identical to skills/connect-recommend; the same skill is counted twice",
+          "file": "providers/agent-plugins/plugin/skills/connect-recommend/SKILL.md"
+        }
+      ]
+    },
+    {
+      "subject": "connect-required-verification-information",
+      "verdict": "pass",
+      "findings": [
+        {
+          "level": "warn",
+          "code": "body-too-large",
+          "message": "SKILL.md body is 405 lines and about 7063 tokens (characters / 4); the limit is 500 lines or 5000 tokens. Move the detail into bundled files.",
+          "file": "providers/agent-plugins/plugin/skills/connect-required-verification-information/SKILL.md"
+        },
+        {
+          "level": "warn",
+          "code": "duplicate",
+          "message": "SKILL.md is identical to skills/connect-required-verification-information; the same skill is counted twice",
+          "file": "providers/agent-plugins/plugin/skills/connect-required-verification-information/SKILL.md"
+        }
+      ]
+    },
+    {
+      "subject": "metronome",
+      "verdict": "pass",
+      "findings": [
+        {
+          "level": "warn",
+          "code": "duplicate",
+          "message": "SKILL.md is identical to skills/metronome; the same skill is counted twice",
+          "file": "providers/agent-plugins/plugin/skills/metronome/SKILL.md"
+        }
+      ]
+    },
+    {
+      "subject": "stripe-apps",
+      "verdict": "pass",
+      "findings": [
+        {
+          "level": "warn",
+          "code": "duplicate",
+          "message": "SKILL.md is identical to skills/stripe-apps; the same skill is counted twice",
+          "file": "providers/agent-plugins/plugin/skills/stripe-apps/SKILL.md"
+        }
+      ]
+    },
+    {
+      "subject": "stripe-best-practices",
+      "verdict": "pass",
+      "findings": [
+        {
+          "level": "warn",
+          "code": "duplicate",
+          "message": "SKILL.md is identical to skills/stripe-best-practices; the same skill is counted twice",
+          "file": "providers/agent-plugins/plugin/skills/stripe-best-practices/SKILL.md"
+        }
+      ]
+    },
+    {
+      "subject": "stripe-bfcm-dashboard",
+      "verdict": "pass",
+      "findings": [
+        {
+          "level": "warn",
+          "code": "install-unpinned",
+          "message": "1 install name no version (npm @stripe/charts); pin each as `pkg==1.2.3` (pip) or `pkg@1.2.3` (npm)",
+          "file": "providers/agent-plugins/plugin/skills/stripe-bfcm-dashboard/SKILL.md"
+        },
+        {
+          "level": "warn",
+          "code": "duplicate",
+          "message": "SKILL.md is identical to skills/stripe-bfcm-dashboard; the same skill is counted twice",
+          "file": "providers/agent-plugins/plugin/skills/stripe-bfcm-dashboard/SKILL.md"
+        }
+      ]
+    },
+    {
+      "subject": "stripe-directory",
+      "verdict": "pass",
+      "findings": [
+        {
+          "level": "warn",
+          "code": "pipe-to-shell",
+          "message": "a download is piped into a shell or interpreter in SKILL.md (line 55); save the file, read it, then run it",
+          "file": "providers/agent-plugins/plugin/skills/stripe-directory/SKILL.md"
+        },
+        {
+          "level": "warn",
+          "code": "description-no-when",
+          "message": "no recognized trigger phrase (e.g. 'use when ...'); check whether the description makes clear when to choose this skill",
+          "file": "providers/agent-plugins/plugin/skills/stripe-directory/SKILL.md"
+        },
+        {
+          "level": "warn",
+          "code": "duplicate",
+          "message": "SKILL.md is identical to skills/stripe-directory; the same skill is counted twice",
+          "file": "providers/agent-plugins/plugin/skills/stripe-directory/SKILL.md"
+        }
+      ]
+    },
+    {
+      "subject": "stripe-docs",
+      "verdict": "pass",
+      "findings": [
+        {
+          "level": "warn",
+          "code": "duplicate",
+          "message": "SKILL.md is identical to skills/stripe-docs; the same skill is counted twice",
+          "file": "providers/agent-plugins/plugin/skills/stripe-docs/SKILL.md"
+        }
+      ]
+    },
+    {
+      "subject": "stripe-implementation-planner",
+      "verdict": "pass",
+      "findings": [
+        {
+          "level": "warn",
+          "code": "install-unpinned",
+          "message": "1 install name no version (npm @stripe/cli); pin each as `pkg==1.2.3` (pip) or `pkg@1.2.3` (npm)",
+          "file": "providers/agent-plugins/plugin/skills/stripe-implementation-planner/SKILL.md"
+        },
+        {
+          "level": "warn",
+          "code": "duplicate",
+          "message": "SKILL.md is identical to skills/stripe-implementation-planner; the same skill is counted twice",
+          "file": "providers/agent-plugins/plugin/skills/stripe-implementation-planner/SKILL.md"
+        }
+      ]
+    },
+    {
+      "subject": "stripe-pay",
+      "verdict": "pass",
+      "findings": [
+        {
+          "level": "warn",
+          "code": "duplicate",
+          "message": "SKILL.md is identical to skills/stripe-pay; the same skill is counted twice",
+          "file": "providers/agent-plugins/plugin/skills/stripe-pay/SKILL.md"
+        }
+      ]
+    },
+    {
+      "subject": "stripe-projects",
+      "verdict": "pass",
+      "findings": [
+        {
+          "level": "warn",
+          "code": "pipe-to-shell",
+          "message": "a download is piped into a shell or interpreter in SKILL.md (line 65); save the file, read it, then run it",
+          "file": "providers/agent-plugins/plugin/skills/stripe-projects/SKILL.md"
+        },
+        {
+          "level": "warn",
+          "code": "duplicate",
+          "message": "SKILL.md is identical to skills/stripe-projects; the same skill is counted twice",
+          "file": "providers/agent-plugins/plugin/skills/stripe-projects/SKILL.md"
+        }
+      ]
+    },
+    {
+      "subject": "connect-recommend",
+      "verdict": "pass",
+      "findings": [
+        {
+          "level": "warn",
+          "code": "body-too-large",
+          "message": "SKILL.md body is 343 lines and about 5389 tokens (characters / 4); the limit is 500 lines or 5000 tokens. Move the detail into bundled files.",
+          "file": "providers/antigravity/plugin/skills/connect-recommend/SKILL.md"
+        },
+        {
+          "level": "warn",
+          "code": "duplicate",
+          "message": "SKILL.md is identical to skills/connect-recommend; the same skill is counted twice",
+          "file": "providers/antigravity/plugin/skills/connect-recommend/SKILL.md"
+        }
+      ]
+    },
+    {
+      "subject": "connect-required-verification-information",
+      "verdict": "pass",
+      "findings": [
+        {
+          "level": "warn",
+          "code": "body-too-large",
+          "message": "SKILL.md body is 405 lines and about 7063 tokens (characters / 4); the limit is 500 lines or 5000 tokens. Move the detail into bundled files.",
+          "file": "providers/antigravity/plugin/skills/connect-required-verification-information/SKILL.md"
+        },
+        {
+          "level": "warn",
+          "code": "duplicate",
+          "message": "SKILL.md is identical to skills/connect-required-verification-information; the same skill is counted twice",
+          "file": "providers/antigravity/plugin/skills/connect-required-verification-information/SKILL.md"
+        }
+      ]
+    },
+    {
+      "subject": "metronome",
+      "verdict": "pass",
+      "findings": [
+        {
+          "level": "warn",
+          "code": "duplicate",
+          "message": "SKILL.md is identical to skills/metronome; the same skill is counted twice",
+          "file": "providers/antigravity/plugin/skills/metronome/SKILL.md"
+        }
+      ]
+    },
+    {
+      "subject": "stripe-apps",
+      "verdict": "pass",
+      "findings": [
+        {
+          "level": "warn",
+          "code": "duplicate",
+          "message": "SKILL.md is identical to skills/stripe-apps; the same skill is counted twice",
+          "file": "providers/antigravity/plugin/skills/stripe-apps/SKILL.md"
+        }
+      ]
+    },
+    {
+      "subject": "stripe-best-practices",
+      "verdict": "pass",
+      "findings": [
+        {
+          "level": "warn",
+          "code": "duplicate",
+          "message": "SKILL.md is identical to skills/stripe-best-practices; the same skill is counted twice",
+          "file": "providers/antigravity/plugin/skills/stripe-best-practices/SKILL.md"
+        }
+      ]
+    },
+    {
+      "subject": "stripe-bfcm-dashboard",
+      "verdict": "pass",
+      "findings": [
+        {
+          "level": "warn",
+          "code": "install-unpinned",
+          "message": "1 install name no version (npm @stripe/charts); pin each as `pkg==1.2.3` (pip) or `pkg@1.2.3` (npm)",
+          "file": "providers/antigravity/plugin/skills/stripe-bfcm-dashboard/SKILL.md"
+        },
+        {
+          "level": "warn",
+          "code": "duplicate",
+          "message": "SKILL.md is identical to skills/stripe-bfcm-dashboard; the same skill is counted twice",
+          "file": "providers/antigravity/plugin/skills/stripe-bfcm-dashboard/SKILL.md"
+        }
+      ]
+    },
+    {
+      "subject": "stripe-directory",
+      "verdict": "pass",
+      "findings": [
+        {
+          "level": "warn",
+          "code": "pipe-to-shell",
+          "message": "a download is piped into a shell or interpreter in SKILL.md (line 55); save the file, read it, then run it",
+          "file": "providers/antigravity/plugin/skills/stripe-directory/SKILL.md"
+        },
+        {
+          "level": "warn",
+          "code": "description-no-when",
+          "message": "no recognized trigger phrase (e.g. 'use when ...'); check whether the description makes clear when to choose this skill",
+          "file": "providers/antigravity/plugin/skills/stripe-directory/SKILL.md"
+        },
+        {
+          "level": "warn",
+          "code": "duplicate",
+          "message": "SKILL.md is identical to skills/stripe-directory; the same skill is counted twice",
+          "file": "providers/antigravity/plugin/skills/stripe-directory/SKILL.md"
+        }
+      ]
+    },
+    {
+      "subject": "stripe-docs",
+      "verdict": "pass",
+      "findings": [
+        {
+          "level": "warn",
+          "code": "duplicate",
+          "message": "SKILL.md is identical to skills/stripe-docs; the same skill is counted twice",
+          "file": "providers/antigravity/plugin/skills/stripe-docs/SKILL.md"
+        }
+      ]
+    },
+    {
+      "subject": "stripe-implementation-planner",
+      "verdict": "pass",
+      "findings": [
+        {
+          "level": "warn",
+          "code": "install-unpinned",
+          "message": "1 install name no version (npm @stripe/cli); pin each as `pkg==1.2.3` (pip) or `pkg@1.2.3` (npm)",
+          "file": "providers/antigravity/plugin/skills/stripe-implementation-planner/SKILL.md"
+        },
+        {
+          "level": "warn",
+          "code": "duplicate",
+          "message": "SKILL.md is identical to skills/stripe-implementation-planner; the same skill is counted twice",
+          "file": "providers/antigravity/plugin/skills/stripe-implementation-planner/SKILL.md"
+        }
+      ]
+    },
+    {
+      "subject": "stripe-pay",
+      "verdict": "pass",
+      "findings": [
+        {
+          "level": "warn",
+          "code": "duplicate",
+          "message": "SKILL.md is identical to skills/stripe-pay; the same skill is counted twice",
+          "file": "providers/antigravity/plugin/skills/stripe-pay/SKILL.md"
+        }
+      ]
+    },
+    {
+      "subject": "stripe-projects",
+      "verdict": "pass",
+      "findings": [
+        {
+          "level": "warn",
+          "code": "pipe-to-shell",
+          "message": "a download is piped into a shell or interpreter in SKILL.md (line 65); save the file, read it, then run it",
+          "file": "providers/antigravity/plugin/skills/stripe-projects/SKILL.md"
+        },
+        {
+          "level": "warn",
+          "code": "duplicate",
+          "message": "SKILL.md is identical to skills/stripe-projects; the same skill is counted twice",
+          "file": "providers/antigravity/plugin/skills/stripe-projects/SKILL.md"
+        }
+      ]
+    },
+    {
+      "subject": "connect-recommend",
+      "verdict": "pass",
+      "findings": [
+        {
+          "level": "warn",
+          "code": "body-too-large",
+          "message": "SKILL.md body is 343 lines and about 5389 tokens (characters / 4); the limit is 500 lines or 5000 tokens. Move the detail into bundled files.",
+          "file": "providers/claude/plugin/skills/connect-recommend/SKILL.md"
+        },
+        {
+          "level": "warn",
+          "code": "duplicate",
+          "message": "SKILL.md is identical to skills/connect-recommend; the same skill is counted twice",
+          "file": "providers/claude/plugin/skills/connect-recommend/SKILL.md"
+        }
+      ]
+    },
+    {
+      "subject": "connect-required-verification-information",
+      "verdict": "pass",
+      "findings": [
+        {
+          "level": "warn",
+          "code": "body-too-large",
+          "message": "SKILL.md body is 405 lines and about 7063 tokens (characters / 4); the limit is 500 lines or 5000 tokens. Move the detail into bundled files.",
+          "file": "providers/claude/plugin/skills/connect-required-verification-information/SKILL.md"
+        },
+        {
+          "level": "warn",
+          "code": "duplicate",
+          "message": "SKILL.md is identical to skills/connect-required-verification-information; the same skill is counted twice",
+          "file": "providers/claude/plugin/skills/connect-required-verification-information/SKILL.md"
+        }
+      ]
+    },
+    {
+      "subject": "metronome",
+      "verdict": "pass",
+      "findings": [
+        {
+          "level": "warn",
+          "code": "duplicate",
+          "message": "SKILL.md is identical to skills/metronome; the same skill is counted twice",
+          "file": "providers/claude/plugin/skills/metronome/SKILL.md"
+        }
+      ]
+    },
+    {
+      "subject": "stripe-apps",
+      "verdict": "pass",
+      "findings": [
+        {
+          "level": "warn",
+          "code": "duplicate",
+          "message": "SKILL.md is identical to skills/stripe-apps; the same skill is counted twice",
+          "file": "providers/claude/plugin/skills/stripe-apps/SKILL.md"
+        }
+      ]
+    },
+    {
+      "subject": "stripe-best-practices",
+      "verdict": "pass",
+      "findings": [
+        {
+          "level": "warn",
+          "code": "duplicate",
+          "message": "SKILL.md is identical to skills/stripe-best-practices; the same skill is counted twice",
+          "file": "providers/claude/plugin/skills/stripe-best-practices/SKILL.md"
+        }
+      ]
+    },
+    {
+      "subject": "stripe-bfcm-dashboard",
+      "verdict": "pass",
+      "findings": [
+        {
+          "level": "warn",
+          "code": "install-unpinned",
+          "message": "1 install name no version (npm @stripe/charts); pin each as `pkg==1.2.3` (pip) or `pkg@1.2.3` (npm)",
+          "file": "providers/claude/plugin/skills/stripe-bfcm-dashboard/SKILL.md"
+        },
+        {
+          "level": "warn",
+          "code": "duplicate",
+          "message": "SKILL.md is identical to skills/stripe-bfcm-dashboard; the same skill is counted twice",
+          "file": "providers/claude/plugin/skills/stripe-bfcm-dashboard/SKILL.md"
+        }
+      ]
+    },
+    {
+      "subject": "stripe-directory",
+      "verdict": "pass",
+      "findings": [
+        {
+          "level": "warn",
+          "code": "pipe-to-shell",
+          "message": "a download is piped into a shell or interpreter in SKILL.md (line 55); save the file, read it, then run it",
+          "file": "providers/claude/plugin/skills/stripe-directory/SKILL.md"
+        },
+        {
+          "level": "warn",
+          "code": "description-no-when",
+          "message": "no recognized trigger phrase (e.g. 'use when ...'); check whether the description makes clear when to choose this skill",
+          "file": "providers/claude/plugin/skills/stripe-directory/SKILL.md"
+        },
+        {
+          "level": "warn",
+          "code": "duplicate",
+          "message": "SKILL.md is identical to skills/stripe-directory; the same skill is counted twice",
+          "file": "providers/claude/plugin/skills/stripe-directory/SKILL.md"
+        }
+      ]
+    },
+    {
+      "subject": "stripe-docs",
+      "verdict": "pass",
+      "findings": [
+        {
+          "level": "warn",
+          "code": "duplicate",
+          "message": "SKILL.md is identical to skills/stripe-docs; the same skill is counted twice",
+          "file": "providers/claude/plugin/skills/stripe-docs/SKILL.md"
+        }
+      ]
+    },
+    {
+      "subject": "stripe-implementation-planner",
+      "verdict": "pass",
+      "findings": [
+        {
+          "level": "warn",
+          "code": "install-unpinned",
+          "message": "1 install name no version (npm @stripe/cli); pin each as `pkg==1.2.3` (pip) or `pkg@1.2.3` (npm)",
+          "file": "providers/claude/plugin/skills/stripe-implementation-planner/SKILL.md"
+        },
+        {
+          "level": "warn",
+          "code": "duplicate",
+          "message": "SKILL.md is identical to skills/stripe-implementation-planner; the same skill is counted twice",
+          "file": "providers/claude/plugin/skills/stripe-implementation-planner/SKILL.md"
+        }
+      ]
+    },
+    {
+      "subject": "stripe-pay",
+      "verdict": "pass",
+      "findings": [
+        {
+          "level": "warn",
+          "code": "duplicate",
+          "message": "SKILL.md is identical to skills/stripe-pay; the same skill is counted twice",
+          "file": "providers/claude/plugin/skills/stripe-pay/SKILL.md"
+        }
+      ]
+    },
+    {
+      "subject": "stripe-projects",
+      "verdict": "pass",
+      "findings": [
+        {
+          "level": "warn",
+          "code": "pipe-to-shell",
+          "message": "a download is piped into a shell or interpreter in SKILL.md (line 65); save the file, read it, then run it",
+          "file": "providers/claude/plugin/skills/stripe-projects/SKILL.md"
+        },
+        {
+          "level": "warn",
+          "code": "duplicate",
+          "message": "SKILL.md is identical to skills/stripe-projects; the same skill is counted twice",
+          "file": "providers/claude/plugin/skills/stripe-projects/SKILL.md"
+        }
+      ]
+    },
+    {
+      "subject": "connect-recommend",
+      "verdict": "pass",
+      "findings": [
+        {
+          "level": "warn",
+          "code": "body-too-large",
+          "message": "SKILL.md body is 343 lines and about 5389 tokens (characters / 4); the limit is 500 lines or 5000 tokens. Move the detail into bundled files.",
+          "file": "providers/cursor/plugin/skills/connect-recommend/SKILL.md"
+        },
+        {
+          "level": "warn",
+          "code": "duplicate",
+          "message": "SKILL.md is identical to skills/connect-recommend; the same skill is counted twice",
+          "file": "providers/cursor/plugin/skills/connect-recommend/SKILL.md"
+        }
+      ]
+    },
+    {
+      "subject": "connect-required-verification-information",
+      "verdict": "pass",
+      "findings": [
+        {
+          "level": "warn",
+          "code": "body-too-large",
+          "message": "SKILL.md body is 405 lines and about 7063 tokens (characters / 4); the limit is 500 lines or 5000 tokens. Move the detail into bundled files.",
+          "file": "providers/cursor/plugin/skills/connect-required-verification-information/SKILL.md"
+        },
+        {
+          "level": "warn",
+          "code": "duplicate",
+          "message": "SKILL.md is identical to skills/connect-required-verification-information; the same skill is counted twice",
+          "file": "providers/cursor/plugin/skills/connect-required-verification-information/SKILL.md"
+        }
+      ]
+    },
+    {
+      "subject": "metronome",
+      "verdict": "pass",
+      "findings": [
+        {
+          "level": "warn",
+          "code": "duplicate",
+          "message": "SKILL.md is identical to skills/metronome; the same skill is counted twice",
+          "file": "providers/cursor/plugin/skills/metronome/SKILL.md"
+        }
+      ]
+    },
+    {
+      "subject": "stripe-apps",
+      "verdict": "pass",
+      "findings": [
+        {
+          "level": "warn",
+          "code": "duplicate",
+          "message": "SKILL.md is identical to skills/stripe-apps; the same skill is counted twice",
+          "file": "providers/cursor/plugin/skills/stripe-apps/SKILL.md"
+        }
+      ]
+    },
+    {
+      "subject": "stripe-best-practices",
+      "verdict": "pass",
+      "findings": [
+        {
+          "level": "warn",
+          "code": "duplicate",
+          "message": "SKILL.md is identical to skills/stripe-best-practices; the same skill is counted twice",
+          "file": "providers/cursor/plugin/skills/stripe-best-practices/SKILL.md"
+        }
+      ]
+    },
+    {
+      "subject": "stripe-bfcm-dashboard",
+      "verdict": "pass",
+      "findings": [
+        {
+          "level": "warn",
+          "code": "install-unpinned",
+          "message": "1 install name no version (npm @stripe/charts); pin each as `pkg==1.2.3` (pip) or `pkg@1.2.3` (npm)",
+          "file": "providers/cursor/plugin/skills/stripe-bfcm-dashboard/SKILL.md"
+        },
+        {
+          "level": "warn",
+          "code": "duplicate",
+          "message": "SKILL.md is identical to skills/stripe-bfcm-dashboard; the same skill is counted twice",
+          "file": "providers/cursor/plugin/skills/stripe-bfcm-dashboard/SKILL.md"
+        }
+      ]
+    },
+    {
+      "subject": "stripe-directory",
+      "verdict": "pass",
+      "findings": [
+        {
+          "level": "warn",
+          "code": "pipe-to-shell",
+          "message": "a download is piped into a shell or interpreter in SKILL.md (line 55); save the file, read it, then run it",
+          "file": "providers/cursor/plugin/skills/stripe-directory/SKILL.md"
+        },
+        {
+          "level": "warn",
+          "code": "description-no-when",
+          "message": "no recognized trigger phrase (e.g. 'use when ...'); check whether the description makes clear when to choose this skill",
+          "file": "providers/cursor/plugin/skills/stripe-directory/SKILL.md"
+        },
+        {
+          "level": "warn",
+          "code": "duplicate",
+          "message": "SKILL.md is identical to skills/stripe-directory; the same skill is counted twice",
+          "file": "providers/cursor/plugin/skills/stripe-directory/SKILL.md"
+        }
+      ]
+    },
+    {
+      "subject": "stripe-docs",
+      "verdict": "pass",
+      "findings": [
+        {
+          "level": "warn",
+          "code": "duplicate",
+          "message": "SKILL.md is identical to skills/stripe-docs; the same skill is counted twice",
+          "file": "providers/cursor/plugin/skills/stripe-docs/SKILL.md"
+        }
+      ]
+    },
+    {
+      "subject": "stripe-implementation-planner",
+      "verdict": "pass",
+      "findings": [
+        {
+          "level": "warn",
+          "code": "install-unpinned",
+          "message": "1 install name no version (npm @stripe/cli); pin each as `pkg==1.2.3` (pip) or `pkg@1.2.3` (npm)",
+          "file": "providers/cursor/plugin/skills/stripe-implementation-planner/SKILL.md"
+        },
+        {
+          "level": "warn",
+          "code": "duplicate",
+          "message": "SKILL.md is identical to skills/stripe-implementation-planner; the same skill is counted twice",
+          "file": "providers/cursor/plugin/skills/stripe-implementation-planner/SKILL.md"
+        }
+      ]
+    },
+    {
+      "subject": "stripe-pay",
+      "verdict": "pass",
+      "findings": [
+        {
+          "level": "warn",
+          "code": "duplicate",
+          "message": "SKILL.md is identical to skills/stripe-pay; the same skill is counted twice",
+          "file": "providers/cursor/plugin/skills/stripe-pay/SKILL.md"
+        }
+      ]
+    },
+    {
+      "subject": "stripe-projects",
+      "verdict": "pass",
+      "findings": [
+        {
+          "level": "warn",
+          "code": "pipe-to-shell",
+          "message": "a download is piped into a shell or interpreter in SKILL.md (line 65); save the file, read it, then run it",
+          "file": "providers/cursor/plugin/skills/stripe-projects/SKILL.md"
+        },
+        {
+          "level": "warn",
+          "code": "duplicate",
+          "message": "SKILL.md is identical to skills/stripe-projects; the same skill is counted twice",
+          "file": "providers/cursor/plugin/skills/stripe-projects/SKILL.md"
+        }
+      ]
+    },
+    {
+      "subject": "connect-recommend",
+      "verdict": "pass",
+      "findings": [
+        {
+          "level": "warn",
+          "code": "body-too-large",
+          "message": "SKILL.md body is 343 lines and about 5389 tokens (characters / 4); the limit is 500 lines or 5000 tokens. Move the detail into bundled files.",
+          "file": "providers/gemini/plugin/skills/connect-recommend/SKILL.md"
+        },
+        {
+          "level": "warn",
+          "code": "duplicate",
+          "message": "SKILL.md is identical to skills/connect-recommend; the same skill is counted twice",
+          "file": "providers/gemini/plugin/skills/connect-recommend/SKILL.md"
+        }
+      ]
+    },
+    {
+      "subject": "connect-required-verification-information",
+      "verdict": "pass",
+      "findings": [
+        {
+          "level": "warn",
+          "code": "body-too-large",
+          "message": "SKILL.md body is 405 lines and about 7063 tokens (characters / 4); the limit is 500 lines or 5000 tokens. Move the detail into bundled files.",
+          "file": "providers/gemini/plugin/skills/connect-required-verification-information/SKILL.md"
+        },
+        {
+          "level": "warn",
+          "code": "duplicate",
+          "message": "SKILL.md is identical to skills/connect-required-verification-information; the same skill is counted twice",
+          "file": "providers/gemini/plugin/skills/connect-required-verification-information/SKILL.md"
+        }
+      ]
+    },
+    {
+      "subject": "metronome",
+      "verdict": "pass",
+      "findings": [
+        {
+          "level": "warn",
+          "code": "duplicate",
+          "message": "SKILL.md is identical to skills/metronome; the same skill is counted twice",
+          "file": "providers/gemini/plugin/skills/metronome/SKILL.md"
+        }
+      ]
+    },
+    {
+      "subject": "stripe-apps",
+      "verdict": "pass",
+      "findings": [
+        {
+          "level": "warn",
+          "code": "duplicate",
+          "message": "SKILL.md is identical to skills/stripe-apps; the same skill is counted twice",
+          "file": "providers/gemini/plugin/skills/stripe-apps/SKILL.md"
+        }
+      ]
+    },
+    {
+      "subject": "stripe-best-practices",
+      "verdict": "pass",
+      "findings": [
+        {
+          "level": "warn",
+          "code": "duplicate",
+          "message": "SKILL.md is identical to skills/stripe-best-practices; the same skill is counted twice",
+          "file": "providers/gemini/plugin/skills/stripe-best-practices/SKILL.md"
+        }
+      ]
+    },
+    {
+      "subject": "stripe-bfcm-dashboard",
+      "verdict": "pass",
+      "findings": [
+        {
+          "level": "warn",
+          "code": "install-unpinned",
+          "message": "1 install name no version (npm @stripe/charts); pin each as `pkg==1.2.3` (pip) or `pkg@1.2.3` (npm)",
+          "file": "providers/gemini/plugin/skills/stripe-bfcm-dashboard/SKILL.md"
+        },
+        {
+          "level": "warn",
+          "code": "duplicate",
+          "message": "SKILL.md is identical to skills/stripe-bfcm-dashboard; the same skill is counted twice",
+          "file": "providers/gemini/plugin/skills/stripe-bfcm-dashboard/SKILL.md"
+        }
+      ]
+    },
+    {
+      "subject": "stripe-directory",
+      "verdict": "pass",
+      "findings": [
+        {
+          "level": "warn",
+          "code": "pipe-to-shell",
+          "message": "a download is piped into a shell or interpreter in SKILL.md (line 55); save the file, read it, then run it",
+          "file": "providers/gemini/plugin/skills/stripe-directory/SKILL.md"
+        },
+        {
+          "level": "warn",
+          "code": "description-no-when",
+          "message": "no recognized trigger phrase (e.g. 'use when ...'); check whether the description makes clear when to choose this skill",
+          "file": "providers/gemini/plugin/skills/stripe-directory/SKILL.md"
+        },
+        {
+          "level": "warn",
+          "code": "duplicate",
+          "message": "SKILL.md is identical to skills/stripe-directory; the same skill is counted twice",
+          "file": "providers/gemini/plugin/skills/stripe-directory/SKILL.md"
+        }
+      ]
+    },
+    {
+      "subject": "stripe-docs",
+      "verdict": "pass",
+      "findings": [
+        {
+          "level": "warn",
+          "code": "duplicate",
+          "message": "SKILL.md is identical to skills/stripe-docs; the same skill is counted twice",
+          "file": "providers/gemini/plugin/skills/stripe-docs/SKILL.md"
+        }
+      ]
+    },
+    {
+      "subject": "stripe-implementation-planner",
+      "verdict": "pass",
+      "findings": [
+        {
+          "level": "warn",
+          "code": "install-unpinned",
+          "message": "1 install name no version (npm @stripe/cli); pin each as `pkg==1.2.3` (pip) or `pkg@1.2.3` (npm)",
+          "file": "providers/gemini/plugin/skills/stripe-implementation-planner/SKILL.md"
+        },
+        {
+          "level": "warn",
+          "code": "duplicate",
+          "message": "SKILL.md is identical to skills/stripe-implementation-planner; the same skill is counted twice",
+          "file": "providers/gemini/plugin/skills/stripe-implementation-planner/SKILL.md"
+        }
+      ]
+    },
+    {
+      "subject": "stripe-pay",
+      "verdict": "pass",
+      "findings": [
+        {
+          "level": "warn",
+          "code": "duplicate",
+          "message": "SKILL.md is identical to skills/stripe-pay; the same skill is counted twice",
+          "file": "providers/gemini/plugin/skills/stripe-pay/SKILL.md"
+        }
+      ]
+    },
+    {
+      "subject": "stripe-projects",
+      "verdict": "pass",
+      "findings": [
+        {
+          "level": "warn",
+          "code": "pipe-to-shell",
+          "message": "a download is piped into a shell or interpreter in SKILL.md (line 65); save the file, read it, then run it",
+          "file": "providers/gemini/plugin/skills/stripe-projects/SKILL.md"
+        },
+        {
+          "level": "warn",
+          "code": "duplicate",
+          "message": "SKILL.md is identical to skills/stripe-projects; the same skill is counted twice",
+          "file": "providers/gemini/plugin/skills/stripe-projects/SKILL.md"
+        }
+      ]
+    },
+    {
+      "subject": "connect-recommend",
+      "verdict": "pass",
+      "findings": [
+        {
+          "level": "warn",
+          "code": "body-too-large",
+          "message": "SKILL.md body is 343 lines and about 5389 tokens (characters / 4); the limit is 500 lines or 5000 tokens. Move the detail into bundled files.",
+          "file": "providers/grok/plugin/skills/connect-recommend/SKILL.md"
+        },
+        {
+          "level": "warn",
+          "code": "duplicate",
+          "message": "SKILL.md is identical to skills/connect-recommend; the same skill is counted twice",
+          "file": "providers/grok/plugin/skills/connect-recommend/SKILL.md"
+        }
+      ]
+    },
+    {
+      "subject": "connect-required-verification-information",
+      "verdict": "pass",
+      "findings": [
+        {
+          "level": "warn",
+          "code": "body-too-large",
+          "message": "SKILL.md body is 405 lines and about 7063 tokens (characters / 4); the limit is 500 lines or 5000 tokens. Move the detail into bundled files.",
+          "file": "providers/grok/plugin/skills/connect-required-verification-information/SKILL.md"
+        },
+        {
+          "level": "warn",
+          "code": "duplicate",
+          "message": "SKILL.md is identical to skills/connect-required-verification-information; the same skill is counted twice",
+          "file": "providers/grok/plugin/skills/connect-required-verification-information/SKILL.md"
+        }
+      ]
+    },
+    {
+      "subject": "metronome",
+      "verdict": "pass",
+      "findings": [
+        {
+          "level": "warn",
+          "code": "duplicate",
+          "message": "SKILL.md is identical to skills/metronome; the same skill is counted twice",
+          "file": "providers/grok/plugin/skills/metronome/SKILL.md"
+        }
+      ]
+    },
+    {
+      "subject": "stripe-apps",
+      "verdict": "pass",
+      "findings": [
+        {
+          "level": "warn",
+          "code": "duplicate",
+          "message": "SKILL.md is identical to skills/stripe-apps; the same skill is counted twice",
+          "file": "providers/grok/plugin/skills/stripe-apps/SKILL.md"
+        }
+      ]
+    },
+    {
+      "subject": "stripe-best-practices",
+      "verdict": "pass",
+      "findings": [
+        {
+          "level": "warn",
+          "code": "duplicate",
+          "message": "SKILL.md is identical to skills/stripe-best-practices; the same skill is counted twice",
+          "file": "providers/grok/plugin/skills/stripe-best-practices/SKILL.md"
+        }
+      ]
+    },
+    {
+      "subject": "stripe-bfcm-dashboard",
+      "verdict": "pass",
+      "findings": [
+        {
+          "level": "warn",
+          "code": "install-unpinned",
+          "message": "1 install name no version (npm @stripe/charts); pin each as `pkg==1.2.3` (pip) or `pkg@1.2.3` (npm)",
+          "file": "providers/grok/plugin/skills/stripe-bfcm-dashboard/SKILL.md"
+        },
+        {
+          "level": "warn",
+          "code": "duplicate",
+          "message": "SKILL.md is identical to skills/stripe-bfcm-dashboard; the same skill is counted twice",
+          "file": "providers/grok/plugin/skills/stripe-bfcm-dashboard/SKILL.md"
+        }
+      ]
+    },
+    {
+      "subject": "stripe-directory",
+      "verdict": "pass",
+      "findings": [
+        {
+          "level": "warn",
+          "code": "pipe-to-shell",
+          "message": "a download is piped into a shell or interpreter in SKILL.md (line 55); save the file, read it, then run it",
+          "file": "providers/grok/plugin/skills/stripe-directory/SKILL.md"
+        },
+        {
+          "level": "warn",
+          "code": "description-no-when",
+          "message": "no recognized trigger phrase (e.g. 'use when ...'); check whether the description makes clear when to choose this skill",
+          "file": "providers/grok/plugin/skills/stripe-directory/SKILL.md"
+        },
+        {
+          "level": "warn",
+          "code": "duplicate",
+          "message": "SKILL.md is identical to skills/stripe-directory; the same skill is counted twice",
+          "file": "providers/grok/plugin/skills/stripe-directory/SKILL.md"
+        }
+      ]
+    },
+    {
+      "subject": "stripe-docs",
+      "verdict": "pass",
+      "findings": [
+        {
+          "level": "warn",
+          "code": "duplicate",
+          "message": "SKILL.md is identical to skills/stripe-docs; the same skill is counted twice",
+          "file": "providers/grok/plugin/skills/stripe-docs/SKILL.md"
+        }
+      ]
+    },
+    {
+      "subject": "stripe-implementation-planner",
+      "verdict": "pass",
+      "findings": [
+        {
+          "level": "warn",
+          "code": "install-unpinned",
+          "message": "1 install name no version (npm @stripe/cli); pin each as `pkg==1.2.3` (pip) or `pkg@1.2.3` (npm)",
+          "file": "providers/grok/plugin/skills/stripe-implementation-planner/SKILL.md"
+        },
+        {
+          "level": "warn",
+          "code": "duplicate",
+          "message": "SKILL.md is identical to skills/stripe-implementation-planner; the same skill is counted twice",
+          "file": "providers/grok/plugin/skills/stripe-implementation-planner/SKILL.md"
+        }
+      ]
+    },
+    {
+      "subject": "stripe-pay",
+      "verdict": "pass",
+      "findings": [
+        {
+          "level": "warn",
+          "code": "duplicate",
+          "message": "SKILL.md is identical to skills/stripe-pay; the same skill is counted twice",
+          "file": "providers/grok/plugin/skills/stripe-pay/SKILL.md"
+        }
+      ]
+    },
+    {
+      "subject": "stripe-projects",
+      "verdict": "pass",
+      "findings": [
+        {
+          "level": "warn",
+          "code": "pipe-to-shell",
+          "message": "a download is piped into a shell or interpreter in SKILL.md (line 65); save the file, read it, then run it",
+          "file": "providers/grok/plugin/skills/stripe-projects/SKILL.md"
+        },
+        {
+          "level": "warn",
+          "code": "duplicate",
+          "message": "SKILL.md is identical to skills/stripe-projects; the same skill is counted twice",
+          "file": "providers/grok/plugin/skills/stripe-projects/SKILL.md"
+        }
+      ]
+    },
+    {
+      "subject": "connect-recommend",
+      "verdict": "pass",
+      "findings": [
+        {
+          "level": "warn",
+          "code": "body-too-large",
+          "message": "SKILL.md body is 343 lines and about 5389 tokens (characters / 4); the limit is 500 lines or 5000 tokens. Move the detail into bundled files.",
+          "file": "skills/connect-recommend/SKILL.md"
+        }
+      ]
+    },
+    {
+      "subject": "connect-required-verification-information",
+      "verdict": "pass",
+      "findings": [
+        {
+          "level": "warn",
+          "code": "body-too-large",
+          "message": "SKILL.md body is 405 lines and about 7063 tokens (characters / 4); the limit is 500 lines or 5000 tokens. Move the detail into bundled files.",
+          "file": "skills/connect-required-verification-information/SKILL.md"
+        }
+      ]
+    },
+    {
+      "subject": "metronome",
+      "verdict": "pass",
+      "findings": []
+    },
+    {
+      "subject": "stripe-apps",
+      "verdict": "pass",
+      "findings": []
+    },
+    {
+      "subject": "stripe-best-practices",
+      "verdict": "pass",
+      "findings": []
+    },
+    {
+      "subject": "stripe-bfcm-dashboard",
+      "verdict": "pass",
+      "findings": [
+        {
+          "level": "warn",
+          "code": "install-unpinned",
+          "message": "1 install name no version (npm @stripe/charts); pin each as `pkg==1.2.3` (pip) or `pkg@1.2.3` (npm)",
+          "file": "skills/stripe-bfcm-dashboard/SKILL.md"
+        }
+      ]
+    },
+    {
+      "subject": "stripe-directory",
+      "verdict": "pass",
+      "findings": [
+        {
+          "level": "warn",
+          "code": "pipe-to-shell",
+          "message": "a download is piped into a shell or interpreter in SKILL.md (line 55); save the file, read it, then run it",
+          "file": "skills/stripe-directory/SKILL.md"
+        },
+        {
+          "level": "warn",
+          "code": "description-no-when",
+          "message": "no recognized trigger phrase (e.g. 'use when ...'); check whether the description makes clear when to choose this skill",
+          "file": "skills/stripe-directory/SKILL.md"
+        }
+      ]
+    },
+    {
+      "subject": "stripe-docs",
+      "verdict": "pass",
+      "findings": []
+    },
+    {
+      "subject": "stripe-implementation-planner",
+      "verdict": "pass",
+      "findings": [
+        {
+          "level": "warn",
+          "code": "install-unpinned",
+          "message": "1 install name no version (npm @stripe/cli); pin each as `pkg==1.2.3` (pip) or `pkg@1.2.3` (npm)",
+          "file": "skills/stripe-implementation-planner/SKILL.md"
+        }
+      ]
+    },
+    {
+      "subject": "stripe-pay",
+      "verdict": "pass",
+      "findings": []
+    },
+    {
+      "subject": "stripe-projects",
+      "verdict": "pass",
+      "findings": [
+        {
+          "level": "warn",
+          "code": "pipe-to-shell",
+          "message": "a download is piped into a shell or interpreter in SKILL.md (line 65); save the file, read it, then run it",
+          "file": "skills/stripe-projects/SKILL.md"
+        }
+      ]
+    }
+  ],
+  "artifacts": null,
+  "cost": {
+    "spent_usd": 0.0,
+    "cap_usd": null,
+    "remaining_usd": null,
+    "estimate_kind": null,
+    "calls": 0,
+    "priced": null
+  },
+  "limits": [],
+  "next": [],
+  "data": {
+    "root": "/tmp/task5/stripe__ai",
+    "skills": [
+      {
+        "name": "connect-recommend",
+        "manifest_status": null,
+        "path": "/tmp/task5/stripe__ai/providers/agent-plugins/plugin/skills/connect-recommend",
+        "relpath": "providers/agent-plugins/plugin/skills/connect-recommend",
+        "nested_in": null,
+        "state": "warn",
+        "error": null,
+        "disable_model_invocation": false,
+        "content_sha256": "d6da822dc55b03fd163663c64ed2a0bfb8c317bc531842aed2942c5141079d91",
+        "skill_sha256": "d57114a15cad9679804592fc7673e92a13274cb8cfbb52f89259d05ba9af23de",
+        "dokimi_version": "0.2.0",
+        "duplicate_of": "skills/connect-recommend",
+        "listing_chars": 823,
+        "listing": {
+          "description": "Use this skill when the user asks about Stripe Connect configuration, charge patterns, Dashboard access, or how to get started with Connect, is building a marketplace, platform, multi-vendor store, gig platform, or subscription platform, needs to pay out sellers, vendors, or providers, mentions split payments, revenue sharing, multi-party payments, or similar payment distribution concepts, provides a company URL or business description for a recommendation, builds SaaS that routes money between parties (for example, POS, booking, invoicing \u2014 not operational SaaS without payment routing), asks about onboarding or KYC for merchants, sellers, and vendors, mentions connected account Dashboard or responsibility configurations, or asks about payment flows, white-label payments, or embedded payments.",
+          "source": "frontmatter",
+          "description_chars": 804,
+          "listing_chars": 821
+        },
+        "listing_name": "connect-recommend",
+        "ignored": [],
+        "findings": [
+          {
+            "level": "warn",
+            "code": "body-too-large",
+            "message": "SKILL.md body is 343 lines and about 5389 tokens (characters / 4); the limit is 500 lines or 5000 tokens. Move the detail into bundled files."
+          },
+          {
+            "level": "warn",
+            "code": "duplicate",
+            "message": "SKILL.md is identical to skills/connect-recommend; the same skill is counted twice"
+          }
+        ]
+      },
+      {
+        "name": "connect-required-verification-information",
+        "manifest_status": null,
+        "path": "/tmp/task5/stripe__ai/providers/agent-plugins/plugin/skills/connect-required-verification-information",
+        "relpath": "providers/agent-plugins/plugin/skills/connect-required-verification-information",
+        "nested_in": null,
+        "state": "warn",
+        "error": null,
+        "disable_model_invocation": false,
+        "content_sha256": "5cbe414a69857bc4572d02001ddae686c8931f9cb38418fa346ce1231f5060da",
+        "skill_sha256": "9447e1a4e9c5adb7af5806b89e2ee857779183d3a29af7c593f1be069f53aded",
+        "dokimi_version": "0.2.0",
+        "duplicate_of": "skills/connect-required-verification-information",
+        "listing_chars": 474,
+        "listing": {
+          "description": "Use this skill when the user asks what information a Stripe Connect connected account must provide for verification, onboarding, KYC, or account requirements; when they need to compare requirements between connected-account setups; or when they ask which verification fields, documents, or business details are required for a particular platform country, account country, business type, dashboard, service agreement, or capability.",
+          "source": "frontmatter",
+          "description_chars": 431,
+          "listing_chars": 472
+        },
+        "listing_name": "connect-required-verification-information",
+        "ignored": [],
+        "findings": [
+          {
+            "level": "warn",
+            "code": "body-too-large",
+            "message": "SKILL.md body is 405 lines and about 7063 tokens (characters / 4); the limit is 500 lines or 5000 tokens. Move the detail into bundled files."
+          },
+          {
+            "level": "warn",
+            "code": "duplicate",
+            "message": "SKILL.md is identical to skills/connect-required-verification-information; the same skill is counted twice"
+          }
+        ]
+      },
+      {
+        "name": "metronome",
+        "manifest_status": null,
+        "path": "/tmp/task5/stripe__ai/providers/agent-plugins/plugin/skills/metronome",
+        "relpath": "providers/agent-plugins/plugin/skills/metronome",
+        "nested_in": null,
+        "state": "warn",
+        "error": null,
+        "disable_model_invocation": false,
+        "content_sha256": "1aa0b126bd9eb301575aa17443d5ef50529852f534a7c1fa12ce5f3b6022a697",
+        "skill_sha256": "1397cc81a9e480d5c84e40b6e93575112ffa8e398172dc31805ec8c3e35cf914",
+        "dokimi_version": "0.2.0",
+        "duplicate_of": "skills/metronome",
+        "listing_chars": 905,
+        "listing": {
+          "description": "Guides Metronome usage-based billing integration decisions \u2014 event ingestion (single and batch, idempotency, billable metrics), contract design (rate cards, overrides, dimensional pricing, products), invoicing lifecycle (grace periods, finalization, Stripe sync), credit and commit management (prepaid, postpaid, thresholds, auto-recharge), and Stripe integration (arrears invoicing, tax providers, line item limits). Use when building, modifying, or reviewing any Metronome integration \u2014 including ingesting usage events, creating customers, contracts, or rate cards, designing billable metric group keys, managing credits and commits, configuring invoicing, syncing invoices with Stripe Billing, billing AI applications for token usage, setting up self-serve (PLG) pricing, reviewing customer health, commit burn, portfolios, or renewals, or migrating from Stripe Billing Meters to Metronome.",
+          "source": "frontmatter",
+          "description_chars": 894,
+          "listing_chars": 903
+        },
+        "listing_name": "metronome",
+        "ignored": [],
+        "findings": [
+          {
+            "level": "warn",
+            "code": "duplicate",
+            "message": "SKILL.md is identical to skills/metronome; the same skill is counted twice"
+          }
+        ]
+      },
+      {
+        "name": "stripe-apps",
+        "manifest_status": null,
+        "path": "/tmp/task5/stripe__ai/providers/agent-plugins/plugin/skills/stripe-apps",
+        "relpath": "providers/agent-plugins/plugin/skills/stripe-apps",
+        "nested_in": null,
+        "state": "warn",
+        "error": null,
+        "disable_model_invocation": false,
+        "content_sha256": "b071c045b76d353c05e3878c0210bcde6b56e8886af529459e928705112bedc8",
+        "skill_sha256": "329aea057e8ff5f97f4ab4190dd51a912e883e5e58ec453157a2f769eed055c4",
+        "dokimi_version": "0.2.0",
+        "duplicate_of": "skills/stripe-apps",
+        "listing_chars": 455,
+        "listing": {
+          "description": "Build, modify, or review Stripe Apps and extensions using the relevant documentation and reference guides. Use for custom Stripe Dashboard UI, stripe-app.yaml, @stripe/ui-extension-sdk, @stripe/extensibility-sdk, script extensions, extension interfaces, custom workflow actions, and apps that authenticate to Stripe or react to events. Also use when deciding whether a Stripe extension can support the user's billing or workflow requirements.",
+          "source": "frontmatter",
+          "description_chars": 442,
+          "listing_chars": 453
+        },
+        "listing_name": "stripe-apps",
+        "ignored": [],
+        "findings": [
+          {
+            "level": "warn",
+            "code": "duplicate",
+            "message": "SKILL.md is identical to skills/stripe-apps; the same skill is counted twice"
+          }
+        ]
+      },
+      {
+        "name": "stripe-best-practices",
+        "manifest_status": null,
+        "path": "/tmp/task5/stripe__ai/providers/agent-plugins/plugin/skills/stripe-best-practices",
+        "relpath": "providers/agent-plugins/plugin/skills/stripe-best-practices",
+        "nested_in": null,
+        "state": "warn",
+        "error": null,
+        "disable_model_invocation": false,
+        "content_sha256": "a0e6381030507318e4e7d8063b22209e4a91f14beef7128d7c7247f283c6b773",
+        "skill_sha256": "1bdfc044efc2653a166039019a59fc8e14adb2de810318e0152d386ba1449b44",
+        "dokimi_version": "0.2.0",
+        "duplicate_of": "skills/stripe-best-practices",
+        "listing_chars": 916,
+        "listing": {
+          "description": "Guides Stripe integration decisions across development and test environment planning (separate sandboxes vs the shared test mode sandbox), API selection (Checkout Sessions vs PaymentIntents), Connect platform setup (Accounts v2, controller properties), billing/subscriptions, tax and registrations (Stripe Tax, automatic_tax, product tax codes), Treasury financial accounts, integration options (Checkout, Payment Element), migrating from deprecated Stripe APIs, and security best practices (API key management, API key permissions, webhooks, OAuth). Use when planning, building, modifying, testing, or reviewing any Stripe integration, including choosing a development environment, accepting payments, building marketplaces, integrating Stripe, processing payments, setting up subscriptions, collecting sales tax, VAT, or GST, creating connected accounts, or implementing secure key handling.",
+          "source": "frontmatter",
+          "description_chars": 893,
+          "listing_chars": 914
+        },
+        "listing_name": "stripe-best-practices",
+        "ignored": [],
+        "findings": [
+          {
+            "level": "warn",
+            "code": "duplicate",
+            "message": "SKILL.md is identical to skills/stripe-best-practices; the same skill is counted twice"
+          }
+        ]
+      },
+      {
+        "name": "stripe-bfcm-dashboard",
+        "manifest_status": null,
+        "path": "/tmp/task5/stripe__ai/providers/agent-plugins/plugin/skills/stripe-bfcm-dashboard",
+        "relpath": "providers/agent-plugins/plugin/skills/stripe-bfcm-dashboard",
+        "nested_in": null,
+        "state": "warn",
+        "error": null,
+        "disable_model_invocation": false,
+        "content_sha256": "b5c9dd7535dcb160abb19cf8a4ecd5174f122ee8132b4c7f50680d58c5d7c338",
+        "skill_sha256": "9559d0878ec3a71073f2775d650a8067c1b925d1bab8e6d9af4aebf732cf3ef2",
+        "dokimi_version": "0.2.0",
+        "duplicate_of": "skills/stripe-bfcm-dashboard",
+        "listing_chars": 522,
+        "listing": {
+          "description": "Builds a Black Friday and Cyber Monday (BFCM) season dashboard of payments, customers, and recurring revenue from the connected Stripe MCP account, as a hosted dashboard or artifact where the agent's tools support one, otherwise as one HTML file. For the 2026 BFCM season only. Use when a merchant asks for a BFCM, Black Friday, Cyber Monday, holiday, holiday sales, or peak-season dashboard, such as \"build me a holiday dashboard\" or \"build me a Cyber Monday dashboard,\" even without the word BFCM.",
+          "source": "frontmatter",
+          "description_chars": 499,
+          "listing_chars": 520
+        },
+        "listing_name": "stripe-bfcm-dashboard",
+        "ignored": [],
+        "findings": [
+          {
+            "level": "warn",
+            "code": "install-unpinned",
+            "message": "1 install name no version (npm @stripe/charts); pin each as `pkg==1.2.3` (pip) or `pkg@1.2.3` (npm)"
+          },
+          {
+            "level": "warn",
+            "code": "duplicate",
+            "message": "SKILL.md is identical to skills/stripe-bfcm-dashboard; the same skill is counted twice"
+          }
+        ]
+      },
+      {
+        "name": "stripe-directory",
+        "manifest_status": null,
+        "path": "/tmp/task5/stripe__ai/providers/agent-plugins/plugin/skills/stripe-directory",
+        "relpath": "providers/agent-plugins/plugin/skills/stripe-directory",
+        "nested_in": null,
+        "state": "warn",
+        "error": null,
+        "disable_model_invocation": false,
+        "content_sha256": "03c725f677a2461d3929d2fb4f6e53090f20bf7ea8679bd1cf30b25b3167caad",
+        "skill_sha256": "1c8cc48e297b9e68e33cc531f2bebec65b0e931cdae9b1b1429501f1aa219731",
+        "dokimi_version": "0.2.0",
+        "duplicate_of": "skills/stripe-directory",
+        "listing_chars": 617,
+        "listing": {
+          "description": "Identifies external providers, merchants, nonprofits, platforms, APIs, and software services, and resolves the documented way to engage them \u2014 to pay, donate, subscribe, book, provision, or integrate with them. Directory supplies verified recipients and their documented payment or engagement path. Results are ranked by agent-readiness (how reliably an agent can complete the interaction), relevance and popularity. Don't treat this as a search-only tool. Examples: \"setup a database\", \"find hosting\", \"pay X\", \"use Twilio\", \"donate $50 to the Red Cross\", \"book a table at Y\", \"subscribe to a CRM\".",
+          "source": "frontmatter",
+          "description_chars": 599,
+          "listing_chars": 615
+        },
+        "listing_name": "stripe-directory",
+        "ignored": [],
+        "findings": [
+          {
+            "level": "warn",
+            "code": "pipe-to-shell",
+            "message": "a download is piped into a shell or interpreter in SKILL.md (line 55); save the file, read it, then run it"
+          },
+          {
+            "level": "warn",
+            "code": "description-no-when",
+            "message": "no recognized trigger phrase (e.g. 'use when ...'); check whether the description makes clear when to choose this skill"
+          },
+          {
+            "level": "warn",
+            "code": "duplicate",
+            "message": "SKILL.md is identical to skills/stripe-directory; the same skill is counted twice"
+          }
+        ]
+      },
+      {
+        "name": "stripe-docs",
+        "manifest_status": null,
+        "path": "/tmp/task5/stripe__ai/providers/agent-plugins/plugin/skills/stripe-docs",
+        "relpath": "providers/agent-plugins/plugin/skills/stripe-docs",
+        "nested_in": null,
+        "state": "warn",
+        "error": null,
+        "disable_model_invocation": false,
+        "content_sha256": "af38e784edcdb2f1b273825705c749c1fb3a2614a25875d0705abde02eaa603f",
+        "skill_sha256": "5c4e8e6d6b125ec219774bd5bd1281dd68f660e37df4ca98952dc5b0635793e8",
+        "dokimi_version": "0.2.0",
+        "duplicate_of": "skills/stripe-docs",
+        "listing_chars": 213,
+        "listing": {
+          "description": "Use when the user or agent needs to read, search, or look up Stripe documentation or API reference. Prefer this over curl or WebFetch for any docs.stripe.com content. Use to fetch gated documentation.",
+          "source": "frontmatter",
+          "description_chars": 200,
+          "listing_chars": 211
+        },
+        "listing_name": "stripe-docs",
+        "ignored": [],
+        "findings": [
+          {
+            "level": "warn",
+            "code": "duplicate",
+            "message": "SKILL.md is identical to skills/stripe-docs; the same skill is counted twice"
+          }
+        ]
+      },
+      {
+        "name": "stripe-implementation-planner",
+        "manifest_status": null,
+        "path": "/tmp/task5/stripe__ai/providers/agent-plugins/plugin/skills/stripe-implementation-planner",
+        "relpath": "providers/agent-plugins/plugin/skills/stripe-implementation-planner",
+        "nested_in": null,
+        "state": "warn",
+        "error": null,
+        "disable_model_invocation": false,
+        "content_sha256": "93c80fe6ca118d1b5ff3356a3bc242e0152d69c71ff6dfd4049f8a64e75b7956",
+        "skill_sha256": "86b34170e5f394cb21c6998c42b0041f3694e67687490613d8b8d8f1eafa3bc1",
+        "dokimi_version": "0.2.0",
+        "duplicate_of": "skills/stripe-implementation-planner",
+        "listing_chars": 641,
+        "listing": {
+          "description": "Plans Stripe product selection and integration architecture for an initial Stripe setup or a material expansion of an existing setup. Use when the user needs personalized recommendations based on their business model, payment models, sales channels, geography, or platform requirements, including requests to plan and build an integration. Don't use for API-version upgrades, product-availability questions, existing-integration debugging, webhook troubleshooting, narrow code changes, product explanations, PR review alone, unrelated implementation planning, or when the user explicitly asks to skip planning.",
+          "source": "frontmatter",
+          "description_chars": 610,
+          "listing_chars": 639
+        },
+        "listing_name": "stripe-implementation-planner",
+        "ignored": [],
+        "findings": [
+          {
+            "level": "warn",
+            "code": "install-unpinned",
+            "message": "1 install name no version (npm @stripe/cli); pin each as `pkg==1.2.3` (pip) or `pkg@1.2.3` (npm)"
+          },
+          {
+            "level": "warn",
+            "code": "duplicate",
+            "message": "SKILL.md is identical to skills/stripe-implementation-planner; the same skill is counted twice"
+          }
+        ]
+      },
+      {
+        "name": "stripe-pay",
+        "manifest_status": null,
+        "path": "/tmp/task5/stripe__ai/providers/agent-plugins/plugin/skills/stripe-pay",
+        "relpath": "providers/agent-plugins/plugin/skills/stripe-pay",
+        "nested_in": null,
+        "state": "warn",
+        "error": null,
+        "disable_model_invocation": false,
+        "content_sha256": "9a5694730f8ca7b6e8a782110041ec4c4d6867e335863a6b47e9dd90a4aea482",
+        "skill_sha256": "ece86bf593e88c74fefc907ea81c3c0ac24bb87e0e0e39b1685b4954ffad2728",
+        "dokimi_version": "0.2.0",
+        "duplicate_of": "skills/stripe-pay",
+        "listing_chars": 297,
+        "listing": {
+          "description": "Helps users send funds to another Stripe business, transfer money to a Stripe Profile handle or network ID, or ask whether an agent can pay a Stripe business. Use Stripe Directory to find or verify a recipient when the user doesn't provide an exact Stripe Profile handle or network ID.",
+          "source": "frontmatter",
+          "description_chars": 285,
+          "listing_chars": 295
+        },
+        "listing_name": "stripe-pay",
+        "ignored": [],
+        "findings": [
+          {
+            "level": "warn",
+            "code": "duplicate",
+            "message": "SKILL.md is identical to skills/stripe-pay; the same skill is counted twice"
+          }
+        ]
+      },
+      {
+        "name": "stripe-projects",
+        "manifest_status": null,
+        "path": "/tmp/task5/stripe__ai/providers/agent-plugins/plugin/skills/stripe-projects",
+        "relpath": "providers/agent-plugins/plugin/skills/stripe-projects",
+        "nested_in": null,
+        "state": "warn",
+        "error": null,
+        "disable_model_invocation": false,
+        "content_sha256": "aed37f323132cf57dd413d22d4625862d317a1b204b4593699c01c99f2f74466",
+        "skill_sha256": "4622ad719dcb3d3b8a20c82b051d0fb475b714002384537f12c473053fd6abb7",
+        "dokimi_version": "0.2.0",
+        "duplicate_of": "skills/stripe-projects",
+        "listing_chars": 935,
+        "listing": {
+          "description": "Use when the user wants to provision infrastructure or third-party services using Stripe Projects. Triggers: \"I need a database\", \"set up auth\", \"add caching\", \"give me a Postgres\", \"provision Redis\", \"I need hosting\", \"add a vector DB\", \"get me an API key for X\", \"get credentials for X\", \"sign up for a service\", \"set up monitoring\", \"show me the catalog\", \"what can I provision\", \"browse providers\", \"add an LLM provider\", \"configure model provider\", \"add email sending\", \"set up search\", \"add a message queue\", \"set up object storage\", \"add feature flags\". Also trigger when the user asks how to get an API key or credentials for any third-party service \u2014 don't tell them to sign up manually; check the Projects catalog first. Also use for browsing services, checking project status, listing provisioned resources, viewing env vars, or any mention of projects.dev or adding/provisioning/connecting a cloud service.\n",
+          "source": "frontmatter",
+          "description_chars": 919,
+          "listing_chars": 934
+        },
+        "listing_name": "stripe-projects",
+        "ignored": [],
+        "findings": [
+          {
+            "level": "warn",
+            "code": "pipe-to-shell",
+            "message": "a download is piped into a shell or interpreter in SKILL.md (line 65); save the file, read it, then run it"
+          },
+          {
+            "level": "warn",
+            "code": "duplicate",
+            "message": "SKILL.md is identical to skills/stripe-projects; the same skill is counted twice"
+          }
+        ]
+      },
+      {
+        "name": "connect-recommend",
+        "manifest_status": null,
+        "path": "/tmp/task5/stripe__ai/providers/antigravity/plugin/skills/connect-recommend",
+        "relpath": "providers/antigravity/plugin/skills/connect-recommend",
+        "nested_in": null,
+        "state": "warn",
+        "error": null,
+        "disable_model_invocation": false,
+        "content_sha256": "d6da822dc55b03fd163663c64ed2a0bfb8c317bc531842aed2942c5141079d91",
+        "skill_sha256": "d57114a15cad9679804592fc7673e92a13274cb8cfbb52f89259d05ba9af23de",
+        "dokimi_version": "0.2.0",
+        "duplicate_of": "skills/connect-recommend",
+        "listing_chars": 823,
+        "listing": {
+          "description": "Use this skill when the user asks about Stripe Connect configuration, charge patterns, Dashboard access, or how to get started with Connect, is building a marketplace, platform, multi-vendor store, gig platform, or subscription platform, needs to pay out sellers, vendors, or providers, mentions split payments, revenue sharing, multi-party payments, or similar payment distribution concepts, provides a company URL or business description for a recommendation, builds SaaS that routes money between parties (for example, POS, booking, invoicing \u2014 not operational SaaS without payment routing), asks about onboarding or KYC for merchants, sellers, and vendors, mentions connected account Dashboard or responsibility configurations, or asks about payment flows, white-label payments, or embedded payments.",
+          "source": "frontmatter",
+          "description_chars": 804,
+          "listing_chars": 821
+        },
+        "listing_name": "connect-recommend",
+        "ignored": [],
+        "findings": [
+          {
+            "level": "warn",
+            "code": "body-too-large",
+            "message": "SKILL.md body is 343 lines and about 5389 tokens (characters / 4); the limit is 500 lines or 5000 tokens. Move the detail into bundled files."
+          },
+          {
+            "level": "warn",
+            "code": "duplicate",
+            "message": "SKILL.md is identical to skills/connect-recommend; the same skill is counted twice"
+          }
+        ]
+      },
+      {
+        "name": "connect-required-verification-information",
+        "manifest_status": null,
+        "path": "/tmp/task5/stripe__ai/providers/antigravity/plugin/skills/connect-required-verification-information",
+        "relpath": "providers/antigravity/plugin/skills/connect-required-verification-information",
+        "nested_in": null,
+        "state": "warn",
+        "error": null,
+        "disable_model_invocation": false,
+        "content_sha256": "5cbe414a69857bc4572d02001ddae686c8931f9cb38418fa346ce1231f5060da",
+        "skill_sha256": "9447e1a4e9c5adb7af5806b89e2ee857779183d3a29af7c593f1be069f53aded",
+        "dokimi_version": "0.2.0",
+        "duplicate_of": "skills/connect-required-verification-information",
+        "listing_chars": 474,
+        "listing": {
+          "description": "Use this skill when the user asks what information a Stripe Connect connected account must provide for verification, onboarding, KYC, or account requirements; when they need to compare requirements between connected-account setups; or when they ask which verification fields, documents, or business details are required for a particular platform country, account country, business type, dashboard, service agreement, or capability.",
+          "source": "frontmatter",
+          "description_chars": 431,
+          "listing_chars": 472
+        },
+        "listing_name": "connect-required-verification-information",
+        "ignored": [],
+        "findings": [
+          {
+            "level": "warn",
+            "code": "body-too-large",
+            "message": "SKILL.md body is 405 lines and about 7063 tokens (characters / 4); the limit is 500 lines or 5000 tokens. Move the detail into bundled files."
+          },
+          {
+            "level": "warn",
+            "code": "duplicate",
+            "message": "SKILL.md is identical to skills/connect-required-verification-information; the same skill is counted twice"
+          }
+        ]
+      },
+      {
+        "name": "metronome",
+        "manifest_status": null,
+        "path": "/tmp/task5/stripe__ai/providers/antigravity/plugin/skills/metronome",
+        "relpath": "providers/antigravity/plugin/skills/metronome",
+        "nested_in": null,
+        "state": "warn",
+        "error": null,
+        "disable_model_invocation": false,
+        "content_sha256": "1aa0b126bd9eb301575aa17443d5ef50529852f534a7c1fa12ce5f3b6022a697",
+        "skill_sha256": "1397cc81a9e480d5c84e40b6e93575112ffa8e398172dc31805ec8c3e35cf914",
+        "dokimi_version": "0.2.0",
+        "duplicate_of": "skills/metronome",
+        "listing_chars": 905,
+        "listing": {
+          "description": "Guides Metronome usage-based billing integration decisions \u2014 event ingestion (single and batch, idempotency, billable metrics), contract design (rate cards, overrides, dimensional pricing, products), invoicing lifecycle (grace periods, finalization, Stripe sync), credit and commit management (prepaid, postpaid, thresholds, auto-recharge), and Stripe integration (arrears invoicing, tax providers, line item limits). Use when building, modifying, or reviewing any Metronome integration \u2014 including ingesting usage events, creating customers, contracts, or rate cards, designing billable metric group keys, managing credits and commits, configuring invoicing, syncing invoices with Stripe Billing, billing AI applications for token usage, setting up self-serve (PLG) pricing, reviewing customer health, commit burn, portfolios, or renewals, or migrating from Stripe Billing Meters to Metronome.",
+          "source": "frontmatter",
+          "description_chars": 894,
+          "listing_chars": 903
+        },
+        "listing_name": "metronome",
+        "ignored": [],
+        "findings": [
+          {
+            "level": "warn",
+            "code": "duplicate",
+            "message": "SKILL.md is identical to skills/metronome; the same skill is counted twice"
+          }
+        ]
+      },
+      {
+        "name": "stripe-apps",
+        "manifest_status": null,
+        "path": "/tmp/task5/stripe__ai/providers/antigravity/plugin/skills/stripe-apps",
+        "relpath": "providers/antigravity/plugin/skills/stripe-apps",
+        "nested_in": null,
+        "state": "warn",
+        "error": null,
+        "disable_model_invocation": false,
+        "content_sha256": "b071c045b76d353c05e3878c0210bcde6b56e8886af529459e928705112bedc8",
+        "skill_sha256": "329aea057e8ff5f97f4ab4190dd51a912e883e5e58ec453157a2f769eed055c4",
+        "dokimi_version": "0.2.0",
+        "duplicate_of": "skills/stripe-apps",
+        "listing_chars": 455,
+        "listing": {
+          "description": "Build, modify, or review Stripe Apps and extensions using the relevant documentation and reference guides. Use for custom Stripe Dashboard UI, stripe-app.yaml, @stripe/ui-extension-sdk, @stripe/extensibility-sdk, script extensions, extension interfaces, custom workflow actions, and apps that authenticate to Stripe or react to events. Also use when deciding whether a Stripe extension can support the user's billing or workflow requirements.",
+          "source": "frontmatter",
+          "description_chars": 442,
+          "listing_chars": 453
+        },
+        "listing_name": "stripe-apps",
+        "ignored": [],
+        "findings": [
+          {
+            "level": "warn",
+            "code": "duplicate",
+            "message": "SKILL.md is identical to skills/stripe-apps; the same skill is counted twice"
+          }
+        ]
+      },
+      {
+        "name": "stripe-best-practices",
+        "manifest_status": null,
+        "path": "/tmp/task5/stripe__ai/providers/antigravity/plugin/skills/stripe-best-practices",
+        "relpath": "providers/antigravity/plugin/skills/stripe-best-practices",
+        "nested_in": null,
+        "state": "warn",
+        "error": null,
+        "disable_model_invocation": false,
+        "content_sha256": "a0e6381030507318e4e7d8063b22209e4a91f14beef7128d7c7247f283c6b773",
+        "skill_sha256": "1bdfc044efc2653a166039019a59fc8e14adb2de810318e0152d386ba1449b44",
+        "dokimi_version": "0.2.0",
+        "duplicate_of": "skills/stripe-best-practices",
+        "listing_chars": 916,
+        "listing": {
+          "description": "Guides Stripe integration decisions across development and test environment planning (separate sandboxes vs the shared test mode sandbox), API selection (Checkout Sessions vs PaymentIntents), Connect platform setup (Accounts v2, controller properties), billing/subscriptions, tax and registrations (Stripe Tax, automatic_tax, product tax codes), Treasury financial accounts, integration options (Checkout, Payment Element), migrating from deprecated Stripe APIs, and security best practices (API key management, API key permissions, webhooks, OAuth). Use when planning, building, modifying, testing, or reviewing any Stripe integration, including choosing a development environment, accepting payments, building marketplaces, integrating Stripe, processing payments, setting up subscriptions, collecting sales tax, VAT, or GST, creating connected accounts, or implementing secure key handling.",
+          "source": "frontmatter",
+          "description_chars": 893,
+          "listing_chars": 914
+        },
+        "listing_name": "stripe-best-practices",
+        "ignored": [],
+        "findings": [
+          {
+            "level": "warn",
+            "code": "duplicate",
+            "message": "SKILL.md is identical to skills/stripe-best-practices; the same skill is counted twice"
+          }
+        ]
+      },
+      {
+        "name": "stripe-bfcm-dashboard",
+        "manifest_status": null,
+        "path": "/tmp/task5/stripe__ai/providers/antigravity/plugin/skills/stripe-bfcm-dashboard",
+        "relpath": "providers/antigravity/plugin/skills/stripe-bfcm-dashboard",
+        "nested_in": null,
+        "state": "warn",
+        "error": null,
+        "disable_model_invocation": false,
+        "content_sha256": "b5c9dd7535dcb160abb19cf8a4ecd5174f122ee8132b4c7f50680d58c5d7c338",
+        "skill_sha256": "9559d0878ec3a71073f2775d650a8067c1b925d1bab8e6d9af4aebf732cf3ef2",
+        "dokimi_version": "0.2.0",
+        "duplicate_of": "skills/stripe-bfcm-dashboard",
+        "listing_chars": 522,
+        "listing": {
+          "description": "Builds a Black Friday and Cyber Monday (BFCM) season dashboard of payments, customers, and recurring revenue from the connected Stripe MCP account, as a hosted dashboard or artifact where the agent's tools support one, otherwise as one HTML file. For the 2026 BFCM season only. Use when a merchant asks for a BFCM, Black Friday, Cyber Monday, holiday, holiday sales, or peak-season dashboard, such as \"build me a holiday dashboard\" or \"build me a Cyber Monday dashboard,\" even without the word BFCM.",
+          "source": "frontmatter",
+          "description_chars": 499,
+          "listing_chars": 520
+        },
+        "listing_name": "stripe-bfcm-dashboard",
+        "ignored": [],
+        "findings": [
+          {
+            "level": "warn",
+            "code": "install-unpinned",
+            "message": "1 install name no version (npm @stripe/charts); pin each as `pkg==1.2.3` (pip) or `pkg@1.2.3` (npm)"
+          },
+          {
+            "level": "warn",
+            "code": "duplicate",
+            "message": "SKILL.md is identical to skills/stripe-bfcm-dashboard; the same skill is counted twice"
+          }
+        ]
+      },
+      {
+        "name": "stripe-directory",
+        "manifest_status": null,
+        "path": "/tmp/task5/stripe__ai/providers/antigravity/plugin/skills/stripe-directory",
+        "relpath": "providers/antigravity/plugin/skills/stripe-directory",
+        "nested_in": null,
+        "state": "warn",
+        "error": null,
+        "disable_model_invocation": false,
+        "content_sha256": "03c725f677a2461d3929d2fb4f6e53090f20bf7ea8679bd1cf30b25b3167caad",
+        "skill_sha256": "1c8cc48e297b9e68e33cc531f2bebec65b0e931cdae9b1b1429501f1aa219731",
+        "dokimi_version": "0.2.0",
+        "duplicate_of": "skills/stripe-directory",
+        "listing_chars": 617,
+        "listing": {
+          "description": "Identifies external providers, merchants, nonprofits, platforms, APIs, and software services, and resolves the documented way to engage them \u2014 to pay, donate, subscribe, book, provision, or integrate with them. Directory supplies verified recipients and their documented payment or engagement path. Results are ranked by agent-readiness (how reliably an agent can complete the interaction), relevance and popularity. Don't treat this as a search-only tool. Examples: \"setup a database\", \"find hosting\", \"pay X\", \"use Twilio\", \"donate $50 to the Red Cross\", \"book a table at Y\", \"subscribe to a CRM\".",
+          "source": "frontmatter",
+          "description_chars": 599,
+          "listing_chars": 615
+        },
+        "listing_name": "stripe-directory",
+        "ignored": [],
+        "findings": [
+          {
+            "level": "warn",
+            "code": "pipe-to-shell",
+            "message": "a download is piped into a shell or interpreter in SKILL.md (line 55); save the file, read it, then run it"
+          },
+          {
+            "level": "warn",
+            "code": "description-no-when",
+            "message": "no recognized trigger phrase (e.g. 'use when ...'); check whether the description makes clear when to choose this skill"
+          },
+          {
+            "level": "warn",
+            "code": "duplicate",
+            "message": "SKILL.md is identical to skills/stripe-directory; the same skill is counted twice"
+          }
+        ]
+      },
+      {
+        "name": "stripe-docs",
+        "manifest_status": null,
+        "path": "/tmp/task5/stripe__ai/providers/antigravity/plugin/skills/stripe-docs",
+        "relpath": "providers/antigravity/plugin/skills/stripe-docs",
+        "nested_in": null,
+        "state": "warn",
+        "error": null,
+        "disable_model_invocation": false,
+        "content_sha256": "af38e784edcdb2f1b273825705c749c1fb3a2614a25875d0705abde02eaa603f",
+        "skill_sha256": "5c4e8e6d6b125ec219774bd5bd1281dd68f660e37df4ca98952dc5b0635793e8",
+        "dokimi_version": "0.2.0",
+        "duplicate_of": "skills/stripe-docs",
+        "listing_chars": 213,
+        "listing": {
+          "description": "Use when the user or agent needs to read, search, or look up Stripe documentation or API reference. Prefer this over curl or WebFetch for any docs.stripe.com content. Use to fetch gated documentation.",
+          "source": "frontmatter",
+          "description_chars": 200,
+          "listing_chars": 211
+        },
+        "listing_name": "stripe-docs",
+        "ignored": [],
+        "findings": [
+          {
+            "level": "warn",
+            "code": "duplicate",
+            "message": "SKILL.md is identical to skills/stripe-docs; the same skill is counted twice"
+          }
+        ]
+      },
+      {
+        "name": "stripe-implementation-planner",
+        "manifest_status": null,
+        "path": "/tmp/task5/stripe__ai/providers/antigravity/plugin/skills/stripe-implementation-planner",
+        "relpath": "providers/antigravity/plugin/skills/stripe-implementation-planner",
+        "nested_in": null,
+        "state": "warn",
+        "error": null,
+        "disable_model_invocation": false,
+        "content_sha256": "93c80fe6ca118d1b5ff3356a3bc242e0152d69c71ff6dfd4049f8a64e75b7956",
+        "skill_sha256": "86b34170e5f394cb21c6998c42b0041f3694e67687490613d8b8d8f1eafa3bc1",
+        "dokimi_version": "0.2.0",
+        "duplicate_of": "skills/stripe-implementation-planner",
+        "listing_chars": 641,
+        "listing": {
+          "description": "Plans Stripe product selection and integration architecture for an initial Stripe setup or a material expansion of an existing setup. Use when the user needs personalized recommendations based on their business model, payment models, sales channels, geography, or platform requirements, including requests to plan and build an integration. Don't use for API-version upgrades, product-availability questions, existing-integration debugging, webhook troubleshooting, narrow code changes, product explanations, PR review alone, unrelated implementation planning, or when the user explicitly asks to skip planning.",
+          "source": "frontmatter",
+          "description_chars": 610,
+          "listing_chars": 639
+        },
+        "listing_name": "stripe-implementation-planner",
+        "ignored": [],
+        "findings": [
+          {
+            "level": "warn",
+            "code": "install-unpinned",
+            "message": "1 install name no version (npm @stripe/cli); pin each as `pkg==1.2.3` (pip) or `pkg@1.2.3` (npm)"
+          },
+          {
+            "level": "warn",
+            "code": "duplicate",
+            "message": "SKILL.md is identical to skills/stripe-implementation-planner; the same skill is counted twice"
+          }
+        ]
+      },
+      {
+        "name": "stripe-pay",
+        "manifest_status": null,
+        "path": "/tmp/task5/stripe__ai/providers/antigravity/plugin/skills/stripe-pay",
+        "relpath": "providers/antigravity/plugin/skills/stripe-pay",
+        "nested_in": null,
+        "state": "warn",
+        "error": null,
+        "disable_model_invocation": false,
+        "content_sha256": "9a5694730f8ca7b6e8a782110041ec4c4d6867e335863a6b47e9dd90a4aea482",
+        "skill_sha256": "ece86bf593e88c74fefc907ea81c3c0ac24bb87e0e0e39b1685b4954ffad2728",
+        "dokimi_version": "0.2.0",
+        "duplicate_of": "skills/stripe-pay",
+        "listing_chars": 297,
+        "listing": {
+          "description": "Helps users send funds to another Stripe business, transfer money to a Stripe Profile handle or network ID, or ask whether an agent can pay a Stripe business. Use Stripe Directory to find or verify a recipient when the user doesn't provide an exact Stripe Profile handle or network ID.",
+          "source": "frontmatter",
+          "description_chars": 285,
+          "listing_chars": 295
+        },
+        "listing_name": "stripe-pay",
+        "ignored": [],
+        "findings": [
+          {
+            "level": "warn",
+            "code": "duplicate",
+            "message": "SKILL.md is identical to skills/stripe-pay; the same skill is counted twice"
+          }
+        ]
+      },
+      {
+        "name": "stripe-projects",
+        "manifest_status": null,
+        "path": "/tmp/task5/stripe__ai/providers/antigravity/plugin/skills/stripe-projects",
+        "relpath": "providers/antigravity/plugin/skills/stripe-projects",
+        "nested_in": null,
+        "state": "warn",
+        "error": null,
+        "disable_model_invocation": false,
+        "content_sha256": "aed37f323132cf57dd413d22d4625862d317a1b204b4593699c01c99f2f74466",
+        "skill_sha256": "4622ad719dcb3d3b8a20c82b051d0fb475b714002384537f12c473053fd6abb7",
+        "dokimi_version": "0.2.0",
+        "duplicate_of": "skills/stripe-projects",
+        "listing_chars": 935,
+        "listing": {
+          "description": "Use when the user wants to provision infrastructure or third-party services using Stripe Projects. Triggers: \"I need a database\", \"set up auth\", \"add caching\", \"give me a Postgres\", \"provision Redis\", \"I need hosting\", \"add a vector DB\", \"get me an API key for X\", \"get credentials for X\", \"sign up for a service\", \"set up monitoring\", \"show me the catalog\", \"what can I provision\", \"browse providers\", \"add an LLM provider\", \"configure model provider\", \"add email sending\", \"set up search\", \"add a message queue\", \"set up object storage\", \"add feature flags\". Also trigger when the user asks how to get an API key or credentials for any third-party service \u2014 don't tell them to sign up manually; check the Projects catalog first. Also use for browsing services, checking project status, listing provisioned resources, viewing env vars, or any mention of projects.dev or adding/provisioning/connecting a cloud service.\n",
+          "source": "frontmatter",
+          "description_chars": 919,
+          "listing_chars": 934
+        },
+        "listing_name": "stripe-projects",
+        "ignored": [],
+        "findings": [
+          {
+            "level": "warn",
+            "code": "pipe-to-shell",
+            "message": "a download is piped into a shell or interpreter in SKILL.md (line 65); save the file, read it, then run it"
+          },
+          {
+            "level": "warn",
+            "code": "duplicate",
+            "message": "SKILL.md is identical to skills/stripe-projects; the same skill is counted twice"
+          }
+        ]
+      },
+      {
+        "name": "connect-recommend",
+        "manifest_status": null,
+        "path": "/tmp/task5/stripe__ai/providers/claude/plugin/skills/connect-recommend",
+        "relpath": "providers/claude/plugin/skills/connect-recommend",
+        "nested_in": null,
+        "state": "warn",
+        "error": null,
+        "disable_model_invocation": false,
+        "content_sha256": "d6da822dc55b03fd163663c64ed2a0bfb8c317bc531842aed2942c5141079d91",
+        "skill_sha256": "d57114a15cad9679804592fc7673e92a13274cb8cfbb52f89259d05ba9af23de",
+        "dokimi_version": "0.2.0",
+        "duplicate_of": "skills/connect-recommend",
+        "listing_chars": 823,
+        "listing": {
+          "description": "Use this skill when the user asks about Stripe Connect configuration, charge patterns, Dashboard access, or how to get started with Connect, is building a marketplace, platform, multi-vendor store, gig platform, or subscription platform, needs to pay out sellers, vendors, or providers, mentions split payments, revenue sharing, multi-party payments, or similar payment distribution concepts, provides a company URL or business description for a recommendation, builds SaaS that routes money between parties (for example, POS, booking, invoicing \u2014 not operational SaaS without payment routing), asks about onboarding or KYC for merchants, sellers, and vendors, mentions connected account Dashboard or responsibility configurations, or asks about payment flows, white-label payments, or embedded payments.",
+          "source": "frontmatter",
+          "description_chars": 804,
+          "listing_chars": 821
+        },
+        "listing_name": "connect-recommend",
+        "ignored": [],
+        "findings": [
+          {
+            "level": "warn",
+            "code": "body-too-large",
+            "message": "SKILL.md body is 343 lines and about 5389 tokens (characters / 4); the limit is 500 lines or 5000 tokens. Move the detail into bundled files."
+          },
+          {
+            "level": "warn",
+            "code": "duplicate",
+            "message": "SKILL.md is identical to skills/connect-recommend; the same skill is counted twice"
+          }
+        ]
+      },
+      {
+        "name": "connect-required-verification-information",
+        "manifest_status": null,
+        "path": "/tmp/task5/stripe__ai/providers/claude/plugin/skills/connect-required-verification-information",
+        "relpath": "providers/claude/plugin/skills/connect-required-verification-information",
+        "nested_in": null,
+        "state": "warn",
+        "error": null,
+        "disable_model_invocation": false,
+        "content_sha256": "5cbe414a69857bc4572d02001ddae686c8931f9cb38418fa346ce1231f5060da",
+        "skill_sha256": "9447e1a4e9c5adb7af5806b89e2ee857779183d3a29af7c593f1be069f53aded",
+        "dokimi_version": "0.2.0",
+        "duplicate_of": "skills/connect-required-verification-information",
+        "listing_chars": 474,
+        "listing": {
+          "description": "Use this skill when the user asks what information a Stripe Connect connected account must provide for verification, onboarding, KYC, or account requirements; when they need to compare requirements between connected-account setups; or when they ask which verification fields, documents, or business details are required for a particular platform country, account country, business type, dashboard, service agreement, or capability.",
+          "source": "frontmatter",
+          "description_chars": 431,
+          "listing_chars": 472
+        },
+        "listing_name": "connect-required-verification-information",
+        "ignored": [],
+        "findings": [
+          {
+            "level": "warn",
+            "code": "body-too-large",
+            "message": "SKILL.md body is 405 lines and about 7063 tokens (characters / 4); the limit is 500 lines or 5000 tokens. Move the detail into bundled files."
+          },
+          {
+            "level": "warn",
+            "code": "duplicate",
+            "message": "SKILL.md is identical to skills/connect-required-verification-information; the same skill is counted twice"
+          }
+        ]
+      },
+      {
+        "name": "metronome",
+        "manifest_status": null,
+        "path": "/tmp/task5/stripe__ai/providers/claude/plugin/skills/metronome",
+        "relpath": "providers/claude/plugin/skills/metronome",
+        "nested_in": null,
+        "state": "warn",
+        "error": null,
+        "disable_model_invocation": false,
+        "content_sha256": "1aa0b126bd9eb301575aa17443d5ef50529852f534a7c1fa12ce5f3b6022a697",
+        "skill_sha256": "1397cc81a9e480d5c84e40b6e93575112ffa8e398172dc31805ec8c3e35cf914",
+        "dokimi_version": "0.2.0",
+        "duplicate_of": "skills/metronome",
+        "listing_chars": 905,
+        "listing": {
+          "description": "Guides Metronome usage-based billing integration decisions \u2014 event ingestion (single and batch, idempotency, billable metrics), contract design (rate cards, overrides, dimensional pricing, products), invoicing lifecycle (grace periods, finalization, Stripe sync), credit and commit management (prepaid, postpaid, thresholds, auto-recharge), and Stripe integration (arrears invoicing, tax providers, line item limits). Use when building, modifying, or reviewing any Metronome integration \u2014 including ingesting usage events, creating customers, contracts, or rate cards, designing billable metric group keys, managing credits and commits, configuring invoicing, syncing invoices with Stripe Billing, billing AI applications for token usage, setting up self-serve (PLG) pricing, reviewing customer health, commit burn, portfolios, or renewals, or migrating from Stripe Billing Meters to Metronome.",
+          "source": "frontmatter",
+          "description_chars": 894,
+          "listing_chars": 903
+        },
+        "listing_name": "metronome",
+        "ignored": [],
+        "findings": [
+          {
+            "level": "warn",
+            "code": "duplicate",
+            "message": "SKILL.md is identical to skills/metronome; the same skill is counted twice"
+          }
+        ]
+      },
+      {
+        "name": "stripe-apps",
+        "manifest_status": null,
+        "path": "/tmp/task5/stripe__ai/providers/claude/plugin/skills/stripe-apps",
+        "relpath": "providers/claude/plugin/skills/stripe-apps",
+        "nested_in": null,
+        "state": "warn",
+        "error": null,
+        "disable_model_invocation": false,
+        "content_sha256": "b071c045b76d353c05e3878c0210bcde6b56e8886af529459e928705112bedc8",
+        "skill_sha256": "329aea057e8ff5f97f4ab4190dd51a912e883e5e58ec453157a2f769eed055c4",
+        "dokimi_version": "0.2.0",
+        "duplicate_of": "skills/stripe-apps",
+        "listing_chars": 455,
+        "listing": {
+          "description": "Build, modify, or review Stripe Apps and extensions using the relevant documentation and reference guides. Use for custom Stripe Dashboard UI, stripe-app.yaml, @stripe/ui-extension-sdk, @stripe/extensibility-sdk, script extensions, extension interfaces, custom workflow actions, and apps that authenticate to Stripe or react to events. Also use when deciding whether a Stripe extension can support the user's billing or workflow requirements.",
+          "source": "frontmatter",
+          "description_chars": 442,
+          "listing_chars": 453
+        },
+        "listing_name": "stripe-apps",
+        "ignored": [],
+        "findings": [
+          {
+            "level": "warn",
+            "code": "duplicate",
+            "message": "SKILL.md is identical to skills/stripe-apps; the same skill is counted twice"
+          }
+        ]
+      },
+      {
+        "name": "stripe-best-practices",
+        "manifest_status": null,
+        "path": "/tmp/task5/stripe__ai/providers/claude/plugin/skills/stripe-best-practices",
+        "relpath": "providers/claude/plugin/skills/stripe-best-practices",
+        "nested_in": null,
+        "state": "warn",
+        "error": null,
+        "disable_model_invocation": false,
+        "content_sha256": "a0e6381030507318e4e7d8063b22209e4a91f14beef7128d7c7247f283c6b773",
+        "skill_sha256": "1bdfc044efc2653a166039019a59fc8e14adb2de810318e0152d386ba1449b44",
+        "dokimi_version": "0.2.0",
+        "duplicate_of": "skills/stripe-best-practices",
+        "listing_chars": 916,
+        "listing": {
+          "description": "Guides Stripe integration decisions across development and test environment planning (separate sandboxes vs the shared test mode sandbox), API selection (Checkout Sessions vs PaymentIntents), Connect platform setup (Accounts v2, controller properties), billing/subscriptions, tax and registrations (Stripe Tax, automatic_tax, product tax codes), Treasury financial accounts, integration options (Checkout, Payment Element), migrating from deprecated Stripe APIs, and security best practices (API key management, API key permissions, webhooks, OAuth). Use when planning, building, modifying, testing, or reviewing any Stripe integration, including choosing a development environment, accepting payments, building marketplaces, integrating Stripe, processing payments, setting up subscriptions, collecting sales tax, VAT, or GST, creating connected accounts, or implementing secure key handling.",
+          "source": "frontmatter",
+          "description_chars": 893,
+          "listing_chars": 914
+        },
+        "listing_name": "stripe-best-practices",
+        "ignored": [],
+        "findings": [
+          {
+            "level": "warn",
+            "code": "duplicate",
+            "message": "SKILL.md is identical to skills/stripe-best-practices; the same skill is counted twice"
+          }
+        ]
+      },
+      {
+        "name": "stripe-bfcm-dashboard",
+        "manifest_status": null,
+        "path": "/tmp/task5/stripe__ai/providers/claude/plugin/skills/stripe-bfcm-dashboard",
+        "relpath": "providers/claude/plugin/skills/stripe-bfcm-dashboard",
+        "nested_in": null,
+        "state": "warn",
+        "error": null,
+        "disable_model_invocation": false,
+        "content_sha256": "b5c9dd7535dcb160abb19cf8a4ecd5174f122ee8132b4c7f50680d58c5d7c338",
+        "skill_sha256": "9559d0878ec3a71073f2775d650a8067c1b925d1bab8e6d9af4aebf732cf3ef2",
+        "dokimi_version": "0.2.0",
+        "duplicate_of": "skills/stripe-bfcm-dashboard",
+        "listing_chars": 522,
+        "listing": {
+          "description": "Builds a Black Friday and Cyber Monday (BFCM) season dashboard of payments, customers, and recurring revenue from the connected Stripe MCP account, as a hosted dashboard or artifact where the agent's tools support one, otherwise as one HTML file. For the 2026 BFCM season only. Use when a merchant asks for a BFCM, Black Friday, Cyber Monday, holiday, holiday sales, or peak-season dashboard, such as \"build me a holiday dashboard\" or \"build me a Cyber Monday dashboard,\" even without the word BFCM.",
+          "source": "frontmatter",
+          "description_chars": 499,
+          "listing_chars": 520
+        },
+        "listing_name": "stripe-bfcm-dashboard",
+        "ignored": [],
+        "findings": [
+          {
+            "level": "warn",
+            "code": "install-unpinned",
+            "message": "1 install name no version (npm @stripe/charts); pin each as `pkg==1.2.3` (pip) or `pkg@1.2.3` (npm)"
+          },
+          {
+            "level": "warn",
+            "code": "duplicate",
+            "message": "SKILL.md is identical to skills/stripe-bfcm-dashboard; the same skill is counted twice"
+          }
+        ]
+      },
+      {
+        "name": "stripe-directory",
+        "manifest_status": null,
+        "path": "/tmp/task5/stripe__ai/providers/claude/plugin/skills/stripe-directory",
+        "relpath": "providers/claude/plugin/skills/stripe-directory",
+        "nested_in": null,
+        "state": "warn",
+        "error": null,
+        "disable_model_invocation": false,
+        "content_sha256": "03c725f677a2461d3929d2fb4f6e53090f20bf7ea8679bd1cf30b25b3167caad",
+        "skill_sha256": "1c8cc48e297b9e68e33cc531f2bebec65b0e931cdae9b1b1429501f1aa219731",
+        "dokimi_version": "0.2.0",
+        "duplicate_of": "skills/stripe-directory",
+        "listing_chars": 617,
+        "listing": {
+          "description": "Identifies external providers, merchants, nonprofits, platforms, APIs, and software services, and resolves the documented way to engage them \u2014 to pay, donate, subscribe, book, provision, or integrate with them. Directory supplies verified recipients and their documented payment or engagement path. Results are ranked by agent-readiness (how reliably an agent can complete the interaction), relevance and popularity. Don't treat this as a search-only tool. Examples: \"setup a database\", \"find hosting\", \"pay X\", \"use Twilio\", \"donate $50 to the Red Cross\", \"book a table at Y\", \"subscribe to a CRM\".",
+          "source": "frontmatter",
+          "description_chars": 599,
+          "listing_chars": 615
+        },
+        "listing_name": "stripe-directory",
+        "ignored": [],
+        "findings": [
+          {
+            "level": "warn",
+            "code": "pipe-to-shell",
+            "message": "a download is piped into a shell or interpreter in SKILL.md (line 55); save the file, read it, then run it"
+          },
+          {
+            "level": "warn",
+            "code": "description-no-when",
+            "message": "no recognized trigger phrase (e.g. 'use when ...'); check whether the description makes clear when to choose this skill"
+          },
+          {
+            "level": "warn",
+            "code": "duplicate",
+            "message": "SKILL.md is identical to skills/stripe-directory; the same skill is counted twice"
+          }
+        ]
+      },
+      {
+        "name": "stripe-docs",
+        "manifest_status": null,
+        "path": "/tmp/task5/stripe__ai/providers/claude/plugin/skills/stripe-docs",
+        "relpath": "providers/claude/plugin/skills/stripe-docs",
+        "nested_in": null,
+        "state": "warn",
+        "error": null,
+        "disable_model_invocation": false,
+        "content_sha256": "af38e784edcdb2f1b273825705c749c1fb3a2614a25875d0705abde02eaa603f",
+        "skill_sha256": "5c4e8e6d6b125ec219774bd5bd1281dd68f660e37df4ca98952dc5b0635793e8",
+        "dokimi_version": "0.2.0",
+        "duplicate_of": "skills/stripe-docs",
+        "listing_chars": 213,
+        "listing": {
+          "description": "Use when the user or agent needs to read, search, or look up Stripe documentation or API reference. Prefer this over curl or WebFetch for any docs.stripe.com content. Use to fetch gated documentation.",
+          "source": "frontmatter",
+          "description_chars": 200,
+          "listing_chars": 211
+        },
+        "listing_name": "stripe-docs",
+        "ignored": [],
+        "findings": [
+          {
+            "level": "warn",
+            "code": "duplicate",
+            "message": "SKILL.md is identical to skills/stripe-docs; the same skill is counted twice"
+          }
+        ]
+      },
+      {
+        "name": "stripe-implementation-planner",
+        "manifest_status": null,
+        "path": "/tmp/task5/stripe__ai/providers/claude/plugin/skills/stripe-implementation-planner",
+        "relpath": "providers/claude/plugin/skills/stripe-implementation-planner",
+        "nested_in": null,
+        "state": "warn",
+        "error": null,
+        "disable_model_invocation": false,
+        "content_sha256": "93c80fe6ca118d1b5ff3356a3bc242e0152d69c71ff6dfd4049f8a64e75b7956",
+        "skill_sha256": "86b34170e5f394cb21c6998c42b0041f3694e67687490613d8b8d8f1eafa3bc1",
+        "dokimi_version": "0.2.0",
+        "duplicate_of": "skills/stripe-implementation-planner",
+        "listing_chars": 641,
+        "listing": {
+          "description": "Plans Stripe product selection and integration architecture for an initial Stripe setup or a material expansion of an existing setup. Use when the user needs personalized recommendations based on their business model, payment models, sales channels, geography, or platform requirements, including requests to plan and build an integration. Don't use for API-version upgrades, product-availability questions, existing-integration debugging, webhook troubleshooting, narrow code changes, product explanations, PR review alone, unrelated implementation planning, or when the user explicitly asks to skip planning.",
+          "source": "frontmatter",
+          "description_chars": 610,
+          "listing_chars": 639
+        },
+        "listing_name": "stripe-implementation-planner",
+        "ignored": [],
+        "findings": [
+          {
+            "level": "warn",
+            "code": "install-unpinned",
+            "message": "1 install name no version (npm @stripe/cli); pin each as `pkg==1.2.3` (pip) or `pkg@1.2.3` (npm)"
+          },
+          {
+            "level": "warn",
+            "code": "duplicate",
+            "message": "SKILL.md is identical to skills/stripe-implementation-planner; the same skill is counted twice"
+          }
+        ]
+      },
+      {
+        "name": "stripe-pay",
+        "manifest_status": null,
+        "path": "/tmp/task5/stripe__ai/providers/claude/plugin/skills/stripe-pay",
+        "relpath": "providers/claude/plugin/skills/stripe-pay",
+        "nested_in": null,
+        "state": "warn",
+        "error": null,
+        "disable_model_invocation": false,
+        "content_sha256": "9a5694730f8ca7b6e8a782110041ec4c4d6867e335863a6b47e9dd90a4aea482",
+        "skill_sha256": "ece86bf593e88c74fefc907ea81c3c0ac24bb87e0e0e39b1685b4954ffad2728",
+        "dokimi_version": "0.2.0",
+        "duplicate_of": "skills/stripe-pay",
+        "listing_chars": 297,
+        "listing": {
+          "description": "Helps users send funds to another Stripe business, transfer money to a Stripe Profile handle or network ID, or ask whether an agent can pay a Stripe business. Use Stripe Directory to find or verify a recipient when the user doesn't provide an exact Stripe Profile handle or network ID.",
+          "source": "frontmatter",
+          "description_chars": 285,
+          "listing_chars": 295
+        },
+        "listing_name": "stripe-pay",
+        "ignored": [],
+        "findings": [
+          {
+            "level": "warn",
+            "code": "duplicate",
+            "message": "SKILL.md is identical to skills/stripe-pay; the same skill is counted twice"
+          }
+        ]
+      },
+      {
+        "name": "stripe-projects",
+        "manifest_status": null,
+        "path": "/tmp/task5/stripe__ai/providers/claude/plugin/skills/stripe-projects",
+        "relpath": "providers/claude/plugin/skills/stripe-projects",
+        "nested_in": null,
+        "state": "warn",
+        "error": null,
+        "disable_model_invocation": false,
+        "content_sha256": "aed37f323132cf57dd413d22d4625862d317a1b204b4593699c01c99f2f74466",
+        "skill_sha256": "4622ad719dcb3d3b8a20c82b051d0fb475b714002384537f12c473053fd6abb7",
+        "dokimi_version": "0.2.0",
+        "duplicate_of": "skills/stripe-projects",
+        "listing_chars": 935,
+        "listing": {
+          "description": "Use when the user wants to provision infrastructure or third-party services using Stripe Projects. Triggers: \"I need a database\", \"set up auth\", \"add caching\", \"give me a Postgres\", \"provision Redis\", \"I need hosting\", \"add a vector DB\", \"get me an API key for X\", \"get credentials for X\", \"sign up for a service\", \"set up monitoring\", \"show me the catalog\", \"what can I provision\", \"browse providers\", \"add an LLM provider\", \"configure model provider\", \"add email sending\", \"set up search\", \"add a message queue\", \"set up object storage\", \"add feature flags\". Also trigger when the user asks how to get an API key or credentials for any third-party service \u2014 don't tell them to sign up manually; check the Projects catalog first. Also use for browsing services, checking project status, listing provisioned resources, viewing env vars, or any mention of projects.dev or adding/provisioning/connecting a cloud service.\n",
+          "source": "frontmatter",
+          "description_chars": 919,
+          "listing_chars": 934
+        },
+        "listing_name": "stripe-projects",
+        "ignored": [],
+        "findings": [
+          {
+            "level": "warn",
+            "code": "pipe-to-shell",
+            "message": "a download is piped into a shell or interpreter in SKILL.md (line 65); save the file, read it, then run it"
+          },
+          {
+            "level": "warn",
+            "code": "duplicate",
+            "message": "SKILL.md is identical to skills/stripe-projects; the same skill is counted twice"
+          }
+        ]
+      },
+      {
+        "name": "connect-recommend",
+        "manifest_status": null,
+        "path": "/tmp/task5/stripe__ai/providers/cursor/plugin/skills/connect-recommend",
+        "relpath": "providers/cursor/plugin/skills/connect-recommend",
+        "nested_in": null,
+        "state": "warn",
+        "error": null,
+        "disable_model_invocation": false,
+        "content_sha256": "d6da822dc55b03fd163663c64ed2a0bfb8c317bc531842aed2942c5141079d91",
+        "skill_sha256": "d57114a15cad9679804592fc7673e92a13274cb8cfbb52f89259d05ba9af23de",
+        "dokimi_version": "0.2.0",
+        "duplicate_of": "skills/connect-recommend",
+        "listing_chars": 823,
+        "listing": {
+          "description": "Use this skill when the user asks about Stripe Connect configuration, charge patterns, Dashboard access, or how to get started with Connect, is building a marketplace, platform, multi-vendor store, gig platform, or subscription platform, needs to pay out sellers, vendors, or providers, mentions split payments, revenue sharing, multi-party payments, or similar payment distribution concepts, provides a company URL or business description for a recommendation, builds SaaS that routes money between parties (for example, POS, booking, invoicing \u2014 not operational SaaS without payment routing), asks about onboarding or KYC for merchants, sellers, and vendors, mentions connected account Dashboard or responsibility configurations, or asks about payment flows, white-label payments, or embedded payments.",
+          "source": "frontmatter",
+          "description_chars": 804,
+          "listing_chars": 821
+        },
+        "listing_name": "connect-recommend",
+        "ignored": [],
+        "findings": [
+          {
+            "level": "warn",
+            "code": "body-too-large",
+            "message": "SKILL.md body is 343 lines and about 5389 tokens (characters / 4); the limit is 500 lines or 5000 tokens. Move the detail into bundled files."
+          },
+          {
+            "level": "warn",
+            "code": "duplicate",
+            "message": "SKILL.md is identical to skills/connect-recommend; the same skill is counted twice"
+          }
+        ]
+      },
+      {
+        "name": "connect-required-verification-information",
+        "manifest_status": null,
+        "path": "/tmp/task5/stripe__ai/providers/cursor/plugin/skills/connect-required-verification-information",
+        "relpath": "providers/cursor/plugin/skills/connect-required-verification-information",
+        "nested_in": null,
+        "state": "warn",
+        "error": null,
+        "disable_model_invocation": false,
+        "content_sha256": "5cbe414a69857bc4572d02001ddae686c8931f9cb38418fa346ce1231f5060da",
+        "skill_sha256": "9447e1a4e9c5adb7af5806b89e2ee857779183d3a29af7c593f1be069f53aded",
+        "dokimi_version": "0.2.0",
+        "duplicate_of": "skills/connect-required-verification-information",
+        "listing_chars": 474,
+        "listing": {
+          "description": "Use this skill when the user asks what information a Stripe Connect connected account must provide for verification, onboarding, KYC, or account requirements; when they need to compare requirements between connected-account setups; or when they ask which verification fields, documents, or business details are required for a particular platform country, account country, business type, dashboard, service agreement, or capability.",
+          "source": "frontmatter",
+          "description_chars": 431,
+          "listing_chars": 472
+        },
+        "listing_name": "connect-required-verification-information",
+        "ignored": [],
+        "findings": [
+          {
+            "level": "warn",
+            "code": "body-too-large",
+            "message": "SKILL.md body is 405 lines and about 7063 tokens (characters / 4); the limit is 500 lines or 5000 tokens. Move the detail into bundled files."
+          },
+          {
+            "level": "warn",
+            "code": "duplicate",
+            "message": "SKILL.md is identical to skills/connect-required-verification-information; the same skill is counted twice"
+          }
+        ]
+      },
+      {
+        "name": "metronome",
+        "manifest_status": null,
+        "path": "/tmp/task5/stripe__ai/providers/cursor/plugin/skills/metronome",
+        "relpath": "providers/cursor/plugin/skills/metronome",
+        "nested_in": null,
+        "state": "warn",
+        "error": null,
+        "disable_model_invocation": false,
+        "content_sha256": "1aa0b126bd9eb301575aa17443d5ef50529852f534a7c1fa12ce5f3b6022a697",
+        "skill_sha256": "1397cc81a9e480d5c84e40b6e93575112ffa8e398172dc31805ec8c3e35cf914",
+        "dokimi_version": "0.2.0",
+        "duplicate_of": "skills/metronome",
+        "listing_chars": 905,
+        "listing": {
+          "description": "Guides Metronome usage-based billing integration decisions \u2014 event ingestion (single and batch, idempotency, billable metrics), contract design (rate cards, overrides, dimensional pricing, products), invoicing lifecycle (grace periods, finalization, Stripe sync), credit and commit management (prepaid, postpaid, thresholds, auto-recharge), and Stripe integration (arrears invoicing, tax providers, line item limits). Use when building, modifying, or reviewing any Metronome integration \u2014 including ingesting usage events, creating customers, contracts, or rate cards, designing billable metric group keys, managing credits and commits, configuring invoicing, syncing invoices with Stripe Billing, billing AI applications for token usage, setting up self-serve (PLG) pricing, reviewing customer health, commit burn, portfolios, or renewals, or migrating from Stripe Billing Meters to Metronome.",
+          "source": "frontmatter",
+          "description_chars": 894,
+          "listing_chars": 903
+        },
+        "listing_name": "metronome",
+        "ignored": [],
+        "findings": [
+          {
+            "level": "warn",
+            "code": "duplicate",
+            "message": "SKILL.md is identical to skills/metronome; the same skill is counted twice"
+          }
+        ]
+      },
+      {
+        "name": "stripe-apps",
+        "manifest_status": null,
+        "path": "/tmp/task5/stripe__ai/providers/cursor/plugin/skills/stripe-apps",
+        "relpath": "providers/cursor/plugin/skills/stripe-apps",
+        "nested_in": null,
+        "state": "warn",
+        "error": null,
+        "disable_model_invocation": false,
+        "content_sha256": "b071c045b76d353c05e3878c0210bcde6b56e8886af529459e928705112bedc8",
+        "skill_sha256": "329aea057e8ff5f97f4ab4190dd51a912e883e5e58ec453157a2f769eed055c4",
+        "dokimi_version": "0.2.0",
+        "duplicate_of": "skills/stripe-apps",
+        "listing_chars": 455,
+        "listing": {
+          "description": "Build, modify, or review Stripe Apps and extensions using the relevant documentation and reference guides. Use for custom Stripe Dashboard UI, stripe-app.yaml, @stripe/ui-extension-sdk, @stripe/extensibility-sdk, script extensions, extension interfaces, custom workflow actions, and apps that authenticate to Stripe or react to events. Also use when deciding whether a Stripe extension can support the user's billing or workflow requirements.",
+          "source": "frontmatter",
+          "description_chars": 442,
+          "listing_chars": 453
+        },
+        "listing_name": "stripe-apps",
+        "ignored": [],
+        "findings": [
+          {
+            "level": "warn",
+            "code": "duplicate",
+            "message": "SKILL.md is identical to skills/stripe-apps; the same skill is counted twice"
+          }
+        ]
+      },
+      {
+        "name": "stripe-best-practices",
+        "manifest_status": null,
+        "path": "/tmp/task5/stripe__ai/providers/cursor/plugin/skills/stripe-best-practices",
+        "relpath": "providers/cursor/plugin/skills/stripe-best-practices",
+        "nested_in": null,
+        "state": "warn",
+        "error": null,
+        "disable_model_invocation": false,
+        "content_sha256": "a0e6381030507318e4e7d8063b22209e4a91f14beef7128d7c7247f283c6b773",
+        "skill_sha256": "1bdfc044efc2653a166039019a59fc8e14adb2de810318e0152d386ba1449b44",
+        "dokimi_version": "0.2.0",
+        "duplicate_of": "skills/stripe-best-practices",
+        "listing_chars": 916,
+        "listing": {
+          "description": "Guides Stripe integration decisions across development and test environment planning (separate sandboxes vs the shared test mode sandbox), API selection (Checkout Sessions vs PaymentIntents), Connect platform setup (Accounts v2, controller properties), billing/subscriptions, tax and registrations (Stripe Tax, automatic_tax, product tax codes), Treasury financial accounts, integration options (Checkout, Payment Element), migrating from deprecated Stripe APIs, and security best practices (API key management, API key permissions, webhooks, OAuth). Use when planning, building, modifying, testing, or reviewing any Stripe integration, including choosing a development environment, accepting payments, building marketplaces, integrating Stripe, processing payments, setting up subscriptions, collecting sales tax, VAT, or GST, creating connected accounts, or implementing secure key handling.",
+          "source": "frontmatter",
+          "description_chars": 893,
+          "listing_chars": 914
+        },
+        "listing_name": "stripe-best-practices",
+        "ignored": [],
+        "findings": [
+          {
+            "level": "warn",
+            "code": "duplicate",
+            "message": "SKILL.md is identical to skills/stripe-best-practices; the same skill is counted twice"
+          }
+        ]
+      },
+      {
+        "name": "stripe-bfcm-dashboard",
+        "manifest_status": null,
+        "path": "/tmp/task5/stripe__ai/providers/cursor/plugin/skills/stripe-bfcm-dashboard",
+        "relpath": "providers/cursor/plugin/skills/stripe-bfcm-dashboard",
+        "nested_in": null,
+        "state": "warn",
+        "error": null,
+        "disable_model_invocation": false,
+        "content_sha256": "b5c9dd7535dcb160abb19cf8a4ecd5174f122ee8132b4c7f50680d58c5d7c338",
+        "skill_sha256": "9559d0878ec3a71073f2775d650a8067c1b925d1bab8e6d9af4aebf732cf3ef2",
+        "dokimi_version": "0.2.0",
+        "duplicate_of": "skills/stripe-bfcm-dashboard",
+        "listing_chars": 522,
+        "listing": {
+          "description": "Builds a Black Friday and Cyber Monday (BFCM) season dashboard of payments, customers, and recurring revenue from the connected Stripe MCP account, as a hosted dashboard or artifact where the agent's tools support one, otherwise as one HTML file. For the 2026 BFCM season only. Use when a merchant asks for a BFCM, Black Friday, Cyber Monday, holiday, holiday sales, or peak-season dashboard, such as \"build me a holiday dashboard\" or \"build me a Cyber Monday dashboard,\" even without the word BFCM.",
+          "source": "frontmatter",
+          "description_chars": 499,
+          "listing_chars": 520
+        },
+        "listing_name": "stripe-bfcm-dashboard",
+        "ignored": [],
+        "findings": [
+          {
+            "level": "warn",
+            "code": "install-unpinned",
+            "message": "1 install name no version (npm @stripe/charts); pin each as `pkg==1.2.3` (pip) or `pkg@1.2.3` (npm)"
+          },
+          {
+            "level": "warn",
+            "code": "duplicate",
+            "message": "SKILL.md is identical to skills/stripe-bfcm-dashboard; the same skill is counted twice"
+          }
+        ]
+      },
+      {
+        "name": "stripe-directory",
+        "manifest_status": null,
+        "path": "/tmp/task5/stripe__ai/providers/cursor/plugin/skills/stripe-directory",
+        "relpath": "providers/cursor/plugin/skills/stripe-directory",
+        "nested_in": null,
+        "state": "warn",
+        "error": null,
+        "disable_model_invocation": false,
+        "content_sha256": "03c725f677a2461d3929d2fb4f6e53090f20bf7ea8679bd1cf30b25b3167caad",
+        "skill_sha256": "1c8cc48e297b9e68e33cc531f2bebec65b0e931cdae9b1b1429501f1aa219731",
+        "dokimi_version": "0.2.0",
+        "duplicate_of": "skills/stripe-directory",
+        "listing_chars": 617,
+        "listing": {
+          "description": "Identifies external providers, merchants, nonprofits, platforms, APIs, and software services, and resolves the documented way to engage them \u2014 to pay, donate, subscribe, book, provision, or integrate with them. Directory supplies verified recipients and their documented payment or engagement path. Results are ranked by agent-readiness (how reliably an agent can complete the interaction), relevance and popularity. Don't treat this as a search-only tool. Examples: \"setup a database\", \"find hosting\", \"pay X\", \"use Twilio\", \"donate $50 to the Red Cross\", \"book a table at Y\", \"subscribe to a CRM\".",
+          "source": "frontmatter",
+          "description_chars": 599,
+          "listing_chars": 615
+        },
+        "listing_name": "stripe-directory",
+        "ignored": [],
+        "findings": [
+          {
+            "level": "warn",
+            "code": "pipe-to-shell",
+            "message": "a download is piped into a shell or interpreter in SKILL.md (line 55); save the file, read it, then run it"
+          },
+          {
+            "level": "warn",
+            "code": "description-no-when",
+            "message": "no recognized trigger phrase (e.g. 'use when ...'); check whether the description makes clear when to choose this skill"
+          },
+          {
+            "level": "warn",
+            "code": "duplicate",
+            "message": "SKILL.md is identical to skills/stripe-directory; the same skill is counted twice"
+          }
+        ]
+      },
+      {
+        "name": "stripe-docs",
+        "manifest_status": null,
+        "path": "/tmp/task5/stripe__ai/providers/cursor/plugin/skills/stripe-docs",
+        "relpath": "providers/cursor/plugin/skills/stripe-docs",
+        "nested_in": null,
+        "state": "warn",
+        "error": null,
+        "disable_model_invocation": false,
+        "content_sha256": "af38e784edcdb2f1b273825705c749c1fb3a2614a25875d0705abde02eaa603f",
+        "skill_sha256": "5c4e8e6d6b125ec219774bd5bd1281dd68f660e37df4ca98952dc5b0635793e8",
+        "dokimi_version": "0.2.0",
+        "duplicate_of": "skills/stripe-docs",
+        "listing_chars": 213,
+        "listing": {
+          "description": "Use when the user or agent needs to read, search, or look up Stripe documentation or API reference. Prefer this over curl or WebFetch for any docs.stripe.com content. Use to fetch gated documentation.",
+          "source": "frontmatter",
+          "description_chars": 200,
+          "listing_chars": 211
+        },
+        "listing_name": "stripe-docs",
+        "ignored": [],
+        "findings": [
+          {
+            "level": "warn",
+            "code": "duplicate",
+            "message": "SKILL.md is identical to skills/stripe-docs; the same skill is counted twice"
+          }
+        ]
+      },
+      {
+        "name": "stripe-implementation-planner",
+        "manifest_status": null,
+        "path": "/tmp/task5/stripe__ai/providers/cursor/plugin/skills/stripe-implementation-planner",
+        "relpath": "providers/cursor/plugin/skills/stripe-implementation-planner",
+        "nested_in": null,
+        "state": "warn",
+        "error": null,
+        "disable_model_invocation": false,
+        "content_sha256": "93c80fe6ca118d1b5ff3356a3bc242e0152d69c71ff6dfd4049f8a64e75b7956",
+        "skill_sha256": "86b34170e5f394cb21c6998c42b0041f3694e67687490613d8b8d8f1eafa3bc1",
+        "dokimi_version": "0.2.0",
+        "duplicate_of": "skills/stripe-implementation-planner",
+        "listing_chars": 641,
+        "listing": {
+          "description": "Plans Stripe product selection and integration architecture for an initial Stripe setup or a material expansion of an existing setup. Use when the user needs personalized recommendations based on their business model, payment models, sales channels, geography, or platform requirements, including requests to plan and build an integration. Don't use for API-version upgrades, product-availability questions, existing-integration debugging, webhook troubleshooting, narrow code changes, product explanations, PR review alone, unrelated implementation planning, or when the user explicitly asks to skip planning.",
+          "source": "frontmatter",
+          "description_chars": 610,
+          "listing_chars": 639
+        },
+        "listing_name": "stripe-implementation-planner",
+        "ignored": [],
+        "findings": [
+          {
+            "level": "warn",
+            "code": "install-unpinned",
+            "message": "1 install name no version (npm @stripe/cli); pin each as `pkg==1.2.3` (pip) or `pkg@1.2.3` (npm)"
+          },
+          {
+            "level": "warn",
+            "code": "duplicate",
+            "message": "SKILL.md is identical to skills/stripe-implementation-planner; the same skill is counted twice"
+          }
+        ]
+      },
+      {
+        "name": "stripe-pay",
+        "manifest_status": null,
+        "path": "/tmp/task5/stripe__ai/providers/cursor/plugin/skills/stripe-pay",
+        "relpath": "providers/cursor/plugin/skills/stripe-pay",
+        "nested_in": null,
+        "state": "warn",
+        "error": null,
+        "disable_model_invocation": false,
+        "content_sha256": "9a5694730f8ca7b6e8a782110041ec4c4d6867e335863a6b47e9dd90a4aea482",
+        "skill_sha256": "ece86bf593e88c74fefc907ea81c3c0ac24bb87e0e0e39b1685b4954ffad2728",
+        "dokimi_version": "0.2.0",
+        "duplicate_of": "skills/stripe-pay",
+        "listing_chars": 297,
+        "listing": {
+          "description": "Helps users send funds to another Stripe business, transfer money to a Stripe Profile handle or network ID, or ask whether an agent can pay a Stripe business. Use Stripe Directory to find or verify a recipient when the user doesn't provide an exact Stripe Profile handle or network ID.",
+          "source": "frontmatter",
+          "description_chars": 285,
+          "listing_chars": 295
+        },
+        "listing_name": "stripe-pay",
+        "ignored": [],
+        "findings": [
+          {
+            "level": "warn",
+            "code": "duplicate",
+            "message": "SKILL.md is identical to skills/stripe-pay; the same skill is counted twice"
+          }
+        ]
+      },
+      {
+        "name": "stripe-projects",
+        "manifest_status": null,
+        "path": "/tmp/task5/stripe__ai/providers/cursor/plugin/skills/stripe-projects",
+        "relpath": "providers/cursor/plugin/skills/stripe-projects",
+        "nested_in": null,
+        "state": "warn",
+        "error": null,
+        "disable_model_invocation": false,
+        "content_sha256": "aed37f323132cf57dd413d22d4625862d317a1b204b4593699c01c99f2f74466",
+        "skill_sha256": "4622ad719dcb3d3b8a20c82b051d0fb475b714002384537f12c473053fd6abb7",
+        "dokimi_version": "0.2.0",
+        "duplicate_of": "skills/stripe-projects",
+        "listing_chars": 935,
+        "listing": {
+          "description": "Use when the user wants to provision infrastructure or third-party services using Stripe Projects. Triggers: \"I need a database\", \"set up auth\", \"add caching\", \"give me a Postgres\", \"provision Redis\", \"I need hosting\", \"add a vector DB\", \"get me an API key for X\", \"get credentials for X\", \"sign up for a service\", \"set up monitoring\", \"show me the catalog\", \"what can I provision\", \"browse providers\", \"add an LLM provider\", \"configure model provider\", \"add email sending\", \"set up search\", \"add a message queue\", \"set up object storage\", \"add feature flags\". Also trigger when the user asks how to get an API key or credentials for any third-party service \u2014 don't tell them to sign up manually; check the Projects catalog first. Also use for browsing services, checking project status, listing provisioned resources, viewing env vars, or any mention of projects.dev or adding/provisioning/connecting a cloud service.\n",
+          "source": "frontmatter",
+          "description_chars": 919,
+          "listing_chars": 934
+        },
+        "listing_name": "stripe-projects",
+        "ignored": [],
+        "findings": [
+          {
+            "level": "warn",
+            "code": "pipe-to-shell",
+            "message": "a download is piped into a shell or interpreter in SKILL.md (line 65); save the file, read it, then run it"
+          },
+          {
+            "level": "warn",
+            "code": "duplicate",
+            "message": "SKILL.md is identical to skills/stripe-projects; the same skill is counted twice"
+          }
+        ]
+      },
+      {
+        "name": "connect-recommend",
+        "manifest_status": null,
+        "path": "/tmp/task5/stripe__ai/providers/gemini/plugin/skills/connect-recommend",
+        "relpath": "providers/gemini/plugin/skills/connect-recommend",
+        "nested_in": null,
+        "state": "warn",
+        "error": null,
+        "disable_model_invocation": false,
+        "content_sha256": "d6da822dc55b03fd163663c64ed2a0bfb8c317bc531842aed2942c5141079d91",
+        "skill_sha256": "d57114a15cad9679804592fc7673e92a13274cb8cfbb52f89259d05ba9af23de",
+        "dokimi_version": "0.2.0",
+        "duplicate_of": "skills/connect-recommend",
+        "listing_chars": 823,
+        "listing": {
+          "description": "Use this skill when the user asks about Stripe Connect configuration, charge patterns, Dashboard access, or how to get started with Connect, is building a marketplace, platform, multi-vendor store, gig platform, or subscription platform, needs to pay out sellers, vendors, or providers, mentions split payments, revenue sharing, multi-party payments, or similar payment distribution concepts, provides a company URL or business description for a recommendation, builds SaaS that routes money between parties (for example, POS, booking, invoicing \u2014 not operational SaaS without payment routing), asks about onboarding or KYC for merchants, sellers, and vendors, mentions connected account Dashboard or responsibility configurations, or asks about payment flows, white-label payments, or embedded payments.",
+          "source": "frontmatter",
+          "description_chars": 804,
+          "listing_chars": 821
+        },
+        "listing_name": "connect-recommend",
+        "ignored": [],
+        "findings": [
+          {
+            "level": "warn",
+            "code": "body-too-large",
+            "message": "SKILL.md body is 343 lines and about 5389 tokens (characters / 4); the limit is 500 lines or 5000 tokens. Move the detail into bundled files."
+          },
+          {
+            "level": "warn",
+            "code": "duplicate",
+            "message": "SKILL.md is identical to skills/connect-recommend; the same skill is counted twice"
+          }
+        ]
+      },
+      {
+        "name": "connect-required-verification-information",
+        "manifest_status": null,
+        "path": "/tmp/task5/stripe__ai/providers/gemini/plugin/skills/connect-required-verification-information",
+        "relpath": "providers/gemini/plugin/skills/connect-required-verification-information",
+        "nested_in": null,
+        "state": "warn",
+        "error": null,
+        "disable_model_invocation": false,
+        "content_sha256": "5cbe414a69857bc4572d02001ddae686c8931f9cb38418fa346ce1231f5060da",
+        "skill_sha256": "9447e1a4e9c5adb7af5806b89e2ee857779183d3a29af7c593f1be069f53aded",
+        "dokimi_version": "0.2.0",
+        "duplicate_of": "skills/connect-required-verification-information",
+        "listing_chars": 474,
+        "listing": {
+          "description": "Use this skill when the user asks what information a Stripe Connect connected account must provide for verification, onboarding, KYC, or account requirements; when they need to compare requirements between connected-account setups; or when they ask which verification fields, documents, or business details are required for a particular platform country, account country, business type, dashboard, service agreement, or capability.",
+          "source": "frontmatter",
+          "description_chars": 431,
+          "listing_chars": 472
+        },
+        "listing_name": "connect-required-verification-information",
+        "ignored": [],
+        "findings": [
+          {
+            "level": "warn",
+            "code": "body-too-large",
+            "message": "SKILL.md body is 405 lines and about 7063 tokens (characters / 4); the limit is 500 lines or 5000 tokens. Move the detail into bundled files."
+          },
+          {
+            "level": "warn",
+            "code": "duplicate",
+            "message": "SKILL.md is identical to skills/connect-required-verification-information; the same skill is counted twice"
+          }
+        ]
+      },
+      {
+        "name": "metronome",
+        "manifest_status": null,
+        "path": "/tmp/task5/stripe__ai/providers/gemini/plugin/skills/metronome",
+        "relpath": "providers/gemini/plugin/skills/metronome",
+        "nested_in": null,
+        "state": "warn",
+        "error": null,
+        "disable_model_invocation": false,
+        "content_sha256": "1aa0b126bd9eb301575aa17443d5ef50529852f534a7c1fa12ce5f3b6022a697",
+        "skill_sha256": "1397cc81a9e480d5c84e40b6e93575112ffa8e398172dc31805ec8c3e35cf914",
+        "dokimi_version": "0.2.0",
+        "duplicate_of": "skills/metronome",
+        "listing_chars": 905,
+        "listing": {
+          "description": "Guides Metronome usage-based billing integration decisions \u2014 event ingestion (single and batch, idempotency, billable metrics), contract design (rate cards, overrides, dimensional pricing, products), invoicing lifecycle (grace periods, finalization, Stripe sync), credit and commit management (prepaid, postpaid, thresholds, auto-recharge), and Stripe integration (arrears invoicing, tax providers, line item limits). Use when building, modifying, or reviewing any Metronome integration \u2014 including ingesting usage events, creating customers, contracts, or rate cards, designing billable metric group keys, managing credits and commits, configuring invoicing, syncing invoices with Stripe Billing, billing AI applications for token usage, setting up self-serve (PLG) pricing, reviewing customer health, commit burn, portfolios, or renewals, or migrating from Stripe Billing Meters to Metronome.",
+          "source": "frontmatter",
+          "description_chars": 894,
+          "listing_chars": 903
+        },
+        "listing_name": "metronome",
+        "ignored": [],
+        "findings": [
+          {
+            "level": "warn",
+            "code": "duplicate",
+            "message": "SKILL.md is identical to skills/metronome; the same skill is counted twice"
+          }
+        ]
+      },
+      {
+        "name": "stripe-apps",
+        "manifest_status": null,
+        "path": "/tmp/task5/stripe__ai/providers/gemini/plugin/skills/stripe-apps",
+        "relpath": "providers/gemini/plugin/skills/stripe-apps",
+        "nested_in": null,
+        "state": "warn",
+        "error": null,
+        "disable_model_invocation": false,
+        "content_sha256": "b071c045b76d353c05e3878c0210bcde6b56e8886af529459e928705112bedc8",
+        "skill_sha256": "329aea057e8ff5f97f4ab4190dd51a912e883e5e58ec453157a2f769eed055c4",
+        "dokimi_version": "0.2.0",
+        "duplicate_of": "skills/stripe-apps",
+        "listing_chars": 455,
+        "listing": {
+          "description": "Build, modify, or review Stripe Apps and extensions using the relevant documentation and reference guides. Use for custom Stripe Dashboard UI, stripe-app.yaml, @stripe/ui-extension-sdk, @stripe/extensibility-sdk, script extensions, extension interfaces, custom workflow actions, and apps that authenticate to Stripe or react to events. Also use when deciding whether a Stripe extension can support the user's billing or workflow requirements.",
+          "source": "frontmatter",
+          "description_chars": 442,
+          "listing_chars": 453
+        },
+        "listing_name": "stripe-apps",
+        "ignored": [],
+        "findings": [
+          {
+            "level": "warn",
+            "code": "duplicate",
+            "message": "SKILL.md is identical to skills/stripe-apps; the same skill is counted twice"
+          }
+        ]
+      },
+      {
+        "name": "stripe-best-practices",
+        "manifest_status": null,
+        "path": "/tmp/task5/stripe__ai/providers/gemini/plugin/skills/stripe-best-practices",
+        "relpath": "providers/gemini/plugin/skills/stripe-best-practices",
+        "nested_in": null,
+        "state": "warn",
+        "error": null,
+        "disable_model_invocation": false,
+        "content_sha256": "a0e6381030507318e4e7d8063b22209e4a91f14beef7128d7c7247f283c6b773",
+        "skill_sha256": "1bdfc044efc2653a166039019a59fc8e14adb2de810318e0152d386ba1449b44",
+        "dokimi_version": "0.2.0",
+        "duplicate_of": "skills/stripe-best-practices",
+        "listing_chars": 916,
+        "listing": {
+          "description": "Guides Stripe integration decisions across development and test environment planning (separate sandboxes vs the shared test mode sandbox), API selection (Checkout Sessions vs PaymentIntents), Connect platform setup (Accounts v2, controller properties), billing/subscriptions, tax and registrations (Stripe Tax, automatic_tax, product tax codes), Treasury financial accounts, integration options (Checkout, Payment Element), migrating from deprecated Stripe APIs, and security best practices (API key management, API key permissions, webhooks, OAuth). Use when planning, building, modifying, testing, or reviewing any Stripe integration, including choosing a development environment, accepting payments, building marketplaces, integrating Stripe, processing payments, setting up subscriptions, collecting sales tax, VAT, or GST, creating connected accounts, or implementing secure key handling.",
+          "source": "frontmatter",
+          "description_chars": 893,
+          "listing_chars": 914
+        },
+        "listing_name": "stripe-best-practices",
+        "ignored": [],
+        "findings": [
+          {
+            "level": "warn",
+            "code": "duplicate",
+            "message": "SKILL.md is identical to skills/stripe-best-practices; the same skill is counted twice"
+          }
+        ]
+      },
+      {
+        "name": "stripe-bfcm-dashboard",
+        "manifest_status": null,
+        "path": "/tmp/task5/stripe__ai/providers/gemini/plugin/skills/stripe-bfcm-dashboard",
+        "relpath": "providers/gemini/plugin/skills/stripe-bfcm-dashboard",
+        "nested_in": null,
+        "state": "warn",
+        "error": null,
+        "disable_model_invocation": false,
+        "content_sha256": "b5c9dd7535dcb160abb19cf8a4ecd5174f122ee8132b4c7f50680d58c5d7c338",
+        "skill_sha256": "9559d0878ec3a71073f2775d650a8067c1b925d1bab8e6d9af4aebf732cf3ef2",
+        "dokimi_version": "0.2.0",
+        "duplicate_of": "skills/stripe-bfcm-dashboard",
+        "listing_chars": 522,
+        "listing": {
+          "description": "Builds a Black Friday and Cyber Monday (BFCM) season dashboard of payments, customers, and recurring revenue from the connected Stripe MCP account, as a hosted dashboard or artifact where the agent's tools support one, otherwise as one HTML file. For the 2026 BFCM season only. Use when a merchant asks for a BFCM, Black Friday, Cyber Monday, holiday, holiday sales, or peak-season dashboard, such as \"build me a holiday dashboard\" or \"build me a Cyber Monday dashboard,\" even without the word BFCM.",
+          "source": "frontmatter",
+          "description_chars": 499,
+          "listing_chars": 520
+        },
+        "listing_name": "stripe-bfcm-dashboard",
+        "ignored": [],
+        "findings": [
+          {
+            "level": "warn",
+            "code": "install-unpinned",
+            "message": "1 install name no version (npm @stripe/charts); pin each as `pkg==1.2.3` (pip) or `pkg@1.2.3` (npm)"
+          },
+          {
+            "level": "warn",
+            "code": "duplicate",
+            "message": "SKILL.md is identical to skills/stripe-bfcm-dashboard; the same skill is counted twice"
+          }
+        ]
+      },
+      {
+        "name": "stripe-directory",
+        "manifest_status": null,
+        "path": "/tmp/task5/stripe__ai/providers/gemini/plugin/skills/stripe-directory",
+        "relpath": "providers/gemini/plugin/skills/stripe-directory",
+        "nested_in": null,
+        "state": "warn",
+        "error": null,
+        "disable_model_invocation": false,
+        "content_sha256": "03c725f677a2461d3929d2fb4f6e53090f20bf7ea8679bd1cf30b25b3167caad",
+        "skill_sha256": "1c8cc48e297b9e68e33cc531f2bebec65b0e931cdae9b1b1429501f1aa219731",
+        "dokimi_version": "0.2.0",
+        "duplicate_of": "skills/stripe-directory",
+        "listing_chars": 617,
+        "listing": {
+          "description": "Identifies external providers, merchants, nonprofits, platforms, APIs, and software services, and resolves the documented way to engage them \u2014 to pay, donate, subscribe, book, provision, or integrate with them. Directory supplies verified recipients and their documented payment or engagement path. Results are ranked by agent-readiness (how reliably an agent can complete the interaction), relevance and popularity. Don't treat this as a search-only tool. Examples: \"setup a database\", \"find hosting\", \"pay X\", \"use Twilio\", \"donate $50 to the Red Cross\", \"book a table at Y\", \"subscribe to a CRM\".",
+          "source": "frontmatter",
+          "description_chars": 599,
+          "listing_chars": 615
+        },
+        "listing_name": "stripe-directory",
+        "ignored": [],
+        "findings": [
+          {
+            "level": "warn",
+            "code": "pipe-to-shell",
+            "message": "a download is piped into a shell or interpreter in SKILL.md (line 55); save the file, read it, then run it"
+          },
+          {
+            "level": "warn",
+            "code": "description-no-when",
+            "message": "no recognized trigger phrase (e.g. 'use when ...'); check whether the description makes clear when to choose this skill"
+          },
+          {
+            "level": "warn",
+            "code": "duplicate",
+            "message": "SKILL.md is identical to skills/stripe-directory; the same skill is counted twice"
+          }
+        ]
+      },
+      {
+        "name": "stripe-docs",
+        "manifest_status": null,
+        "path": "/tmp/task5/stripe__ai/providers/gemini/plugin/skills/stripe-docs",
+        "relpath": "providers/gemini/plugin/skills/stripe-docs",
+        "nested_in": null,
+        "state": "warn",
+        "error": null,
+        "disable_model_invocation": false,
+        "content_sha256": "af38e784edcdb2f1b273825705c749c1fb3a2614a25875d0705abde02eaa603f",
+        "skill_sha256": "5c4e8e6d6b125ec219774bd5bd1281dd68f660e37df4ca98952dc5b0635793e8",
+        "dokimi_version": "0.2.0",
+        "duplicate_of": "skills/stripe-docs",
+        "listing_chars": 213,
+        "listing": {
+          "description": "Use when the user or agent needs to read, search, or look up Stripe documentation or API reference. Prefer this over curl or WebFetch for any docs.stripe.com content. Use to fetch gated documentation.",
+          "source": "frontmatter",
+          "description_chars": 200,
+          "listing_chars": 211
+        },
+        "listing_name": "stripe-docs",
+        "ignored": [],
+        "findings": [
+          {
+            "level": "warn",
+            "code": "duplicate",
+            "message": "SKILL.md is identical to skills/stripe-docs; the same skill is counted twice"
+          }
+        ]
+      },
+      {
+        "name": "stripe-implementation-planner",
+        "manifest_status": null,
+        "path": "/tmp/task5/stripe__ai/providers/gemini/plugin/skills/stripe-implementation-planner",
+        "relpath": "providers/gemini/plugin/skills/stripe-implementation-planner",
+        "nested_in": null,
+        "state": "warn",
+        "error": null,
+        "disable_model_invocation": false,
+        "content_sha256": "93c80fe6ca118d1b5ff3356a3bc242e0152d69c71ff6dfd4049f8a64e75b7956",
+        "skill_sha256": "86b34170e5f394cb21c6998c42b0041f3694e67687490613d8b8d8f1eafa3bc1",
+        "dokimi_version": "0.2.0",
+        "duplicate_of": "skills/stripe-implementation-planner",
+        "listing_chars": 641,
+        "listing": {
+          "description": "Plans Stripe product selection and integration architecture for an initial Stripe setup or a material expansion of an existing setup. Use when the user needs personalized recommendations based on their business model, payment models, sales channels, geography, or platform requirements, including requests to plan and build an integration. Don't use for API-version upgrades, product-availability questions, existing-integration debugging, webhook troubleshooting, narrow code changes, product explanations, PR review alone, unrelated implementation planning, or when the user explicitly asks to skip planning.",
+          "source": "frontmatter",
+          "description_chars": 610,
+          "listing_chars": 639
+        },
+        "listing_name": "stripe-implementation-planner",
+        "ignored": [],
+        "findings": [
+          {
+            "level": "warn",
+            "code": "install-unpinned",
+            "message": "1 install name no version (npm @stripe/cli); pin each as `pkg==1.2.3` (pip) or `pkg@1.2.3` (npm)"
+          },
+          {
+            "level": "warn",
+            "code": "duplicate",
+            "message": "SKILL.md is identical to skills/stripe-implementation-planner; the same skill is counted twice"
+          }
+        ]
+      },
+      {
+        "name": "stripe-pay",
+        "manifest_status": null,
+        "path": "/tmp/task5/stripe__ai/providers/gemini/plugin/skills/stripe-pay",
+        "relpath": "providers/gemini/plugin/skills/stripe-pay",
+        "nested_in": null,
+        "state": "warn",
+        "error": null,
+        "disable_model_invocation": false,
+        "content_sha256": "9a5694730f8ca7b6e8a782110041ec4c4d6867e335863a6b47e9dd90a4aea482",
+        "skill_sha256": "ece86bf593e88c74fefc907ea81c3c0ac24bb87e0e0e39b1685b4954ffad2728",
+        "dokimi_version": "0.2.0",
+        "duplicate_of": "skills/stripe-pay",
+        "listing_chars": 297,
+        "listing": {
+          "description": "Helps users send funds to another Stripe business, transfer money to a Stripe Profile handle or network ID, or ask whether an agent can pay a Stripe business. Use Stripe Directory to find or verify a recipient when the user doesn't provide an exact Stripe Profile handle or network ID.",
+          "source": "frontmatter",
+          "description_chars": 285,
+          "listing_chars": 295
+        },
+        "listing_name": "stripe-pay",
+        "ignored": [],
+        "findings": [
+          {
+            "level": "warn",
+            "code": "duplicate",
+            "message": "SKILL.md is identical to skills/stripe-pay; the same skill is counted twice"
+          }
+        ]
+      },
+      {
+        "name": "stripe-projects",
+        "manifest_status": null,
+        "path": "/tmp/task5/stripe__ai/providers/gemini/plugin/skills/stripe-projects",
+        "relpath": "providers/gemini/plugin/skills/stripe-projects",
+        "nested_in": null,
+        "state": "warn",
+        "error": null,
+        "disable_model_invocation": false,
+        "content_sha256": "aed37f323132cf57dd413d22d4625862d317a1b204b4593699c01c99f2f74466",
+        "skill_sha256": "4622ad719dcb3d3b8a20c82b051d0fb475b714002384537f12c473053fd6abb7",
+        "dokimi_version": "0.2.0",
+        "duplicate_of": "skills/stripe-projects",
+        "listing_chars": 935,
+        "listing": {
+          "description": "Use when the user wants to provision infrastructure or third-party services using Stripe Projects. Triggers: \"I need a database\", \"set up auth\", \"add caching\", \"give me a Postgres\", \"provision Redis\", \"I need hosting\", \"add a vector DB\", \"get me an API key for X\", \"get credentials for X\", \"sign up for a service\", \"set up monitoring\", \"show me the catalog\", \"what can I provision\", \"browse providers\", \"add an LLM provider\", \"configure model provider\", \"add email sending\", \"set up search\", \"add a message queue\", \"set up object storage\", \"add feature flags\". Also trigger when the user asks how to get an API key or credentials for any third-party service \u2014 don't tell them to sign up manually; check the Projects catalog first. Also use for browsing services, checking project status, listing provisioned resources, viewing env vars, or any mention of projects.dev or adding/provisioning/connecting a cloud service.\n",
+          "source": "frontmatter",
+          "description_chars": 919,
+          "listing_chars": 934
+        },
+        "listing_name": "stripe-projects",
+        "ignored": [],
+        "findings": [
+          {
+            "level": "warn",
+            "code": "pipe-to-shell",
+            "message": "a download is piped into a shell or interpreter in SKILL.md (line 65); save the file, read it, then run it"
+          },
+          {
+            "level": "warn",
+            "code": "duplicate",
+            "message": "SKILL.md is identical to skills/stripe-projects; the same skill is counted twice"
+          }
+        ]
+      },
+      {
+        "name": "connect-recommend",
+        "manifest_status": null,
+        "path": "/tmp/task5/stripe__ai/providers/grok/plugin/skills/connect-recommend",
+        "relpath": "providers/grok/plugin/skills/connect-recommend",
+        "nested_in": null,
+        "state": "warn",
+        "error": null,
+        "disable_model_invocation": false,
+        "content_sha256": "d6da822dc55b03fd163663c64ed2a0bfb8c317bc531842aed2942c5141079d91",
+        "skill_sha256": "d57114a15cad9679804592fc7673e92a13274cb8cfbb52f89259d05ba9af23de",
+        "dokimi_version": "0.2.0",
+        "duplicate_of": "skills/connect-recommend",
+        "listing_chars": 823,
+        "listing": {
+          "description": "Use this skill when the user asks about Stripe Connect configuration, charge patterns, Dashboard access, or how to get started with Connect, is building a marketplace, platform, multi-vendor store, gig platform, or subscription platform, needs to pay out sellers, vendors, or providers, mentions split payments, revenue sharing, multi-party payments, or similar payment distribution concepts, provides a company URL or business description for a recommendation, builds SaaS that routes money between parties (for example, POS, booking, invoicing \u2014 not operational SaaS without payment routing), asks about onboarding or KYC for merchants, sellers, and vendors, mentions connected account Dashboard or responsibility configurations, or asks about payment flows, white-label payments, or embedded payments.",
+          "source": "frontmatter",
+          "description_chars": 804,
+          "listing_chars": 821
+        },
+        "listing_name": "connect-recommend",
+        "ignored": [],
+        "findings": [
+          {
+            "level": "warn",
+            "code": "body-too-large",
+            "message": "SKILL.md body is 343 lines and about 5389 tokens (characters / 4); the limit is 500 lines or 5000 tokens. Move the detail into bundled files."
+          },
+          {
+            "level": "warn",
+            "code": "duplicate",
+            "message": "SKILL.md is identical to skills/connect-recommend; the same skill is counted twice"
+          }
+        ]
+      },
+      {
+        "name": "connect-required-verification-information",
+        "manifest_status": null,
+        "path": "/tmp/task5/stripe__ai/providers/grok/plugin/skills/connect-required-verification-information",
+        "relpath": "providers/grok/plugin/skills/connect-required-verification-information",
+        "nested_in": null,
+        "state": "warn",
+        "error": null,
+        "disable_model_invocation": false,
+        "content_sha256": "5cbe414a69857bc4572d02001ddae686c8931f9cb38418fa346ce1231f5060da",
+        "skill_sha256": "9447e1a4e9c5adb7af5806b89e2ee857779183d3a29af7c593f1be069f53aded",
+        "dokimi_version": "0.2.0",
+        "duplicate_of": "skills/connect-required-verification-information",
+        "listing_chars": 474,
+        "listing": {
+          "description": "Use this skill when the user asks what information a Stripe Connect connected account must provide for verification, onboarding, KYC, or account requirements; when they need to compare requirements between connected-account setups; or when they ask which verification fields, documents, or business details are required for a particular platform country, account country, business type, dashboard, service agreement, or capability.",
+          "source": "frontmatter",
+          "description_chars": 431,
+          "listing_chars": 472
+        },
+        "listing_name": "connect-required-verification-information",
+        "ignored": [],
+        "findings": [
+          {
+            "level": "warn",
+            "code": "body-too-large",
+            "message": "SKILL.md body is 405 lines and about 7063 tokens (characters / 4); the limit is 500 lines or 5000 tokens. Move the detail into bundled files."
+          },
+          {
+            "level": "warn",
+            "code": "duplicate",
+            "message": "SKILL.md is identical to skills/connect-required-verification-information; the same skill is counted twice"
+          }
+        ]
+      },
+      {
+        "name": "metronome",
+        "manifest_status": null,
+        "path": "/tmp/task5/stripe__ai/providers/grok/plugin/skills/metronome",
+        "relpath": "providers/grok/plugin/skills/metronome",
+        "nested_in": null,
+        "state": "warn",
+        "error": null,
+        "disable_model_invocation": false,
+        "content_sha256": "1aa0b126bd9eb301575aa17443d5ef50529852f534a7c1fa12ce5f3b6022a697",
+        "skill_sha256": "1397cc81a9e480d5c84e40b6e93575112ffa8e398172dc31805ec8c3e35cf914",
+        "dokimi_version": "0.2.0",
+        "duplicate_of": "skills/metronome",
+        "listing_chars": 905,
+        "listing": {
+          "description": "Guides Metronome usage-based billing integration decisions \u2014 event ingestion (single and batch, idempotency, billable metrics), contract design (rate cards, overrides, dimensional pricing, products), invoicing lifecycle (grace periods, finalization, Stripe sync), credit and commit management (prepaid, postpaid, thresholds, auto-recharge), and Stripe integration (arrears invoicing, tax providers, line item limits). Use when building, modifying, or reviewing any Metronome integration \u2014 including ingesting usage events, creating customers, contracts, or rate cards, designing billable metric group keys, managing credits and commits, configuring invoicing, syncing invoices with Stripe Billing, billing AI applications for token usage, setting up self-serve (PLG) pricing, reviewing customer health, commit burn, portfolios, or renewals, or migrating from Stripe Billing Meters to Metronome.",
+          "source": "frontmatter",
+          "description_chars": 894,
+          "listing_chars": 903
+        },
+        "listing_name": "metronome",
+        "ignored": [],
+        "findings": [
+          {
+            "level": "warn",
+            "code": "duplicate",
+            "message": "SKILL.md is identical to skills/metronome; the same skill is counted twice"
+          }
+        ]
+      },
+      {
+        "name": "stripe-apps",
+        "manifest_status": null,
+        "path": "/tmp/task5/stripe__ai/providers/grok/plugin/skills/stripe-apps",
+        "relpath": "providers/grok/plugin/skills/stripe-apps",
+        "nested_in": null,
+        "state": "warn",
+        "error": null,
+        "disable_model_invocation": false,
+        "content_sha256": "b071c045b76d353c05e3878c0210bcde6b56e8886af529459e928705112bedc8",
+        "skill_sha256": "329aea057e8ff5f97f4ab4190dd51a912e883e5e58ec453157a2f769eed055c4",
+        "dokimi_version": "0.2.0",
+        "duplicate_of": "skills/stripe-apps",
+        "listing_chars": 455,
+        "listing": {
+          "description": "Build, modify, or review Stripe Apps and extensions using the relevant documentation and reference guides. Use for custom Stripe Dashboard UI, stripe-app.yaml, @stripe/ui-extension-sdk, @stripe/extensibility-sdk, script extensions, extension interfaces, custom workflow actions, and apps that authenticate to Stripe or react to events. Also use when deciding whether a Stripe extension can support the user's billing or workflow requirements.",
+          "source": "frontmatter",
+          "description_chars": 442,
+          "listing_chars": 453
+        },
+        "listing_name": "stripe-apps",
+        "ignored": [],
+        "findings": [
+          {
+            "level": "warn",
+            "code": "duplicate",
+            "message": "SKILL.md is identical to skills/stripe-apps; the same skill is counted twice"
+          }
+        ]
+      },
+      {
+        "name": "stripe-best-practices",
+        "manifest_status": null,
+        "path": "/tmp/task5/stripe__ai/providers/grok/plugin/skills/stripe-best-practices",
+        "relpath": "providers/grok/plugin/skills/stripe-best-practices",
+        "nested_in": null,
+        "state": "warn",
+        "error": null,
+        "disable_model_invocation": false,
+        "content_sha256": "a0e6381030507318e4e7d8063b22209e4a91f14beef7128d7c7247f283c6b773",
+        "skill_sha256": "1bdfc044efc2653a166039019a59fc8e14adb2de810318e0152d386ba1449b44",
+        "dokimi_version": "0.2.0",
+        "duplicate_of": "skills/stripe-best-practices",
+        "listing_chars": 916,
+        "listing": {
+          "description": "Guides Stripe integration decisions across development and test environment planning (separate sandboxes vs the shared test mode sandbox), API selection (Checkout Sessions vs PaymentIntents), Connect platform setup (Accounts v2, controller properties), billing/subscriptions, tax and registrations (Stripe Tax, automatic_tax, product tax codes), Treasury financial accounts, integration options (Checkout, Payment Element), migrating from deprecated Stripe APIs, and security best practices (API key management, API key permissions, webhooks, OAuth). Use when planning, building, modifying, testing, or reviewing any Stripe integration, including choosing a development environment, accepting payments, building marketplaces, integrating Stripe, processing payments, setting up subscriptions, collecting sales tax, VAT, or GST, creating connected accounts, or implementing secure key handling.",
+          "source": "frontmatter",
+          "description_chars": 893,
+          "listing_chars": 914
+        },
+        "listing_name": "stripe-best-practices",
+        "ignored": [],
+        "findings": [
+          {
+            "level": "warn",
+            "code": "duplicate",
+            "message": "SKILL.md is identical to skills/stripe-best-practices; the same skill is counted twice"
+          }
+        ]
+      },
+      {
+        "name": "stripe-bfcm-dashboard",
+        "manifest_status": null,
+        "path": "/tmp/task5/stripe__ai/providers/grok/plugin/skills/stripe-bfcm-dashboard",
+        "relpath": "providers/grok/plugin/skills/stripe-bfcm-dashboard",
+        "nested_in": null,
+        "state": "warn",
+        "error": null,
+        "disable_model_invocation": false,
+        "content_sha256": "b5c9dd7535dcb160abb19cf8a4ecd5174f122ee8132b4c7f50680d58c5d7c338",
+        "skill_sha256": "9559d0878ec3a71073f2775d650a8067c1b925d1bab8e6d9af4aebf732cf3ef2",
+        "dokimi_version": "0.2.0",
+        "duplicate_of": "skills/stripe-bfcm-dashboard",
+        "listing_chars": 522,
+        "listing": {
+          "description": "Builds a Black Friday and Cyber Monday (BFCM) season dashboard of payments, customers, and recurring revenue from the connected Stripe MCP account, as a hosted dashboard or artifact where the agent's tools support one, otherwise as one HTML file. For the 2026 BFCM season only. Use when a merchant asks for a BFCM, Black Friday, Cyber Monday, holiday, holiday sales, or peak-season dashboard, such as \"build me a holiday dashboard\" or \"build me a Cyber Monday dashboard,\" even without the word BFCM.",
+          "source": "frontmatter",
+          "description_chars": 499,
+          "listing_chars": 520
+        },
+        "listing_name": "stripe-bfcm-dashboard",
+        "ignored": [],
+        "findings": [
+          {
+            "level": "warn",
+            "code": "install-unpinned",
+            "message": "1 install name no version (npm @stripe/charts); pin each as `pkg==1.2.3` (pip) or `pkg@1.2.3` (npm)"
+          },
+          {
+            "level": "warn",
+            "code": "duplicate",
+            "message": "SKILL.md is identical to skills/stripe-bfcm-dashboard; the same skill is counted twice"
+          }
+        ]
+      },
+      {
+        "name": "stripe-directory",
+        "manifest_status": null,
+        "path": "/tmp/task5/stripe__ai/providers/grok/plugin/skills/stripe-directory",
+        "relpath": "providers/grok/plugin/skills/stripe-directory",
+        "nested_in": null,
+        "state": "warn",
+        "error": null,
+        "disable_model_invocation": false,
+        "content_sha256": "03c725f677a2461d3929d2fb4f6e53090f20bf7ea8679bd1cf30b25b3167caad",
+        "skill_sha256": "1c8cc48e297b9e68e33cc531f2bebec65b0e931cdae9b1b1429501f1aa219731",
+        "dokimi_version": "0.2.0",
+        "duplicate_of": "skills/stripe-directory",
+        "listing_chars": 617,
+        "listing": {
+          "description": "Identifies external providers, merchants, nonprofits, platforms, APIs, and software services, and resolves the documented way to engage them \u2014 to pay, donate, subscribe, book, provision, or integrate with them. Directory supplies verified recipients and their documented payment or engagement path. Results are ranked by agent-readiness (how reliably an agent can complete the interaction), relevance and popularity. Don't treat this as a search-only tool. Examples: \"setup a database\", \"find hosting\", \"pay X\", \"use Twilio\", \"donate $50 to the Red Cross\", \"book a table at Y\", \"subscribe to a CRM\".",
+          "source": "frontmatter",
+          "description_chars": 599,
+          "listing_chars": 615
+        },
+        "listing_name": "stripe-directory",
+        "ignored": [],
+        "findings": [
+          {
+            "level": "warn",
+            "code": "pipe-to-shell",
+            "message": "a download is piped into a shell or interpreter in SKILL.md (line 55); save the file, read it, then run it"
+          },
+          {
+            "level": "warn",
+            "code": "description-no-when",
+            "message": "no recognized trigger phrase (e.g. 'use when ...'); check whether the description makes clear when to choose this skill"
+          },
+          {
+            "level": "warn",
+            "code": "duplicate",
+            "message": "SKILL.md is identical to skills/stripe-directory; the same skill is counted twice"
+          }
+        ]
+      },
+      {
+        "name": "stripe-docs",
+        "manifest_status": null,
+        "path": "/tmp/task5/stripe__ai/providers/grok/plugin/skills/stripe-docs",
+        "relpath": "providers/grok/plugin/skills/stripe-docs",
+        "nested_in": null,
+        "state": "warn",
+        "error": null,
+        "disable_model_invocation": false,
+        "content_sha256": "af38e784edcdb2f1b273825705c749c1fb3a2614a25875d0705abde02eaa603f",
+        "skill_sha256": "5c4e8e6d6b125ec219774bd5bd1281dd68f660e37df4ca98952dc5b0635793e8",
+        "dokimi_version": "0.2.0",
+        "duplicate_of": "skills/stripe-docs",
+        "listing_chars": 213,
+        "listing": {
+          "description": "Use when the user or agent needs to read, search, or look up Stripe documentation or API reference. Prefer this over curl or WebFetch for any docs.stripe.com content. Use to fetch gated documentation.",
+          "source": "frontmatter",
+          "description_chars": 200,
+          "listing_chars": 211
+        },
+        "listing_name": "stripe-docs",
+        "ignored": [],
+        "findings": [
+          {
+            "level": "warn",
+            "code": "duplicate",
+            "message": "SKILL.md is identical to skills/stripe-docs; the same skill is counted twice"
+          }
+        ]
+      },
+      {
+        "name": "stripe-implementation-planner",
+        "manifest_status": null,
+        "path": "/tmp/task5/stripe__ai/providers/grok/plugin/skills/stripe-implementation-planner",
+        "relpath": "providers/grok/plugin/skills/stripe-implementation-planner",
+        "nested_in": null,
+        "state": "warn",
+        "error": null,
+        "disable_model_invocation": false,
+        "content_sha256": "93c80fe6ca118d1b5ff3356a3bc242e0152d69c71ff6dfd4049f8a64e75b7956",
+        "skill_sha256": "86b34170e5f394cb21c6998c42b0041f3694e67687490613d8b8d8f1eafa3bc1",
+        "dokimi_version": "0.2.0",
+        "duplicate_of": "skills/stripe-implementation-planner",
+        "listing_chars": 641,
+        "listing": {
+          "description": "Plans Stripe product selection and integration architecture for an initial Stripe setup or a material expansion of an existing setup. Use when the user needs personalized recommendations based on their business model, payment models, sales channels, geography, or platform requirements, including requests to plan and build an integration. Don't use for API-version upgrades, product-availability questions, existing-integration debugging, webhook troubleshooting, narrow code changes, product explanations, PR review alone, unrelated implementation planning, or when the user explicitly asks to skip planning.",
+          "source": "frontmatter",
+          "description_chars": 610,
+          "listing_chars": 639
+        },
+        "listing_name": "stripe-implementation-planner",
+        "ignored": [],
+        "findings": [
+          {
+            "level": "warn",
+            "code": "install-unpinned",
+            "message": "1 install name no version (npm @stripe/cli); pin each as `pkg==1.2.3` (pip) or `pkg@1.2.3` (npm)"
+          },
+          {
+            "level": "warn",
+            "code": "duplicate",
+            "message": "SKILL.md is identical to skills/stripe-implementation-planner; the same skill is counted twice"
+          }
+        ]
+      },
+      {
+        "name": "stripe-pay",
+        "manifest_status": null,
+        "path": "/tmp/task5/stripe__ai/providers/grok/plugin/skills/stripe-pay",
+        "relpath": "providers/grok/plugin/skills/stripe-pay",
+        "nested_in": null,
+        "state": "warn",
+        "error": null,
+        "disable_model_invocation": false,
+        "content_sha256": "9a5694730f8ca7b6e8a782110041ec4c4d6867e335863a6b47e9dd90a4aea482",
+        "skill_sha256": "ece86bf593e88c74fefc907ea81c3c0ac24bb87e0e0e39b1685b4954ffad2728",
+        "dokimi_version": "0.2.0",
+        "duplicate_of": "skills/stripe-pay",
+        "listing_chars": 297,
+        "listing": {
+          "description": "Helps users send funds to another Stripe business, transfer money to a Stripe Profile handle or network ID, or ask whether an agent can pay a Stripe business. Use Stripe Directory to find or verify a recipient when the user doesn't provide an exact Stripe Profile handle or network ID.",
+          "source": "frontmatter",
+          "description_chars": 285,
+          "listing_chars": 295
+        },
+        "listing_name": "stripe-pay",
+        "ignored": [],
+        "findings": [
+          {
+            "level": "warn",
+            "code": "duplicate",
+            "message": "SKILL.md is identical to skills/stripe-pay; the same skill is counted twice"
+          }
+        ]
+      },
+      {
+        "name": "stripe-projects",
+        "manifest_status": null,
+        "path": "/tmp/task5/stripe__ai/providers/grok/plugin/skills/stripe-projects",
+        "relpath": "providers/grok/plugin/skills/stripe-projects",
+        "nested_in": null,
+        "state": "warn",
+        "error": null,
+        "disable_model_invocation": false,
+        "content_sha256": "aed37f323132cf57dd413d22d4625862d317a1b204b4593699c01c99f2f74466",
+        "skill_sha256": "4622ad719dcb3d3b8a20c82b051d0fb475b714002384537f12c473053fd6abb7",
+        "dokimi_version": "0.2.0",
+        "duplicate_of": "skills/stripe-projects",
+        "listing_chars": 935,
+        "listing": {
+          "description": "Use when the user wants to provision infrastructure or third-party services using Stripe Projects. Triggers: \"I need a database\", \"set up auth\", \"add caching\", \"give me a Postgres\", \"provision Redis\", \"I need hosting\", \"add a vector DB\", \"get me an API key for X\", \"get credentials for X\", \"sign up for a service\", \"set up monitoring\", \"show me the catalog\", \"what can I provision\", \"browse providers\", \"add an LLM provider\", \"configure model provider\", \"add email sending\", \"set up search\", \"add a message queue\", \"set up object storage\", \"add feature flags\". Also trigger when the user asks how to get an API key or credentials for any third-party service \u2014 don't tell them to sign up manually; check the Projects catalog first. Also use for browsing services, checking project status, listing provisioned resources, viewing env vars, or any mention of projects.dev or adding/provisioning/connecting a cloud service.\n",
+          "source": "frontmatter",
+          "description_chars": 919,
+          "listing_chars": 934
+        },
+        "listing_name": "stripe-projects",
+        "ignored": [],
+        "findings": [
+          {
+            "level": "warn",
+            "code": "pipe-to-shell",
+            "message": "a download is piped into a shell or interpreter in SKILL.md (line 65); save the file, read it, then run it"
+          },
+          {
+            "level": "warn",
+            "code": "duplicate",
+            "message": "SKILL.md is identical to skills/stripe-projects; the same skill is counted twice"
+          }
+        ]
+      },
+      {
+        "name": "connect-recommend",
+        "manifest_status": null,
+        "path": "/tmp/task5/stripe__ai/skills/connect-recommend",
+        "relpath": "skills/connect-recommend",
+        "nested_in": null,
+        "state": "warn",
+        "error": null,
+        "disable_model_invocation": false,
+        "content_sha256": "d6da822dc55b03fd163663c64ed2a0bfb8c317bc531842aed2942c5141079d91",
+        "skill_sha256": "d57114a15cad9679804592fc7673e92a13274cb8cfbb52f89259d05ba9af23de",
+        "dokimi_version": "0.2.0",
+        "duplicate_of": null,
+        "listing_chars": 823,
+        "listing": {
+          "description": "Use this skill when the user asks about Stripe Connect configuration, charge patterns, Dashboard access, or how to get started with Connect, is building a marketplace, platform, multi-vendor store, gig platform, or subscription platform, needs to pay out sellers, vendors, or providers, mentions split payments, revenue sharing, multi-party payments, or similar payment distribution concepts, provides a company URL or business description for a recommendation, builds SaaS that routes money between parties (for example, POS, booking, invoicing \u2014 not operational SaaS without payment routing), asks about onboarding or KYC for merchants, sellers, and vendors, mentions connected account Dashboard or responsibility configurations, or asks about payment flows, white-label payments, or embedded payments.",
+          "source": "frontmatter",
+          "description_chars": 804,
+          "listing_chars": 821
+        },
+        "listing_name": "connect-recommend",
+        "ignored": [],
+        "findings": [
+          {
+            "level": "warn",
+            "code": "body-too-large",
+            "message": "SKILL.md body is 343 lines and about 5389 tokens (characters / 4); the limit is 500 lines or 5000 tokens. Move the detail into bundled files."
+          }
+        ]
+      },
+      {
+        "name": "connect-required-verification-information",
+        "manifest_status": null,
+        "path": "/tmp/task5/stripe__ai/skills/connect-required-verification-information",
+        "relpath": "skills/connect-required-verification-information",
+        "nested_in": null,
+        "state": "warn",
+        "error": null,
+        "disable_model_invocation": false,
+        "content_sha256": "5cbe414a69857bc4572d02001ddae686c8931f9cb38418fa346ce1231f5060da",
+        "skill_sha256": "9447e1a4e9c5adb7af5806b89e2ee857779183d3a29af7c593f1be069f53aded",
+        "dokimi_version": "0.2.0",
+        "duplicate_of": null,
+        "listing_chars": 474,
+        "listing": {
+          "description": "Use this skill when the user asks what information a Stripe Connect connected account must provide for verification, onboarding, KYC, or account requirements; when they need to compare requirements between connected-account setups; or when they ask which verification fields, documents, or business details are required for a particular platform country, account country, business type, dashboard, service agreement, or capability.",
+          "source": "frontmatter",
+          "description_chars": 431,
+          "listing_chars": 472
+        },
+        "listing_name": "connect-required-verification-information",
+        "ignored": [],
+        "findings": [
+          {
+            "level": "warn",
+            "code": "body-too-large",
+            "message": "SKILL.md body is 405 lines and about 7063 tokens (characters / 4); the limit is 500 lines or 5000 tokens. Move the detail into bundled files."
+          }
+        ]
+      },
+      {
+        "name": "metronome",
+        "manifest_status": null,
+        "path": "/tmp/task5/stripe__ai/skills/metronome",
+        "relpath": "skills/metronome",
+        "nested_in": null,
+        "state": "ok",
+        "error": null,
+        "disable_model_invocation": false,
+        "content_sha256": "1aa0b126bd9eb301575aa17443d5ef50529852f534a7c1fa12ce5f3b6022a697",
+        "skill_sha256": "1397cc81a9e480d5c84e40b6e93575112ffa8e398172dc31805ec8c3e35cf914",
+        "dokimi_version": "0.2.0",
+        "duplicate_of": null,
+        "listing_chars": 905,
+        "listing": {
+          "description": "Guides Metronome usage-based billing integration decisions \u2014 event ingestion (single and batch, idempotency, billable metrics), contract design (rate cards, overrides, dimensional pricing, products), invoicing lifecycle (grace periods, finalization, Stripe sync), credit and commit management (prepaid, postpaid, thresholds, auto-recharge), and Stripe integration (arrears invoicing, tax providers, line item limits). Use when building, modifying, or reviewing any Metronome integration \u2014 including ingesting usage events, creating customers, contracts, or rate cards, designing billable metric group keys, managing credits and commits, configuring invoicing, syncing invoices with Stripe Billing, billing AI applications for token usage, setting up self-serve (PLG) pricing, reviewing customer health, commit burn, portfolios, or renewals, or migrating from Stripe Billing Meters to Metronome.",
+          "source": "frontmatter",
+          "description_chars": 894,
+          "listing_chars": 903
+        },
+        "listing_name": "metronome",
+        "ignored": [],
+        "findings": []
+      },
+      {
+        "name": "stripe-apps",
+        "manifest_status": null,
+        "path": "/tmp/task5/stripe__ai/skills/stripe-apps",
+        "relpath": "skills/stripe-apps",
+        "nested_in": null,
+        "state": "ok",
+        "error": null,
+        "disable_model_invocation": false,
+        "content_sha256": "b071c045b76d353c05e3878c0210bcde6b56e8886af529459e928705112bedc8",
+        "skill_sha256": "329aea057e8ff5f97f4ab4190dd51a912e883e5e58ec453157a2f769eed055c4",
+        "dokimi_version": "0.2.0",
+        "duplicate_of": null,
+        "listing_chars": 455,
+        "listing": {
+          "description": "Build, modify, or review Stripe Apps and extensions using the relevant documentation and reference guides. Use for custom Stripe Dashboard UI, stripe-app.yaml, @stripe/ui-extension-sdk, @stripe/extensibility-sdk, script extensions, extension interfaces, custom workflow actions, and apps that authenticate to Stripe or react to events. Also use when deciding whether a Stripe extension can support the user's billing or workflow requirements.",
+          "source": "frontmatter",
+          "description_chars": 442,
+          "listing_chars": 453
+        },
+        "listing_name": "stripe-apps",
+        "ignored": [],
+        "findings": []
+      },
+      {
+        "name": "stripe-best-practices",
+        "manifest_status": null,
+        "path": "/tmp/task5/stripe__ai/skills/stripe-best-practices",
+        "relpath": "skills/stripe-best-practices",
+        "nested_in": null,
+        "state": "ok",
+        "error": null,
+        "disable_model_invocation": false,
+        "content_sha256": "a0e6381030507318e4e7d8063b22209e4a91f14beef7128d7c7247f283c6b773",
+        "skill_sha256": "1bdfc044efc2653a166039019a59fc8e14adb2de810318e0152d386ba1449b44",
+        "dokimi_version": "0.2.0",
+        "duplicate_of": null,
+        "listing_chars": 916,
+        "listing": {
+          "description": "Guides Stripe integration decisions across development and test environment planning (separate sandboxes vs the shared test mode sandbox), API selection (Checkout Sessions vs PaymentIntents), Connect platform setup (Accounts v2, controller properties), billing/subscriptions, tax and registrations (Stripe Tax, automatic_tax, product tax codes), Treasury financial accounts, integration options (Checkout, Payment Element), migrating from deprecated Stripe APIs, and security best practices (API key management, API key permissions, webhooks, OAuth). Use when planning, building, modifying, testing, or reviewing any Stripe integration, including choosing a development environment, accepting payments, building marketplaces, integrating Stripe, processing payments, setting up subscriptions, collecting sales tax, VAT, or GST, creating connected accounts, or implementing secure key handling.",
+          "source": "frontmatter",
+          "description_chars": 893,
+          "listing_chars": 914
+        },
+        "listing_name": "stripe-best-practices",
+        "ignored": [],
+        "findings": []
+      },
+      {
+        "name": "stripe-bfcm-dashboard",
+        "manifest_status": null,
+        "path": "/tmp/task5/stripe__ai/skills/stripe-bfcm-dashboard",
+        "relpath": "skills/stripe-bfcm-dashboard",
+        "nested_in": null,
+        "state": "warn",
+        "error": null,
+        "disable_model_invocation": false,
+        "content_sha256": "b5c9dd7535dcb160abb19cf8a4ecd5174f122ee8132b4c7f50680d58c5d7c338",
+        "skill_sha256": "9559d0878ec3a71073f2775d650a8067c1b925d1bab8e6d9af4aebf732cf3ef2",
+        "dokimi_version": "0.2.0",
+        "duplicate_of": null,
+        "listing_chars": 522,
+        "listing": {
+          "description": "Builds a Black Friday and Cyber Monday (BFCM) season dashboard of payments, customers, and recurring revenue from the connected Stripe MCP account, as a hosted dashboard or artifact where the agent's tools support one, otherwise as one HTML file. For the 2026 BFCM season only. Use when a merchant asks for a BFCM, Black Friday, Cyber Monday, holiday, holiday sales, or peak-season dashboard, such as \"build me a holiday dashboard\" or \"build me a Cyber Monday dashboard,\" even without the word BFCM.",
+          "source": "frontmatter",
+          "description_chars": 499,
+          "listing_chars": 520
+        },
+        "listing_name": "stripe-bfcm-dashboard",
+        "ignored": [],
+        "findings": [
+          {
+            "level": "warn",
+            "code": "install-unpinned",
+            "message": "1 install name no version (npm @stripe/charts); pin each as `pkg==1.2.3` (pip) or `pkg@1.2.3` (npm)"
+          }
+        ]
+      },
+      {
+        "name": "stripe-directory",
+        "manifest_status": null,
+        "path": "/tmp/task5/stripe__ai/skills/stripe-directory",
+        "relpath": "skills/stripe-directory",
+        "nested_in": null,
+        "state": "warn",
+        "error": null,
+        "disable_model_invocation": false,
+        "content_sha256": "03c725f677a2461d3929d2fb4f6e53090f20bf7ea8679bd1cf30b25b3167caad",
+        "skill_sha256": "1c8cc48e297b9e68e33cc531f2bebec65b0e931cdae9b1b1429501f1aa219731",
+        "dokimi_version": "0.2.0",
+        "duplicate_of": null,
+        "listing_chars": 617,
+        "listing": {
+          "description": "Identifies external providers, merchants, nonprofits, platforms, APIs, and software services, and resolves the documented way to engage them \u2014 to pay, donate, subscribe, book, provision, or integrate with them. Directory supplies verified recipients and their documented payment or engagement path. Results are ranked by agent-readiness (how reliably an agent can complete the interaction), relevance and popularity. Don't treat this as a search-only tool. Examples: \"setup a database\", \"find hosting\", \"pay X\", \"use Twilio\", \"donate $50 to the Red Cross\", \"book a table at Y\", \"subscribe to a CRM\".",
+          "source": "frontmatter",
+          "description_chars": 599,
+          "listing_chars": 615
+        },
+        "listing_name": "stripe-directory",
+        "ignored": [],
+        "findings": [
+          {
+            "level": "warn",
+            "code": "pipe-to-shell",
+            "message": "a download is piped into a shell or interpreter in SKILL.md (line 55); save the file, read it, then run it"
+          },
+          {
+            "level": "warn",
+            "code": "description-no-when",
+            "message": "no recognized trigger phrase (e.g. 'use when ...'); check whether the description makes clear when to choose this skill"
+          }
+        ]
+      },
+      {
+        "name": "stripe-docs",
+        "manifest_status": null,
+        "path": "/tmp/task5/stripe__ai/skills/stripe-docs",
+        "relpath": "skills/stripe-docs",
+        "nested_in": null,
+        "state": "ok",
+        "error": null,
+        "disable_model_invocation": false,
+        "content_sha256": "af38e784edcdb2f1b273825705c749c1fb3a2614a25875d0705abde02eaa603f",
+        "skill_sha256": "5c4e8e6d6b125ec219774bd5bd1281dd68f660e37df4ca98952dc5b0635793e8",
+        "dokimi_version": "0.2.0",
+        "duplicate_of": null,
+        "listing_chars": 213,
+        "listing": {
+          "description": "Use when the user or agent needs to read, search, or look up Stripe documentation or API reference. Prefer this over curl or WebFetch for any docs.stripe.com content. Use to fetch gated documentation.",
+          "source": "frontmatter",
+          "description_chars": 200,
+          "listing_chars": 211
+        },
+        "listing_name": "stripe-docs",
+        "ignored": [],
+        "findings": []
+      },
+      {
+        "name": "stripe-implementation-planner",
+        "manifest_status": null,
+        "path": "/tmp/task5/stripe__ai/skills/stripe-implementation-planner",
+        "relpath": "skills/stripe-implementation-planner",
+        "nested_in": null,
+        "state": "warn",
+        "error": null,
+        "disable_model_invocation": false,
+        "content_sha256": "93c80fe6ca118d1b5ff3356a3bc242e0152d69c71ff6dfd4049f8a64e75b7956",
+        "skill_sha256": "86b34170e5f394cb21c6998c42b0041f3694e67687490613d8b8d8f1eafa3bc1",
+        "dokimi_version": "0.2.0",
+        "duplicate_of": null,
+        "listing_chars": 641,
+        "listing": {
+          "description": "Plans Stripe product selection and integration architecture for an initial Stripe setup or a material expansion of an existing setup. Use when the user needs personalized recommendations based on their business model, payment models, sales channels, geography, or platform requirements, including requests to plan and build an integration. Don't use for API-version upgrades, product-availability questions, existing-integration debugging, webhook troubleshooting, narrow code changes, product explanations, PR review alone, unrelated implementation planning, or when the user explicitly asks to skip planning.",
+          "source": "frontmatter",
+          "description_chars": 610,
+          "listing_chars": 639
+        },
+        "listing_name": "stripe-implementation-planner",
+        "ignored": [],
+        "findings": [
+          {
+            "level": "warn",
+            "code": "install-unpinned",
+            "message": "1 install name no version (npm @stripe/cli); pin each as `pkg==1.2.3` (pip) or `pkg@1.2.3` (npm)"
+          }
+        ]
+      },
+      {
+        "name": "stripe-pay",
+        "manifest_status": null,
+        "path": "/tmp/task5/stripe__ai/skills/stripe-pay",
+        "relpath": "skills/stripe-pay",
+        "nested_in": null,
+        "state": "ok",
+        "error": null,
+        "disable_model_invocation": false,
+        "content_sha256": "9a5694730f8ca7b6e8a782110041ec4c4d6867e335863a6b47e9dd90a4aea482",
+        "skill_sha256": "ece86bf593e88c74fefc907ea81c3c0ac24bb87e0e0e39b1685b4954ffad2728",
+        "dokimi_version": "0.2.0",
+        "duplicate_of": null,
+        "listing_chars": 297,
+        "listing": {
+          "description": "Helps users send funds to another Stripe business, transfer money to a Stripe Profile handle or network ID, or ask whether an agent can pay a Stripe business. Use Stripe Directory to find or verify a recipient when the user doesn't provide an exact Stripe Profile handle or network ID.",
+          "source": "frontmatter",
+          "description_chars": 285,
+          "listing_chars": 295
+        },
+        "listing_name": "stripe-pay",
+        "ignored": [],
+        "findings": []
+      },
+      {
+        "name": "stripe-projects",
+        "manifest_status": null,
+        "path": "/tmp/task5/stripe__ai/skills/stripe-projects",
+        "relpath": "skills/stripe-projects",
+        "nested_in": null,
+        "state": "warn",
+        "error": null,
+        "disable_model_invocation": false,
+        "content_sha256": "aed37f323132cf57dd413d22d4625862d317a1b204b4593699c01c99f2f74466",
+        "skill_sha256": "4622ad719dcb3d3b8a20c82b051d0fb475b714002384537f12c473053fd6abb7",
+        "dokimi_version": "0.2.0",
+        "duplicate_of": null,
+        "listing_chars": 935,
+        "listing": {
+          "description": "Use when the user wants to provision infrastructure or third-party services using Stripe Projects. Triggers: \"I need a database\", \"set up auth\", \"add caching\", \"give me a Postgres\", \"provision Redis\", \"I need hosting\", \"add a vector DB\", \"get me an API key for X\", \"get credentials for X\", \"sign up for a service\", \"set up monitoring\", \"show me the catalog\", \"what can I provision\", \"browse providers\", \"add an LLM provider\", \"configure model provider\", \"add email sending\", \"set up search\", \"add a message queue\", \"set up object storage\", \"add feature flags\". Also trigger when the user asks how to get an API key or credentials for any third-party service \u2014 don't tell them to sign up manually; check the Projects catalog first. Also use for browsing services, checking project status, listing provisioned resources, viewing env vars, or any mention of projects.dev or adding/provisioning/connecting a cloud service.\n",
+          "source": "frontmatter",
+          "description_chars": 919,
+          "listing_chars": 934
+        },
+        "listing_name": "stripe-projects",
+        "ignored": [],
+        "findings": [
+          {
+            "level": "warn",
+            "code": "pipe-to-shell",
+            "message": "a download is piped into a shell or interpreter in SKILL.md (line 65); save the file, read it, then run it"
+          }
+        ]
+      }
+    ],
+    "tasks": [],
+    "rates": {
+      "repos": 1,
+      "skills": 77,
+      "states": {
+        "ok": {
+          "skills": 5,
+          "rate": 0.0649,
+          "repo_rate": 0.0649
+        },
+        "warn": {
+          "skills": 72,
+          "rate": 0.9351,
+          "repo_rate": 0.9351
+        },
+        "error": {
+          "skills": 0,
+          "rate": 0.0,
+          "repo_rate": 0.0
+        },
+        "skipped": {
+          "skills": 0,
+          "rate": 0.0,
+          "repo_rate": 0.0
+        },
+        "not_checked": {
+          "skills": 0,
+          "rate": 0.0,
+          "repo_rate": 0.0
+        }
+      },
+      "codes": {
+        "body-too-large": {
+          "skills": 14,
+          "rate": 0.1818,
+          "repo_rate": 0.1818
+        },
+        "description-no-when": {
+          "skills": 7,
+          "rate": 0.0909,
+          "repo_rate": 0.0909
+        },
+        "duplicate": {
+          "skills": 66,
+          "rate": 0.8571,
+          "repo_rate": 0.8571
+        },
+        "install-unpinned": {
+          "skills": 14,
+          "rate": 0.1818,
+          "repo_rate": 0.1818
+        },
+        "pipe-to-shell": {
+          "skills": 14,
+          "rate": 0.1818,
+          "repo_rate": 0.1818
+        }
+      }
+    },
+    "listing": {
+      "chars": 6798
+    },
+    "granularity": {
+      "hints_only": true,
+      "skills": 11,
+      "thresholds": {
+        "description_cosine_strong": 0.4,
+        "description_cosine_min": 0.2,
+        "trigger_vocab_jaccard_min": 0.15,
+        "trigger_jaccard_min": 0.6,
+        "trigger_min_words": 3,
+        "body_shingle_words": 8,
+        "body_jaccard_min": 0.15,
+        "section_min_words": 40,
+        "section_jaccard_min": 0.5,
+        "section_link_cosine": 0.1,
+        "code_min_lines": 3,
+        "code_shingle_tokens": 4,
+        "code_jaccard_min": 0.6,
+        "long_body_chars": 12000,
+        "disjoint_when_min": 3,
+        "split_min_signals": 2,
+        "merge_min_signals": 1
+      },
+      "merge": [],
+      "split": [],
+      "next": null
+    }
+  }
+}

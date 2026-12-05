@@ -1,0 +1,37 @@
+usage: dokimi catalog [-h]
+                      {eval,intents,routing,routing-compare,repair-receipt,novelty,list,show,check,formats,trigger-probe,provenance} ...
+
+positional arguments:
+  {eval,intents,routing,routing-compare,repair-receipt,novelty,list,show,check,formats,trigger-probe,provenance}
+    eval                Plan and check a catalog without running models,
+                        Docker or skill scripts [free]
+    intents             List intent domains (problem space) and their products
+                        [free]
+    routing             Can each skill under ROOT be selected against the
+                        others? (all-vs-all) [paid]
+    routing-compare     Compare two saved `catalog routing` runs query by
+                        query (sign test, no model call) [free]
+    repair-receipt      Compare two saved `catalog check --format json`
+                        reports and list the findings one edit cleared, added
+                        and left [free]
+    novelty             Corpus novelty sweep: analyze every skill under a
+                        catalog root under a budget, resumable, with bootstrap
+                        CIs per stratum [paid] [paid]
+    list                List products (--kind product) or subject descriptors
+                        (--kind subject) [free]
+    show                Show one product (--kind product) or one subject
+                        descriptor (--kind subject) [free]
+    check               Report which skills/tasks under --root load cleanly
+                        [free]
+    formats             List the skill/rule packages under --root by ecosystem
+                        (Agent Skills, Cursor rules, Copilot instructions,
+                        Gemini extensions, Claude plugins) [free]
+    trigger-probe       Run each trigger-set query in a fresh, unannounced
+                        Claude Code session with the catalog installed as
+                        project skills; score which skill it invokes [paid]
+    provenance          For each skill under --root: the upstream version it
+                        copies, how far behind head, and whether it was edited
+                        [free]
+
+options:
+  -h, --help            show this help message and exit

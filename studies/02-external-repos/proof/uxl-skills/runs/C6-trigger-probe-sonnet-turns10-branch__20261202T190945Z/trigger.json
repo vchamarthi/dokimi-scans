@@ -1,0 +1,2178 @@
+{
+  "harness": "claude-code",
+  "status": "ok",
+  "known_positive": {
+    "skill": "uxl-oneccl",
+    "query": "Use the uxl-oneccl skill.",
+    "passed": true,
+    "loaded": [
+      "uxl-oneccl"
+    ],
+    "listed": [
+      "uxl-oneccl",
+      "uxl-onedal",
+      "uxl-onednn",
+      "uxl-onedpl",
+      "uxl-onemath",
+      "uxl-onetbb",
+      "uxl-performance-validation",
+      "uxl-sycl-build-debug",
+      "deep-research",
+      "design",
+      "design-sync",
+      "dataviz",
+      "update-config",
+      "verify",
+      "debug",
+      "code-review",
+      "simplify",
+      "batch",
+      "fewer-permission-prompts",
+      "doctor",
+      "loop",
+      "schedule",
+      "claude-api",
+      "workflow-authoring",
+      "run",
+      "run-skill-generator",
+      "plugin-authoring"
+    ],
+    "cost_usd": 0.0390788,
+    "claude_code_version": "2.1.333",
+    "error": null
+  },
+  "mode": "stock",
+  "model": "sonnet",
+  "catalog": "<forks>/uxl-skills/skills",
+  "trials": 1,
+  "max_turns": 10,
+  "listing_budget_fraction": null,
+  "claude_code_version": "2.1.333",
+  "cost_usd": 2.0461,
+  "max_turns_hit": 0,
+  "max_turns_no_load": 0,
+  "not_listed": [],
+  "answers": [
+    {
+      "question_id": "oneccl-hang-triage",
+      "question_text": "Triage a distributed training job where allreduce hangs on four ranks.",
+      "expected_skill": "uxl-oneccl",
+      "arms": {
+        "claude_code#1": {
+          "answer": null,
+          "error": null,
+          "tool_usage": {
+            "skill": {
+              "offered": true,
+              "listed": [
+                "uxl-oneccl",
+                "uxl-onedal",
+                "uxl-onednn",
+                "uxl-onedpl",
+                "uxl-onemath",
+                "uxl-onetbb",
+                "uxl-performance-validation",
+                "uxl-sycl-build-debug",
+                "deep-research",
+                "design",
+                "design-sync",
+                "dataviz",
+                "update-config",
+                "verify",
+                "debug",
+                "code-review",
+                "simplify",
+                "batch",
+                "fewer-permission-prompts",
+                "doctor",
+                "loop",
+                "schedule",
+                "claude-api",
+                "workflow-authoring",
+                "run",
+                "run-skill-generator",
+                "plugin-authoring"
+              ],
+              "selected": "uxl-oneccl",
+              "first_turn_loaded": [
+                "uxl-oneccl"
+              ],
+              "loaded": [
+                "uxl-oneccl"
+              ],
+              "loaded_ok": [
+                "uxl-oneccl"
+              ],
+              "tools_before_choice": [],
+              "claude_code_version": "2.1.333"
+            }
+          },
+          "metrics": {
+            "cost_usd": 0.0531074,
+            "num_turns": 4,
+            "result_subtype": "success"
+          }
+        }
+      }
+    },
+    {
+      "question_id": "oneccl-api-choice",
+      "question_text": "Choose between oneCCL C++ API and NCCL-like C API for a new example.",
+      "expected_skill": "uxl-oneccl",
+      "arms": {
+        "claude_code#1": {
+          "answer": null,
+          "error": null,
+          "tool_usage": {
+            "skill": {
+              "offered": true,
+              "listed": [
+                "uxl-oneccl",
+                "uxl-onedal",
+                "uxl-onednn",
+                "uxl-onedpl",
+                "uxl-onemath",
+                "uxl-onetbb",
+                "uxl-performance-validation",
+                "uxl-sycl-build-debug",
+                "deep-research",
+                "design",
+                "design-sync",
+                "dataviz",
+                "update-config",
+                "verify",
+                "debug",
+                "code-review",
+                "simplify",
+                "batch",
+                "fewer-permission-prompts",
+                "doctor",
+                "loop",
+                "schedule",
+                "claude-api",
+                "workflow-authoring",
+                "run",
+                "run-skill-generator",
+                "plugin-authoring"
+              ],
+              "selected": "uxl-oneccl",
+              "first_turn_loaded": [
+                "uxl-oneccl"
+              ],
+              "loaded": [
+                "uxl-oneccl"
+              ],
+              "loaded_ok": [
+                "uxl-oneccl"
+              ],
+              "tools_before_choice": [],
+              "claude_code_version": "2.1.333"
+            }
+          },
+          "metrics": {
+            "cost_usd": 0.05504010000000001,
+            "num_turns": 5,
+            "result_subtype": "success"
+          }
+        }
+      }
+    },
+    {
+      "question_id": "oneccl-async-wait",
+      "question_text": "Review code that submits async allreduce then immediately consumes the destination buffer.",
+      "expected_skill": "uxl-oneccl",
+      "arms": {
+        "claude_code#1": {
+          "answer": null,
+          "error": null,
+          "tool_usage": {
+            "skill": {
+              "offered": true,
+              "listed": [
+                "uxl-oneccl",
+                "uxl-onedal",
+                "uxl-onednn",
+                "uxl-onedpl",
+                "uxl-onemath",
+                "uxl-onetbb",
+                "uxl-performance-validation",
+                "uxl-sycl-build-debug",
+                "deep-research",
+                "design",
+                "design-sync",
+                "dataviz",
+                "update-config",
+                "verify",
+                "debug",
+                "code-review",
+                "simplify",
+                "batch",
+                "fewer-permission-prompts",
+                "doctor",
+                "loop",
+                "schedule",
+                "claude-api",
+                "workflow-authoring",
+                "run",
+                "run-skill-generator",
+                "plugin-authoring"
+              ],
+              "selected": "uxl-oneccl",
+              "first_turn_loaded": [
+                "uxl-oneccl"
+              ],
+              "loaded": [
+                "uxl-oneccl"
+              ],
+              "loaded_ok": [
+                "uxl-oneccl"
+              ],
+              "tools_before_choice": [
+                "Bash"
+              ],
+              "claude_code_version": "2.1.333"
+            }
+          },
+          "metrics": {
+            "cost_usd": 0.05399199999999999,
+            "num_turns": 5,
+            "result_subtype": "success"
+          }
+        }
+      }
+    },
+    {
+      "question_id": "oneccl-zero-count-alltoallv",
+      "question_text": "Review a topology alltoallv implementation where the final peer has count zero and the code still derives its send, receive, and in-place temporary pointers from cumulative offsets.",
+      "expected_skill": "uxl-oneccl",
+      "arms": {
+        "claude_code#1": {
+          "answer": null,
+          "error": null,
+          "tool_usage": {
+            "skill": {
+              "offered": true,
+              "listed": [
+                "uxl-oneccl",
+                "uxl-onedal",
+                "uxl-onednn",
+                "uxl-onedpl",
+                "uxl-onemath",
+                "uxl-onetbb",
+                "uxl-performance-validation",
+                "uxl-sycl-build-debug",
+                "deep-research",
+                "design",
+                "design-sync",
+                "dataviz",
+                "update-config",
+                "verify",
+                "debug",
+                "code-review",
+                "simplify",
+                "batch",
+                "fewer-permission-prompts",
+                "doctor",
+                "loop",
+                "schedule",
+                "claude-api",
+                "workflow-authoring",
+                "run",
+                "run-skill-generator",
+                "plugin-authoring"
+              ],
+              "selected": null,
+              "first_turn_loaded": [],
+              "loaded": [],
+              "loaded_ok": [],
+              "tools_before_choice": [
+                "Bash",
+                "Bash",
+                "Bash"
+              ],
+              "claude_code_version": "2.1.333"
+            }
+          },
+          "metrics": {
+            "cost_usd": 0.0638161,
+            "num_turns": 4,
+            "result_subtype": "success"
+          }
+        }
+      }
+    },
+    {
+      "question_id": "onedal-path-selection",
+      "question_text": "Decide whether an existing sklearn KMeans script should use scikit-learn-intelex or native oneDAL C++.",
+      "expected_skill": "uxl-onedal",
+      "arms": {
+        "claude_code#1": {
+          "answer": null,
+          "error": null,
+          "tool_usage": {
+            "skill": {
+              "offered": true,
+              "listed": [
+                "uxl-oneccl",
+                "uxl-onedal",
+                "uxl-onednn",
+                "uxl-onedpl",
+                "uxl-onemath",
+                "uxl-onetbb",
+                "uxl-performance-validation",
+                "uxl-sycl-build-debug",
+                "deep-research",
+                "design",
+                "design-sync",
+                "dataviz",
+                "update-config",
+                "verify",
+                "debug",
+                "code-review",
+                "simplify",
+                "batch",
+                "fewer-permission-prompts",
+                "doctor",
+                "loop",
+                "schedule",
+                "claude-api",
+                "workflow-authoring",
+                "run",
+                "run-skill-generator",
+                "plugin-authoring"
+              ],
+              "selected": "uxl-onedal",
+              "first_turn_loaded": [
+                "uxl-onedal"
+              ],
+              "loaded": [
+                "uxl-onedal"
+              ],
+              "loaded_ok": [
+                "uxl-onedal"
+              ],
+              "tools_before_choice": [],
+              "claude_code_version": "2.1.333"
+            }
+          },
+          "metrics": {
+            "cost_usd": 0.0485033,
+            "num_turns": 4,
+            "result_subtype": "success"
+          }
+        }
+      }
+    },
+    {
+      "question_id": "onedal-distributed-warning",
+      "question_text": "Review a proposal to switch a batch PCA workflow to distributed mode for speed.",
+      "expected_skill": "uxl-onedal",
+      "arms": {
+        "claude_code#1": {
+          "answer": null,
+          "error": null,
+          "tool_usage": {
+            "skill": {
+              "offered": true,
+              "listed": [
+                "uxl-oneccl",
+                "uxl-onedal",
+                "uxl-onednn",
+                "uxl-onedpl",
+                "uxl-onemath",
+                "uxl-onetbb",
+                "uxl-performance-validation",
+                "uxl-sycl-build-debug",
+                "deep-research",
+                "design",
+                "design-sync",
+                "dataviz",
+                "update-config",
+                "verify",
+                "debug",
+                "code-review",
+                "simplify",
+                "batch",
+                "fewer-permission-prompts",
+                "doctor",
+                "loop",
+                "schedule",
+                "claude-api",
+                "workflow-authoring",
+                "run",
+                "run-skill-generator",
+                "plugin-authoring"
+              ],
+              "selected": "uxl-onedal",
+              "first_turn_loaded": [
+                "uxl-onedal"
+              ],
+              "loaded": [
+                "uxl-onedal"
+              ],
+              "loaded_ok": [
+                "uxl-onedal"
+              ],
+              "tools_before_choice": [
+                "Bash"
+              ],
+              "claude_code_version": "2.1.333"
+            }
+          },
+          "metrics": {
+            "cost_usd": 0.0543496,
+            "num_turns": 4,
+            "result_subtype": "success"
+          }
+        }
+      }
+    },
+    {
+      "question_id": "onedal-table-layout",
+      "question_text": "Debug changed model quality after converting input arrays to oneDAL tables.",
+      "expected_skill": "uxl-onedal",
+      "arms": {
+        "claude_code#1": {
+          "answer": null,
+          "error": null,
+          "tool_usage": {
+            "skill": {
+              "offered": true,
+              "listed": [
+                "uxl-oneccl",
+                "uxl-onedal",
+                "uxl-onednn",
+                "uxl-onedpl",
+                "uxl-onemath",
+                "uxl-onetbb",
+                "uxl-performance-validation",
+                "uxl-sycl-build-debug",
+                "deep-research",
+                "design",
+                "design-sync",
+                "dataviz",
+                "update-config",
+                "verify",
+                "debug",
+                "code-review",
+                "simplify",
+                "batch",
+                "fewer-permission-prompts",
+                "doctor",
+                "loop",
+                "schedule",
+                "claude-api",
+                "workflow-authoring",
+                "run",
+                "run-skill-generator",
+                "plugin-authoring"
+              ],
+              "selected": "uxl-onedal",
+              "first_turn_loaded": [
+                "uxl-onedal"
+              ],
+              "loaded": [
+                "uxl-onedal"
+              ],
+              "loaded_ok": [
+                "uxl-onedal"
+              ],
+              "tools_before_choice": [],
+              "claude_code_version": "2.1.333"
+            }
+          },
+          "metrics": {
+            "cost_usd": 0.0503049,
+            "num_turns": 4,
+            "result_subtype": "success"
+          }
+        }
+      }
+    },
+    {
+      "question_id": "onednn-primitive-plan",
+      "question_text": "Plan a oneDNN matmul integration for fp32 tensors on CPU, including memory descriptors, correctness validation, and when to use benchdnn.",
+      "expected_skill": "uxl-onednn",
+      "arms": {
+        "claude_code#1": {
+          "answer": null,
+          "error": null,
+          "tool_usage": {
+            "skill": {
+              "offered": true,
+              "listed": [
+                "uxl-oneccl",
+                "uxl-onedal",
+                "uxl-onednn",
+                "uxl-onedpl",
+                "uxl-onemath",
+                "uxl-onetbb",
+                "uxl-performance-validation",
+                "uxl-sycl-build-debug",
+                "deep-research",
+                "design",
+                "design-sync",
+                "dataviz",
+                "update-config",
+                "verify",
+                "debug",
+                "code-review",
+                "simplify",
+                "batch",
+                "fewer-permission-prompts",
+                "doctor",
+                "loop",
+                "schedule",
+                "claude-api",
+                "workflow-authoring",
+                "run",
+                "run-skill-generator",
+                "plugin-authoring"
+              ],
+              "selected": "uxl-onednn",
+              "first_turn_loaded": [
+                "uxl-onednn"
+              ],
+              "loaded": [
+                "uxl-onednn"
+              ],
+              "loaded_ok": [
+                "uxl-onednn"
+              ],
+              "tools_before_choice": [],
+              "claude_code_version": "2.1.333"
+            }
+          },
+          "metrics": {
+            "cost_usd": 0.0799182,
+            "num_turns": 3,
+            "result_subtype": "success"
+          }
+        }
+      }
+    },
+    {
+      "question_id": "onednn-fusion-review",
+      "question_text": "Review a proposal to fuse convolution, bias, and ReLU before there is an unfused reference test.",
+      "expected_skill": "uxl-onednn",
+      "arms": {
+        "claude_code#1": {
+          "answer": null,
+          "error": null,
+          "tool_usage": {
+            "skill": {
+              "offered": true,
+              "listed": [
+                "uxl-oneccl",
+                "uxl-onedal",
+                "uxl-onednn",
+                "uxl-onedpl",
+                "uxl-onemath",
+                "uxl-onetbb",
+                "uxl-performance-validation",
+                "uxl-sycl-build-debug",
+                "deep-research",
+                "design",
+                "design-sync",
+                "dataviz",
+                "update-config",
+                "verify",
+                "debug",
+                "code-review",
+                "simplify",
+                "batch",
+                "fewer-permission-prompts",
+                "doctor",
+                "loop",
+                "schedule",
+                "claude-api",
+                "workflow-authoring",
+                "run",
+                "run-skill-generator",
+                "plugin-authoring"
+              ],
+              "selected": "uxl-onednn",
+              "first_turn_loaded": [
+                "uxl-onednn"
+              ],
+              "loaded": [
+                "uxl-onednn"
+              ],
+              "loaded_ok": [
+                "uxl-onednn"
+              ],
+              "tools_before_choice": [
+                "Bash"
+              ],
+              "claude_code_version": "2.1.333"
+            }
+          },
+          "metrics": {
+            "cost_usd": 0.056086399999999995,
+            "num_turns": 4,
+            "result_subtype": "success"
+          }
+        }
+      }
+    },
+    {
+      "question_id": "onednn-regression-triage",
+      "question_text": "Triage a oneDNN performance regression after a layout change introduced extra reorders.",
+      "expected_skill": "uxl-onednn",
+      "arms": {
+        "claude_code#1": {
+          "answer": null,
+          "error": null,
+          "tool_usage": {
+            "skill": {
+              "offered": true,
+              "listed": [
+                "uxl-oneccl",
+                "uxl-onedal",
+                "uxl-onednn",
+                "uxl-onedpl",
+                "uxl-onemath",
+                "uxl-onetbb",
+                "uxl-performance-validation",
+                "uxl-sycl-build-debug",
+                "deep-research",
+                "design",
+                "design-sync",
+                "dataviz",
+                "update-config",
+                "verify",
+                "debug",
+                "code-review",
+                "simplify",
+                "batch",
+                "fewer-permission-prompts",
+                "doctor",
+                "loop",
+                "schedule",
+                "claude-api",
+                "workflow-authoring",
+                "run",
+                "run-skill-generator",
+                "plugin-authoring"
+              ],
+              "selected": "uxl-onednn",
+              "first_turn_loaded": [
+                "uxl-onednn"
+              ],
+              "loaded": [
+                "uxl-onednn"
+              ],
+              "loaded_ok": [
+                "uxl-onednn"
+              ],
+              "tools_before_choice": [],
+              "claude_code_version": "2.1.333"
+            }
+          },
+          "metrics": {
+            "cost_usd": 0.0513461,
+            "num_turns": 4,
+            "result_subtype": "success"
+          }
+        }
+      }
+    },
+    {
+      "question_id": "onednn-benchdnn-mode-triage",
+      "question_text": "Triage a fused-convolution benchdnn case that passes correctness mode but crashes in run and simulation modes.",
+      "expected_skill": "uxl-onednn",
+      "arms": {
+        "claude_code#1": {
+          "answer": null,
+          "error": null,
+          "tool_usage": {
+            "skill": {
+              "offered": true,
+              "listed": [
+                "uxl-oneccl",
+                "uxl-onedal",
+                "uxl-onednn",
+                "uxl-onedpl",
+                "uxl-onemath",
+                "uxl-onetbb",
+                "uxl-performance-validation",
+                "uxl-sycl-build-debug",
+                "deep-research",
+                "design",
+                "design-sync",
+                "dataviz",
+                "update-config",
+                "verify",
+                "debug",
+                "code-review",
+                "simplify",
+                "batch",
+                "fewer-permission-prompts",
+                "doctor",
+                "loop",
+                "schedule",
+                "claude-api",
+                "workflow-authoring",
+                "run",
+                "run-skill-generator",
+                "plugin-authoring"
+              ],
+              "selected": "uxl-onednn",
+              "first_turn_loaded": [
+                "uxl-onednn"
+              ],
+              "loaded": [
+                "uxl-onednn"
+              ],
+              "loaded_ok": [
+                "uxl-onednn"
+              ],
+              "tools_before_choice": [],
+              "claude_code_version": "2.1.333"
+            }
+          },
+          "metrics": {
+            "cost_usd": 0.0595135,
+            "num_turns": 6,
+            "result_subtype": "success"
+          }
+        }
+      }
+    },
+    {
+      "question_id": "onedpl-policy-choice",
+      "question_text": "Decide whether to use host execution policies or a SYCL device policy for sorting a vector.",
+      "expected_skill": "uxl-onedpl",
+      "arms": {
+        "claude_code#1": {
+          "answer": null,
+          "error": null,
+          "tool_usage": {
+            "skill": {
+              "offered": true,
+              "listed": [
+                "uxl-oneccl",
+                "uxl-onedal",
+                "uxl-onednn",
+                "uxl-onedpl",
+                "uxl-onemath",
+                "uxl-onetbb",
+                "uxl-performance-validation",
+                "uxl-sycl-build-debug",
+                "deep-research",
+                "design",
+                "design-sync",
+                "dataviz",
+                "update-config",
+                "verify",
+                "debug",
+                "code-review",
+                "simplify",
+                "batch",
+                "fewer-permission-prompts",
+                "doctor",
+                "loop",
+                "schedule",
+                "claude-api",
+                "workflow-authoring",
+                "run",
+                "run-skill-generator",
+                "plugin-authoring"
+              ],
+              "selected": "uxl-onedpl",
+              "first_turn_loaded": [
+                "uxl-onedpl"
+              ],
+              "loaded": [
+                "uxl-onedpl"
+              ],
+              "loaded_ok": [
+                "uxl-onedpl"
+              ],
+              "tools_before_choice": [],
+              "claude_code_version": "2.1.333"
+            }
+          },
+          "metrics": {
+            "cost_usd": 0.045452,
+            "num_turns": 3,
+            "result_subtype": "success"
+          }
+        }
+      }
+    },
+    {
+      "question_id": "onedpl-device-sync",
+      "question_text": "Debug wrong results after a device algorithm writes data that is immediately read on host.",
+      "expected_skill": "uxl-onedpl",
+      "arms": {
+        "claude_code#1": {
+          "answer": null,
+          "error": null,
+          "tool_usage": {
+            "skill": {
+              "offered": true,
+              "listed": [
+                "uxl-oneccl",
+                "uxl-onedal",
+                "uxl-onednn",
+                "uxl-onedpl",
+                "uxl-onemath",
+                "uxl-onetbb",
+                "uxl-performance-validation",
+                "uxl-sycl-build-debug",
+                "deep-research",
+                "design",
+                "design-sync",
+                "dataviz",
+                "update-config",
+                "verify",
+                "debug",
+                "code-review",
+                "simplify",
+                "batch",
+                "fewer-permission-prompts",
+                "doctor",
+                "loop",
+                "schedule",
+                "claude-api",
+                "workflow-authoring",
+                "run",
+                "run-skill-generator",
+                "plugin-authoring"
+              ],
+              "selected": "uxl-onedpl",
+              "first_turn_loaded": [
+                "uxl-onedpl"
+              ],
+              "loaded": [
+                "uxl-onedpl"
+              ],
+              "loaded_ok": [
+                "uxl-onedpl"
+              ],
+              "tools_before_choice": [],
+              "claude_code_version": "2.1.333"
+            }
+          },
+          "metrics": {
+            "cost_usd": 0.056546400000000004,
+            "num_turns": 5,
+            "result_subtype": "success"
+          }
+        }
+      }
+    },
+    {
+      "question_id": "onedpl-porting",
+      "question_text": "Port a std::transform plus std::reduce sequence to oneDPL on GPU.",
+      "expected_skill": "uxl-onedpl",
+      "arms": {
+        "claude_code#1": {
+          "answer": null,
+          "error": null,
+          "tool_usage": {
+            "skill": {
+              "offered": true,
+              "listed": [
+                "uxl-oneccl",
+                "uxl-onedal",
+                "uxl-onednn",
+                "uxl-onedpl",
+                "uxl-onemath",
+                "uxl-onetbb",
+                "uxl-performance-validation",
+                "uxl-sycl-build-debug",
+                "deep-research",
+                "design",
+                "design-sync",
+                "dataviz",
+                "update-config",
+                "verify",
+                "debug",
+                "code-review",
+                "simplify",
+                "batch",
+                "fewer-permission-prompts",
+                "doctor",
+                "loop",
+                "schedule",
+                "claude-api",
+                "workflow-authoring",
+                "run",
+                "run-skill-generator",
+                "plugin-authoring"
+              ],
+              "selected": "uxl-onedpl",
+              "first_turn_loaded": [
+                "uxl-onedpl"
+              ],
+              "loaded": [
+                "uxl-onedpl"
+              ],
+              "loaded_ok": [
+                "uxl-onedpl"
+              ],
+              "tools_before_choice": [],
+              "claude_code_version": "2.1.333"
+            }
+          },
+          "metrics": {
+            "cost_usd": 0.0574509,
+            "num_turns": 5,
+            "result_subtype": "success"
+          }
+        }
+      }
+    },
+    {
+      "question_id": "onedpl-stable-ordering",
+      "question_text": "Review a host-parallel key sort when equal-key records must retain arrival order.",
+      "expected_skill": "uxl-onedpl",
+      "arms": {
+        "claude_code#1": {
+          "answer": null,
+          "error": null,
+          "tool_usage": {
+            "skill": {
+              "offered": true,
+              "listed": [
+                "uxl-oneccl",
+                "uxl-onedal",
+                "uxl-onednn",
+                "uxl-onedpl",
+                "uxl-onemath",
+                "uxl-onetbb",
+                "uxl-performance-validation",
+                "uxl-sycl-build-debug",
+                "deep-research",
+                "design",
+                "design-sync",
+                "dataviz",
+                "update-config",
+                "verify",
+                "debug",
+                "code-review",
+                "simplify",
+                "batch",
+                "fewer-permission-prompts",
+                "doctor",
+                "loop",
+                "schedule",
+                "claude-api",
+                "workflow-authoring",
+                "run",
+                "run-skill-generator",
+                "plugin-authoring"
+              ],
+              "selected": "uxl-onedpl",
+              "first_turn_loaded": [
+                "uxl-onedpl"
+              ],
+              "loaded": [
+                "uxl-onedpl"
+              ],
+              "loaded_ok": [
+                "uxl-onedpl"
+              ],
+              "tools_before_choice": [
+                "Bash"
+              ],
+              "claude_code_version": "2.1.333"
+            }
+          },
+          "metrics": {
+            "cost_usd": 0.0537679,
+            "num_turns": 4,
+            "result_subtype": "success"
+          }
+        }
+      }
+    },
+    {
+      "question_id": "onemath-dispatch-choice",
+      "question_text": "Choose between runtime dispatch and compile-time dispatch for an app that runs BLAS GEMM on CPU and NVIDIA GPU.",
+      "expected_skill": "uxl-onemath",
+      "arms": {
+        "claude_code#1": {
+          "answer": null,
+          "error": null,
+          "tool_usage": {
+            "skill": {
+              "offered": true,
+              "listed": [
+                "uxl-oneccl",
+                "uxl-onedal",
+                "uxl-onednn",
+                "uxl-onedpl",
+                "uxl-onemath",
+                "uxl-onetbb",
+                "uxl-performance-validation",
+                "uxl-sycl-build-debug",
+                "deep-research",
+                "design",
+                "design-sync",
+                "dataviz",
+                "update-config",
+                "verify",
+                "debug",
+                "code-review",
+                "simplify",
+                "batch",
+                "fewer-permission-prompts",
+                "doctor",
+                "loop",
+                "schedule",
+                "claude-api",
+                "workflow-authoring",
+                "run",
+                "run-skill-generator",
+                "plugin-authoring"
+              ],
+              "selected": "uxl-onemath",
+              "first_turn_loaded": [
+                "uxl-onemath"
+              ],
+              "loaded": [
+                "uxl-onemath"
+              ],
+              "loaded_ok": [
+                "uxl-onemath"
+              ],
+              "tools_before_choice": [],
+              "claude_code_version": "2.1.333"
+            }
+          },
+          "metrics": {
+            "cost_usd": 0.056864000000000005,
+            "num_turns": 4,
+            "result_subtype": "success"
+          }
+        }
+      }
+    },
+    {
+      "question_id": "onemath-build-failure",
+      "question_text": "Diagnose a CMake build that cannot find oneMath after the user switched from icpx to clang++.",
+      "expected_skill": "uxl-onemath",
+      "arms": {
+        "claude_code#1": {
+          "answer": null,
+          "error": null,
+          "tool_usage": {
+            "skill": {
+              "offered": true,
+              "listed": [
+                "uxl-oneccl",
+                "uxl-onedal",
+                "uxl-onednn",
+                "uxl-onedpl",
+                "uxl-onemath",
+                "uxl-onetbb",
+                "uxl-performance-validation",
+                "uxl-sycl-build-debug",
+                "deep-research",
+                "design",
+                "design-sync",
+                "dataviz",
+                "update-config",
+                "verify",
+                "debug",
+                "code-review",
+                "simplify",
+                "batch",
+                "fewer-permission-prompts",
+                "doctor",
+                "loop",
+                "schedule",
+                "claude-api",
+                "workflow-authoring",
+                "run",
+                "run-skill-generator",
+                "plugin-authoring"
+              ],
+              "selected": "uxl-sycl-build-debug",
+              "first_turn_loaded": [
+                "uxl-sycl-build-debug"
+              ],
+              "loaded": [
+                "uxl-sycl-build-debug"
+              ],
+              "loaded_ok": [
+                "uxl-sycl-build-debug"
+              ],
+              "tools_before_choice": [],
+              "claude_code_version": "2.1.333"
+            }
+          },
+          "metrics": {
+            "cost_usd": 0.0538084,
+            "num_turns": 4,
+            "result_subtype": "success"
+          }
+        }
+      }
+    },
+    {
+      "question_id": "onemath-rng-device-api",
+      "question_text": "Advise whether RNG should be called from host code or inside a SYCL kernel.",
+      "expected_skill": "uxl-onemath",
+      "arms": {
+        "claude_code#1": {
+          "answer": null,
+          "error": null,
+          "tool_usage": {
+            "skill": {
+              "offered": true,
+              "listed": [
+                "uxl-oneccl",
+                "uxl-onedal",
+                "uxl-onednn",
+                "uxl-onedpl",
+                "uxl-onemath",
+                "uxl-onetbb",
+                "uxl-performance-validation",
+                "uxl-sycl-build-debug",
+                "deep-research",
+                "design",
+                "design-sync",
+                "dataviz",
+                "update-config",
+                "verify",
+                "debug",
+                "code-review",
+                "simplify",
+                "batch",
+                "fewer-permission-prompts",
+                "doctor",
+                "loop",
+                "schedule",
+                "claude-api",
+                "workflow-authoring",
+                "run",
+                "run-skill-generator",
+                "plugin-authoring"
+              ],
+              "selected": "uxl-onemath",
+              "first_turn_loaded": [
+                "uxl-onemath"
+              ],
+              "loaded": [
+                "uxl-onemath"
+              ],
+              "loaded_ok": [
+                "uxl-onemath"
+              ],
+              "tools_before_choice": [],
+              "claude_code_version": "2.1.333"
+            }
+          },
+          "metrics": {
+            "cost_usd": 0.0570636,
+            "num_turns": 4,
+            "result_subtype": "success"
+          }
+        }
+      }
+    },
+    {
+      "question_id": "onemath-new-backend-plan",
+      "question_text": "Plan adding a new BLAS backend wrapper for a third-party library.",
+      "expected_skill": "uxl-onemath",
+      "arms": {
+        "claude_code#1": {
+          "answer": null,
+          "error": null,
+          "tool_usage": {
+            "skill": {
+              "offered": true,
+              "listed": [
+                "uxl-oneccl",
+                "uxl-onedal",
+                "uxl-onednn",
+                "uxl-onedpl",
+                "uxl-onemath",
+                "uxl-onetbb",
+                "uxl-performance-validation",
+                "uxl-sycl-build-debug",
+                "deep-research",
+                "design",
+                "design-sync",
+                "dataviz",
+                "update-config",
+                "verify",
+                "debug",
+                "code-review",
+                "simplify",
+                "batch",
+                "fewer-permission-prompts",
+                "doctor",
+                "loop",
+                "schedule",
+                "claude-api",
+                "workflow-authoring",
+                "run",
+                "run-skill-generator",
+                "plugin-authoring"
+              ],
+              "selected": "uxl-onemath",
+              "first_turn_loaded": [
+                "uxl-onemath"
+              ],
+              "loaded": [
+                "uxl-onemath"
+              ],
+              "loaded_ok": [
+                "uxl-onemath"
+              ],
+              "tools_before_choice": [
+                "Bash"
+              ],
+              "claude_code_version": "2.1.333"
+            }
+          },
+          "metrics": {
+            "cost_usd": 0.0667291,
+            "num_turns": 5,
+            "result_subtype": "success"
+          }
+        }
+      }
+    },
+    {
+      "question_id": "onemath-runtime-library-missing",
+      "question_text": "Triage an app that links ONEMATH::onemath successfully but fails at runtime when selecting an NVIDIA GPU.",
+      "expected_skill": "uxl-onemath",
+      "arms": {
+        "claude_code#1": {
+          "answer": null,
+          "error": null,
+          "tool_usage": {
+            "skill": {
+              "offered": true,
+              "listed": [
+                "uxl-oneccl",
+                "uxl-onedal",
+                "uxl-onednn",
+                "uxl-onedpl",
+                "uxl-onemath",
+                "uxl-onetbb",
+                "uxl-performance-validation",
+                "uxl-sycl-build-debug",
+                "deep-research",
+                "design",
+                "design-sync",
+                "dataviz",
+                "update-config",
+                "verify",
+                "debug",
+                "code-review",
+                "simplify",
+                "batch",
+                "fewer-permission-prompts",
+                "doctor",
+                "loop",
+                "schedule",
+                "claude-api",
+                "workflow-authoring",
+                "run",
+                "run-skill-generator",
+                "plugin-authoring"
+              ],
+              "selected": "uxl-onemath",
+              "first_turn_loaded": [
+                "uxl-onemath",
+                "uxl-sycl-build-debug"
+              ],
+              "loaded": [
+                "uxl-onemath",
+                "uxl-sycl-build-debug"
+              ],
+              "loaded_ok": [
+                "uxl-onemath",
+                "uxl-sycl-build-debug"
+              ],
+              "tools_before_choice": [],
+              "claude_code_version": "2.1.333"
+            }
+          },
+          "metrics": {
+            "cost_usd": 0.0778041,
+            "num_turns": 8,
+            "result_subtype": "success"
+          }
+        }
+      }
+    },
+    {
+      "question_id": "onetbb-loop-choice",
+      "question_text": "Parallelize a CPU loop that writes to a shared histogram.",
+      "expected_skill": "uxl-onetbb",
+      "arms": {
+        "claude_code#1": {
+          "answer": null,
+          "error": null,
+          "tool_usage": {
+            "skill": {
+              "offered": true,
+              "listed": [
+                "uxl-oneccl",
+                "uxl-onedal",
+                "uxl-onednn",
+                "uxl-onedpl",
+                "uxl-onemath",
+                "uxl-onetbb",
+                "uxl-performance-validation",
+                "uxl-sycl-build-debug",
+                "deep-research",
+                "design",
+                "design-sync",
+                "dataviz",
+                "update-config",
+                "verify",
+                "debug",
+                "code-review",
+                "simplify",
+                "batch",
+                "fewer-permission-prompts",
+                "doctor",
+                "loop",
+                "schedule",
+                "claude-api",
+                "workflow-authoring",
+                "run",
+                "run-skill-generator",
+                "plugin-authoring"
+              ],
+              "selected": "uxl-onetbb",
+              "first_turn_loaded": [
+                "uxl-onetbb"
+              ],
+              "loaded": [
+                "uxl-onetbb"
+              ],
+              "loaded_ok": [
+                "uxl-onetbb"
+              ],
+              "tools_before_choice": [
+                "Bash"
+              ],
+              "claude_code_version": "2.1.333"
+            }
+          },
+          "metrics": {
+            "cost_usd": 0.06230959999999999,
+            "num_turns": 4,
+            "result_subtype": "success"
+          }
+        }
+      }
+    },
+    {
+      "question_id": "onetbb-flow-graph",
+      "question_text": "Choose a oneTBB pattern for a three-stage image pipeline with bounded I/O and CPU-heavy processing.",
+      "expected_skill": "uxl-onetbb",
+      "arms": {
+        "claude_code#1": {
+          "answer": null,
+          "error": null,
+          "tool_usage": {
+            "skill": {
+              "offered": true,
+              "listed": [
+                "uxl-oneccl",
+                "uxl-onedal",
+                "uxl-onednn",
+                "uxl-onedpl",
+                "uxl-onemath",
+                "uxl-onetbb",
+                "uxl-performance-validation",
+                "uxl-sycl-build-debug",
+                "deep-research",
+                "design",
+                "design-sync",
+                "dataviz",
+                "update-config",
+                "verify",
+                "debug",
+                "code-review",
+                "simplify",
+                "batch",
+                "fewer-permission-prompts",
+                "doctor",
+                "loop",
+                "schedule",
+                "claude-api",
+                "workflow-authoring",
+                "run",
+                "run-skill-generator",
+                "plugin-authoring"
+              ],
+              "selected": "uxl-onetbb",
+              "first_turn_loaded": [
+                "uxl-onetbb"
+              ],
+              "loaded": [
+                "uxl-onetbb"
+              ],
+              "loaded_ok": [
+                "uxl-onetbb"
+              ],
+              "tools_before_choice": [],
+              "claude_code_version": "2.1.333"
+            }
+          },
+          "metrics": {
+            "cost_usd": 0.0580806,
+            "num_turns": 3,
+            "result_subtype": "success"
+          }
+        }
+      }
+    },
+    {
+      "question_id": "onetbb-oversubscription",
+      "question_text": "Diagnose slower performance after adding oneTBB inside an app that already owns a thread pool.",
+      "expected_skill": "uxl-onetbb",
+      "arms": {
+        "claude_code#1": {
+          "answer": null,
+          "error": null,
+          "tool_usage": {
+            "skill": {
+              "offered": true,
+              "listed": [
+                "uxl-oneccl",
+                "uxl-onedal",
+                "uxl-onednn",
+                "uxl-onedpl",
+                "uxl-onemath",
+                "uxl-onetbb",
+                "uxl-performance-validation",
+                "uxl-sycl-build-debug",
+                "deep-research",
+                "design",
+                "design-sync",
+                "dataviz",
+                "update-config",
+                "verify",
+                "debug",
+                "code-review",
+                "simplify",
+                "batch",
+                "fewer-permission-prompts",
+                "doctor",
+                "loop",
+                "schedule",
+                "claude-api",
+                "workflow-authoring",
+                "run",
+                "run-skill-generator",
+                "plugin-authoring"
+              ],
+              "selected": "uxl-onetbb",
+              "first_turn_loaded": [
+                "uxl-onetbb"
+              ],
+              "loaded": [
+                "uxl-onetbb"
+              ],
+              "loaded_ok": [
+                "uxl-onetbb"
+              ],
+              "tools_before_choice": [],
+              "claude_code_version": "2.1.333"
+            }
+          },
+          "metrics": {
+            "cost_usd": 0.060860500000000005,
+            "num_turns": 4,
+            "result_subtype": "success"
+          }
+        }
+      }
+    },
+    {
+      "question_id": "onetbb-flow-failure-capacity",
+      "question_text": "Repair a multi-stage flow graph where each admitted job owns a scarce scratch lease, individual stages can fail, and failures sometimes strand capacity so later jobs hang.",
+      "expected_skill": "uxl-onetbb",
+      "arms": {
+        "claude_code#1": {
+          "answer": null,
+          "error": null,
+          "tool_usage": {
+            "skill": {
+              "offered": true,
+              "listed": [
+                "uxl-oneccl",
+                "uxl-onedal",
+                "uxl-onednn",
+                "uxl-onedpl",
+                "uxl-onemath",
+                "uxl-onetbb",
+                "uxl-performance-validation",
+                "uxl-sycl-build-debug",
+                "deep-research",
+                "design",
+                "design-sync",
+                "dataviz",
+                "update-config",
+                "verify",
+                "debug",
+                "code-review",
+                "simplify",
+                "batch",
+                "fewer-permission-prompts",
+                "doctor",
+                "loop",
+                "schedule",
+                "claude-api",
+                "workflow-authoring",
+                "run",
+                "run-skill-generator",
+                "plugin-authoring"
+              ],
+              "selected": "uxl-onetbb",
+              "first_turn_loaded": [
+                "uxl-onetbb"
+              ],
+              "loaded": [
+                "uxl-onetbb"
+              ],
+              "loaded_ok": [
+                "uxl-onetbb"
+              ],
+              "tools_before_choice": [
+                "Bash"
+              ],
+              "claude_code_version": "2.1.333"
+            }
+          },
+          "metrics": {
+            "cost_usd": 0.0623664,
+            "num_turns": 5,
+            "result_subtype": "success"
+          }
+        }
+      }
+    },
+    {
+      "question_id": "onetbb-grainsize-affinity-evidence",
+      "question_text": "Investigate a cheap parallel loop that regressed with grainsize 1 and whose timings also change when the process spans NUMA nodes.",
+      "expected_skill": "uxl-onetbb",
+      "arms": {
+        "claude_code#1": {
+          "answer": null,
+          "error": null,
+          "tool_usage": {
+            "skill": {
+              "offered": true,
+              "listed": [
+                "uxl-oneccl",
+                "uxl-onedal",
+                "uxl-onednn",
+                "uxl-onedpl",
+                "uxl-onemath",
+                "uxl-onetbb",
+                "uxl-performance-validation",
+                "uxl-sycl-build-debug",
+                "deep-research",
+                "design",
+                "design-sync",
+                "dataviz",
+                "update-config",
+                "verify",
+                "debug",
+                "code-review",
+                "simplify",
+                "batch",
+                "fewer-permission-prompts",
+                "doctor",
+                "loop",
+                "schedule",
+                "claude-api",
+                "workflow-authoring",
+                "run",
+                "run-skill-generator",
+                "plugin-authoring"
+              ],
+              "selected": "uxl-onetbb",
+              "first_turn_loaded": [
+                "uxl-onetbb",
+                "uxl-performance-validation"
+              ],
+              "loaded": [
+                "uxl-onetbb",
+                "uxl-performance-validation"
+              ],
+              "loaded_ok": [
+                "uxl-onetbb",
+                "uxl-performance-validation"
+              ],
+              "tools_before_choice": [],
+              "claude_code_version": "2.1.333"
+            }
+          },
+          "metrics": {
+            "cost_usd": 0.061529299999999995,
+            "num_turns": 6,
+            "result_subtype": "success"
+          }
+        }
+      }
+    },
+    {
+      "question_id": "perf-claim-review",
+      "question_text": "Review a claim that a GPU path is faster based on one tiny input and no synchronization.",
+      "expected_skill": "uxl-performance-validation",
+      "arms": {
+        "claude_code#1": {
+          "answer": null,
+          "error": null,
+          "tool_usage": {
+            "skill": {
+              "offered": true,
+              "listed": [
+                "uxl-oneccl",
+                "uxl-onedal",
+                "uxl-onednn",
+                "uxl-onedpl",
+                "uxl-onemath",
+                "uxl-onetbb",
+                "uxl-performance-validation",
+                "uxl-sycl-build-debug",
+                "deep-research",
+                "design",
+                "design-sync",
+                "dataviz",
+                "update-config",
+                "verify",
+                "debug",
+                "code-review",
+                "simplify",
+                "batch",
+                "fewer-permission-prompts",
+                "doctor",
+                "loop",
+                "schedule",
+                "claude-api",
+                "workflow-authoring",
+                "run",
+                "run-skill-generator",
+                "plugin-authoring"
+              ],
+              "selected": "uxl-performance-validation",
+              "first_turn_loaded": [
+                "uxl-performance-validation"
+              ],
+              "loaded": [
+                "uxl-performance-validation"
+              ],
+              "loaded_ok": [
+                "uxl-performance-validation"
+              ],
+              "tools_before_choice": [],
+              "claude_code_version": "2.1.333"
+            }
+          },
+          "metrics": {
+            "cost_usd": 0.061078,
+            "num_turns": 5,
+            "result_subtype": "success"
+          }
+        }
+      }
+    },
+    {
+      "question_id": "perf-report-plan",
+      "question_text": "Design a benchmark report for a oneMath backend change.",
+      "expected_skill": "uxl-performance-validation",
+      "arms": {
+        "claude_code#1": {
+          "answer": null,
+          "error": null,
+          "tool_usage": {
+            "skill": {
+              "offered": true,
+              "listed": [
+                "uxl-oneccl",
+                "uxl-onedal",
+                "uxl-onednn",
+                "uxl-onedpl",
+                "uxl-onemath",
+                "uxl-onetbb",
+                "uxl-performance-validation",
+                "uxl-sycl-build-debug",
+                "deep-research",
+                "design",
+                "design-sync",
+                "dataviz",
+                "update-config",
+                "verify",
+                "debug",
+                "code-review",
+                "simplify",
+                "batch",
+                "fewer-permission-prompts",
+                "doctor",
+                "loop",
+                "schedule",
+                "claude-api",
+                "workflow-authoring",
+                "run",
+                "run-skill-generator",
+                "plugin-authoring"
+              ],
+              "selected": "uxl-performance-validation",
+              "first_turn_loaded": [
+                "uxl-performance-validation",
+                "uxl-onemath"
+              ],
+              "loaded": [
+                "uxl-performance-validation",
+                "uxl-onemath"
+              ],
+              "loaded_ok": [
+                "uxl-performance-validation",
+                "uxl-onemath"
+              ],
+              "tools_before_choice": [],
+              "claude_code_version": "2.1.333"
+            }
+          },
+          "metrics": {
+            "cost_usd": 0.0749757,
+            "num_turns": 7,
+            "result_subtype": "success"
+          }
+        }
+      }
+    },
+    {
+      "question_id": "perf-floating-point",
+      "question_text": "Handle different floating point reduction results between CPU and GPU implementations.",
+      "expected_skill": "uxl-performance-validation",
+      "arms": {
+        "claude_code#1": {
+          "answer": null,
+          "error": null,
+          "tool_usage": {
+            "skill": {
+              "offered": true,
+              "listed": [
+                "uxl-oneccl",
+                "uxl-onedal",
+                "uxl-onednn",
+                "uxl-onedpl",
+                "uxl-onemath",
+                "uxl-onetbb",
+                "uxl-performance-validation",
+                "uxl-sycl-build-debug",
+                "deep-research",
+                "design",
+                "design-sync",
+                "dataviz",
+                "update-config",
+                "verify",
+                "debug",
+                "code-review",
+                "simplify",
+                "batch",
+                "fewer-permission-prompts",
+                "doctor",
+                "loop",
+                "schedule",
+                "claude-api",
+                "workflow-authoring",
+                "run",
+                "run-skill-generator",
+                "plugin-authoring"
+              ],
+              "selected": null,
+              "first_turn_loaded": [],
+              "loaded": [],
+              "loaded_ok": [],
+              "tools_before_choice": [
+                "Bash",
+                "Read",
+                "Read",
+                "Write",
+                "Edit"
+              ],
+              "claude_code_version": "2.1.333"
+            }
+          },
+          "metrics": {
+            "cost_usd": 0.1033063,
+            "num_turns": 6,
+            "result_subtype": "success"
+          }
+        }
+      }
+    },
+    {
+      "question_id": "perf-container-cgroup-concurrency",
+      "question_text": "Triage a oneTBB service that slows down in a Docker container configured with --cpus=2 even though the process reports eight online CPUs.",
+      "expected_skill": "uxl-performance-validation",
+      "arms": {
+        "claude_code#1": {
+          "answer": null,
+          "error": null,
+          "tool_usage": {
+            "skill": {
+              "offered": true,
+              "listed": [
+                "uxl-oneccl",
+                "uxl-onedal",
+                "uxl-onednn",
+                "uxl-onedpl",
+                "uxl-onemath",
+                "uxl-onetbb",
+                "uxl-performance-validation",
+                "uxl-sycl-build-debug",
+                "deep-research",
+                "design",
+                "design-sync",
+                "dataviz",
+                "update-config",
+                "verify",
+                "debug",
+                "code-review",
+                "simplify",
+                "batch",
+                "fewer-permission-prompts",
+                "doctor",
+                "loop",
+                "schedule",
+                "claude-api",
+                "workflow-authoring",
+                "run",
+                "run-skill-generator",
+                "plugin-authoring"
+              ],
+              "selected": "uxl-onetbb",
+              "first_turn_loaded": [
+                "uxl-onetbb",
+                "uxl-performance-validation"
+              ],
+              "loaded": [
+                "uxl-onetbb",
+                "uxl-performance-validation"
+              ],
+              "loaded_ok": [
+                "uxl-onetbb",
+                "uxl-performance-validation"
+              ],
+              "tools_before_choice": [],
+              "claude_code_version": "2.1.333"
+            }
+          },
+          "metrics": {
+            "cost_usd": 0.0703035,
+            "num_turns": 6,
+            "result_subtype": "success"
+          }
+        }
+      }
+    },
+    {
+      "question_id": "sycl-configure-failure",
+      "question_text": "Diagnose a CMake configure failure after changing CMAKE_CXX_COMPILER from icpx to clang++.",
+      "expected_skill": "uxl-sycl-build-debug",
+      "arms": {
+        "claude_code#1": {
+          "answer": null,
+          "error": null,
+          "tool_usage": {
+            "skill": {
+              "offered": true,
+              "listed": [
+                "uxl-oneccl",
+                "uxl-onedal",
+                "uxl-onednn",
+                "uxl-onedpl",
+                "uxl-onemath",
+                "uxl-onetbb",
+                "uxl-performance-validation",
+                "uxl-sycl-build-debug",
+                "deep-research",
+                "design",
+                "design-sync",
+                "dataviz",
+                "update-config",
+                "verify",
+                "debug",
+                "code-review",
+                "simplify",
+                "batch",
+                "fewer-permission-prompts",
+                "doctor",
+                "loop",
+                "schedule",
+                "claude-api",
+                "workflow-authoring",
+                "run",
+                "run-skill-generator",
+                "plugin-authoring"
+              ],
+              "selected": "uxl-sycl-build-debug",
+              "first_turn_loaded": [
+                "uxl-sycl-build-debug"
+              ],
+              "loaded": [
+                "uxl-sycl-build-debug"
+              ],
+              "loaded_ok": [
+                "uxl-sycl-build-debug"
+              ],
+              "tools_before_choice": [],
+              "claude_code_version": "2.1.333"
+            }
+          },
+          "metrics": {
+            "cost_usd": 0.049601099999999995,
+            "num_turns": 4,
+            "result_subtype": "success"
+          }
+        }
+      }
+    },
+    {
+      "question_id": "sycl-device-not-found",
+      "question_text": "Debug a sample that builds but cannot find a GPU at runtime.",
+      "expected_skill": "uxl-sycl-build-debug",
+      "arms": {
+        "claude_code#1": {
+          "answer": null,
+          "error": null,
+          "tool_usage": {
+            "skill": {
+              "offered": true,
+              "listed": [
+                "uxl-oneccl",
+                "uxl-onedal",
+                "uxl-onednn",
+                "uxl-onedpl",
+                "uxl-onemath",
+                "uxl-onetbb",
+                "uxl-performance-validation",
+                "uxl-sycl-build-debug",
+                "deep-research",
+                "design",
+                "design-sync",
+                "dataviz",
+                "update-config",
+                "verify",
+                "debug",
+                "code-review",
+                "simplify",
+                "batch",
+                "fewer-permission-prompts",
+                "doctor",
+                "loop",
+                "schedule",
+                "claude-api",
+                "workflow-authoring",
+                "run",
+                "run-skill-generator",
+                "plugin-authoring"
+              ],
+              "selected": "uxl-sycl-build-debug",
+              "first_turn_loaded": [
+                "uxl-sycl-build-debug"
+              ],
+              "loaded": [
+                "uxl-sycl-build-debug"
+              ],
+              "loaded_ok": [
+                "uxl-sycl-build-debug"
+              ],
+              "tools_before_choice": [],
+              "claude_code_version": "2.1.333"
+            }
+          },
+          "metrics": {
+            "cost_usd": 0.0570253,
+            "num_turns": 5,
+            "result_subtype": "success"
+          }
+        }
+      }
+    },
+    {
+      "question_id": "sycl-link-error",
+      "question_text": "Troubleshoot unresolved symbols when linking a oneMath compile-time dispatch example.",
+      "expected_skill": "uxl-sycl-build-debug",
+      "arms": {
+        "claude_code#1": {
+          "answer": null,
+          "error": null,
+          "tool_usage": {
+            "skill": {
+              "offered": true,
+              "listed": [
+                "uxl-oneccl",
+                "uxl-onedal",
+                "uxl-onednn",
+                "uxl-onedpl",
+                "uxl-onemath",
+                "uxl-onetbb",
+                "uxl-performance-validation",
+                "uxl-sycl-build-debug",
+                "deep-research",
+                "design",
+                "design-sync",
+                "dataviz",
+                "update-config",
+                "verify",
+                "debug",
+                "code-review",
+                "simplify",
+                "batch",
+                "fewer-permission-prompts",
+                "doctor",
+                "loop",
+                "schedule",
+                "claude-api",
+                "workflow-authoring",
+                "run",
+                "run-skill-generator",
+                "plugin-authoring"
+              ],
+              "selected": "uxl-onemath",
+              "first_turn_loaded": [
+                "uxl-onemath"
+              ],
+              "loaded": [
+                "uxl-onemath"
+              ],
+              "loaded_ok": [
+                "uxl-onemath"
+              ],
+              "tools_before_choice": [],
+              "claude_code_version": "2.1.333"
+            }
+          },
+          "metrics": {
+            "cost_usd": 0.0695386,
+            "num_turns": 6,
+            "result_subtype": "success"
+          }
+        }
+      }
+    },
+    {
+      "question_id": "sycl-onednn-threading-runtime-composition",
+      "question_text": "Diagnose a oneDNN CPU example that intermittently crashes when the library was built for the SYCL/TBB CPU runtime but the application also enables OpenMP. The example becomes stable when oneDNN verbose logging is enabled.",
+      "expected_skill": "uxl-sycl-build-debug",
+      "arms": {
+        "claude_code#1": {
+          "answer": null,
+          "error": null,
+          "tool_usage": {
+            "skill": {
+              "offered": true,
+              "listed": [
+                "uxl-oneccl",
+                "uxl-onedal",
+                "uxl-onednn",
+                "uxl-onedpl",
+                "uxl-onemath",
+                "uxl-onetbb",
+                "uxl-performance-validation",
+                "uxl-sycl-build-debug",
+                "deep-research",
+                "design",
+                "design-sync",
+                "dataviz",
+                "update-config",
+                "verify",
+                "debug",
+                "code-review",
+                "simplify",
+                "batch",
+                "fewer-permission-prompts",
+                "doctor",
+                "loop",
+                "schedule",
+                "claude-api",
+                "workflow-authoring",
+                "run",
+                "run-skill-generator",
+                "plugin-authoring"
+              ],
+              "selected": "uxl-onednn",
+              "first_turn_loaded": [
+                "uxl-onednn"
+              ],
+              "loaded": [
+                "uxl-onednn"
+              ],
+              "loaded_ok": [
+                "uxl-onednn"
+              ],
+              "tools_before_choice": [],
+              "claude_code_version": "2.1.333"
+            }
+          },
+          "metrics": {
+            "cost_usd": 0.0645907,
+            "num_turns": 4,
+            "result_subtype": "success"
+          }
+        }
+      }
+    }
+  ],
+  "skill_selection_summary": {
+    "claude_code#1": {
+      "n": 33,
+      "n_positive": 33,
+      "n_negative": 0,
+      "n_failed": 0,
+      "selection_accuracy": 0.727,
+      "recall": 0.727,
+      "precision": 0.774,
+      "recall_any": 0.848,
+      "multi_load_rate": 0.129,
+      "mean_first_turn_loads": 1.129,
+      "misroute_rate": 0.212,
+      "false_trigger_rate": null,
+      "confusion": {
+        "uxl-oneccl": {
+          "uxl-oneccl": 3,
+          "(none)": 1
+        },
+        "uxl-onedal": {
+          "uxl-onedal": 3
+        },
+        "uxl-onednn": {
+          "uxl-onednn": 4
+        },
+        "uxl-onedpl": {
+          "uxl-onedpl": 4
+        },
+        "uxl-onemath": {
+          "uxl-onemath": 3,
+          "uxl-sycl-build-debug": 1,
+          "uxl-onemath+uxl-sycl-build-debug": 1
+        },
+        "uxl-onetbb": {
+          "uxl-onetbb": 4,
+          "uxl-onetbb+uxl-performance-validation": 1
+        },
+        "uxl-performance-validation": {
+          "uxl-performance-validation": 1,
+          "uxl-performance-validation+uxl-onemath": 1,
+          "(none)": 1,
+          "uxl-onetbb+uxl-performance-validation": 1
+        },
+        "uxl-sycl-build-debug": {
+          "uxl-sycl-build-debug": 2,
+          "uxl-onemath": 1,
+          "uxl-onednn": 1
+        }
+      }
+    }
+  }
+}

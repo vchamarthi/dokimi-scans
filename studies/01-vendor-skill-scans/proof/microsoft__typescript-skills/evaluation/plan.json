@@ -1,0 +1,119 @@
+{
+  "schema_version": "plan.v1",
+  "run_id": "20261202T220119Z-6a3b37b6",
+  "dokimi_version": "0.2.0",
+  "subjects": [
+    {
+      "id": "skill/typescript-build-references",
+      "kind": "skill",
+      "sha": "479d4dd7022e9a3a1567591f71ad22f5b0f7fa80",
+      "fingerprint": "f425bf1921721a1d202e6851ff2b2ded24fb7937ccab3c11c52642eb03b792f2"
+    },
+    {
+      "id": "skill/typescript-project-setup",
+      "kind": "skill",
+      "sha": "479d4dd7022e9a3a1567591f71ad22f5b0f7fa80",
+      "fingerprint": "094b441ff1ec829351fbd68453411b4c680312acdc5265a46d8cb8d681899cd6"
+    },
+    {
+      "id": "skill/typescript-publish-types",
+      "kind": "skill",
+      "sha": "479d4dd7022e9a3a1567591f71ad22f5b0f7fa80",
+      "fingerprint": "9564df4be774b43c721e188be641600b7b54fc347dc005881dd6390feb4e245e"
+    },
+    {
+      "id": "skill/typescript-report-issue",
+      "kind": "skill",
+      "sha": "479d4dd7022e9a3a1567591f71ad22f5b0f7fa80",
+      "fingerprint": "291ec80d70c006caa8c8558e52127716edaef95a50659c979b55b0b7df683ac5"
+    },
+    {
+      "id": "skill/typescript-strict",
+      "kind": "skill",
+      "sha": "479d4dd7022e9a3a1567591f71ad22f5b0f7fa80",
+      "fingerprint": "e7173430ec9c95f3d2097ec79355b31f8643a82dd6a678488748c43157253f01"
+    },
+    {
+      "id": "skill/typescript-update",
+      "kind": "skill",
+      "sha": "479d4dd7022e9a3a1567591f71ad22f5b0f7fa80",
+      "fingerprint": "cc7407fe222ac90d77bb5628161bb5fcaa567c7bb0a55439758c5970a9fbf3b6"
+    }
+  ],
+  "suites": [
+    {
+      "id": "catalog-static",
+      "hash": "2b457d45f51d38385fa17b42fa3f7564f9d18c5dabb612d8597f05787341e772",
+      "reasons": [
+        "deterministic catalog integrity and selected skill checks"
+      ]
+    }
+  ],
+  "models": [
+    null
+  ],
+  "harnesses": [
+    "catalog-static"
+  ],
+  "grader": {
+    "id": "catalog-static",
+    "digest": "sha256:a10aa835f10272cd08ca2e6d118ed31503b00770494c4a37c867476d8c02241a"
+  },
+  "varied_variable": "none-static-checks",
+  "cells": [
+    {
+      "cell_id": "c-ca51761438dc781d",
+      "arm": "catalog-static",
+      "model": null,
+      "task": "catalog-integrity",
+      "rep": 1
+    },
+    {
+      "cell_id": "c-76fd015652660fdb",
+      "arm": "catalog-static",
+      "model": null,
+      "task": "skill/typescript-build-references",
+      "rep": 1
+    },
+    {
+      "cell_id": "c-c31a73c4bd0631f8",
+      "arm": "catalog-static",
+      "model": null,
+      "task": "skill/typescript-project-setup",
+      "rep": 1
+    },
+    {
+      "cell_id": "c-05bde0928e1fba9e",
+      "arm": "catalog-static",
+      "model": null,
+      "task": "skill/typescript-publish-types",
+      "rep": 1
+    },
+    {
+      "cell_id": "c-2c39b6c776e711c5",
+      "arm": "catalog-static",
+      "model": null,
+      "task": "skill/typescript-report-issue",
+      "rep": 1
+    },
+    {
+      "cell_id": "c-c1958436df4f134e",
+      "arm": "catalog-static",
+      "model": null,
+      "task": "skill/typescript-strict",
+      "rep": 1
+    },
+    {
+      "cell_id": "c-b1a4f412821ae528",
+      "arm": "catalog-static",
+      "model": null,
+      "task": "skill/typescript-update",
+      "rep": 1
+    }
+  ],
+  "budget": {
+    "cells": 7,
+    "agent_calls": 0,
+    "cost_usd": 0
+  }
+}

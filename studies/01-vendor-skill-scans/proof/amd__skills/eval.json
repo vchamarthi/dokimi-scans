@@ -1,0 +1,601 @@
+{
+  "schema_version": "cli_output.v1",
+  "kind": "catalog eval",
+  "run_id": "20261202T220728Z-94e06eb2",
+  "status": "complete",
+  "verdict": "fail",
+  "reason": "3 skill(s) fail, 0 shared finding(s)",
+  "error": null,
+  "summary": {
+    "dokimi_version": "0.2.0",
+    "tier": "static",
+    "skills": 29,
+    "evaluation": {
+      "no_tasks": 29
+    }
+  },
+  "subjects": [
+    {
+      "subject": "apu-memory-tuner",
+      "verdict": "pass",
+      "findings": [
+        {
+          "level": "warn",
+          "code": "bundle-file-unreferenced",
+          "message": "1 of 5 bundled scripts and documents are never named in SKILL.md or a document it names (skill-card.md); no document names them. Name each one where it is used, or remove it",
+          "file": "/tmp/task5/amd__skills/staging/apu-memory-tuner/SKILL.md"
+        },
+        {
+          "level": "note",
+          "code": "script-lint",
+          "message": "bundled-script lint: ruff 3 (S603 x3)",
+          "file": "/tmp/task5/amd__skills/staging/apu-memory-tuner/SKILL.md"
+        }
+      ]
+    },
+    {
+      "subject": "eaiapps-guided-install",
+      "verdict": "pass",
+      "findings": [
+        {
+          "level": "warn",
+          "code": "allowed-tools-unrestricted-bash",
+          "message": "allowed-tools grants Bash for every command (no pattern, or Bash(*)); scope it, e.g. Bash(git:*) Bash(python3 scripts/*)",
+          "file": "/tmp/task5/amd__skills/skills/eaiapps-guided-install/SKILL.md"
+        },
+        {
+          "level": "warn",
+          "code": "bundle-file-unreferenced",
+          "message": "1 of 6 bundled scripts and documents are never named in SKILL.md or a document it names (skill-card.md); no document names them. Name each one where it is used, or remove it",
+          "file": "/tmp/task5/amd__skills/skills/eaiapps-guided-install/SKILL.md"
+        },
+        {
+          "level": "note",
+          "code": "script-lint",
+          "message": "bundled-script lint: ruff 19 (S101 x18, S603 x1)",
+          "file": "/tmp/task5/amd__skills/skills/eaiapps-guided-install/SKILL.md"
+        }
+      ]
+    },
+    {
+      "subject": "eval-post-processing",
+      "verdict": "fail",
+      "findings": [
+        {
+          "level": "error",
+          "code": "skill-load",
+          "message": "Skill 'eval-post-processing' (/tmp/task5/amd__skills/skills/tracelens-analysis-orchestrator/evals/skills/eval-post-processing/SKILL.md) has no frontmatter: the file does not start with a '---' line, so it has no name or description. Add a YAML block between two '---' lines.",
+          "file": "/tmp/task5/amd__skills/skills/tracelens-analysis-orchestrator/evals/skills/eval-post-processing/SKILL.md"
+        }
+      ]
+    },
+    {
+      "subject": "flydsl-kernel-authoring",
+      "verdict": "pass",
+      "findings": [
+        {
+          "level": "warn",
+          "code": "allowed-tools-unrestricted-bash",
+          "message": "allowed-tools grants Bash for every command (no pattern, or Bash(*)); scope it, e.g. Bash(git:*) Bash(python3 scripts/*)",
+          "file": "/tmp/task5/amd__skills/skills/flydsl-kernel-authoring/SKILL.md"
+        },
+        {
+          "level": "warn",
+          "code": "body-too-large",
+          "message": "SKILL.md body is 498 lines and about 5210 tokens (characters / 4); the limit is 500 lines or 5000 tokens. Move the detail into bundled files.",
+          "file": "/tmp/task5/amd__skills/skills/flydsl-kernel-authoring/SKILL.md"
+        },
+        {
+          "level": "warn",
+          "code": "bundle-file-unreferenced",
+          "message": "1 of 6 bundled scripts and documents are never named in SKILL.md or a document it names (skill-card.md); no document names them. Name each one where it is used, or remove it",
+          "file": "/tmp/task5/amd__skills/skills/flydsl-kernel-authoring/SKILL.md"
+        }
+      ]
+    },
+    {
+      "subject": "flydsl-kernel-trace-analysis",
+      "verdict": "pass",
+      "findings": [
+        {
+          "level": "warn",
+          "code": "allowed-tools-unrestricted-bash",
+          "message": "allowed-tools grants Bash for every command (no pattern, or Bash(*)); scope it, e.g. Bash(git:*) Bash(python3 scripts/*)",
+          "file": "/tmp/task5/amd__skills/skills/flydsl-kernel-trace-analysis/SKILL.md"
+        },
+        {
+          "level": "warn",
+          "code": "bundle-file-unreferenced",
+          "message": "1 of 3 bundled scripts and documents are never named in SKILL.md or a document it names (skill-card.md); no document names them. Name each one where it is used, or remove it",
+          "file": "/tmp/task5/amd__skills/skills/flydsl-kernel-trace-analysis/SKILL.md"
+        },
+        {
+          "level": "warn",
+          "code": "description-no-when",
+          "message": "description has no 'when' clause (e.g. 'use when ...'); the model chooses the skill from the description alone",
+          "file": "/tmp/task5/amd__skills/skills/flydsl-kernel-trace-analysis/SKILL.md"
+        },
+        {
+          "level": "note",
+          "code": "script-lint",
+          "message": "bundled-script lint: ruff 4 (F821 x4)",
+          "file": "/tmp/task5/amd__skills/skills/flydsl-kernel-trace-analysis/SKILL.md"
+        }
+      ]
+    },
+    {
+      "subject": "hyperloom-workload-optimizer",
+      "verdict": "pass",
+      "findings": [
+        {
+          "level": "warn",
+          "code": "bundle-file-unreferenced",
+          "message": "1 of 1 bundled scripts and documents are never named in SKILL.md or a document it names (skill-card.md); no document names them. Name each one where it is used, or remove it",
+          "file": "/tmp/task5/amd__skills/skills/hyperloom-workload-optimizer/SKILL.md"
+        },
+        {
+          "level": "warn",
+          "code": "install-unpinned",
+          "message": "1 install name no version (pip hyperloom-inference-optimizer); pin each as `pkg==1.2.3` (pip) or `pkg@1.2.3` (npm)",
+          "file": "/tmp/task5/amd__skills/skills/hyperloom-workload-optimizer/SKILL.md"
+        }
+      ]
+    },
+    {
+      "subject": "lemonade-router-builder",
+      "verdict": "pass",
+      "findings": [
+        {
+          "level": "warn",
+          "code": "body-too-large",
+          "message": "SKILL.md body is 407 lines and about 5747 tokens (characters / 4); the limit is 500 lines or 5000 tokens. Move the detail into bundled files.",
+          "file": "/tmp/task5/amd__skills/skills/lemonade-router-builder/SKILL.md"
+        },
+        {
+          "level": "warn",
+          "code": "bundle-file-unreferenced",
+          "message": "1 of 5 bundled scripts and documents are never named in SKILL.md or a document it names (skill-card.md); no document names them. Name each one where it is used, or remove it",
+          "file": "/tmp/task5/amd__skills/skills/lemonade-router-builder/SKILL.md"
+        },
+        {
+          "level": "note",
+          "code": "script-lint",
+          "message": "bundled-script lint: ruff 1 (S603 x1)",
+          "file": "/tmp/task5/amd__skills/skills/lemonade-router-builder/SKILL.md"
+        }
+      ]
+    },
+    {
+      "subject": "local-ai-app-integration",
+      "verdict": "pass",
+      "findings": [
+        {
+          "level": "warn",
+          "code": "body-too-large",
+          "message": "SKILL.md body is 459 lines and about 5877 tokens (characters / 4); the limit is 500 lines or 5000 tokens. Move the detail into bundled files.",
+          "file": "/tmp/task5/amd__skills/skills/local-ai-app-integration/SKILL.md"
+        },
+        {
+          "level": "warn",
+          "code": "bundle-file-unreferenced",
+          "message": "1 of 2 bundled scripts and documents are never named in SKILL.md or a document it names (skill-card.md); no document names them. Name each one where it is used, or remove it",
+          "file": "/tmp/task5/amd__skills/skills/local-ai-app-integration/SKILL.md"
+        }
+      ]
+    },
+    {
+      "subject": "local-ai-use",
+      "verdict": "pass",
+      "findings": [
+        {
+          "level": "warn",
+          "code": "bundle-file-unreferenced",
+          "message": "1 of 4 bundled scripts and documents are never named in SKILL.md or a document it names (skill-card.md); no document names them. Name each one where it is used, or remove it",
+          "file": "/tmp/task5/amd__skills/skills/local-ai-use/SKILL.md"
+        },
+        {
+          "level": "note",
+          "code": "script-lint",
+          "message": "bundled-script lint: ruff 3 (S310 x1, S603 x1, S604 x1)",
+          "file": "/tmp/task5/amd__skills/skills/local-ai-use/SKILL.md"
+        }
+      ]
+    },
+    {
+      "subject": "magpie-kernel-evaluator",
+      "verdict": "pass",
+      "findings": [
+        {
+          "level": "warn",
+          "code": "bundle-file-unreferenced",
+          "message": "1 of 3 bundled scripts and documents are never named in SKILL.md or a document it names (skill-card.md); no document names them. Name each one where it is used, or remove it",
+          "file": "/tmp/task5/amd__skills/skills/magpie-kernel-evaluator/SKILL.md"
+        }
+      ]
+    },
+    {
+      "subject": "moat-cuda-to-rocm",
+      "verdict": "pass",
+      "findings": [
+        {
+          "level": "warn",
+          "code": "body-too-large",
+          "message": "SKILL.md body is 393 lines and about 6231 tokens (characters / 4); the limit is 500 lines or 5000 tokens. Move the detail into bundled files.",
+          "file": "/tmp/task5/amd__skills/skills/moat-cuda-to-rocm/SKILL.md"
+        },
+        {
+          "level": "warn",
+          "code": "bundle-file-unreferenced",
+          "message": "1 of 20 bundled scripts and documents are never named in SKILL.md or a document it names (skill-card.md); no document names them. Name each one where it is used, or remove it",
+          "file": "/tmp/task5/amd__skills/skills/moat-cuda-to-rocm/SKILL.md"
+        },
+        {
+          "level": "warn",
+          "code": "install-unpinned",
+          "message": "1 install name no version (pip cmake); pin each as `pkg==1.2.3` (pip) or `pkg@1.2.3` (npm)",
+          "file": "/tmp/task5/amd__skills/skills/moat-cuda-to-rocm/SKILL.md"
+        },
+        {
+          "level": "note",
+          "code": "script-lint",
+          "message": "bundled-script lint: ruff 1 (S603 x1)",
+          "file": "/tmp/task5/amd__skills/skills/moat-cuda-to-rocm/SKILL.md"
+        }
+      ]
+    },
+    {
+      "subject": "quality-llm-eval",
+      "verdict": "fail",
+      "findings": [
+        {
+          "level": "error",
+          "code": "skill-load",
+          "message": "Skill 'quality-llm-eval' (/tmp/task5/amd__skills/skills/tracelens-analysis-orchestrator/evals/skills/quality-llm-eval/SKILL.md) has no frontmatter: the file does not start with a '---' line, so it has no name or description. Add a YAML block between two '---' lines.",
+          "file": "/tmp/task5/amd__skills/skills/tracelens-analysis-orchestrator/evals/skills/quality-llm-eval/SKILL.md"
+        }
+      ]
+    },
+    {
+      "subject": "quark-install",
+      "verdict": "pass",
+      "findings": [
+        {
+          "level": "warn",
+          "code": "bundle-file-unreferenced",
+          "message": "1 of 1 bundled scripts and documents are never named in SKILL.md or a document it names (skill-card.md); no document names them. Name each one where it is used, or remove it",
+          "file": "/tmp/task5/amd__skills/skills/quark-install/SKILL.md"
+        },
+        {
+          "level": "warn",
+          "code": "install-unpinned",
+          "message": "1 install name no version (pip amd-quark); pin each as `pkg==1.2.3` (pip) or `pkg@1.2.3` (npm)",
+          "file": "/tmp/task5/amd__skills/skills/quark-install/SKILL.md"
+        }
+      ]
+    },
+    {
+      "subject": "quark-torch-llm-ptq",
+      "verdict": "pass",
+      "findings": [
+        {
+          "level": "warn",
+          "code": "bundle-file-unreferenced",
+          "message": "2 of 6 bundled scripts and documents are never named in SKILL.md or a document it names (references/example-fp8-qwen3-8b.md, skill-card.md); no document names them. Name each one where it is used, or remove it",
+          "file": "/tmp/task5/amd__skills/skills/quark-torch-llm-ptq/SKILL.md"
+        }
+      ]
+    },
+    {
+      "subject": "rocm-doctor",
+      "verdict": "pass",
+      "findings": [
+        {
+          "level": "warn",
+          "code": "bundle-file-unreferenced",
+          "message": "1 of 2 bundled scripts and documents are never named in SKILL.md or a document it names (skill-card.md); no document names them. Name each one where it is used, or remove it",
+          "file": "/tmp/task5/amd__skills/skills/rocm-doctor/SKILL.md"
+        },
+        {
+          "level": "warn",
+          "code": "install-unpinned",
+          "message": "3 installs name no version (pip torch, pip torchvision, pip torchaudio); pin each as `pkg==1.2.3` (pip) or `pkg@1.2.3` (npm)",
+          "file": "/tmp/task5/amd__skills/skills/rocm-doctor/SKILL.md"
+        },
+        {
+          "level": "warn",
+          "code": "pipe-to-shell",
+          "message": "a download is piped into a shell or interpreter in SKILL.md (line 93); save the file, read it, then run it",
+          "file": "/tmp/task5/amd__skills/skills/rocm-doctor/SKILL.md"
+        },
+        {
+          "level": "note",
+          "code": "script-lint",
+          "message": "bundled-script lint: ruff 3 (S603 x2, S101 x1)",
+          "file": "/tmp/task5/amd__skills/skills/rocm-doctor/SKILL.md"
+        }
+      ]
+    },
+    {
+      "subject": "rocprof-compute-kernel-bottleneck",
+      "verdict": "pass",
+      "findings": [
+        {
+          "level": "warn",
+          "code": "bundle-file-unreferenced",
+          "message": "1 of 1 bundled scripts and documents are never named in SKILL.md or a document it names (skill-card.md); no document names them. Name each one where it is used, or remove it",
+          "file": "/tmp/task5/amd__skills/skills/rocprof-compute-kernel-bottleneck/SKILL.md"
+        }
+      ]
+    },
+    {
+      "subject": "rocprof-compute-memory",
+      "verdict": "pass",
+      "findings": [
+        {
+          "level": "warn",
+          "code": "bundle-file-unreferenced",
+          "message": "1 of 1 bundled scripts and documents are never named in SKILL.md or a document it names (skill-card.md); no document names them. Name each one where it is used, or remove it",
+          "file": "/tmp/task5/amd__skills/skills/rocprof-compute-memory/SKILL.md"
+        }
+      ]
+    },
+    {
+      "subject": "rocprof-compute-pc-sampling",
+      "verdict": "pass",
+      "findings": [
+        {
+          "level": "warn",
+          "code": "bundle-file-unreferenced",
+          "message": "1 of 1 bundled scripts and documents are never named in SKILL.md or a document it names (skill-card.md); no document names them. Name each one where it is used, or remove it",
+          "file": "/tmp/task5/amd__skills/skills/rocprof-compute-pc-sampling/SKILL.md"
+        }
+      ]
+    },
+    {
+      "subject": "rocprof-compute-roofline",
+      "verdict": "pass",
+      "findings": [
+        {
+          "level": "warn",
+          "code": "bundle-file-unreferenced",
+          "message": "1 of 1 bundled scripts and documents are never named in SKILL.md or a document it names (skill-card.md); no document names them. Name each one where it is used, or remove it",
+          "file": "/tmp/task5/amd__skills/skills/rocprof-compute-roofline/SKILL.md"
+        }
+      ]
+    },
+    {
+      "subject": "rocprof-compute-speed-of-light",
+      "verdict": "pass",
+      "findings": [
+        {
+          "level": "warn",
+          "code": "bundle-file-unreferenced",
+          "message": "1 of 1 bundled scripts and documents are never named in SKILL.md or a document it names (skill-card.md); no document names them. Name each one where it is used, or remove it",
+          "file": "/tmp/task5/amd__skills/skills/rocprof-compute-speed-of-light/SKILL.md"
+        }
+      ]
+    },
+    {
+      "subject": "rocprof-compute-torch-trace",
+      "verdict": "pass",
+      "findings": [
+        {
+          "level": "warn",
+          "code": "bundle-file-unreferenced",
+          "message": "1 of 1 bundled scripts and documents are never named in SKILL.md or a document it names (skill-card.md); no document names them. Name each one where it is used, or remove it",
+          "file": "/tmp/task5/amd__skills/skills/rocprof-compute-torch-trace/SKILL.md"
+        }
+      ]
+    },
+    {
+      "subject": "rocprofiler-pc-sampling",
+      "verdict": "pass",
+      "findings": [
+        {
+          "level": "warn",
+          "code": "bundle-file-unreferenced",
+          "message": "1 of 3 bundled scripts and documents are never named in SKILL.md or a document it names (skill-card.md); no document names them. Name each one where it is used, or remove it",
+          "file": "/tmp/task5/amd__skills/skills/rocprofiler-pc-sampling/SKILL.md"
+        },
+        {
+          "level": "note",
+          "code": "script-lint",
+          "message": "bundled-script lint: ruff 5 (S108 x4, S101 x1)",
+          "file": "/tmp/task5/amd__skills/skills/rocprofiler-pc-sampling/SKILL.md"
+        }
+      ]
+    },
+    {
+      "subject": "rocprofiler-systems-choosing-a-profiling-preset",
+      "verdict": "pass",
+      "findings": [
+        {
+          "level": "warn",
+          "code": "bundle-file-unreferenced",
+          "message": "1 of 1 bundled scripts and documents are never named in SKILL.md or a document it names (skill-card.md); no document names them. Name each one where it is used, or remove it",
+          "file": "/tmp/task5/amd__skills/skills/rocprofiler-systems-choosing-a-profiling-preset/SKILL.md"
+        }
+      ]
+    },
+    {
+      "subject": "rocprofiler-systems-discovering-profiling-options",
+      "verdict": "pass",
+      "findings": [
+        {
+          "level": "warn",
+          "code": "bundle-file-unreferenced",
+          "message": "1 of 1 bundled scripts and documents are never named in SKILL.md or a document it names (skill-card.md); no document names them. Name each one where it is used, or remove it",
+          "file": "/tmp/task5/amd__skills/skills/rocprofiler-systems-discovering-profiling-options/SKILL.md"
+        }
+      ]
+    },
+    {
+      "subject": "rocprofiler-systems-instrumenting-binaries",
+      "verdict": "pass",
+      "findings": [
+        {
+          "level": "warn",
+          "code": "bundle-file-unreferenced",
+          "message": "1 of 1 bundled scripts and documents are never named in SKILL.md or a document it names (skill-card.md); no document names them. Name each one where it is used, or remove it",
+          "file": "/tmp/task5/amd__skills/skills/rocprofiler-systems-instrumenting-binaries/SKILL.md"
+        }
+      ]
+    },
+    {
+      "subject": "serving-llms-on-epyc",
+      "verdict": "pass",
+      "findings": [
+        {
+          "level": "warn",
+          "code": "allowed-tools-unrestricted-bash",
+          "message": "allowed-tools grants Bash for every command (no pattern, or Bash(*)); scope it, e.g. Bash(git:*) Bash(python3 scripts/*)",
+          "file": "/tmp/task5/amd__skills/skills/serving-llms-on-epyc/SKILL.md"
+        },
+        {
+          "level": "warn",
+          "code": "body-too-large",
+          "message": "SKILL.md body is 407 lines and about 5499 tokens (characters / 4); the limit is 500 lines or 5000 tokens. Move the detail into bundled files.",
+          "file": "/tmp/task5/amd__skills/skills/serving-llms-on-epyc/SKILL.md"
+        },
+        {
+          "level": "warn",
+          "code": "bundle-file-unreferenced",
+          "message": "1 of 7 bundled scripts and documents are never named in SKILL.md or a document it names (skill-card.md); no document names them. Name each one where it is used, or remove it",
+          "file": "/tmp/task5/amd__skills/skills/serving-llms-on-epyc/SKILL.md"
+        },
+        {
+          "level": "note",
+          "code": "script-lint",
+          "message": "bundled-script lint: ruff 10 (S310 x4, S602 x3, S603 x2)",
+          "file": "/tmp/task5/amd__skills/skills/serving-llms-on-epyc/SKILL.md"
+        }
+      ]
+    },
+    {
+      "subject": "serving-llms-on-instinct",
+      "verdict": "pass",
+      "findings": [
+        {
+          "level": "warn",
+          "code": "allowed-tools-unrestricted-bash",
+          "message": "allowed-tools grants Bash for every command (no pattern, or Bash(*)); scope it, e.g. Bash(git:*) Bash(python3 scripts/*)",
+          "file": "/tmp/task5/amd__skills/skills/serving-llms-on-instinct/SKILL.md"
+        },
+        {
+          "level": "warn",
+          "code": "bundle-file-unreferenced",
+          "message": "3 of 7 bundled scripts and documents are never named in SKILL.md or a document it names (scripts/detect.py, scripts/sync_recipes.py, skill-card.md); no document names them. Name each one where it is used, or remove it",
+          "file": "/tmp/task5/amd__skills/skills/serving-llms-on-instinct/SKILL.md"
+        },
+        {
+          "level": "note",
+          "code": "script-lint",
+          "message": "bundled-script lint: ruff 13 (S603 x7, S602 x2, S310 x2)",
+          "file": "/tmp/task5/amd__skills/skills/serving-llms-on-instinct/SKILL.md"
+        }
+      ]
+    },
+    {
+      "subject": "tracelens-analysis-orchestrator",
+      "verdict": "pass",
+      "findings": [
+        {
+          "level": "warn",
+          "code": "bundle-file-unreferenced",
+          "message": "9 of 22 bundled scripts and documents are never named in SKILL.md or a document it names (agents/convolution-analyzer.md, agents/elementwise-analyzer.md, agents/gemm-analyzer.md, ...); no document names them. Name each one where it is used, or remove it",
+          "file": "/tmp/task5/amd__skills/skills/tracelens-analysis-orchestrator/SKILL.md"
+        },
+        {
+          "level": "warn",
+          "code": "install-unpinned",
+          "message": "1 install name no version (pip pip); pin each as `pkg==1.2.3` (pip) or `pkg@1.2.3` (npm)",
+          "file": "/tmp/task5/amd__skills/skills/tracelens-analysis-orchestrator/SKILL.md"
+        },
+        {
+          "level": "warn",
+          "code": "pipe-to-shell",
+          "message": "a download is piped into a shell or interpreter in evals/README.md (line 50); save the file, read it, then run it",
+          "file": "/tmp/task5/amd__skills/skills/tracelens-analysis-orchestrator/SKILL.md"
+        },
+        {
+          "level": "warn",
+          "code": "pipe-to-shell",
+          "message": "a download is piped into a shell or interpreter in evals/eval_scripts/run_pi_analysis_in_docker.sh (line 511, 514, 517); save the file, read it, then run it",
+          "file": "/tmp/task5/amd__skills/skills/tracelens-analysis-orchestrator/SKILL.md"
+        },
+        {
+          "level": "note",
+          "code": "script-lint",
+          "message": "bundled-script lint: ruff 2 (S101 x2)",
+          "file": "/tmp/task5/amd__skills/skills/tracelens-analysis-orchestrator/SKILL.md"
+        }
+      ]
+    },
+    {
+      "subject": "workflow-llm-eval",
+      "verdict": "fail",
+      "findings": [
+        {
+          "level": "error",
+          "code": "skill-load",
+          "message": "Skill 'workflow-llm-eval' (/tmp/task5/amd__skills/skills/tracelens-analysis-orchestrator/evals/skills/workflow-llm-eval/SKILL.md) has no frontmatter: the file does not start with a '---' line, so it has no name or description. Add a YAML block between two '---' lines.",
+          "file": "/tmp/task5/amd__skills/skills/tracelens-analysis-orchestrator/evals/skills/workflow-llm-eval/SKILL.md"
+        }
+      ]
+    }
+  ],
+  "artifacts": {
+    "out_dir": "/tmp/evidence/baseline/amd__skills/evaluation",
+    "files": [
+      "/tmp/evidence/baseline/amd__skills/evaluation/catalog.json",
+      "/tmp/evidence/baseline/amd__skills/evaluation/plan.json",
+      "/tmp/evidence/baseline/amd__skills/evaluation/result.json",
+      "/tmp/evidence/baseline/amd__skills/evaluation/report.md"
+    ]
+  },
+  "cost": {
+    "spent_usd": 0.0,
+    "cap_usd": null,
+    "remaining_usd": null,
+    "estimate_kind": null,
+    "calls": 0,
+    "priced": null
+  },
+  "limits": [],
+  "next": [],
+  "data": {
+    "evaluation": {
+      "apu-memory-tuner": "no_tasks",
+      "eaiapps-guided-install": "no_tasks",
+      "eval-post-processing": "no_tasks",
+      "flydsl-kernel-authoring": "no_tasks",
+      "flydsl-kernel-trace-analysis": "no_tasks",
+      "hyperloom-workload-optimizer": "no_tasks",
+      "lemonade-router-builder": "no_tasks",
+      "local-ai-app-integration": "no_tasks",
+      "local-ai-use": "no_tasks",
+      "magpie-kernel-evaluator": "no_tasks",
+      "moat-cuda-to-rocm": "no_tasks",
+      "quality-llm-eval": "no_tasks",
+      "quark-install": "no_tasks",
+      "quark-torch-llm-ptq": "no_tasks",
+      "rocm-doctor": "no_tasks",
+      "rocprof-compute-kernel-bottleneck": "no_tasks",
+      "rocprof-compute-memory": "no_tasks",
+      "rocprof-compute-pc-sampling": "no_tasks",
+      "rocprof-compute-roofline": "no_tasks",
+      "rocprof-compute-speed-of-light": "no_tasks",
+      "rocprof-compute-torch-trace": "no_tasks",
+      "rocprofiler-pc-sampling": "no_tasks",
+      "rocprofiler-systems-choosing-a-profiling-preset": "no_tasks",
+      "rocprofiler-systems-discovering-profiling-options": "no_tasks",
+      "rocprofiler-systems-instrumenting-binaries": "no_tasks",
+      "serving-llms-on-epyc": "no_tasks",
+      "serving-llms-on-instinct": "no_tasks",
+      "tracelens-analysis-orchestrator": "no_tasks",
+      "workflow-llm-eval": "no_tasks"
+    },
+    "shared_findings": [],
+    "plan_digest": "sha256:4f151af6b067f200a6df7af66a58b801a2eb1d1313eb1950ff6fba19e7d8b9d2"
+  }
+}

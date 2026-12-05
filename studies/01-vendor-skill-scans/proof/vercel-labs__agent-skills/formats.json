@@ -1,0 +1,147 @@
+{
+  "schema_version": "cli_output.v1",
+  "kind": "catalog formats",
+  "run_id": "20261202T220129Z-e4194169",
+  "status": "complete",
+  "verdict": null,
+  "reason": null,
+  "error": null,
+  "summary": {
+    "dokimi_version": "0.2.0"
+  },
+  "subjects": [],
+  "artifacts": null,
+  "cost": {
+    "spent_usd": 0.0,
+    "cap_usd": null,
+    "remaining_usd": null,
+    "estimate_kind": null,
+    "calls": 0,
+    "priced": null
+  },
+  "limits": [],
+  "next": [],
+  "data": {
+    "root": "/tmp/task5/vercel-labs__agent-skills",
+    "summary": {
+      "agent-skill": {
+        "n": 9,
+        "loadable": 9,
+        "with_problems": 4,
+        "selected_by": {
+          "description": 9
+        },
+        "hosts": {}
+      }
+    },
+    "packages": [
+      {
+        "path": "skills/composition-patterns/SKILL.md",
+        "format": "agent-skill",
+        "name": "vercel-composition-patterns",
+        "selected_by": "description",
+        "loadable": true,
+        "host": null,
+        "description_chars": 310,
+        "problems": [
+          "name 'vercel-composition-patterns' differs from its directory 'composition-patterns'"
+        ],
+        "details": {}
+      },
+      {
+        "path": "skills/deploy-to-vercel/SKILL.md",
+        "format": "agent-skill",
+        "name": "deploy-to-vercel",
+        "selected_by": "description",
+        "loadable": true,
+        "host": null,
+        "description_chars": 194,
+        "problems": [],
+        "details": {}
+      },
+      {
+        "path": "skills/react-best-practices/SKILL.md",
+        "format": "agent-skill",
+        "name": "vercel-react-best-practices",
+        "selected_by": "description",
+        "loadable": true,
+        "host": null,
+        "description_chars": 329,
+        "problems": [
+          "name 'vercel-react-best-practices' differs from its directory 'react-best-practices'"
+        ],
+        "details": {}
+      },
+      {
+        "path": "skills/react-native-skills/SKILL.md",
+        "format": "agent-skill",
+        "name": "vercel-react-native-skills",
+        "selected_by": "description",
+        "loadable": true,
+        "host": null,
+        "description_chars": 295,
+        "problems": [
+          "name 'vercel-react-native-skills' differs from its directory 'react-native-skills'"
+        ],
+        "details": {}
+      },
+      {
+        "path": "skills/react-view-transitions/SKILL.md",
+        "format": "agent-skill",
+        "name": "vercel-react-view-transitions",
+        "selected_by": "description",
+        "loadable": true,
+        "host": null,
+        "description_chars": 664,
+        "problems": [
+          "name 'vercel-react-view-transitions' differs from its directory 'react-view-transitions'"
+        ],
+        "details": {}
+      },
+      {
+        "path": "skills/vercel-cli-with-tokens/SKILL.md",
+        "format": "agent-skill",
+        "name": "vercel-cli-with-tokens",
+        "selected_by": "description",
+        "loadable": true,
+        "host": null,
+        "description_chars": 236,
+        "problems": [],
+        "details": {}
+      },
+      {
+        "path": "skills/vercel-optimize/SKILL.md",
+        "format": "agent-skill",
+        "name": "vercel-optimize",
+        "selected_by": "description",
+        "loadable": true,
+        "host": null,
+        "description_chars": 566,
+        "problems": [],
+        "details": {}
+      },
+      {
+        "path": "skills/web-design-guidelines/SKILL.md",
+        "format": "agent-skill",
+        "name": "web-design-guidelines",
+        "selected_by": "description",
+        "loadable": true,
+        "host": null,
+        "description_chars": 184,
+        "problems": [],
+        "details": {}
+      },
+      {
+        "path": "skills/writing-guidelines/SKILL.md",
+        "format": "agent-skill",
+        "name": "writing-guidelines",
+        "selected_by": "description",
+        "loadable": true,
+        "host": null,
+        "description_chars": 207,
+        "problems": [],
+        "details": {}
+      }
+    ]
+  }
+}

@@ -1,0 +1,13 @@
+OK Saved all-vs-all routing: <lab>/uxl-skills/runs/C5-routing-haiku-reps3-after-boundaries__20261202T182830Z/routing.json
+all-vs-all: 8 skills in the field, 33 queries over 8 skills with queries
+lexical: uxl-sycl-build-debug picked for 3 of 29 sibling queries (from uxl-onetbb, uxl-onemath)
+lexical: uxl-onedpl picked for 2 of 29 sibling queries (from uxl-onemath, uxl-performance-validation)
+lexical: uxl-onemath picked for 2 of 28 sibling queries (from uxl-performance-validation, uxl-sycl-build-debug)
+lexical: uxl-onednn picked for 1 of 29 sibling queries (from uxl-oneccl)
+lexical: uxl-onetbb picked for 1 of 28 sibling queries (from uxl-performance-validation)
+model: uxl-onednn picked for 3 of 87 sibling calls (from uxl-sycl-build-debug)
+model: uxl-onemath picked for 3 of 84 sibling calls (from uxl-sycl-build-debug)
+model: uxl-sycl-build-debug picked for 3 of 87 sibling calls (from uxl-onemath)
+model: uxl-performance-validation picked for 2 of 87 sibling calls (from uxl-onedal, uxl-onetbb)
+noise    3 repeats per query: mean agreement 0.9798, 2 queries picked differently across repeats; selection by repeat [0.9091, 0.8788, 0.8788], half range 0.0151 (a crude sampling floor)
+cost     99 calls, 193779 input / 13309 output tokens, cache read 129054 / write 64527, USD not known: a call had no price or no usage

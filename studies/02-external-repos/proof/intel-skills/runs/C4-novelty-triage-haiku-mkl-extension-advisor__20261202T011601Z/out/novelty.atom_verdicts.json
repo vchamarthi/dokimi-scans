@@ -1,0 +1,605 @@
+{
+  "schema_version": "novelty_atoms.v1",
+  "run_id": "20261202T011603Z-e16f950e",
+  "dokimi_version": "0.2.0",
+  "artifact_ref": "skill:<checkouts>/intel-skills/skills/mkl-extension-advisor",
+  "ref_digest": "sha256:486b5fcbe6aa407a2f35c08b6f7f5f8921ffd88acd5ce67af8a0fd89f775fa9a",
+  "model": "haiku",
+  "analysis_digest": "sha256:68bba8ba2c29c32b9ba5760cce90b8f3975b2a2c0255cf58ef1f8bc6feb9da70",
+  "with_arm": "full",
+  "conflicts": [],
+  "atoms": [
+    {
+      "id": "ae86954c9c6",
+      "statement": "The MKL extension advisor is a fit check, not a profiler.",
+      "question": "Is the MKL extension advisor a profiler?",
+      "answer": "No; it is a fit check, not a profiler.",
+      "kind": "proposition",
+      "tags": [
+        "local",
+        "negative_constraint"
+      ],
+      "span_ids": [
+        "s0004"
+      ],
+      "faithfulness": "unchecked",
+      "needed": null,
+      "scaffolding": null,
+      "conflict": null,
+      "conflict_why": null,
+      "outcome": {
+        "lenient": "added",
+        "strict": "added"
+      },
+      "category": null
+    },
+    {
+      "id": "a9ca85d4c1f",
+      "statement": "An MKL-backed BLAS says nothing about whether numpy FFT uses MKL.",
+      "question": "Does an MKL-backed BLAS in numpy imply that numpy's FFT uses MKL?",
+      "answer": "No; an MKL-backed BLAS says nothing about FFT.",
+      "kind": "proposition",
+      "tags": [
+        "public",
+        "negative_constraint"
+      ],
+      "span_ids": [
+        "s0009"
+      ],
+      "faithfulness": "unchecked",
+      "needed": null,
+      "scaffolding": null,
+      "conflict": null,
+      "conflict_why": null,
+      "outcome": {
+        "lenient": "redundant",
+        "strict": "redundant"
+      },
+      "category": null
+    },
+    {
+      "id": "ab46d073fcb",
+      "statement": "A stock OpenBLAS numpy reports `['mkl', 'openblas', 'openmp']` in the threadpool after `import mkl_fft`.",
+      "question": "What threadpool entries does a stock OpenBLAS numpy report after `import mkl_fft`?",
+      "answer": "`['mkl', 'openblas', 'openmp']`",
+      "kind": "example",
+      "tags": [
+        "public",
+        "evidence"
+      ],
+      "span_ids": [
+        "s0011"
+      ],
+      "faithfulness": "unchecked",
+      "needed": null,
+      "scaffolding": null,
+      "conflict": null,
+      "conflict_why": null,
+      "outcome": {
+        "lenient": "added",
+        "strict": "still_missing"
+      },
+      "category": null
+    },
+    {
+      "id": "a52f534524d",
+      "statement": "Use the MKL extension advisor when an install has to be repaired so the extensions or the SciPy FFT backend work.",
+      "question": "Should the MKL extension advisor be used to repair an install so the MKL extensions or the SciPy FFT backend work?",
+      "answer": "Yes.",
+      "kind": "proposition",
+      "tags": [
+        "local",
+        "routing"
+      ],
+      "span_ids": [
+        "s0018"
+      ],
+      "faithfulness": "unchecked",
+      "needed": null,
+      "scaffolding": null,
+      "conflict": null,
+      "conflict_why": null,
+      "outcome": {
+        "lenient": "added",
+        "strict": "added"
+      },
+      "category": null
+    },
+    {
+      "id": "a99651aff5c",
+      "statement": "Do not use the MKL extension advisor as a source of speedup figures.",
+      "question": "Should the MKL extension advisor be used as a source of speedup figures?",
+      "answer": "No.",
+      "kind": "proposition",
+      "tags": [
+        "local",
+        "routing",
+        "negative_constraint"
+      ],
+      "span_ids": [
+        "s0020"
+      ],
+      "faithfulness": "unchecked",
+      "needed": null,
+      "scaffolding": null,
+      "conflict": null,
+      "conflict_why": null,
+      "outcome": {
+        "lenient": "added",
+        "strict": "added"
+      },
+      "category": null
+    },
+    {
+      "id": "aadf220865f",
+      "statement": "`probe_env.py` output reports how FFT got wired.",
+      "question": "Does `probe_env.py` report how FFT got wired?",
+      "answer": "Yes.",
+      "kind": "contract",
+      "tags": [
+        "local"
+      ],
+      "span_ids": [
+        "s0024"
+      ],
+      "faithfulness": "unchecked",
+      "needed": null,
+      "scaffolding": null,
+      "conflict": null,
+      "conflict_why": null,
+      "outcome": {
+        "lenient": "added",
+        "strict": "added"
+      },
+      "category": null
+    },
+    {
+      "id": "a80e5c59f67",
+      "statement": "`probe_env.py` never writes.",
+      "question": "Does `probe_env.py` write anything?",
+      "answer": "No; it never writes.",
+      "kind": "contract",
+      "tags": [
+        "local",
+        "negative_constraint"
+      ],
+      "span_ids": [
+        "s0025"
+      ],
+      "faithfulness": "unchecked",
+      "needed": null,
+      "scaffolding": null,
+      "conflict": null,
+      "conflict_why": null,
+      "outcome": {
+        "lenient": "added",
+        "strict": "added"
+      },
+      "category": null
+    },
+    {
+      "id": "a80175e642f",
+      "statement": "`u.sin.types` shows mkl_umath coverage.",
+      "question": "What can be inspected to check mkl_umath ufunc coverage?",
+      "answer": "`u.sin.types`",
+      "kind": "proposition",
+      "tags": [
+        "evidence"
+      ],
+      "span_ids": [
+        "s0028"
+      ],
+      "faithfulness": "unchecked",
+      "needed": null,
+      "scaffolding": null,
+      "conflict": null,
+      "conflict_why": null,
+      "outcome": {
+        "lenient": "redundant",
+        "strict": "added"
+      },
+      "category": null
+    },
+    {
+      "id": "aa96eac9b21",
+      "statement": "Only load references for surfaces the code implicates: one per distinct surface found, and none for a surface the code does not use.",
+      "question": "Which MKL extension references should be loaded when analyzing code?",
+      "answer": "Only one per distinct surface the code uses; none for surfaces it does not use.",
+      "kind": "contract",
+      "tags": [
+        "procedural",
+        "negative_constraint",
+        "routing"
+      ],
+      "span_ids": [
+        "s0036"
+      ],
+      "faithfulness": "unchecked",
+      "needed": null,
+      "scaffolding": null,
+      "conflict": null,
+      "conflict_why": null,
+      "outcome": {
+        "lenient": "added",
+        "strict": "added"
+      },
+      "category": null
+    },
+    {
+      "id": "abab5389684",
+      "statement": "The install axis must be established before judging any call site.",
+      "question": "Should the install environment be probed before or after judging call sites for MKL fit?",
+      "answer": "Before judging any call site.",
+      "kind": "contract",
+      "tags": [
+        "procedural"
+      ],
+      "span_ids": [
+        "s0037"
+      ],
+      "faithfulness": "unchecked",
+      "needed": null,
+      "scaffolding": null,
+      "conflict": null,
+      "conflict_why": null,
+      "outcome": {
+        "lenient": "redundant",
+        "strict": "redundant"
+      },
+      "category": null
+    },
+    {
+      "id": "a47f39c6ea7",
+      "statement": "Failing that, answer conditionally on the gate.",
+      "question": "If shapes still can't be determined, how should an MKL recommendation be phrased?",
+      "answer": "Conditionally on the gate.",
+      "kind": "contract",
+      "tags": [
+        "procedural"
+      ],
+      "span_ids": [
+        "s0038"
+      ],
+      "faithfulness": "unchecked",
+      "needed": null,
+      "scaffolding": null,
+      "conflict": null,
+      "conflict_why": null,
+      "outcome": {
+        "lenient": "redundant",
+        "strict": "added"
+      },
+      "category": null
+    },
+    {
+      "id": "a0b9ebf67d0",
+      "statement": "Confirm the whole input was scanned before presenting, and do not stop at the first hit.",
+      "question": "May an MKL analysis stop at the first matching call site?",
+      "answer": "No; confirm the whole input was scanned before presenting.",
+      "kind": "contract",
+      "tags": [
+        "negative_constraint",
+        "procedural"
+      ],
+      "span_ids": [
+        "s0040"
+      ],
+      "faithfulness": "unchecked",
+      "needed": null,
+      "scaffolding": null,
+      "conflict": null,
+      "conflict_why": null,
+      "outcome": {
+        "lenient": "added",
+        "strict": "added"
+      },
+      "category": null
+    },
+    {
+      "id": "a0bfa1de6ec",
+      "statement": "With no suggestions, say so plainly and why: only uncovered ufuncs, only the `Generator` API, only sub-threshold arrays, only strided views, only FFT helpers, or nothing MKL-relevant.",
+      "question": "What reasons can justify making no MKL suggestions?",
+      "answer": "Only uncovered ufuncs, only the `Generator` API, only sub-threshold arrays, only strided views, only FFT helpers, or nothing MKL-relevant.",
+      "kind": "contract",
+      "tags": [
+        "procedural"
+      ],
+      "span_ids": [
+        "s0041"
+      ],
+      "faithfulness": "unchecked",
+      "needed": null,
+      "scaffolding": null,
+      "conflict": null,
+      "conflict_why": null,
+      "outcome": {
+        "lenient": "added",
+        "strict": "added"
+      },
+      "category": null
+    },
+    {
+      "id": "ac51b23263e",
+      "statement": "The conda repair command is `conda install -c https://software.repos.intel.com/python/conda -c conda-forge --override-channels \"blas=*=*_intelmkl\" numpy scipy mkl_fft mkl_random mkl_umath mkl-service`.",
+      "question": "What conda command installs the MKL-wired numpy/scipy stack with mkl_fft, mkl_random and mkl_umath?",
+      "answer": "`conda install -c https://software.repos.intel.com/python/conda -c conda-forge --override-channels \"blas=*=*_intelmkl\" numpy scipy mkl_fft mkl_random mkl_umath mkl-service`",
+      "kind": "example",
+      "tags": [
+        "procedural",
+        "public"
+      ],
+      "span_ids": [
+        "s0044"
+      ],
+      "faithfulness": "unchecked",
+      "needed": null,
+      "scaffolding": null,
+      "conflict": null,
+      "conflict_why": null,
+      "outcome": {
+        "lenient": "added",
+        "strict": "added"
+      },
+      "category": null
+    },
+    {
+      "id": "af2e326a2fb",
+      "statement": "Use `--index-url`, not `--extra-index-url`, for Intel's pip index.",
+      "question": "Should Intel's pip index be passed with `--index-url` or `--extra-index-url`?",
+      "answer": "`--index-url`, not `--extra-index-url`.",
+      "kind": "contract",
+      "tags": [
+        "negative_constraint",
+        "rare_critical"
+      ],
+      "span_ids": [
+        "s0047"
+      ],
+      "faithfulness": "unchecked",
+      "needed": null,
+      "scaffolding": null,
+      "conflict": null,
+      "conflict_why": null,
+      "outcome": {
+        "lenient": "added",
+        "strict": "added"
+      },
+      "category": null
+    },
+    {
+      "id": "a2d4800eeaa",
+      "statement": "Static analysis decides eligibility; measurement decides benefit.",
+      "question": "For MKL acceleration, what decides eligibility and what decides benefit?",
+      "answer": "Static analysis decides eligibility; measurement decides benefit.",
+      "kind": "proposition",
+      "tags": [
+        "procedural"
+      ],
+      "span_ids": [
+        "s0050"
+      ],
+      "faithfulness": "unchecked",
+      "needed": null,
+      "scaffolding": null,
+      "conflict": null,
+      "conflict_why": null,
+      "outcome": {
+        "lenient": "redundant",
+        "strict": "added"
+      },
+      "category": null
+    },
+    {
+      "id": "ab32463c07f",
+      "statement": "After eligibility is established, point the user at measurement on their own hardware, because upstream ships benchmark suites precisely because the answer varies per machine.",
+      "question": "Where should performance of MKL extensions be measured, and why?",
+      "answer": "On the user's own hardware, because the answer varies per machine (upstream ships benchmark suites for this reason).",
+      "kind": "contract",
+      "tags": [
+        "procedural"
+      ],
+      "span_ids": [
+        "s0055"
+      ],
+      "faithfulness": "unchecked",
+      "needed": null,
+      "scaffolding": null,
+      "conflict": null,
+      "conflict_why": null,
+      "outcome": {
+        "lenient": "redundant",
+        "strict": "still_missing"
+      },
+      "category": null
+    },
+    {
+      "id": "a5ba63d8559",
+      "statement": "If the user supplies measured numbers, reason about those.",
+      "question": "What should be reasoned about when a user supplies measured performance numbers for MKL patching?",
+      "answer": "The user's measured numbers.",
+      "kind": "contract",
+      "tags": [
+        "procedural"
+      ],
+      "span_ids": [
+        "s0058"
+      ],
+      "faithfulness": "unchecked",
+      "needed": null,
+      "scaffolding": null,
+      "conflict": null,
+      "conflict_why": null,
+      "outcome": {
+        "lenient": "redundant",
+        "strict": "still_missing"
+      },
+      "category": null
+    },
+    {
+      "id": "afe5640dc07",
+      "statement": "Intel numpy's build wiring lives in the numpy recipe, which rebinds the numpy/fft globals directly and never touches the patch counter.",
+      "question": "How does Intel's numpy recipe wire MKL FFT, and does it touch the patch counter?",
+      "answer": "It rebinds the numpy/fft globals directly and never touches the patch counter.",
+      "kind": "proposition",
+      "tags": [
+        "rare_critical"
+      ],
+      "span_ids": [
+        "s0061"
+      ],
+      "faithfulness": "unchecked",
+      "needed": null,
+      "scaffolding": null,
+      "conflict": null,
+      "conflict_why": null,
+      "outcome": {
+        "lenient": "added",
+        "strict": "added"
+      },
+      "category": null
+    },
+    {
+      "id": "a1e94779d6f",
+      "statement": "mkl-service is not optional for the mkl_fft SciPy FFT backend; it provides the mkl module the backend imports at module level.",
+      "question": "Is mkl-service required for the mkl_fft SciPy FFT backend, and why?",
+      "answer": "Yes; it provides the mkl module the backend imports at module level.",
+      "kind": "proposition",
+      "tags": [
+        "rare_critical"
+      ],
+      "span_ids": [
+        "s0063"
+      ],
+      "faithfulness": "unchecked",
+      "needed": null,
+      "scaffolding": null,
+      "conflict": null,
+      "conflict_why": null,
+      "outcome": {
+        "lenient": "added",
+        "strict": "added"
+      },
+      "category": null
+    },
+    {
+      "id": "a15a249febf",
+      "statement": "Activation functions should be called on the top-level package, e.g. import mkl_fft; mkl_fft.patch_numpy_fft().",
+      "question": "How should mkl_fft's numpy patch be activated?",
+      "answer": "On the top-level package: import mkl_fft; mkl_fft.patch_numpy_fft().",
+      "kind": "example",
+      "tags": [
+        "procedural"
+      ],
+      "span_ids": [
+        "s0065"
+      ],
+      "faithfulness": "unchecked",
+      "needed": null,
+      "scaffolding": null,
+      "conflict": null,
+      "conflict_why": null,
+      "outcome": {
+        "lenient": "added",
+        "strict": "added"
+      },
+      "category": null
+    },
+    {
+      "id": "a458b17d7b2",
+      "statement": "Dispatch thresholds should be read from the installed build with the build named, or the answer expressed as a gate the user can check.",
+      "question": "How should MKL dispatch thresholds be reported?",
+      "answer": "Read them from the installed build and name the build, or express the answer as a user-checkable gate.",
+      "kind": "contract",
+      "tags": [
+        "procedural"
+      ],
+      "span_ids": [
+        "s0067"
+      ],
+      "faithfulness": "unchecked",
+      "needed": null,
+      "scaffolding": null,
+      "conflict": null,
+      "conflict_why": null,
+      "outcome": {
+        "lenient": "added",
+        "strict": "added"
+      },
+      "category": null
+    },
+    {
+      "id": "a11007d49d9",
+      "statement": "Fallback availability is not uniform across the extension family or stable over time, so check per package rather than assuming parity.",
+      "question": "Is fallback availability of MKL extensions uniform across packages?",
+      "answer": "No; it is neither uniform nor stable over time, so check per package.",
+      "kind": "proposition",
+      "tags": [
+        "temporal",
+        "negative_constraint"
+      ],
+      "span_ids": [
+        "s0069"
+      ],
+      "faithfulness": "unchecked",
+      "needed": null,
+      "scaffolding": null,
+      "conflict": null,
+      "conflict_why": null,
+      "outcome": {
+        "lenient": "added",
+        "strict": "added"
+      },
+      "category": null
+    },
+    {
+      "id": "aed742b50b5",
+      "statement": "The mkl_umath reference applies when code applies element-wise math ufuncs to arrays.",
+      "question": "In the mkl_umath skill references, which reference file should be consulted when code applies element-wise math ufuncs to arrays?",
+      "answer": "references/mkl_umath.md",
+      "kind": "edge",
+      "tags": [
+        "local",
+        "routing"
+      ],
+      "span_ids": [
+        "s0076"
+      ],
+      "faithfulness": "unchecked",
+      "needed": null,
+      "scaffolding": null,
+      "conflict": null,
+      "conflict_why": null,
+      "outcome": {
+        "lenient": "added",
+        "strict": "added"
+      },
+      "category": null
+    },
+    {
+      "id": "a5c7cfd09b2",
+      "statement": "The current install channels and package names for mkl_umath must never be answered from memory.",
+      "question": "Should the current install channels and package names for mkl_umath be answered from memory?",
+      "answer": "No, they must never be answered from memory.",
+      "kind": "contract",
+      "tags": [
+        "negative_constraint",
+        "rare_critical",
+        "temporal"
+      ],
+      "span_ids": [
+        "s0078",
+        "s0079"
+      ],
+      "faithfulness": "unchecked",
+      "needed": null,
+      "scaffolding": null,
+      "conflict": null,
+      "conflict_why": null,
+      "outcome": {
+        "lenient": "redundant",
+        "strict": "redundant"
+      },
+      "category": null
+    }
+  ]
+}

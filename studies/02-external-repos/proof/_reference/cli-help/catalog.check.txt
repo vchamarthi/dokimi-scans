@@ -1,0 +1,76 @@
+usage: dokimi catalog check [-h] --root ROOT [--kind {skills,tasks,all}]
+                            [--strict] [--format {text,json}]
+                            [--tasks-subdir TASKS_SUBDIR] [--per-skill]
+                            [--skip-nested] [--ignore CODE]
+                            [--upstream CHECKOUT] [--upstream-manifest FILE]
+                            [--fail-on-code CODE] [--jsonl PATH]
+                            [--concurrency N] [--resume]
+                            [--listing-budget CHARS] [--online] [--json]
+
+Check skills and tasks under --root [free].
+
+options:
+  -h, --help            show this help message and exit
+  --root ROOT           Local checkout to scan
+  --kind {skills,tasks,all}
+                        Restrict the scan to skills, tasks, or both (default:
+                        all)
+  --strict              Exit 1 on a skill spec error (name not the directory
+                        name or not kebab-case, description over 1024
+                        characters) as well as on a skill that does not load,
+                        and on a skill that grants unrestricted Bash and has a
+                        pipe-to-shell or permission-bypass-flag finding; with
+                        --kind all, also on a tasks-only root with no SKILL.md
+  --format {text,json}  text: one line per entry; json: one object with a row
+                        per skill and task (default: text)
+  --tasks-subdir TASKS_SUBDIR
+                        Task directory relative to --root (default:
+                        evaluation/harbor/tasks, the uxlfoundation/skills
+                        convention)
+  --per-skill           Review each skill alone: the cross-catalog checks
+                        (duplicate, name-conflict, mirror-drift, description-
+                        near-duplicate, similar-skills-exist) do not fire
+                        between skills
+  --skip-nested         Leave out a SKILL.md nested inside another skill's
+                        directory (every row marks it with nested_in either
+                        way)
+  --ignore CODE         Leave the findings with this code out of the scan:
+                        they are not printed, and they do not set the state or
+                        --strict's exit. Repeatable; an unknown code is a
+                        usage error
+  --upstream CHECKOUT   Match each skill to a local git checkout of an
+                        upstream (see `catalog provenance`) and add the
+                        upstream-stale, license-dropped-from-upstream and
+                        risk-inherited-from-upstream findings. Repeatable;
+                        ties favor checkouts before manifests, then the first
+                        listed within each type. Offline. Not with --per-skill
+  --upstream-manifest FILE
+                        The same as --upstream, for a dokimi.upstream.v1 JSON
+                        manifest of one upstream. Repeatable. Ties favor
+                        checkouts before manifests, then the first listed
+                        within each type
+  --fail-on-code CODE   Exit 1 when a finding with this code is left after
+                        --ignore, whatever its level. Repeatable; an unknown
+                        code is a usage error
+  --jsonl PATH          --per-skill: write one JSON row per skill to PATH as
+                        each is reviewed, and print only the counts
+  --concurrency N       --per-skill: review this many skills in parallel
+                        worker processes (default 1)
+  --resume              With --jsonl: keep the rows already in PATH and review
+                        only the skills without one
+  --listing-budget CHARS
+                        Warn with listing-over-budget when the skills the
+                        routing field lists (name, description and
+                        when_to_use) total more than CHARS characters; with
+                        --strict, exit 1. The total is in the report under
+                        listing
+  --online              Opt in to network checks of the skills: a pip/npm/npx
+                        package missing from PyPI or the npm registry, and an
+                        http(s) link that answers 404/410, or does not resolve
+                        while another probe got an answer, are warnings;
+                        targets not checked are counted in one summary line
+                        (off by default: no request is made without it; not
+                        with --per-skill)
+  --json                Print cli_output.v1 on stdout: the report under data,
+                        one subject per skill and task with its findings; the
+                        exit code is unchanged

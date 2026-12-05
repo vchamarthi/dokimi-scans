@@ -1,0 +1,518 @@
+{
+  "NVIDIA/skills": {
+    "commit": "4dcb4d341e2c91b457bfb9b3483520ff87ee7a38",
+    "before": {
+      "bundle-file-unreferenced": 582,
+      "duplicate": 63,
+      "description-no-when": 131,
+      "path-escapes-skill": 120,
+      "script-lint": 118,
+      "install-unpinned": 99,
+      "description-near-duplicate": 78,
+      "pipe-to-shell": 19,
+      "frontmatter-unknown-key": 218,
+      "allowed-tools-unrestricted-bash": 212,
+      "mirror-drift": 160,
+      "name-conflict": 164,
+      "path-missing": 106,
+      "similar-skills-exist": 88,
+      "link-escapes-skill": 324,
+      "legacy-model-id": 9,
+      "allowed-tools-unknown": 12,
+      "name-mismatch": 43,
+      "body-too-large": 22,
+      "bundle-file-unchecked": 2,
+      "checks.lint.missing": 1,
+      "checks.test.runner-unknown": 1,
+      "instructions.missing": 1,
+      "checks.typecheck.missing": 1,
+      "files.large": 92,
+      "repo scan ok_suffix": 1,
+      "repo scan ok_basename": 2,
+      "repo scan unresolved": 1,
+      "repo scan unresolved_identifier": 1
+    },
+    "after": {
+      "bundle-file-unreferenced": 144,
+      "duplicate": 63,
+      "description-no-when": 130,
+      "path-escapes-skill": 119,
+      "script-lint": 118,
+      "install-unpinned": 98,
+      "description-near-duplicate": 78,
+      "pipe-to-shell": 19,
+      "frontmatter-unknown-key": 218,
+      "allowed-tools-unrestricted-bash": 212,
+      "mirror-drift": 160,
+      "name-conflict": 164,
+      "path-missing": 103,
+      "similar-skills-exist": 88,
+      "link-escapes-skill": 324,
+      "legacy-model-id": 9,
+      "allowed-tools-unknown": 12,
+      "name-mismatch": 43,
+      "body-too-large": 22,
+      "checks.lint.missing": 1,
+      "instructions.missing": 1,
+      "checks.typecheck.missing": 1,
+      "files.large": 92,
+      "repo scan ok_suffix": 1,
+      "repo scan ok_basename": 2,
+      "repo scan unresolved": 1,
+      "repo scan unresolved_identifier": 1
+    },
+    "change": {
+      "bundle-file-unchecked": -2,
+      "bundle-file-unreferenced": -438,
+      "checks.test.runner-unknown": -1,
+      "description-no-when": -1,
+      "install-unpinned": -1,
+      "path-escapes-skill": -1,
+      "path-missing": -3
+    }
+  },
+  "amd/skills": {
+    "commit": "4dcb4d341e2c91b457bfb9b3483520ff87ee7a38",
+    "before": {
+      "allowed-tools-unrestricted-bash": 5,
+      "bundle-file-unreferenced": 26,
+      "script-lint": 11,
+      "body-too-large": 5,
+      "description-no-when": 1,
+      "install-unpinned": 5,
+      "pipe-to-shell": 3,
+      "load-error": 3,
+      "checks.lint.missing": 1,
+      "checks.test.runner-unknown": 1,
+      "instructions.missing": 1,
+      "files.large": 2
+    },
+    "after": {
+      "allowed-tools-unrestricted-bash": 5,
+      "script-lint": 11,
+      "body-too-large": 5,
+      "description-no-when": 1,
+      "install-unpinned": 5,
+      "bundle-file-unreferenced": 3,
+      "pipe-to-shell": 3,
+      "load-error": 3,
+      "checks.lint.missing": 1,
+      "instructions.missing": 1,
+      "checks.typecheck.missing": 1,
+      "files.large": 2
+    },
+    "change": {
+      "bundle-file-unreferenced": -23,
+      "checks.test.runner-unknown": -1,
+      "checks.typecheck.missing": 1
+    }
+  },
+  "anthropics/skills": {
+    "commit": "4dcb4d341e2c91b457bfb9b3483520ff87ee7a38",
+    "before": {
+      "bundle-file-unreferenced": 6,
+      "description-too-long": 1,
+      "body-too-large": 3,
+      "install-unpinned": 7,
+      "legacy-model-id": 39,
+      "script-lint": 7,
+      "description-no-when": 2,
+      "checks.test.missing": 1,
+      "checks.lint.missing": 1,
+      "instructions.missing": 1,
+      "files.large": 36
+    },
+    "after": {
+      "bundle-file-unreferenced": 6,
+      "description-too-long": 1,
+      "body-too-large": 3,
+      "install-unpinned": 7,
+      "legacy-model-id": 39,
+      "script-lint": 7,
+      "description-no-when": 2,
+      "checks.test.missing": 1,
+      "checks.lint.missing": 1,
+      "instructions.missing": 1,
+      "files.large": 36
+    },
+    "change": {}
+  },
+  "cloudflare/skills": {
+    "commit": "4dcb4d341e2c91b457bfb9b3483520ff87ee7a38",
+    "before": {
+      "install-unpinned": 9,
+      "description-no-when": 11,
+      "link-escapes-skill": 7,
+      "path-missing": 1,
+      "body-too-large": 3,
+      "description-near-duplicate": 6,
+      "pipe-to-shell": 1,
+      "script-lint": 1,
+      "checks.lint.missing": 1,
+      "checks.test.runner-unknown": 1,
+      "instructions.missing": 1,
+      "safety.capability.high-risk": 2
+    },
+    "after": {
+      "install-unpinned": 9,
+      "description-no-when": 11,
+      "link-escapes-skill": 7,
+      "body-too-large": 3,
+      "description-near-duplicate": 6,
+      "script-lint": 1,
+      "checks.lint.missing": 1,
+      "instructions.missing": 1,
+      "checks.typecheck.missing": 1,
+      "safety.capability.high-risk": 2
+    },
+    "change": {
+      "checks.test.runner-unknown": -1,
+      "checks.typecheck.missing": 1,
+      "path-missing": -1,
+      "pipe-to-shell": -1
+    }
+  },
+  "cursor/plugins": {
+    "commit": "4dcb4d341e2c91b457bfb9b3483520ff87ee7a38",
+    "before": {
+      "frontmatter-unknown-key": 7,
+      "load-error": 1,
+      "frontmatter-parse": 1,
+      "description-too-long": 1,
+      "description-no-when": 16,
+      "link-escapes-skill": 120,
+      "mirror-drift": 44,
+      "duplicate": 38,
+      "pipe-to-shell": 2,
+      "bundle-file-unreferenced": 6,
+      "name-conflict": 2,
+      "path-escapes-skill": 5,
+      "name-mismatch": 2,
+      "name-format": 2,
+      "body-too-large": 1,
+      "install-unpinned": 1,
+      "instructions.missing": 1,
+      "files.large": 22
+    },
+    "after": {
+      "frontmatter-unknown-key": 7,
+      "load-error": 1,
+      "frontmatter-parse": 1,
+      "description-too-long": 1,
+      "description-no-when": 16,
+      "link-escapes-skill": 120,
+      "mirror-drift": 44,
+      "duplicate": 38,
+      "pipe-to-shell": 2,
+      "bundle-file-unreferenced": 6,
+      "name-conflict": 2,
+      "path-escapes-skill": 5,
+      "name-mismatch": 2,
+      "name-format": 2,
+      "body-too-large": 1,
+      "install-unpinned": 1,
+      "instructions.missing": 1,
+      "files.large": 22
+    },
+    "change": {}
+  },
+  "github/lever": {
+    "commit": "4dcb4d341e2c91b457bfb9b3483520ff87ee7a38",
+    "before": {
+      "link-escapes-skill": 96,
+      "path-missing": 17,
+      "body-too-large": 1,
+      "script-lint": 3,
+      "description-no-when": 5,
+      "checks.test.missing": 1,
+      "checks.lint.missing": 1,
+      "instructions.missing": 1,
+      "files.large": 13
+    },
+    "after": {
+      "link-escapes-skill": 96,
+      "body-too-large": 1,
+      "path-missing": 4,
+      "script-lint": 3,
+      "checks.test.missing": 1,
+      "checks.lint.missing": 1,
+      "instructions.missing": 1,
+      "files.large": 13
+    },
+    "change": {
+      "description-no-when": -5,
+      "path-missing": -13
+    }
+  },
+  "google-gemini/gemini-skills": {
+    "commit": "4dcb4d341e2c91b457bfb9b3483520ff87ee7a38",
+    "before": {
+      "pipe-to-shell": 1,
+      "body-too-large": 2,
+      "install-unpinned": 3,
+      "legacy-model-id": 8,
+      "script-lint": 1,
+      "checks.test.missing": 1,
+      "checks.lint.missing": 1,
+      "instructions.missing": 1
+    },
+    "after": {
+      "pipe-to-shell": 1,
+      "body-too-large": 2,
+      "install-unpinned": 3,
+      "legacy-model-id": 8,
+      "script-lint": 1,
+      "checks.test.missing": 1,
+      "checks.lint.missing": 1,
+      "instructions.missing": 1
+    },
+    "change": {}
+  },
+  "huggingface/skills": {
+    "commit": "4dcb4d341e2c91b457bfb9b3483520ff87ee7a38",
+    "before": {
+      "body-too-large": 5,
+      "pipe-to-shell": 2,
+      "install-unpinned": 8,
+      "script-lint": 6,
+      "description-no-when": 1,
+      "checks.lint.missing": 1,
+      "checks.test.runner-unknown": 1,
+      "instructions.missing": 1,
+      "safety.capability.high-risk": 1,
+      "repo scan fail": 1,
+      "repo scan unresolved": 1
+    },
+    "after": {
+      "body-too-large": 5,
+      "pipe-to-shell": 2,
+      "install-unpinned": 8,
+      "script-lint": 6,
+      "description-no-when": 1,
+      "checks.lint.missing": 1,
+      "instructions.missing": 1,
+      "checks.typecheck.missing": 1,
+      "safety.capability.high-risk": 1
+    },
+    "change": {
+      "checks.test.runner-unknown": -1,
+      "checks.typecheck.missing": 1,
+      "repo scan fail": -1,
+      "repo scan unresolved": -1
+    }
+  },
+  "microsoft/typescript-skills": {
+    "commit": "4dcb4d341e2c91b457bfb9b3483520ff87ee7a38",
+    "before": {
+      "path-escapes-skill": 1,
+      "install-unpinned": 5,
+      "description-no-when": 1,
+      "body-too-large": 1,
+      "checks.typecheck.missing": 1
+    },
+    "after": {
+      "install-unpinned": 4,
+      "description-no-when": 1,
+      "body-too-large": 1,
+      "checks.typecheck.missing": 1
+    },
+    "change": {
+      "install-unpinned": -1,
+      "path-escapes-skill": -1
+    }
+  },
+  "openai/plugins": {
+    "commit": "4dcb4d341e2c91b457bfb9b3483520ff87ee7a38",
+    "before": {
+      "allowed-tools-unknown": 6,
+      "body-too-large": 45,
+      "install-unpinned": 130,
+      "pipe-to-shell": 10,
+      "description-near-duplicate": 54,
+      "path-escapes-skill": 387,
+      "script-lint": 74,
+      "bundle-file-unreferenced": 55,
+      "path-missing": 19,
+      "name-conflict": 10,
+      "name-mismatch": 49,
+      "similar-skills-exist": 72,
+      "frontmatter-unknown-key": 18,
+      "legacy-model-id": 24,
+      "description-no-when": 88,
+      "hidden-unicode": 2,
+      "link-escapes-skill": 217,
+      "allowed-tools-unrestricted-bash": 5,
+      "bundle-file-unchecked": 3,
+      "link-missing": 13,
+      "description-too-long": 1,
+      "name-format": 1,
+      "checks.lint.missing": 1,
+      "instructions.missing": 1,
+      "files.large": 74,
+      "repo scan ok_basename": 2,
+      "repo scan unresolved": 20,
+      "repo scan unresolved_identifier": 2
+    },
+    "after": {
+      "allowed-tools-unknown": 6,
+      "body-too-large": 45,
+      "install-unpinned": 127,
+      "pipe-to-shell": 10,
+      "description-near-duplicate": 54,
+      "path-escapes-skill": 385,
+      "script-lint": 74,
+      "bundle-file-unreferenced": 48,
+      "path-missing": 10,
+      "name-conflict": 10,
+      "name-mismatch": 49,
+      "similar-skills-exist": 72,
+      "frontmatter-unknown-key": 18,
+      "legacy-model-id": 23,
+      "description-no-when": 84,
+      "link-escapes-skill": 217,
+      "allowed-tools-unrestricted-bash": 5,
+      "bundle-file-unchecked": 2,
+      "link-missing": 4,
+      "description-too-long": 1,
+      "name-format": 1,
+      "checks.lint.missing": 1,
+      "instructions.missing": 1,
+      "files.large": 74,
+      "repo scan ok_basename": 2,
+      "repo scan unresolved": 20,
+      "repo scan unresolved_identifier": 2
+    },
+    "change": {
+      "bundle-file-unchecked": -1,
+      "bundle-file-unreferenced": -7,
+      "description-no-when": -4,
+      "hidden-unicode": -2,
+      "install-unpinned": -3,
+      "legacy-model-id": -1,
+      "link-missing": -9,
+      "path-escapes-skill": -2,
+      "path-missing": -9
+    }
+  },
+  "openai/skills": {
+    "commit": "4dcb4d341e2c91b457bfb9b3483520ff87ee7a38",
+    "before": {
+      "pipe-to-shell": 3,
+      "install-unpinned": 11,
+      "legacy-model-id": 23,
+      "link-escapes-skill": 18,
+      "bundle-file-unreferenced": 5,
+      "body-too-large": 3,
+      "hidden-unicode": 1,
+      "script-lint": 6,
+      "description-no-when": 3,
+      "path-missing": 10,
+      "permission-bypass-flag": 1,
+      "mirror-drift": 2,
+      "name-conflict": 2,
+      "checks.test.missing": 1,
+      "checks.lint.missing": 1,
+      "instructions.missing": 1,
+      "files.large": 1
+    },
+    "after": {
+      "pipe-to-shell": 3,
+      "install-unpinned": 11,
+      "legacy-model-id": 23,
+      "link-escapes-skill": 18,
+      "bundle-file-unreferenced": 5,
+      "body-too-large": 3,
+      "script-lint": 6,
+      "description-no-when": 3,
+      "path-missing": 10,
+      "permission-bypass-flag": 1,
+      "mirror-drift": 2,
+      "name-conflict": 2,
+      "checks.test.missing": 1,
+      "checks.lint.missing": 1,
+      "instructions.missing": 1,
+      "files.large": 1
+    },
+    "change": {
+      "hidden-unicode": -1
+    }
+  },
+  "stripe/ai": {
+    "commit": "4dcb4d341e2c91b457bfb9b3483520ff87ee7a38",
+    "before": {
+      "body-too-large": 14,
+      "duplicate": 66,
+      "install-unpinned": 14,
+      "pipe-to-shell": 14,
+      "description-no-when": 7,
+      "checks.lint.missing": 1,
+      "checks.test.runner-unknown": 1,
+      "instructions.missing": 1
+    },
+    "after": {
+      "body-too-large": 14,
+      "duplicate": 66,
+      "install-unpinned": 14,
+      "pipe-to-shell": 14,
+      "description-no-when": 7,
+      "checks.lint.missing": 1,
+      "instructions.missing": 1,
+      "checks.typecheck.missing": 1
+    },
+    "change": {
+      "checks.test.runner-unknown": -1,
+      "checks.typecheck.missing": 1
+    }
+  },
+  "supabase/agent-skills": {
+    "commit": "4dcb4d341e2c91b457bfb9b3483520ff87ee7a38",
+    "before": {
+      "bundle-file-unreferenced": 1,
+      "checks.lint.missing": 1,
+      "checks.typecheck.missing": 1,
+      "safety.capability.high-risk": 1,
+      "repo scan fail": 1,
+      "repo scan unresolved": 1,
+      "repo scan ok_basename": 4,
+      "repo scan ok_suffix": 1
+    },
+    "after": {
+      "bundle-file-unreferenced": 1,
+      "checks.lint.missing": 1,
+      "checks.typecheck.missing": 1,
+      "safety.capability.high-risk": 1,
+      "repo scan fail": 1,
+      "repo scan unresolved": 1,
+      "repo scan ok_basename": 4,
+      "repo scan ok_suffix": 1
+    },
+    "change": {}
+  },
+  "vercel-labs/agent-skills": {
+    "commit": "4dcb4d341e2c91b457bfb9b3483520ff87ee7a38",
+    "before": {
+      "name-mismatch": 4,
+      "bundle-file-unreferenced": 4,
+      "install-unpinned": 6,
+      "checks.lint.missing": 1,
+      "checks.typecheck.missing": 1,
+      "files.large": 1,
+      "repo scan unresolved": 23,
+      "repo scan unresolved_identifier": 14,
+      "repo scan fail": 30
+    },
+    "after": {
+      "name-mismatch": 4,
+      "bundle-file-unreferenced": 4,
+      "install-unpinned": 6,
+      "checks.lint.missing": 1,
+      "files.large": 1,
+      "repo scan unresolved": 23,
+      "repo scan unresolved_identifier": 14,
+      "repo scan fail": 30
+    },
+    "change": {
+      "checks.typecheck.missing": -1
+    }
+  }
+}

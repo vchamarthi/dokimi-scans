@@ -1,0 +1,10 @@
+usage: dokimi delivery [-h] {release,scan,report} ...
+
+positional arguments:
+  {release,scan,report}
+    release             Check required delivery contracts [free]
+    scan                Replay paired source snapshots [paid]
+    report              Read a saved delivery result [free]
+
+options:
+  -h, --help            show this help message and exit

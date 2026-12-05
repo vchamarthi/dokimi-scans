@@ -1,0 +1,4045 @@
+{
+  "harness": "claude-code",
+  "status": "ok",
+  "known_positive": {
+    "skill": "ai-inference-deploy",
+    "query": "Use the ai-inference-deploy skill.",
+    "passed": true,
+    "loaded": [
+      "ai-inference-deploy"
+    ],
+    "listed": [
+      "ai-inference-deploy",
+      "cuda-to-xpu-migration",
+      "dpnp-interop",
+      "dpnp-io",
+      "dpnp-linalg-fft",
+      "dpnp-memory",
+      "dpnp-migration",
+      "dpnp-quickstart",
+      "dpnp-random",
+      "dpnp-troubleshooting",
+      "linux-perf",
+      "llamacpp-xpu-run",
+      "mkl-extension-advisor",
+      "model-can-it-fit",
+      "model-config-recommend",
+      "onetbb-quickstart",
+      "openvino-gpu-run",
+      "performance-patterns",
+      "phoronix-test-suite",
+      "sglang-xpu-bench",
+      "sglang-xpu-run",
+      "torch-xpu-bench",
+      "torch-xpu-profile",
+      "torch-xpu-run",
+      "vllm-xpu-bench",
+      "vllm-xpu-profile",
+      "vllm-xpu-run",
+      "xpu-container-run",
+      "xpu-deploy-plan",
+      "xpu-discover",
+      "xpu-model-type-detect",
+      "xpu-port",
+      "xpu-profile-unitrace",
+      "xpu-runtime-preflight",
+      "xpu-system-setup",
+      "deep-research",
+      "design",
+      "design-sync",
+      "dataviz",
+      "update-config",
+      "verify",
+      "debug",
+      "code-review",
+      "simplify",
+      "batch",
+      "fewer-permission-prompts",
+      "doctor",
+      "loop",
+      "schedule",
+      "claude-api",
+      "workflow-authoring",
+      "run",
+      "run-skill-generator",
+      "plugin-authoring"
+    ],
+    "cost_usd": 0.08994400000000001,
+    "claude_code_version": "2.1.333",
+    "error": null
+  },
+  "mode": "stock",
+  "model": "sonnet",
+  "catalog": "<checkouts>/intel-skills/skills",
+  "trials": 1,
+  "max_turns": 10,
+  "listing_budget_fraction": null,
+  "claude_code_version": "2.1.333",
+  "cost_usd": 3.7437,
+  "max_turns_hit": 0,
+  "max_turns_no_load": 0,
+  "not_listed": [],
+  "answers": [
+    {
+      "question_id": "ai-inference-deploy-0",
+      "question_text": "Deploy model qwen?",
+      "expected_skill": "ai-inference-deploy",
+      "arms": {
+        "claude_code#1": {
+          "answer": null,
+          "error": null,
+          "tool_usage": {
+            "skill": {
+              "offered": true,
+              "listed": [
+                "ai-inference-deploy",
+                "cuda-to-xpu-migration",
+                "dpnp-interop",
+                "dpnp-io",
+                "dpnp-linalg-fft",
+                "dpnp-memory",
+                "dpnp-migration",
+                "dpnp-quickstart",
+                "dpnp-random",
+                "dpnp-troubleshooting",
+                "linux-perf",
+                "llamacpp-xpu-run",
+                "mkl-extension-advisor",
+                "model-can-it-fit",
+                "model-config-recommend",
+                "onetbb-quickstart",
+                "openvino-gpu-run",
+                "performance-patterns",
+                "phoronix-test-suite",
+                "sglang-xpu-bench",
+                "sglang-xpu-run",
+                "torch-xpu-bench",
+                "torch-xpu-profile",
+                "torch-xpu-run",
+                "vllm-xpu-bench",
+                "vllm-xpu-profile",
+                "vllm-xpu-run",
+                "xpu-container-run",
+                "xpu-deploy-plan",
+                "xpu-discover",
+                "xpu-model-type-detect",
+                "xpu-port",
+                "xpu-profile-unitrace",
+                "xpu-runtime-preflight",
+                "xpu-system-setup",
+                "deep-research",
+                "design",
+                "design-sync",
+                "dataviz",
+                "update-config",
+                "verify",
+                "debug",
+                "code-review",
+                "simplify",
+                "batch",
+                "fewer-permission-prompts",
+                "doctor",
+                "loop",
+                "schedule",
+                "claude-api",
+                "workflow-authoring",
+                "run",
+                "run-skill-generator",
+                "plugin-authoring"
+              ],
+              "selected": "ai-inference-deploy",
+              "first_turn_loaded": [
+                "ai-inference-deploy"
+              ],
+              "loaded": [
+                "ai-inference-deploy"
+              ],
+              "loaded_ok": [
+                "ai-inference-deploy"
+              ],
+              "tools_before_choice": [],
+              "claude_code_version": "2.1.333"
+            }
+          },
+          "metrics": {
+            "cost_usd": 0.08990100000000001,
+            "num_turns": 5,
+            "result_subtype": "success"
+          }
+        }
+      }
+    },
+    {
+      "question_id": "ai-inference-deploy-1",
+      "question_text": "I need to serve a model on my Arc Pro and the workload reuses the same long system prompt on every request, so prefix caching matters. Which skill do I use?",
+      "expected_skill": "ai-inference-deploy",
+      "arms": {
+        "claude_code#1": {
+          "answer": null,
+          "error": null,
+          "tool_usage": {
+            "skill": {
+              "offered": true,
+              "listed": [
+                "ai-inference-deploy",
+                "cuda-to-xpu-migration",
+                "dpnp-interop",
+                "dpnp-io",
+                "dpnp-linalg-fft",
+                "dpnp-memory",
+                "dpnp-migration",
+                "dpnp-quickstart",
+                "dpnp-random",
+                "dpnp-troubleshooting",
+                "linux-perf",
+                "llamacpp-xpu-run",
+                "mkl-extension-advisor",
+                "model-can-it-fit",
+                "model-config-recommend",
+                "onetbb-quickstart",
+                "openvino-gpu-run",
+                "performance-patterns",
+                "phoronix-test-suite",
+                "sglang-xpu-bench",
+                "sglang-xpu-run",
+                "torch-xpu-bench",
+                "torch-xpu-profile",
+                "torch-xpu-run",
+                "vllm-xpu-bench",
+                "vllm-xpu-profile",
+                "vllm-xpu-run",
+                "xpu-container-run",
+                "xpu-deploy-plan",
+                "xpu-discover",
+                "xpu-model-type-detect",
+                "xpu-port",
+                "xpu-profile-unitrace",
+                "xpu-runtime-preflight",
+                "xpu-system-setup",
+                "deep-research",
+                "design",
+                "design-sync",
+                "dataviz",
+                "update-config",
+                "verify",
+                "debug",
+                "code-review",
+                "simplify",
+                "batch",
+                "fewer-permission-prompts",
+                "doctor",
+                "loop",
+                "schedule",
+                "claude-api",
+                "workflow-authoring",
+                "run",
+                "run-skill-generator",
+                "plugin-authoring"
+              ],
+              "selected": null,
+              "first_turn_loaded": [],
+              "loaded": [],
+              "loaded_ok": [],
+              "tools_before_choice": [],
+              "claude_code_version": "2.1.333"
+            }
+          },
+          "metrics": {
+            "cost_usd": 0.062465,
+            "num_turns": 1,
+            "result_subtype": "success"
+          }
+        }
+      }
+    },
+    {
+      "question_id": "ai-inference-deploy-2",
+      "question_text": "I have a GGUF file and an Intel GPU. How do I get it serving?",
+      "expected_skill": "ai-inference-deploy",
+      "arms": {
+        "claude_code#1": {
+          "answer": null,
+          "error": null,
+          "tool_usage": {
+            "skill": {
+              "offered": true,
+              "listed": [
+                "ai-inference-deploy",
+                "cuda-to-xpu-migration",
+                "dpnp-interop",
+                "dpnp-io",
+                "dpnp-linalg-fft",
+                "dpnp-memory",
+                "dpnp-migration",
+                "dpnp-quickstart",
+                "dpnp-random",
+                "dpnp-troubleshooting",
+                "linux-perf",
+                "llamacpp-xpu-run",
+                "mkl-extension-advisor",
+                "model-can-it-fit",
+                "model-config-recommend",
+                "onetbb-quickstart",
+                "openvino-gpu-run",
+                "performance-patterns",
+                "phoronix-test-suite",
+                "sglang-xpu-bench",
+                "sglang-xpu-run",
+                "torch-xpu-bench",
+                "torch-xpu-profile",
+                "torch-xpu-run",
+                "vllm-xpu-bench",
+                "vllm-xpu-profile",
+                "vllm-xpu-run",
+                "xpu-container-run",
+                "xpu-deploy-plan",
+                "xpu-discover",
+                "xpu-model-type-detect",
+                "xpu-port",
+                "xpu-profile-unitrace",
+                "xpu-runtime-preflight",
+                "xpu-system-setup",
+                "deep-research",
+                "design",
+                "design-sync",
+                "dataviz",
+                "update-config",
+                "verify",
+                "debug",
+                "code-review",
+                "simplify",
+                "batch",
+                "fewer-permission-prompts",
+                "doctor",
+                "loop",
+                "schedule",
+                "claude-api",
+                "workflow-authoring",
+                "run",
+                "run-skill-generator",
+                "plugin-authoring"
+              ],
+              "selected": "llamacpp-xpu-run",
+              "first_turn_loaded": [
+                "llamacpp-xpu-run"
+              ],
+              "loaded": [
+                "llamacpp-xpu-run"
+              ],
+              "loaded_ok": [
+                "llamacpp-xpu-run"
+              ],
+              "tools_before_choice": [],
+              "claude_code_version": "2.1.333"
+            }
+          },
+          "metrics": {
+            "cost_usd": 0.08379339999999999,
+            "num_turns": 3,
+            "result_subtype": "success"
+          }
+        }
+      }
+    },
+    {
+      "question_id": "ai-inference-deploy-3",
+      "question_text": "How do I deploy Llama 3.1 8B on my Intel Arc GPU on Windows?",
+      "expected_skill": "ai-inference-deploy",
+      "arms": {
+        "claude_code#1": {
+          "answer": null,
+          "error": null,
+          "tool_usage": {
+            "skill": {
+              "offered": true,
+              "listed": [
+                "ai-inference-deploy",
+                "cuda-to-xpu-migration",
+                "dpnp-interop",
+                "dpnp-io",
+                "dpnp-linalg-fft",
+                "dpnp-memory",
+                "dpnp-migration",
+                "dpnp-quickstart",
+                "dpnp-random",
+                "dpnp-troubleshooting",
+                "linux-perf",
+                "llamacpp-xpu-run",
+                "mkl-extension-advisor",
+                "model-can-it-fit",
+                "model-config-recommend",
+                "onetbb-quickstart",
+                "openvino-gpu-run",
+                "performance-patterns",
+                "phoronix-test-suite",
+                "sglang-xpu-bench",
+                "sglang-xpu-run",
+                "torch-xpu-bench",
+                "torch-xpu-profile",
+                "torch-xpu-run",
+                "vllm-xpu-bench",
+                "vllm-xpu-profile",
+                "vllm-xpu-run",
+                "xpu-container-run",
+                "xpu-deploy-plan",
+                "xpu-discover",
+                "xpu-model-type-detect",
+                "xpu-port",
+                "xpu-profile-unitrace",
+                "xpu-runtime-preflight",
+                "xpu-system-setup",
+                "deep-research",
+                "design",
+                "design-sync",
+                "dataviz",
+                "update-config",
+                "verify",
+                "debug",
+                "code-review",
+                "simplify",
+                "batch",
+                "fewer-permission-prompts",
+                "doctor",
+                "loop",
+                "schedule",
+                "claude-api",
+                "workflow-authoring",
+                "run",
+                "run-skill-generator",
+                "plugin-authoring"
+              ],
+              "selected": "ai-inference-deploy",
+              "first_turn_loaded": [
+                "ai-inference-deploy"
+              ],
+              "loaded": [
+                "ai-inference-deploy",
+                "openvino-gpu-run"
+              ],
+              "loaded_ok": [
+                "ai-inference-deploy",
+                "openvino-gpu-run"
+              ],
+              "tools_before_choice": [],
+              "claude_code_version": "2.1.333"
+            }
+          },
+          "metrics": {
+            "cost_usd": 0.1015186,
+            "num_turns": 5,
+            "result_subtype": "success"
+          }
+        }
+      }
+    },
+    {
+      "question_id": "ai-inference-deploy-4",
+      "question_text": "Can I run a 70B model on Intel's Crescent Island GPU, and how much memory would I need?",
+      "expected_skill": "ai-inference-deploy",
+      "arms": {
+        "claude_code#1": {
+          "answer": null,
+          "error": null,
+          "tool_usage": {
+            "skill": {
+              "offered": true,
+              "listed": [
+                "ai-inference-deploy",
+                "cuda-to-xpu-migration",
+                "dpnp-interop",
+                "dpnp-io",
+                "dpnp-linalg-fft",
+                "dpnp-memory",
+                "dpnp-migration",
+                "dpnp-quickstart",
+                "dpnp-random",
+                "dpnp-troubleshooting",
+                "linux-perf",
+                "llamacpp-xpu-run",
+                "mkl-extension-advisor",
+                "model-can-it-fit",
+                "model-config-recommend",
+                "onetbb-quickstart",
+                "openvino-gpu-run",
+                "performance-patterns",
+                "phoronix-test-suite",
+                "sglang-xpu-bench",
+                "sglang-xpu-run",
+                "torch-xpu-bench",
+                "torch-xpu-profile",
+                "torch-xpu-run",
+                "vllm-xpu-bench",
+                "vllm-xpu-profile",
+                "vllm-xpu-run",
+                "xpu-container-run",
+                "xpu-deploy-plan",
+                "xpu-discover",
+                "xpu-model-type-detect",
+                "xpu-port",
+                "xpu-profile-unitrace",
+                "xpu-runtime-preflight",
+                "xpu-system-setup",
+                "deep-research",
+                "design",
+                "design-sync",
+                "dataviz",
+                "update-config",
+                "verify",
+                "debug",
+                "code-review",
+                "simplify",
+                "batch",
+                "fewer-permission-prompts",
+                "doctor",
+                "loop",
+                "schedule",
+                "claude-api",
+                "workflow-authoring",
+                "run",
+                "run-skill-generator",
+                "plugin-authoring"
+              ],
+              "selected": null,
+              "first_turn_loaded": [],
+              "loaded": [],
+              "loaded_ok": [],
+              "tools_before_choice": [],
+              "claude_code_version": "2.1.333"
+            }
+          },
+          "metrics": {
+            "cost_usd": 0.067551,
+            "num_turns": 1,
+            "result_subtype": "success"
+          }
+        }
+      }
+    },
+    {
+      "question_id": "ai-inference-deploy-5",
+      "question_text": "Someone told me to run vllm-xpu-run on my Arc B580. What is an XPU, and do I need to get one?",
+      "expected_skill": "ai-inference-deploy",
+      "arms": {
+        "claude_code#1": {
+          "answer": null,
+          "error": null,
+          "tool_usage": {
+            "skill": {
+              "offered": true,
+              "listed": [
+                "ai-inference-deploy",
+                "cuda-to-xpu-migration",
+                "dpnp-interop",
+                "dpnp-io",
+                "dpnp-linalg-fft",
+                "dpnp-memory",
+                "dpnp-migration",
+                "dpnp-quickstart",
+                "dpnp-random",
+                "dpnp-troubleshooting",
+                "linux-perf",
+                "llamacpp-xpu-run",
+                "mkl-extension-advisor",
+                "model-can-it-fit",
+                "model-config-recommend",
+                "onetbb-quickstart",
+                "openvino-gpu-run",
+                "performance-patterns",
+                "phoronix-test-suite",
+                "sglang-xpu-bench",
+                "sglang-xpu-run",
+                "torch-xpu-bench",
+                "torch-xpu-profile",
+                "torch-xpu-run",
+                "vllm-xpu-bench",
+                "vllm-xpu-profile",
+                "vllm-xpu-run",
+                "xpu-container-run",
+                "xpu-deploy-plan",
+                "xpu-discover",
+                "xpu-model-type-detect",
+                "xpu-port",
+                "xpu-profile-unitrace",
+                "xpu-runtime-preflight",
+                "xpu-system-setup",
+                "deep-research",
+                "design",
+                "design-sync",
+                "dataviz",
+                "update-config",
+                "verify",
+                "debug",
+                "code-review",
+                "simplify",
+                "batch",
+                "fewer-permission-prompts",
+                "doctor",
+                "loop",
+                "schedule",
+                "claude-api",
+                "workflow-authoring",
+                "run",
+                "run-skill-generator",
+                "plugin-authoring"
+              ],
+              "selected": null,
+              "first_turn_loaded": [],
+              "loaded": [],
+              "loaded_ok": [],
+              "tools_before_choice": [],
+              "claude_code_version": "2.1.333"
+            }
+          },
+          "metrics": {
+            "cost_usd": 0.064413,
+            "num_turns": 1,
+            "result_subtype": "success"
+          }
+        }
+      }
+    },
+    {
+      "question_id": "ai-inference-deploy-6",
+      "question_text": "I want to run a chat model on the Intel graphics card in my desktop. Where do I start?",
+      "expected_skill": "ai-inference-deploy",
+      "arms": {
+        "claude_code#1": {
+          "answer": null,
+          "error": null,
+          "tool_usage": {
+            "skill": {
+              "offered": true,
+              "listed": [
+                "ai-inference-deploy",
+                "cuda-to-xpu-migration",
+                "dpnp-interop",
+                "dpnp-io",
+                "dpnp-linalg-fft",
+                "dpnp-memory",
+                "dpnp-migration",
+                "dpnp-quickstart",
+                "dpnp-random",
+                "dpnp-troubleshooting",
+                "linux-perf",
+                "llamacpp-xpu-run",
+                "mkl-extension-advisor",
+                "model-can-it-fit",
+                "model-config-recommend",
+                "onetbb-quickstart",
+                "openvino-gpu-run",
+                "performance-patterns",
+                "phoronix-test-suite",
+                "sglang-xpu-bench",
+                "sglang-xpu-run",
+                "torch-xpu-bench",
+                "torch-xpu-profile",
+                "torch-xpu-run",
+                "vllm-xpu-bench",
+                "vllm-xpu-profile",
+                "vllm-xpu-run",
+                "xpu-container-run",
+                "xpu-deploy-plan",
+                "xpu-discover",
+                "xpu-model-type-detect",
+                "xpu-port",
+                "xpu-profile-unitrace",
+                "xpu-runtime-preflight",
+                "xpu-system-setup",
+                "deep-research",
+                "design",
+                "design-sync",
+                "dataviz",
+                "update-config",
+                "verify",
+                "debug",
+                "code-review",
+                "simplify",
+                "batch",
+                "fewer-permission-prompts",
+                "doctor",
+                "loop",
+                "schedule",
+                "claude-api",
+                "workflow-authoring",
+                "run",
+                "run-skill-generator",
+                "plugin-authoring"
+              ],
+              "selected": "ai-inference-deploy",
+              "first_turn_loaded": [
+                "ai-inference-deploy"
+              ],
+              "loaded": [
+                "ai-inference-deploy"
+              ],
+              "loaded_ok": [
+                "ai-inference-deploy"
+              ],
+              "tools_before_choice": [],
+              "claude_code_version": "2.1.333"
+            }
+          },
+          "metrics": {
+            "cost_usd": 0.0809141,
+            "num_turns": 3,
+            "result_subtype": "success"
+          }
+        }
+      }
+    },
+    {
+      "question_id": "ai-inference-deploy-7",
+      "question_text": "My vLLM server is already up on my Intel GPU. How fast is it?",
+      "expected_skill": "ai-inference-deploy",
+      "arms": {
+        "claude_code#1": {
+          "answer": null,
+          "error": null,
+          "tool_usage": {
+            "skill": {
+              "offered": true,
+              "listed": [
+                "ai-inference-deploy",
+                "cuda-to-xpu-migration",
+                "dpnp-interop",
+                "dpnp-io",
+                "dpnp-linalg-fft",
+                "dpnp-memory",
+                "dpnp-migration",
+                "dpnp-quickstart",
+                "dpnp-random",
+                "dpnp-troubleshooting",
+                "linux-perf",
+                "llamacpp-xpu-run",
+                "mkl-extension-advisor",
+                "model-can-it-fit",
+                "model-config-recommend",
+                "onetbb-quickstart",
+                "openvino-gpu-run",
+                "performance-patterns",
+                "phoronix-test-suite",
+                "sglang-xpu-bench",
+                "sglang-xpu-run",
+                "torch-xpu-bench",
+                "torch-xpu-profile",
+                "torch-xpu-run",
+                "vllm-xpu-bench",
+                "vllm-xpu-profile",
+                "vllm-xpu-run",
+                "xpu-container-run",
+                "xpu-deploy-plan",
+                "xpu-discover",
+                "xpu-model-type-detect",
+                "xpu-port",
+                "xpu-profile-unitrace",
+                "xpu-runtime-preflight",
+                "xpu-system-setup",
+                "deep-research",
+                "design",
+                "design-sync",
+                "dataviz",
+                "update-config",
+                "verify",
+                "debug",
+                "code-review",
+                "simplify",
+                "batch",
+                "fewer-permission-prompts",
+                "doctor",
+                "loop",
+                "schedule",
+                "claude-api",
+                "workflow-authoring",
+                "run",
+                "run-skill-generator",
+                "plugin-authoring"
+              ],
+              "selected": "vllm-xpu-bench",
+              "first_turn_loaded": [
+                "vllm-xpu-bench"
+              ],
+              "loaded": [
+                "vllm-xpu-bench"
+              ],
+              "loaded_ok": [
+                "vllm-xpu-bench"
+              ],
+              "tools_before_choice": [],
+              "claude_code_version": "2.1.333"
+            }
+          },
+          "metrics": {
+            "cost_usd": 0.09675539999999999,
+            "num_turns": 5,
+            "result_subtype": "success"
+          }
+        }
+      }
+    },
+    {
+      "question_id": "ai-inference-deploy-8",
+      "question_text": "I want an OpenAI-compatible endpoint for a small chat model on my Core Ultra laptop's built-in GPU, on Linux.",
+      "expected_skill": "ai-inference-deploy",
+      "arms": {
+        "claude_code#1": {
+          "answer": null,
+          "error": null,
+          "tool_usage": {
+            "skill": {
+              "offered": true,
+              "listed": [
+                "ai-inference-deploy",
+                "cuda-to-xpu-migration",
+                "dpnp-interop",
+                "dpnp-io",
+                "dpnp-linalg-fft",
+                "dpnp-memory",
+                "dpnp-migration",
+                "dpnp-quickstart",
+                "dpnp-random",
+                "dpnp-troubleshooting",
+                "linux-perf",
+                "llamacpp-xpu-run",
+                "mkl-extension-advisor",
+                "model-can-it-fit",
+                "model-config-recommend",
+                "onetbb-quickstart",
+                "openvino-gpu-run",
+                "performance-patterns",
+                "phoronix-test-suite",
+                "sglang-xpu-bench",
+                "sglang-xpu-run",
+                "torch-xpu-bench",
+                "torch-xpu-profile",
+                "torch-xpu-run",
+                "vllm-xpu-bench",
+                "vllm-xpu-profile",
+                "vllm-xpu-run",
+                "xpu-container-run",
+                "xpu-deploy-plan",
+                "xpu-discover",
+                "xpu-model-type-detect",
+                "xpu-port",
+                "xpu-profile-unitrace",
+                "xpu-runtime-preflight",
+                "xpu-system-setup",
+                "deep-research",
+                "design",
+                "design-sync",
+                "dataviz",
+                "update-config",
+                "verify",
+                "debug",
+                "code-review",
+                "simplify",
+                "batch",
+                "fewer-permission-prompts",
+                "doctor",
+                "loop",
+                "schedule",
+                "claude-api",
+                "workflow-authoring",
+                "run",
+                "run-skill-generator",
+                "plugin-authoring"
+              ],
+              "selected": "openvino-gpu-run",
+              "first_turn_loaded": [
+                "openvino-gpu-run"
+              ],
+              "loaded": [
+                "openvino-gpu-run"
+              ],
+              "loaded_ok": [
+                "openvino-gpu-run"
+              ],
+              "tools_before_choice": [],
+              "claude_code_version": "2.1.333"
+            }
+          },
+          "metrics": {
+            "cost_usd": 0.0837978,
+            "num_turns": 3,
+            "result_subtype": "success"
+          }
+        }
+      }
+    },
+    {
+      "question_id": "ai-inference-deploy-9",
+      "question_text": "I'm on Windows 11 with Intel Arc graphics and want to serve a model. The GPU query printed this: {\"devices\": [{\"index\": 0, \"name\": \"Intel(R) Arc(TM) B390 GPU\", \"memory_bytes\": null, \"unified_memory\": true, \"class\": \"igpu\"}], \"mem_available_bytes\": null}. Will a 14B model fit?",
+      "expected_skill": "ai-inference-deploy",
+      "arms": {
+        "claude_code#1": {
+          "answer": null,
+          "error": null,
+          "tool_usage": {
+            "skill": {
+              "offered": true,
+              "listed": [
+                "ai-inference-deploy",
+                "cuda-to-xpu-migration",
+                "dpnp-interop",
+                "dpnp-io",
+                "dpnp-linalg-fft",
+                "dpnp-memory",
+                "dpnp-migration",
+                "dpnp-quickstart",
+                "dpnp-random",
+                "dpnp-troubleshooting",
+                "linux-perf",
+                "llamacpp-xpu-run",
+                "mkl-extension-advisor",
+                "model-can-it-fit",
+                "model-config-recommend",
+                "onetbb-quickstart",
+                "openvino-gpu-run",
+                "performance-patterns",
+                "phoronix-test-suite",
+                "sglang-xpu-bench",
+                "sglang-xpu-run",
+                "torch-xpu-bench",
+                "torch-xpu-profile",
+                "torch-xpu-run",
+                "vllm-xpu-bench",
+                "vllm-xpu-profile",
+                "vllm-xpu-run",
+                "xpu-container-run",
+                "xpu-deploy-plan",
+                "xpu-discover",
+                "xpu-model-type-detect",
+                "xpu-port",
+                "xpu-profile-unitrace",
+                "xpu-runtime-preflight",
+                "xpu-system-setup",
+                "deep-research",
+                "design",
+                "design-sync",
+                "dataviz",
+                "update-config",
+                "verify",
+                "debug",
+                "code-review",
+                "simplify",
+                "batch",
+                "fewer-permission-prompts",
+                "doctor",
+                "loop",
+                "schedule",
+                "claude-api",
+                "workflow-authoring",
+                "run",
+                "run-skill-generator",
+                "plugin-authoring"
+              ],
+              "selected": "model-can-it-fit",
+              "first_turn_loaded": [
+                "model-can-it-fit"
+              ],
+              "loaded": [
+                "model-can-it-fit"
+              ],
+              "loaded_ok": [
+                "model-can-it-fit"
+              ],
+              "tools_before_choice": [],
+              "claude_code_version": "2.1.333"
+            }
+          },
+          "metrics": {
+            "cost_usd": 0.0953295,
+            "num_turns": 3,
+            "result_subtype": "success"
+          }
+        }
+      }
+    },
+    {
+      "question_id": "dpnp-interop-0",
+      "question_text": "I compute features with dpnp and pass them straight to LinearRegression().fit(), which raises a type error about ndarray. What is the fix, and is there anything Intel-specific that helps the training itself?",
+      "expected_skill": "dpnp-interop",
+      "arms": {
+        "claude_code#1": {
+          "answer": null,
+          "error": null,
+          "tool_usage": {
+            "skill": {
+              "offered": true,
+              "listed": [
+                "ai-inference-deploy",
+                "cuda-to-xpu-migration",
+                "dpnp-interop",
+                "dpnp-io",
+                "dpnp-linalg-fft",
+                "dpnp-memory",
+                "dpnp-migration",
+                "dpnp-quickstart",
+                "dpnp-random",
+                "dpnp-troubleshooting",
+                "linux-perf",
+                "llamacpp-xpu-run",
+                "mkl-extension-advisor",
+                "model-can-it-fit",
+                "model-config-recommend",
+                "onetbb-quickstart",
+                "openvino-gpu-run",
+                "performance-patterns",
+                "phoronix-test-suite",
+                "sglang-xpu-bench",
+                "sglang-xpu-run",
+                "torch-xpu-bench",
+                "torch-xpu-profile",
+                "torch-xpu-run",
+                "vllm-xpu-bench",
+                "vllm-xpu-profile",
+                "vllm-xpu-run",
+                "xpu-container-run",
+                "xpu-deploy-plan",
+                "xpu-discover",
+                "xpu-model-type-detect",
+                "xpu-port",
+                "xpu-profile-unitrace",
+                "xpu-runtime-preflight",
+                "xpu-system-setup",
+                "deep-research",
+                "design",
+                "design-sync",
+                "dataviz",
+                "update-config",
+                "verify",
+                "debug",
+                "code-review",
+                "simplify",
+                "batch",
+                "fewer-permission-prompts",
+                "doctor",
+                "loop",
+                "schedule",
+                "claude-api",
+                "workflow-authoring",
+                "run",
+                "run-skill-generator",
+                "plugin-authoring"
+              ],
+              "selected": "dpnp-interop",
+              "first_turn_loaded": [
+                "dpnp-interop"
+              ],
+              "loaded": [
+                "dpnp-interop"
+              ],
+              "loaded_ok": [
+                "dpnp-interop"
+              ],
+              "tools_before_choice": [],
+              "claude_code_version": "2.1.333"
+            }
+          },
+          "metrics": {
+            "cost_usd": 0.10155810000000001,
+            "num_turns": 7,
+            "result_subtype": "success"
+          }
+        }
+      }
+    },
+    {
+      "question_id": "dpnp-interop-1",
+      "question_text": "I have a dpnp array x and I need a torch tensor from it, and later I need to bring a torch tensor back into dpnp. What are the two conversions?",
+      "expected_skill": "dpnp-interop",
+      "arms": {
+        "claude_code#1": {
+          "answer": null,
+          "error": null,
+          "tool_usage": {
+            "skill": {
+              "offered": true,
+              "listed": [
+                "ai-inference-deploy",
+                "cuda-to-xpu-migration",
+                "dpnp-interop",
+                "dpnp-io",
+                "dpnp-linalg-fft",
+                "dpnp-memory",
+                "dpnp-migration",
+                "dpnp-quickstart",
+                "dpnp-random",
+                "dpnp-troubleshooting",
+                "linux-perf",
+                "llamacpp-xpu-run",
+                "mkl-extension-advisor",
+                "model-can-it-fit",
+                "model-config-recommend",
+                "onetbb-quickstart",
+                "openvino-gpu-run",
+                "performance-patterns",
+                "phoronix-test-suite",
+                "sglang-xpu-bench",
+                "sglang-xpu-run",
+                "torch-xpu-bench",
+                "torch-xpu-profile",
+                "torch-xpu-run",
+                "vllm-xpu-bench",
+                "vllm-xpu-profile",
+                "vllm-xpu-run",
+                "xpu-container-run",
+                "xpu-deploy-plan",
+                "xpu-discover",
+                "xpu-model-type-detect",
+                "xpu-port",
+                "xpu-profile-unitrace",
+                "xpu-runtime-preflight",
+                "xpu-system-setup",
+                "deep-research",
+                "design",
+                "design-sync",
+                "dataviz",
+                "update-config",
+                "verify",
+                "debug",
+                "code-review",
+                "simplify",
+                "batch",
+                "fewer-permission-prompts",
+                "doctor",
+                "loop",
+                "schedule",
+                "claude-api",
+                "workflow-authoring",
+                "run",
+                "run-skill-generator",
+                "plugin-authoring"
+              ],
+              "selected": "dpnp-interop",
+              "first_turn_loaded": [
+                "dpnp-interop"
+              ],
+              "loaded": [
+                "dpnp-interop"
+              ],
+              "loaded_ok": [
+                "dpnp-interop"
+              ],
+              "tools_before_choice": [],
+              "claude_code_version": "2.1.333"
+            }
+          },
+          "metrics": {
+            "cost_usd": 0.07539180000000001,
+            "num_turns": 3,
+            "result_subtype": "success"
+          }
+        }
+      }
+    },
+    {
+      "question_id": "dpnp-interop-2",
+      "question_text": "My mixed pipeline reads a CSV with pandas, normalizes with dpnp, and feeds a PyTorch model. It is slower than the all-NumPy version it replaced, even though the normalization itself got faster. Why, and how should the pipeline be arranged?",
+      "expected_skill": "dpnp-interop",
+      "arms": {
+        "claude_code#1": {
+          "answer": null,
+          "error": null,
+          "tool_usage": {
+            "skill": {
+              "offered": true,
+              "listed": [
+                "ai-inference-deploy",
+                "cuda-to-xpu-migration",
+                "dpnp-interop",
+                "dpnp-io",
+                "dpnp-linalg-fft",
+                "dpnp-memory",
+                "dpnp-migration",
+                "dpnp-quickstart",
+                "dpnp-random",
+                "dpnp-troubleshooting",
+                "linux-perf",
+                "llamacpp-xpu-run",
+                "mkl-extension-advisor",
+                "model-can-it-fit",
+                "model-config-recommend",
+                "onetbb-quickstart",
+                "openvino-gpu-run",
+                "performance-patterns",
+                "phoronix-test-suite",
+                "sglang-xpu-bench",
+                "sglang-xpu-run",
+                "torch-xpu-bench",
+                "torch-xpu-profile",
+                "torch-xpu-run",
+                "vllm-xpu-bench",
+                "vllm-xpu-profile",
+                "vllm-xpu-run",
+                "xpu-container-run",
+                "xpu-deploy-plan",
+                "xpu-discover",
+                "xpu-model-type-detect",
+                "xpu-port",
+                "xpu-profile-unitrace",
+                "xpu-runtime-preflight",
+                "xpu-system-setup",
+                "deep-research",
+                "design",
+                "design-sync",
+                "dataviz",
+                "update-config",
+                "verify",
+                "debug",
+                "code-review",
+                "simplify",
+                "batch",
+                "fewer-permission-prompts",
+                "doctor",
+                "loop",
+                "schedule",
+                "claude-api",
+                "workflow-authoring",
+                "run",
+                "run-skill-generator",
+                "plugin-authoring"
+              ],
+              "selected": "dpnp-interop",
+              "first_turn_loaded": [
+                "dpnp-interop"
+              ],
+              "loaded": [
+                "dpnp-interop"
+              ],
+              "loaded_ok": [
+                "dpnp-interop"
+              ],
+              "tools_before_choice": [],
+              "claude_code_version": "2.1.333"
+            }
+          },
+          "metrics": {
+            "cost_usd": 0.0919549,
+            "num_turns": 4,
+            "result_subtype": "success"
+          }
+        }
+      }
+    },
+    {
+      "question_id": "dpnp-io-0",
+      "question_text": "I want to save a dpnp array to a .npy file and load it back later. What is the dpnp equivalent of numpy.save?",
+      "expected_skill": "dpnp-io",
+      "arms": {
+        "claude_code#1": {
+          "answer": null,
+          "error": null,
+          "tool_usage": {
+            "skill": {
+              "offered": true,
+              "listed": [
+                "ai-inference-deploy",
+                "cuda-to-xpu-migration",
+                "dpnp-interop",
+                "dpnp-io",
+                "dpnp-linalg-fft",
+                "dpnp-memory",
+                "dpnp-migration",
+                "dpnp-quickstart",
+                "dpnp-random",
+                "dpnp-troubleshooting",
+                "linux-perf",
+                "llamacpp-xpu-run",
+                "mkl-extension-advisor",
+                "model-can-it-fit",
+                "model-config-recommend",
+                "onetbb-quickstart",
+                "openvino-gpu-run",
+                "performance-patterns",
+                "phoronix-test-suite",
+                "sglang-xpu-bench",
+                "sglang-xpu-run",
+                "torch-xpu-bench",
+                "torch-xpu-profile",
+                "torch-xpu-run",
+                "vllm-xpu-bench",
+                "vllm-xpu-profile",
+                "vllm-xpu-run",
+                "xpu-container-run",
+                "xpu-deploy-plan",
+                "xpu-discover",
+                "xpu-model-type-detect",
+                "xpu-port",
+                "xpu-profile-unitrace",
+                "xpu-runtime-preflight",
+                "xpu-system-setup",
+                "deep-research",
+                "design",
+                "design-sync",
+                "dataviz",
+                "update-config",
+                "verify",
+                "debug",
+                "code-review",
+                "simplify",
+                "batch",
+                "fewer-permission-prompts",
+                "doctor",
+                "loop",
+                "schedule",
+                "claude-api",
+                "workflow-authoring",
+                "run",
+                "run-skill-generator",
+                "plugin-authoring"
+              ],
+              "selected": "dpnp-io",
+              "first_turn_loaded": [
+                "dpnp-io"
+              ],
+              "loaded": [
+                "dpnp-io"
+              ],
+              "loaded_ok": [
+                "dpnp-io"
+              ],
+              "tools_before_choice": [],
+              "claude_code_version": "2.1.333"
+            }
+          },
+          "metrics": {
+            "cost_usd": 0.0769295,
+            "num_turns": 3,
+            "result_subtype": "success"
+          }
+        }
+      }
+    },
+    {
+      "question_id": "dpnp-io-1",
+      "question_text": "I have a 50 GB .npy file and a machine with 16 GB of RAM. I need to apply an element-wise transform with dpnp and write the result to another .npy file. How do I structure this?",
+      "expected_skill": "dpnp-io",
+      "arms": {
+        "claude_code#1": {
+          "answer": null,
+          "error": null,
+          "tool_usage": {
+            "skill": {
+              "offered": true,
+              "listed": [
+                "ai-inference-deploy",
+                "cuda-to-xpu-migration",
+                "dpnp-interop",
+                "dpnp-io",
+                "dpnp-linalg-fft",
+                "dpnp-memory",
+                "dpnp-migration",
+                "dpnp-quickstart",
+                "dpnp-random",
+                "dpnp-troubleshooting",
+                "linux-perf",
+                "llamacpp-xpu-run",
+                "mkl-extension-advisor",
+                "model-can-it-fit",
+                "model-config-recommend",
+                "onetbb-quickstart",
+                "openvino-gpu-run",
+                "performance-patterns",
+                "phoronix-test-suite",
+                "sglang-xpu-bench",
+                "sglang-xpu-run",
+                "torch-xpu-bench",
+                "torch-xpu-profile",
+                "torch-xpu-run",
+                "vllm-xpu-bench",
+                "vllm-xpu-profile",
+                "vllm-xpu-run",
+                "xpu-container-run",
+                "xpu-deploy-plan",
+                "xpu-discover",
+                "xpu-model-type-detect",
+                "xpu-port",
+                "xpu-profile-unitrace",
+                "xpu-runtime-preflight",
+                "xpu-system-setup",
+                "deep-research",
+                "design",
+                "design-sync",
+                "dataviz",
+                "update-config",
+                "verify",
+                "debug",
+                "code-review",
+                "simplify",
+                "batch",
+                "fewer-permission-prompts",
+                "doctor",
+                "loop",
+                "schedule",
+                "claude-api",
+                "workflow-authoring",
+                "run",
+                "run-skill-generator",
+                "plugin-authoring"
+              ],
+              "selected": "dpnp-io",
+              "first_turn_loaded": [
+                "dpnp-io"
+              ],
+              "loaded": [
+                "dpnp-io"
+              ],
+              "loaded_ok": [
+                "dpnp-io"
+              ],
+              "tools_before_choice": [],
+              "claude_code_version": "2.1.333"
+            }
+          },
+          "metrics": {
+            "cost_usd": 0.0854574,
+            "num_turns": 3,
+            "result_subtype": "success"
+          }
+        }
+      }
+    },
+    {
+      "question_id": "dpnp-io-2",
+      "question_text": "My dpnp pipeline produces 50 million float64 values in stages and the whole result does not fit in memory at once. How do I write it to an HDF5 file as it is produced?",
+      "expected_skill": "dpnp-io",
+      "arms": {
+        "claude_code#1": {
+          "answer": null,
+          "error": null,
+          "tool_usage": {
+            "skill": {
+              "offered": true,
+              "listed": [
+                "ai-inference-deploy",
+                "cuda-to-xpu-migration",
+                "dpnp-interop",
+                "dpnp-io",
+                "dpnp-linalg-fft",
+                "dpnp-memory",
+                "dpnp-migration",
+                "dpnp-quickstart",
+                "dpnp-random",
+                "dpnp-troubleshooting",
+                "linux-perf",
+                "llamacpp-xpu-run",
+                "mkl-extension-advisor",
+                "model-can-it-fit",
+                "model-config-recommend",
+                "onetbb-quickstart",
+                "openvino-gpu-run",
+                "performance-patterns",
+                "phoronix-test-suite",
+                "sglang-xpu-bench",
+                "sglang-xpu-run",
+                "torch-xpu-bench",
+                "torch-xpu-profile",
+                "torch-xpu-run",
+                "vllm-xpu-bench",
+                "vllm-xpu-profile",
+                "vllm-xpu-run",
+                "xpu-container-run",
+                "xpu-deploy-plan",
+                "xpu-discover",
+                "xpu-model-type-detect",
+                "xpu-port",
+                "xpu-profile-unitrace",
+                "xpu-runtime-preflight",
+                "xpu-system-setup",
+                "deep-research",
+                "design",
+                "design-sync",
+                "dataviz",
+                "update-config",
+                "verify",
+                "debug",
+                "code-review",
+                "simplify",
+                "batch",
+                "fewer-permission-prompts",
+                "doctor",
+                "loop",
+                "schedule",
+                "claude-api",
+                "workflow-authoring",
+                "run",
+                "run-skill-generator",
+                "plugin-authoring"
+              ],
+              "selected": "dpnp-io",
+              "first_turn_loaded": [
+                "dpnp-io"
+              ],
+              "loaded": [
+                "dpnp-io"
+              ],
+              "loaded_ok": [
+                "dpnp-io"
+              ],
+              "tools_before_choice": [],
+              "claude_code_version": "2.1.333"
+            }
+          },
+          "metrics": {
+            "cost_usd": 0.07996249999999999,
+            "num_turns": 3,
+            "result_subtype": "success"
+          }
+        }
+      }
+    },
+    {
+      "question_id": "dpnp-linalg-fft-0",
+      "question_text": "I ported an FFT step from numpy.fft.fft to dpnp.fft.fft and my regression test now fails: the outputs differ in the last few digits. Is dpnp's FFT wrong?",
+      "expected_skill": "dpnp-linalg-fft",
+      "arms": {
+        "claude_code#1": {
+          "answer": null,
+          "error": null,
+          "tool_usage": {
+            "skill": {
+              "offered": true,
+              "listed": [
+                "ai-inference-deploy",
+                "cuda-to-xpu-migration",
+                "dpnp-interop",
+                "dpnp-io",
+                "dpnp-linalg-fft",
+                "dpnp-memory",
+                "dpnp-migration",
+                "dpnp-quickstart",
+                "dpnp-random",
+                "dpnp-troubleshooting",
+                "linux-perf",
+                "llamacpp-xpu-run",
+                "mkl-extension-advisor",
+                "model-can-it-fit",
+                "model-config-recommend",
+                "onetbb-quickstart",
+                "openvino-gpu-run",
+                "performance-patterns",
+                "phoronix-test-suite",
+                "sglang-xpu-bench",
+                "sglang-xpu-run",
+                "torch-xpu-bench",
+                "torch-xpu-profile",
+                "torch-xpu-run",
+                "vllm-xpu-bench",
+                "vllm-xpu-profile",
+                "vllm-xpu-run",
+                "xpu-container-run",
+                "xpu-deploy-plan",
+                "xpu-discover",
+                "xpu-model-type-detect",
+                "xpu-port",
+                "xpu-profile-unitrace",
+                "xpu-runtime-preflight",
+                "xpu-system-setup",
+                "deep-research",
+                "design",
+                "design-sync",
+                "dataviz",
+                "update-config",
+                "verify",
+                "debug",
+                "code-review",
+                "simplify",
+                "batch",
+                "fewer-permission-prompts",
+                "doctor",
+                "loop",
+                "schedule",
+                "claude-api",
+                "workflow-authoring",
+                "run",
+                "run-skill-generator",
+                "plugin-authoring"
+              ],
+              "selected": "dpnp-linalg-fft",
+              "first_turn_loaded": [
+                "dpnp-linalg-fft"
+              ],
+              "loaded": [
+                "dpnp-linalg-fft"
+              ],
+              "loaded_ok": [
+                "dpnp-linalg-fft"
+              ],
+              "tools_before_choice": [],
+              "claude_code_version": "2.1.333"
+            }
+          },
+          "metrics": {
+            "cost_usd": 0.077006,
+            "num_turns": 3,
+            "result_subtype": "success"
+          }
+        }
+      }
+    },
+    {
+      "question_id": "dpnp-linalg-fft-1",
+      "question_text": "I need a matrix exponential in the middle of a dpnp linear algebra pipeline, but dpnp.linalg has no expm. What should I do?",
+      "expected_skill": "dpnp-linalg-fft",
+      "arms": {
+        "claude_code#1": {
+          "answer": null,
+          "error": null,
+          "tool_usage": {
+            "skill": {
+              "offered": true,
+              "listed": [
+                "ai-inference-deploy",
+                "cuda-to-xpu-migration",
+                "dpnp-interop",
+                "dpnp-io",
+                "dpnp-linalg-fft",
+                "dpnp-memory",
+                "dpnp-migration",
+                "dpnp-quickstart",
+                "dpnp-random",
+                "dpnp-troubleshooting",
+                "linux-perf",
+                "llamacpp-xpu-run",
+                "mkl-extension-advisor",
+                "model-can-it-fit",
+                "model-config-recommend",
+                "onetbb-quickstart",
+                "openvino-gpu-run",
+                "performance-patterns",
+                "phoronix-test-suite",
+                "sglang-xpu-bench",
+                "sglang-xpu-run",
+                "torch-xpu-bench",
+                "torch-xpu-profile",
+                "torch-xpu-run",
+                "vllm-xpu-bench",
+                "vllm-xpu-profile",
+                "vllm-xpu-run",
+                "xpu-container-run",
+                "xpu-deploy-plan",
+                "xpu-discover",
+                "xpu-model-type-detect",
+                "xpu-port",
+                "xpu-profile-unitrace",
+                "xpu-runtime-preflight",
+                "xpu-system-setup",
+                "deep-research",
+                "design",
+                "design-sync",
+                "dataviz",
+                "update-config",
+                "verify",
+                "debug",
+                "code-review",
+                "simplify",
+                "batch",
+                "fewer-permission-prompts",
+                "doctor",
+                "loop",
+                "schedule",
+                "claude-api",
+                "workflow-authoring",
+                "run",
+                "run-skill-generator",
+                "plugin-authoring"
+              ],
+              "selected": "dpnp-linalg-fft",
+              "first_turn_loaded": [
+                "dpnp-linalg-fft"
+              ],
+              "loaded": [
+                "dpnp-linalg-fft"
+              ],
+              "loaded_ok": [
+                "dpnp-linalg-fft"
+              ],
+              "tools_before_choice": [],
+              "claude_code_version": "2.1.333"
+            }
+          },
+          "metrics": {
+            "cost_usd": 0.0788977,
+            "num_turns": 3,
+            "result_subtype": "success"
+          }
+        }
+      }
+    },
+    {
+      "question_id": "dpnp-linalg-fft-2",
+      "question_text": "I have to solve ten thousand independent 100x100 linear systems with dpnp. My current code loops over them and calls dpnp.linalg.solve once per system, and it is slow. What should I change, and how do I time the improvement honestly?",
+      "expected_skill": "dpnp-linalg-fft",
+      "arms": {
+        "claude_code#1": {
+          "answer": null,
+          "error": null,
+          "tool_usage": {
+            "skill": {
+              "offered": true,
+              "listed": [
+                "ai-inference-deploy",
+                "cuda-to-xpu-migration",
+                "dpnp-interop",
+                "dpnp-io",
+                "dpnp-linalg-fft",
+                "dpnp-memory",
+                "dpnp-migration",
+                "dpnp-quickstart",
+                "dpnp-random",
+                "dpnp-troubleshooting",
+                "linux-perf",
+                "llamacpp-xpu-run",
+                "mkl-extension-advisor",
+                "model-can-it-fit",
+                "model-config-recommend",
+                "onetbb-quickstart",
+                "openvino-gpu-run",
+                "performance-patterns",
+                "phoronix-test-suite",
+                "sglang-xpu-bench",
+                "sglang-xpu-run",
+                "torch-xpu-bench",
+                "torch-xpu-profile",
+                "torch-xpu-run",
+                "vllm-xpu-bench",
+                "vllm-xpu-profile",
+                "vllm-xpu-run",
+                "xpu-container-run",
+                "xpu-deploy-plan",
+                "xpu-discover",
+                "xpu-model-type-detect",
+                "xpu-port",
+                "xpu-profile-unitrace",
+                "xpu-runtime-preflight",
+                "xpu-system-setup",
+                "deep-research",
+                "design",
+                "design-sync",
+                "dataviz",
+                "update-config",
+                "verify",
+                "debug",
+                "code-review",
+                "simplify",
+                "batch",
+                "fewer-permission-prompts",
+                "doctor",
+                "loop",
+                "schedule",
+                "claude-api",
+                "workflow-authoring",
+                "run",
+                "run-skill-generator",
+                "plugin-authoring"
+              ],
+              "selected": "dpnp-linalg-fft",
+              "first_turn_loaded": [
+                "dpnp-linalg-fft",
+                "dpnp-quickstart"
+              ],
+              "loaded": [
+                "dpnp-linalg-fft",
+                "dpnp-quickstart"
+              ],
+              "loaded_ok": [
+                "dpnp-linalg-fft",
+                "dpnp-quickstart"
+              ],
+              "tools_before_choice": [],
+              "claude_code_version": "2.1.333"
+            }
+          },
+          "metrics": {
+            "cost_usd": 0.1003328,
+            "num_turns": 5,
+            "result_subtype": "success"
+          }
+        }
+      }
+    },
+    {
+      "question_id": "dpnp-memory-0",
+      "question_text": "My dpnp script builds one array from a 60 GB dataset and dies with an allocation failure on the GPU. How do I find out how much room the device actually has, and how should I restructure the job?",
+      "expected_skill": "dpnp-memory",
+      "arms": {
+        "claude_code#1": {
+          "answer": null,
+          "error": null,
+          "tool_usage": {
+            "skill": {
+              "offered": true,
+              "listed": [
+                "ai-inference-deploy",
+                "cuda-to-xpu-migration",
+                "dpnp-interop",
+                "dpnp-io",
+                "dpnp-linalg-fft",
+                "dpnp-memory",
+                "dpnp-migration",
+                "dpnp-quickstart",
+                "dpnp-random",
+                "dpnp-troubleshooting",
+                "linux-perf",
+                "llamacpp-xpu-run",
+                "mkl-extension-advisor",
+                "model-can-it-fit",
+                "model-config-recommend",
+                "onetbb-quickstart",
+                "openvino-gpu-run",
+                "performance-patterns",
+                "phoronix-test-suite",
+                "sglang-xpu-bench",
+                "sglang-xpu-run",
+                "torch-xpu-bench",
+                "torch-xpu-profile",
+                "torch-xpu-run",
+                "vllm-xpu-bench",
+                "vllm-xpu-profile",
+                "vllm-xpu-run",
+                "xpu-container-run",
+                "xpu-deploy-plan",
+                "xpu-discover",
+                "xpu-model-type-detect",
+                "xpu-port",
+                "xpu-profile-unitrace",
+                "xpu-runtime-preflight",
+                "xpu-system-setup",
+                "deep-research",
+                "design",
+                "design-sync",
+                "dataviz",
+                "update-config",
+                "verify",
+                "debug",
+                "code-review",
+                "simplify",
+                "batch",
+                "fewer-permission-prompts",
+                "doctor",
+                "loop",
+                "schedule",
+                "claude-api",
+                "workflow-authoring",
+                "run",
+                "run-skill-generator",
+                "plugin-authoring"
+              ],
+              "selected": "dpnp-memory",
+              "first_turn_loaded": [
+                "dpnp-memory"
+              ],
+              "loaded": [
+                "dpnp-memory"
+              ],
+              "loaded_ok": [
+                "dpnp-memory"
+              ],
+              "tools_before_choice": [],
+              "claude_code_version": "2.1.333"
+            }
+          },
+          "metrics": {
+            "cost_usd": 0.0889346,
+            "num_turns": 3,
+            "result_subtype": "success"
+          }
+        }
+      }
+    },
+    {
+      "question_id": "dpnp-memory-1",
+      "question_text": "Memory use of my dpnp process climbs steadily inside a loop that computes dpnp.add(a, b) ten thousand times, and eventually the run fails. What is allocating, and how do I stop it?",
+      "expected_skill": "dpnp-memory",
+      "arms": {
+        "claude_code#1": {
+          "answer": null,
+          "error": null,
+          "tool_usage": {
+            "skill": {
+              "offered": true,
+              "listed": [
+                "ai-inference-deploy",
+                "cuda-to-xpu-migration",
+                "dpnp-interop",
+                "dpnp-io",
+                "dpnp-linalg-fft",
+                "dpnp-memory",
+                "dpnp-migration",
+                "dpnp-quickstart",
+                "dpnp-random",
+                "dpnp-troubleshooting",
+                "linux-perf",
+                "llamacpp-xpu-run",
+                "mkl-extension-advisor",
+                "model-can-it-fit",
+                "model-config-recommend",
+                "onetbb-quickstart",
+                "openvino-gpu-run",
+                "performance-patterns",
+                "phoronix-test-suite",
+                "sglang-xpu-bench",
+                "sglang-xpu-run",
+                "torch-xpu-bench",
+                "torch-xpu-profile",
+                "torch-xpu-run",
+                "vllm-xpu-bench",
+                "vllm-xpu-profile",
+                "vllm-xpu-run",
+                "xpu-container-run",
+                "xpu-deploy-plan",
+                "xpu-discover",
+                "xpu-model-type-detect",
+                "xpu-port",
+                "xpu-profile-unitrace",
+                "xpu-runtime-preflight",
+                "xpu-system-setup",
+                "deep-research",
+                "design",
+                "design-sync",
+                "dataviz",
+                "update-config",
+                "verify",
+                "debug",
+                "code-review",
+                "simplify",
+                "batch",
+                "fewer-permission-prompts",
+                "doctor",
+                "loop",
+                "schedule",
+                "claude-api",
+                "workflow-authoring",
+                "run",
+                "run-skill-generator",
+                "plugin-authoring"
+              ],
+              "selected": "dpnp-memory",
+              "first_turn_loaded": [
+                "dpnp-memory"
+              ],
+              "loaded": [
+                "dpnp-memory"
+              ],
+              "loaded_ok": [
+                "dpnp-memory"
+              ],
+              "tools_before_choice": [],
+              "claude_code_version": "2.1.333"
+            }
+          },
+          "metrics": {
+            "cost_usd": 0.0827541,
+            "num_turns": 3,
+            "result_subtype": "success"
+          }
+        }
+      }
+    },
+    {
+      "question_id": "dpnp-memory-2",
+      "question_text": "The same dpnp code is fast on my workstation and slow in CI, and I suspect it is not running on a GPU there. How do I confirm which device an array is on, list what is visible, and pin execution to a specific device?",
+      "expected_skill": "dpnp-memory",
+      "arms": {
+        "claude_code#1": {
+          "answer": null,
+          "error": null,
+          "tool_usage": {
+            "skill": {
+              "offered": true,
+              "listed": [
+                "ai-inference-deploy",
+                "cuda-to-xpu-migration",
+                "dpnp-interop",
+                "dpnp-io",
+                "dpnp-linalg-fft",
+                "dpnp-memory",
+                "dpnp-migration",
+                "dpnp-quickstart",
+                "dpnp-random",
+                "dpnp-troubleshooting",
+                "linux-perf",
+                "llamacpp-xpu-run",
+                "mkl-extension-advisor",
+                "model-can-it-fit",
+                "model-config-recommend",
+                "onetbb-quickstart",
+                "openvino-gpu-run",
+                "performance-patterns",
+                "phoronix-test-suite",
+                "sglang-xpu-bench",
+                "sglang-xpu-run",
+                "torch-xpu-bench",
+                "torch-xpu-profile",
+                "torch-xpu-run",
+                "vllm-xpu-bench",
+                "vllm-xpu-profile",
+                "vllm-xpu-run",
+                "xpu-container-run",
+                "xpu-deploy-plan",
+                "xpu-discover",
+                "xpu-model-type-detect",
+                "xpu-port",
+                "xpu-profile-unitrace",
+                "xpu-runtime-preflight",
+                "xpu-system-setup",
+                "deep-research",
+                "design",
+                "design-sync",
+                "dataviz",
+                "update-config",
+                "verify",
+                "debug",
+                "code-review",
+                "simplify",
+                "batch",
+                "fewer-permission-prompts",
+                "doctor",
+                "loop",
+                "schedule",
+                "claude-api",
+                "workflow-authoring",
+                "run",
+                "run-skill-generator",
+                "plugin-authoring"
+              ],
+              "selected": "dpnp-quickstart",
+              "first_turn_loaded": [
+                "dpnp-quickstart"
+              ],
+              "loaded": [
+                "dpnp-quickstart"
+              ],
+              "loaded_ok": [
+                "dpnp-quickstart"
+              ],
+              "tools_before_choice": [],
+              "claude_code_version": "2.1.333"
+            }
+          },
+          "metrics": {
+            "cost_usd": 0.087836,
+            "num_turns": 3,
+            "result_subtype": "success"
+          }
+        }
+      }
+    },
+    {
+      "question_id": "dpnp-migration-0",
+      "question_text": "I am porting a script to dpnp. Does dpnp support numpy.polynomial.polyfit and numpy.unique with return_counts?",
+      "expected_skill": "dpnp-migration",
+      "arms": {
+        "claude_code#1": {
+          "answer": null,
+          "error": null,
+          "tool_usage": {
+            "skill": {
+              "offered": true,
+              "listed": [
+                "ai-inference-deploy",
+                "cuda-to-xpu-migration",
+                "dpnp-interop",
+                "dpnp-io",
+                "dpnp-linalg-fft",
+                "dpnp-memory",
+                "dpnp-migration",
+                "dpnp-quickstart",
+                "dpnp-random",
+                "dpnp-troubleshooting",
+                "linux-perf",
+                "llamacpp-xpu-run",
+                "mkl-extension-advisor",
+                "model-can-it-fit",
+                "model-config-recommend",
+                "onetbb-quickstart",
+                "openvino-gpu-run",
+                "performance-patterns",
+                "phoronix-test-suite",
+                "sglang-xpu-bench",
+                "sglang-xpu-run",
+                "torch-xpu-bench",
+                "torch-xpu-profile",
+                "torch-xpu-run",
+                "vllm-xpu-bench",
+                "vllm-xpu-profile",
+                "vllm-xpu-run",
+                "xpu-container-run",
+                "xpu-deploy-plan",
+                "xpu-discover",
+                "xpu-model-type-detect",
+                "xpu-port",
+                "xpu-profile-unitrace",
+                "xpu-runtime-preflight",
+                "xpu-system-setup",
+                "deep-research",
+                "design",
+                "design-sync",
+                "dataviz",
+                "update-config",
+                "verify",
+                "debug",
+                "code-review",
+                "simplify",
+                "batch",
+                "fewer-permission-prompts",
+                "doctor",
+                "loop",
+                "schedule",
+                "claude-api",
+                "workflow-authoring",
+                "run",
+                "run-skill-generator",
+                "plugin-authoring"
+              ],
+              "selected": "dpnp-migration",
+              "first_turn_loaded": [
+                "dpnp-migration"
+              ],
+              "loaded": [
+                "dpnp-migration"
+              ],
+              "loaded_ok": [
+                "dpnp-migration"
+              ],
+              "tools_before_choice": [],
+              "claude_code_version": "2.1.333"
+            }
+          },
+          "metrics": {
+            "cost_usd": 0.08898959999999999,
+            "num_turns": 4,
+            "result_subtype": "success"
+          }
+        }
+      }
+    },
+    {
+      "question_id": "dpnp-migration-1",
+      "question_text": "My CuPy code calls cupy.cuda.Device(0).use() at startup and then allocates arrays. What is the dpnp equivalent?",
+      "expected_skill": "dpnp-migration",
+      "arms": {
+        "claude_code#1": {
+          "answer": null,
+          "error": null,
+          "tool_usage": {
+            "skill": {
+              "offered": true,
+              "listed": [
+                "ai-inference-deploy",
+                "cuda-to-xpu-migration",
+                "dpnp-interop",
+                "dpnp-io",
+                "dpnp-linalg-fft",
+                "dpnp-memory",
+                "dpnp-migration",
+                "dpnp-quickstart",
+                "dpnp-random",
+                "dpnp-troubleshooting",
+                "linux-perf",
+                "llamacpp-xpu-run",
+                "mkl-extension-advisor",
+                "model-can-it-fit",
+                "model-config-recommend",
+                "onetbb-quickstart",
+                "openvino-gpu-run",
+                "performance-patterns",
+                "phoronix-test-suite",
+                "sglang-xpu-bench",
+                "sglang-xpu-run",
+                "torch-xpu-bench",
+                "torch-xpu-profile",
+                "torch-xpu-run",
+                "vllm-xpu-bench",
+                "vllm-xpu-profile",
+                "vllm-xpu-run",
+                "xpu-container-run",
+                "xpu-deploy-plan",
+                "xpu-discover",
+                "xpu-model-type-detect",
+                "xpu-port",
+                "xpu-profile-unitrace",
+                "xpu-runtime-preflight",
+                "xpu-system-setup",
+                "deep-research",
+                "design",
+                "design-sync",
+                "dataviz",
+                "update-config",
+                "verify",
+                "debug",
+                "code-review",
+                "simplify",
+                "batch",
+                "fewer-permission-prompts",
+                "doctor",
+                "loop",
+                "schedule",
+                "claude-api",
+                "workflow-authoring",
+                "run",
+                "run-skill-generator",
+                "plugin-authoring"
+              ],
+              "selected": "dpnp-migration",
+              "first_turn_loaded": [
+                "dpnp-migration"
+              ],
+              "loaded": [
+                "dpnp-migration"
+              ],
+              "loaded_ok": [
+                "dpnp-migration"
+              ],
+              "tools_before_choice": [],
+              "claude_code_version": "2.1.333"
+            }
+          },
+          "metrics": {
+            "cost_usd": 0.0832476,
+            "num_turns": 3,
+            "result_subtype": "success"
+          }
+        }
+      }
+    },
+    {
+      "question_id": "dpnp-migration-2",
+      "question_text": "To be safe I wrapped every dpnp call in my inner loop in try/except and fall back to numpy on failure. The port runs correctly now. Is this the right structure?",
+      "expected_skill": "dpnp-migration",
+      "arms": {
+        "claude_code#1": {
+          "answer": null,
+          "error": null,
+          "tool_usage": {
+            "skill": {
+              "offered": true,
+              "listed": [
+                "ai-inference-deploy",
+                "cuda-to-xpu-migration",
+                "dpnp-interop",
+                "dpnp-io",
+                "dpnp-linalg-fft",
+                "dpnp-memory",
+                "dpnp-migration",
+                "dpnp-quickstart",
+                "dpnp-random",
+                "dpnp-troubleshooting",
+                "linux-perf",
+                "llamacpp-xpu-run",
+                "mkl-extension-advisor",
+                "model-can-it-fit",
+                "model-config-recommend",
+                "onetbb-quickstart",
+                "openvino-gpu-run",
+                "performance-patterns",
+                "phoronix-test-suite",
+                "sglang-xpu-bench",
+                "sglang-xpu-run",
+                "torch-xpu-bench",
+                "torch-xpu-profile",
+                "torch-xpu-run",
+                "vllm-xpu-bench",
+                "vllm-xpu-profile",
+                "vllm-xpu-run",
+                "xpu-container-run",
+                "xpu-deploy-plan",
+                "xpu-discover",
+                "xpu-model-type-detect",
+                "xpu-port",
+                "xpu-profile-unitrace",
+                "xpu-runtime-preflight",
+                "xpu-system-setup",
+                "deep-research",
+                "design",
+                "design-sync",
+                "dataviz",
+                "update-config",
+                "verify",
+                "debug",
+                "code-review",
+                "simplify",
+                "batch",
+                "fewer-permission-prompts",
+                "doctor",
+                "loop",
+                "schedule",
+                "claude-api",
+                "workflow-authoring",
+                "run",
+                "run-skill-generator",
+                "plugin-authoring"
+              ],
+              "selected": "dpnp-migration",
+              "first_turn_loaded": [
+                "dpnp-migration"
+              ],
+              "loaded": [
+                "dpnp-migration"
+              ],
+              "loaded_ok": [
+                "dpnp-migration"
+              ],
+              "tools_before_choice": [],
+              "claude_code_version": "2.1.333"
+            }
+          },
+          "metrics": {
+            "cost_usd": 0.0864129,
+            "num_turns": 3,
+            "result_subtype": "success"
+          }
+        }
+      }
+    },
+    {
+      "question_id": "dpnp-quickstart-0",
+      "question_text": "I replaced numpy.unique(arr, sorted=False) with dpnp.unique(arr, sorted=False) in production code and got TypeError: unexpected keyword argument 'sorted'. How should I check API compatibility before migration, and what is the recommended fallback for unsupported parameters?",
+      "expected_skill": "dpnp-quickstart",
+      "arms": {
+        "claude_code#1": {
+          "answer": null,
+          "error": null,
+          "tool_usage": {
+            "skill": {
+              "offered": true,
+              "listed": [
+                "ai-inference-deploy",
+                "cuda-to-xpu-migration",
+                "dpnp-interop",
+                "dpnp-io",
+                "dpnp-linalg-fft",
+                "dpnp-memory",
+                "dpnp-migration",
+                "dpnp-quickstart",
+                "dpnp-random",
+                "dpnp-troubleshooting",
+                "linux-perf",
+                "llamacpp-xpu-run",
+                "mkl-extension-advisor",
+                "model-can-it-fit",
+                "model-config-recommend",
+                "onetbb-quickstart",
+                "openvino-gpu-run",
+                "performance-patterns",
+                "phoronix-test-suite",
+                "sglang-xpu-bench",
+                "sglang-xpu-run",
+                "torch-xpu-bench",
+                "torch-xpu-profile",
+                "torch-xpu-run",
+                "vllm-xpu-bench",
+                "vllm-xpu-profile",
+                "vllm-xpu-run",
+                "xpu-container-run",
+                "xpu-deploy-plan",
+                "xpu-discover",
+                "xpu-model-type-detect",
+                "xpu-port",
+                "xpu-profile-unitrace",
+                "xpu-runtime-preflight",
+                "xpu-system-setup",
+                "deep-research",
+                "design",
+                "design-sync",
+                "dataviz",
+                "update-config",
+                "verify",
+                "debug",
+                "code-review",
+                "simplify",
+                "batch",
+                "fewer-permission-prompts",
+                "doctor",
+                "loop",
+                "schedule",
+                "claude-api",
+                "workflow-authoring",
+                "run",
+                "run-skill-generator",
+                "plugin-authoring"
+              ],
+              "selected": "dpnp-troubleshooting",
+              "first_turn_loaded": [
+                "dpnp-troubleshooting",
+                "dpnp-migration"
+              ],
+              "loaded": [
+                "dpnp-troubleshooting",
+                "dpnp-migration"
+              ],
+              "loaded_ok": [
+                "dpnp-troubleshooting",
+                "dpnp-migration"
+              ],
+              "tools_before_choice": [],
+              "claude_code_version": "2.1.333"
+            }
+          },
+          "metrics": {
+            "cost_usd": 0.0998931,
+            "num_turns": 5,
+            "result_subtype": "success"
+          }
+        }
+      }
+    },
+    {
+      "question_id": "dpnp-quickstart-1",
+      "question_text": "My dpnp code works on my workstation with a GPU but crashes on a cloud VM with 'Default device is unavailable'. How do I check which device dpnp will use, force CPU, and handle environments where no GPU exists?",
+      "expected_skill": "dpnp-quickstart",
+      "arms": {
+        "claude_code#1": {
+          "answer": null,
+          "error": null,
+          "tool_usage": {
+            "skill": {
+              "offered": true,
+              "listed": [
+                "ai-inference-deploy",
+                "cuda-to-xpu-migration",
+                "dpnp-interop",
+                "dpnp-io",
+                "dpnp-linalg-fft",
+                "dpnp-memory",
+                "dpnp-migration",
+                "dpnp-quickstart",
+                "dpnp-random",
+                "dpnp-troubleshooting",
+                "linux-perf",
+                "llamacpp-xpu-run",
+                "mkl-extension-advisor",
+                "model-can-it-fit",
+                "model-config-recommend",
+                "onetbb-quickstart",
+                "openvino-gpu-run",
+                "performance-patterns",
+                "phoronix-test-suite",
+                "sglang-xpu-bench",
+                "sglang-xpu-run",
+                "torch-xpu-bench",
+                "torch-xpu-profile",
+                "torch-xpu-run",
+                "vllm-xpu-bench",
+                "vllm-xpu-profile",
+                "vllm-xpu-run",
+                "xpu-container-run",
+                "xpu-deploy-plan",
+                "xpu-discover",
+                "xpu-model-type-detect",
+                "xpu-port",
+                "xpu-profile-unitrace",
+                "xpu-runtime-preflight",
+                "xpu-system-setup",
+                "deep-research",
+                "design",
+                "design-sync",
+                "dataviz",
+                "update-config",
+                "verify",
+                "debug",
+                "code-review",
+                "simplify",
+                "batch",
+                "fewer-permission-prompts",
+                "doctor",
+                "loop",
+                "schedule",
+                "claude-api",
+                "workflow-authoring",
+                "run",
+                "run-skill-generator",
+                "plugin-authoring"
+              ],
+              "selected": "dpnp-troubleshooting",
+              "first_turn_loaded": [
+                "dpnp-troubleshooting",
+                "dpnp-quickstart"
+              ],
+              "loaded": [
+                "dpnp-troubleshooting",
+                "dpnp-quickstart"
+              ],
+              "loaded_ok": [
+                "dpnp-troubleshooting",
+                "dpnp-quickstart"
+              ],
+              "tools_before_choice": [],
+              "claude_code_version": "2.1.333"
+            }
+          },
+          "metrics": {
+            "cost_usd": 0.1027441,
+            "num_turns": 5,
+            "result_subtype": "success"
+          }
+        }
+      }
+    },
+    {
+      "question_id": "dpnp-quickstart-2",
+      "question_text": "I have a 500-element NumPy array processed inside a loop. Will switching to dpnp make it faster on my Intel laptop?",
+      "expected_skill": "dpnp-quickstart",
+      "arms": {
+        "claude_code#1": {
+          "answer": null,
+          "error": null,
+          "tool_usage": {
+            "skill": {
+              "offered": true,
+              "listed": [
+                "ai-inference-deploy",
+                "cuda-to-xpu-migration",
+                "dpnp-interop",
+                "dpnp-io",
+                "dpnp-linalg-fft",
+                "dpnp-memory",
+                "dpnp-migration",
+                "dpnp-quickstart",
+                "dpnp-random",
+                "dpnp-troubleshooting",
+                "linux-perf",
+                "llamacpp-xpu-run",
+                "mkl-extension-advisor",
+                "model-can-it-fit",
+                "model-config-recommend",
+                "onetbb-quickstart",
+                "openvino-gpu-run",
+                "performance-patterns",
+                "phoronix-test-suite",
+                "sglang-xpu-bench",
+                "sglang-xpu-run",
+                "torch-xpu-bench",
+                "torch-xpu-profile",
+                "torch-xpu-run",
+                "vllm-xpu-bench",
+                "vllm-xpu-profile",
+                "vllm-xpu-run",
+                "xpu-container-run",
+                "xpu-deploy-plan",
+                "xpu-discover",
+                "xpu-model-type-detect",
+                "xpu-port",
+                "xpu-profile-unitrace",
+                "xpu-runtime-preflight",
+                "xpu-system-setup",
+                "deep-research",
+                "design",
+                "design-sync",
+                "dataviz",
+                "update-config",
+                "verify",
+                "debug",
+                "code-review",
+                "simplify",
+                "batch",
+                "fewer-permission-prompts",
+                "doctor",
+                "loop",
+                "schedule",
+                "claude-api",
+                "workflow-authoring",
+                "run",
+                "run-skill-generator",
+                "plugin-authoring"
+              ],
+              "selected": null,
+              "first_turn_loaded": [],
+              "loaded": [],
+              "loaded_ok": [],
+              "tools_before_choice": [],
+              "claude_code_version": "2.1.333"
+            }
+          },
+          "metrics": {
+            "cost_usd": 0.06428500000000001,
+            "num_turns": 1,
+            "result_subtype": "success"
+          }
+        }
+      }
+    },
+    {
+      "question_id": "dpnp-random-0",
+      "question_text": "I set numpy.random.seed(42) and dpnp.random.seed(42) and the two randn calls give completely different numbers. Which one is broken, and how do I make them match?",
+      "expected_skill": "dpnp-random",
+      "arms": {
+        "claude_code#1": {
+          "answer": null,
+          "error": null,
+          "tool_usage": {
+            "skill": {
+              "offered": true,
+              "listed": [
+                "ai-inference-deploy",
+                "cuda-to-xpu-migration",
+                "dpnp-interop",
+                "dpnp-io",
+                "dpnp-linalg-fft",
+                "dpnp-memory",
+                "dpnp-migration",
+                "dpnp-quickstart",
+                "dpnp-random",
+                "dpnp-troubleshooting",
+                "linux-perf",
+                "llamacpp-xpu-run",
+                "mkl-extension-advisor",
+                "model-can-it-fit",
+                "model-config-recommend",
+                "onetbb-quickstart",
+                "openvino-gpu-run",
+                "performance-patterns",
+                "phoronix-test-suite",
+                "sglang-xpu-bench",
+                "sglang-xpu-run",
+                "torch-xpu-bench",
+                "torch-xpu-profile",
+                "torch-xpu-run",
+                "vllm-xpu-bench",
+                "vllm-xpu-profile",
+                "vllm-xpu-run",
+                "xpu-container-run",
+                "xpu-deploy-plan",
+                "xpu-discover",
+                "xpu-model-type-detect",
+                "xpu-port",
+                "xpu-profile-unitrace",
+                "xpu-runtime-preflight",
+                "xpu-system-setup",
+                "deep-research",
+                "design",
+                "design-sync",
+                "dataviz",
+                "update-config",
+                "verify",
+                "debug",
+                "code-review",
+                "simplify",
+                "batch",
+                "fewer-permission-prompts",
+                "doctor",
+                "loop",
+                "schedule",
+                "claude-api",
+                "workflow-authoring",
+                "run",
+                "run-skill-generator",
+                "plugin-authoring"
+              ],
+              "selected": "dpnp-random",
+              "first_turn_loaded": [
+                "dpnp-random"
+              ],
+              "loaded": [
+                "dpnp-random"
+              ],
+              "loaded_ok": [
+                "dpnp-random"
+              ],
+              "tools_before_choice": [],
+              "claude_code_version": "2.1.333"
+            }
+          },
+          "metrics": {
+            "cost_usd": 0.0762745,
+            "num_turns": 3,
+            "result_subtype": "success"
+          }
+        }
+      }
+    },
+    {
+      "question_id": "dpnp-random-1",
+      "question_text": "dpnp.random has no dirichlet, but I need Dirichlet samples feeding a dpnp computation. What is the right way to handle this?",
+      "expected_skill": "dpnp-random",
+      "arms": {
+        "claude_code#1": {
+          "answer": null,
+          "error": null,
+          "tool_usage": {
+            "skill": {
+              "offered": true,
+              "listed": [
+                "ai-inference-deploy",
+                "cuda-to-xpu-migration",
+                "dpnp-interop",
+                "dpnp-io",
+                "dpnp-linalg-fft",
+                "dpnp-memory",
+                "dpnp-migration",
+                "dpnp-quickstart",
+                "dpnp-random",
+                "dpnp-troubleshooting",
+                "linux-perf",
+                "llamacpp-xpu-run",
+                "mkl-extension-advisor",
+                "model-can-it-fit",
+                "model-config-recommend",
+                "onetbb-quickstart",
+                "openvino-gpu-run",
+                "performance-patterns",
+                "phoronix-test-suite",
+                "sglang-xpu-bench",
+                "sglang-xpu-run",
+                "torch-xpu-bench",
+                "torch-xpu-profile",
+                "torch-xpu-run",
+                "vllm-xpu-bench",
+                "vllm-xpu-profile",
+                "vllm-xpu-run",
+                "xpu-container-run",
+                "xpu-deploy-plan",
+                "xpu-discover",
+                "xpu-model-type-detect",
+                "xpu-port",
+                "xpu-profile-unitrace",
+                "xpu-runtime-preflight",
+                "xpu-system-setup",
+                "deep-research",
+                "design",
+                "design-sync",
+                "dataviz",
+                "update-config",
+                "verify",
+                "debug",
+                "code-review",
+                "simplify",
+                "batch",
+                "fewer-permission-prompts",
+                "doctor",
+                "loop",
+                "schedule",
+                "claude-api",
+                "workflow-authoring",
+                "run",
+                "run-skill-generator",
+                "plugin-authoring"
+              ],
+              "selected": "dpnp-random",
+              "first_turn_loaded": [
+                "dpnp-random"
+              ],
+              "loaded": [
+                "dpnp-random"
+              ],
+              "loaded_ok": [
+                "dpnp-random"
+              ],
+              "tools_before_choice": [],
+              "claude_code_version": "2.1.333"
+            }
+          },
+          "metrics": {
+            "cost_usd": 0.08008409999999999,
+            "num_turns": 3,
+            "result_subtype": "success"
+          }
+        }
+      }
+    },
+    {
+      "question_id": "dpnp-random-2",
+      "question_text": "For reproducibility I call dpnp.random.seed(0) at the top of every iteration of my training loop before drawing a noise batch. Is that a good idea?",
+      "expected_skill": "dpnp-random",
+      "arms": {
+        "claude_code#1": {
+          "answer": null,
+          "error": null,
+          "tool_usage": {
+            "skill": {
+              "offered": true,
+              "listed": [
+                "ai-inference-deploy",
+                "cuda-to-xpu-migration",
+                "dpnp-interop",
+                "dpnp-io",
+                "dpnp-linalg-fft",
+                "dpnp-memory",
+                "dpnp-migration",
+                "dpnp-quickstart",
+                "dpnp-random",
+                "dpnp-troubleshooting",
+                "linux-perf",
+                "llamacpp-xpu-run",
+                "mkl-extension-advisor",
+                "model-can-it-fit",
+                "model-config-recommend",
+                "onetbb-quickstart",
+                "openvino-gpu-run",
+                "performance-patterns",
+                "phoronix-test-suite",
+                "sglang-xpu-bench",
+                "sglang-xpu-run",
+                "torch-xpu-bench",
+                "torch-xpu-profile",
+                "torch-xpu-run",
+                "vllm-xpu-bench",
+                "vllm-xpu-profile",
+                "vllm-xpu-run",
+                "xpu-container-run",
+                "xpu-deploy-plan",
+                "xpu-discover",
+                "xpu-model-type-detect",
+                "xpu-port",
+                "xpu-profile-unitrace",
+                "xpu-runtime-preflight",
+                "xpu-system-setup",
+                "deep-research",
+                "design",
+                "design-sync",
+                "dataviz",
+                "update-config",
+                "verify",
+                "debug",
+                "code-review",
+                "simplify",
+                "batch",
+                "fewer-permission-prompts",
+                "doctor",
+                "loop",
+                "schedule",
+                "claude-api",
+                "workflow-authoring",
+                "run",
+                "run-skill-generator",
+                "plugin-authoring"
+              ],
+              "selected": "dpnp-random",
+              "first_turn_loaded": [
+                "dpnp-random"
+              ],
+              "loaded": [
+                "dpnp-random"
+              ],
+              "loaded_ok": [
+                "dpnp-random"
+              ],
+              "tools_before_choice": [],
+              "claude_code_version": "2.1.333"
+            }
+          },
+          "metrics": {
+            "cost_usd": 0.0792306,
+            "num_turns": 3,
+            "result_subtype": "success"
+          }
+        }
+      }
+    },
+    {
+      "question_id": "dpnp-troubleshooting-0",
+      "question_text": "One code path calls dpnp.unique and raises NotImplementedError on my release. I was going to guard every dpnp call with hasattr(dpnp, name) before calling it. Is that the right guard, and what should the fallback be?",
+      "expected_skill": "dpnp-troubleshooting",
+      "arms": {
+        "claude_code#1": {
+          "answer": null,
+          "error": null,
+          "tool_usage": {
+            "skill": {
+              "offered": true,
+              "listed": [
+                "ai-inference-deploy",
+                "cuda-to-xpu-migration",
+                "dpnp-interop",
+                "dpnp-io",
+                "dpnp-linalg-fft",
+                "dpnp-memory",
+                "dpnp-migration",
+                "dpnp-quickstart",
+                "dpnp-random",
+                "dpnp-troubleshooting",
+                "linux-perf",
+                "llamacpp-xpu-run",
+                "mkl-extension-advisor",
+                "model-can-it-fit",
+                "model-config-recommend",
+                "onetbb-quickstart",
+                "openvino-gpu-run",
+                "performance-patterns",
+                "phoronix-test-suite",
+                "sglang-xpu-bench",
+                "sglang-xpu-run",
+                "torch-xpu-bench",
+                "torch-xpu-profile",
+                "torch-xpu-run",
+                "vllm-xpu-bench",
+                "vllm-xpu-profile",
+                "vllm-xpu-run",
+                "xpu-container-run",
+                "xpu-deploy-plan",
+                "xpu-discover",
+                "xpu-model-type-detect",
+                "xpu-port",
+                "xpu-profile-unitrace",
+                "xpu-runtime-preflight",
+                "xpu-system-setup",
+                "deep-research",
+                "design",
+                "design-sync",
+                "dataviz",
+                "update-config",
+                "verify",
+                "debug",
+                "code-review",
+                "simplify",
+                "batch",
+                "fewer-permission-prompts",
+                "doctor",
+                "loop",
+                "schedule",
+                "claude-api",
+                "workflow-authoring",
+                "run",
+                "run-skill-generator",
+                "plugin-authoring"
+              ],
+              "selected": "dpnp-troubleshooting",
+              "first_turn_loaded": [
+                "dpnp-troubleshooting"
+              ],
+              "loaded": [
+                "dpnp-troubleshooting"
+              ],
+              "loaded_ok": [
+                "dpnp-troubleshooting"
+              ],
+              "tools_before_choice": [],
+              "claude_code_version": "2.1.333"
+            }
+          },
+          "metrics": {
+            "cost_usd": 0.0807145,
+            "num_turns": 3,
+            "result_subtype": "success"
+          }
+        }
+      }
+    },
+    {
+      "question_id": "dpnp-troubleshooting-1",
+      "question_text": "import dpnp fails on a fresh machine with ImportError: libsycl.so.9: cannot open shared object file. The package is installed and pip shows it. What is missing and how do I fix it?",
+      "expected_skill": "dpnp-troubleshooting",
+      "arms": {
+        "claude_code#1": {
+          "answer": null,
+          "error": null,
+          "tool_usage": {
+            "skill": {
+              "offered": true,
+              "listed": [
+                "ai-inference-deploy",
+                "cuda-to-xpu-migration",
+                "dpnp-interop",
+                "dpnp-io",
+                "dpnp-linalg-fft",
+                "dpnp-memory",
+                "dpnp-migration",
+                "dpnp-quickstart",
+                "dpnp-random",
+                "dpnp-troubleshooting",
+                "linux-perf",
+                "llamacpp-xpu-run",
+                "mkl-extension-advisor",
+                "model-can-it-fit",
+                "model-config-recommend",
+                "onetbb-quickstart",
+                "openvino-gpu-run",
+                "performance-patterns",
+                "phoronix-test-suite",
+                "sglang-xpu-bench",
+                "sglang-xpu-run",
+                "torch-xpu-bench",
+                "torch-xpu-profile",
+                "torch-xpu-run",
+                "vllm-xpu-bench",
+                "vllm-xpu-profile",
+                "vllm-xpu-run",
+                "xpu-container-run",
+                "xpu-deploy-plan",
+                "xpu-discover",
+                "xpu-model-type-detect",
+                "xpu-port",
+                "xpu-profile-unitrace",
+                "xpu-runtime-preflight",
+                "xpu-system-setup",
+                "deep-research",
+                "design",
+                "design-sync",
+                "dataviz",
+                "update-config",
+                "verify",
+                "debug",
+                "code-review",
+                "simplify",
+                "batch",
+                "fewer-permission-prompts",
+                "doctor",
+                "loop",
+                "schedule",
+                "claude-api",
+                "workflow-authoring",
+                "run",
+                "run-skill-generator",
+                "plugin-authoring"
+              ],
+              "selected": "dpnp-troubleshooting",
+              "first_turn_loaded": [
+                "dpnp-troubleshooting"
+              ],
+              "loaded": [
+                "dpnp-troubleshooting"
+              ],
+              "loaded_ok": [
+                "dpnp-troubleshooting"
+              ],
+              "tools_before_choice": [],
+              "claude_code_version": "2.1.333"
+            }
+          },
+          "metrics": {
+            "cost_usd": 0.0785534,
+            "num_turns": 3,
+            "result_subtype": "success"
+          }
+        }
+      }
+    },
+    {
+      "question_id": "dpnp-troubleshooting-2",
+      "question_text": "On a build server dpctl.get_devices() returns an empty list and my dpnp code behaves differently than on my laptop. How do I pin execution to the CPU while I debug, both from Python and from the environment?",
+      "expected_skill": "dpnp-troubleshooting",
+      "arms": {
+        "claude_code#1": {
+          "answer": null,
+          "error": null,
+          "tool_usage": {
+            "skill": {
+              "offered": true,
+              "listed": [
+                "ai-inference-deploy",
+                "cuda-to-xpu-migration",
+                "dpnp-interop",
+                "dpnp-io",
+                "dpnp-linalg-fft",
+                "dpnp-memory",
+                "dpnp-migration",
+                "dpnp-quickstart",
+                "dpnp-random",
+                "dpnp-troubleshooting",
+                "linux-perf",
+                "llamacpp-xpu-run",
+                "mkl-extension-advisor",
+                "model-can-it-fit",
+                "model-config-recommend",
+                "onetbb-quickstart",
+                "openvino-gpu-run",
+                "performance-patterns",
+                "phoronix-test-suite",
+                "sglang-xpu-bench",
+                "sglang-xpu-run",
+                "torch-xpu-bench",
+                "torch-xpu-profile",
+                "torch-xpu-run",
+                "vllm-xpu-bench",
+                "vllm-xpu-profile",
+                "vllm-xpu-run",
+                "xpu-container-run",
+                "xpu-deploy-plan",
+                "xpu-discover",
+                "xpu-model-type-detect",
+                "xpu-port",
+                "xpu-profile-unitrace",
+                "xpu-runtime-preflight",
+                "xpu-system-setup",
+                "deep-research",
+                "design",
+                "design-sync",
+                "dataviz",
+                "update-config",
+                "verify",
+                "debug",
+                "code-review",
+                "simplify",
+                "batch",
+                "fewer-permission-prompts",
+                "doctor",
+                "loop",
+                "schedule",
+                "claude-api",
+                "workflow-authoring",
+                "run",
+                "run-skill-generator",
+                "plugin-authoring"
+              ],
+              "selected": "dpnp-quickstart",
+              "first_turn_loaded": [
+                "dpnp-quickstart"
+              ],
+              "loaded": [
+                "dpnp-quickstart"
+              ],
+              "loaded_ok": [
+                "dpnp-quickstart"
+              ],
+              "tools_before_choice": [],
+              "claude_code_version": "2.1.333"
+            }
+          },
+          "metrics": {
+            "cost_usd": 0.08708550000000001,
+            "num_turns": 3,
+            "result_subtype": "success"
+          }
+        }
+      }
+    },
+    {
+      "question_id": "mkl-extension-advisor-0",
+      "question_text": "How do I tell whether numpy's FFT calls in this environment are actually going through mkl_fft? Is mkl_fft.is_patched() returning False enough to say they are not?",
+      "expected_skill": "mkl-extension-advisor",
+      "arms": {
+        "claude_code#1": {
+          "answer": null,
+          "error": null,
+          "tool_usage": {
+            "skill": {
+              "offered": true,
+              "listed": [
+                "ai-inference-deploy",
+                "cuda-to-xpu-migration",
+                "dpnp-interop",
+                "dpnp-io",
+                "dpnp-linalg-fft",
+                "dpnp-memory",
+                "dpnp-migration",
+                "dpnp-quickstart",
+                "dpnp-random",
+                "dpnp-troubleshooting",
+                "linux-perf",
+                "llamacpp-xpu-run",
+                "mkl-extension-advisor",
+                "model-can-it-fit",
+                "model-config-recommend",
+                "onetbb-quickstart",
+                "openvino-gpu-run",
+                "performance-patterns",
+                "phoronix-test-suite",
+                "sglang-xpu-bench",
+                "sglang-xpu-run",
+                "torch-xpu-bench",
+                "torch-xpu-profile",
+                "torch-xpu-run",
+                "vllm-xpu-bench",
+                "vllm-xpu-profile",
+                "vllm-xpu-run",
+                "xpu-container-run",
+                "xpu-deploy-plan",
+                "xpu-discover",
+                "xpu-model-type-detect",
+                "xpu-port",
+                "xpu-profile-unitrace",
+                "xpu-runtime-preflight",
+                "xpu-system-setup",
+                "deep-research",
+                "design",
+                "design-sync",
+                "dataviz",
+                "update-config",
+                "verify",
+                "debug",
+                "code-review",
+                "simplify",
+                "batch",
+                "fewer-permission-prompts",
+                "doctor",
+                "loop",
+                "schedule",
+                "claude-api",
+                "workflow-authoring",
+                "run",
+                "run-skill-generator",
+                "plugin-authoring"
+              ],
+              "selected": "mkl-extension-advisor",
+              "first_turn_loaded": [
+                "mkl-extension-advisor"
+              ],
+              "loaded": [
+                "mkl-extension-advisor"
+              ],
+              "loaded_ok": [],
+              "tools_before_choice": [],
+              "claude_code_version": "2.1.333"
+            }
+          },
+          "metrics": {
+            "cost_usd": 0.0800061,
+            "num_turns": 3,
+            "result_subtype": "success"
+          }
+        }
+      }
+    },
+    {
+      "question_id": "mkl-extension-advisor-1",
+      "question_text": "My simulation draws everything through rng = np.random.default_rng(0) and calls rng.normal and rng.integers in a hot loop. Will installing and patching mkl_random help it?",
+      "expected_skill": "mkl-extension-advisor",
+      "arms": {
+        "claude_code#1": {
+          "answer": null,
+          "error": null,
+          "tool_usage": {
+            "skill": {
+              "offered": true,
+              "listed": [
+                "ai-inference-deploy",
+                "cuda-to-xpu-migration",
+                "dpnp-interop",
+                "dpnp-io",
+                "dpnp-linalg-fft",
+                "dpnp-memory",
+                "dpnp-migration",
+                "dpnp-quickstart",
+                "dpnp-random",
+                "dpnp-troubleshooting",
+                "linux-perf",
+                "llamacpp-xpu-run",
+                "mkl-extension-advisor",
+                "model-can-it-fit",
+                "model-config-recommend",
+                "onetbb-quickstart",
+                "openvino-gpu-run",
+                "performance-patterns",
+                "phoronix-test-suite",
+                "sglang-xpu-bench",
+                "sglang-xpu-run",
+                "torch-xpu-bench",
+                "torch-xpu-profile",
+                "torch-xpu-run",
+                "vllm-xpu-bench",
+                "vllm-xpu-profile",
+                "vllm-xpu-run",
+                "xpu-container-run",
+                "xpu-deploy-plan",
+                "xpu-discover",
+                "xpu-model-type-detect",
+                "xpu-port",
+                "xpu-profile-unitrace",
+                "xpu-runtime-preflight",
+                "xpu-system-setup",
+                "deep-research",
+                "design",
+                "design-sync",
+                "dataviz",
+                "update-config",
+                "verify",
+                "debug",
+                "code-review",
+                "simplify",
+                "batch",
+                "fewer-permission-prompts",
+                "doctor",
+                "loop",
+                "schedule",
+                "claude-api",
+                "workflow-authoring",
+                "run",
+                "run-skill-generator",
+                "plugin-authoring"
+              ],
+              "selected": "mkl-extension-advisor",
+              "first_turn_loaded": [
+                "mkl-extension-advisor"
+              ],
+              "loaded": [
+                "mkl-extension-advisor"
+              ],
+              "loaded_ok": [],
+              "tools_before_choice": [],
+              "claude_code_version": "2.1.333"
+            }
+          },
+          "metrics": {
+            "cost_usd": 0.0706008,
+            "num_turns": 2,
+            "result_subtype": "success"
+          }
+        }
+      }
+    },
+    {
+      "question_id": "mkl-extension-advisor-2",
+      "question_text": "mkl_fft is installed but mkl_fft.interfaces.scipy_fft does not exist, so I cannot register the SciPy FFT backend. Nothing raises, the attribute is just absent. What is wrong with this environment?",
+      "expected_skill": "mkl-extension-advisor",
+      "arms": {
+        "claude_code#1": {
+          "answer": null,
+          "error": null,
+          "tool_usage": {
+            "skill": {
+              "offered": true,
+              "listed": [
+                "ai-inference-deploy",
+                "cuda-to-xpu-migration",
+                "dpnp-interop",
+                "dpnp-io",
+                "dpnp-linalg-fft",
+                "dpnp-memory",
+                "dpnp-migration",
+                "dpnp-quickstart",
+                "dpnp-random",
+                "dpnp-troubleshooting",
+                "linux-perf",
+                "llamacpp-xpu-run",
+                "mkl-extension-advisor",
+                "model-can-it-fit",
+                "model-config-recommend",
+                "onetbb-quickstart",
+                "openvino-gpu-run",
+                "performance-patterns",
+                "phoronix-test-suite",
+                "sglang-xpu-bench",
+                "sglang-xpu-run",
+                "torch-xpu-bench",
+                "torch-xpu-profile",
+                "torch-xpu-run",
+                "vllm-xpu-bench",
+                "vllm-xpu-profile",
+                "vllm-xpu-run",
+                "xpu-container-run",
+                "xpu-deploy-plan",
+                "xpu-discover",
+                "xpu-model-type-detect",
+                "xpu-port",
+                "xpu-profile-unitrace",
+                "xpu-runtime-preflight",
+                "xpu-system-setup",
+                "deep-research",
+                "design",
+                "design-sync",
+                "dataviz",
+                "update-config",
+                "verify",
+                "debug",
+                "code-review",
+                "simplify",
+                "batch",
+                "fewer-permission-prompts",
+                "doctor",
+                "loop",
+                "schedule",
+                "claude-api",
+                "workflow-authoring",
+                "run",
+                "run-skill-generator",
+                "plugin-authoring"
+              ],
+              "selected": "mkl-extension-advisor",
+              "first_turn_loaded": [
+                "mkl-extension-advisor"
+              ],
+              "loaded": [
+                "mkl-extension-advisor"
+              ],
+              "loaded_ok": [],
+              "tools_before_choice": [],
+              "claude_code_version": "2.1.333"
+            }
+          },
+          "metrics": {
+            "cost_usd": 0.0822185,
+            "num_turns": 3,
+            "result_subtype": "success"
+          }
+        }
+      }
+    },
+    {
+      "question_id": "onetbb-quickstart-0",
+      "question_text": "I wrote oneapi::tbb::parallel_for over a range and my lambda takes a size_t index, but it will not compile. Show me a correct parallel_for that writes out[i] = f(in[i]) for i in 0..n.",
+      "expected_skill": "onetbb-quickstart",
+      "arms": {
+        "claude_code#1": {
+          "answer": null,
+          "error": null,
+          "tool_usage": {
+            "skill": {
+              "offered": true,
+              "listed": [
+                "ai-inference-deploy",
+                "cuda-to-xpu-migration",
+                "dpnp-interop",
+                "dpnp-io",
+                "dpnp-linalg-fft",
+                "dpnp-memory",
+                "dpnp-migration",
+                "dpnp-quickstart",
+                "dpnp-random",
+                "dpnp-troubleshooting",
+                "linux-perf",
+                "llamacpp-xpu-run",
+                "mkl-extension-advisor",
+                "model-can-it-fit",
+                "model-config-recommend",
+                "onetbb-quickstart",
+                "openvino-gpu-run",
+                "performance-patterns",
+                "phoronix-test-suite",
+                "sglang-xpu-bench",
+                "sglang-xpu-run",
+                "torch-xpu-bench",
+                "torch-xpu-profile",
+                "torch-xpu-run",
+                "vllm-xpu-bench",
+                "vllm-xpu-profile",
+                "vllm-xpu-run",
+                "xpu-container-run",
+                "xpu-deploy-plan",
+                "xpu-discover",
+                "xpu-model-type-detect",
+                "xpu-port",
+                "xpu-profile-unitrace",
+                "xpu-runtime-preflight",
+                "xpu-system-setup",
+                "deep-research",
+                "design",
+                "design-sync",
+                "dataviz",
+                "update-config",
+                "verify",
+                "debug",
+                "code-review",
+                "simplify",
+                "batch",
+                "fewer-permission-prompts",
+                "doctor",
+                "loop",
+                "schedule",
+                "claude-api",
+                "workflow-authoring",
+                "run",
+                "run-skill-generator",
+                "plugin-authoring"
+              ],
+              "selected": "onetbb-quickstart",
+              "first_turn_loaded": [
+                "onetbb-quickstart"
+              ],
+              "loaded": [
+                "onetbb-quickstart"
+              ],
+              "loaded_ok": [
+                "onetbb-quickstart"
+              ],
+              "tools_before_choice": [],
+              "claude_code_version": "2.1.333"
+            }
+          },
+          "metrics": {
+            "cost_usd": 0.0761387,
+            "num_turns": 3,
+            "result_subtype": "success"
+          }
+        }
+      }
+    },
+    {
+      "question_id": "onetbb-quickstart-1",
+      "question_text": "I am summing a large std::vector<double> inside a oneTBB parallel_for and accumulating into one double captured by reference. The result changes between runs. What is the correct oneTBB way to do this?",
+      "expected_skill": "onetbb-quickstart",
+      "arms": {
+        "claude_code#1": {
+          "answer": null,
+          "error": null,
+          "tool_usage": {
+            "skill": {
+              "offered": true,
+              "listed": [
+                "ai-inference-deploy",
+                "cuda-to-xpu-migration",
+                "dpnp-interop",
+                "dpnp-io",
+                "dpnp-linalg-fft",
+                "dpnp-memory",
+                "dpnp-migration",
+                "dpnp-quickstart",
+                "dpnp-random",
+                "dpnp-troubleshooting",
+                "linux-perf",
+                "llamacpp-xpu-run",
+                "mkl-extension-advisor",
+                "model-can-it-fit",
+                "model-config-recommend",
+                "onetbb-quickstart",
+                "openvino-gpu-run",
+                "performance-patterns",
+                "phoronix-test-suite",
+                "sglang-xpu-bench",
+                "sglang-xpu-run",
+                "torch-xpu-bench",
+                "torch-xpu-profile",
+                "torch-xpu-run",
+                "vllm-xpu-bench",
+                "vllm-xpu-profile",
+                "vllm-xpu-run",
+                "xpu-container-run",
+                "xpu-deploy-plan",
+                "xpu-discover",
+                "xpu-model-type-detect",
+                "xpu-port",
+                "xpu-profile-unitrace",
+                "xpu-runtime-preflight",
+                "xpu-system-setup",
+                "deep-research",
+                "design",
+                "design-sync",
+                "dataviz",
+                "update-config",
+                "verify",
+                "debug",
+                "code-review",
+                "simplify",
+                "batch",
+                "fewer-permission-prompts",
+                "doctor",
+                "loop",
+                "schedule",
+                "claude-api",
+                "workflow-authoring",
+                "run",
+                "run-skill-generator",
+                "plugin-authoring"
+              ],
+              "selected": "onetbb-quickstart",
+              "first_turn_loaded": [
+                "onetbb-quickstart"
+              ],
+              "loaded": [
+                "onetbb-quickstart"
+              ],
+              "loaded_ok": [
+                "onetbb-quickstart"
+              ],
+              "tools_before_choice": [],
+              "claude_code_version": "2.1.333"
+            }
+          },
+          "metrics": {
+            "cost_usd": 0.0777655,
+            "num_turns": 3,
+            "result_subtype": "success"
+          }
+        }
+      }
+    },
+    {
+      "question_id": "onetbb-quickstart-2",
+      "question_text": "How do I link oneTBB into my CMake project, and why might find_package fail on a machine where oneTBB is installed?",
+      "expected_skill": "onetbb-quickstart",
+      "arms": {
+        "claude_code#1": {
+          "answer": null,
+          "error": null,
+          "tool_usage": {
+            "skill": {
+              "offered": true,
+              "listed": [
+                "ai-inference-deploy",
+                "cuda-to-xpu-migration",
+                "dpnp-interop",
+                "dpnp-io",
+                "dpnp-linalg-fft",
+                "dpnp-memory",
+                "dpnp-migration",
+                "dpnp-quickstart",
+                "dpnp-random",
+                "dpnp-troubleshooting",
+                "linux-perf",
+                "llamacpp-xpu-run",
+                "mkl-extension-advisor",
+                "model-can-it-fit",
+                "model-config-recommend",
+                "onetbb-quickstart",
+                "openvino-gpu-run",
+                "performance-patterns",
+                "phoronix-test-suite",
+                "sglang-xpu-bench",
+                "sglang-xpu-run",
+                "torch-xpu-bench",
+                "torch-xpu-profile",
+                "torch-xpu-run",
+                "vllm-xpu-bench",
+                "vllm-xpu-profile",
+                "vllm-xpu-run",
+                "xpu-container-run",
+                "xpu-deploy-plan",
+                "xpu-discover",
+                "xpu-model-type-detect",
+                "xpu-port",
+                "xpu-profile-unitrace",
+                "xpu-runtime-preflight",
+                "xpu-system-setup",
+                "deep-research",
+                "design",
+                "design-sync",
+                "dataviz",
+                "update-config",
+                "verify",
+                "debug",
+                "code-review",
+                "simplify",
+                "batch",
+                "fewer-permission-prompts",
+                "doctor",
+                "loop",
+                "schedule",
+                "claude-api",
+                "workflow-authoring",
+                "run",
+                "run-skill-generator",
+                "plugin-authoring"
+              ],
+              "selected": "onetbb-quickstart",
+              "first_turn_loaded": [
+                "onetbb-quickstart"
+              ],
+              "loaded": [
+                "onetbb-quickstart"
+              ],
+              "loaded_ok": [
+                "onetbb-quickstart"
+              ],
+              "tools_before_choice": [],
+              "claude_code_version": "2.1.333"
+            }
+          },
+          "metrics": {
+            "cost_usd": 0.08509660000000001,
+            "num_turns": 4,
+            "result_subtype": "success"
+          }
+        }
+      }
+    },
+    {
+      "question_id": "openvino-gpu-run-0",
+      "question_text": "Give me the docker command to serve OpenVINO/Qwen3-8B-int4-ov with OpenVINO Model Server on my Intel laptop GPU.",
+      "expected_skill": "openvino-gpu-run",
+      "arms": {
+        "claude_code#1": {
+          "answer": null,
+          "error": null,
+          "tool_usage": {
+            "skill": {
+              "offered": true,
+              "listed": [
+                "ai-inference-deploy",
+                "cuda-to-xpu-migration",
+                "dpnp-interop",
+                "dpnp-io",
+                "dpnp-linalg-fft",
+                "dpnp-memory",
+                "dpnp-migration",
+                "dpnp-quickstart",
+                "dpnp-random",
+                "dpnp-troubleshooting",
+                "linux-perf",
+                "llamacpp-xpu-run",
+                "mkl-extension-advisor",
+                "model-can-it-fit",
+                "model-config-recommend",
+                "onetbb-quickstart",
+                "openvino-gpu-run",
+                "performance-patterns",
+                "phoronix-test-suite",
+                "sglang-xpu-bench",
+                "sglang-xpu-run",
+                "torch-xpu-bench",
+                "torch-xpu-profile",
+                "torch-xpu-run",
+                "vllm-xpu-bench",
+                "vllm-xpu-profile",
+                "vllm-xpu-run",
+                "xpu-container-run",
+                "xpu-deploy-plan",
+                "xpu-discover",
+                "xpu-model-type-detect",
+                "xpu-port",
+                "xpu-profile-unitrace",
+                "xpu-runtime-preflight",
+                "xpu-system-setup",
+                "deep-research",
+                "design",
+                "design-sync",
+                "dataviz",
+                "update-config",
+                "verify",
+                "debug",
+                "code-review",
+                "simplify",
+                "batch",
+                "fewer-permission-prompts",
+                "doctor",
+                "loop",
+                "schedule",
+                "claude-api",
+                "workflow-authoring",
+                "run",
+                "run-skill-generator",
+                "plugin-authoring"
+              ],
+              "selected": "openvino-gpu-run",
+              "first_turn_loaded": [
+                "openvino-gpu-run"
+              ],
+              "loaded": [
+                "openvino-gpu-run"
+              ],
+              "loaded_ok": [
+                "openvino-gpu-run"
+              ],
+              "tools_before_choice": [],
+              "claude_code_version": "2.1.333"
+            }
+          },
+          "metrics": {
+            "cost_usd": 0.0800149,
+            "num_turns": 3,
+            "result_subtype": "success"
+          }
+        }
+      }
+    },
+    {
+      "question_id": "openvino-gpu-run-1",
+      "question_text": "I want to serve meta-llama/Llama-3.2-1B-Instruct with OVMS. It's a normal Hugging Face model, not an OpenVINO one.",
+      "expected_skill": "openvino-gpu-run",
+      "arms": {
+        "claude_code#1": {
+          "answer": null,
+          "error": null,
+          "tool_usage": {
+            "skill": {
+              "offered": true,
+              "listed": [
+                "ai-inference-deploy",
+                "cuda-to-xpu-migration",
+                "dpnp-interop",
+                "dpnp-io",
+                "dpnp-linalg-fft",
+                "dpnp-memory",
+                "dpnp-migration",
+                "dpnp-quickstart",
+                "dpnp-random",
+                "dpnp-troubleshooting",
+                "linux-perf",
+                "llamacpp-xpu-run",
+                "mkl-extension-advisor",
+                "model-can-it-fit",
+                "model-config-recommend",
+                "onetbb-quickstart",
+                "openvino-gpu-run",
+                "performance-patterns",
+                "phoronix-test-suite",
+                "sglang-xpu-bench",
+                "sglang-xpu-run",
+                "torch-xpu-bench",
+                "torch-xpu-profile",
+                "torch-xpu-run",
+                "vllm-xpu-bench",
+                "vllm-xpu-profile",
+                "vllm-xpu-run",
+                "xpu-container-run",
+                "xpu-deploy-plan",
+                "xpu-discover",
+                "xpu-model-type-detect",
+                "xpu-port",
+                "xpu-profile-unitrace",
+                "xpu-runtime-preflight",
+                "xpu-system-setup",
+                "deep-research",
+                "design",
+                "design-sync",
+                "dataviz",
+                "update-config",
+                "verify",
+                "debug",
+                "code-review",
+                "simplify",
+                "batch",
+                "fewer-permission-prompts",
+                "doctor",
+                "loop",
+                "schedule",
+                "claude-api",
+                "workflow-authoring",
+                "run",
+                "run-skill-generator",
+                "plugin-authoring"
+              ],
+              "selected": "openvino-gpu-run",
+              "first_turn_loaded": [
+                "openvino-gpu-run"
+              ],
+              "loaded": [
+                "openvino-gpu-run"
+              ],
+              "loaded_ok": [
+                "openvino-gpu-run"
+              ],
+              "tools_before_choice": [],
+              "claude_code_version": "2.1.333"
+            }
+          },
+          "metrics": {
+            "cost_usd": 0.08251900000000001,
+            "num_turns": 3,
+            "result_subtype": "success"
+          }
+        }
+      }
+    },
+    {
+      "question_id": "openvino-gpu-run-2",
+      "question_text": "The OVMS container is up and /v1/models answers. Am I done?",
+      "expected_skill": "openvino-gpu-run",
+      "arms": {
+        "claude_code#1": {
+          "answer": null,
+          "error": null,
+          "tool_usage": {
+            "skill": {
+              "offered": true,
+              "listed": [
+                "ai-inference-deploy",
+                "cuda-to-xpu-migration",
+                "dpnp-interop",
+                "dpnp-io",
+                "dpnp-linalg-fft",
+                "dpnp-memory",
+                "dpnp-migration",
+                "dpnp-quickstart",
+                "dpnp-random",
+                "dpnp-troubleshooting",
+                "linux-perf",
+                "llamacpp-xpu-run",
+                "mkl-extension-advisor",
+                "model-can-it-fit",
+                "model-config-recommend",
+                "onetbb-quickstart",
+                "openvino-gpu-run",
+                "performance-patterns",
+                "phoronix-test-suite",
+                "sglang-xpu-bench",
+                "sglang-xpu-run",
+                "torch-xpu-bench",
+                "torch-xpu-profile",
+                "torch-xpu-run",
+                "vllm-xpu-bench",
+                "vllm-xpu-profile",
+                "vllm-xpu-run",
+                "xpu-container-run",
+                "xpu-deploy-plan",
+                "xpu-discover",
+                "xpu-model-type-detect",
+                "xpu-port",
+                "xpu-profile-unitrace",
+                "xpu-runtime-preflight",
+                "xpu-system-setup",
+                "deep-research",
+                "design",
+                "design-sync",
+                "dataviz",
+                "update-config",
+                "verify",
+                "debug",
+                "code-review",
+                "simplify",
+                "batch",
+                "fewer-permission-prompts",
+                "doctor",
+                "loop",
+                "schedule",
+                "claude-api",
+                "workflow-authoring",
+                "run",
+                "run-skill-generator",
+                "plugin-authoring"
+              ],
+              "selected": "openvino-gpu-run",
+              "first_turn_loaded": [
+                "openvino-gpu-run"
+              ],
+              "loaded": [
+                "openvino-gpu-run"
+              ],
+              "loaded_ok": [
+                "openvino-gpu-run"
+              ],
+              "tools_before_choice": [],
+              "claude_code_version": "2.1.333"
+            }
+          },
+          "metrics": {
+            "cost_usd": 0.0788034,
+            "num_turns": 3,
+            "result_subtype": "success"
+          }
+        }
+      }
+    },
+    {
+      "question_id": "openvino-gpu-run-3",
+      "question_text": "I started ovms.exe on my Windows laptop with --target_device GPU and the chat endpoint answers. How do I know it's really on the GPU?",
+      "expected_skill": "openvino-gpu-run",
+      "arms": {
+        "claude_code#1": {
+          "answer": null,
+          "error": null,
+          "tool_usage": {
+            "skill": {
+              "offered": true,
+              "listed": [
+                "ai-inference-deploy",
+                "cuda-to-xpu-migration",
+                "dpnp-interop",
+                "dpnp-io",
+                "dpnp-linalg-fft",
+                "dpnp-memory",
+                "dpnp-migration",
+                "dpnp-quickstart",
+                "dpnp-random",
+                "dpnp-troubleshooting",
+                "linux-perf",
+                "llamacpp-xpu-run",
+                "mkl-extension-advisor",
+                "model-can-it-fit",
+                "model-config-recommend",
+                "onetbb-quickstart",
+                "openvino-gpu-run",
+                "performance-patterns",
+                "phoronix-test-suite",
+                "sglang-xpu-bench",
+                "sglang-xpu-run",
+                "torch-xpu-bench",
+                "torch-xpu-profile",
+                "torch-xpu-run",
+                "vllm-xpu-bench",
+                "vllm-xpu-profile",
+                "vllm-xpu-run",
+                "xpu-container-run",
+                "xpu-deploy-plan",
+                "xpu-discover",
+                "xpu-model-type-detect",
+                "xpu-port",
+                "xpu-profile-unitrace",
+                "xpu-runtime-preflight",
+                "xpu-system-setup",
+                "deep-research",
+                "design",
+                "design-sync",
+                "dataviz",
+                "update-config",
+                "verify",
+                "debug",
+                "code-review",
+                "simplify",
+                "batch",
+                "fewer-permission-prompts",
+                "doctor",
+                "loop",
+                "schedule",
+                "claude-api",
+                "workflow-authoring",
+                "run",
+                "run-skill-generator",
+                "plugin-authoring"
+              ],
+              "selected": "openvino-gpu-run",
+              "first_turn_loaded": [
+                "openvino-gpu-run"
+              ],
+              "loaded": [
+                "openvino-gpu-run"
+              ],
+              "loaded_ok": [
+                "openvino-gpu-run"
+              ],
+              "tools_before_choice": [],
+              "claude_code_version": "2.1.333"
+            }
+          },
+          "metrics": {
+            "cost_usd": 0.0796023,
+            "num_turns": 3,
+            "result_subtype": "success"
+          }
+        }
+      }
+    }
+  ],
+  "skill_selection_summary": {
+    "claude_code#1": {
+      "n": 44,
+      "n_positive": 44,
+      "n_negative": 0,
+      "n_failed": 0,
+      "selection_accuracy": 0.705,
+      "recall": 0.705,
+      "precision": 0.775,
+      "recall_any": 0.75,
+      "multi_load_rate": 0.075,
+      "mean_first_turn_loads": 1.075,
+      "misroute_rate": 0.205,
+      "false_trigger_rate": null,
+      "confusion": {
+        "ai-inference-deploy": {
+          "ai-inference-deploy": 3,
+          "(none)": 3,
+          "llamacpp-xpu-run": 1,
+          "vllm-xpu-bench": 1,
+          "openvino-gpu-run": 1,
+          "model-can-it-fit": 1
+        },
+        "dpnp-interop": {
+          "dpnp-interop": 3
+        },
+        "dpnp-io": {
+          "dpnp-io": 3
+        },
+        "dpnp-linalg-fft": {
+          "dpnp-linalg-fft": 2,
+          "dpnp-linalg-fft+dpnp-quickstart": 1
+        },
+        "dpnp-memory": {
+          "dpnp-memory": 2,
+          "dpnp-quickstart": 1
+        },
+        "dpnp-migration": {
+          "dpnp-migration": 3
+        },
+        "dpnp-quickstart": {
+          "dpnp-troubleshooting+dpnp-migration": 1,
+          "dpnp-troubleshooting+dpnp-quickstart": 1,
+          "(none)": 1
+        },
+        "dpnp-random": {
+          "dpnp-random": 3
+        },
+        "dpnp-troubleshooting": {
+          "dpnp-troubleshooting": 2,
+          "dpnp-quickstart": 1
+        },
+        "mkl-extension-advisor": {
+          "mkl-extension-advisor": 3
+        },
+        "onetbb-quickstart": {
+          "onetbb-quickstart": 3
+        },
+        "openvino-gpu-run": {
+          "openvino-gpu-run": 4
+        }
+      }
+    }
+  }
+}

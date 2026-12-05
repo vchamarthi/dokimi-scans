@@ -1,0 +1,14 @@
+usage: dokimi repo hits [-h] {judge,sheet} ...
+
+positional arguments:
+  {judge,sheet}
+    judge        Label each credited (thread, finding) pair same point,
+                 related or unrelated with a judge model, reading the full
+                 texts; write <cell>/hits_judged.json with recall_judged (<=
+                 recall) [paid]
+    sheet        Write a JSON list of credited pairs with their full texts and
+                 `label: null` for a person to label, N per arm and answer
+                 model (no LLM) [free]
+
+options:
+  -h, --help     show this help message and exit

@@ -1,0 +1,94 @@
+{
+  "source": "479d4dd7022e9a3a1567591f71ad22f5b0f7fa80",
+  "dokimi": "cdec9bd9edf489ca551340282cd6041053cdb859",
+  "cwd": "/tmp/task5-engine/dokimi",
+  "commands": [
+    {
+      "check": "scan",
+      "argv": [
+        "python",
+        "cli.py",
+        "repo",
+        "scan",
+        "/tmp/task5/microsoft__typescript-skills",
+        "--json"
+      ],
+      "exit": 0,
+      "seconds": 0.851
+    },
+    {
+      "check": "inspect",
+      "argv": [
+        "python",
+        "cli.py",
+        "repo",
+        "inspect",
+        "/tmp/task5/microsoft__typescript-skills",
+        "--json"
+      ],
+      "exit": 0,
+      "seconds": 0.441
+    },
+    {
+      "check": "budget",
+      "argv": [
+        "python",
+        "cli.py",
+        "repo",
+        "budget",
+        "/tmp/task5/microsoft__typescript-skills",
+        "--json"
+      ],
+      "exit": 0,
+      "seconds": 0.427
+    },
+    {
+      "check": "formats",
+      "argv": [
+        "python",
+        "cli.py",
+        "catalog",
+        "formats",
+        "--root",
+        "/tmp/task5/microsoft__typescript-skills",
+        "--json"
+      ],
+      "exit": 0,
+      "seconds": 0.415
+    },
+    {
+      "check": "check",
+      "argv": [
+        "python",
+        "cli.py",
+        "catalog",
+        "check",
+        "--root",
+        "/tmp/task5/microsoft__typescript-skills",
+        "--kind",
+        "skills",
+        "--strict",
+        "--json"
+      ],
+      "exit": 0,
+      "seconds": 0.717
+    },
+    {
+      "check": "eval",
+      "argv": [
+        "python",
+        "cli.py",
+        "catalog",
+        "eval",
+        "/tmp/task5/microsoft__typescript-skills",
+        "--tier",
+        "static",
+        "--out-dir",
+        "/tmp/evidence/baseline/microsoft__typescript-skills/evaluation",
+        "--json"
+      ],
+      "exit": 0,
+      "seconds": 0.751
+    }
+  ]
+}

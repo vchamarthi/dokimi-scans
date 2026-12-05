@@ -1,0 +1,414 @@
+{
+  "schema_version": "cli_output.v1",
+  "kind": "catalog check",
+  "run_id": "20261202T220316Z-ccf22a5b",
+  "status": "complete",
+  "verdict": "pass",
+  "reason": null,
+  "error": null,
+  "summary": {
+    "dokimi_version": "0.2.0",
+    "skills": {
+      "ok": 0,
+      "warn": 4,
+      "error": 0,
+      "skipped": 0
+    },
+    "tasks": 0
+  },
+  "subjects": [
+    {
+      "subject": "gemini-api-cli",
+      "verdict": "pass",
+      "findings": [
+        {
+          "level": "warn",
+          "code": "pipe-to-shell",
+          "message": "a download is piped into a shell or interpreter in SKILL.md (line 16); save the file, read it, then run it",
+          "file": "skills/gemini-api-cli/SKILL.md"
+        }
+      ]
+    },
+    {
+      "subject": "gemini-api-dev",
+      "verdict": "pass",
+      "findings": [
+        {
+          "level": "warn",
+          "code": "body-too-large",
+          "message": "SKILL.md body is 501 lines and about 6029 tokens (characters / 4); the limit is 500 lines or 5000 tokens. Move the detail into bundled files.",
+          "file": "skills/gemini-api-dev/SKILL.md"
+        },
+        {
+          "level": "warn",
+          "code": "install-unpinned",
+          "message": "2 installs name no version (pip google-genai, npm @google/genai); pin each as `pkg==1.2.3` (pip) or `pkg@1.2.3` (npm)",
+          "file": "skills/gemini-api-dev/SKILL.md"
+        },
+        {
+          "level": "warn",
+          "code": "legacy-model-id",
+          "message": "references/migration.md line 21: model ID 'gemini-omni-flash-preview' is retired by google on 2026-10-22; if this text calls the model, use gemini-omni-1.2-flash (the vendor's replacement; check it is still served)",
+          "file": "skills/gemini-api-dev/SKILL.md"
+        },
+        {
+          "level": "warn",
+          "code": "legacy-model-id",
+          "message": "references/migration.md line 53: model ID 'gemini-2.0-flash' is retired by google on 2026-06-01; if this text calls the model, use gemini-3.6-flash (the vendor's replacement; check it is still served)",
+          "file": "skills/gemini-api-dev/SKILL.md"
+        },
+        {
+          "level": "warn",
+          "code": "legacy-model-id",
+          "message": "references/migration.md line 54: model ID 'gemini-2.0-flash-lite' is retired by google on 2026-06-01; if this text calls the model, use gemini-3.1-flash-lite (the vendor's replacement; check it is still served)",
+          "file": "skills/gemini-api-dev/SKILL.md"
+        },
+        {
+          "level": "warn",
+          "code": "legacy-model-id",
+          "message": "references/migration.md line 71: model ID 'gemini-2.0-flash-live-001' is retired by google on 2025-12-09; if this text calls the model, use gemini-3.8-live (the vendor's replacement; check it is still served)",
+          "file": "skills/gemini-api-dev/SKILL.md"
+        }
+      ]
+    },
+    {
+      "subject": "gemini-live-api-dev",
+      "verdict": "pass",
+      "findings": [
+        {
+          "level": "warn",
+          "code": "install-unpinned",
+          "message": "2 installs name no version (pip google-genai, npm @google/genai); pin each as `pkg==1.2.3` (pip) or `pkg@1.2.3` (npm)",
+          "file": "skills/gemini-live-api-dev/SKILL.md"
+        },
+        {
+          "level": "warn",
+          "code": "legacy-model-id",
+          "message": "SKILL.md line 38: model ID 'gemini-live-2.5-flash-preview' is retired by google on 2025-12-09; if this text calls the model, use gemini-3.8-live (the vendor's replacement; check it is still served)",
+          "file": "skills/gemini-live-api-dev/SKILL.md"
+        },
+        {
+          "level": "warn",
+          "code": "legacy-model-id",
+          "message": "SKILL.md line 38: model ID 'gemini-2.0-flash-live-001' is retired by google on 2025-12-09; if this text calls the model, use gemini-3.8-live (the vendor's replacement; check it is still served)",
+          "file": "skills/gemini-live-api-dev/SKILL.md"
+        },
+        {
+          "level": "warn",
+          "code": "legacy-model-id",
+          "message": "references/migration.md line 22: model ID 'gemini-live-2.5-flash-preview' is retired by google on 2025-12-09; if this text calls the model, use gemini-3.8-live (the vendor's replacement; check it is still served)",
+          "file": "skills/gemini-live-api-dev/SKILL.md"
+        },
+        {
+          "level": "warn",
+          "code": "legacy-model-id",
+          "message": "references/migration.md line 22: model ID 'gemini-2.0-flash-live-001' is retired by google on 2025-12-09; if this text calls the model, use gemini-3.8-live (the vendor's replacement; check it is still served)",
+          "file": "skills/gemini-live-api-dev/SKILL.md"
+        }
+      ]
+    },
+    {
+      "subject": "gemini-omni-flash-api",
+      "verdict": "pass",
+      "findings": [
+        {
+          "level": "warn",
+          "code": "body-too-large",
+          "message": "SKILL.md body is 407 lines and about 6218 tokens (characters / 4); the limit is 500 lines or 5000 tokens. Move the detail into bundled files.",
+          "file": "skills/gemini-omni-flash-api/SKILL.md"
+        },
+        {
+          "level": "warn",
+          "code": "install-unpinned",
+          "message": "1 install name no version (pip google-genai); pin each as `pkg==1.2.3` (pip) or `pkg@1.2.3` (npm)",
+          "file": "skills/gemini-omni-flash-api/SKILL.md"
+        },
+        {
+          "level": "note",
+          "code": "script-lint",
+          "message": "bundled-script lint: ruff 7 (S603 x4, S607 x3)",
+          "file": "skills/gemini-omni-flash-api/SKILL.md"
+        }
+      ]
+    }
+  ],
+  "artifacts": null,
+  "cost": {
+    "spent_usd": 0.0,
+    "cap_usd": null,
+    "remaining_usd": null,
+    "estimate_kind": null,
+    "calls": 0,
+    "priced": null
+  },
+  "limits": [],
+  "next": [],
+  "data": {
+    "root": "/tmp/task5/google-gemini__gemini-skills",
+    "skills": [
+      {
+        "name": "gemini-api-cli",
+        "manifest_status": null,
+        "path": "/tmp/task5/google-gemini__gemini-skills/skills/gemini-api-cli",
+        "relpath": "skills/gemini-api-cli",
+        "nested_in": null,
+        "state": "warn",
+        "error": null,
+        "disable_model_invocation": false,
+        "content_sha256": "6175d12e592cda0faf86f697e429ef775b624b9c26699e650d8c4c5ea7d09489",
+        "skill_sha256": "9290b00748f4c9446fa2ca39ba030cb1a2ccebdb164dbdf041bda9779a982a9a",
+        "dokimi_version": "0.2.0",
+        "duplicate_of": null,
+        "listing_chars": 212,
+        "listing": {
+          "description": "Call the Gemini API from the shell with gemini-api. Use for media generation (images, TTS, music, video), file and YouTube analysis, audio/video transcription, Deep Research, and sandboxed agents.",
+          "source": "frontmatter",
+          "description_chars": 196,
+          "listing_chars": 210
+        },
+        "listing_name": "gemini-api-cli",
+        "ignored": [],
+        "findings": [
+          {
+            "level": "warn",
+            "code": "pipe-to-shell",
+            "message": "a download is piped into a shell or interpreter in SKILL.md (line 16); save the file, read it, then run it"
+          }
+        ]
+      },
+      {
+        "name": "gemini-api-dev",
+        "manifest_status": null,
+        "path": "/tmp/task5/google-gemini__gemini-skills/skills/gemini-api-dev",
+        "relpath": "skills/gemini-api-dev",
+        "nested_in": null,
+        "state": "warn",
+        "error": null,
+        "disable_model_invocation": false,
+        "content_sha256": "416699785d9af489b17349aac1a2d6044dc09ff72d23429b9401e24a8a802cd0",
+        "skill_sha256": "1e84a42af8ff62cb7832392702532a3f23aa3168ef8546f7c0a4897e67f37ecc",
+        "dokimi_version": "0.2.0",
+        "duplicate_of": null,
+        "listing_chars": 510,
+        "listing": {
+          "description": "Use this skill when writing code that calls the Gemini API for text generation, multi-turn chat, multimodal understanding, image generation, video generation, speech generation (TTS), voice design, voice replication, streaming responses, background research tasks, function calling, structured output, calibrated decisions (yes/no, choice, rubric scoring), or migrating from the old generateContent API. Covers SDK usage and best practices for Gemini models and agents in Python and TypeScript.",
+          "source": "frontmatter",
+          "description_chars": 494,
+          "listing_chars": 508
+        },
+        "listing_name": "gemini-api-dev",
+        "ignored": [],
+        "findings": [
+          {
+            "level": "warn",
+            "code": "body-too-large",
+            "message": "SKILL.md body is 501 lines and about 6029 tokens (characters / 4); the limit is 500 lines or 5000 tokens. Move the detail into bundled files."
+          },
+          {
+            "level": "warn",
+            "code": "install-unpinned",
+            "message": "2 installs name no version (pip google-genai, npm @google/genai); pin each as `pkg==1.2.3` (pip) or `pkg@1.2.3` (npm)"
+          },
+          {
+            "level": "warn",
+            "code": "legacy-model-id",
+            "message": "references/migration.md line 21: model ID 'gemini-omni-flash-preview' is retired by google on 2026-10-22; if this text calls the model, use gemini-omni-1.2-flash (the vendor's replacement; check it is still served)"
+          },
+          {
+            "level": "warn",
+            "code": "legacy-model-id",
+            "message": "references/migration.md line 53: model ID 'gemini-2.0-flash' is retired by google on 2026-06-01; if this text calls the model, use gemini-3.6-flash (the vendor's replacement; check it is still served)"
+          },
+          {
+            "level": "warn",
+            "code": "legacy-model-id",
+            "message": "references/migration.md line 54: model ID 'gemini-2.0-flash-lite' is retired by google on 2026-06-01; if this text calls the model, use gemini-3.1-flash-lite (the vendor's replacement; check it is still served)"
+          },
+          {
+            "level": "warn",
+            "code": "legacy-model-id",
+            "message": "references/migration.md line 71: model ID 'gemini-2.0-flash-live-001' is retired by google on 2025-12-09; if this text calls the model, use gemini-3.8-live (the vendor's replacement; check it is still served)"
+          }
+        ]
+      },
+      {
+        "name": "gemini-live-api-dev",
+        "manifest_status": null,
+        "path": "/tmp/task5/google-gemini__gemini-skills/skills/gemini-live-api-dev",
+        "relpath": "skills/gemini-live-api-dev",
+        "nested_in": null,
+        "state": "warn",
+        "error": null,
+        "disable_model_invocation": false,
+        "content_sha256": "00f63eafd2ca15b07421a0e744d37bd602463c08d1acafa7930f3a4d583b590f",
+        "skill_sha256": "5271fa8fbced47fdfbbfb6b587981a9ee3c56712b1df50c81f925f436676fb66",
+        "dokimi_version": "0.2.0",
+        "duplicate_of": null,
+        "listing_chars": 502,
+        "listing": {
+          "description": "Use this skill when building real-time, bidirectional streaming applications with the Gemini Live API, or migrating legacy Live models (2.0/2.5/3.1) to Gemini 3.8 Live. Covers WebSocket-based audio/video/text streaming, voice activity detection (VAD), background reasoning (extended thinking), asynchronous function calling, session management, ephemeral tokens, live transcription, and live translation. SDKs covered - google-genai (Python), @google/genai (JavaScript/TypeScript).",
+          "source": "frontmatter",
+          "description_chars": 481,
+          "listing_chars": 500
+        },
+        "listing_name": "gemini-live-api-dev",
+        "ignored": [],
+        "findings": [
+          {
+            "level": "warn",
+            "code": "install-unpinned",
+            "message": "2 installs name no version (pip google-genai, npm @google/genai); pin each as `pkg==1.2.3` (pip) or `pkg@1.2.3` (npm)"
+          },
+          {
+            "level": "warn",
+            "code": "legacy-model-id",
+            "message": "SKILL.md line 38: model ID 'gemini-live-2.5-flash-preview' is retired by google on 2025-12-09; if this text calls the model, use gemini-3.8-live (the vendor's replacement; check it is still served)"
+          },
+          {
+            "level": "warn",
+            "code": "legacy-model-id",
+            "message": "SKILL.md line 38: model ID 'gemini-2.0-flash-live-001' is retired by google on 2025-12-09; if this text calls the model, use gemini-3.8-live (the vendor's replacement; check it is still served)"
+          },
+          {
+            "level": "warn",
+            "code": "legacy-model-id",
+            "message": "references/migration.md line 22: model ID 'gemini-live-2.5-flash-preview' is retired by google on 2025-12-09; if this text calls the model, use gemini-3.8-live (the vendor's replacement; check it is still served)"
+          },
+          {
+            "level": "warn",
+            "code": "legacy-model-id",
+            "message": "references/migration.md line 22: model ID 'gemini-2.0-flash-live-001' is retired by google on 2025-12-09; if this text calls the model, use gemini-3.8-live (the vendor's replacement; check it is still served)"
+          }
+        ]
+      },
+      {
+        "name": "gemini-omni-flash-api",
+        "manifest_status": null,
+        "path": "/tmp/task5/google-gemini__gemini-skills/skills/gemini-omni-flash-api",
+        "relpath": "skills/gemini-omni-flash-api",
+        "nested_in": null,
+        "state": "warn",
+        "error": null,
+        "disable_model_invocation": false,
+        "content_sha256": "731dc8622cbeb730d8f6f6739a919d62b2a035e90fccec5bdc921672dc1bf8c2",
+        "skill_sha256": "51aade4d9528942ffeb0f94c946f09f1013cb32979e52034d6ccc4d5aac11172",
+        "dokimi_version": "0.2.0",
+        "duplicate_of": null,
+        "listing_chars": 501,
+        "listing": {
+          "description": "Use this skill for generative video editing, text-to-video, image- and video-referenced video generation, first-frame-to-video, first-and-last-frame transitions, and video extensions using Gemini Omni 1.2 Flash (gemini-omni-1.2-flash) via the official google-genai SDK. Includes workflows for pre-processing/optimizing high-resolution or long source videos with ffmpeg, stripping audio for full sound regeneration, and handling turn-by-turn video editing and parallel execution.",
+          "source": "frontmatter",
+          "description_chars": 478,
+          "listing_chars": 499
+        },
+        "listing_name": "gemini-omni-flash-api",
+        "ignored": [],
+        "findings": [
+          {
+            "level": "warn",
+            "code": "body-too-large",
+            "message": "SKILL.md body is 407 lines and about 6218 tokens (characters / 4); the limit is 500 lines or 5000 tokens. Move the detail into bundled files."
+          },
+          {
+            "level": "warn",
+            "code": "install-unpinned",
+            "message": "1 install name no version (pip google-genai); pin each as `pkg==1.2.3` (pip) or `pkg@1.2.3` (npm)"
+          },
+          {
+            "level": "note",
+            "code": "script-lint",
+            "message": "bundled-script lint: ruff 7 (S603 x4, S607 x3)"
+          }
+        ]
+      }
+    ],
+    "tasks": [],
+    "rates": {
+      "repos": 1,
+      "skills": 4,
+      "states": {
+        "ok": {
+          "skills": 0,
+          "rate": 0.0,
+          "repo_rate": 0.0
+        },
+        "warn": {
+          "skills": 4,
+          "rate": 1.0,
+          "repo_rate": 1.0
+        },
+        "error": {
+          "skills": 0,
+          "rate": 0.0,
+          "repo_rate": 0.0
+        },
+        "skipped": {
+          "skills": 0,
+          "rate": 0.0,
+          "repo_rate": 0.0
+        },
+        "not_checked": {
+          "skills": 0,
+          "rate": 0.0,
+          "repo_rate": 0.0
+        }
+      },
+      "codes": {
+        "body-too-large": {
+          "skills": 2,
+          "rate": 0.5,
+          "repo_rate": 0.5
+        },
+        "install-unpinned": {
+          "skills": 3,
+          "rate": 0.75,
+          "repo_rate": 0.75
+        },
+        "legacy-model-id": {
+          "skills": 2,
+          "rate": 0.5,
+          "repo_rate": 0.5
+        },
+        "pipe-to-shell": {
+          "skills": 1,
+          "rate": 0.25,
+          "repo_rate": 0.25
+        },
+        "script-lint": {
+          "skills": 1,
+          "rate": 0.25,
+          "repo_rate": 0.25
+        }
+      }
+    },
+    "listing": {
+      "chars": 1725
+    },
+    "granularity": {
+      "hints_only": true,
+      "skills": 4,
+      "thresholds": {
+        "description_cosine_strong": 0.4,
+        "description_cosine_min": 0.2,
+        "trigger_vocab_jaccard_min": 0.15,
+        "trigger_jaccard_min": 0.6,
+        "trigger_min_words": 3,
+        "body_shingle_words": 8,
+        "body_jaccard_min": 0.15,
+        "section_min_words": 40,
+        "section_jaccard_min": 0.5,
+        "section_link_cosine": 0.1,
+        "code_min_lines": 3,
+        "code_shingle_tokens": 4,
+        "code_jaccard_min": 0.6,
+        "long_body_chars": 12000,
+        "disjoint_when_min": 3,
+        "split_min_signals": 2,
+        "merge_min_signals": 1
+      },
+      "merge": [],
+      "split": [],
+      "next": null
+    }
+  }
+}

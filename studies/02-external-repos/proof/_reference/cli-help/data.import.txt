@@ -1,0 +1,9 @@
+usage: dokimi data import [-h] {docling} ...
+
+positional arguments:
+  {docling}
+    docling   Convert PDF/Office/HTML/scans to Markdown via Docling (ocr
+              extra) [free]
+
+options:
+  -h, --help  show this help message and exit

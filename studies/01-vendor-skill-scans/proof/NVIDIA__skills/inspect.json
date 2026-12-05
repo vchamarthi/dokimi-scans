@@ -1,0 +1,1787 @@
+{
+  "schema_version": "cli_output.v1",
+  "kind": "repo inspect",
+  "run_id": "20261202T220724Z-dfedd296",
+  "status": "complete",
+  "verdict": null,
+  "reason": null,
+  "error": null,
+  "summary": {
+    "dokimi_version": "0.2.0"
+  },
+  "subjects": [],
+  "artifacts": null,
+  "cost": {
+    "spent_usd": 0.0,
+    "cap_usd": null,
+    "remaining_usd": null,
+    "estimate_kind": null,
+    "calls": 0,
+    "priced": null
+  },
+  "limits": [],
+  "next": [
+    {
+      "argv": [
+        "dokimi",
+        "repo",
+        "budget",
+        "/tmp/task5/NVIDIA__skills"
+      ],
+      "why": "Count the characters of guidance this source loads at the start of a session.",
+      "spends": false,
+      "est_usd": 0,
+      "kind": "sequence"
+    }
+  ],
+  "data": {
+    "schema_version": "repo_environment.v1",
+    "run_id": "20261202T220724Z-dfedd296",
+    "dokimi_version": "0.2.0",
+    "repo": {
+      "tree": "/tmp/task5/NVIDIA__skills",
+      "sha": null
+    },
+    "instructions": [
+      {
+        "path": "plugins/nvidia-tao-toolkit/AGENTS.md",
+        "harnesses": [
+          "codex",
+          "github-copilot",
+          "cursor",
+          "windsurf",
+          "cline",
+          "generic"
+        ],
+        "scope": "path-specific",
+        "activation": "path-scoped",
+        "directory": "plugins/nvidia-tao-toolkit",
+        "mode": null,
+        "legacy": false,
+        "local_private": false,
+        "size_bytes": 10847,
+        "notes": []
+      },
+      {
+        "path": "skills/dicom-metadata-extract/AGENTS.md",
+        "harnesses": [
+          "codex",
+          "github-copilot",
+          "cursor",
+          "windsurf",
+          "cline",
+          "generic"
+        ],
+        "scope": "path-specific",
+        "activation": "path-scoped",
+        "directory": "skills/dicom-metadata-extract",
+        "mode": null,
+        "legacy": false,
+        "local_private": false,
+        "size_bytes": 508,
+        "notes": []
+      }
+    ],
+    "checks": [
+      {
+        "ecosystem": "cmake",
+        "kind": "build",
+        "basis": "toolchain",
+        "directory": ".",
+        "evidence": "skills/cccl/evals/files/cccl-host-compiler-include/code/CMakeLists.txt",
+        "name": null
+      },
+      {
+        "ecosystem": "make",
+        "kind": "build",
+        "basis": "declared",
+        "directory": "skills/nsight-port-cpu-to-gpu/evals/files/advection",
+        "evidence": "skills/nsight-port-cpu-to-gpu/evals/files/advection/Makefile",
+        "name": "all"
+      },
+      {
+        "ecosystem": "python",
+        "kind": "build",
+        "basis": "declared",
+        "directory": "skills/warp-compile-time-optimizer/evals/files/c01_particle_preprocessing",
+        "evidence": "skills/warp-compile-time-optimizer/evals/files/c01_particle_preprocessing/pyproject.toml",
+        "name": "build-system"
+      },
+      {
+        "ecosystem": "python",
+        "kind": "build",
+        "basis": "declared",
+        "directory": "skills/warp-compile-time-optimizer/evals/files/c04_batch_signals",
+        "evidence": "skills/warp-compile-time-optimizer/evals/files/c04_batch_signals/pyproject.toml",
+        "name": "build-system"
+      },
+      {
+        "ecosystem": "python",
+        "kind": "build",
+        "basis": "declared",
+        "directory": "skills/warp-compile-time-optimizer/evals/files/g01_pde_stepper",
+        "evidence": "skills/warp-compile-time-optimizer/evals/files/g01_pde_stepper/pyproject.toml",
+        "name": "build-system"
+      },
+      {
+        "ecosystem": "python",
+        "kind": "build",
+        "basis": "declared",
+        "directory": "skills/warp-compile-time-optimizer/evals/files/g02_stencil_bank",
+        "evidence": "skills/warp-compile-time-optimizer/evals/files/g02_stencil_bank/pyproject.toml",
+        "name": "build-system"
+      },
+      {
+        "ecosystem": "python",
+        "kind": "build",
+        "basis": "declared",
+        "directory": "skills/warp-compile-time-optimizer/evals/files/g04_image_pyramid",
+        "evidence": "skills/warp-compile-time-optimizer/evals/files/g04_image_pyramid/pyproject.toml",
+        "name": "build-system"
+      },
+      {
+        "ecosystem": "python",
+        "kind": "build",
+        "basis": "declared",
+        "directory": "skills/warp-compile-time-optimizer/evals/files/g06_gpu_analytics",
+        "evidence": "skills/warp-compile-time-optimizer/evals/files/g06_gpu_analytics/pyproject.toml",
+        "name": "build-system"
+      },
+      {
+        "ecosystem": "python",
+        "kind": "build",
+        "basis": "declared",
+        "directory": "skills/warp-compile-time-optimizer/evals/files/g08_tile_projection",
+        "evidence": "skills/warp-compile-time-optimizer/evals/files/g08_tile_projection/pyproject.toml",
+        "name": "build-system"
+      },
+      {
+        "ecosystem": "python",
+        "kind": "build",
+        "basis": "declared",
+        "directory": "skills/warp-compile-time-optimizer/evals/files/g09_mixed_precision",
+        "evidence": "skills/warp-compile-time-optimizer/evals/files/g09_mixed_precision/pyproject.toml",
+        "name": "build-system"
+      },
+      {
+        "ecosystem": "python",
+        "kind": "build",
+        "basis": "declared",
+        "directory": "skills/warp-compile-time-optimizer/evals/files/g10_shared_solver",
+        "evidence": "skills/warp-compile-time-optimizer/evals/files/g10_shared_solver/pyproject.toml",
+        "name": "build-system"
+      },
+      {
+        "ecosystem": "python",
+        "kind": "build",
+        "basis": "declared",
+        "directory": "skills/warp-compile-time-optimizer/evals/files/g11_stage_pipeline",
+        "evidence": "skills/warp-compile-time-optimizer/evals/files/g11_stage_pipeline/pyproject.toml",
+        "name": "build-system"
+      },
+      {
+        "ecosystem": "python",
+        "kind": "build",
+        "basis": "declared",
+        "directory": "skills/warp-compile-time-optimizer/evals/files/g12_dense_stage",
+        "evidence": "skills/warp-compile-time-optimizer/evals/files/g12_dense_stage/pyproject.toml",
+        "name": "build-system"
+      }
+    ],
+    "capabilities": [
+      {
+        "path": ".claude-plugin/marketplace.json",
+        "kind": "plugin",
+        "harness": "claude-code",
+        "risk": "medium",
+        "note": null
+      }
+    ],
+    "scripts": [],
+    "hook_risks": [],
+    "files": {
+      "files": 9870,
+      "bytes": 114147792,
+      "generated": {
+        "files": 123,
+        "bytes": 390235
+      },
+      "minified": [],
+      "test_files": 210,
+      "large_threshold_bytes": 100000,
+      "large": [
+        {
+          "path": "skills/cute-dsl-deprecation-migration/evals/files/4_9_PUBLIC_FUNCTIONS.md",
+          "bytes": 1619011
+        },
+        {
+          "path": "skills/cute-dsl-deprecation-migration/evals/files/4_8_PUBLIC_FUNCTIONS.md",
+          "bytes": 1615930
+        },
+        {
+          "path": "skills/cute-dsl-deprecation-migration/evals/files/4_7_PUBLIC_FUNCTIONS.md",
+          "bytes": 1414863
+        },
+        {
+          "path": "benchmarks.json",
+          "bytes": 1401516
+        },
+        {
+          "path": "plugins/nvidia-skills/scripts/lib/compass/routers/wsp/index.dat",
+          "bytes": 1141852
+        },
+        {
+          "path": "skills/tilegym-monkey-patch-kernels-to-transformers/references/workflow-diagram.png",
+          "bytes": 1114199
+        },
+        {
+          "path": "skills/cute-dsl-deprecation-migration/evals/files/4_5_PUBLIC_FUNCTIONS.md",
+          "bytes": 605665
+        },
+        {
+          "path": "plugins/nvidia-skills/scripts/data/gate-index.json.gz",
+          "bytes": 543461
+        },
+        {
+          "path": "skills/bionemo-proteinmpnn-nim/evals/files/1R42.pdb",
+          "bytes": 504711
+        },
+        {
+          "path": "skills/bionemo-proteinmpnn-nim/evals/harbor/proteinmpnn-local-design/environment/input/1R42.pdb",
+          "bytes": 504711
+        },
+        {
+          "path": "skills/cute-dsl-deprecation-migration/evals/grader.py",
+          "bytes": 496154
+        },
+        {
+          "path": ".github/scripts/marketplace/metadata.json",
+          "bytes": 447064
+        },
+        {
+          "path": "plugins/nvidia-skills/scripts/lib/compass/routers/embed/table.dat",
+          "bytes": 438548
+        },
+        {
+          "path": "plugins/nvidia-skills/docs/figures/skill-finder-overview.png",
+          "bytes": 411475
+        },
+        {
+          "path": "plugins/nvidia-tao-toolkit/plugin.oms.sig",
+          "bytes": 369649
+        },
+        {
+          "path": "skills/nemo-gym-analyzing-results/evals/files/diag/rollouts.jsonl",
+          "bytes": 298857
+        },
+        {
+          "path": "plugins/nvidia-skills/docs/figures/skill-finder-per-prompt.png",
+          "bytes": 291308
+        },
+        {
+          "path": "plugins/nvidia-nvflare/regression-evals.json",
+          "bytes": 283219
+        },
+        {
+          "path": "plugins/nvidia-tao-toolkit/skills/tao-finetune-cosmos-reason/scripts/cosmos_workflow.py",
+          "bytes": 274668
+        },
+        {
+          "path": "skills/tao-finetune-cosmos-reason/scripts/cosmos_workflow.py",
+          "bytes": 274668
+        },
+        {
+          "path": "skills/bionemo-diffdock-nim/evals/files/protein.pdb",
+          "bytes": 252720
+        },
+        {
+          "path": "skills/bionemo-drug-discovery-pipeline/evals/files/egfr.pdb",
+          "bytes": 252720
+        },
+        {
+          "path": "plugins/nvidia-skills/docs/figures/skill-finder-share-card.png",
+          "bytes": 236430
+        },
+        {
+          "path": "plugins/nvidia-skills/docs/figures/skill-finder-boundary.png",
+          "bytes": 217102
+        },
+        {
+          "path": "skills/nim-select/tests/test_nimselect.py",
+          "bytes": 213160
+        },
+        {
+          "path": "plugins/nvidia-tao-toolkit/evals/evals.json",
+          "bytes": 208513
+        },
+        {
+          "path": "plugins/nvidia-nvflare/skills/nvflare-autofl/scripts/run_job_campaign.py",
+          "bytes": 192680
+        },
+        {
+          "path": "skills/nvflare-autofl/scripts/run_job_campaign.py",
+          "bytes": 192680
+        },
+        {
+          "path": "skills/tao-run-deft-object-detection/scripts/tests/test_state_machine.sh",
+          "bytes": 182429
+        },
+        {
+          "path": "skills/bionemo-rfd4-proteina-nim/assets/requests/16_ppi_binder.json",
+          "bytes": 180955
+        },
+        {
+          "path": "plugins/nvidia-tao-toolkit/catalog/automl_support.json",
+          "bytes": 179122
+        },
+        {
+          "path": "skills/nim-tune/tests/test_run_campaign.py",
+          "bytes": 179051
+        },
+        {
+          "path": "skills/nim-select/scripts/nimselect.py",
+          "bytes": 163956
+        },
+        {
+          "path": "skills/nim-smoke-check/scripts/model_features.json",
+          "bytes": 154372
+        },
+        {
+          "path": "versions.json",
+          "bytes": 153503
+        },
+        {
+          "path": "skills/nvalchemi-toolkit/evals/evals.json",
+          "bytes": 147565
+        },
+        {
+          "path": "plugins/nvidia-tao-toolkit/skills/tao-run-deft-pas/scripts/audit_deft_run.py",
+          "bytes": 145712
+        },
+        {
+          "path": "skills/tao-run-deft-pas/scripts/audit_deft_run.py",
+          "bytes": 145712
+        },
+        {
+          "path": "skills/nim-tune/scripts/run_campaign.py",
+          "bytes": 142163
+        },
+        {
+          "path": "plugins/nvidia-tao-toolkit/skills/tao-train-sparse4d/schemas/inference.schema.json",
+          "bytes": 139876
+        },
+        {
+          "path": "skills/tao-train-sparse4d/schemas/inference.schema.json",
+          "bytes": 139876
+        },
+        {
+          "path": "plugins/nvidia-tao-toolkit/skills/tao-train-sparse4d/schemas/evaluate.schema.json",
+          "bytes": 139386
+        },
+        {
+          "path": "skills/tao-train-sparse4d/schemas/evaluate.schema.json",
+          "bytes": 139386
+        },
+        {
+          "path": "plugins/nvidia-tao-toolkit/skills/tao-train-sparse4d/schemas/export.schema.json",
+          "bytes": 138965
+        },
+        {
+          "path": "skills/tao-train-sparse4d/schemas/export.schema.json",
+          "bytes": 138965
+        },
+        {
+          "path": "plugins/nvidia-tao-toolkit/skills/tao-train-sparse4d/schemas/quantize.schema.json",
+          "bytes": 135419
+        },
+        {
+          "path": "skills/tao-train-sparse4d/schemas/quantize.schema.json",
+          "bytes": 135419
+        },
+        {
+          "path": "plugins/nvidia-tao-toolkit/skills/tao-train-sparse4d/schemas/train.schema.json",
+          "bytes": 135413
+        },
+        {
+          "path": "skills/tao-train-sparse4d/schemas/train.schema.json",
+          "bytes": 135413
+        },
+        {
+          "path": "skills/nemo-gym-analyzing-results/evals/files/candfail/rollouts_failures.jsonl",
+          "bytes": 129333
+        },
+        {
+          "path": "skills/deepstream-generate-pipeline/data/data.csv",
+          "bytes": 125172
+        },
+        {
+          "path": "skills/nim-smoke-check/scripts/nsc_checks.py",
+          "bytes": 122809
+        },
+        {
+          "path": "skills/nim-smoke-check/tests/test_nsc_checks.py",
+          "bytes": 118527
+        },
+        {
+          "path": "skills/omniverse-cad-to-simready/references/preflight/scripts/preflight.py",
+          "bytes": 117577
+        },
+        {
+          "path": "skills/fastgen-develop/evals/files/inference_text_tests.py.txt",
+          "bytes": 116495
+        },
+        {
+          "path": "skills/omniverse-usd-performance-tuning/references/usd-structure-assessment/scripts/structure_assessment.py",
+          "bytes": 114896
+        },
+        {
+          "path": "plugins/nvidia-skills/scripts/lib/compass/routers/embed/vocab.dat",
+          "bytes": 111775
+        },
+        {
+          "path": "skills/nemo-gym-analyzing-results/evals/files/trunc/rollouts_aggregate_metrics.json",
+          "bytes": 110230
+        },
+        {
+          "path": "skills/nemo-gym-analyzing-results/evals/files/base/rollouts_aggregate_metrics.json",
+          "bytes": 109638
+        },
+        {
+          "path": "plugins/nvidia-tao-toolkit/skills/tao-train-foundation-stereo/schemas/gen_trt_engine.schema.json",
+          "bytes": 109561
+        },
+        {
+          "path": "skills/tao-train-foundation-stereo/schemas/gen_trt_engine.schema.json",
+          "bytes": 109561
+        },
+        {
+          "path": "plugins/nvidia-tao-toolkit/skills/tao-train-depth-anything-v2/schemas/gen_trt_engine.schema.json",
+          "bytes": 109557
+        },
+        {
+          "path": "skills/tao-train-depth-anything-v2/schemas/gen_trt_engine.schema.json",
+          "bytes": 109557
+        },
+        {
+          "path": "skills/nim-select/tests/test_listing.py",
+          "bytes": 109238
+        },
+        {
+          "path": "skills/nemo-gym-analyzing-results/evals/files/base_zero/rollouts_failures.jsonl",
+          "bytes": 108890
+        },
+        {
+          "path": "skills/nemo-gym-reward-profiling/evals/files/math_run/math_rollouts.jsonl",
+          "bytes": 108505
+        },
+        {
+          "path": "skills/nemo-gym-analyzing-results/evals/files/base_zero/rollouts_aggregate_metrics.json",
+          "bytes": 108037
+        },
+        {
+          "path": "plugins/nvidia-tao-toolkit/skills/tao-train-foundation-stereo/schemas/export.schema.json",
+          "bytes": 107660
+        },
+        {
+          "path": "skills/tao-train-foundation-stereo/schemas/export.schema.json",
+          "bytes": 107660
+        },
+        {
+          "path": "plugins/nvidia-tao-toolkit/skills/tao-train-depth-anything-v2/schemas/export.schema.json",
+          "bytes": 107656
+        },
+        {
+          "path": "skills/tao-train-depth-anything-v2/schemas/export.schema.json",
+          "bytes": 107656
+        },
+        {
+          "path": "plugins/nvidia-tao-toolkit/skills/tao-train-foundation-stereo/schemas/inference.schema.json",
+          "bytes": 107441
+        },
+        {
+          "path": "skills/tao-train-foundation-stereo/schemas/inference.schema.json",
+          "bytes": 107441
+        },
+        {
+          "path": "plugins/nvidia-tao-toolkit/skills/tao-train-depth-anything-v2/schemas/inference.schema.json",
+          "bytes": 107437
+        },
+        {
+          "path": "skills/tao-train-depth-anything-v2/schemas/inference.schema.json",
+          "bytes": 107437
+        },
+        {
+          "path": "plugins/nvidia-tao-toolkit/skills/tao-train-foundation-stereo/schemas/evaluate.schema.json",
+          "bytes": 106996
+        },
+        {
+          "path": "skills/tao-train-foundation-stereo/schemas/evaluate.schema.json",
+          "bytes": 106996
+        },
+        {
+          "path": "plugins/nvidia-tao-toolkit/skills/tao-train-depth-anything-v2/schemas/evaluate.schema.json",
+          "bytes": 106992
+        },
+        {
+          "path": "skills/tao-train-depth-anything-v2/schemas/evaluate.schema.json",
+          "bytes": 106992
+        },
+        {
+          "path": "plugins/nvidia-skills/scripts/data/corpus.json.gz",
+          "bytes": 105820
+        },
+        {
+          "path": "plugins/nvidia-tao-toolkit/skills/tao-train-foundation-stereo/schemas/quantize.schema.json",
+          "bytes": 103806
+        },
+        {
+          "path": "skills/tao-train-foundation-stereo/schemas/quantize.schema.json",
+          "bytes": 103806
+        },
+        {
+          "path": "plugins/nvidia-tao-toolkit/skills/tao-train-depth-anything-v2/schemas/quantize.schema.json",
+          "bytes": 103802
+        },
+        {
+          "path": "skills/tao-train-depth-anything-v2/schemas/quantize.schema.json",
+          "bytes": 103802
+        },
+        {
+          "path": "plugins/nvidia-tao-toolkit/skills/tao-train-foundation-stereo/schemas/train.schema.json",
+          "bytes": 103800
+        },
+        {
+          "path": "skills/tao-train-foundation-stereo/schemas/train.schema.json",
+          "bytes": 103800
+        },
+        {
+          "path": "plugins/nvidia-tao-toolkit/skills/tao-train-depth-anything-v2/schemas/train.schema.json",
+          "bytes": 103796
+        },
+        {
+          "path": "skills/tao-train-depth-anything-v2/schemas/train.schema.json",
+          "bytes": 103796
+        },
+        {
+          "path": ".github/scripts/marketplace/generate-skill-metadata.py",
+          "bytes": 103607
+        },
+        {
+          "path": "plugins/nvidia-doca/plugin.oms.sig",
+          "bytes": 102097
+        },
+        {
+          "path": "plugins/nvidia-tao-toolkit/skills/tao-train-fast-foundation-stereo/schemas/train.schema.json",
+          "bytes": 101587
+        },
+        {
+          "path": "skills/tao-train-fast-foundation-stereo/schemas/train.schema.json",
+          "bytes": 101587
+        }
+      ]
+    },
+    "findings": [
+      {
+        "id": "checks.lint.missing",
+        "rule": "checks.lint.missing",
+        "severity": "warning",
+        "confidence": "medium",
+        "stages": [
+          "verify"
+        ],
+        "path": null,
+        "why": "no lint script, target, config or pre-commit hook found"
+      },
+      {
+        "id": "checks.test.runner-unknown",
+        "rule": "checks.test.runner-unknown",
+        "severity": "warning",
+        "confidence": "low",
+        "stages": [
+          "verify"
+        ],
+        "path": null,
+        "why": "210 test files found but no runner is known"
+      },
+      {
+        "id": "instructions.missing",
+        "rule": "instructions.missing",
+        "severity": "warning",
+        "confidence": "high",
+        "stages": [
+          "orient",
+          "navigate"
+        ],
+        "path": null,
+        "why": "no AGENTS.md, CLAUDE.md, GEMINI.md, .github/copilot-instructions.md or other root instruction file"
+      },
+      {
+        "id": "checks.typecheck.missing",
+        "rule": "checks.typecheck.missing",
+        "severity": "info",
+        "confidence": "low",
+        "stages": [
+          "verify"
+        ],
+        "path": null,
+        "why": "python code, no type-check script or config found"
+      },
+      {
+        "id": "files.large:.github/scripts/marketplace/generate-skill-metadata.py",
+        "rule": "files.large",
+        "severity": "info",
+        "confidence": "high",
+        "stages": [
+          "navigate",
+          "edit"
+        ],
+        "path": ".github/scripts/marketplace/generate-skill-metadata.py",
+        "why": "103607 bytes"
+      },
+      {
+        "id": "files.large:.github/scripts/marketplace/metadata.json",
+        "rule": "files.large",
+        "severity": "info",
+        "confidence": "high",
+        "stages": [
+          "navigate",
+          "edit"
+        ],
+        "path": ".github/scripts/marketplace/metadata.json",
+        "why": "447064 bytes"
+      },
+      {
+        "id": "files.large:benchmarks.json",
+        "rule": "files.large",
+        "severity": "info",
+        "confidence": "high",
+        "stages": [
+          "navigate",
+          "edit"
+        ],
+        "path": "benchmarks.json",
+        "why": "1401516 bytes"
+      },
+      {
+        "id": "files.large:plugins/nvidia-doca/plugin.oms.sig",
+        "rule": "files.large",
+        "severity": "info",
+        "confidence": "high",
+        "stages": [
+          "navigate",
+          "edit"
+        ],
+        "path": "plugins/nvidia-doca/plugin.oms.sig",
+        "why": "102097 bytes"
+      },
+      {
+        "id": "files.large:plugins/nvidia-nvflare/regression-evals.json",
+        "rule": "files.large",
+        "severity": "info",
+        "confidence": "high",
+        "stages": [
+          "navigate",
+          "edit"
+        ],
+        "path": "plugins/nvidia-nvflare/regression-evals.json",
+        "why": "283219 bytes"
+      },
+      {
+        "id": "files.large:plugins/nvidia-nvflare/skills/nvflare-autofl/scripts/run_job_campaign.py",
+        "rule": "files.large",
+        "severity": "info",
+        "confidence": "high",
+        "stages": [
+          "navigate",
+          "edit"
+        ],
+        "path": "plugins/nvidia-nvflare/skills/nvflare-autofl/scripts/run_job_campaign.py",
+        "why": "192680 bytes"
+      },
+      {
+        "id": "files.large:plugins/nvidia-skills/docs/figures/skill-finder-boundary.png",
+        "rule": "files.large",
+        "severity": "info",
+        "confidence": "high",
+        "stages": [
+          "navigate",
+          "edit"
+        ],
+        "path": "plugins/nvidia-skills/docs/figures/skill-finder-boundary.png",
+        "why": "217102 bytes"
+      },
+      {
+        "id": "files.large:plugins/nvidia-skills/docs/figures/skill-finder-overview.png",
+        "rule": "files.large",
+        "severity": "info",
+        "confidence": "high",
+        "stages": [
+          "navigate",
+          "edit"
+        ],
+        "path": "plugins/nvidia-skills/docs/figures/skill-finder-overview.png",
+        "why": "411475 bytes"
+      },
+      {
+        "id": "files.large:plugins/nvidia-skills/docs/figures/skill-finder-per-prompt.png",
+        "rule": "files.large",
+        "severity": "info",
+        "confidence": "high",
+        "stages": [
+          "navigate",
+          "edit"
+        ],
+        "path": "plugins/nvidia-skills/docs/figures/skill-finder-per-prompt.png",
+        "why": "291308 bytes"
+      },
+      {
+        "id": "files.large:plugins/nvidia-skills/docs/figures/skill-finder-share-card.png",
+        "rule": "files.large",
+        "severity": "info",
+        "confidence": "high",
+        "stages": [
+          "navigate",
+          "edit"
+        ],
+        "path": "plugins/nvidia-skills/docs/figures/skill-finder-share-card.png",
+        "why": "236430 bytes"
+      },
+      {
+        "id": "files.large:plugins/nvidia-skills/scripts/data/corpus.json.gz",
+        "rule": "files.large",
+        "severity": "info",
+        "confidence": "high",
+        "stages": [
+          "navigate",
+          "edit"
+        ],
+        "path": "plugins/nvidia-skills/scripts/data/corpus.json.gz",
+        "why": "105820 bytes"
+      },
+      {
+        "id": "files.large:plugins/nvidia-skills/scripts/data/gate-index.json.gz",
+        "rule": "files.large",
+        "severity": "info",
+        "confidence": "high",
+        "stages": [
+          "navigate",
+          "edit"
+        ],
+        "path": "plugins/nvidia-skills/scripts/data/gate-index.json.gz",
+        "why": "543461 bytes"
+      },
+      {
+        "id": "files.large:plugins/nvidia-skills/scripts/lib/compass/routers/embed/table.dat",
+        "rule": "files.large",
+        "severity": "info",
+        "confidence": "high",
+        "stages": [
+          "navigate",
+          "edit"
+        ],
+        "path": "plugins/nvidia-skills/scripts/lib/compass/routers/embed/table.dat",
+        "why": "438548 bytes"
+      },
+      {
+        "id": "files.large:plugins/nvidia-skills/scripts/lib/compass/routers/embed/vocab.dat",
+        "rule": "files.large",
+        "severity": "info",
+        "confidence": "high",
+        "stages": [
+          "navigate",
+          "edit"
+        ],
+        "path": "plugins/nvidia-skills/scripts/lib/compass/routers/embed/vocab.dat",
+        "why": "111775 bytes"
+      },
+      {
+        "id": "files.large:plugins/nvidia-skills/scripts/lib/compass/routers/wsp/index.dat",
+        "rule": "files.large",
+        "severity": "info",
+        "confidence": "high",
+        "stages": [
+          "navigate",
+          "edit"
+        ],
+        "path": "plugins/nvidia-skills/scripts/lib/compass/routers/wsp/index.dat",
+        "why": "1141852 bytes"
+      },
+      {
+        "id": "files.large:plugins/nvidia-tao-toolkit/catalog/automl_support.json",
+        "rule": "files.large",
+        "severity": "info",
+        "confidence": "high",
+        "stages": [
+          "navigate",
+          "edit"
+        ],
+        "path": "plugins/nvidia-tao-toolkit/catalog/automl_support.json",
+        "why": "179122 bytes"
+      },
+      {
+        "id": "files.large:plugins/nvidia-tao-toolkit/evals/evals.json",
+        "rule": "files.large",
+        "severity": "info",
+        "confidence": "high",
+        "stages": [
+          "navigate",
+          "edit"
+        ],
+        "path": "plugins/nvidia-tao-toolkit/evals/evals.json",
+        "why": "208513 bytes"
+      },
+      {
+        "id": "files.large:plugins/nvidia-tao-toolkit/plugin.oms.sig",
+        "rule": "files.large",
+        "severity": "info",
+        "confidence": "high",
+        "stages": [
+          "navigate",
+          "edit"
+        ],
+        "path": "plugins/nvidia-tao-toolkit/plugin.oms.sig",
+        "why": "369649 bytes"
+      },
+      {
+        "id": "files.large:plugins/nvidia-tao-toolkit/skills/tao-finetune-cosmos-reason/scripts/cosmos_workflow.py",
+        "rule": "files.large",
+        "severity": "info",
+        "confidence": "high",
+        "stages": [
+          "navigate",
+          "edit"
+        ],
+        "path": "plugins/nvidia-tao-toolkit/skills/tao-finetune-cosmos-reason/scripts/cosmos_workflow.py",
+        "why": "274668 bytes"
+      },
+      {
+        "id": "files.large:plugins/nvidia-tao-toolkit/skills/tao-run-deft-pas/scripts/audit_deft_run.py",
+        "rule": "files.large",
+        "severity": "info",
+        "confidence": "high",
+        "stages": [
+          "navigate",
+          "edit"
+        ],
+        "path": "plugins/nvidia-tao-toolkit/skills/tao-run-deft-pas/scripts/audit_deft_run.py",
+        "why": "145712 bytes"
+      },
+      {
+        "id": "files.large:plugins/nvidia-tao-toolkit/skills/tao-train-depth-anything-v2/schemas/evaluate.schema.json",
+        "rule": "files.large",
+        "severity": "info",
+        "confidence": "high",
+        "stages": [
+          "navigate",
+          "edit"
+        ],
+        "path": "plugins/nvidia-tao-toolkit/skills/tao-train-depth-anything-v2/schemas/evaluate.schema.json",
+        "why": "106992 bytes"
+      },
+      {
+        "id": "files.large:plugins/nvidia-tao-toolkit/skills/tao-train-depth-anything-v2/schemas/export.schema.json",
+        "rule": "files.large",
+        "severity": "info",
+        "confidence": "high",
+        "stages": [
+          "navigate",
+          "edit"
+        ],
+        "path": "plugins/nvidia-tao-toolkit/skills/tao-train-depth-anything-v2/schemas/export.schema.json",
+        "why": "107656 bytes"
+      },
+      {
+        "id": "files.large:plugins/nvidia-tao-toolkit/skills/tao-train-depth-anything-v2/schemas/gen_trt_engine.schema.json",
+        "rule": "files.large",
+        "severity": "info",
+        "confidence": "high",
+        "stages": [
+          "navigate",
+          "edit"
+        ],
+        "path": "plugins/nvidia-tao-toolkit/skills/tao-train-depth-anything-v2/schemas/gen_trt_engine.schema.json",
+        "why": "109557 bytes"
+      },
+      {
+        "id": "files.large:plugins/nvidia-tao-toolkit/skills/tao-train-depth-anything-v2/schemas/inference.schema.json",
+        "rule": "files.large",
+        "severity": "info",
+        "confidence": "high",
+        "stages": [
+          "navigate",
+          "edit"
+        ],
+        "path": "plugins/nvidia-tao-toolkit/skills/tao-train-depth-anything-v2/schemas/inference.schema.json",
+        "why": "107437 bytes"
+      },
+      {
+        "id": "files.large:plugins/nvidia-tao-toolkit/skills/tao-train-depth-anything-v2/schemas/quantize.schema.json",
+        "rule": "files.large",
+        "severity": "info",
+        "confidence": "high",
+        "stages": [
+          "navigate",
+          "edit"
+        ],
+        "path": "plugins/nvidia-tao-toolkit/skills/tao-train-depth-anything-v2/schemas/quantize.schema.json",
+        "why": "103802 bytes"
+      },
+      {
+        "id": "files.large:plugins/nvidia-tao-toolkit/skills/tao-train-depth-anything-v2/schemas/train.schema.json",
+        "rule": "files.large",
+        "severity": "info",
+        "confidence": "high",
+        "stages": [
+          "navigate",
+          "edit"
+        ],
+        "path": "plugins/nvidia-tao-toolkit/skills/tao-train-depth-anything-v2/schemas/train.schema.json",
+        "why": "103796 bytes"
+      },
+      {
+        "id": "files.large:plugins/nvidia-tao-toolkit/skills/tao-train-fast-foundation-stereo/schemas/train.schema.json",
+        "rule": "files.large",
+        "severity": "info",
+        "confidence": "high",
+        "stages": [
+          "navigate",
+          "edit"
+        ],
+        "path": "plugins/nvidia-tao-toolkit/skills/tao-train-fast-foundation-stereo/schemas/train.schema.json",
+        "why": "101587 bytes"
+      },
+      {
+        "id": "files.large:plugins/nvidia-tao-toolkit/skills/tao-train-foundation-stereo/schemas/evaluate.schema.json",
+        "rule": "files.large",
+        "severity": "info",
+        "confidence": "high",
+        "stages": [
+          "navigate",
+          "edit"
+        ],
+        "path": "plugins/nvidia-tao-toolkit/skills/tao-train-foundation-stereo/schemas/evaluate.schema.json",
+        "why": "106996 bytes"
+      },
+      {
+        "id": "files.large:plugins/nvidia-tao-toolkit/skills/tao-train-foundation-stereo/schemas/export.schema.json",
+        "rule": "files.large",
+        "severity": "info",
+        "confidence": "high",
+        "stages": [
+          "navigate",
+          "edit"
+        ],
+        "path": "plugins/nvidia-tao-toolkit/skills/tao-train-foundation-stereo/schemas/export.schema.json",
+        "why": "107660 bytes"
+      },
+      {
+        "id": "files.large:plugins/nvidia-tao-toolkit/skills/tao-train-foundation-stereo/schemas/gen_trt_engine.schema.json",
+        "rule": "files.large",
+        "severity": "info",
+        "confidence": "high",
+        "stages": [
+          "navigate",
+          "edit"
+        ],
+        "path": "plugins/nvidia-tao-toolkit/skills/tao-train-foundation-stereo/schemas/gen_trt_engine.schema.json",
+        "why": "109561 bytes"
+      },
+      {
+        "id": "files.large:plugins/nvidia-tao-toolkit/skills/tao-train-foundation-stereo/schemas/inference.schema.json",
+        "rule": "files.large",
+        "severity": "info",
+        "confidence": "high",
+        "stages": [
+          "navigate",
+          "edit"
+        ],
+        "path": "plugins/nvidia-tao-toolkit/skills/tao-train-foundation-stereo/schemas/inference.schema.json",
+        "why": "107441 bytes"
+      },
+      {
+        "id": "files.large:plugins/nvidia-tao-toolkit/skills/tao-train-foundation-stereo/schemas/quantize.schema.json",
+        "rule": "files.large",
+        "severity": "info",
+        "confidence": "high",
+        "stages": [
+          "navigate",
+          "edit"
+        ],
+        "path": "plugins/nvidia-tao-toolkit/skills/tao-train-foundation-stereo/schemas/quantize.schema.json",
+        "why": "103806 bytes"
+      },
+      {
+        "id": "files.large:plugins/nvidia-tao-toolkit/skills/tao-train-foundation-stereo/schemas/train.schema.json",
+        "rule": "files.large",
+        "severity": "info",
+        "confidence": "high",
+        "stages": [
+          "navigate",
+          "edit"
+        ],
+        "path": "plugins/nvidia-tao-toolkit/skills/tao-train-foundation-stereo/schemas/train.schema.json",
+        "why": "103800 bytes"
+      },
+      {
+        "id": "files.large:plugins/nvidia-tao-toolkit/skills/tao-train-sparse4d/schemas/evaluate.schema.json",
+        "rule": "files.large",
+        "severity": "info",
+        "confidence": "high",
+        "stages": [
+          "navigate",
+          "edit"
+        ],
+        "path": "plugins/nvidia-tao-toolkit/skills/tao-train-sparse4d/schemas/evaluate.schema.json",
+        "why": "139386 bytes"
+      },
+      {
+        "id": "files.large:plugins/nvidia-tao-toolkit/skills/tao-train-sparse4d/schemas/export.schema.json",
+        "rule": "files.large",
+        "severity": "info",
+        "confidence": "high",
+        "stages": [
+          "navigate",
+          "edit"
+        ],
+        "path": "plugins/nvidia-tao-toolkit/skills/tao-train-sparse4d/schemas/export.schema.json",
+        "why": "138965 bytes"
+      },
+      {
+        "id": "files.large:plugins/nvidia-tao-toolkit/skills/tao-train-sparse4d/schemas/inference.schema.json",
+        "rule": "files.large",
+        "severity": "info",
+        "confidence": "high",
+        "stages": [
+          "navigate",
+          "edit"
+        ],
+        "path": "plugins/nvidia-tao-toolkit/skills/tao-train-sparse4d/schemas/inference.schema.json",
+        "why": "139876 bytes"
+      },
+      {
+        "id": "files.large:plugins/nvidia-tao-toolkit/skills/tao-train-sparse4d/schemas/quantize.schema.json",
+        "rule": "files.large",
+        "severity": "info",
+        "confidence": "high",
+        "stages": [
+          "navigate",
+          "edit"
+        ],
+        "path": "plugins/nvidia-tao-toolkit/skills/tao-train-sparse4d/schemas/quantize.schema.json",
+        "why": "135419 bytes"
+      },
+      {
+        "id": "files.large:plugins/nvidia-tao-toolkit/skills/tao-train-sparse4d/schemas/train.schema.json",
+        "rule": "files.large",
+        "severity": "info",
+        "confidence": "high",
+        "stages": [
+          "navigate",
+          "edit"
+        ],
+        "path": "plugins/nvidia-tao-toolkit/skills/tao-train-sparse4d/schemas/train.schema.json",
+        "why": "135413 bytes"
+      },
+      {
+        "id": "files.large:skills/bionemo-diffdock-nim/evals/files/protein.pdb",
+        "rule": "files.large",
+        "severity": "info",
+        "confidence": "high",
+        "stages": [
+          "navigate",
+          "edit"
+        ],
+        "path": "skills/bionemo-diffdock-nim/evals/files/protein.pdb",
+        "why": "252720 bytes"
+      },
+      {
+        "id": "files.large:skills/bionemo-drug-discovery-pipeline/evals/files/egfr.pdb",
+        "rule": "files.large",
+        "severity": "info",
+        "confidence": "high",
+        "stages": [
+          "navigate",
+          "edit"
+        ],
+        "path": "skills/bionemo-drug-discovery-pipeline/evals/files/egfr.pdb",
+        "why": "252720 bytes"
+      },
+      {
+        "id": "files.large:skills/bionemo-proteinmpnn-nim/evals/files/1R42.pdb",
+        "rule": "files.large",
+        "severity": "info",
+        "confidence": "high",
+        "stages": [
+          "navigate",
+          "edit"
+        ],
+        "path": "skills/bionemo-proteinmpnn-nim/evals/files/1R42.pdb",
+        "why": "504711 bytes"
+      },
+      {
+        "id": "files.large:skills/bionemo-proteinmpnn-nim/evals/harbor/proteinmpnn-local-design/environment/input/1R42.pdb",
+        "rule": "files.large",
+        "severity": "info",
+        "confidence": "high",
+        "stages": [
+          "navigate",
+          "edit"
+        ],
+        "path": "skills/bionemo-proteinmpnn-nim/evals/harbor/proteinmpnn-local-design/environment/input/1R42.pdb",
+        "why": "504711 bytes"
+      },
+      {
+        "id": "files.large:skills/bionemo-rfd4-proteina-nim/assets/requests/16_ppi_binder.json",
+        "rule": "files.large",
+        "severity": "info",
+        "confidence": "high",
+        "stages": [
+          "navigate",
+          "edit"
+        ],
+        "path": "skills/bionemo-rfd4-proteina-nim/assets/requests/16_ppi_binder.json",
+        "why": "180955 bytes"
+      },
+      {
+        "id": "files.large:skills/cute-dsl-deprecation-migration/evals/files/4_5_PUBLIC_FUNCTIONS.md",
+        "rule": "files.large",
+        "severity": "info",
+        "confidence": "high",
+        "stages": [
+          "navigate",
+          "edit"
+        ],
+        "path": "skills/cute-dsl-deprecation-migration/evals/files/4_5_PUBLIC_FUNCTIONS.md",
+        "why": "605665 bytes"
+      },
+      {
+        "id": "files.large:skills/cute-dsl-deprecation-migration/evals/files/4_7_PUBLIC_FUNCTIONS.md",
+        "rule": "files.large",
+        "severity": "info",
+        "confidence": "high",
+        "stages": [
+          "navigate",
+          "edit"
+        ],
+        "path": "skills/cute-dsl-deprecation-migration/evals/files/4_7_PUBLIC_FUNCTIONS.md",
+        "why": "1414863 bytes"
+      },
+      {
+        "id": "files.large:skills/cute-dsl-deprecation-migration/evals/files/4_8_PUBLIC_FUNCTIONS.md",
+        "rule": "files.large",
+        "severity": "info",
+        "confidence": "high",
+        "stages": [
+          "navigate",
+          "edit"
+        ],
+        "path": "skills/cute-dsl-deprecation-migration/evals/files/4_8_PUBLIC_FUNCTIONS.md",
+        "why": "1615930 bytes"
+      },
+      {
+        "id": "files.large:skills/cute-dsl-deprecation-migration/evals/files/4_9_PUBLIC_FUNCTIONS.md",
+        "rule": "files.large",
+        "severity": "info",
+        "confidence": "high",
+        "stages": [
+          "navigate",
+          "edit"
+        ],
+        "path": "skills/cute-dsl-deprecation-migration/evals/files/4_9_PUBLIC_FUNCTIONS.md",
+        "why": "1619011 bytes"
+      },
+      {
+        "id": "files.large:skills/cute-dsl-deprecation-migration/evals/grader.py",
+        "rule": "files.large",
+        "severity": "info",
+        "confidence": "high",
+        "stages": [
+          "navigate",
+          "edit"
+        ],
+        "path": "skills/cute-dsl-deprecation-migration/evals/grader.py",
+        "why": "496154 bytes"
+      },
+      {
+        "id": "files.large:skills/deepstream-generate-pipeline/data/data.csv",
+        "rule": "files.large",
+        "severity": "info",
+        "confidence": "high",
+        "stages": [
+          "navigate",
+          "edit"
+        ],
+        "path": "skills/deepstream-generate-pipeline/data/data.csv",
+        "why": "125172 bytes"
+      },
+      {
+        "id": "files.large:skills/fastgen-develop/evals/files/inference_text_tests.py.txt",
+        "rule": "files.large",
+        "severity": "info",
+        "confidence": "high",
+        "stages": [
+          "navigate",
+          "edit"
+        ],
+        "path": "skills/fastgen-develop/evals/files/inference_text_tests.py.txt",
+        "why": "116495 bytes"
+      },
+      {
+        "id": "files.large:skills/nemo-gym-analyzing-results/evals/files/base/rollouts_aggregate_metrics.json",
+        "rule": "files.large",
+        "severity": "info",
+        "confidence": "high",
+        "stages": [
+          "navigate",
+          "edit"
+        ],
+        "path": "skills/nemo-gym-analyzing-results/evals/files/base/rollouts_aggregate_metrics.json",
+        "why": "109638 bytes"
+      },
+      {
+        "id": "files.large:skills/nemo-gym-analyzing-results/evals/files/base_zero/rollouts_aggregate_metrics.json",
+        "rule": "files.large",
+        "severity": "info",
+        "confidence": "high",
+        "stages": [
+          "navigate",
+          "edit"
+        ],
+        "path": "skills/nemo-gym-analyzing-results/evals/files/base_zero/rollouts_aggregate_metrics.json",
+        "why": "108037 bytes"
+      },
+      {
+        "id": "files.large:skills/nemo-gym-analyzing-results/evals/files/base_zero/rollouts_failures.jsonl",
+        "rule": "files.large",
+        "severity": "info",
+        "confidence": "high",
+        "stages": [
+          "navigate",
+          "edit"
+        ],
+        "path": "skills/nemo-gym-analyzing-results/evals/files/base_zero/rollouts_failures.jsonl",
+        "why": "108890 bytes"
+      },
+      {
+        "id": "files.large:skills/nemo-gym-analyzing-results/evals/files/candfail/rollouts_failures.jsonl",
+        "rule": "files.large",
+        "severity": "info",
+        "confidence": "high",
+        "stages": [
+          "navigate",
+          "edit"
+        ],
+        "path": "skills/nemo-gym-analyzing-results/evals/files/candfail/rollouts_failures.jsonl",
+        "why": "129333 bytes"
+      },
+      {
+        "id": "files.large:skills/nemo-gym-analyzing-results/evals/files/diag/rollouts.jsonl",
+        "rule": "files.large",
+        "severity": "info",
+        "confidence": "high",
+        "stages": [
+          "navigate",
+          "edit"
+        ],
+        "path": "skills/nemo-gym-analyzing-results/evals/files/diag/rollouts.jsonl",
+        "why": "298857 bytes"
+      },
+      {
+        "id": "files.large:skills/nemo-gym-analyzing-results/evals/files/trunc/rollouts_aggregate_metrics.json",
+        "rule": "files.large",
+        "severity": "info",
+        "confidence": "high",
+        "stages": [
+          "navigate",
+          "edit"
+        ],
+        "path": "skills/nemo-gym-analyzing-results/evals/files/trunc/rollouts_aggregate_metrics.json",
+        "why": "110230 bytes"
+      },
+      {
+        "id": "files.large:skills/nemo-gym-reward-profiling/evals/files/math_run/math_rollouts.jsonl",
+        "rule": "files.large",
+        "severity": "info",
+        "confidence": "high",
+        "stages": [
+          "navigate",
+          "edit"
+        ],
+        "path": "skills/nemo-gym-reward-profiling/evals/files/math_run/math_rollouts.jsonl",
+        "why": "108505 bytes"
+      },
+      {
+        "id": "files.large:skills/nim-select/scripts/nimselect.py",
+        "rule": "files.large",
+        "severity": "info",
+        "confidence": "high",
+        "stages": [
+          "navigate",
+          "edit"
+        ],
+        "path": "skills/nim-select/scripts/nimselect.py",
+        "why": "163956 bytes"
+      },
+      {
+        "id": "files.large:skills/nim-select/tests/test_listing.py",
+        "rule": "files.large",
+        "severity": "info",
+        "confidence": "high",
+        "stages": [
+          "navigate",
+          "edit"
+        ],
+        "path": "skills/nim-select/tests/test_listing.py",
+        "why": "109238 bytes"
+      },
+      {
+        "id": "files.large:skills/nim-select/tests/test_nimselect.py",
+        "rule": "files.large",
+        "severity": "info",
+        "confidence": "high",
+        "stages": [
+          "navigate",
+          "edit"
+        ],
+        "path": "skills/nim-select/tests/test_nimselect.py",
+        "why": "213160 bytes"
+      },
+      {
+        "id": "files.large:skills/nim-smoke-check/scripts/model_features.json",
+        "rule": "files.large",
+        "severity": "info",
+        "confidence": "high",
+        "stages": [
+          "navigate",
+          "edit"
+        ],
+        "path": "skills/nim-smoke-check/scripts/model_features.json",
+        "why": "154372 bytes"
+      },
+      {
+        "id": "files.large:skills/nim-smoke-check/scripts/nsc_checks.py",
+        "rule": "files.large",
+        "severity": "info",
+        "confidence": "high",
+        "stages": [
+          "navigate",
+          "edit"
+        ],
+        "path": "skills/nim-smoke-check/scripts/nsc_checks.py",
+        "why": "122809 bytes"
+      },
+      {
+        "id": "files.large:skills/nim-smoke-check/tests/test_nsc_checks.py",
+        "rule": "files.large",
+        "severity": "info",
+        "confidence": "high",
+        "stages": [
+          "navigate",
+          "edit"
+        ],
+        "path": "skills/nim-smoke-check/tests/test_nsc_checks.py",
+        "why": "118527 bytes"
+      },
+      {
+        "id": "files.large:skills/nim-tune/scripts/run_campaign.py",
+        "rule": "files.large",
+        "severity": "info",
+        "confidence": "high",
+        "stages": [
+          "navigate",
+          "edit"
+        ],
+        "path": "skills/nim-tune/scripts/run_campaign.py",
+        "why": "142163 bytes"
+      },
+      {
+        "id": "files.large:skills/nim-tune/tests/test_run_campaign.py",
+        "rule": "files.large",
+        "severity": "info",
+        "confidence": "high",
+        "stages": [
+          "navigate",
+          "edit"
+        ],
+        "path": "skills/nim-tune/tests/test_run_campaign.py",
+        "why": "179051 bytes"
+      },
+      {
+        "id": "files.large:skills/nvalchemi-toolkit/evals/evals.json",
+        "rule": "files.large",
+        "severity": "info",
+        "confidence": "high",
+        "stages": [
+          "navigate",
+          "edit"
+        ],
+        "path": "skills/nvalchemi-toolkit/evals/evals.json",
+        "why": "147565 bytes"
+      },
+      {
+        "id": "files.large:skills/nvflare-autofl/scripts/run_job_campaign.py",
+        "rule": "files.large",
+        "severity": "info",
+        "confidence": "high",
+        "stages": [
+          "navigate",
+          "edit"
+        ],
+        "path": "skills/nvflare-autofl/scripts/run_job_campaign.py",
+        "why": "192680 bytes"
+      },
+      {
+        "id": "files.large:skills/omniverse-cad-to-simready/references/preflight/scripts/preflight.py",
+        "rule": "files.large",
+        "severity": "info",
+        "confidence": "high",
+        "stages": [
+          "navigate",
+          "edit"
+        ],
+        "path": "skills/omniverse-cad-to-simready/references/preflight/scripts/preflight.py",
+        "why": "117577 bytes"
+      },
+      {
+        "id": "files.large:skills/omniverse-usd-performance-tuning/references/usd-structure-assessment/scripts/structure_assessment.py",
+        "rule": "files.large",
+        "severity": "info",
+        "confidence": "high",
+        "stages": [
+          "navigate",
+          "edit"
+        ],
+        "path": "skills/omniverse-usd-performance-tuning/references/usd-structure-assessment/scripts/structure_assessment.py",
+        "why": "114896 bytes"
+      },
+      {
+        "id": "files.large:skills/tao-finetune-cosmos-reason/scripts/cosmos_workflow.py",
+        "rule": "files.large",
+        "severity": "info",
+        "confidence": "high",
+        "stages": [
+          "navigate",
+          "edit"
+        ],
+        "path": "skills/tao-finetune-cosmos-reason/scripts/cosmos_workflow.py",
+        "why": "274668 bytes"
+      },
+      {
+        "id": "files.large:skills/tao-run-deft-object-detection/scripts/tests/test_state_machine.sh",
+        "rule": "files.large",
+        "severity": "info",
+        "confidence": "high",
+        "stages": [
+          "navigate",
+          "edit"
+        ],
+        "path": "skills/tao-run-deft-object-detection/scripts/tests/test_state_machine.sh",
+        "why": "182429 bytes"
+      },
+      {
+        "id": "files.large:skills/tao-run-deft-pas/scripts/audit_deft_run.py",
+        "rule": "files.large",
+        "severity": "info",
+        "confidence": "high",
+        "stages": [
+          "navigate",
+          "edit"
+        ],
+        "path": "skills/tao-run-deft-pas/scripts/audit_deft_run.py",
+        "why": "145712 bytes"
+      },
+      {
+        "id": "files.large:skills/tao-train-depth-anything-v2/schemas/evaluate.schema.json",
+        "rule": "files.large",
+        "severity": "info",
+        "confidence": "high",
+        "stages": [
+          "navigate",
+          "edit"
+        ],
+        "path": "skills/tao-train-depth-anything-v2/schemas/evaluate.schema.json",
+        "why": "106992 bytes"
+      },
+      {
+        "id": "files.large:skills/tao-train-depth-anything-v2/schemas/export.schema.json",
+        "rule": "files.large",
+        "severity": "info",
+        "confidence": "high",
+        "stages": [
+          "navigate",
+          "edit"
+        ],
+        "path": "skills/tao-train-depth-anything-v2/schemas/export.schema.json",
+        "why": "107656 bytes"
+      },
+      {
+        "id": "files.large:skills/tao-train-depth-anything-v2/schemas/gen_trt_engine.schema.json",
+        "rule": "files.large",
+        "severity": "info",
+        "confidence": "high",
+        "stages": [
+          "navigate",
+          "edit"
+        ],
+        "path": "skills/tao-train-depth-anything-v2/schemas/gen_trt_engine.schema.json",
+        "why": "109557 bytes"
+      },
+      {
+        "id": "files.large:skills/tao-train-depth-anything-v2/schemas/inference.schema.json",
+        "rule": "files.large",
+        "severity": "info",
+        "confidence": "high",
+        "stages": [
+          "navigate",
+          "edit"
+        ],
+        "path": "skills/tao-train-depth-anything-v2/schemas/inference.schema.json",
+        "why": "107437 bytes"
+      },
+      {
+        "id": "files.large:skills/tao-train-depth-anything-v2/schemas/quantize.schema.json",
+        "rule": "files.large",
+        "severity": "info",
+        "confidence": "high",
+        "stages": [
+          "navigate",
+          "edit"
+        ],
+        "path": "skills/tao-train-depth-anything-v2/schemas/quantize.schema.json",
+        "why": "103802 bytes"
+      },
+      {
+        "id": "files.large:skills/tao-train-depth-anything-v2/schemas/train.schema.json",
+        "rule": "files.large",
+        "severity": "info",
+        "confidence": "high",
+        "stages": [
+          "navigate",
+          "edit"
+        ],
+        "path": "skills/tao-train-depth-anything-v2/schemas/train.schema.json",
+        "why": "103796 bytes"
+      },
+      {
+        "id": "files.large:skills/tao-train-fast-foundation-stereo/schemas/train.schema.json",
+        "rule": "files.large",
+        "severity": "info",
+        "confidence": "high",
+        "stages": [
+          "navigate",
+          "edit"
+        ],
+        "path": "skills/tao-train-fast-foundation-stereo/schemas/train.schema.json",
+        "why": "101587 bytes"
+      },
+      {
+        "id": "files.large:skills/tao-train-foundation-stereo/schemas/evaluate.schema.json",
+        "rule": "files.large",
+        "severity": "info",
+        "confidence": "high",
+        "stages": [
+          "navigate",
+          "edit"
+        ],
+        "path": "skills/tao-train-foundation-stereo/schemas/evaluate.schema.json",
+        "why": "106996 bytes"
+      },
+      {
+        "id": "files.large:skills/tao-train-foundation-stereo/schemas/export.schema.json",
+        "rule": "files.large",
+        "severity": "info",
+        "confidence": "high",
+        "stages": [
+          "navigate",
+          "edit"
+        ],
+        "path": "skills/tao-train-foundation-stereo/schemas/export.schema.json",
+        "why": "107660 bytes"
+      },
+      {
+        "id": "files.large:skills/tao-train-foundation-stereo/schemas/gen_trt_engine.schema.json",
+        "rule": "files.large",
+        "severity": "info",
+        "confidence": "high",
+        "stages": [
+          "navigate",
+          "edit"
+        ],
+        "path": "skills/tao-train-foundation-stereo/schemas/gen_trt_engine.schema.json",
+        "why": "109561 bytes"
+      },
+      {
+        "id": "files.large:skills/tao-train-foundation-stereo/schemas/inference.schema.json",
+        "rule": "files.large",
+        "severity": "info",
+        "confidence": "high",
+        "stages": [
+          "navigate",
+          "edit"
+        ],
+        "path": "skills/tao-train-foundation-stereo/schemas/inference.schema.json",
+        "why": "107441 bytes"
+      },
+      {
+        "id": "files.large:skills/tao-train-foundation-stereo/schemas/quantize.schema.json",
+        "rule": "files.large",
+        "severity": "info",
+        "confidence": "high",
+        "stages": [
+          "navigate",
+          "edit"
+        ],
+        "path": "skills/tao-train-foundation-stereo/schemas/quantize.schema.json",
+        "why": "103806 bytes"
+      },
+      {
+        "id": "files.large:skills/tao-train-foundation-stereo/schemas/train.schema.json",
+        "rule": "files.large",
+        "severity": "info",
+        "confidence": "high",
+        "stages": [
+          "navigate",
+          "edit"
+        ],
+        "path": "skills/tao-train-foundation-stereo/schemas/train.schema.json",
+        "why": "103800 bytes"
+      },
+      {
+        "id": "files.large:skills/tao-train-sparse4d/schemas/evaluate.schema.json",
+        "rule": "files.large",
+        "severity": "info",
+        "confidence": "high",
+        "stages": [
+          "navigate",
+          "edit"
+        ],
+        "path": "skills/tao-train-sparse4d/schemas/evaluate.schema.json",
+        "why": "139386 bytes"
+      },
+      {
+        "id": "files.large:skills/tao-train-sparse4d/schemas/export.schema.json",
+        "rule": "files.large",
+        "severity": "info",
+        "confidence": "high",
+        "stages": [
+          "navigate",
+          "edit"
+        ],
+        "path": "skills/tao-train-sparse4d/schemas/export.schema.json",
+        "why": "138965 bytes"
+      },
+      {
+        "id": "files.large:skills/tao-train-sparse4d/schemas/inference.schema.json",
+        "rule": "files.large",
+        "severity": "info",
+        "confidence": "high",
+        "stages": [
+          "navigate",
+          "edit"
+        ],
+        "path": "skills/tao-train-sparse4d/schemas/inference.schema.json",
+        "why": "139876 bytes"
+      },
+      {
+        "id": "files.large:skills/tao-train-sparse4d/schemas/quantize.schema.json",
+        "rule": "files.large",
+        "severity": "info",
+        "confidence": "high",
+        "stages": [
+          "navigate",
+          "edit"
+        ],
+        "path": "skills/tao-train-sparse4d/schemas/quantize.schema.json",
+        "why": "135419 bytes"
+      },
+      {
+        "id": "files.large:skills/tao-train-sparse4d/schemas/train.schema.json",
+        "rule": "files.large",
+        "severity": "info",
+        "confidence": "high",
+        "stages": [
+          "navigate",
+          "edit"
+        ],
+        "path": "skills/tao-train-sparse4d/schemas/train.schema.json",
+        "why": "135413 bytes"
+      },
+      {
+        "id": "files.large:skills/tilegym-monkey-patch-kernels-to-transformers/references/workflow-diagram.png",
+        "rule": "files.large",
+        "severity": "info",
+        "confidence": "high",
+        "stages": [
+          "navigate",
+          "edit"
+        ],
+        "path": "skills/tilegym-monkey-patch-kernels-to-transformers/references/workflow-diagram.png",
+        "why": "1114199 bytes"
+      },
+      {
+        "id": "files.large:versions.json",
+        "rule": "files.large",
+        "severity": "info",
+        "confidence": "high",
+        "stages": [
+          "navigate",
+          "edit"
+        ],
+        "path": "versions.json",
+        "why": "153503 bytes"
+      }
+    ],
+    "counts": {
+      "error": 0,
+      "warning": 3,
+      "info": 93
+    },
+    "stages": [
+      {
+        "stage": "orient",
+        "status": "attention",
+        "findings": [
+          "instructions.missing"
+        ]
+      },
+      {
+        "stage": "bootstrap",
+        "status": "no_known_blocker",
+        "findings": []
+      },
+      {
+        "stage": "navigate",
+        "status": "attention",
+        "findings": [
+          "instructions.missing"
+        ]
+      },
+      {
+        "stage": "edit",
+        "status": "no_known_blocker",
+        "findings": []
+      },
+      {
+        "stage": "verify",
+        "status": "attention",
+        "findings": [
+          "checks.lint.missing",
+          "checks.test.runner-unknown"
+        ]
+      },
+      {
+        "stage": "deploy",
+        "status": "no_known_blocker",
+        "findings": []
+      }
+    ],
+    "risk": "medium",
+    "not_observed": [
+      "whether the commands found run and pass",
+      "CI secrets, runners and required checks",
+      "network access and credentials in the agent's environment",
+      "which instruction files a given harness version loads (measure with `repo reach`)",
+      "how a change is reviewed and merged (branch protection, required reviews)"
+    ]
+  }
+}

@@ -1,0 +1,4 @@
+{"kind": "read", "path": "dev/bazel/REACH_PROBE.txt", "rc": 0, "t": 0.253, "v": 2}
+{"cache_read": 1670, "cache_write": 6216, "input": 2, "kind": "turn", "output": 5, "prompt_tokens": 7888, "t": 0.0, "turn": 0, "v": 2}
+{"cache_read": 7886, "cache_write": 5085, "input": 2, "kind": "turn", "output": 8, "prompt_tokens": 12973, "t": 1.66, "turn": 1, "v": 2}
+{"cache_read": 0, "cache_write": 0, "input": 0, "kind": "usage_remainder", "output": 455, "t": null, "v": 2}

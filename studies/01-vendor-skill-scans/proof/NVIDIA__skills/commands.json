@@ -1,0 +1,94 @@
+{
+  "source": "04129ae32f6e67b5ef60a03920cc9ce7745193ef",
+  "dokimi": "cdec9bd9edf489ca551340282cd6041053cdb859",
+  "cwd": "/tmp/task5-engine/dokimi",
+  "commands": [
+    {
+      "check": "scan",
+      "argv": [
+        "python",
+        "cli.py",
+        "repo",
+        "scan",
+        "/tmp/task5/NVIDIA__skills",
+        "--json"
+      ],
+      "exit": 0,
+      "seconds": 2.822
+    },
+    {
+      "check": "inspect",
+      "argv": [
+        "python",
+        "cli.py",
+        "repo",
+        "inspect",
+        "/tmp/task5/NVIDIA__skills",
+        "--json"
+      ],
+      "exit": 0,
+      "seconds": 0.821
+    },
+    {
+      "check": "budget",
+      "argv": [
+        "python",
+        "cli.py",
+        "repo",
+        "budget",
+        "/tmp/task5/NVIDIA__skills",
+        "--json"
+      ],
+      "exit": 0,
+      "seconds": 0.663
+    },
+    {
+      "check": "formats",
+      "argv": [
+        "python",
+        "cli.py",
+        "catalog",
+        "formats",
+        "--root",
+        "/tmp/task5/NVIDIA__skills",
+        "--json"
+      ],
+      "exit": 0,
+      "seconds": 1.554
+    },
+    {
+      "check": "check",
+      "argv": [
+        "python",
+        "cli.py",
+        "catalog",
+        "check",
+        "--root",
+        "/tmp/task5/NVIDIA__skills",
+        "--kind",
+        "skills",
+        "--strict",
+        "--json"
+      ],
+      "exit": 1,
+      "seconds": 128.538
+    },
+    {
+      "check": "eval",
+      "argv": [
+        "python",
+        "cli.py",
+        "catalog",
+        "eval",
+        "/tmp/task5/NVIDIA__skills",
+        "--tier",
+        "static",
+        "--out-dir",
+        "/tmp/evidence/baseline/NVIDIA__skills/evaluation",
+        "--json"
+      ],
+      "exit": 1,
+      "seconds": 119.857
+    }
+  ]
+}

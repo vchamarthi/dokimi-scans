@@ -1,0 +1,84 @@
+usage: dokimi eval check [-h] [--manifest MANIFEST] [--suite SUITE]
+                         [--allow-floating-suite-revs]
+                         [--manifest-file MANIFEST_FILE] [--task TASK]
+                         [--image IMAGE] [--rebuild-image]
+                         [--build-network BUILD_NETWORK]
+                         [--timeout [PHASE=]SEC] [--cache NAME=DIR]
+                         [--cache-root CACHE_ROOT] [--source-dir SOURCE_DIR]
+                         [--concurrency N] [--docker DOCKER]
+                         [--cache-dir CACHE_DIR] [--schema-only] [--json]
+                         [--fail-on {warn,fail}] [--warm] [--arm ARM]
+                         [--allow-unsupported] [--out-dir OUT]
+                         source
+
+Exit 2 for a source that does not parse (a path that is not a directory, an
+unpinned remote), a pinned local path inside a repository (give its root) or a
+--cache-dir that is not a usable directory (so is a $DOKIMI_REPO_CACHE,
+without the flag), or a --cache-root or --cache that is not one; exit 1 for a
+source that cannot be opened (clone, fetch, revision) and for a task that
+fails the check, or when no task was checked (every one a suite gap).
+
+positional arguments:
+  source                Repository source: a local directory (read as it is;
+                        in a git working tree, files git ignores are left
+                        out), <dir>@<rev>, or <https-or-ssh-url>@<rev> (cloned
+                        bare into the cache)
+
+options:
+  -h, --help            show this help message and exit
+  --manifest MANIFEST   Manifest path relative to the repository root
+  --suite SUITE         Suite manifest (suite_manifest.v1) path relative to
+                        the repository root: tasks whose base is a commit of
+                        another repository, named as <url>@<sha> (contract
+                        §2.1)
+  --allow-floating-suite-revs
+                        Let --suite name a branch or tag: it is resolved once,
+                        when the run starts, and the batch pins the commit it
+                        resolved to
+  --manifest-file MANIFEST_FILE
+                        Read the manifest from this local file instead of from
+                        the tree
+  --task TASK           Only this task id; repeatable (default: all)
+  --image IMAGE         Use this image instead of building one from the eval
+                        tree
+  --rebuild-image       Build the image even if the tag exists
+  --build-network BUILD_NETWORK
+                        docker build --network (for example host, behind a
+                        local proxy)
+  --timeout [PHASE=]SEC
+                        Seconds per phase: build=SEC the image build (default
+                        10800, 3 hours); verify=SEC each grade or oracle run
+                        (default 3600)
+  --cache NAME=DIR      Host directory for the manifest cache NAME; repeatable
+  --cache-root CACHE_ROOT
+                        Parent of cache directories without --cache (default:
+                        ~/.cache/dokimi/caches/<repo id>)
+  --source-dir SOURCE_DIR
+                        Full-history clone mounted as {source_dir} (default:
+                        the source's own git dir)
+  --concurrency, -j N   Parallel tasks or cells (default 1)
+  --docker DOCKER       docker CLI (default: docker)
+  --cache-dir CACHE_DIR
+                        Clone cache directory (default: $DOKIMI_REPO_CACHE or
+                        ~/.cache/dokimi/repos)
+  --schema-only         Check the manifest and every task.json against one
+                        snapshot, with no self-check run (what `repo validate`
+                        did); --json and --fail-on apply to it
+  --json                Print cli_output.v1 on stdout (--schema-only: the full
+                        report under data)
+  --fail-on {warn,fail}
+                        --schema-only: warn exits 1 on a warning or error,
+                        fail on an error
+  --warm                Run null and oracle with network to fill the caches
+                        before offline runs
+  --arm ARM             Also check this `repo run` arm: its skill paths exist
+                        and a skill-catalog holds each task's expected_skill;
+                        repeatable or comma-separated
+  --allow-unsupported   Exit 0 when the only tasks that are not ok are
+                        unsupported because this host misses their task.json
+                        `host` requirements (still printed with the reason;
+                        with --warm the host is judged too). Broken tasks,
+                        tasks that need egress and tasks whose host probe
+                        failed still exit 1, and so does a check in which no
+                        task is ok
+  --out-dir OUT         Work directory (default: repo-check)

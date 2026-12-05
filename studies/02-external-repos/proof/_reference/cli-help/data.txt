@@ -1,0 +1,11 @@
+usage: dokimi data [-h] {schema,export,import} ...
+
+positional arguments:
+  {schema,export,import}
+    schema              List schema kinds and print one as JSON (the CLI route
+                        table, the --json document) [free]
+    export              Export an artifact to JSONL/Parquet/HF [free]
+    import              Import other formats as Markdown [free]
+
+options:
+  -h, --help            show this help message and exit

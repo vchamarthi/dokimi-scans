@@ -1,0 +1,612 @@
+{
+  "schema_version": "cli_output.v1",
+  "kind": "catalog formats",
+  "run_id": "20261202T220324Z-053f657e",
+  "status": "complete",
+  "verdict": null,
+  "reason": null,
+  "error": null,
+  "summary": {
+    "dokimi_version": "0.2.0"
+  },
+  "subjects": [],
+  "artifacts": null,
+  "cost": {
+    "spent_usd": 0.0,
+    "cap_usd": null,
+    "remaining_usd": null,
+    "estimate_kind": null,
+    "calls": 0,
+    "priced": null
+  },
+  "limits": [],
+  "next": [],
+  "data": {
+    "root": "/tmp/task5/openai__skills",
+    "summary": {
+      "agent-skill": {
+        "n": 44,
+        "loadable": 44,
+        "with_problems": 0,
+        "selected_by": {
+          "description": 44
+        },
+        "hosts": {}
+      }
+    },
+    "packages": [
+      {
+        "path": "skills/.curated/aspnet-core/SKILL.md",
+        "format": "agent-skill",
+        "name": "aspnet-core",
+        "selected_by": "description",
+        "loadable": true,
+        "host": null,
+        "description_chars": 376,
+        "problems": [],
+        "details": {
+          "codex_metadata": "agents/openai.yaml"
+        }
+      },
+      {
+        "path": "skills/.curated/chatgpt-apps/SKILL.md",
+        "format": "agent-skill",
+        "name": "chatgpt-apps",
+        "selected_by": "description",
+        "loadable": true,
+        "host": null,
+        "description_chars": 449,
+        "problems": [],
+        "details": {
+          "codex_metadata": "agents/openai.yaml"
+        }
+      },
+      {
+        "path": "skills/.curated/cli-creator/SKILL.md",
+        "format": "agent-skill",
+        "name": "cli-creator",
+        "selected_by": "description",
+        "loadable": true,
+        "host": null,
+        "description_chars": 334,
+        "problems": [],
+        "details": {
+          "codex_metadata": "agents/openai.yaml"
+        }
+      },
+      {
+        "path": "skills/.curated/cloudflare-deploy/SKILL.md",
+        "format": "agent-skill",
+        "name": "cloudflare-deploy",
+        "selected_by": "description",
+        "loadable": true,
+        "host": null,
+        "description_chars": 189,
+        "problems": [],
+        "details": {
+          "codex_metadata": "agents/openai.yaml"
+        }
+      },
+      {
+        "path": "skills/.curated/define-goal/SKILL.md",
+        "format": "agent-skill",
+        "name": "define-goal",
+        "selected_by": "description",
+        "loadable": true,
+        "host": null,
+        "description_chars": 380,
+        "problems": [],
+        "details": {
+          "codex_metadata": "agents/openai.yaml"
+        }
+      },
+      {
+        "path": "skills/.curated/figma/SKILL.md",
+        "format": "agent-skill",
+        "name": "figma",
+        "selected_by": "description",
+        "loadable": true,
+        "host": null,
+        "description_chars": 269,
+        "problems": [],
+        "details": {
+          "codex_metadata": "agents/openai.yaml"
+        }
+      },
+      {
+        "path": "skills/.curated/figma-code-connect-components/SKILL.md",
+        "format": "agent-skill",
+        "name": "figma-code-connect-components",
+        "selected_by": "description",
+        "loadable": true,
+        "host": null,
+        "description_chars": 364,
+        "problems": [],
+        "details": {
+          "codex_metadata": "agents/openai.yaml"
+        }
+      },
+      {
+        "path": "skills/.curated/figma-create-design-system-rules/SKILL.md",
+        "format": "agent-skill",
+        "name": "figma-create-design-system-rules",
+        "selected_by": "description",
+        "loadable": true,
+        "host": null,
+        "description_chars": 322,
+        "problems": [],
+        "details": {
+          "codex_metadata": "agents/openai.yaml"
+        }
+      },
+      {
+        "path": "skills/.curated/figma-create-new-file/SKILL.md",
+        "format": "agent-skill",
+        "name": "figma-create-new-file",
+        "selected_by": "description",
+        "loadable": true,
+        "host": null,
+        "description_chars": 305,
+        "problems": [],
+        "details": {
+          "codex_metadata": "agents/openai.yaml"
+        }
+      },
+      {
+        "path": "skills/.curated/figma-generate-design/SKILL.md",
+        "format": "agent-skill",
+        "name": "figma-generate-design",
+        "selected_by": "description",
+        "loadable": true,
+        "host": null,
+        "description_chars": 703,
+        "problems": [],
+        "details": {
+          "codex_metadata": "agents/openai.yaml"
+        }
+      },
+      {
+        "path": "skills/.curated/figma-generate-library/SKILL.md",
+        "format": "agent-skill",
+        "name": "figma-generate-library",
+        "selected_by": "description",
+        "loadable": true,
+        "host": null,
+        "description_chars": 425,
+        "problems": [],
+        "details": {
+          "codex_metadata": "agents/openai.yaml"
+        }
+      },
+      {
+        "path": "skills/.curated/figma-implement-design/SKILL.md",
+        "format": "agent-skill",
+        "name": "figma-implement-design",
+        "selected_by": "description",
+        "loadable": true,
+        "host": null,
+        "description_chars": 345,
+        "problems": [],
+        "details": {
+          "codex_metadata": "agents/openai.yaml"
+        }
+      },
+      {
+        "path": "skills/.curated/figma-use/SKILL.md",
+        "format": "agent-skill",
+        "name": "figma-use",
+        "selected_by": "description",
+        "loadable": true,
+        "host": null,
+        "description_chars": 546,
+        "problems": [],
+        "details": {
+          "codex_metadata": "agents/openai.yaml"
+        }
+      },
+      {
+        "path": "skills/.curated/gh-address-comments/SKILL.md",
+        "format": "agent-skill",
+        "name": "gh-address-comments",
+        "selected_by": "description",
+        "loadable": true,
+        "host": null,
+        "description_chars": 168,
+        "problems": [],
+        "details": {
+          "codex_metadata": "agents/openai.yaml"
+        }
+      },
+      {
+        "path": "skills/.curated/gh-fix-ci/SKILL.md",
+        "format": "agent-skill",
+        "name": "gh-fix-ci",
+        "selected_by": "description",
+        "loadable": true,
+        "host": null,
+        "description_chars": 313,
+        "problems": [],
+        "details": {
+          "codex_metadata": "agents/openai.yaml"
+        }
+      },
+      {
+        "path": "skills/.curated/hatch-pet/SKILL.md",
+        "format": "agent-skill",
+        "name": "hatch-pet",
+        "selected_by": "description",
+        "loadable": true,
+        "host": null,
+        "description_chars": 572,
+        "problems": [],
+        "details": {
+          "codex_metadata": "agents/openai.yaml"
+        }
+      },
+      {
+        "path": "skills/.curated/jupyter-notebook/SKILL.md",
+        "format": "agent-skill",
+        "name": "jupyter-notebook",
+        "selected_by": "description",
+        "loadable": true,
+        "host": null,
+        "description_chars": 237,
+        "problems": [],
+        "details": {
+          "codex_metadata": "agents/openai.yaml"
+        }
+      },
+      {
+        "path": "skills/.curated/linear/SKILL.md",
+        "format": "agent-skill",
+        "name": "linear",
+        "selected_by": "description",
+        "loadable": true,
+        "host": null,
+        "description_chars": 121,
+        "problems": [],
+        "details": {
+          "codex_metadata": "agents/openai.yaml"
+        }
+      },
+      {
+        "path": "skills/.curated/migrate-to-codex/SKILL.md",
+        "format": "agent-skill",
+        "name": "migrate-to-codex",
+        "selected_by": "description",
+        "loadable": true,
+        "host": null,
+        "description_chars": 104,
+        "problems": [],
+        "details": {
+          "codex_metadata": "agents/openai.yaml"
+        }
+      },
+      {
+        "path": "skills/.curated/netlify-deploy/SKILL.md",
+        "format": "agent-skill",
+        "name": "netlify-deploy",
+        "selected_by": "description",
+        "loadable": true,
+        "host": null,
+        "description_chars": 192,
+        "problems": [],
+        "details": {
+          "codex_metadata": "agents/openai.yaml"
+        }
+      },
+      {
+        "path": "skills/.curated/notion-knowledge-capture/SKILL.md",
+        "format": "agent-skill",
+        "name": "notion-knowledge-capture",
+        "selected_by": "description",
+        "loadable": true,
+        "host": null,
+        "description_chars": 162,
+        "problems": [],
+        "details": {
+          "codex_metadata": "agents/openai.yaml"
+        }
+      },
+      {
+        "path": "skills/.curated/notion-meeting-intelligence/SKILL.md",
+        "format": "agent-skill",
+        "name": "notion-meeting-intelligence",
+        "selected_by": "description",
+        "loadable": true,
+        "host": null,
+        "description_chars": 159,
+        "problems": [],
+        "details": {
+          "codex_metadata": "agents/openai.yaml"
+        }
+      },
+      {
+        "path": "skills/.curated/notion-research-documentation/SKILL.md",
+        "format": "agent-skill",
+        "name": "notion-research-documentation",
+        "selected_by": "description",
+        "loadable": true,
+        "host": null,
+        "description_chars": 180,
+        "problems": [],
+        "details": {
+          "codex_metadata": "agents/openai.yaml"
+        }
+      },
+      {
+        "path": "skills/.curated/notion-spec-to-implementation/SKILL.md",
+        "format": "agent-skill",
+        "name": "notion-spec-to-implementation",
+        "selected_by": "description",
+        "loadable": true,
+        "host": null,
+        "description_chars": 160,
+        "problems": [],
+        "details": {
+          "codex_metadata": "agents/openai.yaml"
+        }
+      },
+      {
+        "path": "skills/.curated/openai-docs/SKILL.md",
+        "format": "agent-skill",
+        "name": "openai-docs",
+        "selected_by": "description",
+        "loadable": true,
+        "host": null,
+        "description_chars": 447,
+        "problems": [],
+        "details": {
+          "codex_metadata": "agents/openai.yaml"
+        }
+      },
+      {
+        "path": "skills/.curated/pdf/SKILL.md",
+        "format": "agent-skill",
+        "name": "pdf",
+        "selected_by": "description",
+        "loadable": true,
+        "host": null,
+        "description_chars": 248,
+        "problems": [],
+        "details": {
+          "codex_metadata": "agents/openai.yaml"
+        }
+      },
+      {
+        "path": "skills/.curated/playwright/SKILL.md",
+        "format": "agent-skill",
+        "name": "playwright",
+        "selected_by": "description",
+        "loadable": true,
+        "host": null,
+        "description_chars": 209,
+        "problems": [],
+        "details": {
+          "codex_metadata": "agents/openai.yaml"
+        }
+      },
+      {
+        "path": "skills/.curated/playwright-interactive/SKILL.md",
+        "format": "agent-skill",
+        "name": "playwright-interactive",
+        "selected_by": "description",
+        "loadable": true,
+        "host": null,
+        "description_chars": 94,
+        "problems": [],
+        "details": {
+          "codex_metadata": "agents/openai.yaml"
+        }
+      },
+      {
+        "path": "skills/.curated/render-deploy/SKILL.md",
+        "format": "agent-skill",
+        "name": "render-deploy",
+        "selected_by": "description",
+        "loadable": true,
+        "host": null,
+        "description_chars": 229,
+        "problems": [],
+        "details": {
+          "codex_metadata": "agents/openai.yaml"
+        }
+      },
+      {
+        "path": "skills/.curated/screenshot/SKILL.md",
+        "format": "agent-skill",
+        "name": "screenshot",
+        "selected_by": "description",
+        "loadable": true,
+        "host": null,
+        "description_chars": 220,
+        "problems": [],
+        "details": {
+          "codex_metadata": "agents/openai.yaml"
+        }
+      },
+      {
+        "path": "skills/.curated/security-best-practices/SKILL.md",
+        "format": "agent-skill",
+        "name": "security-best-practices",
+        "selected_by": "description",
+        "loadable": true,
+        "host": null,
+        "description_chars": 385,
+        "problems": [],
+        "details": {
+          "codex_metadata": "agents/openai.yaml"
+        }
+      },
+      {
+        "path": "skills/.curated/security-ownership-map/SKILL.md",
+        "format": "agent-skill",
+        "name": "security-ownership-map",
+        "selected_by": "description",
+        "loadable": true,
+        "host": null,
+        "description_chars": 532,
+        "problems": [],
+        "details": {
+          "codex_metadata": "agents/openai.yaml"
+        }
+      },
+      {
+        "path": "skills/.curated/security-threat-model/SKILL.md",
+        "format": "agent-skill",
+        "name": "security-threat-model",
+        "selected_by": "description",
+        "loadable": true,
+        "host": null,
+        "description_chars": 412,
+        "problems": [],
+        "details": {
+          "codex_metadata": "agents/openai.yaml"
+        }
+      },
+      {
+        "path": "skills/.curated/sentry/SKILL.md",
+        "format": "agent-skill",
+        "name": "sentry",
+        "selected_by": "description",
+        "loadable": true,
+        "host": null,
+        "description_chars": 201,
+        "problems": [],
+        "details": {
+          "codex_metadata": "agents/openai.yaml"
+        }
+      },
+      {
+        "path": "skills/.curated/speech/SKILL.md",
+        "format": "agent-skill",
+        "name": "speech",
+        "selected_by": "description",
+        "loadable": true,
+        "host": null,
+        "description_chars": 309,
+        "problems": [],
+        "details": {
+          "codex_metadata": "agents/openai.yaml"
+        }
+      },
+      {
+        "path": "skills/.curated/transcribe/SKILL.md",
+        "format": "agent-skill",
+        "name": "transcribe",
+        "selected_by": "description",
+        "loadable": true,
+        "host": null,
+        "description_chars": 216,
+        "problems": [],
+        "details": {
+          "codex_metadata": "agents/openai.yaml"
+        }
+      },
+      {
+        "path": "skills/.curated/vercel-deploy/SKILL.md",
+        "format": "agent-skill",
+        "name": "vercel-deploy",
+        "selected_by": "description",
+        "loadable": true,
+        "host": null,
+        "description_chars": 194,
+        "problems": [],
+        "details": {
+          "codex_metadata": "agents/openai.yaml"
+        }
+      },
+      {
+        "path": "skills/.curated/winui-app/SKILL.md",
+        "format": "agent-skill",
+        "name": "winui-app",
+        "selected_by": "description",
+        "loadable": true,
+        "host": null,
+        "description_chars": 532,
+        "problems": [],
+        "details": {
+          "codex_metadata": "agents/openai.yaml"
+        }
+      },
+      {
+        "path": "skills/.curated/yeet/SKILL.md",
+        "format": "agent-skill",
+        "name": "yeet",
+        "selected_by": "description",
+        "loadable": true,
+        "host": null,
+        "description_chars": 134,
+        "problems": [],
+        "details": {
+          "codex_metadata": "agents/openai.yaml"
+        }
+      },
+      {
+        "path": "skills/.system/imagegen/SKILL.md",
+        "format": "agent-skill",
+        "name": "imagegen",
+        "selected_by": "description",
+        "loadable": true,
+        "host": null,
+        "description_chars": 570,
+        "problems": [],
+        "details": {
+          "codex_metadata": "agents/openai.yaml"
+        }
+      },
+      {
+        "path": "skills/.system/openai-docs/SKILL.md",
+        "format": "agent-skill",
+        "name": "openai-docs",
+        "selected_by": "description",
+        "loadable": true,
+        "host": null,
+        "description_chars": 447,
+        "problems": [],
+        "details": {
+          "codex_metadata": "agents/openai.yaml"
+        }
+      },
+      {
+        "path": "skills/.system/plugin-creator/SKILL.md",
+        "format": "agent-skill",
+        "name": "plugin-creator",
+        "selected_by": "description",
+        "loadable": true,
+        "host": null,
+        "description_chars": 397,
+        "problems": [],
+        "details": {
+          "codex_metadata": "agents/openai.yaml"
+        }
+      },
+      {
+        "path": "skills/.system/skill-creator/SKILL.md",
+        "format": "agent-skill",
+        "name": "skill-creator",
+        "selected_by": "description",
+        "loadable": true,
+        "host": null,
+        "description_chars": 225,
+        "problems": [],
+        "details": {
+          "codex_metadata": "agents/openai.yaml"
+        }
+      },
+      {
+        "path": "skills/.system/skill-installer/SKILL.md",
+        "format": "agent-skill",
+        "name": "skill-installer",
+        "selected_by": "description",
+        "loadable": true,
+        "host": null,
+        "description_chars": 225,
+        "problems": [],
+        "details": {
+          "codex_metadata": "agents/openai.yaml"
+        }
+      }
+    ]
+  }
+}

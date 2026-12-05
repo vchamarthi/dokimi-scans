@@ -1,0 +1,963 @@
+{
+  "schema_version": "cli_output.v1",
+  "kind": "repo inspect",
+  "run_id": "20261201T195638Z-aef673f5",
+  "status": "complete",
+  "verdict": null,
+  "reason": null,
+  "error": null,
+  "summary": {
+    "dokimi_version": "0.2.0"
+  },
+  "subjects": [],
+  "artifacts": null,
+  "cost": {
+    "spent_usd": 0.0,
+    "cap_usd": null,
+    "remaining_usd": null,
+    "estimate_kind": null,
+    "calls": 0,
+    "priced": null
+  },
+  "limits": [],
+  "next": [
+    {
+      "argv": [
+        "dokimi",
+        "repo",
+        "budget",
+        "<checkouts>/scikit-learn-intelex"
+      ],
+      "why": "Count the characters of guidance this source loads at the start of a session.",
+      "spends": false,
+      "est_usd": 0,
+      "kind": "sequence"
+    }
+  ],
+  "data": {
+    "schema_version": "repo_environment.v1",
+    "run_id": "20261201T195638Z-aef673f5",
+    "dokimi_version": "0.2.0",
+    "repo": {
+      "tree": "<checkouts>/scikit-learn-intelex",
+      "sha": null
+    },
+    "instructions": [
+      {
+        "path": ".ci/AGENTS.md",
+        "harnesses": [
+          "codex",
+          "github-copilot",
+          "cursor",
+          "windsurf",
+          "cline",
+          "generic"
+        ],
+        "scope": "path-specific",
+        "activation": "path-scoped",
+        "directory": ".ci",
+        "mode": null,
+        "legacy": false,
+        "local_private": false,
+        "size_bytes": 2010,
+        "notes": []
+      },
+      {
+        "path": "AGENTS.md",
+        "harnesses": [
+          "codex",
+          "github-copilot",
+          "cursor",
+          "windsurf",
+          "cline",
+          "generic",
+          "claude-code"
+        ],
+        "scope": "root",
+        "activation": "always",
+        "directory": null,
+        "mode": null,
+        "legacy": false,
+        "local_private": false,
+        "size_bytes": 5536,
+        "notes": []
+      },
+      {
+        "path": "daal4py/AGENTS.md",
+        "harnesses": [
+          "codex",
+          "github-copilot",
+          "cursor",
+          "windsurf",
+          "cline",
+          "generic"
+        ],
+        "scope": "path-specific",
+        "activation": "path-scoped",
+        "directory": "daal4py",
+        "mode": null,
+        "legacy": false,
+        "local_private": false,
+        "size_bytes": 6921,
+        "notes": []
+      },
+      {
+        "path": "doc/AGENTS.md",
+        "harnesses": [
+          "codex",
+          "github-copilot",
+          "cursor",
+          "windsurf",
+          "cline",
+          "generic"
+        ],
+        "scope": "path-specific",
+        "activation": "path-scoped",
+        "directory": "doc",
+        "mode": null,
+        "legacy": false,
+        "local_private": false,
+        "size_bytes": 1813,
+        "notes": []
+      },
+      {
+        "path": "examples/AGENTS.md",
+        "harnesses": [
+          "codex",
+          "github-copilot",
+          "cursor",
+          "windsurf",
+          "cline",
+          "generic"
+        ],
+        "scope": "path-specific",
+        "activation": "path-scoped",
+        "directory": "examples",
+        "mode": null,
+        "legacy": false,
+        "local_private": false,
+        "size_bytes": 1610,
+        "notes": []
+      },
+      {
+        "path": "onedal/AGENTS.md",
+        "harnesses": [
+          "codex",
+          "github-copilot",
+          "cursor",
+          "windsurf",
+          "cline",
+          "generic"
+        ],
+        "scope": "path-specific",
+        "activation": "path-scoped",
+        "directory": "onedal",
+        "mode": null,
+        "legacy": false,
+        "local_private": false,
+        "size_bytes": 1570,
+        "notes": []
+      },
+      {
+        "path": "onedal/datatypes/AGENTS.md",
+        "harnesses": [
+          "codex",
+          "github-copilot",
+          "cursor",
+          "windsurf",
+          "cline",
+          "generic"
+        ],
+        "scope": "path-specific",
+        "activation": "path-scoped",
+        "directory": "onedal/datatypes",
+        "mode": null,
+        "legacy": false,
+        "local_private": false,
+        "size_bytes": 1610,
+        "notes": []
+      },
+      {
+        "path": "sklearnex/AGENTS.md",
+        "harnesses": [
+          "codex",
+          "github-copilot",
+          "cursor",
+          "windsurf",
+          "cline",
+          "generic"
+        ],
+        "scope": "path-specific",
+        "activation": "path-scoped",
+        "directory": "sklearnex",
+        "mode": null,
+        "legacy": false,
+        "local_private": false,
+        "size_bytes": 4679,
+        "notes": []
+      },
+      {
+        "path": "src/AGENTS.md",
+        "harnesses": [
+          "codex",
+          "github-copilot",
+          "cursor",
+          "windsurf",
+          "cline",
+          "generic"
+        ],
+        "scope": "path-specific",
+        "activation": "path-scoped",
+        "directory": "src",
+        "mode": null,
+        "legacy": false,
+        "local_private": false,
+        "size_bytes": 2162,
+        "notes": []
+      },
+      {
+        "path": "tests/AGENTS.md",
+        "harnesses": [
+          "codex",
+          "github-copilot",
+          "cursor",
+          "windsurf",
+          "cline",
+          "generic"
+        ],
+        "scope": "path-specific",
+        "activation": "path-scoped",
+        "directory": "tests",
+        "mode": null,
+        "legacy": false,
+        "local_private": false,
+        "size_bytes": 8302,
+        "notes": []
+      }
+    ],
+    "checks": [
+      {
+        "ecosystem": "cmake",
+        "kind": "build",
+        "basis": "toolchain",
+        "directory": ".",
+        "evidence": "scripts/CMakeLists.txt",
+        "name": null
+      },
+      {
+        "ecosystem": "python",
+        "kind": "build",
+        "basis": "declared",
+        "directory": ".",
+        "evidence": "setup.py",
+        "name": null
+      },
+      {
+        "ecosystem": "python",
+        "kind": "test",
+        "basis": "declared",
+        "directory": ".",
+        "evidence": "setup.cfg",
+        "name": "tool:pytest"
+      },
+      {
+        "ecosystem": "python",
+        "kind": "lint",
+        "basis": "declared",
+        "directory": ".",
+        "evidence": "pyproject.toml",
+        "name": "tool.black"
+      },
+      {
+        "ecosystem": "python",
+        "kind": "lint",
+        "basis": "declared",
+        "directory": ".",
+        "evidence": "pyproject.toml",
+        "name": "tool.isort"
+      },
+      {
+        "ecosystem": "python",
+        "kind": "lint",
+        "basis": "declared",
+        "directory": ".",
+        "evidence": "setup.cfg",
+        "name": "flake8"
+      },
+      {
+        "ecosystem": "pre-commit",
+        "kind": "lint",
+        "basis": "declared",
+        "directory": ".",
+        "evidence": ".pre-commit-config.yaml",
+        "name": "black"
+      },
+      {
+        "ecosystem": "pre-commit",
+        "kind": "lint",
+        "basis": "declared",
+        "directory": ".",
+        "evidence": ".pre-commit-config.yaml",
+        "name": "clang-format"
+      },
+      {
+        "ecosystem": "pre-commit",
+        "kind": "lint",
+        "basis": "declared",
+        "directory": ".",
+        "evidence": ".pre-commit-config.yaml",
+        "name": "codespell"
+      },
+      {
+        "ecosystem": "pre-commit",
+        "kind": "lint",
+        "basis": "declared",
+        "directory": ".",
+        "evidence": ".pre-commit-config.yaml",
+        "name": "isort"
+      },
+      {
+        "ecosystem": "pre-commit",
+        "kind": "lint",
+        "basis": "declared",
+        "directory": ".",
+        "evidence": ".pre-commit-config.yaml",
+        "name": "numpydoc-validation"
+      }
+    ],
+    "capabilities": [],
+    "scripts": [],
+    "hook_risks": [],
+    "files": {
+      "files": 716,
+      "bytes": 30645221,
+      "generated": {
+        "files": 0,
+        "bytes": 0
+      },
+      "minified": [],
+      "test_files": 105,
+      "large_threshold_bytes": 100000,
+      "large": [
+        {
+          "path": "examples/daal4py/data/batch/qr.csv",
+          "bytes": 2704958
+        },
+        {
+          "path": "examples/daal4py/data/batch/svd.csv",
+          "bytes": 2704958
+        },
+        {
+          "path": "examples/daal4py/data/batch/df_classification_train.csv",
+          "bytes": 2336982
+        },
+        {
+          "path": "examples/daal4py/data/batch/kmeans_init_dense.csv",
+          "bytes": 2195464
+        },
+        {
+          "path": "examples/daal4py/data/batch/kmeans_dense.csv",
+          "bytes": 2100144
+        },
+        {
+          "path": "examples/daal4py/data/distributed/kmeans_dense.csv",
+          "bytes": 2100144
+        },
+        {
+          "path": "examples/daal4py/data/distributed/qr_4.csv",
+          "bytes": 676504
+        },
+        {
+          "path": "examples/daal4py/data/distributed/svd_4.csv",
+          "bytes": 676504
+        },
+        {
+          "path": "examples/daal4py/data/distributed/qr_3.csv",
+          "bytes": 676253
+        },
+        {
+          "path": "examples/daal4py/data/distributed/svd_3.csv",
+          "bytes": 676253
+        },
+        {
+          "path": "examples/daal4py/data/distributed/qr_2.csv",
+          "bytes": 676138
+        },
+        {
+          "path": "examples/daal4py/data/distributed/svd_2.csv",
+          "bytes": 676138
+        },
+        {
+          "path": "examples/daal4py/data/distributed/qr_1.csv",
+          "bytes": 676063
+        },
+        {
+          "path": "examples/daal4py/data/distributed/svd_1.csv",
+          "bytes": 676063
+        },
+        {
+          "path": "examples/daal4py/data/batch/kmeans_csr.csv",
+          "bytes": 593725
+        },
+        {
+          "path": "examples/daal4py/data/distributed/kmeans_csr.csv",
+          "bytes": 593725
+        },
+        {
+          "path": "examples/daal4py/data/batch/binary_cls_train.csv",
+          "bytes": 582986
+        },
+        {
+          "path": "doc/sources/_static/scikit-learn-acceleration.PNG",
+          "bytes": 509085
+        },
+        {
+          "path": "examples/daal4py/data/batch/k_nearest_neighbors_train.csv",
+          "bytes": 503038
+        },
+        {
+          "path": "examples/notebooks/data/cycling_dataset.csv",
+          "bytes": 489797
+        },
+        {
+          "path": "tests/unittest_data/dbscan.csv",
+          "bytes": 250520
+        },
+        {
+          "path": "examples/notebooks/daal4py_data_science.ipynb",
+          "bytes": 230892
+        },
+        {
+          "path": "examples/daal4py/data/batch/dbscan_dense.csv",
+          "bytes": 211666
+        },
+        {
+          "path": "examples/daal4py/data/batch/svm_two_class_train_dense.csv",
+          "bytes": 183553
+        },
+        {
+          "path": "examples/daal4py/data/batch/svm_two_class_test_dense.csv",
+          "bytes": 183530
+        },
+        {
+          "path": "examples/daal4py/data/batch/svm_multi_class_train_dense.csv",
+          "bytes": 158242
+        },
+        {
+          "path": "examples/daal4py/data/batch/svm_multi_class_test_dense.csv",
+          "bytes": 158237
+        },
+        {
+          "path": "examples/daal4py/data/batch/binary_cls_test.csv",
+          "bytes": 145777
+        },
+        {
+          "path": "examples/notebooks/NYCTaxi-E2E-Demo/NYCTaxi-E2E-Small-Data.ipynb",
+          "bytes": 133060
+        },
+        {
+          "path": "doc/sources/_static/scikit-learn-acceleration-2023.0.1.PNG",
+          "bytes": 128663
+        },
+        {
+          "path": "examples/daal4py/data/batch/linear_regression_train.csv",
+          "bytes": 127642
+        },
+        {
+          "path": "examples/daal4py/data/batch/k_nearest_neighbors_test.csv",
+          "bytes": 125769
+        },
+        {
+          "path": "examples/daal4py/data/batch/XM.csv",
+          "bytes": 117145
+        },
+        {
+          "path": "examples/daal4py/data/batch/lbfgs.csv",
+          "bytes": 114534
+        },
+        {
+          "path": "examples/daal4py/data/batch/distance.csv",
+          "bytes": 105049
+        }
+      ]
+    },
+    "findings": [
+      {
+        "id": "checks.typecheck.missing",
+        "rule": "checks.typecheck.missing",
+        "severity": "info",
+        "confidence": "low",
+        "stages": [
+          "verify"
+        ],
+        "path": null,
+        "why": "python code, no type-check script or config found"
+      },
+      {
+        "id": "files.large:doc/sources/_static/scikit-learn-acceleration-2023.0.1.PNG",
+        "rule": "files.large",
+        "severity": "info",
+        "confidence": "high",
+        "stages": [
+          "navigate",
+          "edit"
+        ],
+        "path": "doc/sources/_static/scikit-learn-acceleration-2023.0.1.PNG",
+        "why": "128663 bytes"
+      },
+      {
+        "id": "files.large:doc/sources/_static/scikit-learn-acceleration.PNG",
+        "rule": "files.large",
+        "severity": "info",
+        "confidence": "high",
+        "stages": [
+          "navigate",
+          "edit"
+        ],
+        "path": "doc/sources/_static/scikit-learn-acceleration.PNG",
+        "why": "509085 bytes"
+      },
+      {
+        "id": "files.large:examples/daal4py/data/batch/XM.csv",
+        "rule": "files.large",
+        "severity": "info",
+        "confidence": "high",
+        "stages": [
+          "navigate",
+          "edit"
+        ],
+        "path": "examples/daal4py/data/batch/XM.csv",
+        "why": "117145 bytes"
+      },
+      {
+        "id": "files.large:examples/daal4py/data/batch/binary_cls_test.csv",
+        "rule": "files.large",
+        "severity": "info",
+        "confidence": "high",
+        "stages": [
+          "navigate",
+          "edit"
+        ],
+        "path": "examples/daal4py/data/batch/binary_cls_test.csv",
+        "why": "145777 bytes"
+      },
+      {
+        "id": "files.large:examples/daal4py/data/batch/binary_cls_train.csv",
+        "rule": "files.large",
+        "severity": "info",
+        "confidence": "high",
+        "stages": [
+          "navigate",
+          "edit"
+        ],
+        "path": "examples/daal4py/data/batch/binary_cls_train.csv",
+        "why": "582986 bytes"
+      },
+      {
+        "id": "files.large:examples/daal4py/data/batch/dbscan_dense.csv",
+        "rule": "files.large",
+        "severity": "info",
+        "confidence": "high",
+        "stages": [
+          "navigate",
+          "edit"
+        ],
+        "path": "examples/daal4py/data/batch/dbscan_dense.csv",
+        "why": "211666 bytes"
+      },
+      {
+        "id": "files.large:examples/daal4py/data/batch/df_classification_train.csv",
+        "rule": "files.large",
+        "severity": "info",
+        "confidence": "high",
+        "stages": [
+          "navigate",
+          "edit"
+        ],
+        "path": "examples/daal4py/data/batch/df_classification_train.csv",
+        "why": "2336982 bytes"
+      },
+      {
+        "id": "files.large:examples/daal4py/data/batch/distance.csv",
+        "rule": "files.large",
+        "severity": "info",
+        "confidence": "high",
+        "stages": [
+          "navigate",
+          "edit"
+        ],
+        "path": "examples/daal4py/data/batch/distance.csv",
+        "why": "105049 bytes"
+      },
+      {
+        "id": "files.large:examples/daal4py/data/batch/k_nearest_neighbors_test.csv",
+        "rule": "files.large",
+        "severity": "info",
+        "confidence": "high",
+        "stages": [
+          "navigate",
+          "edit"
+        ],
+        "path": "examples/daal4py/data/batch/k_nearest_neighbors_test.csv",
+        "why": "125769 bytes"
+      },
+      {
+        "id": "files.large:examples/daal4py/data/batch/k_nearest_neighbors_train.csv",
+        "rule": "files.large",
+        "severity": "info",
+        "confidence": "high",
+        "stages": [
+          "navigate",
+          "edit"
+        ],
+        "path": "examples/daal4py/data/batch/k_nearest_neighbors_train.csv",
+        "why": "503038 bytes"
+      },
+      {
+        "id": "files.large:examples/daal4py/data/batch/kmeans_csr.csv",
+        "rule": "files.large",
+        "severity": "info",
+        "confidence": "high",
+        "stages": [
+          "navigate",
+          "edit"
+        ],
+        "path": "examples/daal4py/data/batch/kmeans_csr.csv",
+        "why": "593725 bytes"
+      },
+      {
+        "id": "files.large:examples/daal4py/data/batch/kmeans_dense.csv",
+        "rule": "files.large",
+        "severity": "info",
+        "confidence": "high",
+        "stages": [
+          "navigate",
+          "edit"
+        ],
+        "path": "examples/daal4py/data/batch/kmeans_dense.csv",
+        "why": "2100144 bytes"
+      },
+      {
+        "id": "files.large:examples/daal4py/data/batch/kmeans_init_dense.csv",
+        "rule": "files.large",
+        "severity": "info",
+        "confidence": "high",
+        "stages": [
+          "navigate",
+          "edit"
+        ],
+        "path": "examples/daal4py/data/batch/kmeans_init_dense.csv",
+        "why": "2195464 bytes"
+      },
+      {
+        "id": "files.large:examples/daal4py/data/batch/lbfgs.csv",
+        "rule": "files.large",
+        "severity": "info",
+        "confidence": "high",
+        "stages": [
+          "navigate",
+          "edit"
+        ],
+        "path": "examples/daal4py/data/batch/lbfgs.csv",
+        "why": "114534 bytes"
+      },
+      {
+        "id": "files.large:examples/daal4py/data/batch/linear_regression_train.csv",
+        "rule": "files.large",
+        "severity": "info",
+        "confidence": "high",
+        "stages": [
+          "navigate",
+          "edit"
+        ],
+        "path": "examples/daal4py/data/batch/linear_regression_train.csv",
+        "why": "127642 bytes"
+      },
+      {
+        "id": "files.large:examples/daal4py/data/batch/qr.csv",
+        "rule": "files.large",
+        "severity": "info",
+        "confidence": "high",
+        "stages": [
+          "navigate",
+          "edit"
+        ],
+        "path": "examples/daal4py/data/batch/qr.csv",
+        "why": "2704958 bytes"
+      },
+      {
+        "id": "files.large:examples/daal4py/data/batch/svd.csv",
+        "rule": "files.large",
+        "severity": "info",
+        "confidence": "high",
+        "stages": [
+          "navigate",
+          "edit"
+        ],
+        "path": "examples/daal4py/data/batch/svd.csv",
+        "why": "2704958 bytes"
+      },
+      {
+        "id": "files.large:examples/daal4py/data/batch/svm_multi_class_test_dense.csv",
+        "rule": "files.large",
+        "severity": "info",
+        "confidence": "high",
+        "stages": [
+          "navigate",
+          "edit"
+        ],
+        "path": "examples/daal4py/data/batch/svm_multi_class_test_dense.csv",
+        "why": "158237 bytes"
+      },
+      {
+        "id": "files.large:examples/daal4py/data/batch/svm_multi_class_train_dense.csv",
+        "rule": "files.large",
+        "severity": "info",
+        "confidence": "high",
+        "stages": [
+          "navigate",
+          "edit"
+        ],
+        "path": "examples/daal4py/data/batch/svm_multi_class_train_dense.csv",
+        "why": "158242 bytes"
+      },
+      {
+        "id": "files.large:examples/daal4py/data/batch/svm_two_class_test_dense.csv",
+        "rule": "files.large",
+        "severity": "info",
+        "confidence": "high",
+        "stages": [
+          "navigate",
+          "edit"
+        ],
+        "path": "examples/daal4py/data/batch/svm_two_class_test_dense.csv",
+        "why": "183530 bytes"
+      },
+      {
+        "id": "files.large:examples/daal4py/data/batch/svm_two_class_train_dense.csv",
+        "rule": "files.large",
+        "severity": "info",
+        "confidence": "high",
+        "stages": [
+          "navigate",
+          "edit"
+        ],
+        "path": "examples/daal4py/data/batch/svm_two_class_train_dense.csv",
+        "why": "183553 bytes"
+      },
+      {
+        "id": "files.large:examples/daal4py/data/distributed/kmeans_csr.csv",
+        "rule": "files.large",
+        "severity": "info",
+        "confidence": "high",
+        "stages": [
+          "navigate",
+          "edit"
+        ],
+        "path": "examples/daal4py/data/distributed/kmeans_csr.csv",
+        "why": "593725 bytes"
+      },
+      {
+        "id": "files.large:examples/daal4py/data/distributed/kmeans_dense.csv",
+        "rule": "files.large",
+        "severity": "info",
+        "confidence": "high",
+        "stages": [
+          "navigate",
+          "edit"
+        ],
+        "path": "examples/daal4py/data/distributed/kmeans_dense.csv",
+        "why": "2100144 bytes"
+      },
+      {
+        "id": "files.large:examples/daal4py/data/distributed/qr_1.csv",
+        "rule": "files.large",
+        "severity": "info",
+        "confidence": "high",
+        "stages": [
+          "navigate",
+          "edit"
+        ],
+        "path": "examples/daal4py/data/distributed/qr_1.csv",
+        "why": "676063 bytes"
+      },
+      {
+        "id": "files.large:examples/daal4py/data/distributed/qr_2.csv",
+        "rule": "files.large",
+        "severity": "info",
+        "confidence": "high",
+        "stages": [
+          "navigate",
+          "edit"
+        ],
+        "path": "examples/daal4py/data/distributed/qr_2.csv",
+        "why": "676138 bytes"
+      },
+      {
+        "id": "files.large:examples/daal4py/data/distributed/qr_3.csv",
+        "rule": "files.large",
+        "severity": "info",
+        "confidence": "high",
+        "stages": [
+          "navigate",
+          "edit"
+        ],
+        "path": "examples/daal4py/data/distributed/qr_3.csv",
+        "why": "676253 bytes"
+      },
+      {
+        "id": "files.large:examples/daal4py/data/distributed/qr_4.csv",
+        "rule": "files.large",
+        "severity": "info",
+        "confidence": "high",
+        "stages": [
+          "navigate",
+          "edit"
+        ],
+        "path": "examples/daal4py/data/distributed/qr_4.csv",
+        "why": "676504 bytes"
+      },
+      {
+        "id": "files.large:examples/daal4py/data/distributed/svd_1.csv",
+        "rule": "files.large",
+        "severity": "info",
+        "confidence": "high",
+        "stages": [
+          "navigate",
+          "edit"
+        ],
+        "path": "examples/daal4py/data/distributed/svd_1.csv",
+        "why": "676063 bytes"
+      },
+      {
+        "id": "files.large:examples/daal4py/data/distributed/svd_2.csv",
+        "rule": "files.large",
+        "severity": "info",
+        "confidence": "high",
+        "stages": [
+          "navigate",
+          "edit"
+        ],
+        "path": "examples/daal4py/data/distributed/svd_2.csv",
+        "why": "676138 bytes"
+      },
+      {
+        "id": "files.large:examples/daal4py/data/distributed/svd_3.csv",
+        "rule": "files.large",
+        "severity": "info",
+        "confidence": "high",
+        "stages": [
+          "navigate",
+          "edit"
+        ],
+        "path": "examples/daal4py/data/distributed/svd_3.csv",
+        "why": "676253 bytes"
+      },
+      {
+        "id": "files.large:examples/daal4py/data/distributed/svd_4.csv",
+        "rule": "files.large",
+        "severity": "info",
+        "confidence": "high",
+        "stages": [
+          "navigate",
+          "edit"
+        ],
+        "path": "examples/daal4py/data/distributed/svd_4.csv",
+        "why": "676504 bytes"
+      },
+      {
+        "id": "files.large:examples/notebooks/NYCTaxi-E2E-Demo/NYCTaxi-E2E-Small-Data.ipynb",
+        "rule": "files.large",
+        "severity": "info",
+        "confidence": "high",
+        "stages": [
+          "navigate",
+          "edit"
+        ],
+        "path": "examples/notebooks/NYCTaxi-E2E-Demo/NYCTaxi-E2E-Small-Data.ipynb",
+        "why": "133060 bytes"
+      },
+      {
+        "id": "files.large:examples/notebooks/daal4py_data_science.ipynb",
+        "rule": "files.large",
+        "severity": "info",
+        "confidence": "high",
+        "stages": [
+          "navigate",
+          "edit"
+        ],
+        "path": "examples/notebooks/daal4py_data_science.ipynb",
+        "why": "230892 bytes"
+      },
+      {
+        "id": "files.large:examples/notebooks/data/cycling_dataset.csv",
+        "rule": "files.large",
+        "severity": "info",
+        "confidence": "high",
+        "stages": [
+          "navigate",
+          "edit"
+        ],
+        "path": "examples/notebooks/data/cycling_dataset.csv",
+        "why": "489797 bytes"
+      },
+      {
+        "id": "files.large:tests/unittest_data/dbscan.csv",
+        "rule": "files.large",
+        "severity": "info",
+        "confidence": "high",
+        "stages": [
+          "navigate",
+          "edit"
+        ],
+        "path": "tests/unittest_data/dbscan.csv",
+        "why": "250520 bytes"
+      }
+    ],
+    "counts": {
+      "error": 0,
+      "warning": 0,
+      "info": 36
+    },
+    "stages": [
+      {
+        "stage": "orient",
+        "status": "no_known_blocker",
+        "findings": []
+      },
+      {
+        "stage": "bootstrap",
+        "status": "no_known_blocker",
+        "findings": []
+      },
+      {
+        "stage": "navigate",
+        "status": "no_known_blocker",
+        "findings": []
+      },
+      {
+        "stage": "edit",
+        "status": "no_known_blocker",
+        "findings": []
+      },
+      {
+        "stage": "verify",
+        "status": "no_known_blocker",
+        "findings": []
+      },
+      {
+        "stage": "deploy",
+        "status": "no_known_blocker",
+        "findings": []
+      }
+    ],
+    "risk": "low",
+    "not_observed": [
+      "whether the commands found run and pass",
+      "CI secrets, runners and required checks",
+      "network access and credentials in the agent's environment",
+      "which instruction files a given harness version loads (measure with `repo reach`)",
+      "how a change is reviewed and merged (branch protection, required reviews)"
+    ]
+  }
+}

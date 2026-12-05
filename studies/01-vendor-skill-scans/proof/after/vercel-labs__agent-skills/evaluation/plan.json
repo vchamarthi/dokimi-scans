@@ -1,0 +1,158 @@
+{
+  "schema_version": "plan.v1",
+  "run_id": "20261202T223713Z-aacb0164",
+  "dokimi_version": "0.2.0",
+  "subjects": [
+    {
+      "id": "skill/deploy-to-vercel",
+      "kind": "skill",
+      "sha": "5a37a6329fbad3666c3207392a6a7c0110e92efb",
+      "fingerprint": "d4f3182e5e56dcbeab202b28cbdf0e619a784d0ed7fd00775387dc5d21b5f6ad"
+    },
+    {
+      "id": "skill/vercel-cli-with-tokens",
+      "kind": "skill",
+      "sha": "5a37a6329fbad3666c3207392a6a7c0110e92efb",
+      "fingerprint": "ba70eff58fdfc4330ed284d7dbf2bd6edb821b2e233e9964a4b86544f513bb5c"
+    },
+    {
+      "id": "skill/vercel-composition-patterns",
+      "kind": "skill",
+      "sha": "5a37a6329fbad3666c3207392a6a7c0110e92efb",
+      "fingerprint": "516b71322392aaa612a1f7916c699bc186d892effcc75968dc52f5e9fc2c2739"
+    },
+    {
+      "id": "skill/vercel-optimize",
+      "kind": "skill",
+      "sha": "5a37a6329fbad3666c3207392a6a7c0110e92efb",
+      "fingerprint": "58c8a3477046daaa596ab161f2969812b332083ff80506351d9fba0b3c4d09a4"
+    },
+    {
+      "id": "skill/vercel-react-best-practices",
+      "kind": "skill",
+      "sha": "5a37a6329fbad3666c3207392a6a7c0110e92efb",
+      "fingerprint": "af7c31f98efaf85d3f6c31c1a48ebebf84a683e4a5540e75855a3a6f0dafa743"
+    },
+    {
+      "id": "skill/vercel-react-native-skills",
+      "kind": "skill",
+      "sha": "5a37a6329fbad3666c3207392a6a7c0110e92efb",
+      "fingerprint": "9f9989cfc756410b462c336e0d6c43993947e8c5b1b4ffddf077333024f28498"
+    },
+    {
+      "id": "skill/vercel-react-view-transitions",
+      "kind": "skill",
+      "sha": "5a37a6329fbad3666c3207392a6a7c0110e92efb",
+      "fingerprint": "fc4136d115c9dd7581aa00518e82a609a04308ebb9ad459cc74a28915cf28ab6"
+    },
+    {
+      "id": "skill/web-design-guidelines",
+      "kind": "skill",
+      "sha": "5a37a6329fbad3666c3207392a6a7c0110e92efb",
+      "fingerprint": "282cbff5c610824d4db43c9a6cd37ec57e9a9c7557558bda77285dcb659423f3"
+    },
+    {
+      "id": "skill/writing-guidelines",
+      "kind": "skill",
+      "sha": "5a37a6329fbad3666c3207392a6a7c0110e92efb",
+      "fingerprint": "8c753b9c3106e707440525798a6185d2807ced7ff35bdd0b9a544a120871cb9d"
+    }
+  ],
+  "suites": [
+    {
+      "id": "catalog-static",
+      "hash": "fcde2a36d26c0bce208910f097c22718a5962e50a52d60ff81a11a1d0f026149",
+      "reasons": [
+        "deterministic catalog integrity and selected skill checks"
+      ]
+    }
+  ],
+  "models": [
+    null
+  ],
+  "harnesses": [
+    "catalog-static"
+  ],
+  "grader": {
+    "id": "catalog-static",
+    "digest": "sha256:f8e3c559e4aa9072ebe7f9328d4e149e856a97c8556b42126e635621cb91a7a8"
+  },
+  "varied_variable": "none-static-checks",
+  "cells": [
+    {
+      "cell_id": "c-ca51761438dc781d",
+      "arm": "catalog-static",
+      "model": null,
+      "task": "catalog-integrity",
+      "rep": 1
+    },
+    {
+      "cell_id": "c-87877022f1ff38c4",
+      "arm": "catalog-static",
+      "model": null,
+      "task": "skill/deploy-to-vercel",
+      "rep": 1
+    },
+    {
+      "cell_id": "c-3cb98962b7bb8756",
+      "arm": "catalog-static",
+      "model": null,
+      "task": "skill/vercel-cli-with-tokens",
+      "rep": 1
+    },
+    {
+      "cell_id": "c-90c53f57e729bc8e",
+      "arm": "catalog-static",
+      "model": null,
+      "task": "skill/vercel-composition-patterns",
+      "rep": 1
+    },
+    {
+      "cell_id": "c-f3eefb59211f694c",
+      "arm": "catalog-static",
+      "model": null,
+      "task": "skill/vercel-optimize",
+      "rep": 1
+    },
+    {
+      "cell_id": "c-0501f02c022297b3",
+      "arm": "catalog-static",
+      "model": null,
+      "task": "skill/vercel-react-best-practices",
+      "rep": 1
+    },
+    {
+      "cell_id": "c-13ac8e03e92d8a01",
+      "arm": "catalog-static",
+      "model": null,
+      "task": "skill/vercel-react-native-skills",
+      "rep": 1
+    },
+    {
+      "cell_id": "c-e95bd5b56743fc99",
+      "arm": "catalog-static",
+      "model": null,
+      "task": "skill/vercel-react-view-transitions",
+      "rep": 1
+    },
+    {
+      "cell_id": "c-be83fd1ebbd3d0c6",
+      "arm": "catalog-static",
+      "model": null,
+      "task": "skill/web-design-guidelines",
+      "rep": 1
+    },
+    {
+      "cell_id": "c-db9d28e88a3acd73",
+      "arm": "catalog-static",
+      "model": null,
+      "task": "skill/writing-guidelines",
+      "rep": 1
+    }
+  ],
+  "budget": {
+    "cells": 10,
+    "agent_calls": 0,
+    "cost_usd": 0
+  }
+}

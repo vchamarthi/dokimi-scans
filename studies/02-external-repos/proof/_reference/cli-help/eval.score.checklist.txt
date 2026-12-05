@@ -1,0 +1,30 @@
+usage: dokimi eval score checklist [-h] --answers ANSWERS
+                                   --questions QUESTIONS
+                                   [--baseline-arm BASELINE_ARM] [--arms ARMS]
+                                   [--judge-model JUDGE_MODEL]
+                                   [--judge-provider {openai,anthropic,google,google-vertex,openrouter,amazon-bedrock,claude-cli,codex-cli,copilot-cli}]
+                                   [--judge-temperature JUDGE_TEMPERATURE]
+                                   [--concurrency CONCURRENCY] [--out OUTPUT]
+
+options:
+  -h, --help            show this help message and exit
+  --answers ANSWERS     Arms output JSON (arms run --out)
+  --questions QUESTIONS
+                        Questions JSON whose expected_topics are the points
+  --baseline-arm BASELINE_ARM
+                        Arm the others are compared to (default: the run's
+                        baseline_arm)
+  --arms ARMS           Comma-separated arms to check (default: all)
+  --judge-model JUDGE_MODEL
+                        Judge model (default: the default judge for --judge-
+                        provider that is not the answerer's family: claude-
+                        sonnet-5-5 on anthropic and amazon-bedrock, opus on
+                        claude-cli (sonnet when the answerer is opus),
+                        gpt-6.1-sol on openai; other providers need this flag)
+  --judge-provider {openai,anthropic,google,google-vertex,openrouter,amazon-bedrock,claude-cli,codex-cli,copilot-cli}
+  --judge-temperature JUDGE_TEMPERATURE
+                        Judge sampling temperature, recorded as
+                        judge_temperature in the output
+  --concurrency CONCURRENCY
+  --out OUTPUT          Output JSON (default: <answers>_checklist.json);
+                        Markdown written next to it

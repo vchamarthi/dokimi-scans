@@ -1,0 +1,289 @@
+{
+  "schema_version": "catalog_eval.v1",
+  "run_id": "20261202T220317Z-009dba07",
+  "dokimi_version": "0.2.0",
+  "tier": "static",
+  "root": "/tmp/task5/google-gemini__gemini-skills",
+  "catalog_digest": "963cada52fb544a9ec51ee8be225ce2f53d1298420d2d14b424b2ad80e4f0025",
+  "selection": {
+    "mode": "all",
+    "changed_paths": [],
+    "selected": [
+      "gemini-api-cli",
+      "gemini-api-dev",
+      "gemini-live-api-dev",
+      "gemini-omni-flash-api"
+    ],
+    "reasons": {
+      "gemini-api-cli": [
+        "full catalog requested"
+      ],
+      "gemini-api-dev": [
+        "full catalog requested"
+      ],
+      "gemini-live-api-dev": [
+        "full catalog requested"
+      ],
+      "gemini-omni-flash-api": [
+        "full catalog requested"
+      ]
+    },
+    "unclaimed": [],
+    "removed": []
+  },
+  "skills": [
+    {
+      "name": "gemini-api-cli",
+      "path": "skills/gemini-api-cli",
+      "bundle_digest": "0d723b5eb1ab79fca5fdb05cd9b4c3f1957cc8838bbc11b3b680d8da88376ec8",
+      "checks": {
+        "status": "pass",
+        "findings": [
+          {
+            "level": "warn",
+            "code": "pipe-to-shell",
+            "message": "a download is piped into a shell or interpreter in SKILL.md (line 16); save the file, read it, then run it",
+            "path": "skills/gemini-api-cli"
+          }
+        ]
+      },
+      "evaluation": "no_tasks",
+      "evaluated_here": true,
+      "tasks": [],
+      "planned_tasks": [],
+      "evaluation_reason": "no loadable executable tasks owned by metadata.skill"
+    },
+    {
+      "name": "gemini-api-dev",
+      "path": "skills/gemini-api-dev",
+      "bundle_digest": "3518dcff813a7a9bc354c25c54ee4acb9ffed88eabc06363e6d1e099ceff27a8",
+      "checks": {
+        "status": "pass",
+        "findings": [
+          {
+            "level": "warn",
+            "code": "body-too-large",
+            "message": "SKILL.md body is 501 lines and about 6029 tokens (characters / 4); the limit is 500 lines or 5000 tokens. Move the detail into bundled files.",
+            "path": "skills/gemini-api-dev"
+          },
+          {
+            "level": "warn",
+            "code": "install-unpinned",
+            "message": "2 installs name no version (pip google-genai, npm @google/genai); pin each as `pkg==1.2.3` (pip) or `pkg@1.2.3` (npm)",
+            "path": "skills/gemini-api-dev"
+          },
+          {
+            "level": "warn",
+            "code": "legacy-model-id",
+            "message": "references/migration.md line 21: model ID 'gemini-omni-flash-preview' is retired by google on 2026-10-22; if this text calls the model, use gemini-omni-1.2-flash (the vendor's replacement; check it is still served)",
+            "path": "skills/gemini-api-dev"
+          },
+          {
+            "level": "warn",
+            "code": "legacy-model-id",
+            "message": "references/migration.md line 53: model ID 'gemini-2.0-flash' is retired by google on 2026-06-01; if this text calls the model, use gemini-3.6-flash (the vendor's replacement; check it is still served)",
+            "path": "skills/gemini-api-dev"
+          },
+          {
+            "level": "warn",
+            "code": "legacy-model-id",
+            "message": "references/migration.md line 54: model ID 'gemini-2.0-flash-lite' is retired by google on 2026-06-01; if this text calls the model, use gemini-3.1-flash-lite (the vendor's replacement; check it is still served)",
+            "path": "skills/gemini-api-dev"
+          },
+          {
+            "level": "warn",
+            "code": "legacy-model-id",
+            "message": "references/migration.md line 71: model ID 'gemini-2.0-flash-live-001' is retired by google on 2025-12-09; if this text calls the model, use gemini-3.8-live (the vendor's replacement; check it is still served)",
+            "path": "skills/gemini-api-dev"
+          }
+        ]
+      },
+      "evaluation": "no_tasks",
+      "evaluated_here": true,
+      "tasks": [],
+      "planned_tasks": [],
+      "evaluation_reason": "no loadable executable tasks owned by metadata.skill"
+    },
+    {
+      "name": "gemini-live-api-dev",
+      "path": "skills/gemini-live-api-dev",
+      "bundle_digest": "767fc32112dd440fd5d4b489ac9df210eb5222ff602a676e750576c748cb1dc2",
+      "checks": {
+        "status": "pass",
+        "findings": [
+          {
+            "level": "warn",
+            "code": "install-unpinned",
+            "message": "2 installs name no version (pip google-genai, npm @google/genai); pin each as `pkg==1.2.3` (pip) or `pkg@1.2.3` (npm)",
+            "path": "skills/gemini-live-api-dev"
+          },
+          {
+            "level": "warn",
+            "code": "legacy-model-id",
+            "message": "SKILL.md line 38: model ID 'gemini-2.0-flash-live-001' is retired by google on 2025-12-09; if this text calls the model, use gemini-3.8-live (the vendor's replacement; check it is still served)",
+            "path": "skills/gemini-live-api-dev"
+          },
+          {
+            "level": "warn",
+            "code": "legacy-model-id",
+            "message": "SKILL.md line 38: model ID 'gemini-live-2.5-flash-preview' is retired by google on 2025-12-09; if this text calls the model, use gemini-3.8-live (the vendor's replacement; check it is still served)",
+            "path": "skills/gemini-live-api-dev"
+          },
+          {
+            "level": "warn",
+            "code": "legacy-model-id",
+            "message": "references/migration.md line 22: model ID 'gemini-2.0-flash-live-001' is retired by google on 2025-12-09; if this text calls the model, use gemini-3.8-live (the vendor's replacement; check it is still served)",
+            "path": "skills/gemini-live-api-dev"
+          },
+          {
+            "level": "warn",
+            "code": "legacy-model-id",
+            "message": "references/migration.md line 22: model ID 'gemini-live-2.5-flash-preview' is retired by google on 2025-12-09; if this text calls the model, use gemini-3.8-live (the vendor's replacement; check it is still served)",
+            "path": "skills/gemini-live-api-dev"
+          }
+        ]
+      },
+      "evaluation": "no_tasks",
+      "evaluated_here": true,
+      "tasks": [],
+      "planned_tasks": [],
+      "evaluation_reason": "no loadable executable tasks owned by metadata.skill"
+    },
+    {
+      "name": "gemini-omni-flash-api",
+      "path": "skills/gemini-omni-flash-api",
+      "bundle_digest": "442e6e5f3cf6e32d6864747bee69c5da6553c746c32e4dc2c30bb0ddc9934703",
+      "checks": {
+        "status": "pass",
+        "findings": [
+          {
+            "level": "warn",
+            "code": "body-too-large",
+            "message": "SKILL.md body is 407 lines and about 6218 tokens (characters / 4); the limit is 500 lines or 5000 tokens. Move the detail into bundled files.",
+            "path": "skills/gemini-omni-flash-api"
+          },
+          {
+            "level": "warn",
+            "code": "install-unpinned",
+            "message": "1 install name no version (pip google-genai); pin each as `pkg==1.2.3` (pip) or `pkg@1.2.3` (npm)",
+            "path": "skills/gemini-omni-flash-api"
+          },
+          {
+            "level": "note",
+            "code": "script-lint",
+            "message": "bundled-script lint: ruff 7 (S603 x4, S607 x3)",
+            "path": "skills/gemini-omni-flash-api"
+          }
+        ]
+      },
+      "evaluation": "no_tasks",
+      "evaluated_here": true,
+      "tasks": [],
+      "planned_tasks": [],
+      "evaluation_reason": "no loadable executable tasks owned by metadata.skill"
+    }
+  ],
+  "problems": [
+    {
+      "level": "warn",
+      "code": "pipe-to-shell",
+      "message": "a download is piped into a shell or interpreter in SKILL.md (line 16); save the file, read it, then run it",
+      "path": "skills/gemini-api-cli"
+    },
+    {
+      "level": "warn",
+      "code": "body-too-large",
+      "message": "SKILL.md body is 501 lines and about 6029 tokens (characters / 4); the limit is 500 lines or 5000 tokens. Move the detail into bundled files.",
+      "path": "skills/gemini-api-dev"
+    },
+    {
+      "level": "warn",
+      "code": "install-unpinned",
+      "message": "2 installs name no version (pip google-genai, npm @google/genai); pin each as `pkg==1.2.3` (pip) or `pkg@1.2.3` (npm)",
+      "path": "skills/gemini-api-dev"
+    },
+    {
+      "level": "warn",
+      "code": "legacy-model-id",
+      "message": "references/migration.md line 21: model ID 'gemini-omni-flash-preview' is retired by google on 2026-10-22; if this text calls the model, use gemini-omni-1.2-flash (the vendor's replacement; check it is still served)",
+      "path": "skills/gemini-api-dev"
+    },
+    {
+      "level": "warn",
+      "code": "legacy-model-id",
+      "message": "references/migration.md line 53: model ID 'gemini-2.0-flash' is retired by google on 2026-06-01; if this text calls the model, use gemini-3.6-flash (the vendor's replacement; check it is still served)",
+      "path": "skills/gemini-api-dev"
+    },
+    {
+      "level": "warn",
+      "code": "legacy-model-id",
+      "message": "references/migration.md line 54: model ID 'gemini-2.0-flash-lite' is retired by google on 2026-06-01; if this text calls the model, use gemini-3.1-flash-lite (the vendor's replacement; check it is still served)",
+      "path": "skills/gemini-api-dev"
+    },
+    {
+      "level": "warn",
+      "code": "legacy-model-id",
+      "message": "references/migration.md line 71: model ID 'gemini-2.0-flash-live-001' is retired by google on 2025-12-09; if this text calls the model, use gemini-3.8-live (the vendor's replacement; check it is still served)",
+      "path": "skills/gemini-api-dev"
+    },
+    {
+      "level": "warn",
+      "code": "install-unpinned",
+      "message": "2 installs name no version (pip google-genai, npm @google/genai); pin each as `pkg==1.2.3` (pip) or `pkg@1.2.3` (npm)",
+      "path": "skills/gemini-live-api-dev"
+    },
+    {
+      "level": "warn",
+      "code": "legacy-model-id",
+      "message": "SKILL.md line 38: model ID 'gemini-2.0-flash-live-001' is retired by google on 2025-12-09; if this text calls the model, use gemini-3.8-live (the vendor's replacement; check it is still served)",
+      "path": "skills/gemini-live-api-dev"
+    },
+    {
+      "level": "warn",
+      "code": "legacy-model-id",
+      "message": "SKILL.md line 38: model ID 'gemini-live-2.5-flash-preview' is retired by google on 2025-12-09; if this text calls the model, use gemini-3.8-live (the vendor's replacement; check it is still served)",
+      "path": "skills/gemini-live-api-dev"
+    },
+    {
+      "level": "warn",
+      "code": "legacy-model-id",
+      "message": "references/migration.md line 22: model ID 'gemini-2.0-flash-live-001' is retired by google on 2025-12-09; if this text calls the model, use gemini-3.8-live (the vendor's replacement; check it is still served)",
+      "path": "skills/gemini-live-api-dev"
+    },
+    {
+      "level": "warn",
+      "code": "legacy-model-id",
+      "message": "references/migration.md line 22: model ID 'gemini-live-2.5-flash-preview' is retired by google on 2025-12-09; if this text calls the model, use gemini-3.8-live (the vendor's replacement; check it is still served)",
+      "path": "skills/gemini-live-api-dev"
+    },
+    {
+      "level": "warn",
+      "code": "body-too-large",
+      "message": "SKILL.md body is 407 lines and about 6218 tokens (characters / 4); the limit is 500 lines or 5000 tokens. Move the detail into bundled files.",
+      "path": "skills/gemini-omni-flash-api"
+    },
+    {
+      "level": "warn",
+      "code": "install-unpinned",
+      "message": "1 install name no version (pip google-genai); pin each as `pkg==1.2.3` (pip) or `pkg@1.2.3` (npm)",
+      "path": "skills/gemini-omni-flash-api"
+    },
+    {
+      "level": "note",
+      "code": "script-lint",
+      "message": "bundled-script lint: ruff 7 (S603 x4, S607 x3)",
+      "path": "skills/gemini-omni-flash-api"
+    }
+  ],
+  "status": "pass",
+  "source": {
+    "commit": "c4d0c62c1240e08a90546186bf320600ab6a039a",
+    "dirty": false
+  },
+  "checker": {
+    "dokimi_version": "0.2.0",
+    "python_version": "3.13.17",
+    "package_sha256": "sha256:a10aa835f10272cd08ca2e6d118ed31503b00770494c4a37c867476d8c02241a"
+  },
+  "plan_digest": "sha256:499ca87873b4b8d9ac211139a07d4bc6ad7d47c1075394cab577fed623db9bc3"
+}

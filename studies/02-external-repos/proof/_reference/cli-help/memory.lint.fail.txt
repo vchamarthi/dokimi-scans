@@ -1,0 +1,12 @@
+usage: dokimi memory lint [-h] [--fail-on {warn,fail}] [--json] memory_dir
+
+positional arguments:
+  memory_dir            The memory directory, e.g.
+                        ~/.claude/projects/<project>/memory
+
+options:
+  -h, --help            show this help message and exit
+  --fail-on {warn,fail}
+                        Exit 1 on a finding of this severity or worse (default
+                        fail)
+  --json                Print cli_output.v1 on stdout (the report under data)

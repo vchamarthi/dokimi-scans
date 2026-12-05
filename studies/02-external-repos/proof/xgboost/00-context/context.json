@@ -1,0 +1,90 @@
+{
+ "repo": "xgboost",
+ "upstream": "dmlc/xgboost",
+ "pinned_sha": "def498b6c64773c05b10b4b56d5ce91bb2906cda",
+ "pinned_date": "2026-12-01T23:11:11+08:00",
+ "tracked_files": 1462,
+ "top_extensions": [
+  [
+   ".cc",
+   285
+  ],
+  [
+   ".h",
+   257
+  ],
+  [
+   ".py",
+   209
+  ],
+  [
+   ".cu",
+   144
+  ],
+  [
+   ".rst",
+   84
+  ],
+  [
+   ".scala",
+   64
+  ],
+  [
+   ".Rd",
+   61
+  ],
+  [
+   ".R",
+   57
+  ],
+  [
+   ".java",
+   46
+  ],
+  [
+   ".cuh",
+   46
+  ]
+ ],
+ "test_files": 464,
+ "ci_workflows": [
+  ".github/workflows/cccl_nightly.yml",
+  ".github/workflows/ci_configure.yml",
+  ".github/workflows/freebsd.yml",
+  ".github/workflows/jvm_tests.yml",
+  ".github/workflows/lint.yml",
+  ".github/workflows/main.yml",
+  ".github/workflows/misc.yml",
+  ".github/workflows/pre-commit.yml",
+  ".github/workflows/python_tests.yml",
+  ".github/workflows/python_wheels_winarm64.yml",
+  ".github/workflows/r_nold.yml",
+  ".github/workflows/r_tests.yml",
+  ".github/workflows/scorecards.yml",
+  ".github/workflows/stale-prs.yml",
+  ".github/workflows/sycl_tests.yml",
+  ".github/workflows/windows.yml"
+ ],
+ "build_files": [
+  "CMakeLists.txt",
+  "R-package/CMakeLists.txt",
+  "doc/Makefile",
+  "jvm-packages/CMakeLists.txt",
+  "plugin/CMakeLists.txt",
+  "python-package/CMakeLists.txt",
+  "python-package/pyproject.toml",
+  "src/CMakeLists.txt"
+ ],
+ "guidance_files": [],
+ "guidance_total_bytes": 0,
+ "commits_since_2026-09-01": 235,
+ "ai_credited_commits": 0,
+ "reach_runs_per_harness": null,
+ "free_check_exit_codes": {
+  "scan": 0,
+  "inspect": 0,
+  "budget": 0,
+  "reach-dryrun-claude": 1,
+  "reach-dryrun-codex": 1
+ }
+}

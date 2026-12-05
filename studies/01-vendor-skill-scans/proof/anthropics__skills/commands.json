@@ -1,0 +1,94 @@
+{
+  "source": "6e83444ffacecd38b93d1be8381967de84a427f6",
+  "dokimi": "cdec9bd9edf489ca551340282cd6041053cdb859",
+  "cwd": "/tmp/task5-engine/dokimi",
+  "commands": [
+    {
+      "check": "scan",
+      "argv": [
+        "python",
+        "cli.py",
+        "repo",
+        "scan",
+        "/tmp/task5/anthropics__skills",
+        "--json"
+      ],
+      "exit": 0,
+      "seconds": 0.776
+    },
+    {
+      "check": "inspect",
+      "argv": [
+        "python",
+        "cli.py",
+        "repo",
+        "inspect",
+        "/tmp/task5/anthropics__skills",
+        "--json"
+      ],
+      "exit": 0,
+      "seconds": 0.433
+    },
+    {
+      "check": "budget",
+      "argv": [
+        "python",
+        "cli.py",
+        "repo",
+        "budget",
+        "/tmp/task5/anthropics__skills",
+        "--json"
+      ],
+      "exit": 0,
+      "seconds": 0.481
+    },
+    {
+      "check": "formats",
+      "argv": [
+        "python",
+        "cli.py",
+        "catalog",
+        "formats",
+        "--root",
+        "/tmp/task5/anthropics__skills",
+        "--json"
+      ],
+      "exit": 0,
+      "seconds": 0.492
+    },
+    {
+      "check": "check",
+      "argv": [
+        "python",
+        "cli.py",
+        "catalog",
+        "check",
+        "--root",
+        "/tmp/task5/anthropics__skills",
+        "--kind",
+        "skills",
+        "--strict",
+        "--json"
+      ],
+      "exit": 1,
+      "seconds": 7.535
+    },
+    {
+      "check": "eval",
+      "argv": [
+        "python",
+        "cli.py",
+        "catalog",
+        "eval",
+        "/tmp/task5/anthropics__skills",
+        "--tier",
+        "static",
+        "--out-dir",
+        "/tmp/evidence/baseline/anthropics__skills/evaluation",
+        "--json"
+      ],
+      "exit": 1,
+      "seconds": 7.373
+    }
+  ]
+}

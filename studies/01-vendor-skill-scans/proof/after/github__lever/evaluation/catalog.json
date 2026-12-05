@@ -1,0 +1,1785 @@
+{
+  "schema_version": "catalog_eval.v1",
+  "run_id": "20261202T223630Z-9469a537",
+  "dokimi_version": "0.2.0",
+  "tier": "static",
+  "root": "/tmp/task5/github__lever",
+  "catalog_digest": "cd0733104bb3e8b0b7456bf31b1ec76562dacb5ab6c1f7003e74d1299e5aef84",
+  "selection": {
+    "mode": "all",
+    "changed_paths": [],
+    "selected": [
+      "automate-it",
+      "autonomous-delivery",
+      "autonomy-dial",
+      "brief",
+      "cross-model-review",
+      "experiment-arms",
+      "find-the-loop",
+      "keep-the-pool-full",
+      "landing-plan",
+      "lever",
+      "pr-shepherd",
+      "progress-contract",
+      "prompt-mirror",
+      "refactor-pipeline",
+      "run-health-review",
+      "steer-once"
+    ],
+    "reasons": {
+      "automate-it": [
+        "full catalog requested"
+      ],
+      "autonomous-delivery": [
+        "full catalog requested"
+      ],
+      "autonomy-dial": [
+        "full catalog requested"
+      ],
+      "brief": [
+        "full catalog requested"
+      ],
+      "cross-model-review": [
+        "full catalog requested"
+      ],
+      "experiment-arms": [
+        "full catalog requested"
+      ],
+      "find-the-loop": [
+        "full catalog requested"
+      ],
+      "keep-the-pool-full": [
+        "full catalog requested"
+      ],
+      "landing-plan": [
+        "full catalog requested"
+      ],
+      "lever": [
+        "full catalog requested"
+      ],
+      "pr-shepherd": [
+        "full catalog requested"
+      ],
+      "progress-contract": [
+        "full catalog requested"
+      ],
+      "prompt-mirror": [
+        "full catalog requested"
+      ],
+      "refactor-pipeline": [
+        "full catalog requested"
+      ],
+      "run-health-review": [
+        "full catalog requested"
+      ],
+      "steer-once": [
+        "full catalog requested"
+      ]
+    },
+    "unclaimed": [],
+    "removed": []
+  },
+  "skills": [
+    {
+      "name": "automate-it",
+      "path": "skills/automate-it",
+      "bundle_digest": "5f0f64b88ba8b5a6e7001364a5adafc9edc4325da558e16059f979704de4b709",
+      "checks": {
+        "status": "pass",
+        "findings": [
+          {
+            "level": "warn",
+            "code": "link-escapes-skill",
+            "message": "link '../../automations/README.md' points outside the skill directory; it breaks when the skill is installed alone",
+            "path": "skills/automate-it",
+            "line": 67
+          },
+          {
+            "level": "warn",
+            "code": "link-escapes-skill",
+            "message": "link '../../automations/improver/README.md' points outside the skill directory; it breaks when the skill is installed alone",
+            "path": "skills/automate-it",
+            "line": 40
+          },
+          {
+            "level": "warn",
+            "code": "link-escapes-skill",
+            "message": "link '../../docs/autonomy.md' points outside the skill directory; it breaks when the skill is installed alone",
+            "path": "skills/automate-it",
+            "line": 39
+          }
+        ]
+      },
+      "evaluation": "no_tasks",
+      "evaluated_here": true,
+      "tasks": [],
+      "planned_tasks": [],
+      "evaluation_reason": "no loadable executable tasks owned by metadata.skill"
+    },
+    {
+      "name": "autonomous-delivery",
+      "path": "skills/autonomous-delivery",
+      "bundle_digest": "f9eb392e1f251b4baef1ed7b9ad2b38db956e904eb589e63ddda4d0a5f948a04",
+      "checks": {
+        "status": "pass",
+        "findings": [
+          {
+            "level": "warn",
+            "code": "body-too-large",
+            "message": "SKILL.md body is 267 lines and about 6435 tokens (characters / 4); the limit is 500 lines or 5000 tokens. Move the detail into bundled files.",
+            "path": "skills/autonomous-delivery"
+          },
+          {
+            "level": "warn",
+            "code": "link-escapes-skill",
+            "message": "link '../../docs/autonomy.md' points outside the skill directory; it breaks when the skill is installed alone",
+            "path": "skills/autonomous-delivery",
+            "line": 57
+          },
+          {
+            "level": "warn",
+            "code": "link-escapes-skill",
+            "message": "link '../../docs/modes.md' points outside the skill directory; it breaks when the skill is installed alone",
+            "path": "skills/autonomous-delivery",
+            "line": 9
+          },
+          {
+            "level": "warn",
+            "code": "link-escapes-skill",
+            "message": "link '../../docs/spend.md' points outside the skill directory; it breaks when the skill is installed alone",
+            "path": "skills/autonomous-delivery",
+            "line": 44
+          },
+          {
+            "level": "warn",
+            "code": "link-escapes-skill",
+            "message": "link '../../docs/tracking.md' points outside the skill directory; it breaks when the skill is installed alone",
+            "path": "skills/autonomous-delivery",
+            "line": 75
+          },
+          {
+            "level": "warn",
+            "code": "link-escapes-skill",
+            "message": "link '../../templates/brief.md' points outside the skill directory; it breaks when the skill is installed alone",
+            "path": "skills/autonomous-delivery",
+            "line": 79
+          },
+          {
+            "level": "warn",
+            "code": "link-escapes-skill",
+            "message": "link '../../templates/handoff.md' points outside the skill directory; it breaks when the skill is installed alone",
+            "path": "skills/autonomous-delivery",
+            "line": 187
+          },
+          {
+            "level": "warn",
+            "code": "link-escapes-skill",
+            "message": "link '../../templates/ledger.md' points outside the skill directory; it breaks when the skill is installed alone",
+            "path": "skills/autonomous-delivery",
+            "line": 39
+          },
+          {
+            "level": "warn",
+            "code": "link-escapes-skill",
+            "message": "link '../../templates/status-digest.md' points outside the skill directory; it breaks when the skill is installed alone",
+            "path": "skills/autonomous-delivery",
+            "line": 178
+          },
+          {
+            "level": "warn",
+            "code": "link-escapes-skill",
+            "message": "link '../automate-it/SKILL.md' points outside the skill directory; it breaks when the skill is installed alone",
+            "path": "skills/autonomous-delivery",
+            "line": 201
+          },
+          {
+            "level": "warn",
+            "code": "link-escapes-skill",
+            "message": "link '../brief/SKILL.md' points outside the skill directory; it breaks when the skill is installed alone",
+            "path": "skills/autonomous-delivery",
+            "line": 26
+          },
+          {
+            "level": "warn",
+            "code": "link-escapes-skill",
+            "message": "link '../cross-model-review/SKILL.md' points outside the skill directory; it breaks when the skill is installed alone",
+            "path": "skills/autonomous-delivery",
+            "line": 151
+          },
+          {
+            "level": "warn",
+            "code": "link-escapes-skill",
+            "message": "link '../experiment-arms/SKILL.md' points outside the skill directory; it breaks when the skill is installed alone",
+            "path": "skills/autonomous-delivery",
+            "line": 196
+          },
+          {
+            "level": "warn",
+            "code": "link-escapes-skill",
+            "message": "link '../find-the-loop/SKILL.md' points outside the skill directory; it breaks when the skill is installed alone",
+            "path": "skills/autonomous-delivery",
+            "line": 9
+          },
+          {
+            "level": "warn",
+            "code": "link-escapes-skill",
+            "message": "link '../keep-the-pool-full/SKILL.md' points outside the skill directory; it breaks when the skill is installed alone",
+            "path": "skills/autonomous-delivery",
+            "line": 144
+          },
+          {
+            "level": "warn",
+            "code": "link-escapes-skill",
+            "message": "link '../landing-plan/SKILL.md' points outside the skill directory; it breaks when the skill is installed alone",
+            "path": "skills/autonomous-delivery",
+            "line": 68
+          },
+          {
+            "level": "warn",
+            "code": "link-escapes-skill",
+            "message": "link '../pr-shepherd/SKILL.md' points outside the skill directory; it breaks when the skill is installed alone",
+            "path": "skills/autonomous-delivery",
+            "line": 25
+          },
+          {
+            "level": "warn",
+            "code": "link-escapes-skill",
+            "message": "link '../progress-contract/SKILL.md' points outside the skill directory; it breaks when the skill is installed alone",
+            "path": "skills/autonomous-delivery",
+            "line": 178
+          },
+          {
+            "level": "warn",
+            "code": "link-escapes-skill",
+            "message": "link '../steer-once/SKILL.md' points outside the skill directory; it breaks when the skill is installed alone",
+            "path": "skills/autonomous-delivery",
+            "line": 195
+          }
+        ]
+      },
+      "evaluation": "no_tasks",
+      "evaluated_here": true,
+      "tasks": [],
+      "planned_tasks": [],
+      "evaluation_reason": "no loadable executable tasks owned by metadata.skill"
+    },
+    {
+      "name": "autonomy-dial",
+      "path": "skills/autonomy-dial",
+      "bundle_digest": "86151ca7b2faf231a1c11214c6328e48d8da84e63569031298548a3488007c2d",
+      "checks": {
+        "status": "pass",
+        "findings": [
+          {
+            "level": "warn",
+            "code": "link-escapes-skill",
+            "message": "link '../../config/autonomy.example.yml' points outside the skill directory; it breaks when the skill is installed alone",
+            "path": "skills/autonomy-dial",
+            "line": 44
+          },
+          {
+            "level": "warn",
+            "code": "link-escapes-skill",
+            "message": "link '../../config/personal.example.yml' points outside the skill directory; it breaks when the skill is installed alone",
+            "path": "skills/autonomy-dial",
+            "line": 45
+          },
+          {
+            "level": "warn",
+            "code": "link-escapes-skill",
+            "message": "link '../../docs/autonomy.md' points outside the skill directory; it breaks when the skill is installed alone",
+            "path": "skills/autonomy-dial",
+            "line": 9
+          },
+          {
+            "level": "warn",
+            "code": "path-missing",
+            "message": "'templates/handoff.md' (in 'templates/handoff.md') names no file in the skill directory (it exists from the catalog root: the skill works only from a checkout of its repository); add the file or fix the path",
+            "path": "skills/autonomy-dial",
+            "line": 84
+          }
+        ]
+      },
+      "evaluation": "no_tasks",
+      "evaluated_here": true,
+      "tasks": [],
+      "planned_tasks": [],
+      "evaluation_reason": "no loadable executable tasks owned by metadata.skill"
+    },
+    {
+      "name": "brief",
+      "path": "skills/brief",
+      "bundle_digest": "9d05ed73fc5726476597336274173ce54d32ee5d5f0f442d55721880fd70ce55",
+      "checks": {
+        "status": "pass",
+        "findings": [
+          {
+            "level": "warn",
+            "code": "link-escapes-skill",
+            "message": "link '../../docs/autonomy.md' points outside the skill directory; it breaks when the skill is installed alone",
+            "path": "skills/brief",
+            "line": 28
+          },
+          {
+            "level": "warn",
+            "code": "link-escapes-skill",
+            "message": "link '../../docs/spend.md' points outside the skill directory; it breaks when the skill is installed alone",
+            "path": "skills/brief",
+            "line": 27
+          },
+          {
+            "level": "warn",
+            "code": "link-escapes-skill",
+            "message": "link '../../docs/tracking.md' points outside the skill directory; it breaks when the skill is installed alone",
+            "path": "skills/brief",
+            "line": 41
+          },
+          {
+            "level": "warn",
+            "code": "link-escapes-skill",
+            "message": "link '../../templates/brief.md' points outside the skill directory; it breaks when the skill is installed alone",
+            "path": "skills/brief",
+            "line": 9
+          },
+          {
+            "level": "warn",
+            "code": "link-escapes-skill",
+            "message": "link '../../templates/status-digest.md' points outside the skill directory; it breaks when the skill is installed alone",
+            "path": "skills/brief",
+            "line": 39
+          },
+          {
+            "level": "warn",
+            "code": "link-escapes-skill",
+            "message": "link '../progress-contract/SKILL.md#evidence-levels' points outside the skill directory; it breaks when the skill is installed alone",
+            "path": "skills/brief",
+            "line": 24
+          },
+          {
+            "level": "warn",
+            "code": "path-missing",
+            "message": "'templates/brief.md' (in 'templates/brief.md') names no file in the skill directory (it exists from the catalog root: the skill works only from a checkout of its repository); add the file or fix the path",
+            "path": "skills/brief",
+            "line": 9
+          }
+        ]
+      },
+      "evaluation": "no_tasks",
+      "evaluated_here": true,
+      "tasks": [],
+      "planned_tasks": [],
+      "evaluation_reason": "no loadable executable tasks owned by metadata.skill"
+    },
+    {
+      "name": "cross-model-review",
+      "path": "skills/cross-model-review",
+      "bundle_digest": "5a2d43163325b6a2e59ec060981cdcaeaf29ee0f1c672460610b5f8263cd0cb9",
+      "checks": {
+        "status": "pass",
+        "findings": [
+          {
+            "level": "warn",
+            "code": "link-escapes-skill",
+            "message": "link '../../docs/autonomy.md' points outside the skill directory; it breaks when the skill is installed alone",
+            "path": "skills/cross-model-review",
+            "line": 25
+          },
+          {
+            "level": "warn",
+            "code": "link-escapes-skill",
+            "message": "link '../automate-it/SKILL.md' points outside the skill directory; it breaks when the skill is installed alone",
+            "path": "skills/cross-model-review",
+            "line": 61
+          }
+        ]
+      },
+      "evaluation": "no_tasks",
+      "evaluated_here": true,
+      "tasks": [],
+      "planned_tasks": [],
+      "evaluation_reason": "no loadable executable tasks owned by metadata.skill"
+    },
+    {
+      "name": "experiment-arms",
+      "path": "skills/experiment-arms",
+      "bundle_digest": "270f75e24cd19842098ce932e2fa7175e885e6faf2f831cc65e481289efeecd8",
+      "checks": {
+        "status": "pass",
+        "findings": [
+          {
+            "level": "warn",
+            "code": "link-escapes-skill",
+            "message": "link '../../docs/autonomy.md' points outside the skill directory; it breaks when the skill is installed alone",
+            "path": "skills/experiment-arms",
+            "line": 49
+          },
+          {
+            "level": "warn",
+            "code": "link-escapes-skill",
+            "message": "link '../../templates/ledger.md' points outside the skill directory; it breaks when the skill is installed alone",
+            "path": "skills/experiment-arms",
+            "line": 47
+          },
+          {
+            "level": "warn",
+            "code": "link-escapes-skill",
+            "message": "link '../../templates/loop-card.md' points outside the skill directory; it breaks when the skill is installed alone",
+            "path": "skills/experiment-arms",
+            "line": 11
+          },
+          {
+            "level": "warn",
+            "code": "link-escapes-skill",
+            "message": "link '../../templates/status-digest.md' points outside the skill directory; it breaks when the skill is installed alone",
+            "path": "skills/experiment-arms",
+            "line": 53
+          },
+          {
+            "level": "note",
+            "code": "script-lint",
+            "message": "bundled-script lint: ruff 22 (S607 x11, S603 x10, S311 x1)",
+            "path": "skills/experiment-arms"
+          }
+        ]
+      },
+      "evaluation": "no_tasks",
+      "evaluated_here": true,
+      "tasks": [],
+      "planned_tasks": [],
+      "evaluation_reason": "no loadable executable tasks owned by metadata.skill"
+    },
+    {
+      "name": "find-the-loop",
+      "path": "skills/find-the-loop",
+      "bundle_digest": "11e7daca90bcd84493e6b6526f82fd87b810ba78db59139401a969906116e650",
+      "checks": {
+        "status": "pass",
+        "findings": [
+          {
+            "level": "warn",
+            "code": "link-escapes-skill",
+            "message": "link '../../docs/autonomy.md' points outside the skill directory; it breaks when the skill is installed alone",
+            "path": "skills/find-the-loop",
+            "line": 51
+          },
+          {
+            "level": "warn",
+            "code": "link-escapes-skill",
+            "message": "link '../../docs/modes.md' points outside the skill directory; it breaks when the skill is installed alone",
+            "path": "skills/find-the-loop",
+            "line": 31
+          },
+          {
+            "level": "warn",
+            "code": "link-escapes-skill",
+            "message": "link '../../templates/ledger.md' points outside the skill directory; it breaks when the skill is installed alone",
+            "path": "skills/find-the-loop",
+            "line": 52
+          },
+          {
+            "level": "warn",
+            "code": "link-escapes-skill",
+            "message": "link '../../templates/loop-card.md' points outside the skill directory; it breaks when the skill is installed alone",
+            "path": "skills/find-the-loop",
+            "line": 18
+          }
+        ]
+      },
+      "evaluation": "no_tasks",
+      "evaluated_here": true,
+      "tasks": [],
+      "planned_tasks": [],
+      "evaluation_reason": "no loadable executable tasks owned by metadata.skill"
+    },
+    {
+      "name": "keep-the-pool-full",
+      "path": "skills/keep-the-pool-full",
+      "bundle_digest": "7401ada2baeb38cf6c89db9f3da649313e3fad071d59b26c358f1abe35da5b5e",
+      "checks": {
+        "status": "pass",
+        "findings": [
+          {
+            "level": "warn",
+            "code": "link-escapes-skill",
+            "message": "link '../../docs/autonomy.md' points outside the skill directory; it breaks when the skill is installed alone",
+            "path": "skills/keep-the-pool-full",
+            "line": 60
+          }
+        ]
+      },
+      "evaluation": "no_tasks",
+      "evaluated_here": true,
+      "tasks": [],
+      "planned_tasks": [],
+      "evaluation_reason": "no loadable executable tasks owned by metadata.skill"
+    },
+    {
+      "name": "landing-plan",
+      "path": "skills/landing-plan",
+      "bundle_digest": "5521615ce7a6b7986eda1d3b6335fbc7c5d08b2634938bec077bcf3e93f88aaa",
+      "checks": {
+        "status": "pass",
+        "findings": [
+          {
+            "level": "warn",
+            "code": "link-escapes-skill",
+            "message": "link '../../docs/autonomy.md' points outside the skill directory; it breaks when the skill is installed alone",
+            "path": "skills/landing-plan",
+            "line": 21
+          },
+          {
+            "level": "warn",
+            "code": "link-escapes-skill",
+            "message": "link '../../templates/handoff.md' points outside the skill directory; it breaks when the skill is installed alone",
+            "path": "skills/landing-plan",
+            "line": 43
+          },
+          {
+            "level": "warn",
+            "code": "link-escapes-skill",
+            "message": "link '../../templates/ledger.md' points outside the skill directory; it breaks when the skill is installed alone",
+            "path": "skills/landing-plan",
+            "line": 75
+          },
+          {
+            "level": "warn",
+            "code": "link-escapes-skill",
+            "message": "link '../experiment-arms/SKILL.md' points outside the skill directory; it breaks when the skill is installed alone",
+            "path": "skills/landing-plan",
+            "line": 15
+          },
+          {
+            "level": "warn",
+            "code": "link-escapes-skill",
+            "message": "link '../pr-shepherd/SKILL.md' points outside the skill directory; it breaks when the skill is installed alone",
+            "path": "skills/landing-plan",
+            "line": 19
+          },
+          {
+            "level": "warn",
+            "code": "path-missing",
+            "message": "'templates/handoff.md' (in 'templates/handoff.md') names no file in the skill directory (it exists from the catalog root: the skill works only from a checkout of its repository); add the file or fix the path",
+            "path": "skills/landing-plan",
+            "line": 43
+          },
+          {
+            "level": "note",
+            "code": "script-lint",
+            "message": "bundled-script lint: ruff 6 (S603 x3, S607 x3)",
+            "path": "skills/landing-plan"
+          }
+        ]
+      },
+      "evaluation": "no_tasks",
+      "evaluated_here": true,
+      "tasks": [],
+      "planned_tasks": [],
+      "evaluation_reason": "no loadable executable tasks owned by metadata.skill"
+    },
+    {
+      "name": "lever",
+      "path": "skills/lever",
+      "bundle_digest": "0be847177c6493036e78d98637f0bedd91792198854263be59dbc36ef2e9f763",
+      "checks": {
+        "status": "pass",
+        "findings": [
+          {
+            "level": "warn",
+            "code": "link-escapes-skill",
+            "message": "link '../../config/autonomy.example.yml' points outside the skill directory; it breaks when the skill is installed alone",
+            "path": "skills/lever",
+            "line": 92
+          },
+          {
+            "level": "warn",
+            "code": "link-escapes-skill",
+            "message": "link '../../config/personal.example.yml' points outside the skill directory; it breaks when the skill is installed alone",
+            "path": "skills/lever",
+            "line": 88
+          },
+          {
+            "level": "warn",
+            "code": "link-escapes-skill",
+            "message": "link '../../docs/examples.md' points outside the skill directory; it breaks when the skill is installed alone",
+            "path": "skills/lever",
+            "line": 125
+          },
+          {
+            "level": "warn",
+            "code": "link-escapes-skill",
+            "message": "link '../../docs/spend.md' points outside the skill directory; it breaks when the skill is installed alone",
+            "path": "skills/lever",
+            "line": 59
+          },
+          {
+            "level": "warn",
+            "code": "link-escapes-skill",
+            "message": "link '../../docs/tracking.md' points outside the skill directory; it breaks when the skill is installed alone",
+            "path": "skills/lever",
+            "line": 111
+          },
+          {
+            "level": "warn",
+            "code": "link-escapes-skill",
+            "message": "link '../automate-it/' points outside the skill directory; it breaks when the skill is installed alone",
+            "path": "skills/lever",
+            "line": 54
+          },
+          {
+            "level": "warn",
+            "code": "link-escapes-skill",
+            "message": "link '../autonomous-delivery/' points outside the skill directory; it breaks when the skill is installed alone",
+            "path": "skills/lever",
+            "line": 45
+          },
+          {
+            "level": "warn",
+            "code": "link-escapes-skill",
+            "message": "link '../autonomy-dial/' points outside the skill directory; it breaks when the skill is installed alone",
+            "path": "skills/lever",
+            "line": 58
+          },
+          {
+            "level": "warn",
+            "code": "link-escapes-skill",
+            "message": "link '../brief/' points outside the skill directory; it breaks when the skill is installed alone",
+            "path": "skills/lever",
+            "line": 44
+          },
+          {
+            "level": "warn",
+            "code": "link-escapes-skill",
+            "message": "link '../cross-model-review/' points outside the skill directory; it breaks when the skill is installed alone",
+            "path": "skills/lever",
+            "line": 53
+          },
+          {
+            "level": "warn",
+            "code": "link-escapes-skill",
+            "message": "link '../experiment-arms/' points outside the skill directory; it breaks when the skill is installed alone",
+            "path": "skills/lever",
+            "line": 52
+          },
+          {
+            "level": "warn",
+            "code": "link-escapes-skill",
+            "message": "link '../find-the-loop/' points outside the skill directory; it breaks when the skill is installed alone",
+            "path": "skills/lever",
+            "line": 51
+          },
+          {
+            "level": "warn",
+            "code": "link-escapes-skill",
+            "message": "link '../keep-the-pool-full/' points outside the skill directory; it breaks when the skill is installed alone",
+            "path": "skills/lever",
+            "line": 47
+          },
+          {
+            "level": "warn",
+            "code": "link-escapes-skill",
+            "message": "link '../landing-plan/' points outside the skill directory; it breaks when the skill is installed alone",
+            "path": "skills/lever",
+            "line": 49
+          },
+          {
+            "level": "warn",
+            "code": "link-escapes-skill",
+            "message": "link '../pr-shepherd/' points outside the skill directory; it breaks when the skill is installed alone",
+            "path": "skills/lever",
+            "line": 48
+          },
+          {
+            "level": "warn",
+            "code": "link-escapes-skill",
+            "message": "link '../progress-contract/' points outside the skill directory; it breaks when the skill is installed alone",
+            "path": "skills/lever",
+            "line": 50
+          },
+          {
+            "level": "warn",
+            "code": "link-escapes-skill",
+            "message": "link '../prompt-mirror/' points outside the skill directory; it breaks when the skill is installed alone",
+            "path": "skills/lever",
+            "line": 56
+          },
+          {
+            "level": "warn",
+            "code": "link-escapes-skill",
+            "message": "link '../refactor-pipeline/' points outside the skill directory; it breaks when the skill is installed alone",
+            "path": "skills/lever",
+            "line": 46
+          },
+          {
+            "level": "warn",
+            "code": "link-escapes-skill",
+            "message": "link '../run-health-review/' points outside the skill directory; it breaks when the skill is installed alone",
+            "path": "skills/lever",
+            "line": 55
+          },
+          {
+            "level": "warn",
+            "code": "link-escapes-skill",
+            "message": "link '../steer-once/' points outside the skill directory; it breaks when the skill is installed alone",
+            "path": "skills/lever",
+            "line": 57
+          }
+        ]
+      },
+      "evaluation": "no_tasks",
+      "evaluated_here": true,
+      "tasks": [],
+      "planned_tasks": [],
+      "evaluation_reason": "no loadable executable tasks owned by metadata.skill"
+    },
+    {
+      "name": "pr-shepherd",
+      "path": "skills/pr-shepherd",
+      "bundle_digest": "fe25a315a528a4f4a802c871b1cc927708b247029e17cfdafaa2b0f22f9208cf",
+      "checks": {
+        "status": "pass",
+        "findings": [
+          {
+            "level": "warn",
+            "code": "link-escapes-skill",
+            "message": "link '../../automations/pr-shepherd/' points outside the skill directory; it breaks when the skill is installed alone",
+            "path": "skills/pr-shepherd",
+            "line": 11
+          },
+          {
+            "level": "warn",
+            "code": "link-escapes-skill",
+            "message": "link '../../docs/autonomy.md' points outside the skill directory; it breaks when the skill is installed alone",
+            "path": "skills/pr-shepherd",
+            "line": 26
+          },
+          {
+            "level": "warn",
+            "code": "link-escapes-skill",
+            "message": "link '../../templates/handoff.md' points outside the skill directory; it breaks when the skill is installed alone",
+            "path": "skills/pr-shepherd",
+            "line": 51
+          },
+          {
+            "level": "warn",
+            "code": "link-escapes-skill",
+            "message": "link '../../templates/ledger.md' points outside the skill directory; it breaks when the skill is installed alone",
+            "path": "skills/pr-shepherd",
+            "line": 77
+          },
+          {
+            "level": "warn",
+            "code": "link-escapes-skill",
+            "message": "link '../autonomous-delivery/SKILL.md' points outside the skill directory; it breaks when the skill is installed alone",
+            "path": "skills/pr-shepherd",
+            "line": 17
+          },
+          {
+            "level": "warn",
+            "code": "link-escapes-skill",
+            "message": "link '../autonomy-dial/SKILL.md' points outside the skill directory; it breaks when the skill is installed alone",
+            "path": "skills/pr-shepherd",
+            "line": 26
+          },
+          {
+            "level": "warn",
+            "code": "link-escapes-skill",
+            "message": "link '../landing-plan/SKILL.md' points outside the skill directory; it breaks when the skill is installed alone",
+            "path": "skills/pr-shepherd",
+            "line": 20
+          },
+          {
+            "level": "warn",
+            "code": "link-escapes-skill",
+            "message": "link '../progress-contract/SKILL.md' points outside the skill directory; it breaks when the skill is installed alone",
+            "path": "skills/pr-shepherd",
+            "line": 80
+          }
+        ]
+      },
+      "evaluation": "no_tasks",
+      "evaluated_here": true,
+      "tasks": [],
+      "planned_tasks": [],
+      "evaluation_reason": "no loadable executable tasks owned by metadata.skill"
+    },
+    {
+      "name": "progress-contract",
+      "path": "skills/progress-contract",
+      "bundle_digest": "7292073a6846232a126549973867bf9b0be2a18e8daec31a3db4a7395bed53bf",
+      "checks": {
+        "status": "pass",
+        "findings": [
+          {
+            "level": "warn",
+            "code": "link-escapes-skill",
+            "message": "link '../../docs/tracking.md' points outside the skill directory; it breaks when the skill is installed alone",
+            "path": "skills/progress-contract",
+            "line": 36
+          },
+          {
+            "level": "warn",
+            "code": "link-escapes-skill",
+            "message": "link '../../templates/status-digest.md' points outside the skill directory; it breaks when the skill is installed alone",
+            "path": "skills/progress-contract",
+            "line": 9
+          },
+          {
+            "level": "warn",
+            "code": "link-escapes-skill",
+            "message": "link '../autonomous-delivery/SKILL.md' points outside the skill directory; it breaks when the skill is installed alone",
+            "path": "skills/progress-contract",
+            "line": 62
+          },
+          {
+            "level": "warn",
+            "code": "path-missing",
+            "message": "'templates/status-digest.md' (in 'templates/status-digest.md') names no file in the skill directory (it exists from the catalog root: the skill works only from a checkout of its repository); add the file or fix the path",
+            "path": "skills/progress-contract",
+            "line": 9
+          }
+        ]
+      },
+      "evaluation": "no_tasks",
+      "evaluated_here": true,
+      "tasks": [],
+      "planned_tasks": [],
+      "evaluation_reason": "no loadable executable tasks owned by metadata.skill"
+    },
+    {
+      "name": "prompt-mirror",
+      "path": "skills/prompt-mirror",
+      "bundle_digest": "f71c77ad6717d51ce3f04b273f864afb91d88ab9bc7334446f04a277f749a1e6",
+      "checks": {
+        "status": "pass",
+        "findings": [
+          {
+            "level": "warn",
+            "code": "link-escapes-skill",
+            "message": "link '../automate-it/SKILL.md' points outside the skill directory; it breaks when the skill is installed alone",
+            "path": "skills/prompt-mirror",
+            "line": 79
+          },
+          {
+            "level": "warn",
+            "code": "link-escapes-skill",
+            "message": "link '../brief/SKILL.md' points outside the skill directory; it breaks when the skill is installed alone",
+            "path": "skills/prompt-mirror",
+            "line": 79
+          },
+          {
+            "level": "warn",
+            "code": "link-escapes-skill",
+            "message": "link '../find-the-loop/SKILL.md' points outside the skill directory; it breaks when the skill is installed alone",
+            "path": "skills/prompt-mirror",
+            "line": 79
+          },
+          {
+            "level": "warn",
+            "code": "link-escapes-skill",
+            "message": "link '../progress-contract/SKILL.md' points outside the skill directory; it breaks when the skill is installed alone",
+            "path": "skills/prompt-mirror",
+            "line": 79
+          },
+          {
+            "level": "warn",
+            "code": "link-escapes-skill",
+            "message": "link '../steer-once/SKILL.md' points outside the skill directory; it breaks when the skill is installed alone",
+            "path": "skills/prompt-mirror",
+            "line": 9
+          },
+          {
+            "level": "note",
+            "code": "script-lint",
+            "message": "bundled-script lint: ruff 1 (S608 x1)",
+            "path": "skills/prompt-mirror"
+          }
+        ]
+      },
+      "evaluation": "no_tasks",
+      "evaluated_here": true,
+      "tasks": [],
+      "planned_tasks": [],
+      "evaluation_reason": "no loadable executable tasks owned by metadata.skill"
+    },
+    {
+      "name": "refactor-pipeline",
+      "path": "skills/refactor-pipeline",
+      "bundle_digest": "d20499fa49edda8aa3d47eed4f64d17168e6770461aaa89b2b177e8e4873fa1d",
+      "checks": {
+        "status": "pass",
+        "findings": [
+          {
+            "level": "warn",
+            "code": "link-escapes-skill",
+            "message": "link '../../docs/autonomy.md' points outside the skill directory; it breaks when the skill is installed alone",
+            "path": "skills/refactor-pipeline",
+            "line": 82
+          },
+          {
+            "level": "warn",
+            "code": "link-escapes-skill",
+            "message": "link '../automate-it/SKILL.md' points outside the skill directory; it breaks when the skill is installed alone",
+            "path": "skills/refactor-pipeline",
+            "line": 92
+          },
+          {
+            "level": "warn",
+            "code": "link-escapes-skill",
+            "message": "link '../autonomous-delivery/SKILL.md' points outside the skill directory; it breaks when the skill is installed alone",
+            "path": "skills/refactor-pipeline",
+            "line": 30
+          },
+          {
+            "level": "warn",
+            "code": "link-escapes-skill",
+            "message": "link '../brief/SKILL.md' points outside the skill directory; it breaks when the skill is installed alone",
+            "path": "skills/refactor-pipeline",
+            "line": 30
+          },
+          {
+            "level": "warn",
+            "code": "link-escapes-skill",
+            "message": "link '../experiment-arms/SKILL.md' points outside the skill directory; it breaks when the skill is installed alone",
+            "path": "skills/refactor-pipeline",
+            "line": 31
+          },
+          {
+            "level": "warn",
+            "code": "link-escapes-skill",
+            "message": "link '../find-the-loop/SKILL.md' points outside the skill directory; it breaks when the skill is installed alone",
+            "path": "skills/refactor-pipeline",
+            "line": 31
+          },
+          {
+            "level": "warn",
+            "code": "link-escapes-skill",
+            "message": "link '../pr-shepherd/SKILL.md' points outside the skill directory; it breaks when the skill is installed alone",
+            "path": "skills/refactor-pipeline",
+            "line": 32
+          },
+          {
+            "level": "warn",
+            "code": "link-escapes-skill",
+            "message": "link '../steer-once/SKILL.md' points outside the skill directory; it breaks when the skill is installed alone",
+            "path": "skills/refactor-pipeline",
+            "line": 83
+          }
+        ]
+      },
+      "evaluation": "no_tasks",
+      "evaluated_here": true,
+      "tasks": [],
+      "planned_tasks": [],
+      "evaluation_reason": "no loadable executable tasks owned by metadata.skill"
+    },
+    {
+      "name": "run-health-review",
+      "path": "skills/run-health-review",
+      "bundle_digest": "755be5cfd8d100fdf9d702530b8936318db860c97c958232694b5d4ef96185c6",
+      "checks": {
+        "status": "pass",
+        "findings": [
+          {
+            "level": "warn",
+            "code": "link-escapes-skill",
+            "message": "link '../../automations/automation-health/README.md' points outside the skill directory; it breaks when the skill is installed alone",
+            "path": "skills/run-health-review",
+            "line": 95
+          },
+          {
+            "level": "warn",
+            "code": "link-escapes-skill",
+            "message": "link '../../docs/autonomy.md' points outside the skill directory; it breaks when the skill is installed alone",
+            "path": "skills/run-health-review",
+            "line": 85
+          }
+        ]
+      },
+      "evaluation": "no_tasks",
+      "evaluated_here": true,
+      "tasks": [],
+      "planned_tasks": [],
+      "evaluation_reason": "no loadable executable tasks owned by metadata.skill"
+    },
+    {
+      "name": "steer-once",
+      "path": "skills/steer-once",
+      "bundle_digest": "d5c008d219c1c5a47d235ae4f56ac3454c1e77a688cd2f4a6d704115716c20a6",
+      "checks": {
+        "status": "pass",
+        "findings": [
+          {
+            "level": "warn",
+            "code": "link-escapes-skill",
+            "message": "link '../../docs/autonomy.md' points outside the skill directory; it breaks when the skill is installed alone",
+            "path": "skills/steer-once",
+            "line": 37
+          },
+          {
+            "level": "warn",
+            "code": "link-escapes-skill",
+            "message": "link '../../templates/ledger.md' points outside the skill directory; it breaks when the skill is installed alone",
+            "path": "skills/steer-once",
+            "line": 114
+          },
+          {
+            "level": "warn",
+            "code": "link-escapes-skill",
+            "message": "link '../automate-it/SKILL.md' points outside the skill directory; it breaks when the skill is installed alone",
+            "path": "skills/steer-once",
+            "line": 68
+          },
+          {
+            "level": "warn",
+            "code": "link-escapes-skill",
+            "message": "link '../prompt-mirror/SKILL.md' points outside the skill directory; it breaks when the skill is installed alone",
+            "path": "skills/steer-once",
+            "line": 29
+          }
+        ]
+      },
+      "evaluation": "no_tasks",
+      "evaluated_here": true,
+      "tasks": [],
+      "planned_tasks": [],
+      "evaluation_reason": "no loadable executable tasks owned by metadata.skill"
+    }
+  ],
+  "problems": [
+    {
+      "level": "warn",
+      "code": "link-escapes-skill",
+      "message": "link '../../automations/README.md' points outside the skill directory; it breaks when the skill is installed alone",
+      "path": "skills/automate-it",
+      "line": 67
+    },
+    {
+      "level": "warn",
+      "code": "link-escapes-skill",
+      "message": "link '../../automations/improver/README.md' points outside the skill directory; it breaks when the skill is installed alone",
+      "path": "skills/automate-it",
+      "line": 40
+    },
+    {
+      "level": "warn",
+      "code": "link-escapes-skill",
+      "message": "link '../../docs/autonomy.md' points outside the skill directory; it breaks when the skill is installed alone",
+      "path": "skills/automate-it",
+      "line": 39
+    },
+    {
+      "level": "warn",
+      "code": "body-too-large",
+      "message": "SKILL.md body is 267 lines and about 6435 tokens (characters / 4); the limit is 500 lines or 5000 tokens. Move the detail into bundled files.",
+      "path": "skills/autonomous-delivery"
+    },
+    {
+      "level": "warn",
+      "code": "link-escapes-skill",
+      "message": "link '../../docs/autonomy.md' points outside the skill directory; it breaks when the skill is installed alone",
+      "path": "skills/autonomous-delivery",
+      "line": 57
+    },
+    {
+      "level": "warn",
+      "code": "link-escapes-skill",
+      "message": "link '../../docs/modes.md' points outside the skill directory; it breaks when the skill is installed alone",
+      "path": "skills/autonomous-delivery",
+      "line": 9
+    },
+    {
+      "level": "warn",
+      "code": "link-escapes-skill",
+      "message": "link '../../docs/spend.md' points outside the skill directory; it breaks when the skill is installed alone",
+      "path": "skills/autonomous-delivery",
+      "line": 44
+    },
+    {
+      "level": "warn",
+      "code": "link-escapes-skill",
+      "message": "link '../../docs/tracking.md' points outside the skill directory; it breaks when the skill is installed alone",
+      "path": "skills/autonomous-delivery",
+      "line": 75
+    },
+    {
+      "level": "warn",
+      "code": "link-escapes-skill",
+      "message": "link '../../templates/brief.md' points outside the skill directory; it breaks when the skill is installed alone",
+      "path": "skills/autonomous-delivery",
+      "line": 79
+    },
+    {
+      "level": "warn",
+      "code": "link-escapes-skill",
+      "message": "link '../../templates/handoff.md' points outside the skill directory; it breaks when the skill is installed alone",
+      "path": "skills/autonomous-delivery",
+      "line": 187
+    },
+    {
+      "level": "warn",
+      "code": "link-escapes-skill",
+      "message": "link '../../templates/ledger.md' points outside the skill directory; it breaks when the skill is installed alone",
+      "path": "skills/autonomous-delivery",
+      "line": 39
+    },
+    {
+      "level": "warn",
+      "code": "link-escapes-skill",
+      "message": "link '../../templates/status-digest.md' points outside the skill directory; it breaks when the skill is installed alone",
+      "path": "skills/autonomous-delivery",
+      "line": 178
+    },
+    {
+      "level": "warn",
+      "code": "link-escapes-skill",
+      "message": "link '../automate-it/SKILL.md' points outside the skill directory; it breaks when the skill is installed alone",
+      "path": "skills/autonomous-delivery",
+      "line": 201
+    },
+    {
+      "level": "warn",
+      "code": "link-escapes-skill",
+      "message": "link '../brief/SKILL.md' points outside the skill directory; it breaks when the skill is installed alone",
+      "path": "skills/autonomous-delivery",
+      "line": 26
+    },
+    {
+      "level": "warn",
+      "code": "link-escapes-skill",
+      "message": "link '../cross-model-review/SKILL.md' points outside the skill directory; it breaks when the skill is installed alone",
+      "path": "skills/autonomous-delivery",
+      "line": 151
+    },
+    {
+      "level": "warn",
+      "code": "link-escapes-skill",
+      "message": "link '../experiment-arms/SKILL.md' points outside the skill directory; it breaks when the skill is installed alone",
+      "path": "skills/autonomous-delivery",
+      "line": 196
+    },
+    {
+      "level": "warn",
+      "code": "link-escapes-skill",
+      "message": "link '../find-the-loop/SKILL.md' points outside the skill directory; it breaks when the skill is installed alone",
+      "path": "skills/autonomous-delivery",
+      "line": 9
+    },
+    {
+      "level": "warn",
+      "code": "link-escapes-skill",
+      "message": "link '../keep-the-pool-full/SKILL.md' points outside the skill directory; it breaks when the skill is installed alone",
+      "path": "skills/autonomous-delivery",
+      "line": 144
+    },
+    {
+      "level": "warn",
+      "code": "link-escapes-skill",
+      "message": "link '../landing-plan/SKILL.md' points outside the skill directory; it breaks when the skill is installed alone",
+      "path": "skills/autonomous-delivery",
+      "line": 68
+    },
+    {
+      "level": "warn",
+      "code": "link-escapes-skill",
+      "message": "link '../pr-shepherd/SKILL.md' points outside the skill directory; it breaks when the skill is installed alone",
+      "path": "skills/autonomous-delivery",
+      "line": 25
+    },
+    {
+      "level": "warn",
+      "code": "link-escapes-skill",
+      "message": "link '../progress-contract/SKILL.md' points outside the skill directory; it breaks when the skill is installed alone",
+      "path": "skills/autonomous-delivery",
+      "line": 178
+    },
+    {
+      "level": "warn",
+      "code": "link-escapes-skill",
+      "message": "link '../steer-once/SKILL.md' points outside the skill directory; it breaks when the skill is installed alone",
+      "path": "skills/autonomous-delivery",
+      "line": 195
+    },
+    {
+      "level": "warn",
+      "code": "link-escapes-skill",
+      "message": "link '../../config/autonomy.example.yml' points outside the skill directory; it breaks when the skill is installed alone",
+      "path": "skills/autonomy-dial",
+      "line": 44
+    },
+    {
+      "level": "warn",
+      "code": "link-escapes-skill",
+      "message": "link '../../config/personal.example.yml' points outside the skill directory; it breaks when the skill is installed alone",
+      "path": "skills/autonomy-dial",
+      "line": 45
+    },
+    {
+      "level": "warn",
+      "code": "link-escapes-skill",
+      "message": "link '../../docs/autonomy.md' points outside the skill directory; it breaks when the skill is installed alone",
+      "path": "skills/autonomy-dial",
+      "line": 9
+    },
+    {
+      "level": "warn",
+      "code": "path-missing",
+      "message": "'templates/handoff.md' (in 'templates/handoff.md') names no file in the skill directory (it exists from the catalog root: the skill works only from a checkout of its repository); add the file or fix the path",
+      "path": "skills/autonomy-dial",
+      "line": 84
+    },
+    {
+      "level": "warn",
+      "code": "link-escapes-skill",
+      "message": "link '../../docs/autonomy.md' points outside the skill directory; it breaks when the skill is installed alone",
+      "path": "skills/brief",
+      "line": 28
+    },
+    {
+      "level": "warn",
+      "code": "link-escapes-skill",
+      "message": "link '../../docs/spend.md' points outside the skill directory; it breaks when the skill is installed alone",
+      "path": "skills/brief",
+      "line": 27
+    },
+    {
+      "level": "warn",
+      "code": "link-escapes-skill",
+      "message": "link '../../docs/tracking.md' points outside the skill directory; it breaks when the skill is installed alone",
+      "path": "skills/brief",
+      "line": 41
+    },
+    {
+      "level": "warn",
+      "code": "link-escapes-skill",
+      "message": "link '../../templates/brief.md' points outside the skill directory; it breaks when the skill is installed alone",
+      "path": "skills/brief",
+      "line": 9
+    },
+    {
+      "level": "warn",
+      "code": "link-escapes-skill",
+      "message": "link '../../templates/status-digest.md' points outside the skill directory; it breaks when the skill is installed alone",
+      "path": "skills/brief",
+      "line": 39
+    },
+    {
+      "level": "warn",
+      "code": "link-escapes-skill",
+      "message": "link '../progress-contract/SKILL.md#evidence-levels' points outside the skill directory; it breaks when the skill is installed alone",
+      "path": "skills/brief",
+      "line": 24
+    },
+    {
+      "level": "warn",
+      "code": "path-missing",
+      "message": "'templates/brief.md' (in 'templates/brief.md') names no file in the skill directory (it exists from the catalog root: the skill works only from a checkout of its repository); add the file or fix the path",
+      "path": "skills/brief",
+      "line": 9
+    },
+    {
+      "level": "warn",
+      "code": "link-escapes-skill",
+      "message": "link '../../docs/autonomy.md' points outside the skill directory; it breaks when the skill is installed alone",
+      "path": "skills/cross-model-review",
+      "line": 25
+    },
+    {
+      "level": "warn",
+      "code": "link-escapes-skill",
+      "message": "link '../automate-it/SKILL.md' points outside the skill directory; it breaks when the skill is installed alone",
+      "path": "skills/cross-model-review",
+      "line": 61
+    },
+    {
+      "level": "warn",
+      "code": "link-escapes-skill",
+      "message": "link '../../docs/autonomy.md' points outside the skill directory; it breaks when the skill is installed alone",
+      "path": "skills/experiment-arms",
+      "line": 49
+    },
+    {
+      "level": "warn",
+      "code": "link-escapes-skill",
+      "message": "link '../../templates/ledger.md' points outside the skill directory; it breaks when the skill is installed alone",
+      "path": "skills/experiment-arms",
+      "line": 47
+    },
+    {
+      "level": "warn",
+      "code": "link-escapes-skill",
+      "message": "link '../../templates/loop-card.md' points outside the skill directory; it breaks when the skill is installed alone",
+      "path": "skills/experiment-arms",
+      "line": 11
+    },
+    {
+      "level": "warn",
+      "code": "link-escapes-skill",
+      "message": "link '../../templates/status-digest.md' points outside the skill directory; it breaks when the skill is installed alone",
+      "path": "skills/experiment-arms",
+      "line": 53
+    },
+    {
+      "level": "note",
+      "code": "script-lint",
+      "message": "bundled-script lint: ruff 22 (S607 x11, S603 x10, S311 x1)",
+      "path": "skills/experiment-arms"
+    },
+    {
+      "level": "warn",
+      "code": "link-escapes-skill",
+      "message": "link '../../docs/autonomy.md' points outside the skill directory; it breaks when the skill is installed alone",
+      "path": "skills/find-the-loop",
+      "line": 51
+    },
+    {
+      "level": "warn",
+      "code": "link-escapes-skill",
+      "message": "link '../../docs/modes.md' points outside the skill directory; it breaks when the skill is installed alone",
+      "path": "skills/find-the-loop",
+      "line": 31
+    },
+    {
+      "level": "warn",
+      "code": "link-escapes-skill",
+      "message": "link '../../templates/ledger.md' points outside the skill directory; it breaks when the skill is installed alone",
+      "path": "skills/find-the-loop",
+      "line": 52
+    },
+    {
+      "level": "warn",
+      "code": "link-escapes-skill",
+      "message": "link '../../templates/loop-card.md' points outside the skill directory; it breaks when the skill is installed alone",
+      "path": "skills/find-the-loop",
+      "line": 18
+    },
+    {
+      "level": "warn",
+      "code": "link-escapes-skill",
+      "message": "link '../../docs/autonomy.md' points outside the skill directory; it breaks when the skill is installed alone",
+      "path": "skills/keep-the-pool-full",
+      "line": 60
+    },
+    {
+      "level": "warn",
+      "code": "link-escapes-skill",
+      "message": "link '../../docs/autonomy.md' points outside the skill directory; it breaks when the skill is installed alone",
+      "path": "skills/landing-plan",
+      "line": 21
+    },
+    {
+      "level": "warn",
+      "code": "link-escapes-skill",
+      "message": "link '../../templates/handoff.md' points outside the skill directory; it breaks when the skill is installed alone",
+      "path": "skills/landing-plan",
+      "line": 43
+    },
+    {
+      "level": "warn",
+      "code": "link-escapes-skill",
+      "message": "link '../../templates/ledger.md' points outside the skill directory; it breaks when the skill is installed alone",
+      "path": "skills/landing-plan",
+      "line": 75
+    },
+    {
+      "level": "warn",
+      "code": "link-escapes-skill",
+      "message": "link '../experiment-arms/SKILL.md' points outside the skill directory; it breaks when the skill is installed alone",
+      "path": "skills/landing-plan",
+      "line": 15
+    },
+    {
+      "level": "warn",
+      "code": "link-escapes-skill",
+      "message": "link '../pr-shepherd/SKILL.md' points outside the skill directory; it breaks when the skill is installed alone",
+      "path": "skills/landing-plan",
+      "line": 19
+    },
+    {
+      "level": "warn",
+      "code": "path-missing",
+      "message": "'templates/handoff.md' (in 'templates/handoff.md') names no file in the skill directory (it exists from the catalog root: the skill works only from a checkout of its repository); add the file or fix the path",
+      "path": "skills/landing-plan",
+      "line": 43
+    },
+    {
+      "level": "note",
+      "code": "script-lint",
+      "message": "bundled-script lint: ruff 6 (S603 x3, S607 x3)",
+      "path": "skills/landing-plan"
+    },
+    {
+      "level": "warn",
+      "code": "link-escapes-skill",
+      "message": "link '../../config/autonomy.example.yml' points outside the skill directory; it breaks when the skill is installed alone",
+      "path": "skills/lever",
+      "line": 92
+    },
+    {
+      "level": "warn",
+      "code": "link-escapes-skill",
+      "message": "link '../../config/personal.example.yml' points outside the skill directory; it breaks when the skill is installed alone",
+      "path": "skills/lever",
+      "line": 88
+    },
+    {
+      "level": "warn",
+      "code": "link-escapes-skill",
+      "message": "link '../../docs/examples.md' points outside the skill directory; it breaks when the skill is installed alone",
+      "path": "skills/lever",
+      "line": 125
+    },
+    {
+      "level": "warn",
+      "code": "link-escapes-skill",
+      "message": "link '../../docs/spend.md' points outside the skill directory; it breaks when the skill is installed alone",
+      "path": "skills/lever",
+      "line": 59
+    },
+    {
+      "level": "warn",
+      "code": "link-escapes-skill",
+      "message": "link '../../docs/tracking.md' points outside the skill directory; it breaks when the skill is installed alone",
+      "path": "skills/lever",
+      "line": 111
+    },
+    {
+      "level": "warn",
+      "code": "link-escapes-skill",
+      "message": "link '../automate-it/' points outside the skill directory; it breaks when the skill is installed alone",
+      "path": "skills/lever",
+      "line": 54
+    },
+    {
+      "level": "warn",
+      "code": "link-escapes-skill",
+      "message": "link '../autonomous-delivery/' points outside the skill directory; it breaks when the skill is installed alone",
+      "path": "skills/lever",
+      "line": 45
+    },
+    {
+      "level": "warn",
+      "code": "link-escapes-skill",
+      "message": "link '../autonomy-dial/' points outside the skill directory; it breaks when the skill is installed alone",
+      "path": "skills/lever",
+      "line": 58
+    },
+    {
+      "level": "warn",
+      "code": "link-escapes-skill",
+      "message": "link '../brief/' points outside the skill directory; it breaks when the skill is installed alone",
+      "path": "skills/lever",
+      "line": 44
+    },
+    {
+      "level": "warn",
+      "code": "link-escapes-skill",
+      "message": "link '../cross-model-review/' points outside the skill directory; it breaks when the skill is installed alone",
+      "path": "skills/lever",
+      "line": 53
+    },
+    {
+      "level": "warn",
+      "code": "link-escapes-skill",
+      "message": "link '../experiment-arms/' points outside the skill directory; it breaks when the skill is installed alone",
+      "path": "skills/lever",
+      "line": 52
+    },
+    {
+      "level": "warn",
+      "code": "link-escapes-skill",
+      "message": "link '../find-the-loop/' points outside the skill directory; it breaks when the skill is installed alone",
+      "path": "skills/lever",
+      "line": 51
+    },
+    {
+      "level": "warn",
+      "code": "link-escapes-skill",
+      "message": "link '../keep-the-pool-full/' points outside the skill directory; it breaks when the skill is installed alone",
+      "path": "skills/lever",
+      "line": 47
+    },
+    {
+      "level": "warn",
+      "code": "link-escapes-skill",
+      "message": "link '../landing-plan/' points outside the skill directory; it breaks when the skill is installed alone",
+      "path": "skills/lever",
+      "line": 49
+    },
+    {
+      "level": "warn",
+      "code": "link-escapes-skill",
+      "message": "link '../pr-shepherd/' points outside the skill directory; it breaks when the skill is installed alone",
+      "path": "skills/lever",
+      "line": 48
+    },
+    {
+      "level": "warn",
+      "code": "link-escapes-skill",
+      "message": "link '../progress-contract/' points outside the skill directory; it breaks when the skill is installed alone",
+      "path": "skills/lever",
+      "line": 50
+    },
+    {
+      "level": "warn",
+      "code": "link-escapes-skill",
+      "message": "link '../prompt-mirror/' points outside the skill directory; it breaks when the skill is installed alone",
+      "path": "skills/lever",
+      "line": 56
+    },
+    {
+      "level": "warn",
+      "code": "link-escapes-skill",
+      "message": "link '../refactor-pipeline/' points outside the skill directory; it breaks when the skill is installed alone",
+      "path": "skills/lever",
+      "line": 46
+    },
+    {
+      "level": "warn",
+      "code": "link-escapes-skill",
+      "message": "link '../run-health-review/' points outside the skill directory; it breaks when the skill is installed alone",
+      "path": "skills/lever",
+      "line": 55
+    },
+    {
+      "level": "warn",
+      "code": "link-escapes-skill",
+      "message": "link '../steer-once/' points outside the skill directory; it breaks when the skill is installed alone",
+      "path": "skills/lever",
+      "line": 57
+    },
+    {
+      "level": "warn",
+      "code": "link-escapes-skill",
+      "message": "link '../../automations/pr-shepherd/' points outside the skill directory; it breaks when the skill is installed alone",
+      "path": "skills/pr-shepherd",
+      "line": 11
+    },
+    {
+      "level": "warn",
+      "code": "link-escapes-skill",
+      "message": "link '../../docs/autonomy.md' points outside the skill directory; it breaks when the skill is installed alone",
+      "path": "skills/pr-shepherd",
+      "line": 26
+    },
+    {
+      "level": "warn",
+      "code": "link-escapes-skill",
+      "message": "link '../../templates/handoff.md' points outside the skill directory; it breaks when the skill is installed alone",
+      "path": "skills/pr-shepherd",
+      "line": 51
+    },
+    {
+      "level": "warn",
+      "code": "link-escapes-skill",
+      "message": "link '../../templates/ledger.md' points outside the skill directory; it breaks when the skill is installed alone",
+      "path": "skills/pr-shepherd",
+      "line": 77
+    },
+    {
+      "level": "warn",
+      "code": "link-escapes-skill",
+      "message": "link '../autonomous-delivery/SKILL.md' points outside the skill directory; it breaks when the skill is installed alone",
+      "path": "skills/pr-shepherd",
+      "line": 17
+    },
+    {
+      "level": "warn",
+      "code": "link-escapes-skill",
+      "message": "link '../autonomy-dial/SKILL.md' points outside the skill directory; it breaks when the skill is installed alone",
+      "path": "skills/pr-shepherd",
+      "line": 26
+    },
+    {
+      "level": "warn",
+      "code": "link-escapes-skill",
+      "message": "link '../landing-plan/SKILL.md' points outside the skill directory; it breaks when the skill is installed alone",
+      "path": "skills/pr-shepherd",
+      "line": 20
+    },
+    {
+      "level": "warn",
+      "code": "link-escapes-skill",
+      "message": "link '../progress-contract/SKILL.md' points outside the skill directory; it breaks when the skill is installed alone",
+      "path": "skills/pr-shepherd",
+      "line": 80
+    },
+    {
+      "level": "warn",
+      "code": "link-escapes-skill",
+      "message": "link '../../docs/tracking.md' points outside the skill directory; it breaks when the skill is installed alone",
+      "path": "skills/progress-contract",
+      "line": 36
+    },
+    {
+      "level": "warn",
+      "code": "link-escapes-skill",
+      "message": "link '../../templates/status-digest.md' points outside the skill directory; it breaks when the skill is installed alone",
+      "path": "skills/progress-contract",
+      "line": 9
+    },
+    {
+      "level": "warn",
+      "code": "link-escapes-skill",
+      "message": "link '../autonomous-delivery/SKILL.md' points outside the skill directory; it breaks when the skill is installed alone",
+      "path": "skills/progress-contract",
+      "line": 62
+    },
+    {
+      "level": "warn",
+      "code": "path-missing",
+      "message": "'templates/status-digest.md' (in 'templates/status-digest.md') names no file in the skill directory (it exists from the catalog root: the skill works only from a checkout of its repository); add the file or fix the path",
+      "path": "skills/progress-contract",
+      "line": 9
+    },
+    {
+      "level": "warn",
+      "code": "link-escapes-skill",
+      "message": "link '../automate-it/SKILL.md' points outside the skill directory; it breaks when the skill is installed alone",
+      "path": "skills/prompt-mirror",
+      "line": 79
+    },
+    {
+      "level": "warn",
+      "code": "link-escapes-skill",
+      "message": "link '../brief/SKILL.md' points outside the skill directory; it breaks when the skill is installed alone",
+      "path": "skills/prompt-mirror",
+      "line": 79
+    },
+    {
+      "level": "warn",
+      "code": "link-escapes-skill",
+      "message": "link '../find-the-loop/SKILL.md' points outside the skill directory; it breaks when the skill is installed alone",
+      "path": "skills/prompt-mirror",
+      "line": 79
+    },
+    {
+      "level": "warn",
+      "code": "link-escapes-skill",
+      "message": "link '../progress-contract/SKILL.md' points outside the skill directory; it breaks when the skill is installed alone",
+      "path": "skills/prompt-mirror",
+      "line": 79
+    },
+    {
+      "level": "warn",
+      "code": "link-escapes-skill",
+      "message": "link '../steer-once/SKILL.md' points outside the skill directory; it breaks when the skill is installed alone",
+      "path": "skills/prompt-mirror",
+      "line": 9
+    },
+    {
+      "level": "note",
+      "code": "script-lint",
+      "message": "bundled-script lint: ruff 1 (S608 x1)",
+      "path": "skills/prompt-mirror"
+    },
+    {
+      "level": "warn",
+      "code": "link-escapes-skill",
+      "message": "link '../../docs/autonomy.md' points outside the skill directory; it breaks when the skill is installed alone",
+      "path": "skills/refactor-pipeline",
+      "line": 82
+    },
+    {
+      "level": "warn",
+      "code": "link-escapes-skill",
+      "message": "link '../automate-it/SKILL.md' points outside the skill directory; it breaks when the skill is installed alone",
+      "path": "skills/refactor-pipeline",
+      "line": 92
+    },
+    {
+      "level": "warn",
+      "code": "link-escapes-skill",
+      "message": "link '../autonomous-delivery/SKILL.md' points outside the skill directory; it breaks when the skill is installed alone",
+      "path": "skills/refactor-pipeline",
+      "line": 30
+    },
+    {
+      "level": "warn",
+      "code": "link-escapes-skill",
+      "message": "link '../brief/SKILL.md' points outside the skill directory; it breaks when the skill is installed alone",
+      "path": "skills/refactor-pipeline",
+      "line": 30
+    },
+    {
+      "level": "warn",
+      "code": "link-escapes-skill",
+      "message": "link '../experiment-arms/SKILL.md' points outside the skill directory; it breaks when the skill is installed alone",
+      "path": "skills/refactor-pipeline",
+      "line": 31
+    },
+    {
+      "level": "warn",
+      "code": "link-escapes-skill",
+      "message": "link '../find-the-loop/SKILL.md' points outside the skill directory; it breaks when the skill is installed alone",
+      "path": "skills/refactor-pipeline",
+      "line": 31
+    },
+    {
+      "level": "warn",
+      "code": "link-escapes-skill",
+      "message": "link '../pr-shepherd/SKILL.md' points outside the skill directory; it breaks when the skill is installed alone",
+      "path": "skills/refactor-pipeline",
+      "line": 32
+    },
+    {
+      "level": "warn",
+      "code": "link-escapes-skill",
+      "message": "link '../steer-once/SKILL.md' points outside the skill directory; it breaks when the skill is installed alone",
+      "path": "skills/refactor-pipeline",
+      "line": 83
+    },
+    {
+      "level": "warn",
+      "code": "link-escapes-skill",
+      "message": "link '../../automations/automation-health/README.md' points outside the skill directory; it breaks when the skill is installed alone",
+      "path": "skills/run-health-review",
+      "line": 95
+    },
+    {
+      "level": "warn",
+      "code": "link-escapes-skill",
+      "message": "link '../../docs/autonomy.md' points outside the skill directory; it breaks when the skill is installed alone",
+      "path": "skills/run-health-review",
+      "line": 85
+    },
+    {
+      "level": "warn",
+      "code": "link-escapes-skill",
+      "message": "link '../../docs/autonomy.md' points outside the skill directory; it breaks when the skill is installed alone",
+      "path": "skills/steer-once",
+      "line": 37
+    },
+    {
+      "level": "warn",
+      "code": "link-escapes-skill",
+      "message": "link '../../templates/ledger.md' points outside the skill directory; it breaks when the skill is installed alone",
+      "path": "skills/steer-once",
+      "line": 114
+    },
+    {
+      "level": "warn",
+      "code": "link-escapes-skill",
+      "message": "link '../automate-it/SKILL.md' points outside the skill directory; it breaks when the skill is installed alone",
+      "path": "skills/steer-once",
+      "line": 68
+    },
+    {
+      "level": "warn",
+      "code": "link-escapes-skill",
+      "message": "link '../prompt-mirror/SKILL.md' points outside the skill directory; it breaks when the skill is installed alone",
+      "path": "skills/steer-once",
+      "line": 29
+    }
+  ],
+  "status": "pass",
+  "source": {
+    "commit": "a0acf31d730d90248c30237225442bdd991f17b2",
+    "dirty": false
+  },
+  "checker": {
+    "dokimi_version": "0.2.0",
+    "python_version": "3.13.17",
+    "package_sha256": "sha256:f8e3c559e4aa9072ebe7f9328d4e149e856a97c8556b42126e635621cb91a7a8"
+  },
+  "plan_digest": "sha256:be8366c5552333860af45ce218c150b29825e389ec13d3a8741a6cdfef17e470"
+}

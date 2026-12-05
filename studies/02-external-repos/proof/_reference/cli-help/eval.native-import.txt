@@ -1,0 +1,12 @@
+usage: dokimi eval native-import [-h] --answers-out ANSWERS_OUT
+                                 [--eval-out EVAL_OUT]
+                                 log
+
+positional arguments:
+  log                   Native log JSON
+
+options:
+  -h, --help            show this help message and exit
+  --answers-out ANSWERS_OUT
+                        answers.v1 JSON to write (completions)
+  --eval-out EVAL_OUT   eval.v1 JSON to write (the native verdicts)

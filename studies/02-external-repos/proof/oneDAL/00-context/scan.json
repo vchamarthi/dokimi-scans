@@ -1,0 +1,4094 @@
+{
+  "schema_version": "cli_output.v1",
+  "kind": "repo scan",
+  "run_id": "20261201T195649Z-2f25a8c7",
+  "status": "complete",
+  "verdict": null,
+  "reason": null,
+  "error": null,
+  "summary": {
+    "dokimi_version": "0.2.0",
+    "claims": {
+      "ok": 366,
+      "unresolved": 10,
+      "fail": 0,
+      "total": 376
+    },
+    "files": 12,
+    "adapters": "bazel, make, pre-commit"
+  },
+  "subjects": [
+    {
+      "subject": ".ci/AGENTS.md",
+      "verdict": null,
+      "findings": [
+        {
+          "level": "warn",
+          "code": "scan-warning",
+          "message": "guidance glob matches no file: **/CLAUDE.md",
+          "file": null,
+          "line": null
+        },
+        {
+          "level": "warn",
+          "code": "scan-warning",
+          "message": "guidance glob matches no file: .github/copilot-instructions.md",
+          "file": null,
+          "line": null
+        },
+        {
+          "level": "warn",
+          "code": "scan-warning",
+          "message": "guidance glob matches no file: .github/instructions/*.md",
+          "file": null,
+          "line": null
+        }
+      ]
+    },
+    {
+      "subject": ".github/AGENTS.md",
+      "verdict": null,
+      "findings": []
+    },
+    {
+      "subject": "AGENTS.md",
+      "verdict": null,
+      "findings": []
+    },
+    {
+      "subject": "cpp/AGENTS.md",
+      "verdict": null,
+      "findings": []
+    },
+    {
+      "subject": "cpp/daal/AGENTS.md",
+      "verdict": null,
+      "findings": []
+    },
+    {
+      "subject": "cpp/oneapi/AGENTS.md",
+      "verdict": null,
+      "findings": []
+    },
+    {
+      "subject": "deploy/AGENTS.md",
+      "verdict": null,
+      "findings": []
+    },
+    {
+      "subject": "dev/AGENTS.md",
+      "verdict": null,
+      "findings": []
+    },
+    {
+      "subject": "dev/bazel/AGENTS.md",
+      "verdict": null,
+      "findings": []
+    },
+    {
+      "subject": "dev/make/AGENTS.md",
+      "verdict": null,
+      "findings": []
+    },
+    {
+      "subject": "docs/AGENTS.md",
+      "verdict": null,
+      "findings": []
+    },
+    {
+      "subject": "examples/AGENTS.md",
+      "verdict": null,
+      "findings": []
+    }
+  ],
+  "artifacts": null,
+  "cost": {
+    "spent_usd": 0.0,
+    "cap_usd": null,
+    "remaining_usd": null,
+    "estimate_kind": null,
+    "calls": 0,
+    "priced": null
+  },
+  "limits": [],
+  "next": [
+    {
+      "argv": [
+        "dokimi",
+        "repo",
+        "budget",
+        "<checkouts>/oneDAL"
+      ],
+      "why": "Count the characters of guidance this source loads at the start of a session.",
+      "spends": false,
+      "est_usd": 0,
+      "kind": "sequence"
+    }
+  ],
+  "data": {
+    "schema_version": "repo_readiness.v1",
+    "run_id": "20261201T195649Z-2f25a8c7",
+    "dokimi_version": "0.2.0",
+    "repo": {
+      "id": "onedal",
+      "tree": "<checkouts>/oneDAL",
+      "sha": null,
+      "manifest": "<default>"
+    },
+    "files": [
+      ".ci/AGENTS.md",
+      ".github/AGENTS.md",
+      "AGENTS.md",
+      "cpp/AGENTS.md",
+      "cpp/daal/AGENTS.md",
+      "cpp/oneapi/AGENTS.md",
+      "deploy/AGENTS.md",
+      "dev/AGENTS.md",
+      "dev/bazel/AGENTS.md",
+      "dev/make/AGENTS.md",
+      "docs/AGENTS.md",
+      "examples/AGENTS.md"
+    ],
+    "adapters": [
+      "bazel",
+      "make",
+      "pre-commit"
+    ],
+    "adapters_detected": true,
+    "counts": {
+      "ok": 366,
+      "unresolved": 10,
+      "fail": 0,
+      "total": 376
+    },
+    "by_source": {
+      "framework": {
+        "ok": 366,
+        "unresolved": 10,
+        "fail": 0,
+        "total": 376
+      },
+      "repository": null
+    },
+    "by_kind": {
+      "bazel_config": {
+        "ok": 8,
+        "unresolved": 0,
+        "fail": 0,
+        "total": 8
+      },
+      "bazel_flag": {
+        "ok": 3,
+        "unresolved": 0,
+        "fail": 0,
+        "total": 3
+      },
+      "bazel_label": {
+        "ok": 25,
+        "unresolved": 2,
+        "fail": 0,
+        "total": 27
+      },
+      "identifier": {
+        "ok": 91,
+        "unresolved": 0,
+        "fail": 0,
+        "total": 91
+      },
+      "link": {
+        "ok": 34,
+        "unresolved": 0,
+        "fail": 0,
+        "total": 34
+      },
+      "make_target": {
+        "ok": 11,
+        "unresolved": 0,
+        "fail": 0,
+        "total": 11
+      },
+      "make_var": {
+        "ok": 5,
+        "unresolved": 0,
+        "fail": 0,
+        "total": 5
+      },
+      "path": {
+        "ok": 183,
+        "unresolved": 5,
+        "fail": 0,
+        "total": 188
+      },
+      "starlark_kwarg": {
+        "ok": 0,
+        "unresolved": 3,
+        "fail": 0,
+        "total": 3
+      },
+      "starlark_load": {
+        "ok": 2,
+        "unresolved": 0,
+        "fail": 0,
+        "total": 2
+      },
+      "starlark_macro": {
+        "ok": 4,
+        "unresolved": 0,
+        "fail": 0,
+        "total": 4
+      }
+    },
+    "by_file": {
+      ".ci/AGENTS.md": {
+        "ok": 26,
+        "unresolved": 0,
+        "fail": 0,
+        "total": 26
+      },
+      ".github/AGENTS.md": {
+        "ok": 8,
+        "unresolved": 1,
+        "fail": 0,
+        "total": 9
+      },
+      "AGENTS.md": {
+        "ok": 68,
+        "unresolved": 0,
+        "fail": 0,
+        "total": 68
+      },
+      "cpp/AGENTS.md": {
+        "ok": 48,
+        "unresolved": 0,
+        "fail": 0,
+        "total": 48
+      },
+      "cpp/daal/AGENTS.md": {
+        "ok": 24,
+        "unresolved": 0,
+        "fail": 0,
+        "total": 24
+      },
+      "cpp/oneapi/AGENTS.md": {
+        "ok": 27,
+        "unresolved": 0,
+        "fail": 0,
+        "total": 27
+      },
+      "deploy/AGENTS.md": {
+        "ok": 6,
+        "unresolved": 1,
+        "fail": 0,
+        "total": 7
+      },
+      "dev/AGENTS.md": {
+        "ok": 39,
+        "unresolved": 0,
+        "fail": 0,
+        "total": 39
+      },
+      "dev/bazel/AGENTS.md": {
+        "ok": 75,
+        "unresolved": 5,
+        "fail": 0,
+        "total": 80
+      },
+      "dev/make/AGENTS.md": {
+        "ok": 16,
+        "unresolved": 0,
+        "fail": 0,
+        "total": 16
+      },
+      "docs/AGENTS.md": {
+        "ok": 10,
+        "unresolved": 2,
+        "fail": 0,
+        "total": 12
+      },
+      "examples/AGENTS.md": {
+        "ok": 19,
+        "unresolved": 1,
+        "fail": 0,
+        "total": 20
+      }
+    },
+    "static": null,
+    "typecheck": null,
+    "warnings": [
+      "guidance glob matches no file: **/CLAUDE.md",
+      "guidance glob matches no file: .github/copilot-instructions.md",
+      "guidance glob matches no file: .github/instructions/*.md"
+    ],
+    "incomplete": false,
+    "incomplete_reasons": [],
+    "scan_config": {
+      "source": null,
+      "identifiers": "unresolved",
+      "identifiers_demoted": 0,
+      "ignore": [],
+      "errors": []
+    },
+    "claims": [
+      {
+        "file": ".ci/AGENTS.md",
+        "line": 8,
+        "kind": "path",
+        "claim": ".ci/pipeline/ci.yml",
+        "status": "ok",
+        "why": ".ci/pipeline/ci.yml",
+        "ctx": "- `.ci/pipeline/ci.yml`: the Azure DevOps pipeline (build matrix, `FormatterChecks`); in a pull request every other job waits for `FormatterChecks` and `LinuxBazel`. `docs.yml` builds the docs.",
+        "source": "framework"
+      },
+      {
+        "file": ".ci/AGENTS.md",
+        "line": 8,
+        "kind": "identifier",
+        "claim": "FormatterChecks",
+        "status": "ok",
+        "why": "`FormatterChecks` found in tracked non-doc files",
+        "ctx": "- `.ci/pipeline/ci.yml`: the Azure DevOps pipeline (build matrix, `FormatterChecks`); in a pull request every other job waits for `FormatterChecks` and `LinuxBazel`. `docs.yml` builds the docs.",
+        "source": "framework"
+      },
+      {
+        "file": ".ci/AGENTS.md",
+        "line": 8,
+        "kind": "identifier",
+        "claim": "FormatterChecks",
+        "status": "ok",
+        "why": "`FormatterChecks` found in tracked non-doc files",
+        "ctx": "- `.ci/pipeline/ci.yml`: the Azure DevOps pipeline (build matrix, `FormatterChecks`); in a pull request every other job waits for `FormatterChecks` and `LinuxBazel`. `docs.yml` builds the docs.",
+        "source": "framework"
+      },
+      {
+        "file": ".ci/AGENTS.md",
+        "line": 8,
+        "kind": "identifier",
+        "claim": "LinuxBazel",
+        "status": "ok",
+        "why": "`LinuxBazel` found in tracked non-doc files",
+        "ctx": "- `.ci/pipeline/ci.yml`: the Azure DevOps pipeline (build matrix, `FormatterChecks`); in a pull request every other job waits for `FormatterChecks` and `LinuxBazel`. `docs.yml` builds the docs.",
+        "source": "framework"
+      },
+      {
+        "file": ".ci/AGENTS.md",
+        "line": 8,
+        "kind": "path",
+        "claim": "docs.yml",
+        "status": "ok_basename",
+        "why": "bare name; 1 match(es), e.g. .ci/pipeline/docs.yml",
+        "ctx": "- `.ci/pipeline/ci.yml`: the Azure DevOps pipeline (build matrix, `FormatterChecks`); in a pull request every other job waits for `FormatterChecks` and `LinuxBazel`. `docs.yml` builds the docs.",
+        "source": "framework"
+      },
+      {
+        "file": ".ci/AGENTS.md",
+        "line": 9,
+        "kind": "path",
+        "claim": ".ci/env/",
+        "status": "ok",
+        "why": ".ci/env",
+        "ctx": "- `.ci/env/`: dependency installers. `apt.sh` takes a component name (`dev-base`, `mkl`, ...); `tbb`, `openblas` and `bazelisk` each have `.sh` and Windows variants. Network steps go through `retry` f",
+        "source": "framework"
+      },
+      {
+        "file": ".ci/AGENTS.md",
+        "line": 9,
+        "kind": "path",
+        "claim": "apt.sh",
+        "status": "ok_basename",
+        "why": "bare name; 1 match(es), e.g. .ci/env/apt.sh",
+        "ctx": "- `.ci/env/`: dependency installers. `apt.sh` takes a component name (`dev-base`, `mkl`, ...); `tbb`, `openblas` and `bazelisk` each have `.sh` and Windows variants. Network steps go through `retry` f",
+        "source": "framework"
+      },
+      {
+        "file": ".ci/AGENTS.md",
+        "line": 9,
+        "kind": "path",
+        "claim": "retry.sh",
+        "status": "ok_basename",
+        "why": "bare name; 1 match(es), e.g. .ci/env/retry.sh",
+        "ctx": "- `.ci/env/`: dependency installers. `apt.sh` takes a component name (`dev-base`, `mkl`, ...); `tbb`, `openblas` and `bazelisk` each have `.sh` and Windows variants. Network steps go through `retry` f",
+        "source": "framework"
+      },
+      {
+        "file": ".ci/AGENTS.md",
+        "line": 10,
+        "kind": "path",
+        "claim": ".ci/scripts/",
+        "status": "ok",
+        "why": ".ci/scripts",
+        "ctx": "- `.ci/scripts/`: `build.sh` / `build.bat` (compiler, optimization, backend and cross-compile options), `test.sh` / `test.bat`, `abi_check.sh`, and the Windows release checks (`compare_windows_release",
+        "source": "framework"
+      },
+      {
+        "file": ".ci/AGENTS.md",
+        "line": 10,
+        "kind": "path",
+        "claim": "build.sh",
+        "status": "ok_basename",
+        "why": "bare name; 2 match(es), e.g. .ci/scripts/build.sh",
+        "ctx": "- `.ci/scripts/`: `build.sh` / `build.bat` (compiler, optimization, backend and cross-compile options), `test.sh` / `test.bat`, `abi_check.sh`, and the Windows release checks (`compare_windows_release",
+        "source": "framework"
+      },
+      {
+        "file": ".ci/AGENTS.md",
+        "line": 10,
+        "kind": "path",
+        "claim": "build.bat",
+        "status": "ok_basename",
+        "why": "bare name; 1 match(es), e.g. .ci/scripts/build.bat",
+        "ctx": "- `.ci/scripts/`: `build.sh` / `build.bat` (compiler, optimization, backend and cross-compile options), `test.sh` / `test.bat`, `abi_check.sh`, and the Windows release checks (`compare_windows_release",
+        "source": "framework"
+      },
+      {
+        "file": ".ci/AGENTS.md",
+        "line": 10,
+        "kind": "path",
+        "claim": "test.sh",
+        "status": "ok_basename",
+        "why": "bare name; 1 match(es), e.g. .ci/scripts/test.sh",
+        "ctx": "- `.ci/scripts/`: `build.sh` / `build.bat` (compiler, optimization, backend and cross-compile options), `test.sh` / `test.bat`, `abi_check.sh`, and the Windows release checks (`compare_windows_release",
+        "source": "framework"
+      },
+      {
+        "file": ".ci/AGENTS.md",
+        "line": 10,
+        "kind": "path",
+        "claim": "test.bat",
+        "status": "ok_basename",
+        "why": "bare name; 1 match(es), e.g. .ci/scripts/test.bat",
+        "ctx": "- `.ci/scripts/`: `build.sh` / `build.bat` (compiler, optimization, backend and cross-compile options), `test.sh` / `test.bat`, `abi_check.sh`, and the Windows release checks (`compare_windows_release",
+        "source": "framework"
+      },
+      {
+        "file": ".ci/AGENTS.md",
+        "line": 10,
+        "kind": "path",
+        "claim": "abi_check.sh",
+        "status": "ok_basename",
+        "why": "bare name; 1 match(es), e.g. .ci/scripts/abi_check.sh",
+        "ctx": "- `.ci/scripts/`: `build.sh` / `build.bat` (compiler, optimization, backend and cross-compile options), `test.sh` / `test.bat`, `abi_check.sh`, and the Windows release checks (`compare_windows_release",
+        "source": "framework"
+      },
+      {
+        "file": ".ci/AGENTS.md",
+        "line": 10,
+        "kind": "path",
+        "claim": "compare_windows_release.ps1",
+        "status": "ok_basename",
+        "why": "bare name; 1 match(es), e.g. .ci/scripts/compare_windows_release.ps1",
+        "ctx": "- `.ci/scripts/`: `build.sh` / `build.bat` (compiler, optimization, backend and cross-compile options), `test.sh` / `test.bat`, `abi_check.sh`, and the Windows release checks (`compare_windows_release",
+        "source": "framework"
+      },
+      {
+        "file": ".ci/AGENTS.md",
+        "line": 10,
+        "kind": "path",
+        "claim": "test_bazel_release_cmake_example.ps1",
+        "status": "ok_basename",
+        "why": "bare name; 1 match(es), e.g. .ci/scripts/test_bazel_release_cmake_example.ps1",
+        "ctx": "- `.ci/scripts/`: `build.sh` / `build.bat` (compiler, optimization, backend and cross-compile options), `test.sh` / `test.bat`, `abi_check.sh`, and the Windows release checks (`compare_windows_release",
+        "source": "framework"
+      },
+      {
+        "file": ".ci/AGENTS.md",
+        "line": 11,
+        "kind": "path",
+        "claim": ".github/workflows/",
+        "status": "ok",
+        "why": ".github/workflows",
+        "ctx": "- `.github/workflows/`: GitHub Actions. `ci.yml`, `ci-win.yml` and `ci-aarch64.yml` build and test; `nightly-build.yml` produces artifacts other repositories download (see `.github/AGENTS.md`).",
+        "source": "framework"
+      },
+      {
+        "file": ".ci/AGENTS.md",
+        "line": 11,
+        "kind": "path",
+        "claim": "ci.yml",
+        "status": "ok_basename",
+        "why": "bare name; 2 match(es), e.g. .ci/pipeline/ci.yml",
+        "ctx": "- `.github/workflows/`: GitHub Actions. `ci.yml`, `ci-win.yml` and `ci-aarch64.yml` build and test; `nightly-build.yml` produces artifacts other repositories download (see `.github/AGENTS.md`).",
+        "source": "framework"
+      },
+      {
+        "file": ".ci/AGENTS.md",
+        "line": 11,
+        "kind": "path",
+        "claim": "ci-win.yml",
+        "status": "ok_basename",
+        "why": "bare name; 1 match(es), e.g. .github/workflows/ci-win.yml",
+        "ctx": "- `.github/workflows/`: GitHub Actions. `ci.yml`, `ci-win.yml` and `ci-aarch64.yml` build and test; `nightly-build.yml` produces artifacts other repositories download (see `.github/AGENTS.md`).",
+        "source": "framework"
+      },
+      {
+        "file": ".ci/AGENTS.md",
+        "line": 11,
+        "kind": "path",
+        "claim": "ci-aarch64.yml",
+        "status": "ok_basename",
+        "why": "bare name; 1 match(es), e.g. .github/workflows/ci-aarch64.yml",
+        "ctx": "- `.github/workflows/`: GitHub Actions. `ci.yml`, `ci-win.yml` and `ci-aarch64.yml` build and test; `nightly-build.yml` produces artifacts other repositories download (see `.github/AGENTS.md`).",
+        "source": "framework"
+      },
+      {
+        "file": ".ci/AGENTS.md",
+        "line": 11,
+        "kind": "path",
+        "claim": "nightly-build.yml",
+        "status": "ok_basename",
+        "why": "bare name; 1 match(es), e.g. .github/workflows/nightly-build.yml",
+        "ctx": "- `.github/workflows/`: GitHub Actions. `ci.yml`, `ci-win.yml` and `ci-aarch64.yml` build and test; `nightly-build.yml` produces artifacts other repositories download (see `.github/AGENTS.md`).",
+        "source": "framework"
+      },
+      {
+        "file": ".ci/AGENTS.md",
+        "line": 11,
+        "kind": "path",
+        "claim": ".github/AGENTS.md",
+        "status": "ok",
+        "why": ".github/AGENTS.md",
+        "ctx": "- `.github/workflows/`: GitHub Actions. `ci.yml`, `ci-win.yml` and `ci-aarch64.yml` build and test; `nightly-build.yml` produces artifacts other repositories download (see `.github/AGENTS.md`).",
+        "source": "framework"
+      },
+      {
+        "file": ".ci/AGENTS.md",
+        "line": 44,
+        "kind": "path",
+        "claim": ".ci/scripts/",
+        "status": "ok",
+        "why": ".ci/scripts",
+        "ctx": "- Pipelines call scripts in `.ci/scripts/` and `.ci/env/`. Change the script, not only the pipeline YAML that calls it.",
+        "source": "framework"
+      },
+      {
+        "file": ".ci/AGENTS.md",
+        "line": 44,
+        "kind": "path",
+        "claim": ".ci/env/",
+        "status": "ok",
+        "why": ".ci/env",
+        "ctx": "- Pipelines call scripts in `.ci/scripts/` and `.ci/env/`. Change the script, not only the pipeline YAML that calls it.",
+        "source": "framework"
+      },
+      {
+        "file": ".ci/AGENTS.md",
+        "line": 45,
+        "kind": "identifier",
+        "claim": "FormatterChecks",
+        "status": "ok",
+        "why": "`FormatterChecks` found in tracked non-doc files",
+        "ctx": "- Style checks (clang-format, editorconfig-checker) run only in Azure `FormatterChecks`. See \"Verification Before You Push\" in the root `AGENTS.md`.",
+        "source": "framework"
+      },
+      {
+        "file": ".ci/AGENTS.md",
+        "line": 45,
+        "kind": "path",
+        "claim": "AGENTS.md",
+        "status": "ok",
+        "why": "AGENTS.md",
+        "ctx": "- Style checks (clang-format, editorconfig-checker) run only in Azure `FormatterChecks`. See \"Verification Before You Push\" in the root `AGENTS.md`.",
+        "source": "framework"
+      },
+      {
+        "file": ".github/AGENTS.md",
+        "line": 3,
+        "kind": "path",
+        "claim": ".github/",
+        "status": "ok",
+        "why": ".github",
+        "ctx": "> Purpose: rules for AI agents that edit CI and workflow files in `.github/`.",
+        "source": "framework"
+      },
+      {
+        "file": ".github/AGENTS.md",
+        "line": 5,
+        "kind": "path",
+        "claim": "nightly-build.yml",
+        "status": "ok_basename",
+        "why": "bare name; 1 match(es), e.g. .github/workflows/nightly-build.yml",
+        "ctx": "## Do not change `nightly-build.yml`",
+        "source": "framework"
+      },
+      {
+        "file": ".github/AGENTS.md",
+        "line": 7,
+        "kind": "path",
+        "claim": "nightly-build.yml",
+        "status": "ok_basename",
+        "why": "bare name; 1 match(es), e.g. .github/workflows/nightly-build.yml",
+        "ctx": "The `scikit-learn-intelex` repository depends on `nightly-build.yml`. Its CI queries `gh run --workflow \"Nightly-build\" --status success`. It then downloads these artifacts:",
+        "source": "framework"
+      },
+      {
+        "file": ".github/AGENTS.md",
+        "line": 12,
+        "kind": "identifier",
+        "claim": "intel_oneapi_basekit",
+        "status": "ok",
+        "why": "`intel_oneapi_basekit` found in tracked non-doc files",
+        "ctx": "- `intel_oneapi_basekit`",
+        "source": "framework"
+      },
+      {
+        "file": ".github/AGENTS.md",
+        "line": 13,
+        "kind": "identifier",
+        "claim": "opencl_rt_installer",
+        "status": "ok",
+        "why": "`opencl_rt_installer` found in tracked non-doc files",
+        "ctx": "- `opencl_rt_installer`",
+        "source": "framework"
+      },
+      {
+        "file": ".github/AGENTS.md",
+        "line": 15,
+        "kind": "path",
+        "claim": "nightly-build.yml",
+        "status": "ok_basename",
+        "why": "bare name; 1 match(es), e.g. .github/workflows/nightly-build.yml",
+        "ctx": "Do not add steps to `nightly-build.yml`. Do not add jobs to `nightly-build.yml`. Do not rename its artifacts. Put all new test steps in `nightly-test.yml`. This includes Bazel steps, comparison steps,",
+        "source": "framework"
+      },
+      {
+        "file": ".github/AGENTS.md",
+        "line": 15,
+        "kind": "path",
+        "claim": "nightly-build.yml",
+        "status": "ok_basename",
+        "why": "bare name; 1 match(es), e.g. .github/workflows/nightly-build.yml",
+        "ctx": "Do not add steps to `nightly-build.yml`. Do not add jobs to `nightly-build.yml`. Do not rename its artifacts. Put all new test steps in `nightly-test.yml`. This includes Bazel steps, comparison steps,",
+        "source": "framework"
+      },
+      {
+        "file": ".github/AGENTS.md",
+        "line": 15,
+        "kind": "path",
+        "claim": "nightly-test.yml",
+        "status": "ok_basename",
+        "why": "bare name; 1 match(es), e.g. .github/workflows/nightly-test.yml",
+        "ctx": "Do not add steps to `nightly-build.yml`. Do not add jobs to `nightly-build.yml`. Do not rename its artifacts. Put all new test steps in `nightly-test.yml`. This includes Bazel steps, comparison steps,",
+        "source": "framework"
+      },
+      {
+        "file": ".github/AGENTS.md",
+        "line": 17,
+        "kind": "path",
+        "claim": "scikit-learn-intelex/.github/workflows/ci.yml",
+        "status": "unresolved",
+        "why": "tried scikit-learn-intelex/.github/workflows/ci.yml, .github/scikit-learn-intelex/.github/workflows/ci.yml",
+        "ctx": "If you must rename or remove one of the artifacts above, you must also change `scikit-learn-intelex/.github/workflows/ci.yml` in the same release. Link the `scikit-learn-intelex` repository at https:/",
+        "source": "framework"
+      },
+      {
+        "file": "AGENTS.md",
+        "line": 3,
+        "kind": "path",
+        "claim": "cpp/daal",
+        "status": "ok",
+        "why": "cpp/daal",
+        "ctx": "oneDAL is a C++ machine learning library with two interfaces: DAAL (`cpp/daal`, CPU) and oneAPI (`cpp/oneapi`, CPU and SYCL GPU). Make builds releases, Bazel runs tests (`dev/`); CI lives in `.ci/` an",
+        "source": "framework"
+      },
+      {
+        "file": "AGENTS.md",
+        "line": 3,
+        "kind": "path",
+        "claim": "cpp/oneapi",
+        "status": "ok",
+        "why": "cpp/oneapi",
+        "ctx": "oneDAL is a C++ machine learning library with two interfaces: DAAL (`cpp/daal`, CPU) and oneAPI (`cpp/oneapi`, CPU and SYCL GPU). Make builds releases, Bazel runs tests (`dev/`); CI lives in `.ci/` an",
+        "source": "framework"
+      },
+      {
+        "file": "AGENTS.md",
+        "line": 3,
+        "kind": "path",
+        "claim": "dev/",
+        "status": "ok",
+        "why": "dev",
+        "ctx": "oneDAL is a C++ machine learning library with two interfaces: DAAL (`cpp/daal`, CPU) and oneAPI (`cpp/oneapi`, CPU and SYCL GPU). Make builds releases, Bazel runs tests (`dev/`); CI lives in `.ci/` an",
+        "source": "framework"
+      },
+      {
+        "file": "AGENTS.md",
+        "line": 3,
+        "kind": "path",
+        "claim": ".ci/",
+        "status": "ok",
+        "why": ".ci",
+        "ctx": "oneDAL is a C++ machine learning library with two interfaces: DAAL (`cpp/daal`, CPU) and oneAPI (`cpp/oneapi`, CPU and SYCL GPU). Make builds releases, Bazel runs tests (`dev/`); CI lives in `.ci/` an",
+        "source": "framework"
+      },
+      {
+        "file": "AGENTS.md",
+        "line": 3,
+        "kind": "path",
+        "claim": ".github/",
+        "status": "ok",
+        "why": ".github",
+        "ctx": "oneDAL is a C++ machine learning library with two interfaces: DAAL (`cpp/daal`, CPU) and oneAPI (`cpp/oneapi`, CPU and SYCL GPU). Make builds releases, Bazel runs tests (`dev/`); CI lives in `.ci/` an",
+        "source": "framework"
+      },
+      {
+        "file": "AGENTS.md",
+        "line": 4,
+        "kind": "path",
+        "claim": "examples/",
+        "status": "ok",
+        "why": "examples",
+        "ctx": "Also at the top level: `examples/`, `samples/` (MPI/CCL), `docs/`, `data/`, `deploy/`, `cmake/` (release CMake configs), `conda-recipe/`.",
+        "source": "framework"
+      },
+      {
+        "file": "AGENTS.md",
+        "line": 4,
+        "kind": "path",
+        "claim": "samples/",
+        "status": "ok",
+        "why": "samples",
+        "ctx": "Also at the top level: `examples/`, `samples/` (MPI/CCL), `docs/`, `data/`, `deploy/`, `cmake/` (release CMake configs), `conda-recipe/`.",
+        "source": "framework"
+      },
+      {
+        "file": "AGENTS.md",
+        "line": 4,
+        "kind": "path",
+        "claim": "docs/",
+        "status": "ok",
+        "why": "docs",
+        "ctx": "Also at the top level: `examples/`, `samples/` (MPI/CCL), `docs/`, `data/`, `deploy/`, `cmake/` (release CMake configs), `conda-recipe/`.",
+        "source": "framework"
+      },
+      {
+        "file": "AGENTS.md",
+        "line": 4,
+        "kind": "path",
+        "claim": "data/",
+        "status": "ok",
+        "why": "data",
+        "ctx": "Also at the top level: `examples/`, `samples/` (MPI/CCL), `docs/`, `data/`, `deploy/`, `cmake/` (release CMake configs), `conda-recipe/`.",
+        "source": "framework"
+      },
+      {
+        "file": "AGENTS.md",
+        "line": 4,
+        "kind": "path",
+        "claim": "deploy/",
+        "status": "ok",
+        "why": "deploy",
+        "ctx": "Also at the top level: `examples/`, `samples/` (MPI/CCL), `docs/`, `data/`, `deploy/`, `cmake/` (release CMake configs), `conda-recipe/`.",
+        "source": "framework"
+      },
+      {
+        "file": "AGENTS.md",
+        "line": 4,
+        "kind": "path",
+        "claim": "cmake/",
+        "status": "ok",
+        "why": "cmake",
+        "ctx": "Also at the top level: `examples/`, `samples/` (MPI/CCL), `docs/`, `data/`, `deploy/`, `cmake/` (release CMake configs), `conda-recipe/`.",
+        "source": "framework"
+      },
+      {
+        "file": "AGENTS.md",
+        "line": 4,
+        "kind": "path",
+        "claim": "conda-recipe/",
+        "status": "ok",
+        "why": "conda-recipe",
+        "ctx": "Also at the top level: `examples/`, `samples/` (MPI/CCL), `docs/`, `data/`, `deploy/`, `cmake/` (release CMake configs), `conda-recipe/`.",
+        "source": "framework"
+      },
+      {
+        "file": "AGENTS.md",
+        "line": 8,
+        "kind": "path",
+        "claim": "AGENTS.md",
+        "status": "ok",
+        "why": "AGENTS.md",
+        "ctx": "These come from recurring maintainer review comments. Directory-specific rules are in the nearest `AGENTS.md`.",
+        "source": "framework"
+      },
+      {
+        "file": "AGENTS.md",
+        "line": 12,
+        "kind": "path",
+        "claim": ".ci/scripts/check_comment_blocks.py",
+        "status": "ok",
+        "why": ".ci/scripts/check_comment_blocks.py",
+        "ctx": "- Comments are at most two lines (`.ci/scripts/check_comment_blocks.py`): state the constraint or the reason, and end with an issue or PR URL when a reader needs the backstory. A run of three or more ",
+        "source": "framework"
+      },
+      {
+        "file": "AGENTS.md",
+        "line": 17,
+        "kind": "path",
+        "claim": "makefile.ver",
+        "status": "ok",
+        "why": "makefile.ver",
+        "ctx": "- Don't hardcode versions, URLs or paths that have a source of truth (`makefile.ver`, `MODULE.bazel`, `.github/renovate.json`).",
+        "source": "framework"
+      },
+      {
+        "file": "AGENTS.md",
+        "line": 17,
+        "kind": "path",
+        "claim": "MODULE.bazel",
+        "status": "ok",
+        "why": "MODULE.bazel",
+        "ctx": "- Don't hardcode versions, URLs or paths that have a source of truth (`makefile.ver`, `MODULE.bazel`, `.github/renovate.json`).",
+        "source": "framework"
+      },
+      {
+        "file": "AGENTS.md",
+        "line": 17,
+        "kind": "path",
+        "claim": ".github/renovate.json",
+        "status": "ok",
+        "why": ".github/renovate.json",
+        "ctx": "- Don't hardcode versions, URLs or paths that have a source of truth (`makefile.ver`, `MODULE.bazel`, `.github/renovate.json`).",
+        "source": "framework"
+      },
+      {
+        "file": "AGENTS.md",
+        "line": 22,
+        "kind": "identifier",
+        "claim": "services::Status",
+        "status": "ok",
+        "why": "`Status` found in tracked non-doc files",
+        "ctx": "- Keep to the interface you are in: DAAL uses `services::Status` and `SharedPtr`, oneAPI uses exceptions and standard smart pointers. Never mix them in one file, except in oneAPI bridge code that call",
+        "source": "framework"
+      },
+      {
+        "file": "AGENTS.md",
+        "line": 22,
+        "kind": "identifier",
+        "claim": "SharedPtr",
+        "status": "ok",
+        "why": "`SharedPtr` found in tracked non-doc files",
+        "ctx": "- Keep to the interface you are in: DAAL uses `services::Status` and `SharedPtr`, oneAPI uses exceptions and standard smart pointers. Never mix them in one file, except in oneAPI bridge code that call",
+        "source": "framework"
+      },
+      {
+        "file": "AGENTS.md",
+        "line": 22,
+        "kind": "path",
+        "claim": "cpp/AGENTS.md",
+        "status": "ok",
+        "why": "cpp/AGENTS.md",
+        "ctx": "- Keep to the interface you are in: DAAL uses `services::Status` and `SharedPtr`, oneAPI uses exceptions and standard smart pointers. Never mix them in one file, except in oneAPI bridge code that call",
+        "source": "framework"
+      },
+      {
+        "file": "AGENTS.md",
+        "line": 23,
+        "kind": "path",
+        "claim": "cpp/AGENTS.md",
+        "status": "ok",
+        "why": "cpp/AGENTS.md",
+        "ctx": "- Flag any public API or ABI change; it needs a deprecation path (see `cpp/AGENTS.md`).",
+        "source": "framework"
+      },
+      {
+        "file": "AGENTS.md",
+        "line": 31,
+        "kind": "identifier",
+        "claim": "FormatterChecks",
+        "status": "ok",
+        "why": "`FormatterChecks` found in tracked non-doc files",
+        "ctx": "### Format and style (blocking: Azure `FormatterChecks`)",
+        "source": "framework"
+      },
+      {
+        "file": "AGENTS.md",
+        "line": 41,
+        "kind": "bazel_config",
+        "claim": "host",
+        "status": "ok",
+        "why": "config in .bazelrc",
+        "ctx": "bazel test --config=host //cpp/oneapi/dal/algo/<algo>:tests",
+        "source": "framework"
+      },
+      {
+        "file": "AGENTS.md",
+        "line": 42,
+        "kind": "bazel_config",
+        "claim": "host",
+        "status": "ok",
+        "why": "config in .bazelrc",
+        "ctx": "bazel test --config=host //cpp/oneapi/dal:tests",
+        "source": "framework"
+      },
+      {
+        "file": "AGENTS.md",
+        "line": 42,
+        "kind": "bazel_label",
+        "claim": "//cpp/oneapi/dal:tests",
+        "status": "ok",
+        "why": "name = \"tests\" in cpp/oneapi/dal/BUILD",
+        "ctx": "bazel test --config=host //cpp/oneapi/dal:tests",
+        "source": "framework"
+      },
+      {
+        "file": "AGENTS.md",
+        "line": 43,
+        "kind": "bazel_config",
+        "claim": "dpc",
+        "status": "ok",
+        "why": "config in .bazelrc",
+        "ctx": "bazel test --config=dpc --device=gpu //cpp/oneapi/dal:tests",
+        "source": "framework"
+      },
+      {
+        "file": "AGENTS.md",
+        "line": 43,
+        "kind": "bazel_flag",
+        "claim": "--device=gpu",
+        "status": "ok",
+        "why": "flag_alias in .bazelrc",
+        "ctx": "bazel test --config=dpc --device=gpu //cpp/oneapi/dal:tests",
+        "source": "framework"
+      },
+      {
+        "file": "AGENTS.md",
+        "line": 43,
+        "kind": "bazel_label",
+        "claim": "//cpp/oneapi/dal:tests",
+        "status": "ok",
+        "why": "name = \"tests\" in cpp/oneapi/dal/BUILD",
+        "ctx": "bazel test --config=dpc --device=gpu //cpp/oneapi/dal:tests",
+        "source": "framework"
+      },
+      {
+        "file": "AGENTS.md",
+        "line": 46,
+        "kind": "identifier",
+        "claim": "PATH",
+        "status": "ok",
+        "why": "`PATH` found in tracked non-doc files",
+        "ctx": "Without `--config`, Bazel builds and runs all tests, including DPC++ ones that need the Intel DPC++ compiler; without `icpx` in `PATH` they are skipped. See `dev/bazel/README.md`.",
+        "source": "framework"
+      },
+      {
+        "file": "AGENTS.md",
+        "line": 46,
+        "kind": "path",
+        "claim": "dev/bazel/README.md",
+        "status": "ok",
+        "why": "dev/bazel/README.md",
+        "ctx": "Without `--config`, Bazel builds and runs all tests, including DPC++ ones that need the Intel DPC++ compiler; without `icpx` in `PATH` they are skipped. See `dev/bazel/README.md`.",
+        "source": "framework"
+      },
+      {
+        "file": "AGENTS.md",
+        "line": 51,
+        "kind": "make_target",
+        "claim": "daal",
+        "status": "ok",
+        "why": "rule in the makefiles",
+        "ctx": "make -f makefile daal oneapi_c PLAT=lnx32e -j$(nproc)",
+        "source": "framework"
+      },
+      {
+        "file": "AGENTS.md",
+        "line": 51,
+        "kind": "make_target",
+        "claim": "oneapi_c",
+        "status": "ok",
+        "why": "rule in the makefiles",
+        "ctx": "make -f makefile daal oneapi_c PLAT=lnx32e -j$(nproc)",
+        "source": "framework"
+      },
+      {
+        "file": "AGENTS.md",
+        "line": 51,
+        "kind": "make_var",
+        "claim": "PLAT=lnx32e",
+        "status": "ok",
+        "why": "variable used in the makefiles",
+        "ctx": "make -f makefile daal oneapi_c PLAT=lnx32e -j$(nproc)",
+        "source": "framework"
+      },
+      {
+        "file": "AGENTS.md",
+        "line": 54,
+        "kind": "path",
+        "claim": "INSTALL.md",
+        "status": "ok",
+        "why": "INSTALL.md",
+        "ctx": "See `INSTALL.md` for other platforms and build variants.",
+        "source": "framework"
+      },
+      {
+        "file": "AGENTS.md",
+        "line": 60,
+        "kind": "path",
+        "claim": ".ci/pipeline/ci.yml",
+        "status": "ok",
+        "why": ".ci/pipeline/ci.yml",
+        "ctx": "| clang-format, editorconfig-checker | Azure DevOps | `.ci/pipeline/ci.yml` (`FormatterChecks`) |",
+        "source": "framework"
+      },
+      {
+        "file": "AGENTS.md",
+        "line": 60,
+        "kind": "identifier",
+        "claim": "FormatterChecks",
+        "status": "ok",
+        "why": "`FormatterChecks` found in tracked non-doc files",
+        "ctx": "| clang-format, editorconfig-checker | Azure DevOps | `.ci/pipeline/ci.yml` (`FormatterChecks`) |",
+        "source": "framework"
+      },
+      {
+        "file": "AGENTS.md",
+        "line": 61,
+        "kind": "path",
+        "claim": ".ci/pipeline/ci.yml",
+        "status": "ok",
+        "why": ".ci/pipeline/ci.yml",
+        "ctx": "| Make (GNU/MKL, LLVM/OpenBLAS rv64, VC), Bazel, Linux release compare, sklearnex | Azure DevOps | `.ci/pipeline/ci.yml` |",
+        "source": "framework"
+      },
+      {
+        "file": "AGENTS.md",
+        "line": 62,
+        "kind": "path",
+        "claim": ".github/workflows/ci.yml",
+        "status": "ok",
+        "why": ".github/workflows/ci.yml",
+        "ctx": "| Make + DPC++ (icx), ABI check, Make GNU/MKL conda | GitHub Actions | `.github/workflows/ci.yml` |",
+        "source": "framework"
+      },
+      {
+        "file": "AGENTS.md",
+        "line": 63,
+        "kind": "path",
+        "claim": ".github/workflows/ci-win.yml",
+        "status": "ok",
+        "why": ".github/workflows/ci-win.yml",
+        "ctx": "| Windows (Make VC and Bazel MSVC x86_64, arm64) | GitHub Actions | `.github/workflows/ci-win.yml` |",
+        "source": "framework"
+      },
+      {
+        "file": "AGENTS.md",
+        "line": 64,
+        "kind": "path",
+        "claim": ".github/workflows/ci-aarch64.yml",
+        "status": "ok",
+        "why": ".github/workflows/ci-aarch64.yml",
+        "ctx": "| aarch64 | GitHub Actions | `.github/workflows/ci-aarch64.yml` |",
+        "source": "framework"
+      },
+      {
+        "file": "AGENTS.md",
+        "line": 65,
+        "kind": "path",
+        "claim": ".github/workflows/skywalking-eyes.yml",
+        "status": "ok",
+        "why": ".github/workflows/skywalking-eyes.yml",
+        "ctx": "| License headers | GitHub Actions | `.github/workflows/skywalking-eyes.yml` |",
+        "source": "framework"
+      },
+      {
+        "file": "AGENTS.md",
+        "line": 66,
+        "kind": "path",
+        "claim": ".github/workflows/comment-blocks.yml",
+        "status": "ok",
+        "why": ".github/workflows/comment-blocks.yml",
+        "ctx": "| Comment blocks of at most two lines | GitHub Actions | `.github/workflows/comment-blocks.yml` |",
+        "source": "framework"
+      },
+      {
+        "file": "AGENTS.md",
+        "line": 67,
+        "kind": "path",
+        "claim": ".github/workflows/nightly-test.yml",
+        "status": "ok",
+        "why": ".github/workflows/nightly-test.yml",
+        "ctx": "| Bazel Linux/Windows | GitHub Actions (nightly) | `.github/workflows/nightly-test.yml` |",
+        "source": "framework"
+      },
+      {
+        "file": "AGENTS.md",
+        "line": 73,
+        "kind": "path",
+        "claim": "cpp/daal/",
+        "status": "ok",
+        "why": "cpp/daal",
+        "ctx": "- clang-format configs are per source tree (`cpp/daal/`, `cpp/oneapi/`, `examples/*/`, `samples/*/`, `dev/l0_tools/`); there is no root `.clang-format`.",
+        "source": "framework"
+      },
+      {
+        "file": "AGENTS.md",
+        "line": 73,
+        "kind": "path",
+        "claim": "cpp/oneapi/",
+        "status": "ok",
+        "why": "cpp/oneapi",
+        "ctx": "- clang-format configs are per source tree (`cpp/daal/`, `cpp/oneapi/`, `examples/*/`, `samples/*/`, `dev/l0_tools/`); there is no root `.clang-format`.",
+        "source": "framework"
+      },
+      {
+        "file": "AGENTS.md",
+        "line": 73,
+        "kind": "path",
+        "claim": "examples/*/",
+        "status": "ok",
+        "why": "glob examples/* -> e.g. examples/cmake",
+        "ctx": "- clang-format configs are per source tree (`cpp/daal/`, `cpp/oneapi/`, `examples/*/`, `samples/*/`, `dev/l0_tools/`); there is no root `.clang-format`.",
+        "source": "framework"
+      },
+      {
+        "file": "AGENTS.md",
+        "line": 73,
+        "kind": "path",
+        "claim": "samples/*/",
+        "status": "ok",
+        "why": "glob samples/* -> e.g. samples/cmake",
+        "ctx": "- clang-format configs are per source tree (`cpp/daal/`, `cpp/oneapi/`, `examples/*/`, `samples/*/`, `dev/l0_tools/`); there is no root `.clang-format`.",
+        "source": "framework"
+      },
+      {
+        "file": "AGENTS.md",
+        "line": 73,
+        "kind": "path",
+        "claim": "dev/l0_tools/",
+        "status": "ok",
+        "why": "dev/l0_tools",
+        "ctx": "- clang-format configs are per source tree (`cpp/daal/`, `cpp/oneapi/`, `examples/*/`, `samples/*/`, `dev/l0_tools/`); there is no root `.clang-format`.",
+        "source": "framework"
+      },
+      {
+        "file": "AGENTS.md",
+        "line": 73,
+        "kind": "path",
+        "claim": ".clang-format",
+        "status": "ok_basename",
+        "why": "bare name; 7 match(es), e.g. cpp/daal/.clang-format",
+        "ctx": "- clang-format configs are per source tree (`cpp/daal/`, `cpp/oneapi/`, `examples/*/`, `samples/*/`, `dev/l0_tools/`); there is no root `.clang-format`.",
+        "source": "framework"
+      },
+      {
+        "file": "AGENTS.md",
+        "line": 75,
+        "kind": "path",
+        "claim": "docs/source/contribution/cpu_features.rst",
+        "status": "ok",
+        "why": "docs/source/contribution/cpu_features.rst",
+        "ctx": "- Optimized kernels dispatch on CPU features; see `docs/source/contribution/cpu_features.rst`.",
+        "source": "framework"
+      },
+      {
+        "file": "AGENTS.md",
+        "line": 79,
+        "kind": "path",
+        "claim": "AGENTS.md",
+        "status": "ok",
+        "why": "AGENTS.md",
+        "ctx": "Read the `AGENTS.md` nearest the files you change. When editing these files, every command, path and snippet must match the repository; delete what can't be verified rather than soften it.",
+        "source": "framework"
+      },
+      {
+        "file": "AGENTS.md",
+        "line": 81,
+        "kind": "link",
+        "claim": "cpp/AGENTS.md",
+        "status": "ok",
+        "why": "resolves to cpp/AGENTS.md",
+        "ctx": "- [cpp/AGENTS.md](cpp/AGENTS.md): C++ implementation details and patterns",
+        "source": "framework"
+      },
+      {
+        "file": "AGENTS.md",
+        "line": 82,
+        "kind": "link",
+        "claim": "cpp/daal/AGENTS.md",
+        "status": "ok",
+        "why": "resolves to cpp/daal/AGENTS.md",
+        "ctx": "- [cpp/daal/AGENTS.md](cpp/daal/AGENTS.md): Traditional DAAL interface context",
+        "source": "framework"
+      },
+      {
+        "file": "AGENTS.md",
+        "line": 83,
+        "kind": "link",
+        "claim": "cpp/oneapi/AGENTS.md",
+        "status": "ok",
+        "why": "resolves to cpp/oneapi/AGENTS.md",
+        "ctx": "- [cpp/oneapi/AGENTS.md](cpp/oneapi/AGENTS.md): Modern oneAPI interface context",
+        "source": "framework"
+      },
+      {
+        "file": "AGENTS.md",
+        "line": 84,
+        "kind": "link",
+        "claim": "dev/AGENTS.md",
+        "status": "ok",
+        "why": "resolves to dev/AGENTS.md",
+        "ctx": "- [dev/AGENTS.md](dev/AGENTS.md): Development tools and build system context",
+        "source": "framework"
+      },
+      {
+        "file": "AGENTS.md",
+        "line": 85,
+        "kind": "link",
+        "claim": "dev/bazel/AGENTS.md",
+        "status": "ok",
+        "why": "resolves to dev/bazel/AGENTS.md",
+        "ctx": "- [dev/bazel/AGENTS.md](dev/bazel/AGENTS.md): Bazel build system specifics",
+        "source": "framework"
+      },
+      {
+        "file": "AGENTS.md",
+        "line": 86,
+        "kind": "link",
+        "claim": "dev/make/AGENTS.md",
+        "status": "ok",
+        "why": "resolves to dev/make/AGENTS.md",
+        "ctx": "- [dev/make/AGENTS.md](dev/make/AGENTS.md): Make build fragments",
+        "source": "framework"
+      },
+      {
+        "file": "AGENTS.md",
+        "line": 87,
+        "kind": "link",
+        "claim": "docs/AGENTS.md",
+        "status": "ok",
+        "why": "resolves to docs/AGENTS.md",
+        "ctx": "- [docs/AGENTS.md](docs/AGENTS.md): Sphinx docs layout and build rules",
+        "source": "framework"
+      },
+      {
+        "file": "AGENTS.md",
+        "line": 88,
+        "kind": "link",
+        "claim": "examples/AGENTS.md",
+        "status": "ok",
+        "why": "resolves to examples/AGENTS.md",
+        "ctx": "- [examples/AGENTS.md](examples/AGENTS.md): Example layout, `BUILD` registration and docs coupling",
+        "source": "framework"
+      },
+      {
+        "file": "AGENTS.md",
+        "line": 88,
+        "kind": "path",
+        "claim": "BUILD",
+        "status": "ok",
+        "why": "BUILD",
+        "ctx": "- [examples/AGENTS.md](examples/AGENTS.md): Example layout, `BUILD` registration and docs coupling",
+        "source": "framework"
+      },
+      {
+        "file": "AGENTS.md",
+        "line": 89,
+        "kind": "link",
+        "claim": "deploy/AGENTS.md",
+        "status": "ok",
+        "why": "resolves to deploy/AGENTS.md",
+        "ctx": "- [deploy/AGENTS.md](deploy/AGENTS.md): Deployment and distribution context",
+        "source": "framework"
+      },
+      {
+        "file": "AGENTS.md",
+        "line": 90,
+        "kind": "link",
+        "claim": ".ci/AGENTS.md",
+        "status": "ok",
+        "why": "resolves to .ci/AGENTS.md",
+        "ctx": "- [.ci/AGENTS.md](.ci/AGENTS.md): CI/CD infrastructure context",
+        "source": "framework"
+      },
+      {
+        "file": "AGENTS.md",
+        "line": 91,
+        "kind": "link",
+        "claim": ".github/AGENTS.md",
+        "status": "ok",
+        "why": "resolves to .github/AGENTS.md",
+        "ctx": "- [.github/AGENTS.md](.github/AGENTS.md): Workflow constraints (`nightly-build.yml`)",
+        "source": "framework"
+      },
+      {
+        "file": "AGENTS.md",
+        "line": 91,
+        "kind": "path",
+        "claim": "nightly-build.yml",
+        "status": "ok_basename",
+        "why": "bare name; 1 match(es), e.g. .github/workflows/nightly-build.yml",
+        "ctx": "- [.github/AGENTS.md](.github/AGENTS.md): Workflow constraints (`nightly-build.yml`)",
+        "source": "framework"
+      },
+      {
+        "file": "AGENTS.md",
+        "line": 94,
+        "kind": "path",
+        "claim": "CONTRIBUTING.md",
+        "status": "ok",
+        "why": "CONTRIBUTING.md",
+        "ctx": "- `CONTRIBUTING.md`, `INSTALL.md`",
+        "source": "framework"
+      },
+      {
+        "file": "AGENTS.md",
+        "line": 94,
+        "kind": "path",
+        "claim": "INSTALL.md",
+        "status": "ok",
+        "why": "INSTALL.md",
+        "ctx": "- `CONTRIBUTING.md`, `INSTALL.md`",
+        "source": "framework"
+      },
+      {
+        "file": "AGENTS.md",
+        "line": 95,
+        "kind": "path",
+        "claim": "docs/source/contribution/coding_guide.rst",
+        "status": "ok",
+        "why": "docs/source/contribution/coding_guide.rst",
+        "ctx": "- `docs/source/contribution/coding_guide.rst`, `docs/source/contribution/threading.rst`",
+        "source": "framework"
+      },
+      {
+        "file": "AGENTS.md",
+        "line": 95,
+        "kind": "path",
+        "claim": "docs/source/contribution/threading.rst",
+        "status": "ok",
+        "why": "docs/source/contribution/threading.rst",
+        "ctx": "- `docs/source/contribution/coding_guide.rst`, `docs/source/contribution/threading.rst`",
+        "source": "framework"
+      },
+      {
+        "file": "cpp/AGENTS.md",
+        "line": 4,
+        "kind": "path",
+        "claim": "cpp/daal/",
+        "status": "ok",
+        "why": "cpp/daal",
+        "ctx": "The two C++ interfaces: DAAL (`cpp/daal/`, CPU) and oneAPI (`cpp/oneapi/`, CPU and SYCL GPU, primary development focus). Interface-specific rules are in `cpp/daal/AGENTS.md` and `cpp/oneapi/AGENTS.md`",
+        "source": "framework"
+      },
+      {
+        "file": "cpp/AGENTS.md",
+        "line": 4,
+        "kind": "path",
+        "claim": "cpp/oneapi/",
+        "status": "ok",
+        "why": "cpp/oneapi",
+        "ctx": "The two C++ interfaces: DAAL (`cpp/daal/`, CPU) and oneAPI (`cpp/oneapi/`, CPU and SYCL GPU, primary development focus). Interface-specific rules are in `cpp/daal/AGENTS.md` and `cpp/oneapi/AGENTS.md`",
+        "source": "framework"
+      },
+      {
+        "file": "cpp/AGENTS.md",
+        "line": 4,
+        "kind": "path",
+        "claim": "cpp/daal/AGENTS.md",
+        "status": "ok",
+        "why": "cpp/daal/AGENTS.md",
+        "ctx": "The two C++ interfaces: DAAL (`cpp/daal/`, CPU) and oneAPI (`cpp/oneapi/`, CPU and SYCL GPU, primary development focus). Interface-specific rules are in `cpp/daal/AGENTS.md` and `cpp/oneapi/AGENTS.md`",
+        "source": "framework"
+      },
+      {
+        "file": "cpp/AGENTS.md",
+        "line": 4,
+        "kind": "path",
+        "claim": "cpp/oneapi/AGENTS.md",
+        "status": "ok",
+        "why": "cpp/oneapi/AGENTS.md",
+        "ctx": "The two C++ interfaces: DAAL (`cpp/daal/`, CPU) and oneAPI (`cpp/oneapi/`, CPU and SYCL GPU, primary development focus). Interface-specific rules are in `cpp/daal/AGENTS.md` and `cpp/oneapi/AGENTS.md`",
+        "source": "framework"
+      },
+      {
+        "file": "cpp/AGENTS.md",
+        "line": 8,
+        "kind": "path",
+        "claim": "cpp/daal/",
+        "status": "ok",
+        "why": "cpp/daal",
+        "ctx": "| | DAAL (`cpp/daal/`) | oneAPI (`cpp/oneapi/`) |",
+        "source": "framework"
+      },
+      {
+        "file": "cpp/AGENTS.md",
+        "line": 8,
+        "kind": "path",
+        "claim": "cpp/oneapi/",
+        "status": "ok",
+        "why": "cpp/oneapi",
+        "ctx": "| | DAAL (`cpp/daal/`) | oneAPI (`cpp/oneapi/`) |",
+        "source": "framework"
+      },
+      {
+        "file": "cpp/AGENTS.md",
+        "line": 11,
+        "kind": "identifier",
+        "claim": "daal::algorithms",
+        "status": "ok",
+        "why": "`algorithms` found in tracked non-doc files",
+        "ctx": "| Namespaces | `daal::algorithms`, `daal::data_management`, `daal::services` | `oneapi::dal`, `oneapi::dal::<algorithm>`; `detail`, `backend`, `preview` sub-namespaces |",
+        "source": "framework"
+      },
+      {
+        "file": "cpp/AGENTS.md",
+        "line": 11,
+        "kind": "identifier",
+        "claim": "daal::data_management",
+        "status": "ok",
+        "why": "`data_management` found in tracked non-doc files",
+        "ctx": "| Namespaces | `daal::algorithms`, `daal::data_management`, `daal::services` | `oneapi::dal`, `oneapi::dal::<algorithm>`; `detail`, `backend`, `preview` sub-namespaces |",
+        "source": "framework"
+      },
+      {
+        "file": "cpp/AGENTS.md",
+        "line": 11,
+        "kind": "identifier",
+        "claim": "daal::services",
+        "status": "ok",
+        "why": "`services` found in tracked non-doc files",
+        "ctx": "| Namespaces | `daal::algorithms`, `daal::data_management`, `daal::services` | `oneapi::dal`, `oneapi::dal::<algorithm>`; `detail`, `backend`, `preview` sub-namespaces |",
+        "source": "framework"
+      },
+      {
+        "file": "cpp/AGENTS.md",
+        "line": 11,
+        "kind": "identifier",
+        "claim": "oneapi::dal",
+        "status": "ok",
+        "why": "`dal` found in tracked non-doc files",
+        "ctx": "| Namespaces | `daal::algorithms`, `daal::data_management`, `daal::services` | `oneapi::dal`, `oneapi::dal::<algorithm>`; `detail`, `backend`, `preview` sub-namespaces |",
+        "source": "framework"
+      },
+      {
+        "file": "cpp/AGENTS.md",
+        "line": 12,
+        "kind": "identifier",
+        "claim": "std::unique_ptr",
+        "status": "ok",
+        "why": "`unique_ptr` found in tracked non-doc files",
+        "ctx": "| Ownership | `daal::services::SharedPtr<T>` | `std::unique_ptr`, `std::shared_ptr` |",
+        "source": "framework"
+      },
+      {
+        "file": "cpp/AGENTS.md",
+        "line": 12,
+        "kind": "identifier",
+        "claim": "std::shared_ptr",
+        "status": "ok",
+        "why": "`shared_ptr` found in tracked non-doc files",
+        "ctx": "| Ownership | `daal::services::SharedPtr<T>` | `std::unique_ptr`, `std::shared_ptr` |",
+        "source": "framework"
+      },
+      {
+        "file": "cpp/AGENTS.md",
+        "line": 13,
+        "kind": "identifier",
+        "claim": "services::Status",
+        "status": "ok",
+        "why": "`Status` found in tracked non-doc files",
+        "ctx": "| Errors | Kernels return `services::Status`; the interface layer converts it with `services::throwIfPossible()` | Exceptions from `cpp/oneapi/dal/exceptions.hpp` (`invalid_argument`, `domain_error`, ",
+        "source": "framework"
+      },
+      {
+        "file": "cpp/AGENTS.md",
+        "line": 13,
+        "kind": "path",
+        "claim": "cpp/oneapi/dal/exceptions.hpp",
+        "status": "ok",
+        "why": "cpp/oneapi/dal/exceptions.hpp",
+        "ctx": "| Errors | Kernels return `services::Status`; the interface layer converts it with `services::throwIfPossible()` | Exceptions from `cpp/oneapi/dal/exceptions.hpp` (`invalid_argument`, `domain_error`, ",
+        "source": "framework"
+      },
+      {
+        "file": "cpp/AGENTS.md",
+        "line": 13,
+        "kind": "identifier",
+        "claim": "invalid_argument",
+        "status": "ok",
+        "why": "`invalid_argument` found in tracked non-doc files",
+        "ctx": "| Errors | Kernels return `services::Status`; the interface layer converts it with `services::throwIfPossible()` | Exceptions from `cpp/oneapi/dal/exceptions.hpp` (`invalid_argument`, `domain_error`, ",
+        "source": "framework"
+      },
+      {
+        "file": "cpp/AGENTS.md",
+        "line": 13,
+        "kind": "identifier",
+        "claim": "domain_error",
+        "status": "ok",
+        "why": "`domain_error` found in tracked non-doc files",
+        "ctx": "| Errors | Kernels return `services::Status`; the interface layer converts it with `services::throwIfPossible()` | Exceptions from `cpp/oneapi/dal/exceptions.hpp` (`invalid_argument`, `domain_error`, ",
+        "source": "framework"
+      },
+      {
+        "file": "cpp/AGENTS.md",
+        "line": 13,
+        "kind": "path",
+        "claim": "cpp/oneapi/dal/detail/error_messages.hpp",
+        "status": "ok",
+        "why": "cpp/oneapi/dal/detail/error_messages.hpp",
+        "ctx": "| Errors | Kernels return `services::Status`; the interface layer converts it with `services::throwIfPossible()` | Exceptions from `cpp/oneapi/dal/exceptions.hpp` (`invalid_argument`, `domain_error`, ",
+        "source": "framework"
+      },
+      {
+        "file": "cpp/AGENTS.md",
+        "line": 14,
+        "kind": "path",
+        "claim": "cpp/daal/src/",
+        "status": "ok",
+        "why": "cpp/daal/src",
+        "ctx": "| Kernels | Template bodies in `.i` files under `cpp/daal/src/`, templated on `CpuType cpu` | `cpp/oneapi/dal/algo/<algorithm>/backend/{cpu,gpu}` where they exist: some algorithms have no `gpu` (or no",
+        "source": "framework"
+      },
+      {
+        "file": "cpp/AGENTS.md",
+        "line": 14,
+        "kind": "path",
+        "claim": "cpp/oneapi/dal/algo/<algorithm>/backend/{cpu,gpu}",
+        "status": "ok",
+        "why": "glob cpp/oneapi/dal/algo/*/backend/* -> e.g. cpp/oneapi/dal/algo/basic_statistics/backend/basic_statistics_interop.hpp",
+        "ctx": "| Kernels | Template bodies in `.i` files under `cpp/daal/src/`, templated on `CpuType cpu` | `cpp/oneapi/dal/algo/<algorithm>/backend/{cpu,gpu}` where they exist: some algorithms have no `gpu` (or no",
+        "source": "framework"
+      },
+      {
+        "file": "cpp/AGENTS.md",
+        "line": 18,
+        "kind": "identifier",
+        "claim": "services::Status",
+        "status": "ok",
+        "why": "`Status` found in tracked non-doc files",
+        "ctx": "- Never mix the two interfaces in one file. The exception is bridge code: oneAPI implementation files that call DAAL kernels or wrap DAAL tables and data sources, and convert `services::Status` with `",
+        "source": "framework"
+      },
+      {
+        "file": "cpp/AGENTS.md",
+        "line": 18,
+        "kind": "identifier",
+        "claim": "interop::status_to_exception",
+        "status": "ok",
+        "why": "`status_to_exception` found in tracked non-doc files",
+        "ctx": "- Never mix the two interfaces in one file. The exception is bridge code: oneAPI implementation files that call DAAL kernels or wrap DAAL tables and data sources, and convert `services::Status` with `",
+        "source": "framework"
+      },
+      {
+        "file": "cpp/AGENTS.md",
+        "line": 18,
+        "kind": "path",
+        "claim": "algo/kmeans/backend/gpu",
+        "status": "ok_suffix",
+        "why": "below a directory the text does not name; 1 match(es), e.g. cpp/oneapi/dal/algo/kmeans/backend/gpu",
+        "ctx": "- Never mix the two interfaces in one file. The exception is bridge code: oneAPI implementation files that call DAAL kernels or wrap DAAL tables and data sources, and convert `services::Status` with `",
+        "source": "framework"
+      },
+      {
+        "file": "cpp/AGENTS.md",
+        "line": 18,
+        "kind": "path",
+        "claim": "io/csv/backend/gpu",
+        "status": "ok_suffix",
+        "why": "below a directory the text does not name; 1 match(es), e.g. cpp/oneapi/dal/io/csv/backend/gpu",
+        "ctx": "- Never mix the two interfaces in one file. The exception is bridge code: oneAPI implementation files that call DAAL kernels or wrap DAAL tables and data sources, and convert `services::Status` with `",
+        "source": "framework"
+      },
+      {
+        "file": "cpp/AGENTS.md",
+        "line": 18,
+        "kind": "path",
+        "claim": "table/backend/interop",
+        "status": "ok_suffix",
+        "why": "below a directory the text does not name; 1 match(es), e.g. cpp/oneapi/dal/table/backend/interop",
+        "ctx": "- Never mix the two interfaces in one file. The exception is bridge code: oneAPI implementation files that call DAAL kernels or wrap DAAL tables and data sources, and convert `services::Status` with `",
+        "source": "framework"
+      },
+      {
+        "file": "cpp/AGENTS.md",
+        "line": 18,
+        "kind": "path",
+        "claim": "detail/",
+        "status": "ok_basename",
+        "why": "bare name; 33 match(es), e.g. cpp/oneapi/dal/algo/basic_statistics/detail",
+        "ctx": "- Never mix the two interfaces in one file. The exception is bridge code: oneAPI implementation files that call DAAL kernels or wrap DAAL tables and data sources, and convert `services::Status` with `",
+        "source": "framework"
+      },
+      {
+        "file": "cpp/AGENTS.md",
+        "line": 19,
+        "kind": "path",
+        "claim": "cpp/oneapi/dal/detail/threading.hpp",
+        "status": "ok",
+        "why": "cpp/oneapi/dal/detail/threading.hpp",
+        "ctx": "- Parallelize through the threading layer (`cpp/oneapi/dal/detail/threading.hpp`, `cpp/daal/src/threading/threading.h`), never TBB directly.",
+        "source": "framework"
+      },
+      {
+        "file": "cpp/AGENTS.md",
+        "line": 19,
+        "kind": "path",
+        "claim": "cpp/daal/src/threading/threading.h",
+        "status": "ok",
+        "why": "cpp/daal/src/threading/threading.h",
+        "ctx": "- Parallelize through the threading layer (`cpp/oneapi/dal/detail/threading.hpp`, `cpp/daal/src/threading/threading.h`), never TBB directly.",
+        "source": "framework"
+      },
+      {
+        "file": "cpp/AGENTS.md",
+        "line": 20,
+        "kind": "identifier",
+        "claim": "CpuType",
+        "status": "ok",
+        "why": "`CpuType` found in tracked non-doc files",
+        "ctx": "- Keep CPU dispatch intact: optimized code is templated on `CpuType` and selected at runtime.",
+        "source": "framework"
+      },
+      {
+        "file": "cpp/AGENTS.md",
+        "line": 21,
+        "kind": "path",
+        "claim": "docs/source/deprecation.rst",
+        "status": "ok",
+        "why": "docs/source/deprecation.rst",
+        "ctx": "- Removing anything from a public header needs a deprecation period and an entry in `docs/source/deprecation.rst`. Expected symbol removals go in `.github/.abignore`, which the ABI check reads.",
+        "source": "framework"
+      },
+      {
+        "file": "cpp/AGENTS.md",
+        "line": 21,
+        "kind": "path",
+        "claim": ".github/.abignore",
+        "status": "ok",
+        "why": ".github/.abignore",
+        "ctx": "- Removing anything from a public header needs a deprecation period and an entry in `docs/source/deprecation.rst`. Expected symbol removals go in `.github/.abignore`, which the ABI check reads.",
+        "source": "framework"
+      },
+      {
+        "file": "cpp/AGENTS.md",
+        "line": 23,
+        "kind": "identifier",
+        "claim": "DAAL_EXPORT",
+        "status": "ok",
+        "why": "`DAAL_EXPORT` found in tracked non-doc files",
+        "ctx": "- Export macros (`DAAL_EXPORT`, `ONEDAL_EXPORT`) and symbol visibility must stay the same between the Bazel and Make builds.",
+        "source": "framework"
+      },
+      {
+        "file": "cpp/AGENTS.md",
+        "line": 23,
+        "kind": "identifier",
+        "claim": "ONEDAL_EXPORT",
+        "status": "ok",
+        "why": "`ONEDAL_EXPORT` found in tracked non-doc files",
+        "ctx": "- Export macros (`DAAL_EXPORT`, `ONEDAL_EXPORT`) and symbol visibility must stay the same between the Bazel and Make builds.",
+        "source": "framework"
+      },
+      {
+        "file": "cpp/AGENTS.md",
+        "line": 33,
+        "kind": "path",
+        "claim": "cpp/daal/src/services/cpu_type.h",
+        "status": "ok",
+        "why": "cpp/daal/src/services/cpu_type.h",
+        "ctx": "DAAL containers and kernels are templated on `CpuType cpu` (values per architecture in `cpp/daal/src/services/cpu_type.h`). oneAPI operations go through a dispatcher templated on the context (from `cp",
+        "source": "framework"
+      },
+      {
+        "file": "cpp/AGENTS.md",
+        "line": 33,
+        "kind": "path",
+        "claim": "cpp/oneapi/dal/algo/kmeans/detail/train_ops.hpp",
+        "status": "ok",
+        "why": "cpp/oneapi/dal/algo/kmeans/detail/train_ops.hpp",
+        "ctx": "DAAL containers and kernels are templated on `CpuType cpu` (values per architecture in `cpp/daal/src/services/cpu_type.h`). oneAPI operations go through a dispatcher templated on the context (from `cp",
+        "source": "framework"
+      },
+      {
+        "file": "cpp/AGENTS.md",
+        "line": 44,
+        "kind": "path",
+        "claim": "cpp/oneapi/dal/detail/cpu.hpp",
+        "status": "ok",
+        "why": "cpp/oneapi/dal/detail/cpu.hpp",
+        "ctx": "Runtime CPU feature flags are in `cpp/oneapi/dal/detail/cpu.hpp`; see also `docs/source/contribution/cpu_features.rst`.",
+        "source": "framework"
+      },
+      {
+        "file": "cpp/AGENTS.md",
+        "line": 44,
+        "kind": "path",
+        "claim": "docs/source/contribution/cpu_features.rst",
+        "status": "ok",
+        "why": "docs/source/contribution/cpu_features.rst",
+        "ctx": "Runtime CPU feature flags are in `cpp/oneapi/dal/detail/cpu.hpp`; see also `docs/source/contribution/cpu_features.rst`.",
+        "source": "framework"
+      },
+      {
+        "file": "cpp/AGENTS.md",
+        "line": 49,
+        "kind": "identifier",
+        "claim": "oneapi::dal::preview::spmd",
+        "status": "ok",
+        "why": "`spmd` found in tracked non-doc files",
+        "ctx": "- GPU: SYCL; distributed: `oneapi::dal::preview::spmd`",
+        "source": "framework"
+      },
+      {
+        "file": "cpp/AGENTS.md",
+        "line": 53,
+        "kind": "identifier",
+        "claim": "oneapi::dal",
+        "status": "ok",
+        "why": "`dal` found in tracked non-doc files",
+        "ctx": "- **oneAPI** (`oneapi::dal`):",
+        "source": "framework"
+      },
+      {
+        "file": "cpp/AGENTS.md",
+        "line": 57,
+        "kind": "identifier",
+        "claim": "oneapi::dal::kmeans",
+        "status": "ok",
+        "why": "`kmeans` found in tracked non-doc files",
+        "ctx": "- `<algorithm>`, for example `oneapi::dal::kmeans`.",
+        "source": "framework"
+      },
+      {
+        "file": "cpp/AGENTS.md",
+        "line": 60,
+        "kind": "identifier",
+        "claim": "data_management",
+        "status": "ok",
+        "why": "`data_management` found in tracked non-doc files",
+        "ctx": "- `data_management`: numeric tables and data sources.",
+        "source": "framework"
+      },
+      {
+        "file": "cpp/AGENTS.md",
+        "line": 61,
+        "kind": "identifier",
+        "claim": "SharedPtr",
+        "status": "ok",
+        "why": "`SharedPtr` found in tracked non-doc files",
+        "ctx": "- `services`: error handling, `SharedPtr`, `Collection`.",
+        "source": "framework"
+      },
+      {
+        "file": "cpp/AGENTS.md",
+        "line": 65,
+        "kind": "link",
+        "claim": "/AGENTS.md",
+        "status": "ok",
+        "why": "resolves to AGENTS.md",
+        "ctx": "- **[AGENTS.md](/AGENTS.md)** - Repository overview and context",
+        "source": "framework"
+      },
+      {
+        "file": "cpp/AGENTS.md",
+        "line": 66,
+        "kind": "link",
+        "claim": "/cpp/daal/AGENTS.md",
+        "status": "ok",
+        "why": "resolves to cpp/daal/AGENTS.md",
+        "ctx": "- **[cpp/daal/AGENTS.md](/cpp/daal/AGENTS.md)** - DAAL interface specifics",
+        "source": "framework"
+      },
+      {
+        "file": "cpp/AGENTS.md",
+        "line": 67,
+        "kind": "link",
+        "claim": "/cpp/oneapi/AGENTS.md",
+        "status": "ok",
+        "why": "resolves to cpp/oneapi/AGENTS.md",
+        "ctx": "- **[cpp/oneapi/AGENTS.md](/cpp/oneapi/AGENTS.md)** - oneAPI interface specifics",
+        "source": "framework"
+      },
+      {
+        "file": "cpp/AGENTS.md",
+        "line": 68,
+        "kind": "link",
+        "claim": "/dev/AGENTS.md",
+        "status": "ok",
+        "why": "resolves to dev/AGENTS.md",
+        "ctx": "- **[dev/AGENTS.md](/dev/AGENTS.md)** - Build system architecture",
+        "source": "framework"
+      },
+      {
+        "file": "cpp/AGENTS.md",
+        "line": 69,
+        "kind": "link",
+        "claim": "/dev/bazel/AGENTS.md",
+        "status": "ok",
+        "why": "resolves to dev/bazel/AGENTS.md",
+        "ctx": "- **[dev/bazel/AGENTS.md](/dev/bazel/AGENTS.md)** - Bazel-specific patterns",
+        "source": "framework"
+      },
+      {
+        "file": "cpp/AGENTS.md",
+        "line": 70,
+        "kind": "link",
+        "claim": "/docs/AGENTS.md",
+        "status": "ok",
+        "why": "resolves to docs/AGENTS.md",
+        "ctx": "- **[docs/AGENTS.md](/docs/AGENTS.md)** - Documentation generation",
+        "source": "framework"
+      },
+      {
+        "file": "cpp/AGENTS.md",
+        "line": 71,
+        "kind": "link",
+        "claim": "/examples/AGENTS.md",
+        "status": "ok",
+        "why": "resolves to examples/AGENTS.md",
+        "ctx": "- **[examples/AGENTS.md](/examples/AGENTS.md)** - Example integration patterns",
+        "source": "framework"
+      },
+      {
+        "file": "cpp/daal/AGENTS.md",
+        "line": 9,
+        "kind": "identifier",
+        "claim": "services::Status",
+        "status": "ok",
+        "why": "`Status` found in tracked non-doc files",
+        "ctx": "- **Errors**: `services::Status` return codes with `throwIfPossible()`",
+        "source": "framework"
+      },
+      {
+        "file": "cpp/daal/AGENTS.md",
+        "line": 10,
+        "kind": "path",
+        "claim": "src/threading/threading.h",
+        "status": "ok",
+        "why": "cpp/daal/src/threading/threading.h",
+        "ctx": "- **Threading**: the DAAL threading layer (`src/threading/threading.h`), with CPU-specific kernels",
+        "source": "framework"
+      },
+      {
+        "file": "cpp/daal/AGENTS.md",
+        "line": 12,
+        "kind": "identifier",
+        "claim": "BatchContainer",
+        "status": "ok",
+        "why": "`BatchContainer` found in tracked non-doc files",
+        "ctx": "- **Naming**: classes in `CamelCase` (`BatchContainer`, `HomogenNumericTable`); functions and variables in `lowerCamelCase` (`getResult()`, `nClusters`, `nRowsTotal`); the floating-point template para",
+        "source": "framework"
+      },
+      {
+        "file": "cpp/daal/AGENTS.md",
+        "line": 12,
+        "kind": "identifier",
+        "claim": "HomogenNumericTable",
+        "status": "ok",
+        "why": "`HomogenNumericTable` found in tracked non-doc files",
+        "ctx": "- **Naming**: classes in `CamelCase` (`BatchContainer`, `HomogenNumericTable`); functions and variables in `lowerCamelCase` (`getResult()`, `nClusters`, `nRowsTotal`); the floating-point template para",
+        "source": "framework"
+      },
+      {
+        "file": "cpp/daal/AGENTS.md",
+        "line": 18,
+        "kind": "make_target",
+        "claim": "daal_c",
+        "status": "ok",
+        "why": "rule in the makefiles",
+        "ctx": "make daal_c",
+        "source": "framework"
+      },
+      {
+        "file": "cpp/daal/AGENTS.md",
+        "line": 21,
+        "kind": "make_target",
+        "claim": "daal_c",
+        "status": "ok",
+        "why": "rule in the makefiles",
+        "ctx": "make daal_c PLAT=lnx32e COMPILER=icx",
+        "source": "framework"
+      },
+      {
+        "file": "cpp/daal/AGENTS.md",
+        "line": 21,
+        "kind": "make_var",
+        "claim": "PLAT=lnx32e",
+        "status": "ok",
+        "why": "variable used in the makefiles",
+        "ctx": "make daal_c PLAT=lnx32e COMPILER=icx",
+        "source": "framework"
+      },
+      {
+        "file": "cpp/daal/AGENTS.md",
+        "line": 21,
+        "kind": "make_var",
+        "claim": "COMPILER=icx",
+        "status": "ok",
+        "why": "variable used in the makefiles",
+        "ctx": "make daal_c PLAT=lnx32e COMPILER=icx",
+        "source": "framework"
+      },
+      {
+        "file": "cpp/daal/AGENTS.md",
+        "line": 24,
+        "kind": "make_target",
+        "claim": "daal_c",
+        "status": "ok",
+        "why": "rule in the makefiles",
+        "ctx": "make daal_c REQCPU=\"sse2 avx2 avx512\"",
+        "source": "framework"
+      },
+      {
+        "file": "cpp/daal/AGENTS.md",
+        "line": 24,
+        "kind": "make_var",
+        "claim": "REQCPU=sse2 avx2 avx512",
+        "status": "ok",
+        "why": "variable used in the makefiles",
+        "ctx": "make daal_c REQCPU=\"sse2 avx2 avx512\"",
+        "source": "framework"
+      },
+      {
+        "file": "cpp/daal/AGENTS.md",
+        "line": 35,
+        "kind": "identifier",
+        "claim": "DAAL_NOTHROW_EXCEPTIONS",
+        "status": "ok",
+        "why": "`DAAL_NOTHROW_EXCEPTIONS` found in tracked non-doc files",
+        "ctx": "If `DAAL_NOTHROW_EXCEPTIONS` macro is defined during DAAL build `throwIfPossible()` doesn't perform status code to exception conversion.",
+        "source": "framework"
+      },
+      {
+        "file": "cpp/daal/AGENTS.md",
+        "line": 51,
+        "kind": "path",
+        "claim": "src/services/cpu_type.h",
+        "status": "ok",
+        "why": "cpp/daal/src/services/cpu_type.h",
+        "ctx": "Containers and kernels are templated on `CpuType cpu`; the values per architecture are in `src/services/cpu_type.h`.",
+        "source": "framework"
+      },
+      {
+        "file": "cpp/daal/AGENTS.md",
+        "line": 77,
+        "kind": "path",
+        "claim": "*_fpt_cpu.cpp",
+        "status": "ok",
+        "why": "glob *_fpt_cpu.cpp -> e.g. cpp/daal/src/algorithms/cholesky/cholesky_dense_default_batch_fpt_cpu.cpp",
+        "ctx": "- Kernel bodies live in `.i` files, which `rg --type cpp` skips; search them with `rg -g '*.i'`. `*_fpt_cpu.cpp`, `*_fpt_dispatcher.cpp` and `*_fpt.cpp` only instantiate templates.",
+        "source": "framework"
+      },
+      {
+        "file": "cpp/daal/AGENTS.md",
+        "line": 77,
+        "kind": "path",
+        "claim": "*_fpt_dispatcher.cpp",
+        "status": "ok",
+        "why": "glob *_fpt_dispatcher.cpp -> e.g. cpp/daal/src/algorithms/cholesky/cholesky_dense_default_batch_fpt_dispatcher.cpp",
+        "ctx": "- Kernel bodies live in `.i` files, which `rg --type cpp` skips; search them with `rg -g '*.i'`. `*_fpt_cpu.cpp`, `*_fpt_dispatcher.cpp` and `*_fpt.cpp` only instantiate templates.",
+        "source": "framework"
+      },
+      {
+        "file": "cpp/daal/AGENTS.md",
+        "line": 77,
+        "kind": "path",
+        "claim": "*_fpt.cpp",
+        "status": "ok",
+        "why": "glob *_fpt.cpp -> e.g. cpp/daal/src/algorithms/cholesky/cholesky_batch_fpt.cpp",
+        "ctx": "- Kernel bodies live in `.i` files, which `rg --type cpp` skips; search them with `rg -g '*.i'`. `*_fpt_cpu.cpp`, `*_fpt_dispatcher.cpp` and `*_fpt.cpp` only instantiate templates.",
+        "source": "framework"
+      },
+      {
+        "file": "cpp/daal/AGENTS.md",
+        "line": 79,
+        "kind": "identifier",
+        "claim": "TArrayCalloc",
+        "status": "ok",
+        "why": "`TArrayCalloc` found in tracked non-doc files",
+        "ctx": "- Allocate scratch memory with `TArray`, `TArrayCalloc`, `TArrayScalable` or `TArrayScalableCalloc` (`src/services/service_arrays.h`), not raw `new`. Parallelize through the threading layer (`src/thre",
+        "source": "framework"
+      },
+      {
+        "file": "cpp/daal/AGENTS.md",
+        "line": 79,
+        "kind": "identifier",
+        "claim": "TArrayScalable",
+        "status": "ok",
+        "why": "`TArrayScalable` found in tracked non-doc files",
+        "ctx": "- Allocate scratch memory with `TArray`, `TArrayCalloc`, `TArrayScalable` or `TArrayScalableCalloc` (`src/services/service_arrays.h`), not raw `new`. Parallelize through the threading layer (`src/thre",
+        "source": "framework"
+      },
+      {
+        "file": "cpp/daal/AGENTS.md",
+        "line": 79,
+        "kind": "identifier",
+        "claim": "TArrayScalableCalloc",
+        "status": "ok",
+        "why": "`TArrayScalableCalloc` found in tracked non-doc files",
+        "ctx": "- Allocate scratch memory with `TArray`, `TArrayCalloc`, `TArrayScalable` or `TArrayScalableCalloc` (`src/services/service_arrays.h`), not raw `new`. Parallelize through the threading layer (`src/thre",
+        "source": "framework"
+      },
+      {
+        "file": "cpp/daal/AGENTS.md",
+        "line": 79,
+        "kind": "path",
+        "claim": "src/services/service_arrays.h",
+        "status": "ok",
+        "why": "cpp/daal/src/services/service_arrays.h",
+        "ctx": "- Allocate scratch memory with `TArray`, `TArrayCalloc`, `TArrayScalable` or `TArrayScalableCalloc` (`src/services/service_arrays.h`), not raw `new`. Parallelize through the threading layer (`src/thre",
+        "source": "framework"
+      },
+      {
+        "file": "cpp/daal/AGENTS.md",
+        "line": 79,
+        "kind": "path",
+        "claim": "src/threading/threading.h",
+        "status": "ok",
+        "why": "cpp/daal/src/threading/threading.h",
+        "ctx": "- Allocate scratch memory with `TArray`, `TArrayCalloc`, `TArrayScalable` or `TArrayScalableCalloc` (`src/services/service_arrays.h`), not raw `new`. Parallelize through the threading layer (`src/thre",
+        "source": "framework"
+      },
+      {
+        "file": "cpp/daal/AGENTS.md",
+        "line": 79,
+        "kind": "identifier",
+        "claim": "daal::threader_for",
+        "status": "ok",
+        "why": "`threader_for` found in tracked non-doc files",
+        "ctx": "- Allocate scratch memory with `TArray`, `TArrayCalloc`, `TArrayScalable` or `TArrayScalableCalloc` (`src/services/service_arrays.h`), not raw `new`. Parallelize through the threading layer (`src/thre",
+        "source": "framework"
+      },
+      {
+        "file": "cpp/daal/AGENTS.md",
+        "line": 88,
+        "kind": "link",
+        "claim": "../../AGENTS.md",
+        "status": "ok",
+        "why": "resolves to AGENTS.md",
+        "ctx": "- **[AGENTS.md](../../AGENTS.md)** - Repository overview",
+        "source": "framework"
+      },
+      {
+        "file": "cpp/daal/AGENTS.md",
+        "line": 89,
+        "kind": "link",
+        "claim": "../oneapi/AGENTS.md",
+        "status": "ok",
+        "why": "resolves to cpp/oneapi/AGENTS.md",
+        "ctx": "- **[cpp/oneapi/AGENTS.md](../oneapi/AGENTS.md)** - Modern oneAPI interface",
+        "source": "framework"
+      },
+      {
+        "file": "cpp/daal/AGENTS.md",
+        "line": 90,
+        "kind": "link",
+        "claim": "../AGENTS.md",
+        "status": "ok",
+        "why": "resolves to cpp/AGENTS.md",
+        "ctx": "- **[cpp/AGENTS.md](../AGENTS.md)** - Interface conventions shared by both interfaces",
+        "source": "framework"
+      },
+      {
+        "file": "cpp/oneapi/AGENTS.md",
+        "line": 8,
+        "kind": "identifier",
+        "claim": "std::unique_ptr",
+        "status": "ok",
+        "why": "`unique_ptr` found in tracked non-doc files",
+        "ctx": "- **Memory**: STL RAII (`std::unique_ptr`, `std::shared_ptr`)",
+        "source": "framework"
+      },
+      {
+        "file": "cpp/oneapi/AGENTS.md",
+        "line": 8,
+        "kind": "identifier",
+        "claim": "std::shared_ptr",
+        "status": "ok",
+        "why": "`shared_ptr` found in tracked non-doc files",
+        "ctx": "- **Memory**: STL RAII (`std::unique_ptr`, `std::shared_ptr`)",
+        "source": "framework"
+      },
+      {
+        "file": "cpp/oneapi/AGENTS.md",
+        "line": 9,
+        "kind": "path",
+        "claim": "cpp/oneapi/dal/exceptions.hpp",
+        "status": "ok",
+        "why": "cpp/oneapi/dal/exceptions.hpp",
+        "ctx": "- **Errors**: exceptions from `cpp/oneapi/dal/exceptions.hpp` (`dal::invalid_argument`, `dal::domain_error`, ...) with messages from `detail/error_messages.hpp`, e.g. `throw invalid_argument{ dal::det",
+        "source": "framework"
+      },
+      {
+        "file": "cpp/oneapi/AGENTS.md",
+        "line": 9,
+        "kind": "identifier",
+        "claim": "dal::invalid_argument",
+        "status": "ok",
+        "why": "`invalid_argument` found in tracked non-doc files",
+        "ctx": "- **Errors**: exceptions from `cpp/oneapi/dal/exceptions.hpp` (`dal::invalid_argument`, `dal::domain_error`, ...) with messages from `detail/error_messages.hpp`, e.g. `throw invalid_argument{ dal::det",
+        "source": "framework"
+      },
+      {
+        "file": "cpp/oneapi/AGENTS.md",
+        "line": 9,
+        "kind": "identifier",
+        "claim": "dal::domain_error",
+        "status": "ok",
+        "why": "`domain_error` found in tracked non-doc files",
+        "ctx": "- **Errors**: exceptions from `cpp/oneapi/dal/exceptions.hpp` (`dal::invalid_argument`, `dal::domain_error`, ...) with messages from `detail/error_messages.hpp`, e.g. `throw invalid_argument{ dal::det",
+        "source": "framework"
+      },
+      {
+        "file": "cpp/oneapi/AGENTS.md",
+        "line": 9,
+        "kind": "path",
+        "claim": "detail/error_messages.hpp",
+        "status": "ok_suffix",
+        "why": "below a directory the text does not name; 1 match(es), e.g. cpp/oneapi/dal/detail/error_messages.hpp",
+        "ctx": "- **Errors**: exceptions from `cpp/oneapi/dal/exceptions.hpp` (`dal::invalid_argument`, `dal::domain_error`, ...) with messages from `detail/error_messages.hpp`, e.g. `throw invalid_argument{ dal::det",
+        "source": "framework"
+      },
+      {
+        "file": "cpp/oneapi/AGENTS.md",
+        "line": 9,
+        "kind": "path",
+        "claim": "backend/common.hpp",
+        "status": "ok_suffix",
+        "why": "below a directory the text does not name; 3 match(es), e.g. cpp/oneapi/dal/algo/pca/backend/common.hpp",
+        "ctx": "- **Errors**: exceptions from `cpp/oneapi/dal/exceptions.hpp` (`dal::invalid_argument`, `dal::domain_error`, ...) with messages from `detail/error_messages.hpp`, e.g. `throw invalid_argument{ dal::det",
+        "source": "framework"
+      },
+      {
+        "file": "cpp/oneapi/AGENTS.md",
+        "line": 10,
+        "kind": "identifier",
+        "claim": "train_ops",
+        "status": "ok",
+        "why": "`train_ops` found in tracked non-doc files",
+        "ctx": "- **Naming**: `snake_case` for types, functions, variables and constants (`train_ops`, `get_data()`, `row_count`); private members take a trailing underscore (`store_`, `comm_`)",
+        "source": "framework"
+      },
+      {
+        "file": "cpp/oneapi/AGENTS.md",
+        "line": 10,
+        "kind": "identifier",
+        "claim": "row_count",
+        "status": "ok",
+        "why": "`row_count` found in tracked non-doc files",
+        "ctx": "- **Naming**: `snake_case` for types, functions, variables and constants (`train_ops`, `get_data()`, `row_count`); private members take a trailing underscore (`store_`, `comm_`)",
+        "source": "framework"
+      },
+      {
+        "file": "cpp/oneapi/AGENTS.md",
+        "line": 12,
+        "kind": "identifier",
+        "claim": "oneapi::dal::v1",
+        "status": "ok",
+        "why": "`v1` found in tracked non-doc files",
+        "ctx": "- **Namespace**: `oneapi::dal::v1` (stable), `preview` (experimental)",
+        "source": "framework"
+      },
+      {
+        "file": "cpp/oneapi/AGENTS.md",
+        "line": 13,
+        "kind": "path",
+        "claim": "detail/",
+        "status": "ok_basename",
+        "why": "bare name; 33 match(es), e.g. cpp/oneapi/dal/algo/basic_statistics/detail",
+        "ctx": "- **Interface**: Never mix DAAL and oneAPI patterns in same file, except in bridge code (CPU and GPU backends, table adapters, `detail/` helpers) that calls DAAL and converts `services::Status` with `",
+        "source": "framework"
+      },
+      {
+        "file": "cpp/oneapi/AGENTS.md",
+        "line": 13,
+        "kind": "identifier",
+        "claim": "services::Status",
+        "status": "ok",
+        "why": "`Status` found in tracked non-doc files",
+        "ctx": "- **Interface**: Never mix DAAL and oneAPI patterns in same file, except in bridge code (CPU and GPU backends, table adapters, `detail/` helpers) that calls DAAL and converts `services::Status` with `",
+        "source": "framework"
+      },
+      {
+        "file": "cpp/oneapi/AGENTS.md",
+        "line": 13,
+        "kind": "identifier",
+        "claim": "interop::status_to_exception",
+        "status": "ok",
+        "why": "`status_to_exception` found in tracked non-doc files",
+        "ctx": "- **Interface**: Never mix DAAL and oneAPI patterns in same file, except in bridge code (CPU and GPU backends, table adapters, `detail/` helpers) that calls DAAL and converts `services::Status` with `",
+        "source": "framework"
+      },
+      {
+        "file": "cpp/oneapi/AGENTS.md",
+        "line": 13,
+        "kind": "path",
+        "claim": "cpp/AGENTS.md",
+        "status": "ok",
+        "why": "cpp/AGENTS.md",
+        "ctx": "- **Interface**: Never mix DAAL and oneAPI patterns in same file, except in bridge code (CPU and GPU backends, table adapters, `detail/` helpers) that calls DAAL and converts `services::Status` with `",
+        "source": "framework"
+      },
+      {
+        "file": "cpp/oneapi/AGENTS.md",
+        "line": 20,
+        "kind": "bazel_label",
+        "claim": "//cpp/oneapi/dal:core",
+        "status": "ok",
+        "why": "name = \"core\" in cpp/oneapi/dal/BUILD",
+        "ctx": "bazel build //cpp/oneapi/dal:core",
+        "source": "framework"
+      },
+      {
+        "file": "cpp/oneapi/AGENTS.md",
+        "line": 23,
+        "kind": "bazel_config",
+        "claim": "host",
+        "status": "ok",
+        "why": "config in .bazelrc",
+        "ctx": "bazel test --config=host //cpp/oneapi/dal:tests",
+        "source": "framework"
+      },
+      {
+        "file": "cpp/oneapi/AGENTS.md",
+        "line": 23,
+        "kind": "bazel_label",
+        "claim": "//cpp/oneapi/dal:tests",
+        "status": "ok",
+        "why": "name = \"tests\" in cpp/oneapi/dal/BUILD",
+        "ctx": "bazel test --config=host //cpp/oneapi/dal:tests",
+        "source": "framework"
+      },
+      {
+        "file": "cpp/oneapi/AGENTS.md",
+        "line": 26,
+        "kind": "bazel_config",
+        "claim": "dpc",
+        "status": "ok",
+        "why": "config in .bazelrc",
+        "ctx": "bazel test --config=dpc --device=gpu //cpp/oneapi/dal:tests",
+        "source": "framework"
+      },
+      {
+        "file": "cpp/oneapi/AGENTS.md",
+        "line": 26,
+        "kind": "bazel_flag",
+        "claim": "--device=gpu",
+        "status": "ok",
+        "why": "flag_alias in .bazelrc",
+        "ctx": "bazel test --config=dpc --device=gpu //cpp/oneapi/dal:tests",
+        "source": "framework"
+      },
+      {
+        "file": "cpp/oneapi/AGENTS.md",
+        "line": 26,
+        "kind": "bazel_label",
+        "claim": "//cpp/oneapi/dal:tests",
+        "status": "ok",
+        "why": "name = \"tests\" in cpp/oneapi/dal/BUILD",
+        "ctx": "bazel test --config=dpc --device=gpu //cpp/oneapi/dal:tests",
+        "source": "framework"
+      },
+      {
+        "file": "cpp/oneapi/AGENTS.md",
+        "line": 33,
+        "kind": "make_target",
+        "claim": "onedal_c",
+        "status": "ok",
+        "why": "rule in the makefiles",
+        "ctx": "make onedal_c",
+        "source": "framework"
+      },
+      {
+        "file": "cpp/oneapi/AGENTS.md",
+        "line": 36,
+        "kind": "make_target",
+        "claim": "onedal_dpc",
+        "status": "ok",
+        "why": "rule in the makefiles",
+        "ctx": "make onedal_dpc",
+        "source": "framework"
+      },
+      {
+        "file": "cpp/oneapi/AGENTS.md",
+        "line": 121,
+        "kind": "path",
+        "claim": "cpp/oneapi/dal/algo/pca/common.hpp",
+        "status": "ok",
+        "why": "cpp/oneapi/dal/algo/pca/common.hpp",
+        "ctx": "- Public types are declared in a versioned namespace and re-exported: `namespace v1 { struct x {}; }` followed by `using v1::x;`. The namespace is not `inline`, so a type without the `using` line is u",
+        "source": "framework"
+      },
+      {
+        "file": "cpp/oneapi/AGENTS.md",
+        "line": 122,
+        "kind": "identifier",
+        "claim": "NULL",
+        "status": "ok",
+        "why": "`NULL` found in tracked non-doc files",
+        "ctx": "- Use `nullptr`, never `0` or `NULL`. Write `override` directly, not through a macro. No `using namespace` in headers.",
+        "source": "framework"
+      },
+      {
+        "file": "cpp/oneapi/AGENTS.md",
+        "line": 126,
+        "kind": "link",
+        "claim": "../../AGENTS.md",
+        "status": "ok",
+        "why": "resolves to AGENTS.md",
+        "ctx": "- **[AGENTS.md](../../AGENTS.md)** - Repository overview",
+        "source": "framework"
+      },
+      {
+        "file": "cpp/oneapi/AGENTS.md",
+        "line": 127,
+        "kind": "link",
+        "claim": "../daal/AGENTS.md",
+        "status": "ok",
+        "why": "resolves to cpp/daal/AGENTS.md",
+        "ctx": "- **[cpp/daal/AGENTS.md](../daal/AGENTS.md)** - Traditional DAAL interface",
+        "source": "framework"
+      },
+      {
+        "file": "cpp/oneapi/AGENTS.md",
+        "line": 128,
+        "kind": "link",
+        "claim": "../AGENTS.md",
+        "status": "ok",
+        "why": "resolves to cpp/AGENTS.md",
+        "ctx": "- **[cpp/AGENTS.md](../AGENTS.md)** - Interface conventions shared by both interfaces",
+        "source": "framework"
+      },
+      {
+        "file": "deploy/AGENTS.md",
+        "line": 49,
+        "kind": "path",
+        "claim": "deploy/pkg-config/pkg-config.cpp",
+        "status": "ok",
+        "why": "deploy/pkg-config/pkg-config.cpp",
+        "ctx": "`deploy/pkg-config/pkg-config.cpp` is a template for the make build: the `_release_c` target runs it through the",
+        "source": "framework"
+      },
+      {
+        "file": "deploy/AGENTS.md",
+        "line": 50,
+        "kind": "path",
+        "claim": "lib/pkgconfig/dal-static-threading-host.pc",
+        "status": "unresolved",
+        "why": "tried lib/pkgconfig/dal-static-threading-host.pc, deploy/lib/pkgconfig/dal-static-threading-host.pc",
+        "ctx": "compiler's preprocessor and writes `lib/pkgconfig/dal-static-threading-host.pc` and `dal-dynamic-threading-host.pc`",
+        "source": "framework"
+      },
+      {
+        "file": "deploy/AGENTS.md",
+        "line": 51,
+        "kind": "identifier",
+        "claim": "generate_pkgconfig",
+        "status": "ok",
+        "why": "`generate_pkgconfig` found in tracked non-doc files",
+        "ctx": "into the release tree. Bazel does not preprocess it: `generate_pkgconfig` in `dev/bazel/scripts.bzl` builds the `.pc`",
+        "source": "framework"
+      },
+      {
+        "file": "deploy/AGENTS.md",
+        "line": 51,
+        "kind": "path",
+        "claim": "dev/bazel/scripts.bzl",
+        "status": "ok",
+        "why": "dev/bazel/scripts.bzl",
+        "ctx": "into the release tree. Bazel does not preprocess it: `generate_pkgconfig` in `dev/bazel/scripts.bzl` builds the `.pc`",
+        "source": "framework"
+      },
+      {
+        "file": "deploy/AGENTS.md",
+        "line": 122,
+        "kind": "link",
+        "claim": "../AGENTS.md",
+        "status": "ok",
+        "why": "resolves to AGENTS.md",
+        "ctx": "- **[AGENTS.md](../AGENTS.md)** - Main repository context",
+        "source": "framework"
+      },
+      {
+        "file": "deploy/AGENTS.md",
+        "line": 123,
+        "kind": "link",
+        "claim": "../dev/AGENTS.md",
+        "status": "ok",
+        "why": "resolves to dev/AGENTS.md",
+        "ctx": "- **[dev/AGENTS.md](../dev/AGENTS.md)** - Development tools context",
+        "source": "framework"
+      },
+      {
+        "file": "deploy/AGENTS.md",
+        "line": 124,
+        "kind": "link",
+        "claim": "../.ci/AGENTS.md",
+        "status": "ok",
+        "why": "resolves to .ci/AGENTS.md",
+        "ctx": "- **[ci/AGENTS.md](../.ci/AGENTS.md)** - CI infrastructure context",
+        "source": "framework"
+      },
+      {
+        "file": "dev/AGENTS.md",
+        "line": 4,
+        "kind": "path",
+        "claim": "makefile",
+        "status": "ok",
+        "why": "makefile",
+        "ctx": "Build systems and developer tooling. Make (root `makefile`) produces releases; Bazel builds and runs tests; CMake only builds the examples against an installed release.",
+        "source": "framework"
+      },
+      {
+        "file": "dev/AGENTS.md",
+        "line": 7,
+        "kind": "path",
+        "claim": "bazel/",
+        "status": "ok",
+        "why": "dev/bazel",
+        "ctx": "- `bazel/`: Bazel macros and dependency rules; see `dev/bazel/AGENTS.md`",
+        "source": "framework"
+      },
+      {
+        "file": "dev/AGENTS.md",
+        "line": 7,
+        "kind": "path",
+        "claim": "dev/bazel/AGENTS.md",
+        "status": "ok",
+        "why": "dev/bazel/AGENTS.md",
+        "ctx": "- `bazel/`: Bazel macros and dependency rules; see `dev/bazel/AGENTS.md`",
+        "source": "framework"
+      },
+      {
+        "file": "dev/AGENTS.md",
+        "line": 8,
+        "kind": "path",
+        "claim": "make/",
+        "status": "ok",
+        "why": "dev/make",
+        "ctx": "- `make/`: fragments included by the root `makefile`; see `dev/make/AGENTS.md`",
+        "source": "framework"
+      },
+      {
+        "file": "dev/AGENTS.md",
+        "line": 8,
+        "kind": "path",
+        "claim": "makefile",
+        "status": "ok",
+        "why": "makefile",
+        "ctx": "- `make/`: fragments included by the root `makefile`; see `dev/make/AGENTS.md`",
+        "source": "framework"
+      },
+      {
+        "file": "dev/AGENTS.md",
+        "line": 8,
+        "kind": "path",
+        "claim": "dev/make/AGENTS.md",
+        "status": "ok",
+        "why": "dev/make/AGENTS.md",
+        "ctx": "- `make/`: fragments included by the root `makefile`; see `dev/make/AGENTS.md`",
+        "source": "framework"
+      },
+      {
+        "file": "dev/AGENTS.md",
+        "line": 9,
+        "kind": "path",
+        "claim": "release_tests/",
+        "status": "ok",
+        "why": "dev/release_tests",
+        "ctx": "- `release_tests/`: checks run against a built release tree (`compare_release_trees.py`, package metadata)",
+        "source": "framework"
+      },
+      {
+        "file": "dev/AGENTS.md",
+        "line": 9,
+        "kind": "path",
+        "claim": "compare_release_trees.py",
+        "status": "ok_basename",
+        "why": "bare name; 1 match(es), e.g. dev/release_tests/compare_release_trees.py",
+        "ctx": "- `release_tests/`: checks run against a built release tree (`compare_release_trees.py`, package metadata)",
+        "source": "framework"
+      },
+      {
+        "file": "dev/AGENTS.md",
+        "line": 10,
+        "kind": "path",
+        "claim": "l0_tools/",
+        "status": "ok",
+        "why": "dev/l0_tools",
+        "ctx": "- `l0_tools/`: Level Zero GPU utilities",
+        "source": "framework"
+      },
+      {
+        "file": "dev/AGENTS.md",
+        "line": 11,
+        "kind": "path",
+        "claim": "docker/",
+        "status": "ok",
+        "why": "dev/docker",
+        "ctx": "- `docker/`: development container (`onedal-dev.Dockerfile`)",
+        "source": "framework"
+      },
+      {
+        "file": "dev/AGENTS.md",
+        "line": 15,
+        "kind": "identifier",
+        "claim": "dal_module",
+        "status": "ok",
+        "why": "`dal_module` found in tracked non-doc files",
+        "ctx": "- BUILD files use the `dal_module`, `dal_test_suite` and `daal_module` macros, never bare `cc_library` / `cc_test`.",
+        "source": "framework"
+      },
+      {
+        "file": "dev/AGENTS.md",
+        "line": 15,
+        "kind": "identifier",
+        "claim": "dal_test_suite",
+        "status": "ok",
+        "why": "`dal_test_suite` found in tracked non-doc files",
+        "ctx": "- BUILD files use the `dal_module`, `dal_test_suite` and `daal_module` macros, never bare `cc_library` / `cc_test`.",
+        "source": "framework"
+      },
+      {
+        "file": "dev/AGENTS.md",
+        "line": 15,
+        "kind": "identifier",
+        "claim": "daal_module",
+        "status": "ok",
+        "why": "`daal_module` found in tracked non-doc files",
+        "ctx": "- BUILD files use the `dal_module`, `dal_test_suite` and `daal_module` macros, never bare `cc_library` / `cc_test`.",
+        "source": "framework"
+      },
+      {
+        "file": "dev/AGENTS.md",
+        "line": 15,
+        "kind": "identifier",
+        "claim": "cc_library",
+        "status": "ok",
+        "why": "`cc_library` found in tracked non-doc files",
+        "ctx": "- BUILD files use the `dal_module`, `dal_test_suite` and `daal_module` macros, never bare `cc_library` / `cc_test`.",
+        "source": "framework"
+      },
+      {
+        "file": "dev/AGENTS.md",
+        "line": 15,
+        "kind": "identifier",
+        "claim": "cc_test",
+        "status": "ok",
+        "why": "`cc_test` found in tracked non-doc files",
+        "ctx": "- BUILD files use the `dal_module`, `dal_test_suite` and `daal_module` macros, never bare `cc_library` / `cc_test`.",
+        "source": "framework"
+      },
+      {
+        "file": "dev/AGENTS.md",
+        "line": 16,
+        "kind": "path",
+        "claim": ".bazelversion",
+        "status": "ok",
+        "why": ".bazelversion",
+        "ctx": "- The Bazel version is pinned in `.bazelversion`; don't hardcode it elsewhere.",
+        "source": "framework"
+      },
+      {
+        "file": "dev/AGENTS.md",
+        "line": 17,
+        "kind": "path",
+        "claim": "INSTALL.md",
+        "status": "ok",
+        "why": "INSTALL.md",
+        "ctx": "- Toolchain and dependency setup (oneAPI compilers, oneMKL, oneTBB) is in `INSTALL.md`; don't restate it here.",
+        "source": "framework"
+      },
+      {
+        "file": "dev/AGENTS.md",
+        "line": 22,
+        "kind": "make_target",
+        "claim": "daal",
+        "status": "ok",
+        "why": "rule in the makefiles",
+        "ctx": "make -f makefile daal oneapi_c PLAT=lnx32e -j$(nproc)",
+        "source": "framework"
+      },
+      {
+        "file": "dev/AGENTS.md",
+        "line": 22,
+        "kind": "make_target",
+        "claim": "oneapi_c",
+        "status": "ok",
+        "why": "rule in the makefiles",
+        "ctx": "make -f makefile daal oneapi_c PLAT=lnx32e -j$(nproc)",
+        "source": "framework"
+      },
+      {
+        "file": "dev/AGENTS.md",
+        "line": 22,
+        "kind": "make_var",
+        "claim": "PLAT=lnx32e",
+        "status": "ok",
+        "why": "variable used in the makefiles",
+        "ctx": "make -f makefile daal oneapi_c PLAT=lnx32e -j$(nproc)",
+        "source": "framework"
+      },
+      {
+        "file": "dev/AGENTS.md",
+        "line": 25,
+        "kind": "identifier",
+        "claim": "daal_c",
+        "status": "ok",
+        "why": "`daal_c` found in tracked non-doc files",
+        "ctx": "- Targets: `daal`, `daal_c`, `oneapi` (`oneapi_c` + `oneapi_dpc`), `onedal`, `onedal_c`, `onedal_dpc`. `make -f makefile help` lists all targets and variables.",
+        "source": "framework"
+      },
+      {
+        "file": "dev/AGENTS.md",
+        "line": 25,
+        "kind": "identifier",
+        "claim": "oneapi_c",
+        "status": "ok",
+        "why": "`oneapi_c` found in tracked non-doc files",
+        "ctx": "- Targets: `daal`, `daal_c`, `oneapi` (`oneapi_c` + `oneapi_dpc`), `onedal`, `onedal_c`, `onedal_dpc`. `make -f makefile help` lists all targets and variables.",
+        "source": "framework"
+      },
+      {
+        "file": "dev/AGENTS.md",
+        "line": 25,
+        "kind": "identifier",
+        "claim": "oneapi_dpc",
+        "status": "ok",
+        "why": "`oneapi_dpc` found in tracked non-doc files",
+        "ctx": "- Targets: `daal`, `daal_c`, `oneapi` (`oneapi_c` + `oneapi_dpc`), `onedal`, `onedal_c`, `onedal_dpc`. `make -f makefile help` lists all targets and variables.",
+        "source": "framework"
+      },
+      {
+        "file": "dev/AGENTS.md",
+        "line": 25,
+        "kind": "identifier",
+        "claim": "onedal_c",
+        "status": "ok",
+        "why": "`onedal_c` found in tracked non-doc files",
+        "ctx": "- Targets: `daal`, `daal_c`, `oneapi` (`oneapi_c` + `oneapi_dpc`), `onedal`, `onedal_c`, `onedal_dpc`. `make -f makefile help` lists all targets and variables.",
+        "source": "framework"
+      },
+      {
+        "file": "dev/AGENTS.md",
+        "line": 25,
+        "kind": "identifier",
+        "claim": "onedal_dpc",
+        "status": "ok",
+        "why": "`onedal_dpc` found in tracked non-doc files",
+        "ctx": "- Targets: `daal`, `daal_c`, `oneapi` (`oneapi_c` + `oneapi_dpc`), `onedal`, `onedal_c`, `onedal_dpc`. `make -f makefile help` lists all targets and variables.",
+        "source": "framework"
+      },
+      {
+        "file": "dev/AGENTS.md",
+        "line": 25,
+        "kind": "make_target",
+        "claim": "help",
+        "status": "ok",
+        "why": "rule in the makefiles",
+        "ctx": "make -f makefile help",
+        "source": "framework"
+      },
+      {
+        "file": "dev/AGENTS.md",
+        "line": 26,
+        "kind": "identifier",
+        "claim": "PLAT",
+        "status": "ok",
+        "why": "`PLAT` found in tracked non-doc files",
+        "ctx": "- `PLAT`: `lnx32e`, `win32e`, `mac32e`, `lnxarm`, `winarm`, `lnxriscv64`.",
+        "source": "framework"
+      },
+      {
+        "file": "dev/AGENTS.md",
+        "line": 27,
+        "kind": "identifier",
+        "claim": "COMPILER",
+        "status": "ok",
+        "why": "`COMPILER` found in tracked non-doc files",
+        "ctx": "- `COMPILER`: `icx` (x86-64 default), `gnu`, `clang`, `vc`; the allowed set per platform is in `make/function_definitions/`.",
+        "source": "framework"
+      },
+      {
+        "file": "dev/AGENTS.md",
+        "line": 27,
+        "kind": "path",
+        "claim": "make/function_definitions/",
+        "status": "ok",
+        "why": "dev/make/function_definitions",
+        "ctx": "- `COMPILER`: `icx` (x86-64 default), `gnu`, `clang`, `vc`; the allowed set per platform is in `make/function_definitions/`.",
+        "source": "framework"
+      },
+      {
+        "file": "dev/AGENTS.md",
+        "line": 28,
+        "kind": "identifier",
+        "claim": "REQCPU",
+        "status": "ok",
+        "why": "`REQCPU` found in tracked non-doc files",
+        "ctx": "- `REQCPU`: subset of `sse2 avx2 avx512` on x86-64, `sve` on ARM, `rv64` on RISC-V.",
+        "source": "framework"
+      },
+      {
+        "file": "dev/AGENTS.md",
+        "line": 29,
+        "kind": "identifier",
+        "claim": "BACKEND_CONFIG",
+        "status": "ok",
+        "why": "`BACKEND_CONFIG` found in tracked non-doc files",
+        "ctx": "- `BACKEND_CONFIG`: `mkl` (default on x86-64) or `ref` (OpenBLAS; default on ARM and RISC-V).",
+        "source": "framework"
+      },
+      {
+        "file": "dev/AGENTS.md",
+        "line": 34,
+        "kind": "bazel_config",
+        "claim": "host",
+        "status": "ok",
+        "why": "config in .bazelrc",
+        "ctx": "bazel test --config=host //cpp/oneapi/dal/algo/pca:tests",
+        "source": "framework"
+      },
+      {
+        "file": "dev/AGENTS.md",
+        "line": 34,
+        "kind": "bazel_label",
+        "claim": "//cpp/oneapi/dal/algo/pca:tests",
+        "status": "ok",
+        "why": "name = \"tests\" in cpp/oneapi/dal/algo/pca/BUILD",
+        "ctx": "bazel test --config=host //cpp/oneapi/dal/algo/pca:tests",
+        "source": "framework"
+      },
+      {
+        "file": "dev/AGENTS.md",
+        "line": 35,
+        "kind": "bazel_config",
+        "claim": "dpc",
+        "status": "ok",
+        "why": "config in .bazelrc",
+        "ctx": "bazel test --config=dpc --device=gpu //cpp/oneapi/dal:tests",
+        "source": "framework"
+      },
+      {
+        "file": "dev/AGENTS.md",
+        "line": 35,
+        "kind": "bazel_flag",
+        "claim": "--device=gpu",
+        "status": "ok",
+        "why": "flag_alias in .bazelrc",
+        "ctx": "bazel test --config=dpc --device=gpu //cpp/oneapi/dal:tests",
+        "source": "framework"
+      },
+      {
+        "file": "dev/AGENTS.md",
+        "line": 35,
+        "kind": "bazel_label",
+        "claim": "//cpp/oneapi/dal:tests",
+        "status": "ok",
+        "why": "name = \"tests\" in cpp/oneapi/dal/BUILD",
+        "ctx": "bazel test --config=dpc --device=gpu //cpp/oneapi/dal:tests",
+        "source": "framework"
+      },
+      {
+        "file": "dev/AGENTS.md",
+        "line": 38,
+        "kind": "path",
+        "claim": "dev/bazel/README.md",
+        "status": "ok",
+        "why": "dev/bazel/README.md",
+        "ctx": "See `dev/bazel/README.md` and `dev/bazel/AGENTS.md`.",
+        "source": "framework"
+      },
+      {
+        "file": "dev/AGENTS.md",
+        "line": 38,
+        "kind": "path",
+        "claim": "dev/bazel/AGENTS.md",
+        "status": "ok",
+        "why": "dev/bazel/AGENTS.md",
+        "ctx": "See `dev/bazel/README.md` and `dev/bazel/AGENTS.md`.",
+        "source": "framework"
+      },
+      {
+        "file": "dev/AGENTS.md",
+        "line": 42,
+        "kind": "path",
+        "claim": "CMakeLists.txt",
+        "status": "ok_basename",
+        "why": "bare name; 10 match(es), e.g. examples/daal/cpp/CMakeLists.txt",
+        "ctx": "There is no root `CMakeLists.txt`. Build the examples against a release tree:",
+        "source": "framework"
+      },
+      {
+        "file": "dev/bazel/AGENTS.md",
+        "line": 29,
+        "kind": "link",
+        "claim": "../../MODULE.bazel",
+        "status": "ok",
+        "why": "resolves to MODULE.bazel",
+        "ctx": "- **[MODULE.bazel](../../MODULE.bazel)** - Root module configuration",
+        "source": "framework"
+      },
+      {
+        "file": "dev/bazel/AGENTS.md",
+        "line": 30,
+        "kind": "link",
+        "claim": "../../.bazelrc",
+        "status": "ok",
+        "why": "resolves to .bazelrc",
+        "ctx": "- **[.bazelrc](../../.bazelrc)** - Bazel configuration options",
+        "source": "framework"
+      },
+      {
+        "file": "dev/bazel/AGENTS.md",
+        "line": 31,
+        "kind": "link",
+        "claim": "cc/BUILD",
+        "status": "ok",
+        "why": "resolves to dev/bazel/cc/BUILD",
+        "ctx": "- **[dev/bazel/cc/BUILD](cc/BUILD)** - C++ build configuration",
+        "source": "framework"
+      },
+      {
+        "file": "dev/bazel/AGENTS.md",
+        "line": 32,
+        "kind": "link",
+        "claim": "deps/BUILD",
+        "status": "ok",
+        "why": "resolves to dev/bazel/deps/BUILD",
+        "ctx": "- **[dev/bazel/deps/BUILD](deps/BUILD)** - Dependency management",
+        "source": "framework"
+      },
+      {
+        "file": "dev/bazel/AGENTS.md",
+        "line": 35,
+        "kind": "path",
+        "claim": "MODULE.bazel",
+        "status": "ok",
+        "why": "MODULE.bazel",
+        "ctx": "`MODULE.bazel` declares a handful of `bazel_dep`s (`platforms`, `bazel_skylib`, `rules_cc`, `rules_shell`, `fmt`). Everything else is a repository rule: catch2 is an `http_archive` with `build_file = ",
+        "source": "framework"
+      },
+      {
+        "file": "dev/bazel/AGENTS.md",
+        "line": 35,
+        "kind": "identifier",
+        "claim": "bazel_dep",
+        "status": "ok",
+        "why": "`bazel_dep` found in tracked non-doc files",
+        "ctx": "`MODULE.bazel` declares a handful of `bazel_dep`s (`platforms`, `bazel_skylib`, `rules_cc`, `rules_shell`, `fmt`). Everything else is a repository rule: catch2 is an `http_archive` with `build_file = ",
+        "source": "framework"
+      },
+      {
+        "file": "dev/bazel/AGENTS.md",
+        "line": 35,
+        "kind": "identifier",
+        "claim": "bazel_skylib",
+        "status": "ok",
+        "why": "`bazel_skylib` found in tracked non-doc files",
+        "ctx": "`MODULE.bazel` declares a handful of `bazel_dep`s (`platforms`, `bazel_skylib`, `rules_cc`, `rules_shell`, `fmt`). Everything else is a repository rule: catch2 is an `http_archive` with `build_file = ",
+        "source": "framework"
+      },
+      {
+        "file": "dev/bazel/AGENTS.md",
+        "line": 35,
+        "kind": "identifier",
+        "claim": "rules_cc",
+        "status": "ok",
+        "why": "`rules_cc` found in tracked non-doc files",
+        "ctx": "`MODULE.bazel` declares a handful of `bazel_dep`s (`platforms`, `bazel_skylib`, `rules_cc`, `rules_shell`, `fmt`). Everything else is a repository rule: catch2 is an `http_archive` with `build_file = ",
+        "source": "framework"
+      },
+      {
+        "file": "dev/bazel/AGENTS.md",
+        "line": 35,
+        "kind": "identifier",
+        "claim": "rules_shell",
+        "status": "ok",
+        "why": "`rules_shell` found in tracked non-doc files",
+        "ctx": "`MODULE.bazel` declares a handful of `bazel_dep`s (`platforms`, `bazel_skylib`, `rules_cc`, `rules_shell`, `fmt`). Everything else is a repository rule: catch2 is an `http_archive` with `build_file = ",
+        "source": "framework"
+      },
+      {
+        "file": "dev/bazel/AGENTS.md",
+        "line": 35,
+        "kind": "identifier",
+        "claim": "http_archive",
+        "status": "ok",
+        "why": "`http_archive` found in tracked non-doc files",
+        "ctx": "`MODULE.bazel` declares a handful of `bazel_dep`s (`platforms`, `bazel_skylib`, `rules_cc`, `rules_shell`, `fmt`). Everything else is a repository rule: catch2 is an `http_archive` with `build_file = ",
+        "source": "framework"
+      },
+      {
+        "file": "dev/bazel/AGENTS.md",
+        "line": 35,
+        "kind": "bazel_label",
+        "claim": "//dev/bazel/deps:catch2.BUILD",
+        "status": "ok",
+        "why": "file in package dev/bazel/deps",
+        "ctx": "build_file = \"//dev/bazel/deps:catch2.BUILD\"",
+        "source": "framework"
+      },
+      {
+        "file": "dev/bazel/AGENTS.md",
+        "line": 35,
+        "kind": "path",
+        "claim": "dev/bazel/deps/*.bzl",
+        "status": "ok",
+        "why": "glob dev/bazel/deps/*.bzl -> e.g. dev/bazel/deps/ccl.bzl",
+        "ctx": "`MODULE.bazel` declares a handful of `bazel_dep`s (`platforms`, `bazel_skylib`, `rules_cc`, `rules_shell`, `fmt`). Everything else is a repository rule: catch2 is an `http_archive` with `build_file = ",
+        "source": "framework"
+      },
+      {
+        "file": "dev/bazel/AGENTS.md",
+        "line": 39,
+        "kind": "identifier",
+        "claim": "cc_library",
+        "status": "ok",
+        "why": "`cc_library` found in tracked non-doc files",
+        "ctx": "oneDAL does not use bare `cc_library` / `cc_test`. All modules go through the macros in `@onedal//dev/bazel:dal.bzl` (`dal_module`, `dal_test_suite`) and `@onedal//dev/bazel:daal.bzl` (`daal_module`).",
+        "source": "framework"
+      },
+      {
+        "file": "dev/bazel/AGENTS.md",
+        "line": 39,
+        "kind": "identifier",
+        "claim": "cc_test",
+        "status": "ok",
+        "why": "`cc_test` found in tracked non-doc files",
+        "ctx": "oneDAL does not use bare `cc_library` / `cc_test`. All modules go through the macros in `@onedal//dev/bazel:dal.bzl` (`dal_module`, `dal_test_suite`) and `@onedal//dev/bazel:daal.bzl` (`daal_module`).",
+        "source": "framework"
+      },
+      {
+        "file": "dev/bazel/AGENTS.md",
+        "line": 39,
+        "kind": "bazel_label",
+        "claim": "@onedal//dev/bazel:dal.bzl",
+        "status": "ok",
+        "why": "file in package dev/bazel",
+        "ctx": "@onedal//dev/bazel:dal.bzl",
+        "source": "framework"
+      },
+      {
+        "file": "dev/bazel/AGENTS.md",
+        "line": 39,
+        "kind": "identifier",
+        "claim": "dal_module",
+        "status": "ok",
+        "why": "`dal_module` found in tracked non-doc files",
+        "ctx": "oneDAL does not use bare `cc_library` / `cc_test`. All modules go through the macros in `@onedal//dev/bazel:dal.bzl` (`dal_module`, `dal_test_suite`) and `@onedal//dev/bazel:daal.bzl` (`daal_module`).",
+        "source": "framework"
+      },
+      {
+        "file": "dev/bazel/AGENTS.md",
+        "line": 39,
+        "kind": "identifier",
+        "claim": "dal_test_suite",
+        "status": "ok",
+        "why": "`dal_test_suite` found in tracked non-doc files",
+        "ctx": "oneDAL does not use bare `cc_library` / `cc_test`. All modules go through the macros in `@onedal//dev/bazel:dal.bzl` (`dal_module`, `dal_test_suite`) and `@onedal//dev/bazel:daal.bzl` (`daal_module`).",
+        "source": "framework"
+      },
+      {
+        "file": "dev/bazel/AGENTS.md",
+        "line": 39,
+        "kind": "bazel_label",
+        "claim": "@onedal//dev/bazel:daal.bzl",
+        "status": "ok",
+        "why": "file in package dev/bazel",
+        "ctx": "@onedal//dev/bazel:daal.bzl",
+        "source": "framework"
+      },
+      {
+        "file": "dev/bazel/AGENTS.md",
+        "line": 39,
+        "kind": "identifier",
+        "claim": "daal_module",
+        "status": "ok",
+        "why": "`daal_module` found in tracked non-doc files",
+        "ctx": "oneDAL does not use bare `cc_library` / `cc_test`. All modules go through the macros in `@onedal//dev/bazel:dal.bzl` (`dal_module`, `dal_test_suite`) and `@onedal//dev/bazel:daal.bzl` (`daal_module`).",
+        "source": "framework"
+      },
+      {
+        "file": "dev/bazel/AGENTS.md",
+        "line": 39,
+        "kind": "path",
+        "claim": "dev/bazel/flags.bzl",
+        "status": "ok",
+        "why": "dev/bazel/flags.bzl",
+        "ctx": "oneDAL does not use bare `cc_library` / `cc_test`. All modules go through the macros in `@onedal//dev/bazel:dal.bzl` (`dal_module`, `dal_test_suite`) and `@onedal//dev/bazel:daal.bzl` (`daal_module`).",
+        "source": "framework"
+      },
+      {
+        "file": "dev/bazel/AGENTS.md",
+        "line": 39,
+        "kind": "identifier",
+        "claim": "ISA_TABLE",
+        "status": "ok",
+        "why": "`ISA_TABLE` found in tracked non-doc files",
+        "ctx": "oneDAL does not use bare `cc_library` / `cc_test`. All modules go through the macros in `@onedal//dev/bazel:dal.bzl` (`dal_module`, `dal_test_suite`) and `@onedal//dev/bazel:daal.bzl` (`daal_module`).",
+        "source": "framework"
+      },
+      {
+        "file": "dev/bazel/AGENTS.md",
+        "line": 39,
+        "kind": "path",
+        "claim": "dev/bazel/config/config.bzl",
+        "status": "ok",
+        "why": "dev/bazel/config/config.bzl",
+        "ctx": "oneDAL does not use bare `cc_library` / `cc_test`. All modules go through the macros in `@onedal//dev/bazel:dal.bzl` (`dal_module`, `dal_test_suite`) and `@onedal//dev/bazel:daal.bzl` (`daal_module`).",
+        "source": "framework"
+      },
+      {
+        "file": "dev/bazel/AGENTS.md",
+        "line": 39,
+        "kind": "identifier",
+        "claim": "TargetInfo",
+        "status": "ok",
+        "why": "`TargetInfo` found in tracked non-doc files",
+        "ctx": "oneDAL does not use bare `cc_library` / `cc_test`. All modules go through the macros in `@onedal//dev/bazel:dal.bzl` (`dal_module`, `dal_test_suite`) and `@onedal//dev/bazel:daal.bzl` (`daal_module`).",
+        "source": "framework"
+      },
+      {
+        "file": "dev/bazel/AGENTS.md",
+        "line": 39,
+        "kind": "identifier",
+        "claim": "TARGET_ATTRS",
+        "status": "ok",
+        "why": "`TARGET_ATTRS` found in tracked non-doc files",
+        "ctx": "oneDAL does not use bare `cc_library` / `cc_test`. All modules go through the macros in `@onedal//dev/bazel:dal.bzl` (`dal_module`, `dal_test_suite`) and `@onedal//dev/bazel:daal.bzl` (`daal_module`).",
+        "source": "framework"
+      },
+      {
+        "file": "dev/bazel/AGENTS.md",
+        "line": 42,
+        "kind": "starlark_load",
+        "claim": "dal_module from @onedal//dev/bazel:dal.bzl",
+        "status": "ok",
+        "why": "defined in dev/bazel/dal.bzl",
+        "ctx": "load(\"@onedal//dev/bazel:dal.bzl\", \"dal_module\", \"dal_test_suite\")\n\npackage(defa",
+        "source": "framework"
+      },
+      {
+        "file": "dev/bazel/AGENTS.md",
+        "line": 42,
+        "kind": "starlark_load",
+        "claim": "dal_test_suite from @onedal//dev/bazel:dal.bzl",
+        "status": "ok",
+        "why": "defined in dev/bazel/dal.bzl",
+        "ctx": "load(\"@onedal//dev/bazel:dal.bzl\", \"dal_module\", \"dal_test_suite\")\n\npackage(defa",
+        "source": "framework"
+      },
+      {
+        "file": "dev/bazel/AGENTS.md",
+        "line": 42,
+        "kind": "bazel_label",
+        "claim": "@onedal//dev/bazel:dal.bzl",
+        "status": "ok",
+        "why": "file in package dev/bazel",
+        "ctx": "load(\"@onedal//dev/bazel:dal.bzl\", \"dal_module\", \"dal_test_suite\")",
+        "source": "framework"
+      },
+      {
+        "file": "dev/bazel/AGENTS.md",
+        "line": 46,
+        "kind": "starlark_macro",
+        "claim": "dal_module",
+        "status": "ok",
+        "why": "defined in dev/bazel/dal.bzl",
+        "ctx": "dal_module(\n    name = \"core\",\n    auto = True,                       # globs so",
+        "source": "framework"
+      },
+      {
+        "file": "dev/bazel/AGENTS.md",
+        "line": 49,
+        "kind": "bazel_label",
+        "claim": "@onedal//cpp/oneapi/dal:core",
+        "status": "ok",
+        "why": "name = \"core\" in cpp/oneapi/dal/BUILD",
+        "ctx": "dal_deps = [\"@onedal//cpp/oneapi/dal:core\"],",
+        "source": "framework"
+      },
+      {
+        "file": "dev/bazel/AGENTS.md",
+        "line": 50,
+        "kind": "bazel_label",
+        "claim": "@onedal//cpp/daal/src/algorithms/pca:kernel",
+        "status": "ok",
+        "why": "name = \"kernel\" in cpp/daal/src/algorithms/pca/BUILD",
+        "ctx": "extra_deps = [\"@onedal//cpp/daal/src/algorithms/pca:kernel\"],",
+        "source": "framework"
+      },
+      {
+        "file": "dev/bazel/AGENTS.md",
+        "line": 53,
+        "kind": "starlark_macro",
+        "claim": "dal_module",
+        "status": "ok",
+        "why": "defined in dev/bazel/dal.bzl",
+        "ctx": "dal_module(\n    name = \"pca\",\n    dal_deps = [\":core\"],\n)\n\ndal_test_suite(\n    n",
+        "source": "framework"
+      },
+      {
+        "file": "dev/bazel/AGENTS.md",
+        "line": 58,
+        "kind": "starlark_macro",
+        "claim": "dal_test_suite",
+        "status": "ok",
+        "why": "defined in dev/bazel/dal.bzl",
+        "ctx": "dal_test_suite(\n    name = \"interface_tests\",\n    srcs = glob([\"test/*.cpp\"]),",
+        "source": "framework"
+      },
+      {
+        "file": "dev/bazel/AGENTS.md",
+        "line": 58,
+        "kind": "starlark_kwarg",
+        "claim": "dal_test_suite(hdrs=)",
+        "status": "unresolved",
+        "why": "dal_test_suite is defined more than once or takes **kwargs",
+        "ctx": "dal_test_suite(\n    name = \"interface_tests\",\n    srcs = glob([\"test/*.cpp\"]),",
+        "source": "framework"
+      },
+      {
+        "file": "dev/bazel/AGENTS.md",
+        "line": 58,
+        "kind": "starlark_kwarg",
+        "claim": "dal_test_suite(dal_deps=)",
+        "status": "unresolved",
+        "why": "dal_test_suite is defined more than once or takes **kwargs",
+        "ctx": "dal_test_suite(\n    name = \"interface_tests\",\n    srcs = glob([\"test/*.cpp\"]),",
+        "source": "framework"
+      },
+      {
+        "file": "dev/bazel/AGENTS.md",
+        "line": 58,
+        "kind": "starlark_kwarg",
+        "claim": "dal_test_suite(framework=)",
+        "status": "unresolved",
+        "why": "dal_test_suite is defined more than once or takes **kwargs",
+        "ctx": "dal_test_suite(\n    name = \"interface_tests\",\n    srcs = glob([\"test/*.cpp\"]),",
+        "source": "framework"
+      },
+      {
+        "file": "dev/bazel/AGENTS.md",
+        "line": 66,
+        "kind": "starlark_macro",
+        "claim": "dal_test_suite",
+        "status": "ok",
+        "why": "defined in dev/bazel/dal.bzl",
+        "ctx": "dal_test_suite(\n    name = \"tests\",                    # aggregate target CI inv",
+        "source": "framework"
+      },
+      {
+        "file": "dev/bazel/AGENTS.md",
+        "line": 72,
+        "kind": "path",
+        "claim": "cpp/oneapi/dal/algo/pca/BUILD",
+        "status": "ok",
+        "why": "cpp/oneapi/dal/algo/pca/BUILD",
+        "ctx": "Reference implementation: `cpp/oneapi/dal/algo/pca/BUILD`.",
+        "source": "framework"
+      },
+      {
+        "file": "dev/bazel/AGENTS.md",
+        "line": 78,
+        "kind": "bazel_label",
+        "claim": "//cpp/oneapi/dal:core",
+        "status": "ok",
+        "why": "name = \"core\" in cpp/oneapi/dal/BUILD",
+        "ctx": "bazel build //cpp/oneapi/dal:core",
+        "source": "framework"
+      },
+      {
+        "file": "dev/bazel/AGENTS.md",
+        "line": 81,
+        "kind": "bazel_config",
+        "claim": "host",
+        "status": "ok",
+        "why": "config in .bazelrc",
+        "ctx": "bazel test --config=host //cpp/oneapi/dal/algo/pca:tests",
+        "source": "framework"
+      },
+      {
+        "file": "dev/bazel/AGENTS.md",
+        "line": 81,
+        "kind": "bazel_label",
+        "claim": "//cpp/oneapi/dal/algo/pca:tests",
+        "status": "ok",
+        "why": "name = \"tests\" in cpp/oneapi/dal/algo/pca/BUILD",
+        "ctx": "bazel test --config=host //cpp/oneapi/dal/algo/pca:tests",
+        "source": "framework"
+      },
+      {
+        "file": "dev/bazel/AGENTS.md",
+        "line": 84,
+        "kind": "bazel_label",
+        "claim": "//:release",
+        "status": "ok",
+        "why": "name = \"release\" in BUILD",
+        "ctx": "bazel build //:release",
+        "source": "framework"
+      },
+      {
+        "file": "dev/bazel/AGENTS.md",
+        "line": 87,
+        "kind": "identifier",
+        "claim": "PATH",
+        "status": "ok",
+        "why": "`PATH` found in tracked non-doc files",
+        "ctx": "Always scope targets, and pass `--config` to `bazel test` and `bazel run`; with it unset, tests include DPC++ targets, which are skipped when the toolchain has no DPC++ compiler (`--release_dpc` defau",
+        "source": "framework"
+      },
+      {
+        "file": "dev/bazel/AGENTS.md",
+        "line": 87,
+        "kind": "path",
+        "claim": "dev/bazel/README.md",
+        "status": "ok",
+        "why": "dev/bazel/README.md",
+        "ctx": "Always scope targets, and pass `--config` to `bazel test` and `bazel run`; with it unset, tests include DPC++ targets, which are skipped when the toolchain has no DPC++ compiler (`--release_dpc` defau",
+        "source": "framework"
+      },
+      {
+        "file": "dev/bazel/AGENTS.md",
+        "line": 89,
+        "kind": "path",
+        "claim": "dev/bazel/deps/requirements_lock.txt",
+        "status": "ok",
+        "why": "dev/bazel/deps/requirements_lock.txt",
+        "ctx": "For the default CPU build on x86-64 Linux, Bazel downloads MKL, TBB and the other dependencies with fallback archives at the versions pinned in `dev/bazel/deps/requirements_lock.txt` (PyPI wheels), `d",
+        "source": "framework"
+      },
+      {
+        "file": "dev/bazel/AGENTS.md",
+        "line": 89,
+        "kind": "path",
+        "claim": "dev/bazel/deps/gcc.bzl",
+        "status": "ok",
+        "why": "dev/bazel/deps/gcc.bzl",
+        "ctx": "For the default CPU build on x86-64 Linux, Bazel downloads MKL, TBB and the other dependencies with fallback archives at the versions pinned in `dev/bazel/deps/requirements_lock.txt` (PyPI wheels), `d",
+        "source": "framework"
+      },
+      {
+        "file": "dev/bazel/AGENTS.md",
+        "line": 89,
+        "kind": "path",
+        "claim": "dev/bazel/deps/*.bzl",
+        "status": "ok",
+        "why": "glob dev/bazel/deps/*.bzl -> e.g. dev/bazel/deps/ccl.bzl",
+        "ctx": "For the default CPU build on x86-64 Linux, Bazel downloads MKL, TBB and the other dependencies with fallback archives at the versions pinned in `dev/bazel/deps/requirements_lock.txt` (PyPI wheels), `d",
+        "source": "framework"
+      },
+      {
+        "file": "dev/bazel/AGENTS.md",
+        "line": 93,
+        "kind": "bazel_label",
+        "claim": "@mkl//:mkl_core",
+        "status": "ok",
+        "why": "name = \"mkl_core\" in dev/bazel/deps/mkl.tpl.BUILD, dev/bazel/deps/mkl_win.tpl.BUILD, the BUILD file of @mkl",
+        "ctx": "@mkl//:mkl_core",
+        "source": "framework"
+      },
+      {
+        "file": "dev/bazel/AGENTS.md",
+        "line": 93,
+        "kind": "bazel_label",
+        "claim": "@tbb//:tbb",
+        "status": "ok",
+        "why": "name = \"tbb\" in dev/bazel/deps/tbb.tpl.BUILD, dev/bazel/deps/tbb_win.tpl.BUILD, the BUILD file of @tbb",
+        "ctx": "@tbb//:tbb",
+        "source": "framework"
+      },
+      {
+        "file": "dev/bazel/AGENTS.md",
+        "line": 93,
+        "kind": "bazel_label",
+        "claim": "@openblas//:openblas",
+        "status": "ok",
+        "why": "name = \"openblas\" in dev/bazel/deps/openblas.tpl.BUILD, dev/bazel/deps/openblas_win.tpl.BUILD, the BUILD file of @openblas",
+        "ctx": "@openblas//:openblas",
+        "source": "framework"
+      },
+      {
+        "file": "dev/bazel/AGENTS.md",
+        "line": 93,
+        "kind": "bazel_label",
+        "claim": "@mpi//:mpi",
+        "status": "ok",
+        "why": "name = \"mpi\" in dev/bazel/deps/mpi.tpl.BUILD, the BUILD file of @mpi",
+        "ctx": "@mpi//:mpi",
+        "source": "framework"
+      },
+      {
+        "file": "dev/bazel/AGENTS.md",
+        "line": 93,
+        "kind": "path",
+        "claim": "dev/bazel/deps/BUILD",
+        "status": "ok",
+        "why": "dev/bazel/deps/BUILD",
+        "ctx": "External libraries are referenced by their repository labels, e.g. `@mkl//:mkl_core`, `@tbb//:tbb`, `@openblas//:openblas`, `@mpi//:mpi`. `dev/bazel/deps/BUILD` declares no targets, only exports the l",
+        "source": "framework"
+      },
+      {
+        "file": "dev/bazel/AGENTS.md",
+        "line": 98,
+        "kind": "bazel_label",
+        "claim": "@onedal//",
+        "status": "ok",
+        "why": "@onedal is this module",
+        "ctx": "@onedal//",
+        "source": "framework"
+      },
+      {
+        "file": "dev/bazel/AGENTS.md",
+        "line": 98,
+        "kind": "identifier",
+        "claim": "dal_deps",
+        "status": "ok",
+        "why": "`dal_deps` found in tracked non-doc files",
+        "ctx": "- **Internal**: Full `@onedal//` labels in `dal_deps` (e.g., `@onedal//cpp/oneapi/dal:core`)",
+        "source": "framework"
+      },
+      {
+        "file": "dev/bazel/AGENTS.md",
+        "line": 98,
+        "kind": "bazel_label",
+        "claim": "@onedal//cpp/oneapi/dal:core",
+        "status": "ok",
+        "why": "name = \"core\" in cpp/oneapi/dal/BUILD",
+        "ctx": "@onedal//cpp/oneapi/dal:core",
+        "source": "framework"
+      },
+      {
+        "file": "dev/bazel/AGENTS.md",
+        "line": 99,
+        "kind": "identifier",
+        "claim": "extra_deps",
+        "status": "ok",
+        "why": "`extra_deps` found in tracked non-doc files",
+        "ctx": "- **DAAL kernels**: `extra_deps` (e.g., `@onedal//cpp/daal/src/algorithms/pca:kernel`)",
+        "source": "framework"
+      },
+      {
+        "file": "dev/bazel/AGENTS.md",
+        "line": 99,
+        "kind": "bazel_label",
+        "claim": "@onedal//cpp/daal/src/algorithms/pca:kernel",
+        "status": "ok",
+        "why": "name = \"kernel\" in cpp/daal/src/algorithms/pca/BUILD",
+        "ctx": "@onedal//cpp/daal/src/algorithms/pca:kernel",
+        "source": "framework"
+      },
+      {
+        "file": "dev/bazel/AGENTS.md",
+        "line": 104,
+        "kind": "bazel_label",
+        "claim": "@platforms//os:linux",
+        "status": "unresolved",
+        "why": "external repository @platforms",
+        "ctx": "@platforms//os:linux",
+        "source": "framework"
+      },
+      {
+        "file": "dev/bazel/AGENTS.md",
+        "line": 105,
+        "kind": "path",
+        "claim": "dal.bzl",
+        "status": "ok",
+        "why": "dev/bazel/dal.bzl",
+        "ctx": "- Don't add `allow_empty = True` to a glob that must match; it hides packaging mistakes. The optional globs in `dal.bzl`, `daal.bzl` and `deps/*.tpl.BUILD` need it.",
+        "source": "framework"
+      },
+      {
+        "file": "dev/bazel/AGENTS.md",
+        "line": 105,
+        "kind": "path",
+        "claim": "daal.bzl",
+        "status": "ok",
+        "why": "dev/bazel/daal.bzl",
+        "ctx": "- Don't add `allow_empty = True` to a glob that must match; it hides packaging mistakes. The optional globs in `dal.bzl`, `daal.bzl` and `deps/*.tpl.BUILD` need it.",
+        "source": "framework"
+      },
+      {
+        "file": "dev/bazel/AGENTS.md",
+        "line": 105,
+        "kind": "path",
+        "claim": "deps/*.tpl.BUILD",
+        "status": "ok",
+        "why": "glob dev/bazel/deps/*.tpl.BUILD -> e.g. dev/bazel/deps/ccl.tpl.BUILD",
+        "ctx": "- Don't add `allow_empty = True` to a glob that must match; it hides packaging mistakes. The optional globs in `dal.bzl`, `daal.bzl` and `deps/*.tpl.BUILD` need it.",
+        "source": "framework"
+      },
+      {
+        "file": "dev/bazel/AGENTS.md",
+        "line": 107,
+        "kind": "path",
+        "claim": "dev/bazel/tests/check_starlark_policy.py",
+        "status": "ok",
+        "why": "dev/bazel/tests/check_starlark_policy.py",
+        "ctx": "- No `use_default_shell_env = True` and no `no-sandbox`/`no-cache`/`no-remote`/`local` execution requirements; they break hermeticity. `dev/bazel/tests/check_starlark_policy.py` enforces this as the `",
+        "source": "framework"
+      },
+      {
+        "file": "dev/bazel/AGENTS.md",
+        "line": 107,
+        "kind": "identifier",
+        "claim": "ALLOWED",
+        "status": "ok",
+        "why": "`ALLOWED` found in tracked non-doc files",
+        "ctx": "- No `use_default_shell_env = True` and no `no-sandbox`/`no-cache`/`no-remote`/`local` execution requirements; they break hermeticity. `dev/bazel/tests/check_starlark_policy.py` enforces this as the `",
+        "source": "framework"
+      },
+      {
+        "file": "dev/bazel/AGENTS.md",
+        "line": 107,
+        "kind": "identifier",
+        "claim": "PATH",
+        "status": "ok",
+        "why": "`PATH` found in tracked non-doc files",
+        "ctx": "- No `use_default_shell_env = True` and no `no-sandbox`/`no-cache`/`no-remote`/`local` execution requirements; they break hermeticity. `dev/bazel/tests/check_starlark_policy.py` enforces this as the `",
+        "source": "framework"
+      },
+      {
+        "file": "dev/bazel/AGENTS.md",
+        "line": 107,
+        "kind": "identifier",
+        "claim": "rc_toolchain_type",
+        "status": "ok",
+        "why": "`rc_toolchain_type` found in tracked non-doc files",
+        "ctx": "- No `use_default_shell_env = True` and no `no-sandbox`/`no-cache`/`no-remote`/`local` execution requirements; they break hermeticity. `dev/bazel/tests/check_starlark_policy.py` enforces this as the `",
+        "source": "framework"
+      },
+      {
+        "file": "dev/bazel/AGENTS.md",
+        "line": 107,
+        "kind": "path",
+        "claim": "toolchains/rc_toolchain.bzl",
+        "status": "ok",
+        "why": "dev/bazel/toolchains/rc_toolchain.bzl",
+        "ctx": "- No `use_default_shell_env = True` and no `no-sandbox`/`no-cache`/`no-remote`/`local` execution requirements; they break hermeticity. `dev/bazel/tests/check_starlark_policy.py` enforces this as the `",
+        "source": "framework"
+      },
+      {
+        "file": "dev/bazel/AGENTS.md",
+        "line": 111,
+        "kind": "path",
+        "claim": "dev/bazel/version.bzl",
+        "status": "ok",
+        "why": "dev/bazel/version.bzl",
+        "ctx": "- Product and library binary versions of the Bazel build live only in `dev/bazel/version.bzl`. Until Make is removed, `makefile.ver` carries the same values; bump both. The build date is `--build_date",
+        "source": "framework"
+      },
+      {
+        "file": "dev/bazel/AGENTS.md",
+        "line": 111,
+        "kind": "path",
+        "claim": "makefile.ver",
+        "status": "ok",
+        "why": "makefile.ver",
+        "ctx": "- Product and library binary versions of the Bazel build live only in `dev/bazel/version.bzl`. Until Make is removed, `makefile.ver` carries the same values; bump both. The build date is `--build_date",
+        "source": "framework"
+      },
+      {
+        "file": "dev/bazel/AGENTS.md",
+        "line": 112,
+        "kind": "identifier",
+        "claim": "expand_template",
+        "status": "ok",
+        "why": "`expand_template` found in tracked non-doc files",
+        "ctx": "- No shell, batch or PowerShell in build actions: use `expand_template`, `write`, `symlink` or `run` with arguments. The one exception, `toolchains/tools/dpc_link_win.ps1`, is tracked in `TODO.md`.",
+        "source": "framework"
+      },
+      {
+        "file": "dev/bazel/AGENTS.md",
+        "line": 112,
+        "kind": "path",
+        "claim": "toolchains/tools/dpc_link_win.ps1",
+        "status": "ok",
+        "why": "dev/bazel/toolchains/tools/dpc_link_win.ps1",
+        "ctx": "- No shell, batch or PowerShell in build actions: use `expand_template`, `write`, `symlink` or `run` with arguments. The one exception, `toolchains/tools/dpc_link_win.ps1`, is tracked in `TODO.md`.",
+        "source": "framework"
+      },
+      {
+        "file": "dev/bazel/AGENTS.md",
+        "line": 112,
+        "kind": "path",
+        "claim": "TODO.md",
+        "status": "ok",
+        "why": "dev/bazel/TODO.md",
+        "ctx": "- No shell, batch or PowerShell in build actions: use `expand_template`, `write`, `symlink` or `run` with arguments. The one exception, `toolchains/tools/dpc_link_win.ps1`, is tracked in `TODO.md`.",
+        "source": "framework"
+      },
+      {
+        "file": "dev/bazel/AGENTS.md",
+        "line": 113,
+        "kind": "path",
+        "claim": "dev/bazel/tests/analysis.bzl",
+        "status": "ok",
+        "why": "dev/bazel/tests/analysis.bzl",
+        "ctx": "- Checks of the configured graph are Starlark analysis tests in `dev/bazel/tests/analysis.bzl` (`bazel test //dev/bazel/tests:all`), not scripts that run `bazel` again.",
+        "source": "framework"
+      },
+      {
+        "file": "dev/bazel/AGENTS.md",
+        "line": 113,
+        "kind": "bazel_label",
+        "claim": "//dev/bazel/tests:all",
+        "status": "ok",
+        "why": "name = \"all\" in dev/bazel/tests/BUILD",
+        "ctx": "bazel test //dev/bazel/tests:all",
+        "source": "framework"
+      },
+      {
+        "file": "dev/bazel/AGENTS.md",
+        "line": 121,
+        "kind": "path",
+        "claim": ".bazelversion",
+        "status": "ok",
+        "why": ".bazelversion",
+        "ctx": "- **Bazel**: version pinned in `.bazelversion`; `.ci/env/bazelisk.sh` installs a matching launcher",
+        "source": "framework"
+      },
+      {
+        "file": "dev/bazel/AGENTS.md",
+        "line": 121,
+        "kind": "path",
+        "claim": ".ci/env/bazelisk.sh",
+        "status": "ok",
+        "why": ".ci/env/bazelisk.sh",
+        "ctx": "- **Bazel**: version pinned in `.bazelversion`; `.ci/env/bazelisk.sh` installs a matching launcher",
+        "source": "framework"
+      },
+      {
+        "file": "dev/bazel/AGENTS.md",
+        "line": 122,
+        "kind": "path",
+        "claim": "keith/pre-commit-buildifier",
+        "status": "unresolved",
+        "why": "tried keith/pre-commit-buildifier, dev/bazel/keith/pre-commit-buildifier, dev/keith/pre-commit-buildifier",
+        "ctx": "- **Buildifier**: 8.2.1, the version of the pre-commit hook `buildifier` (`keith/pre-commit-buildifier` at tag 8.2.1). Format a file with `buildifier -mode=fix -lint=off -buildifier_disable=listsort -",
+        "source": "framework"
+      },
+      {
+        "file": "dev/bazel/AGENTS.md",
+        "line": 122,
+        "kind": "path",
+        "claim": "*.bzl",
+        "status": "ok",
+        "why": "glob *.bzl -> e.g. dev/bazel/cc.bzl",
+        "ctx": "- **Buildifier**: 8.2.1, the version of the pre-commit hook `buildifier` (`keith/pre-commit-buildifier` at tag 8.2.1). Format a file with `buildifier -mode=fix -lint=off -buildifier_disable=listsort -",
+        "source": "framework"
+      },
+      {
+        "file": "dev/bazel/AGENTS.md",
+        "line": 122,
+        "kind": "path",
+        "claim": "MODULE.bazel",
+        "status": "ok",
+        "why": "MODULE.bazel",
+        "ctx": "- **Buildifier**: 8.2.1, the version of the pre-commit hook `buildifier` (`keith/pre-commit-buildifier` at tag 8.2.1). Format a file with `buildifier -mode=fix -lint=off -buildifier_disable=listsort -",
+        "source": "framework"
+      },
+      {
+        "file": "dev/bazel/AGENTS.md",
+        "line": 125,
+        "kind": "link",
+        "claim": "../AGENTS.md",
+        "status": "ok",
+        "why": "resolves to dev/AGENTS.md",
+        "ctx": "- **[dev/AGENTS.md](../AGENTS.md)** - Development tools context",
+        "source": "framework"
+      },
+      {
+        "file": "dev/bazel/AGENTS.md",
+        "line": 126,
+        "kind": "link",
+        "claim": "../../cpp/AGENTS.md",
+        "status": "ok",
+        "why": "resolves to cpp/AGENTS.md",
+        "ctx": "- **[cpp/AGENTS.md](../../cpp/AGENTS.md)** - C++ implementation context",
+        "source": "framework"
+      },
+      {
+        "file": "dev/bazel/AGENTS.md",
+        "line": 127,
+        "kind": "link",
+        "claim": "../../docs/AGENTS.md",
+        "status": "ok",
+        "why": "resolves to docs/AGENTS.md",
+        "ctx": "- **[docs/AGENTS.md](../../docs/AGENTS.md)** - Documentation guidelines",
+        "source": "framework"
+      },
+      {
+        "file": "dev/make/AGENTS.md",
+        "line": 4,
+        "kind": "path",
+        "claim": "makefile",
+        "status": "ok",
+        "why": "makefile",
+        "ctx": "Fragments included by the root `makefile`, which drives the production build (see `INSTALL.md`).",
+        "source": "framework"
+      },
+      {
+        "file": "dev/make/AGENTS.md",
+        "line": 4,
+        "kind": "path",
+        "claim": "INSTALL.md",
+        "status": "ok",
+        "why": "INSTALL.md",
+        "ctx": "Fragments included by the root `makefile`, which drives the production build (see `INSTALL.md`).",
+        "source": "framework"
+      },
+      {
+        "file": "dev/make/AGENTS.md",
+        "line": 7,
+        "kind": "path",
+        "claim": "common.mk",
+        "status": "ok",
+        "why": "dev/make/common.mk",
+        "ctx": "- `common.mk`: compile, link and packaging commands shared by all platforms",
+        "source": "framework"
+      },
+      {
+        "file": "dev/make/AGENTS.md",
+        "line": 8,
+        "kind": "path",
+        "claim": "deps.mk",
+        "status": "ok",
+        "why": "dev/make/deps.mk",
+        "ctx": "- `deps.mk`, `deps.mkl.mk`, `deps.ref.mk`: third-party dependencies per backend (`BACKEND_CONFIG=mkl|ref`)",
+        "source": "framework"
+      },
+      {
+        "file": "dev/make/AGENTS.md",
+        "line": 8,
+        "kind": "path",
+        "claim": "deps.mkl.mk",
+        "status": "ok",
+        "why": "dev/make/deps.mkl.mk",
+        "ctx": "- `deps.mk`, `deps.mkl.mk`, `deps.ref.mk`: third-party dependencies per backend (`BACKEND_CONFIG=mkl|ref`)",
+        "source": "framework"
+      },
+      {
+        "file": "dev/make/AGENTS.md",
+        "line": 8,
+        "kind": "path",
+        "claim": "deps.ref.mk",
+        "status": "ok",
+        "why": "dev/make/deps.ref.mk",
+        "ctx": "- `deps.mk`, `deps.mkl.mk`, `deps.ref.mk`: third-party dependencies per backend (`BACKEND_CONFIG=mkl|ref`)",
+        "source": "framework"
+      },
+      {
+        "file": "dev/make/AGENTS.md",
+        "line": 10,
+        "kind": "path",
+        "claim": "function_definitions/<plat>.mk",
+        "status": "ok",
+        "why": "glob dev/make/function_definitions/*.mk -> e.g. dev/make/function_definitions/32e.mk",
+        "ctx": "- `function_definitions/<plat>.mk`: per-platform helpers (`lnx32e`, `win32e`, `mac32e`, `lnxarm`, `winarm`, `lnxriscv64`)",
+        "source": "framework"
+      },
+      {
+        "file": "dev/make/AGENTS.md",
+        "line": 11,
+        "kind": "path",
+        "claim": "identify_os.sh",
+        "status": "ok",
+        "why": "dev/make/identify_os.sh",
+        "ctx": "- `identify_os.sh`: host OS detection",
+        "source": "framework"
+      },
+      {
+        "file": "dev/make/AGENTS.md",
+        "line": 14,
+        "kind": "identifier",
+        "claim": "COPT",
+        "status": "ok",
+        "why": "`COPT` found in tracked non-doc files",
+        "ctx": "- Compile flags go in `COPT`, link flags in `LOPT`.",
+        "source": "framework"
+      },
+      {
+        "file": "dev/make/AGENTS.md",
+        "line": 14,
+        "kind": "identifier",
+        "claim": "LOPT",
+        "status": "ok",
+        "why": "`LOPT` found in tracked non-doc files",
+        "ctx": "- Compile flags go in `COPT`, link flags in `LOPT`.",
+        "source": "framework"
+      },
+      {
+        "file": "dev/make/AGENTS.md",
+        "line": 15,
+        "kind": "identifier",
+        "claim": "MAJORBINARY",
+        "status": "ok",
+        "why": "`MAJORBINARY` found in tracked non-doc files",
+        "ctx": "- Library binary versions come from `MAJORBINARY` / `MINORBINARY` in `makefile.ver`. The Bazel build reads them from `dev/bazel/version.bzl`; change both together.",
+        "source": "framework"
+      },
+      {
+        "file": "dev/make/AGENTS.md",
+        "line": 15,
+        "kind": "identifier",
+        "claim": "MINORBINARY",
+        "status": "ok",
+        "why": "`MINORBINARY` found in tracked non-doc files",
+        "ctx": "- Library binary versions come from `MAJORBINARY` / `MINORBINARY` in `makefile.ver`. The Bazel build reads them from `dev/bazel/version.bzl`; change both together.",
+        "source": "framework"
+      },
+      {
+        "file": "dev/make/AGENTS.md",
+        "line": 15,
+        "kind": "path",
+        "claim": "makefile.ver",
+        "status": "ok",
+        "why": "makefile.ver",
+        "ctx": "- Library binary versions come from `MAJORBINARY` / `MINORBINARY` in `makefile.ver`. The Bazel build reads them from `dev/bazel/version.bzl`; change both together.",
+        "source": "framework"
+      },
+      {
+        "file": "dev/make/AGENTS.md",
+        "line": 15,
+        "kind": "path",
+        "claim": "dev/bazel/version.bzl",
+        "status": "ok",
+        "why": "dev/bazel/version.bzl",
+        "ctx": "- Library binary versions come from `MAJORBINARY` / `MINORBINARY` in `makefile.ver`. The Bazel build reads them from `dev/bazel/version.bzl`; change both together.",
+        "source": "framework"
+      },
+      {
+        "file": "dev/make/AGENTS.md",
+        "line": 16,
+        "kind": "path",
+        "claim": "dev/bazel/",
+        "status": "ok",
+        "why": "dev/bazel",
+        "ctx": "- Export and symbol-visibility changes here need the matching change in the Bazel build (`dev/bazel/`), and vice versa.",
+        "source": "framework"
+      },
+      {
+        "file": "dev/make/AGENTS.md",
+        "line": 17,
+        "kind": "path",
+        "claim": "AGENTS.md",
+        "status": "ok",
+        "why": "AGENTS.md",
+        "ctx": "- Shell and batch script rules are in the root `AGENTS.md`.",
+        "source": "framework"
+      },
+      {
+        "file": "docs/AGENTS.md",
+        "line": 4,
+        "kind": "path",
+        "claim": "docs/README.md",
+        "status": "ok",
+        "why": "docs/README.md",
+        "ctx": "Sphinx sources for the oneDAL documentation. Authoring conventions are in `docs/README.md`.",
+        "source": "framework"
+      },
+      {
+        "file": "docs/AGENTS.md",
+        "line": 7,
+        "kind": "path",
+        "claim": "source/",
+        "status": "ok",
+        "why": "docs/source",
+        "ctx": "- `source/`: reStructuredText pages; `source/conf.py` holds extensions, substitutions (`|short_name|`) and `extlinks` (`:cpp_example:`)",
+        "source": "framework"
+      },
+      {
+        "file": "docs/AGENTS.md",
+        "line": 7,
+        "kind": "path",
+        "claim": "source/conf.py",
+        "status": "ok",
+        "why": "docs/source/conf.py",
+        "ctx": "- `source/`: reStructuredText pages; `source/conf.py` holds extensions, substitutions (`|short_name|`) and `extlinks` (`:cpp_example:`)",
+        "source": "framework"
+      },
+      {
+        "file": "docs/AGENTS.md",
+        "line": 8,
+        "kind": "path",
+        "claim": "dalapi/",
+        "status": "ok",
+        "why": "docs/dalapi",
+        "ctx": "- `dalapi/`: custom Sphinx extension that renders the C++ API from Doxygen XML",
+        "source": "framework"
+      },
+      {
+        "file": "docs/AGENTS.md",
+        "line": 9,
+        "kind": "path",
+        "claim": "doxygen/oneapi/Doxyfile",
+        "status": "ok",
+        "why": "docs/doxygen/oneapi/Doxyfile",
+        "ctx": "- `doxygen/oneapi/Doxyfile`: Doxygen input is `cpp/oneapi/dal` only; DAAL API pages are written by hand",
+        "source": "framework"
+      },
+      {
+        "file": "docs/AGENTS.md",
+        "line": 9,
+        "kind": "path",
+        "claim": "cpp/oneapi/dal",
+        "status": "ok",
+        "why": "cpp/oneapi/dal",
+        "ctx": "- `doxygen/oneapi/Doxyfile`: Doxygen input is `cpp/oneapi/dal` only; DAAL API pages are written by hand",
+        "source": "framework"
+      },
+      {
+        "file": "docs/AGENTS.md",
+        "line": 10,
+        "kind": "path",
+        "claim": "rst_examples.py",
+        "status": "ok",
+        "why": "docs/rst_examples.py",
+        "ctx": "- `rst_examples.py`: generates `source/examples/{cpp,dpc}/*.rst` from `examples/oneapi/`; those files are gitignored, so don't edit or commit them",
+        "source": "framework"
+      },
+      {
+        "file": "docs/AGENTS.md",
+        "line": 10,
+        "kind": "path",
+        "claim": "source/examples/{cpp,dpc}/*.rst",
+        "status": "unresolved",
+        "why": "glob source/examples/*/*.rst matches nothing in the tree; a build may create it",
+        "ctx": "- `rst_examples.py`: generates `source/examples/{cpp,dpc}/*.rst` from `examples/oneapi/`; those files are gitignored, so don't edit or commit them",
+        "source": "framework"
+      },
+      {
+        "file": "docs/AGENTS.md",
+        "line": 10,
+        "kind": "path",
+        "claim": "examples/oneapi/",
+        "status": "ok",
+        "why": "examples/oneapi",
+        "ctx": "- `rst_examples.py`: generates `source/examples/{cpp,dpc}/*.rst` from `examples/oneapi/`; those files are gitignored, so don't edit or commit them",
+        "source": "framework"
+      },
+      {
+        "file": "docs/AGENTS.md",
+        "line": 16,
+        "kind": "path",
+        "claim": "source/deprecation.rst",
+        "status": "ok",
+        "why": "docs/source/deprecation.rst",
+        "ctx": "- Record removals and deprecations of public functionality in `source/deprecation.rst`.",
+        "source": "framework"
+      },
+      {
+        "file": "docs/AGENTS.md",
+        "line": 22,
+        "kind": "make_target",
+        "claim": "html",
+        "status": "ok",
+        "why": "rule in the makefiles",
+        "ctx": "make html",
+        "source": "framework"
+      },
+      {
+        "file": "docs/AGENTS.md",
+        "line": 24,
+        "kind": "path",
+        "claim": "docbuild-log.txt",
+        "status": "unresolved",
+        "why": "tried docbuild-log.txt, docs/docbuild-log.txt; docs/.gitignore:4 (`docbuild-log.txt`) ignores it, so it is likely generated rather than tracked",
+        "ctx": "Warnings are also written to `docbuild-log.txt`.",
+        "source": "framework"
+      },
+      {
+        "file": "examples/AGENTS.md",
+        "line": 4,
+        "kind": "path",
+        "claim": "source/",
+        "status": "ok_basename",
+        "why": "bare name; 4 match(es), e.g. docs/source",
+        "ctx": "Standalone programs shipped in the release and shown in the docs, one directory per algorithm under `source/`.",
+        "source": "framework"
+      },
+      {
+        "file": "examples/AGENTS.md",
+        "line": 7,
+        "kind": "path",
+        "claim": "daal/cpp/",
+        "status": "ok",
+        "why": "examples/daal/cpp",
+        "ctx": "- `daal/cpp/`: DAAL interface examples; shared helpers in `source/utils/`",
+        "source": "framework"
+      },
+      {
+        "file": "examples/AGENTS.md",
+        "line": 7,
+        "kind": "path",
+        "claim": "source/utils/",
+        "status": "ok_suffix",
+        "why": "below a directory the text does not name; 1 match(es), e.g. examples/daal/cpp/source/utils",
+        "ctx": "- `daal/cpp/`: DAAL interface examples; shared helpers in `source/utils/`",
+        "source": "framework"
+      },
+      {
+        "file": "examples/AGENTS.md",
+        "line": 8,
+        "kind": "path",
+        "claim": "oneapi/cpp/",
+        "status": "ok",
+        "why": "examples/oneapi/cpp",
+        "ctx": "- `oneapi/cpp/`: oneAPI CPU examples; shared helpers in `source/example_util/`",
+        "source": "framework"
+      },
+      {
+        "file": "examples/AGENTS.md",
+        "line": 8,
+        "kind": "path",
+        "claim": "source/example_util/",
+        "status": "ok_suffix",
+        "why": "below a directory the text does not name; 2 match(es), e.g. examples/oneapi/cpp/source/example_util",
+        "ctx": "- `oneapi/cpp/`: oneAPI CPU examples; shared helpers in `source/example_util/`",
+        "source": "framework"
+      },
+      {
+        "file": "examples/AGENTS.md",
+        "line": 9,
+        "kind": "path",
+        "claim": "oneapi/dpc/",
+        "status": "ok",
+        "why": "examples/oneapi/dpc",
+        "ctx": "- `oneapi/dpc/`: oneAPI SYCL examples, where `main` runs `run(sycl::queue &q)` once per device from `list_devices()`",
+        "source": "framework"
+      },
+      {
+        "file": "examples/AGENTS.md",
+        "line": 10,
+        "kind": "path",
+        "claim": "cmake/setup_examples.cmake",
+        "status": "ok",
+        "why": "examples/cmake/setup_examples.cmake",
+        "ctx": "- `cmake/setup_examples.cmake`: CMake globs `source/*/*.cpp`; `target_excludes.cmake` lists examples to skip per platform",
+        "source": "framework"
+      },
+      {
+        "file": "examples/AGENTS.md",
+        "line": 10,
+        "kind": "path",
+        "claim": "source/*/*.cpp",
+        "status": "ok_suffix",
+        "why": "below a directory the text does not name; e.g. examples/daal/cpp/source/cholesky/cholesky_dense_batch.cpp",
+        "ctx": "- `cmake/setup_examples.cmake`: CMake globs `source/*/*.cpp`; `target_excludes.cmake` lists examples to skip per platform",
+        "source": "framework"
+      },
+      {
+        "file": "examples/AGENTS.md",
+        "line": 10,
+        "kind": "path",
+        "claim": "target_excludes.cmake",
+        "status": "ok_basename",
+        "why": "bare name; 2 match(es), e.g. examples/daal/cpp/target_excludes.cmake",
+        "ctx": "- `cmake/setup_examples.cmake`: CMake globs `source/*/*.cpp`; `target_excludes.cmake` lists examples to skip per platform",
+        "source": "framework"
+      },
+      {
+        "file": "examples/AGENTS.md",
+        "line": 11,
+        "kind": "path",
+        "claim": "data/",
+        "status": "ok",
+        "why": "data",
+        "ctx": "- Input data comes from the top-level `data/` directory via `get_data_path()`",
+        "source": "framework"
+      },
+      {
+        "file": "examples/AGENTS.md",
+        "line": 15,
+        "kind": "identifier",
+        "claim": "dal_algo_example_suite",
+        "status": "ok",
+        "why": "`dal_algo_example_suite` found in tracked non-doc files",
+        "ctx": "- For a new algorithm directory, add it to the `algos` list of `dal_algo_example_suite` (`daal_algo_example_suite` for DAAL) in that tree's `BUILD`. Examples that don't match one algorithm library get",
+        "source": "framework"
+      },
+      {
+        "file": "examples/AGENTS.md",
+        "line": 15,
+        "kind": "identifier",
+        "claim": "daal_algo_example_suite",
+        "status": "ok",
+        "why": "`daal_algo_example_suite` found in tracked non-doc files",
+        "ctx": "- For a new algorithm directory, add it to the `algos` list of `dal_algo_example_suite` (`daal_algo_example_suite` for DAAL) in that tree's `BUILD`. Examples that don't match one algorithm library get",
+        "source": "framework"
+      },
+      {
+        "file": "examples/AGENTS.md",
+        "line": 15,
+        "kind": "path",
+        "claim": "BUILD",
+        "status": "ok",
+        "why": "BUILD",
+        "ctx": "- For a new algorithm directory, add it to the `algos` list of `dal_algo_example_suite` (`daal_algo_example_suite` for DAAL) in that tree's `BUILD`. Examples that don't match one algorithm library get",
+        "source": "framework"
+      },
+      {
+        "file": "examples/AGENTS.md",
+        "line": 15,
+        "kind": "identifier",
+        "claim": "dal_example_suite",
+        "status": "ok",
+        "why": "`dal_example_suite` found in tracked non-doc files",
+        "ctx": "- For a new algorithm directory, add it to the `algos` list of `dal_algo_example_suite` (`daal_algo_example_suite` for DAAL) in that tree's `BUILD`. Examples that don't match one algorithm library get",
+        "source": "framework"
+      },
+      {
+        "file": "examples/AGENTS.md",
+        "line": 16,
+        "kind": "path",
+        "claim": "oneapi/{cpp,dpc}/source/",
+        "status": "ok",
+        "why": "glob examples/oneapi/*/source -> e.g. examples/oneapi/cpp/source",
+        "ctx": "- The docs pull in every file under `oneapi/{cpp,dpc}/source/` via `docs/rst_examples.py`, and link DAAL examples by path with `:cpp_example:`. Renaming or removing an example breaks those references,",
+        "source": "framework"
+      },
+      {
+        "file": "examples/AGENTS.md",
+        "line": 16,
+        "kind": "path",
+        "claim": "docs/rst_examples.py",
+        "status": "ok",
+        "why": "docs/rst_examples.py",
+        "ctx": "- The docs pull in every file under `oneapi/{cpp,dpc}/source/` via `docs/rst_examples.py`, and link DAAL examples by path with `:cpp_example:`. Renaming or removing an example breaks those references,",
+        "source": "framework"
+      },
+      {
+        "file": "examples/AGENTS.md",
+        "line": 16,
+        "kind": "path",
+        "claim": "docs/source/",
+        "status": "ok",
+        "why": "docs/source",
+        "ctx": "- The docs pull in every file under `oneapi/{cpp,dpc}/source/` via `docs/rst_examples.py`, and link DAAL examples by path with `:cpp_example:`. Renaming or removing an example breaks those references,",
+        "source": "framework"
+      },
+      {
+        "file": "examples/AGENTS.md",
+        "line": 17,
+        "kind": "identifier",
+        "claim": "example_util",
+        "status": "ok",
+        "why": "`example_util` found in tracked non-doc files",
+        "ctx": "- Reuse `example_util` / `utils` helpers instead of adding local printing or data-loading code.",
+        "source": "framework"
+      },
+      {
+        "file": "examples/AGENTS.md",
+        "line": 21,
+        "kind": "bazel_label",
+        "claim": "//examples/oneapi/cpp:kmeans",
+        "status": "unresolved",
+        "why": "no literal name = \"kmeans\" in examples/oneapi/cpp/BUILD; a macro or a computed name there may generate it",
+        "ctx": "bazel test //examples/oneapi/cpp:kmeans",
+        "source": "framework"
+      },
+      {
+        "file": "examples/AGENTS.md",
+        "line": 22,
+        "kind": "bazel_label",
+        "claim": "//examples/oneapi/cpp:all",
+        "status": "ok",
+        "why": "name = \"all\" in examples/oneapi/cpp/BUILD",
+        "ctx": "bazel test //examples/oneapi/cpp:all",
+        "source": "framework"
+      }
+    ]
+  }
+}

@@ -1,0 +1,26 @@
+usage: dokimi runs [-h] {list,show,rm,gc,baseline} ...
+
+positional arguments:
+  {list,show,rm,gc,baseline}
+    list                One row per artifact under the runs root (run, kind,
+                        subject, model, time, path), the artifacts of one run
+                        together and the runs newest first, and the count of
+                        every file skipped. Reads only. [free]
+    show                One artifact: its kind, whether it meets its schema (a
+                        failed check is printed and exits 0), subject, model,
+                        time, what it counts and the files next to it; or one
+                        run: the artifacts that carry its run_id. Reads only.
+                        [free]
+    rm                  Remove one run, the artifacts that carry its run_id,
+                        or one file under the runs root; never anything
+                        outside it. A run removes only its artifacts: other
+                        files and directories stay; a PATH removes that one
+                        file, artifact or not. [free]
+    gc                  Remove every run under the runs root whose newest
+                        artifact is older than --older-than; artifacts with no
+                        run_id stay. [free]
+    baseline            Named pointers to a run under the runs root
+                        (.baselines/), like git tags [free]
+
+options:
+  -h, --help            show this help message and exit

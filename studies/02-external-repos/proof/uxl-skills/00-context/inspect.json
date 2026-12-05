@@ -1,0 +1,846 @@
+{
+  "schema_version": "cli_output.v1",
+  "kind": "repo inspect",
+  "run_id": "20261201T195809Z-39f7f8a5",
+  "status": "complete",
+  "verdict": null,
+  "reason": null,
+  "error": null,
+  "summary": {
+    "dokimi_version": "0.2.0"
+  },
+  "subjects": [],
+  "artifacts": null,
+  "cost": {
+    "spent_usd": 0.0,
+    "cap_usd": null,
+    "remaining_usd": null,
+    "estimate_kind": null,
+    "calls": 0,
+    "priced": null
+  },
+  "limits": [],
+  "next": [
+    {
+      "argv": [
+        "dokimi",
+        "repo",
+        "budget",
+        "<checkouts>/uxl-skills"
+      ],
+      "why": "Count the characters of guidance this source loads at the start of a session.",
+      "spends": false,
+      "est_usd": 0,
+      "kind": "sequence"
+    }
+  ],
+  "data": {
+    "schema_version": "repo_environment.v1",
+    "run_id": "20261201T195809Z-39f7f8a5",
+    "dokimi_version": "0.2.0",
+    "repo": {
+      "tree": "<checkouts>/uxl-skills",
+      "sha": null
+    },
+    "instructions": [
+      {
+        "path": ".clinerules/uxl-skills.md",
+        "harnesses": [
+          "cline"
+        ],
+        "scope": "root",
+        "activation": "unknown",
+        "directory": null,
+        "mode": null,
+        "legacy": false,
+        "local_private": false,
+        "size_bytes": 559,
+        "notes": []
+      },
+      {
+        "path": ".cursor/rules/uxl-skills.mdc",
+        "harnesses": [
+          "cursor"
+        ],
+        "scope": "unknown",
+        "activation": "unknown",
+        "directory": null,
+        "mode": null,
+        "legacy": false,
+        "local_private": false,
+        "size_bytes": 711,
+        "notes": [
+          "activation depends on the rule's frontmatter"
+        ]
+      },
+      {
+        "path": ".github/copilot-instructions.md",
+        "harnesses": [
+          "github-copilot"
+        ],
+        "scope": "root",
+        "activation": "always",
+        "directory": null,
+        "mode": null,
+        "legacy": false,
+        "local_private": false,
+        "size_bytes": 846,
+        "notes": []
+      },
+      {
+        "path": ".github/instructions/uxl-skills.instructions.md",
+        "harnesses": [
+          "github-copilot"
+        ],
+        "scope": "path-specific",
+        "activation": "path-scoped",
+        "directory": null,
+        "mode": null,
+        "legacy": false,
+        "local_private": false,
+        "size_bytes": 442,
+        "notes": [
+          "the paths it applies to are in its applyTo frontmatter"
+        ]
+      },
+      {
+        "path": ".windsurfrules",
+        "harnesses": [
+          "windsurf",
+          "cline"
+        ],
+        "scope": "legacy",
+        "activation": "always",
+        "directory": null,
+        "mode": null,
+        "legacy": true,
+        "local_private": false,
+        "size_bytes": 666,
+        "notes": []
+      },
+      {
+        "path": "AGENTS.md",
+        "harnesses": [
+          "codex",
+          "github-copilot",
+          "cursor",
+          "windsurf",
+          "cline",
+          "generic"
+        ],
+        "scope": "root",
+        "activation": "always",
+        "directory": null,
+        "mode": null,
+        "legacy": false,
+        "local_private": false,
+        "size_bytes": 5478,
+        "notes": []
+      },
+      {
+        "path": "CLAUDE.md",
+        "harnesses": [
+          "claude-code",
+          "github-copilot"
+        ],
+        "scope": "root",
+        "activation": "always",
+        "directory": null,
+        "mode": null,
+        "legacy": false,
+        "local_private": false,
+        "size_bytes": 937,
+        "notes": []
+      },
+      {
+        "path": "GEMINI.md",
+        "harnesses": [
+          "gemini",
+          "github-copilot"
+        ],
+        "scope": "root",
+        "activation": "always",
+        "directory": null,
+        "mode": null,
+        "legacy": false,
+        "local_private": false,
+        "size_bytes": 715,
+        "notes": []
+      }
+    ],
+    "checks": [
+      {
+        "ecosystem": "cmake",
+        "kind": "build",
+        "basis": "toolchain",
+        "directory": ".",
+        "evidence": "evaluation/harbor/tasks/sycl-compile-time-backend-link/environment/CMakeLists.txt",
+        "name": null
+      },
+      {
+        "ecosystem": "node",
+        "kind": "build",
+        "basis": "declared",
+        "directory": "evaluation/dashboard",
+        "evidence": "evaluation/dashboard/package.json",
+        "name": "build"
+      },
+      {
+        "ecosystem": "node",
+        "kind": "test",
+        "basis": "declared",
+        "directory": "evaluation/dashboard",
+        "evidence": "evaluation/dashboard/package.json",
+        "name": "test"
+      },
+      {
+        "ecosystem": "node",
+        "kind": "lint",
+        "basis": "declared",
+        "directory": "evaluation/dashboard",
+        "evidence": "evaluation/dashboard/package.json",
+        "name": "lint"
+      }
+    ],
+    "capabilities": [],
+    "scripts": [],
+    "hook_risks": [],
+    "files": {
+      "files": 722,
+      "bytes": 34878039,
+      "generated": {
+        "files": 4,
+        "bytes": 255053
+      },
+      "minified": [],
+      "test_files": 107,
+      "large_threshold_bytes": 100000,
+      "large": [
+        {
+          "path": "evaluation/harbor/tasks/onedal-extra-trees-random-split/environment/onedal-source.tar.gz",
+          "bytes": 14763124
+        },
+        {
+          "path": "evaluation/dashboard/public/og.png",
+          "bytes": 1542387
+        },
+        {
+          "path": "evaluation/dashboard/public/decks/uxl-skills-maintainer-overview.pptx",
+          "bytes": 1091569
+        },
+        {
+          "path": "docs/maintainer-review/deck-source/uxl-skills-maintainer-overview-template.pptx",
+          "bytes": 863473
+        },
+        {
+          "path": "evaluation/dashboard/public/decks/uxl-skills-maintainer-overview.pdf",
+          "bytes": 822696
+        },
+        {
+          "path": "evaluation/dashboard/public/decks/uxl-specialized-target-onboarding.pptx",
+          "bytes": 586361
+        },
+        {
+          "path": "docs/maintainer-review/deck-source/uxl-specialized-target-onboarding-template.pptx",
+          "bytes": 585141
+        },
+        {
+          "path": "docs/maintainer-review/deck-source/uxl-oneccl-maintainer-briefing-template.pptx",
+          "bytes": 567962
+        },
+        {
+          "path": "docs/maintainer-review/deck-source/uxl-onetbb-maintainer-briefing-template.pptx",
+          "bytes": 567783
+        },
+        {
+          "path": "docs/maintainer-review/deck-source/uxl-onedal-maintainer-briefing-template.pptx",
+          "bytes": 567750
+        },
+        {
+          "path": "docs/maintainer-review/deck-source/uxl-onednn-maintainer-briefing-template.pptx",
+          "bytes": 567740
+        },
+        {
+          "path": "docs/maintainer-review/deck-source/uxl-onemath-maintainer-briefing-template.pptx",
+          "bytes": 567657
+        },
+        {
+          "path": "docs/maintainer-review/deck-source/uxl-onedpl-maintainer-briefing-template.pptx",
+          "bytes": 567563
+        },
+        {
+          "path": "evaluation/dashboard/public/decks/uxl-oneccl-maintainer-briefing.pptx",
+          "bytes": 566218
+        },
+        {
+          "path": "evaluation/dashboard/public/decks/uxl-onemath-maintainer-briefing.pptx",
+          "bytes": 566145
+        },
+        {
+          "path": "evaluation/dashboard/public/decks/uxl-onedal-maintainer-briefing.pptx",
+          "bytes": 566142
+        },
+        {
+          "path": "evaluation/dashboard/public/decks/uxl-onetbb-maintainer-briefing.pptx",
+          "bytes": 566126
+        },
+        {
+          "path": "evaluation/dashboard/public/decks/uxl-onednn-maintainer-briefing.pptx",
+          "bytes": 566111
+        },
+        {
+          "path": "evaluation/dashboard/public/decks/uxl-onedpl-maintainer-briefing.pptx",
+          "bytes": 566082
+        },
+        {
+          "path": "evaluation/dashboard/public/decks/uxl-sycl-build-debug-maintainer-briefing.pptx",
+          "bytes": 565926
+        },
+        {
+          "path": "evaluation/dashboard/public/decks/uxl-performance-validation-maintainer-briefing.pptx",
+          "bytes": 565816
+        },
+        {
+          "path": "evaluation/dashboard/public/decks/uxl-specialized-target-onboarding.pdf",
+          "bytes": 412659
+        },
+        {
+          "path": "evaluation/harbor/tasks/onedpl-iterator-category-failure/environment/onedpl-source.tar.gz",
+          "bytes": 405770
+        },
+        {
+          "path": "evaluation/harbor/tasks/onedpl-move-only-numeric-accumulator/environment/onedpl-source.tar.gz",
+          "bytes": 405770
+        },
+        {
+          "path": "evaluation/harbor/tasks/onedpl-move-only-numeric-accumulator/solution/onedpl-fixed-include.tar.gz",
+          "bytes": 394141
+        },
+        {
+          "path": "evaluation/harbor/tasks/onedpl-iterator-category-failure/solution/onedpl-fixed-include.tar.gz",
+          "bytes": 393041
+        },
+        {
+          "path": "evaluation/dashboard/public/decks/uxl-oneccl-maintainer-briefing.pdf",
+          "bytes": 337505
+        },
+        {
+          "path": "evaluation/dashboard/public/decks/uxl-onednn-maintainer-briefing.pdf",
+          "bytes": 337263
+        },
+        {
+          "path": "evaluation/dashboard/public/decks/uxl-onedal-maintainer-briefing.pdf",
+          "bytes": 336300
+        },
+        {
+          "path": "evaluation/dashboard/public/decks/uxl-onetbb-maintainer-briefing.pdf",
+          "bytes": 336295
+        },
+        {
+          "path": "evaluation/dashboard/public/decks/uxl-sycl-build-debug-maintainer-briefing.pdf",
+          "bytes": 335492
+        },
+        {
+          "path": "evaluation/dashboard/public/decks/uxl-onedpl-maintainer-briefing.pdf",
+          "bytes": 335413
+        },
+        {
+          "path": "evaluation/dashboard/public/decks/uxl-performance-validation-maintainer-briefing.pdf",
+          "bytes": 334331
+        },
+        {
+          "path": "evaluation/dashboard/public/decks/uxl-onemath-maintainer-briefing.pdf",
+          "bytes": 334265
+        }
+      ]
+    },
+    "findings": [
+      {
+        "id": "checks.typecheck.missing",
+        "rule": "checks.typecheck.missing",
+        "severity": "info",
+        "confidence": "low",
+        "stages": [
+          "verify"
+        ],
+        "path": null,
+        "why": "node code, no type-check script or config found"
+      },
+      {
+        "id": "files.large:docs/maintainer-review/deck-source/uxl-oneccl-maintainer-briefing-template.pptx",
+        "rule": "files.large",
+        "severity": "info",
+        "confidence": "high",
+        "stages": [
+          "navigate",
+          "edit"
+        ],
+        "path": "docs/maintainer-review/deck-source/uxl-oneccl-maintainer-briefing-template.pptx",
+        "why": "567962 bytes"
+      },
+      {
+        "id": "files.large:docs/maintainer-review/deck-source/uxl-onedal-maintainer-briefing-template.pptx",
+        "rule": "files.large",
+        "severity": "info",
+        "confidence": "high",
+        "stages": [
+          "navigate",
+          "edit"
+        ],
+        "path": "docs/maintainer-review/deck-source/uxl-onedal-maintainer-briefing-template.pptx",
+        "why": "567750 bytes"
+      },
+      {
+        "id": "files.large:docs/maintainer-review/deck-source/uxl-onednn-maintainer-briefing-template.pptx",
+        "rule": "files.large",
+        "severity": "info",
+        "confidence": "high",
+        "stages": [
+          "navigate",
+          "edit"
+        ],
+        "path": "docs/maintainer-review/deck-source/uxl-onednn-maintainer-briefing-template.pptx",
+        "why": "567740 bytes"
+      },
+      {
+        "id": "files.large:docs/maintainer-review/deck-source/uxl-onedpl-maintainer-briefing-template.pptx",
+        "rule": "files.large",
+        "severity": "info",
+        "confidence": "high",
+        "stages": [
+          "navigate",
+          "edit"
+        ],
+        "path": "docs/maintainer-review/deck-source/uxl-onedpl-maintainer-briefing-template.pptx",
+        "why": "567563 bytes"
+      },
+      {
+        "id": "files.large:docs/maintainer-review/deck-source/uxl-onemath-maintainer-briefing-template.pptx",
+        "rule": "files.large",
+        "severity": "info",
+        "confidence": "high",
+        "stages": [
+          "navigate",
+          "edit"
+        ],
+        "path": "docs/maintainer-review/deck-source/uxl-onemath-maintainer-briefing-template.pptx",
+        "why": "567657 bytes"
+      },
+      {
+        "id": "files.large:docs/maintainer-review/deck-source/uxl-onetbb-maintainer-briefing-template.pptx",
+        "rule": "files.large",
+        "severity": "info",
+        "confidence": "high",
+        "stages": [
+          "navigate",
+          "edit"
+        ],
+        "path": "docs/maintainer-review/deck-source/uxl-onetbb-maintainer-briefing-template.pptx",
+        "why": "567783 bytes"
+      },
+      {
+        "id": "files.large:docs/maintainer-review/deck-source/uxl-skills-maintainer-overview-template.pptx",
+        "rule": "files.large",
+        "severity": "info",
+        "confidence": "high",
+        "stages": [
+          "navigate",
+          "edit"
+        ],
+        "path": "docs/maintainer-review/deck-source/uxl-skills-maintainer-overview-template.pptx",
+        "why": "863473 bytes"
+      },
+      {
+        "id": "files.large:docs/maintainer-review/deck-source/uxl-specialized-target-onboarding-template.pptx",
+        "rule": "files.large",
+        "severity": "info",
+        "confidence": "high",
+        "stages": [
+          "navigate",
+          "edit"
+        ],
+        "path": "docs/maintainer-review/deck-source/uxl-specialized-target-onboarding-template.pptx",
+        "why": "585141 bytes"
+      },
+      {
+        "id": "files.large:evaluation/dashboard/public/decks/uxl-oneccl-maintainer-briefing.pdf",
+        "rule": "files.large",
+        "severity": "info",
+        "confidence": "high",
+        "stages": [
+          "navigate",
+          "edit"
+        ],
+        "path": "evaluation/dashboard/public/decks/uxl-oneccl-maintainer-briefing.pdf",
+        "why": "337505 bytes"
+      },
+      {
+        "id": "files.large:evaluation/dashboard/public/decks/uxl-oneccl-maintainer-briefing.pptx",
+        "rule": "files.large",
+        "severity": "info",
+        "confidence": "high",
+        "stages": [
+          "navigate",
+          "edit"
+        ],
+        "path": "evaluation/dashboard/public/decks/uxl-oneccl-maintainer-briefing.pptx",
+        "why": "566218 bytes"
+      },
+      {
+        "id": "files.large:evaluation/dashboard/public/decks/uxl-onedal-maintainer-briefing.pdf",
+        "rule": "files.large",
+        "severity": "info",
+        "confidence": "high",
+        "stages": [
+          "navigate",
+          "edit"
+        ],
+        "path": "evaluation/dashboard/public/decks/uxl-onedal-maintainer-briefing.pdf",
+        "why": "336300 bytes"
+      },
+      {
+        "id": "files.large:evaluation/dashboard/public/decks/uxl-onedal-maintainer-briefing.pptx",
+        "rule": "files.large",
+        "severity": "info",
+        "confidence": "high",
+        "stages": [
+          "navigate",
+          "edit"
+        ],
+        "path": "evaluation/dashboard/public/decks/uxl-onedal-maintainer-briefing.pptx",
+        "why": "566142 bytes"
+      },
+      {
+        "id": "files.large:evaluation/dashboard/public/decks/uxl-onednn-maintainer-briefing.pdf",
+        "rule": "files.large",
+        "severity": "info",
+        "confidence": "high",
+        "stages": [
+          "navigate",
+          "edit"
+        ],
+        "path": "evaluation/dashboard/public/decks/uxl-onednn-maintainer-briefing.pdf",
+        "why": "337263 bytes"
+      },
+      {
+        "id": "files.large:evaluation/dashboard/public/decks/uxl-onednn-maintainer-briefing.pptx",
+        "rule": "files.large",
+        "severity": "info",
+        "confidence": "high",
+        "stages": [
+          "navigate",
+          "edit"
+        ],
+        "path": "evaluation/dashboard/public/decks/uxl-onednn-maintainer-briefing.pptx",
+        "why": "566111 bytes"
+      },
+      {
+        "id": "files.large:evaluation/dashboard/public/decks/uxl-onedpl-maintainer-briefing.pdf",
+        "rule": "files.large",
+        "severity": "info",
+        "confidence": "high",
+        "stages": [
+          "navigate",
+          "edit"
+        ],
+        "path": "evaluation/dashboard/public/decks/uxl-onedpl-maintainer-briefing.pdf",
+        "why": "335413 bytes"
+      },
+      {
+        "id": "files.large:evaluation/dashboard/public/decks/uxl-onedpl-maintainer-briefing.pptx",
+        "rule": "files.large",
+        "severity": "info",
+        "confidence": "high",
+        "stages": [
+          "navigate",
+          "edit"
+        ],
+        "path": "evaluation/dashboard/public/decks/uxl-onedpl-maintainer-briefing.pptx",
+        "why": "566082 bytes"
+      },
+      {
+        "id": "files.large:evaluation/dashboard/public/decks/uxl-onemath-maintainer-briefing.pdf",
+        "rule": "files.large",
+        "severity": "info",
+        "confidence": "high",
+        "stages": [
+          "navigate",
+          "edit"
+        ],
+        "path": "evaluation/dashboard/public/decks/uxl-onemath-maintainer-briefing.pdf",
+        "why": "334265 bytes"
+      },
+      {
+        "id": "files.large:evaluation/dashboard/public/decks/uxl-onemath-maintainer-briefing.pptx",
+        "rule": "files.large",
+        "severity": "info",
+        "confidence": "high",
+        "stages": [
+          "navigate",
+          "edit"
+        ],
+        "path": "evaluation/dashboard/public/decks/uxl-onemath-maintainer-briefing.pptx",
+        "why": "566145 bytes"
+      },
+      {
+        "id": "files.large:evaluation/dashboard/public/decks/uxl-onetbb-maintainer-briefing.pdf",
+        "rule": "files.large",
+        "severity": "info",
+        "confidence": "high",
+        "stages": [
+          "navigate",
+          "edit"
+        ],
+        "path": "evaluation/dashboard/public/decks/uxl-onetbb-maintainer-briefing.pdf",
+        "why": "336295 bytes"
+      },
+      {
+        "id": "files.large:evaluation/dashboard/public/decks/uxl-onetbb-maintainer-briefing.pptx",
+        "rule": "files.large",
+        "severity": "info",
+        "confidence": "high",
+        "stages": [
+          "navigate",
+          "edit"
+        ],
+        "path": "evaluation/dashboard/public/decks/uxl-onetbb-maintainer-briefing.pptx",
+        "why": "566126 bytes"
+      },
+      {
+        "id": "files.large:evaluation/dashboard/public/decks/uxl-performance-validation-maintainer-briefing.pdf",
+        "rule": "files.large",
+        "severity": "info",
+        "confidence": "high",
+        "stages": [
+          "navigate",
+          "edit"
+        ],
+        "path": "evaluation/dashboard/public/decks/uxl-performance-validation-maintainer-briefing.pdf",
+        "why": "334331 bytes"
+      },
+      {
+        "id": "files.large:evaluation/dashboard/public/decks/uxl-performance-validation-maintainer-briefing.pptx",
+        "rule": "files.large",
+        "severity": "info",
+        "confidence": "high",
+        "stages": [
+          "navigate",
+          "edit"
+        ],
+        "path": "evaluation/dashboard/public/decks/uxl-performance-validation-maintainer-briefing.pptx",
+        "why": "565816 bytes"
+      },
+      {
+        "id": "files.large:evaluation/dashboard/public/decks/uxl-skills-maintainer-overview.pdf",
+        "rule": "files.large",
+        "severity": "info",
+        "confidence": "high",
+        "stages": [
+          "navigate",
+          "edit"
+        ],
+        "path": "evaluation/dashboard/public/decks/uxl-skills-maintainer-overview.pdf",
+        "why": "822696 bytes"
+      },
+      {
+        "id": "files.large:evaluation/dashboard/public/decks/uxl-skills-maintainer-overview.pptx",
+        "rule": "files.large",
+        "severity": "info",
+        "confidence": "high",
+        "stages": [
+          "navigate",
+          "edit"
+        ],
+        "path": "evaluation/dashboard/public/decks/uxl-skills-maintainer-overview.pptx",
+        "why": "1091569 bytes"
+      },
+      {
+        "id": "files.large:evaluation/dashboard/public/decks/uxl-specialized-target-onboarding.pdf",
+        "rule": "files.large",
+        "severity": "info",
+        "confidence": "high",
+        "stages": [
+          "navigate",
+          "edit"
+        ],
+        "path": "evaluation/dashboard/public/decks/uxl-specialized-target-onboarding.pdf",
+        "why": "412659 bytes"
+      },
+      {
+        "id": "files.large:evaluation/dashboard/public/decks/uxl-specialized-target-onboarding.pptx",
+        "rule": "files.large",
+        "severity": "info",
+        "confidence": "high",
+        "stages": [
+          "navigate",
+          "edit"
+        ],
+        "path": "evaluation/dashboard/public/decks/uxl-specialized-target-onboarding.pptx",
+        "why": "586361 bytes"
+      },
+      {
+        "id": "files.large:evaluation/dashboard/public/decks/uxl-sycl-build-debug-maintainer-briefing.pdf",
+        "rule": "files.large",
+        "severity": "info",
+        "confidence": "high",
+        "stages": [
+          "navigate",
+          "edit"
+        ],
+        "path": "evaluation/dashboard/public/decks/uxl-sycl-build-debug-maintainer-briefing.pdf",
+        "why": "335492 bytes"
+      },
+      {
+        "id": "files.large:evaluation/dashboard/public/decks/uxl-sycl-build-debug-maintainer-briefing.pptx",
+        "rule": "files.large",
+        "severity": "info",
+        "confidence": "high",
+        "stages": [
+          "navigate",
+          "edit"
+        ],
+        "path": "evaluation/dashboard/public/decks/uxl-sycl-build-debug-maintainer-briefing.pptx",
+        "why": "565926 bytes"
+      },
+      {
+        "id": "files.large:evaluation/dashboard/public/og.png",
+        "rule": "files.large",
+        "severity": "info",
+        "confidence": "high",
+        "stages": [
+          "navigate",
+          "edit"
+        ],
+        "path": "evaluation/dashboard/public/og.png",
+        "why": "1542387 bytes"
+      },
+      {
+        "id": "files.large:evaluation/harbor/tasks/onedal-extra-trees-random-split/environment/onedal-source.tar.gz",
+        "rule": "files.large",
+        "severity": "info",
+        "confidence": "high",
+        "stages": [
+          "navigate",
+          "edit"
+        ],
+        "path": "evaluation/harbor/tasks/onedal-extra-trees-random-split/environment/onedal-source.tar.gz",
+        "why": "14763124 bytes"
+      },
+      {
+        "id": "files.large:evaluation/harbor/tasks/onedpl-iterator-category-failure/environment/onedpl-source.tar.gz",
+        "rule": "files.large",
+        "severity": "info",
+        "confidence": "high",
+        "stages": [
+          "navigate",
+          "edit"
+        ],
+        "path": "evaluation/harbor/tasks/onedpl-iterator-category-failure/environment/onedpl-source.tar.gz",
+        "why": "405770 bytes"
+      },
+      {
+        "id": "files.large:evaluation/harbor/tasks/onedpl-iterator-category-failure/solution/onedpl-fixed-include.tar.gz",
+        "rule": "files.large",
+        "severity": "info",
+        "confidence": "high",
+        "stages": [
+          "navigate",
+          "edit"
+        ],
+        "path": "evaluation/harbor/tasks/onedpl-iterator-category-failure/solution/onedpl-fixed-include.tar.gz",
+        "why": "393041 bytes"
+      },
+      {
+        "id": "files.large:evaluation/harbor/tasks/onedpl-move-only-numeric-accumulator/environment/onedpl-source.tar.gz",
+        "rule": "files.large",
+        "severity": "info",
+        "confidence": "high",
+        "stages": [
+          "navigate",
+          "edit"
+        ],
+        "path": "evaluation/harbor/tasks/onedpl-move-only-numeric-accumulator/environment/onedpl-source.tar.gz",
+        "why": "405770 bytes"
+      },
+      {
+        "id": "files.large:evaluation/harbor/tasks/onedpl-move-only-numeric-accumulator/solution/onedpl-fixed-include.tar.gz",
+        "rule": "files.large",
+        "severity": "info",
+        "confidence": "high",
+        "stages": [
+          "navigate",
+          "edit"
+        ],
+        "path": "evaluation/harbor/tasks/onedpl-move-only-numeric-accumulator/solution/onedpl-fixed-include.tar.gz",
+        "why": "394141 bytes"
+      },
+      {
+        "id": "instructions.activation-unknown:.clinerules/uxl-skills.md",
+        "rule": "instructions.activation-unknown",
+        "severity": "info",
+        "confidence": "medium",
+        "stages": [
+          "orient"
+        ],
+        "path": ".clinerules/uxl-skills.md",
+        "why": "cline decide when to load it"
+      },
+      {
+        "id": "instructions.activation-unknown:.cursor/rules/uxl-skills.mdc",
+        "rule": "instructions.activation-unknown",
+        "severity": "info",
+        "confidence": "medium",
+        "stages": [
+          "orient"
+        ],
+        "path": ".cursor/rules/uxl-skills.mdc",
+        "why": "activation depends on the rule's frontmatter"
+      }
+    ],
+    "counts": {
+      "error": 0,
+      "warning": 0,
+      "info": 37
+    },
+    "stages": [
+      {
+        "stage": "orient",
+        "status": "no_known_blocker",
+        "findings": []
+      },
+      {
+        "stage": "bootstrap",
+        "status": "no_known_blocker",
+        "findings": []
+      },
+      {
+        "stage": "navigate",
+        "status": "no_known_blocker",
+        "findings": []
+      },
+      {
+        "stage": "edit",
+        "status": "no_known_blocker",
+        "findings": []
+      },
+      {
+        "stage": "verify",
+        "status": "no_known_blocker",
+        "findings": []
+      },
+      {
+        "stage": "deploy",
+        "status": "no_known_blocker",
+        "findings": []
+      }
+    ],
+    "risk": "low",
+    "not_observed": [
+      "whether the commands found run and pass",
+      "CI secrets, runners and required checks",
+      "network access and credentials in the agent's environment",
+      "which instruction files a given harness version loads (measure with `repo reach`)",
+      "how a change is reviewed and merged (branch protection, required reviews)"
+    ]
+  }
+}

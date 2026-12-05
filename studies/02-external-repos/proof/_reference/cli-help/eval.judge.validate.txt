@@ -1,0 +1,82 @@
+usage: dokimi eval judge validate [-h] --answers ANSWERS [--product PRODUCT]
+                                  [--bases BASES] [--variants VARIANTS]
+                                  [--seed SEED] [--min-accuracy MIN_ACCURACY]
+                                  [--strict] [--sequential]
+                                  [--max-bases MAX_BASES]
+                                  [--context {none,stored}]
+                                  [--mode {absolute,pairwise}]
+                                  [--escalate-model ESCALATE_MODEL]
+                                  [--escalate-provider {openai,anthropic,google,google-vertex,openrouter,amazon-bedrock,claude-cli,codex-cli,copilot-cli}]
+                                  [--escalate-ties]
+                                  [--concurrency CONCURRENCY]
+                                  [--judge-model JUDGE_MODEL]
+                                  [--judge-provider {openai,anthropic,google,google-vertex,openrouter,amazon-bedrock,claude-cli,codex-cli,copilot-cli}]
+                                  [--judge-temperature JUDGE_TEMPERATURE]
+                                  [--scorer SCORER]
+                                  [--typed-max-len TYPED_MAX_LEN]
+                                  [--typed-threads TYPED_THREADS]
+                                  [--out OUTPUT]
+
+options:
+  -h, --help            show this help message and exit
+  --answers ANSWERS     Path to answers JSON file
+  --product PRODUCT     Library name (default: read from answers file)
+  --bases BASES         Number of base answers to degrade (default: 20)
+  --variants VARIANTS   Comma-separated degradations (default: all)
+  --seed SEED           Seed for the degradations (default: 0)
+  --min-accuracy MIN_ACCURACY
+                        Pairwise accuracy gate, per degradation (default:
+                        0.8); with --sequential it must lie in 0.03-0.97
+  --strict              Also exit 1 when an above-threshold result is
+                        INCONCLUSIVE — its 95% CI straddles the gate, so the
+                        run cannot tell it from a FAIL
+  --sequential          Add bases in rounds and stop each degradation once an
+                        SPRT can call it PASS or FAIL (ignores --bases; see
+                        --max-bases)
+  --max-bases MAX_BASES
+                        Cap on base answers in --sequential mode (default:
+                        120)
+  --context {none,stored}
+                        What the judge sees with each answer: none (default),
+                        or 'stored' — the arm's treatment material from the
+                        artifact's judge_materials, the setting an arms run
+                        scores skill and docs arms in. Exits 2 with a typed
+                        scorer or --mode pairwise, with no verified material,
+                        when an arm loses all its bases, has only padding
+                        pairs or gets none sampled, when a --sequential run
+                        would pass with none of an arm's bases scored, or when
+                        no pair is usable
+  --mode {absolute,pairwise}
+                        absolute: score each member 0-100 (the shipped judge);
+                        pairwise: show the judge both members, in both orders,
+                        and ask which is better
+  --escalate-model ESCALATE_MODEL
+                        With --mode pairwise: re-ask pairs the judge answered
+                        inconsistently across the two orders with this model
+  --escalate-provider {openai,anthropic,google,google-vertex,openrouter,amazon-bedrock,claude-cli,codex-cli,copilot-cli}
+                        Provider for --escalate-model (default: --judge-
+                        provider)
+  --escalate-ties       Also escalate pairs called TIE in both orders
+                        (default: only order-inconsistent)
+  --concurrency CONCURRENCY
+                        Parallel judge calls (default: 5)
+  --judge-model JUDGE_MODEL
+                        Judge model (default: the default judge for --judge-
+                        provider that is not the answerer's family: claude-
+                        sonnet-5-5 on anthropic and amazon-bedrock, opus on
+                        claude-cli (sonnet when the answerer is opus),
+                        gpt-6.1-sol on openai; other providers need this flag)
+  --judge-provider {openai,anthropic,google,google-vertex,openrouter,amazon-bedrock,claude-cli,codex-cli,copilot-cli}
+  --judge-temperature JUDGE_TEMPERATURE
+                        Judge sampling temperature; match arms run --judge-
+                        temperature to certify the same judge
+  --scorer SCORER       Arm to grade: 'judge' (default, the shipped LLM judge)
+                        or 'typed:<backend>[:<repo>]' for a local typed-
+                        decision baseline arm — needs the [typed-scorer] extra
+  --typed-max-len TYPED_MAX_LEN
+                        Token budget for a typed arm's state (default: the
+                        checkpoint's own, 512 for laya English — answers are
+                        longer than that and get truncated)
+  --typed-threads TYPED_THREADS
+                        CPU threads for a typed arm (default: torch's own)
+  --out OUTPUT          Output JSON report path

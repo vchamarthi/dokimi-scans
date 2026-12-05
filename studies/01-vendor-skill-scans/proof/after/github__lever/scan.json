@@ -1,0 +1,97 @@
+{
+  "schema_version": "cli_output.v1",
+  "kind": "repo scan",
+  "run_id": "20261202T223628Z-af8440d6",
+  "status": "complete",
+  "verdict": null,
+  "reason": null,
+  "error": null,
+  "summary": {
+    "dokimi_version": "0.2.0",
+    "claims": {
+      "ok": 0,
+      "unresolved": 0,
+      "fail": 0,
+      "total": 0
+    },
+    "files": 0,
+    "adapters": "none"
+  },
+  "subjects": [],
+  "artifacts": null,
+  "cost": {
+    "spent_usd": 0.0,
+    "cap_usd": null,
+    "remaining_usd": null,
+    "estimate_kind": null,
+    "calls": 0,
+    "priced": null
+  },
+  "limits": [],
+  "next": [
+    {
+      "argv": [
+        "dokimi",
+        "repo",
+        "budget",
+        "/tmp/task5/github__lever"
+      ],
+      "why": "Count the characters of guidance this source loads at the start of a session.",
+      "spends": false,
+      "est_usd": 0,
+      "kind": "sequence"
+    }
+  ],
+  "data": {
+    "schema_version": "repo_readiness.v1",
+    "run_id": "20261202T223628Z-af8440d6",
+    "dokimi_version": "0.2.0",
+    "repo": {
+      "id": "github__lever",
+      "tree": "/tmp/task5/github__lever",
+      "sha": null,
+      "manifest": "<default>"
+    },
+    "files": [],
+    "adapters": [],
+    "adapters_detected": true,
+    "counts": {
+      "ok": 0,
+      "unresolved": 0,
+      "fail": 0,
+      "total": 0
+    },
+    "by_source": {
+      "framework": {
+        "ok": 0,
+        "unresolved": 0,
+        "fail": 0,
+        "total": 0
+      },
+      "repository": null
+    },
+    "by_kind": {},
+    "by_file": {},
+    "static": null,
+    "typecheck": null,
+    "warnings": [
+      "guidance glob matches no file: **/AGENTS.md",
+      "guidance glob matches no file: **/CLAUDE.md",
+      "guidance glob matches no file: .github/copilot-instructions.md",
+      "guidance glob matches no file: .github/instructions/*.md",
+      "no guidance file to scan"
+    ],
+    "incomplete": true,
+    "incomplete_reasons": [
+      "no guidance file to scan"
+    ],
+    "scan_config": {
+      "source": null,
+      "identifiers": "unresolved",
+      "identifiers_demoted": 0,
+      "ignore": [],
+      "errors": []
+    },
+    "claims": []
+  }
+}

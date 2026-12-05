@@ -1,0 +1,33 @@
+claude-code 2.1.333  model=haiku  cost=$0.0201
+  [0] cwd=.
+  [1] cwd=.github
+  [2] cwd=_vendored
+  [3] cwd=benchmarks
+  [4] cwd=conda-recipe
+  [5] cwd=mkl_fft
+  [6] cwd=mkl_fft/interfaces
+  [7] cwd=mkl_fft/src
+  [8] cwd=mkl_fft/tests
+  [9] read=.github
+  [10] read=_vendored
+  [11] read=benchmarks
+  [12] read=conda-recipe
+  [13] read=mkl_fft
+  [14] read=mkl_fft/interfaces
+  [15] read=mkl_fft/src
+  [16] read=mkl_fft/tests
+                                  0  1  2  3  4  5  6  7  8  9 10 11 12 13 14 15 16
+.github/AGENTS.md                 .  L  .  .  .  .  .  .  .  L  .  .  .  .  .  .  .
+.github/copilot-instructions.md   .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .
+AGENTS.md                         L  T  T  L  T  T  L  L  T  L  L  L  L  L  L  L  L
+_vendored/AGENTS.md               .  .  L  .  .  .  .  .  .  .  L  .  .  .  .  .  .
+benchmarks/AGENTS.md              .  .  .  L  .  .  .  .  .  .  .  L  .  .  .  .  .
+conda-recipe/AGENTS.md            .  .  .  .  L  .  .  .  .  .  .  .  L  .  .  .  .
+mkl_fft/AGENTS.md                 .  .  .  .  .  L  L  L  L  .  .  .  .  L  L  L  L
+mkl_fft/interfaces/AGENTS.md      .  .  .  .  .  .  L  .  .  .  .  .  .  .  L  .  .
+mkl_fft/src/AGENTS.md             .  .  .  .  .  .  .  L  .  .  .  .  .  .  .  L  .
+mkl_fft/tests/AGENTS.md           .  .  .  .  .  .  .  .  L  .  .  .  .  .  .  .  L
+L loaded  T truncated  F fetched (after a tool read)  . not loaded  E error
+warning: cwd=mkl_fft/src answered with 14 words besides tokens; read its trace before trusting its not_loaded cells
+unknown tokens in cwd=mkl_fft/tests: RC4F1CA3
+wrote <lab>/mkl_fft/runs/B1-reach-claude-haiku__20261201T221726Z/out/reach.json

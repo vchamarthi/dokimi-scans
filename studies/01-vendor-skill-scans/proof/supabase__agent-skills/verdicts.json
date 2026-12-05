@@ -1,0 +1,88 @@
+[
+  {
+    "source": "repo scan",
+    "code": "link",
+    "location": "AGENTS.md:10",
+    "verdict": "real",
+    "proof": "The linked location points into a contributor’s local checkout. That target is absent from the repository; .node-version is tracked at its root.",
+    "claim": "/Users/pedrorodrigues/supabase-agent-skills/.node-version",
+    "raw_status": "fail"
+  },
+  {
+    "source": "repo scan",
+    "code": "path",
+    "location": "AGENTS.md:39",
+    "verdict": "info",
+    "proof": "AGENTS.md:39 describes an index.json release asset. scripts/build-release.ts builds the index for release; it is not a checked-in file.",
+    "claim": "index.json",
+    "raw_status": "unresolved"
+  },
+  {
+    "source": "repo scan",
+    "code": "scan-warning",
+    "location": "repository",
+    "verdict": "info",
+    "proof": "guidance glob matches no file: .github/copilot-instructions.md. Git’s tracked-file inventory confirms this default guidance scope."
+  },
+  {
+    "source": "repo scan",
+    "code": "scan-warning",
+    "location": "repository",
+    "verdict": "info",
+    "proof": "guidance glob matches no file: .github/instructions/*.md. Git’s tracked-file inventory confirms this default guidance scope."
+  },
+  {
+    "source": "repo inspect",
+    "code": "checks.lint.missing",
+    "location": "repository",
+    "verdict": "info",
+    "proof": "The tracked scripts/workflows show no lint command. This describes available tooling; the catalog does not require a linter.",
+    "message": "no lint script, target, config or pre-commit hook found"
+  },
+  {
+    "source": "repo inspect",
+    "code": "checks.typecheck.missing",
+    "location": "repository",
+    "verdict": "info",
+    "proof": "package.json lists Vitest and tsx scripts. No tracked tsconfig.json or explicit typecheck script was found.",
+    "message": "node code, no type-check script or config found"
+  },
+  {
+    "source": "repo inspect",
+    "code": "safety.capability.high-risk",
+    "location": ".mcp.json",
+    "verdict": "info",
+    "proof": ".mcp.json is tracked and declares or configures an MCP server. This is a capability inventory; no server was contacted and no harmful behavior was demonstrated.",
+    "message": "mcp for claude-code"
+  },
+  {
+    "source": "catalog check",
+    "code": "bundle-file-unreferenced",
+    "location": "skills/supabase-postgres-best-practices/SKILL.md",
+    "verdict": "info",
+    "proof": "SKILL.md:27–47 gives eight filename prefixes, the references directory, and _sections.md, which defines that convention. Many filenames are not individually named. Prefix navigation is deliberate; deletion would discard these rules.",
+    "message": "29 of 31 bundled scripts and documents are never named in SKILL.md or a document it names (references/advanced-full-text-search.md, references/advanced-jsonb-indexing.md, references/conn-idle-timeout.md, ...); no document names them. Name each one where it is used, or remove it"
+  },
+  {
+    "source": "catalog eval",
+    "code": "bundle-file-unreferenced",
+    "location": "skills/supabase-postgres-best-practices",
+    "verdict": "info",
+    "proof": "Same finding at this path in catalog check. The static catalog inventory repeats it in problems and checks.findings.",
+    "message": "29 of 31 bundled scripts and documents are never named in SKILL.md or a document it names (references/advanced-full-text-search.md, references/advanced-jsonb-indexing.md, references/conn-idle-timeout.md, ...); no document names them. Name each one where it is used, or remove it"
+  },
+  {
+    "source": "catalog eval",
+    "code": "no_tasks",
+    "location": "skills/supabase",
+    "verdict": "info",
+    "proof": "The static inventory found no loadable executable tasks owned by this skill through the expected metadata. This does not exclude vendor-specific tests."
+  },
+  {
+    "source": "catalog eval",
+    "code": "no_tasks",
+    "location": "skills/supabase-postgres-best-practices",
+    "verdict": "info",
+    "proof": "The static inventory found no loadable executable tasks owned by this skill through the expected metadata. This does not exclude vendor-specific tests."
+  }
+]

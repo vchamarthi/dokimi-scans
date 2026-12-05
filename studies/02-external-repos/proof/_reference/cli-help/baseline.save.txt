@@ -1,0 +1,9 @@
+usage: dokimi baseline save [-h] --from-eval FROM_EVAL [--product PRODUCT]
+                            [--name NAME]
+
+options:
+  -h, --help            show this help message and exit
+  --from-eval FROM_EVAL
+                        Path to eval JSON file
+  --product PRODUCT     Product name (e.g., oneTBB)
+  --name NAME           Baseline name (auto-generated if omitted)

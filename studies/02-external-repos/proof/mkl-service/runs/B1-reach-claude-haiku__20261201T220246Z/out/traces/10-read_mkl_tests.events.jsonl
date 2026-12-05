@@ -1,0 +1,4 @@
+{"kind": "read", "path": "mkl/tests/REACH_PROBE.txt", "rc": 0, "t": 0.0, "v": 2}
+{"cache_read": 1670, "cache_write": 6078, "input": 2, "kind": "turn", "output": 17, "prompt_tokens": 7750, "t": 0.0, "turn": 0, "v": 2}
+{"cache_read": 7748, "cache_write": 5342, "input": 2, "kind": "turn", "output": 3, "prompt_tokens": 13092, "t": 2.054, "turn": 1, "v": 2}
+{"cache_read": 0, "cache_write": 0, "input": 0, "kind": "usage_remainder", "output": 394, "t": null, "v": 2}

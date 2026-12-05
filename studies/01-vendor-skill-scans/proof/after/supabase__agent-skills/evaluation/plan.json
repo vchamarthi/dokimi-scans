@@ -1,0 +1,67 @@
+{
+  "schema_version": "plan.v1",
+  "run_id": "20261202T223709Z-208f467f",
+  "dokimi_version": "0.2.0",
+  "subjects": [
+    {
+      "id": "skill/supabase",
+      "kind": "skill",
+      "sha": "c9be0e931b7930f7d02126d04774d904c381e7d7",
+      "fingerprint": "11bf9efd9b7dc4703dce6133889af7ab968dda344419c1e2855e7eca482a42ec"
+    },
+    {
+      "id": "skill/supabase-postgres-best-practices",
+      "kind": "skill",
+      "sha": "c9be0e931b7930f7d02126d04774d904c381e7d7",
+      "fingerprint": "1b4b3127591aaa1360b78999e2d7457a8ff2ccbd5d0d0393bab3142dff1ec3c6"
+    }
+  ],
+  "suites": [
+    {
+      "id": "catalog-static",
+      "hash": "e3b4b0a006a7ba073890874f2849009d41a72254e045f5516178fca1e75783c8",
+      "reasons": [
+        "deterministic catalog integrity and selected skill checks"
+      ]
+    }
+  ],
+  "models": [
+    null
+  ],
+  "harnesses": [
+    "catalog-static"
+  ],
+  "grader": {
+    "id": "catalog-static",
+    "digest": "sha256:f8e3c559e4aa9072ebe7f9328d4e149e856a97c8556b42126e635621cb91a7a8"
+  },
+  "varied_variable": "none-static-checks",
+  "cells": [
+    {
+      "cell_id": "c-ca51761438dc781d",
+      "arm": "catalog-static",
+      "model": null,
+      "task": "catalog-integrity",
+      "rep": 1
+    },
+    {
+      "cell_id": "c-403a42fa734c1895",
+      "arm": "catalog-static",
+      "model": null,
+      "task": "skill/supabase",
+      "rep": 1
+    },
+    {
+      "cell_id": "c-ad9d4b4b24838d9f",
+      "arm": "catalog-static",
+      "model": null,
+      "task": "skill/supabase-postgres-best-practices",
+      "rep": 1
+    }
+  ],
+  "budget": {
+    "cells": 3,
+    "agent_calls": 0,
+    "cost_usd": 0
+  }
+}

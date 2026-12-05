@@ -1,0 +1,202 @@
+{
+  "dokimi": "2a48be950cbe5b604539eb69f5ccc5e59ae9698b",
+  "cwd": "/tmp/source/dokimi",
+  "commands": [
+    {
+      "repository": "NVIDIA/skills",
+      "source": "04129ae32f6e67b5ef60a03920cc9ce7745193ef",
+      "argv": [
+        "python",
+        "cli.py",
+        "repo",
+        "inspect",
+        "/tmp/task5/NVIDIA__skills",
+        "--json"
+      ],
+      "exit": 0,
+      "seconds": 0.791
+    },
+    {
+      "repository": "amd/skills",
+      "source": "755d85d0b78906fbf741f6a0c29fa2ae752517e5",
+      "argv": [
+        "python",
+        "cli.py",
+        "repo",
+        "inspect",
+        "/tmp/task5/amd__skills",
+        "--json"
+      ],
+      "exit": 0,
+      "seconds": 0.789
+    },
+    {
+      "repository": "anthropics/skills",
+      "source": "6e83444ffacecd38b93d1be8381967de84a427f6",
+      "argv": [
+        "python",
+        "cli.py",
+        "repo",
+        "inspect",
+        "/tmp/task5/anthropics__skills",
+        "--json"
+      ],
+      "exit": 0,
+      "seconds": 0.728
+    },
+    {
+      "repository": "cloudflare/skills",
+      "source": "2487fd59c1c1dea517350e38d0a80ec13e03ee30",
+      "argv": [
+        "python",
+        "cli.py",
+        "repo",
+        "inspect",
+        "/tmp/task5/cloudflare__skills",
+        "--json"
+      ],
+      "exit": 0,
+      "seconds": 0.435
+    },
+    {
+      "repository": "cursor/plugins",
+      "source": "2d63484fd8cfee92618c79d2131d5e53822cb40f",
+      "argv": [
+        "python",
+        "cli.py",
+        "repo",
+        "inspect",
+        "/tmp/task5/cursor__plugins",
+        "--json"
+      ],
+      "exit": 0,
+      "seconds": 0.499
+    },
+    {
+      "repository": "github/lever",
+      "source": "a0acf31d730d90248c30237225442bdd991f17b2",
+      "argv": [
+        "python",
+        "cli.py",
+        "repo",
+        "inspect",
+        "/tmp/task5/github__lever",
+        "--json"
+      ],
+      "exit": 0,
+      "seconds": 0.428
+    },
+    {
+      "repository": "google-gemini/gemini-skills",
+      "source": "c4d0c62c1240e08a90546186bf320600ab6a039a",
+      "argv": [
+        "python",
+        "cli.py",
+        "repo",
+        "inspect",
+        "/tmp/task5/google-gemini__gemini-skills",
+        "--json"
+      ],
+      "exit": 0,
+      "seconds": 0.409
+    },
+    {
+      "repository": "huggingface/skills",
+      "source": "b76dfd959d2b2efdd4ccd385df702a962b659cf2",
+      "argv": [
+        "python",
+        "cli.py",
+        "repo",
+        "inspect",
+        "/tmp/task5/huggingface__skills",
+        "--json"
+      ],
+      "exit": 0,
+      "seconds": 0.434
+    },
+    {
+      "repository": "microsoft/typescript-skills",
+      "source": "479d4dd7022e9a3a1567591f71ad22f5b0f7fa80",
+      "argv": [
+        "python",
+        "cli.py",
+        "repo",
+        "inspect",
+        "/tmp/task5/microsoft__typescript-skills",
+        "--json"
+      ],
+      "exit": 0,
+      "seconds": 0.383
+    },
+    {
+      "repository": "openai/plugins",
+      "source": "981b02c0c44058b595f3b4180002c3ae3c806d40",
+      "argv": [
+        "python",
+        "cli.py",
+        "repo",
+        "inspect",
+        "/tmp/task5/openai__plugins",
+        "--json"
+      ],
+      "exit": 0,
+      "seconds": 0.576
+    },
+    {
+      "repository": "openai/skills",
+      "source": "49f948faa9258a0c61caceaf225e179651397431",
+      "argv": [
+        "python",
+        "cli.py",
+        "repo",
+        "inspect",
+        "/tmp/task5/openai__skills",
+        "--json"
+      ],
+      "exit": 0,
+      "seconds": 0.403
+    },
+    {
+      "repository": "stripe/ai",
+      "source": "18b34650dd46dfe366d6c07e8f6eaad4f41ed8f8",
+      "argv": [
+        "python",
+        "cli.py",
+        "repo",
+        "inspect",
+        "/tmp/task5/stripe__ai",
+        "--json"
+      ],
+      "exit": 0,
+      "seconds": 0.411
+    },
+    {
+      "repository": "supabase/agent-skills",
+      "source": "c9be0e931b7930f7d02126d04774d904c381e7d7",
+      "argv": [
+        "python",
+        "cli.py",
+        "repo",
+        "inspect",
+        "/tmp/task5/supabase__agent-skills",
+        "--json"
+      ],
+      "exit": 0,
+      "seconds": 0.423
+    },
+    {
+      "repository": "vercel-labs/agent-skills",
+      "source": "5a37a6329fbad3666c3207392a6a7c0110e92efb",
+      "argv": [
+        "python",
+        "cli.py",
+        "repo",
+        "inspect",
+        "/tmp/task5/vercel-labs__agent-skills",
+        "--json"
+      ],
+      "exit": 0,
+      "seconds": 0.464
+    }
+  ]
+}

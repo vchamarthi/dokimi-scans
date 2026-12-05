@@ -1,0 +1,26 @@
+From 146f9d2036d672f4353598ba908416cbbe40b07d Mon Sep 17 00:00:00 2001
+From: lab <lab@invalid>
+Date: Tue, 1 Dec 2026 16:23:07 -0600
+Subject: [PATCH] lab: import AGENTS.md
+
+---
+ CLAUDE.md | 4 +++-
+ 1 file changed, 3 insertions(+), 1 deletion(-)
+
+diff --git a/CLAUDE.md b/CLAUDE.md
+index 63d9404..dcdf6f0 100644
+--- a/CLAUDE.md
++++ b/CLAUDE.md
+@@ -1,6 +1,8 @@
+ # Claude Code Instructions
+ 
+-This repository builds UXL Foundation agent skills. Read `AGENTS.md` first; it is the canonical instruction file.
++This repository builds UXL Foundation agent skills. `AGENTS.md` is the canonical instruction file:
++
++@AGENTS.md
+ 
+ Instruction precedence: when this wrapper and `AGENTS.md` differ, follow `AGENTS.md`.
+ 
+-- 
+2.54.0
+

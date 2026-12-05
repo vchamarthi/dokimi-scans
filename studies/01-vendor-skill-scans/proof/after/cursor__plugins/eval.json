@@ -1,0 +1,4046 @@
+{
+  "schema_version": "cli_output.v1",
+  "kind": "catalog eval",
+  "run_id": "20261202T223635Z-f511b7ff",
+  "status": "complete",
+  "verdict": "fail",
+  "reason": "65 skill(s) fail, 0 shared finding(s)",
+  "error": null,
+  "summary": {
+    "dokimi_version": "0.2.0",
+    "tier": "static",
+    "skills": 175,
+    "evaluation": {
+      "no_tasks": 175
+    }
+  },
+  "subjects": [
+    {
+      "subject": "X MCP guide",
+      "verdict": "fail",
+      "findings": [
+        {
+          "level": "warn",
+          "code": "body-too-large",
+          "message": "SKILL.md body is 306 lines and about 5860 tokens (characters / 4); the limit is 500 lines or 5000 tokens. Move the detail into bundled files.",
+          "file": "/tmp/task5/cursor__plugins/third_party/x/skills/x-api-mcp-guide/SKILL.md"
+        },
+        {
+          "level": "warn",
+          "code": "description-no-when",
+          "message": "no recognized trigger phrase (e.g. 'use when ...'); check whether the description makes clear when to choose this skill",
+          "file": "/tmp/task5/cursor__plugins/third_party/x/skills/x-api-mcp-guide/SKILL.md"
+        },
+        {
+          "level": "warn",
+          "code": "install-unpinned",
+          "message": "3 installs name no version (pip pip, pip failed, pip printf); pin each as `pkg==1.2.3` (pip) or `pkg@1.2.3` (npm)",
+          "file": "/tmp/task5/cursor__plugins/third_party/x/skills/x-api-mcp-guide/SKILL.md"
+        },
+        {
+          "level": "error",
+          "code": "name-format",
+          "message": "name 'X MCP guide' is not kebab-case (lowercase letters, digits, single hyphens); use lowercase letters, digits and single hyphens, at most 64 characters",
+          "file": "/tmp/task5/cursor__plugins/third_party/x/skills/x-api-mcp-guide/SKILL.md",
+          "line": 2
+        },
+        {
+          "level": "error",
+          "code": "name-mismatch",
+          "message": "name 'X MCP guide' is not the directory name 'x-api-mcp-guide'; set name to 'x-api-mcp-guide'",
+          "file": "/tmp/task5/cursor__plugins/third_party/x/skills/x-api-mcp-guide/SKILL.md",
+          "line": 2
+        }
+      ]
+    },
+    {
+      "subject": "X Money guide",
+      "verdict": "fail",
+      "findings": [
+        {
+          "level": "warn",
+          "code": "description-no-when",
+          "message": "no recognized trigger phrase (e.g. 'use when ...'); check whether the description makes clear when to choose this skill",
+          "file": "/tmp/task5/cursor__plugins/third_party/x-money/skills/x-money-guide/SKILL.md"
+        },
+        {
+          "level": "error",
+          "code": "name-format",
+          "message": "name 'X Money guide' is not kebab-case (lowercase letters, digits, single hyphens); use lowercase letters, digits and single hyphens, at most 64 characters",
+          "file": "/tmp/task5/cursor__plugins/third_party/x-money/skills/x-money-guide/SKILL.md",
+          "line": 2
+        },
+        {
+          "level": "error",
+          "code": "name-mismatch",
+          "message": "name 'X Money guide' is not the directory name 'x-money-guide'; set name to 'x-money-guide'",
+          "file": "/tmp/task5/cursor__plugins/third_party/x-money/skills/x-money-guide/SKILL.md",
+          "line": 2
+        }
+      ]
+    },
+    {
+      "subject": "add-dictation",
+      "verdict": "pass",
+      "findings": []
+    },
+    {
+      "subject": "add-read-aloud",
+      "verdict": "pass",
+      "findings": []
+    },
+    {
+      "subject": "add-voice",
+      "verdict": "pass",
+      "findings": []
+    },
+    {
+      "subject": "advisor",
+      "verdict": "pass",
+      "findings": [
+        {
+          "level": "note",
+          "code": "frontmatter-unknown-key",
+          "message": "frontmatter keys 'color', 'icon' are outside the Agent Skills spec and Claude Code conventions. These keys may be read by another harness or may be typos; remove or rename any that are typos.",
+          "file": "/tmp/task5/cursor__plugins/advisor/skills/advisor/SKILL.md"
+        }
+      ]
+    },
+    {
+      "subject": "architect",
+      "verdict": "pass",
+      "findings": [
+        {
+          "level": "warn",
+          "code": "link-escapes-skill",
+          "message": "link '../../docs/harness/claude-code.md' points outside the skill directory; it breaks when the skill is installed alone",
+          "file": "/tmp/task5/cursor__plugins/harness/pstack/claude-code/skills/architect/SKILL.md",
+          "line": 9
+        },
+        {
+          "level": "warn",
+          "code": "mirror-drift",
+          "message": "SKILL.md differs from pstack/skills/architect (the same skill name in another path); the copies may have drifted apart",
+          "file": "/tmp/task5/cursor__plugins/harness/pstack/claude-code/skills/architect/SKILL.md"
+        }
+      ]
+    },
+    {
+      "subject": "architect",
+      "verdict": "fail",
+      "findings": [
+        {
+          "level": "error",
+          "code": "duplicate-skill",
+          "message": "duplicate skill identity",
+          "file": "/tmp/task5/cursor__plugins/pstack/skills/architect/SKILL.md"
+        },
+        {
+          "level": "warn",
+          "code": "mirror-drift",
+          "message": "SKILL.md differs from harness/pstack/claude-code/skills/architect (the same skill name in another path); the copies may have drifted apart",
+          "file": "/tmp/task5/cursor__plugins/pstack/skills/architect/SKILL.md"
+        }
+      ]
+    },
+    {
+      "subject": "arena",
+      "verdict": "pass",
+      "findings": [
+        {
+          "level": "warn",
+          "code": "link-escapes-skill",
+          "message": "link '../../docs/harness/claude-code.md' points outside the skill directory; it breaks when the skill is installed alone",
+          "file": "/tmp/task5/cursor__plugins/harness/pstack/claude-code/skills/arena/SKILL.md",
+          "line": 9
+        },
+        {
+          "level": "warn",
+          "code": "mirror-drift",
+          "message": "SKILL.md differs from pstack/skills/arena (the same skill name in another path); the copies may have drifted apart",
+          "file": "/tmp/task5/cursor__plugins/harness/pstack/claude-code/skills/arena/SKILL.md"
+        }
+      ]
+    },
+    {
+      "subject": "arena",
+      "verdict": "fail",
+      "findings": [
+        {
+          "level": "error",
+          "code": "duplicate-skill",
+          "message": "duplicate skill identity",
+          "file": "/tmp/task5/cursor__plugins/pstack/skills/arena/SKILL.md"
+        },
+        {
+          "level": "warn",
+          "code": "mirror-drift",
+          "message": "SKILL.md differs from harness/pstack/claude-code/skills/arena (the same skill name in another path); the copies may have drifted apart",
+          "file": "/tmp/task5/cursor__plugins/pstack/skills/arena/SKILL.md"
+        }
+      ]
+    },
+    {
+      "subject": "automate-me",
+      "verdict": "pass",
+      "findings": [
+        {
+          "level": "warn",
+          "code": "link-escapes-skill",
+          "message": "link '../../docs/harness/claude-code.md' points outside the skill directory; it breaks when the skill is installed alone",
+          "file": "/tmp/task5/cursor__plugins/harness/pstack/claude-code/skills/automate-me/SKILL.md",
+          "line": 9
+        },
+        {
+          "level": "warn",
+          "code": "mirror-drift",
+          "message": "SKILL.md differs from pstack/skills/automate-me (the same skill name in another path); the copies may have drifted apart",
+          "file": "/tmp/task5/cursor__plugins/harness/pstack/claude-code/skills/automate-me/SKILL.md"
+        }
+      ]
+    },
+    {
+      "subject": "automate-me",
+      "verdict": "fail",
+      "findings": [
+        {
+          "level": "error",
+          "code": "duplicate-skill",
+          "message": "duplicate skill identity",
+          "file": "/tmp/task5/cursor__plugins/pstack/skills/automate-me/SKILL.md"
+        },
+        {
+          "level": "warn",
+          "code": "mirror-drift",
+          "message": "SKILL.md differs from harness/pstack/claude-code/skills/automate-me (the same skill name in another path); the copies may have drifted apart",
+          "file": "/tmp/task5/cursor__plugins/pstack/skills/automate-me/SKILL.md"
+        }
+      ]
+    },
+    {
+      "subject": "benchmark-checklist",
+      "verdict": "pass",
+      "findings": [
+        {
+          "level": "warn",
+          "code": "duplicate",
+          "message": "SKILL.md is identical to pstack/skills/benchmark-checklist; the same skill is counted twice",
+          "file": "/tmp/task5/cursor__plugins/harness/pstack/claude-code/skills/benchmark-checklist/SKILL.md"
+        }
+      ]
+    },
+    {
+      "subject": "benchmark-checklist",
+      "verdict": "fail",
+      "findings": [
+        {
+          "level": "error",
+          "code": "duplicate-skill",
+          "message": "duplicate skill identity",
+          "file": "/tmp/task5/cursor__plugins/pstack/skills/benchmark-checklist/SKILL.md"
+        }
+      ]
+    },
+    {
+      "subject": "blast-radius",
+      "verdict": "pass",
+      "findings": [
+        {
+          "level": "warn",
+          "code": "duplicate",
+          "message": "SKILL.md is identical to pstack/skills/blast-radius; the same skill is counted twice",
+          "file": "/tmp/task5/cursor__plugins/harness/pstack/claude-code/skills/blast-radius/SKILL.md"
+        }
+      ]
+    },
+    {
+      "subject": "blast-radius",
+      "verdict": "fail",
+      "findings": [
+        {
+          "level": "error",
+          "code": "duplicate-skill",
+          "message": "duplicate skill identity",
+          "file": "/tmp/task5/cursor__plugins/pstack/skills/blast-radius/SKILL.md"
+        }
+      ]
+    },
+    {
+      "subject": "bro",
+      "verdict": "pass",
+      "findings": [
+        {
+          "level": "warn",
+          "code": "duplicate",
+          "message": "SKILL.md is identical to pstack/skills/bro; the same skill is counted twice",
+          "file": "/tmp/task5/cursor__plugins/harness/pstack/claude-code/skills/bro/SKILL.md"
+        }
+      ]
+    },
+    {
+      "subject": "bro",
+      "verdict": "fail",
+      "findings": [
+        {
+          "level": "error",
+          "code": "duplicate-skill",
+          "message": "duplicate skill identity",
+          "file": "/tmp/task5/cursor__plugins/pstack/skills/bro/SKILL.md"
+        }
+      ]
+    },
+    {
+      "subject": "build-figma",
+      "verdict": "pass",
+      "findings": [
+        {
+          "level": "note",
+          "code": "frontmatter-unknown-key",
+          "message": "frontmatter keys 'color', 'icon' are outside the Agent Skills spec and Claude Code conventions. These keys may be read by another harness or may be typos; remove or rename any that are typos.",
+          "file": "/tmp/task5/cursor__plugins/dyl-stack/skills/build-figma/SKILL.md"
+        },
+        {
+          "level": "warn",
+          "code": "link-escapes-skill",
+          "message": "link '../dyl-mode/references/requirements.md' points outside the skill directory; it breaks when the skill is installed alone",
+          "file": "/tmp/task5/cursor__plugins/dyl-stack/skills/build-figma/SKILL.md",
+          "line": 13
+        }
+      ]
+    },
+    {
+      "subject": "cancel-ralph",
+      "verdict": "pass",
+      "findings": []
+    },
+    {
+      "subject": "check-agent-compatibility",
+      "verdict": "fail",
+      "findings": [
+        {
+          "level": "error",
+          "code": "frontmatter-parse",
+          "message": "frontmatter is not valid YAML: line 3: mapping values are not allowed here; quote a value that contains \": \", e.g. description: \"Use when: ...\"",
+          "file": "/tmp/task5/cursor__plugins/agent-compatibility/skills/check-agent-compatibility/SKILL.md"
+        },
+        {
+          "level": "error",
+          "code": "skill-load",
+          "message": "Skill at '/tmp/task5/cursor__plugins/agent-compatibility/skills/check-agent-compatibility/SKILL.md' has invalid YAML in its frontmatter: line 3: mapping values are not allowed here; quote a value that contains \": \", e.g. description: \"Use when: ...\"",
+          "file": "/tmp/task5/cursor__plugins/agent-compatibility/skills/check-agent-compatibility/SKILL.md"
+        }
+      ]
+    },
+    {
+      "subject": "check-compiler-errors",
+      "verdict": "pass",
+      "findings": [
+        {
+          "level": "warn",
+          "code": "description-no-when",
+          "message": "no recognized trigger phrase (e.g. 'use when ...'); check whether the description makes clear when to choose this skill",
+          "file": "/tmp/task5/cursor__plugins/cursor-team-kit/skills/check-compiler-errors/SKILL.md"
+        }
+      ]
+    },
+    {
+      "subject": "cli-for-agents",
+      "verdict": "pass",
+      "findings": []
+    },
+    {
+      "subject": "continual-learning",
+      "verdict": "pass",
+      "findings": []
+    },
+    {
+      "subject": "control-cli",
+      "verdict": "pass",
+      "findings": []
+    },
+    {
+      "subject": "control-ui",
+      "verdict": "pass",
+      "findings": []
+    },
+    {
+      "subject": "correct",
+      "verdict": "pass",
+      "findings": [
+        {
+          "level": "warn",
+          "code": "duplicate",
+          "message": "SKILL.md is identical to pstack/skills/correct; the same skill is counted twice",
+          "file": "/tmp/task5/cursor__plugins/harness/pstack/claude-code/skills/correct/SKILL.md"
+        }
+      ]
+    },
+    {
+      "subject": "correct",
+      "verdict": "fail",
+      "findings": [
+        {
+          "level": "error",
+          "code": "duplicate-skill",
+          "message": "duplicate skill identity",
+          "file": "/tmp/task5/cursor__plugins/pstack/skills/correct/SKILL.md"
+        }
+      ]
+    },
+    {
+      "subject": "create-formal-verification-skill",
+      "verdict": "pass",
+      "findings": [
+        {
+          "level": "warn",
+          "code": "link-escapes-skill",
+          "message": "link '../../docs/harness/claude-code.md' points outside the skill directory; it breaks when the skill is installed alone",
+          "file": "/tmp/task5/cursor__plugins/harness/pstack/claude-code/skills/create-formal-verification-skill/SKILL.md",
+          "line": 9
+        },
+        {
+          "level": "warn",
+          "code": "link-escapes-skill",
+          "message": "link '../statechart/SKILL.md' points outside the skill directory; it breaks when the skill is installed alone",
+          "file": "/tmp/task5/cursor__plugins/harness/pstack/claude-code/skills/create-formal-verification-skill/SKILL.md",
+          "line": 37
+        },
+        {
+          "level": "warn",
+          "code": "mirror-drift",
+          "message": "SKILL.md differs from pstack/skills/create-formal-verification-skill (the same skill name in another path); the copies may have drifted apart",
+          "file": "/tmp/task5/cursor__plugins/harness/pstack/claude-code/skills/create-formal-verification-skill/SKILL.md"
+        }
+      ]
+    },
+    {
+      "subject": "create-formal-verification-skill",
+      "verdict": "fail",
+      "findings": [
+        {
+          "level": "error",
+          "code": "duplicate-skill",
+          "message": "duplicate skill identity",
+          "file": "/tmp/task5/cursor__plugins/pstack/skills/create-formal-verification-skill/SKILL.md"
+        },
+        {
+          "level": "warn",
+          "code": "link-escapes-skill",
+          "message": "link '../statechart/SKILL.md' points outside the skill directory; it breaks when the skill is installed alone",
+          "file": "/tmp/task5/cursor__plugins/pstack/skills/create-formal-verification-skill/SKILL.md",
+          "line": 35
+        },
+        {
+          "level": "warn",
+          "code": "mirror-drift",
+          "message": "SKILL.md differs from harness/pstack/claude-code/skills/create-formal-verification-skill (the same skill name in another path); the copies may have drifted apart",
+          "file": "/tmp/task5/cursor__plugins/pstack/skills/create-formal-verification-skill/SKILL.md"
+        }
+      ]
+    },
+    {
+      "subject": "create-learning-path",
+      "verdict": "pass",
+      "findings": [
+        {
+          "level": "warn",
+          "code": "description-no-when",
+          "message": "no recognized trigger phrase (e.g. 'use when ...'); check whether the description makes clear when to choose this skill",
+          "file": "/tmp/task5/cursor__plugins/teaching/skills/create-learning-path/SKILL.md"
+        }
+      ]
+    },
+    {
+      "subject": "create-plugin-scaffold",
+      "verdict": "pass",
+      "findings": []
+    },
+    {
+      "subject": "create-verification-skill",
+      "verdict": "pass",
+      "findings": [
+        {
+          "level": "warn",
+          "code": "link-escapes-skill",
+          "message": "link '../../docs/harness/claude-code.md' points outside the skill directory; it breaks when the skill is installed alone",
+          "file": "/tmp/task5/cursor__plugins/harness/pstack/claude-code/skills/create-verification-skill/SKILL.md",
+          "line": 9
+        },
+        {
+          "level": "warn",
+          "code": "mirror-drift",
+          "message": "SKILL.md differs from pstack/skills/create-verification-skill (the same skill name in another path); the copies may have drifted apart",
+          "file": "/tmp/task5/cursor__plugins/harness/pstack/claude-code/skills/create-verification-skill/SKILL.md"
+        }
+      ]
+    },
+    {
+      "subject": "create-verification-skill",
+      "verdict": "fail",
+      "findings": [
+        {
+          "level": "error",
+          "code": "duplicate-skill",
+          "message": "duplicate skill identity",
+          "file": "/tmp/task5/cursor__plugins/pstack/skills/create-verification-skill/SKILL.md"
+        },
+        {
+          "level": "warn",
+          "code": "mirror-drift",
+          "message": "SKILL.md differs from harness/pstack/claude-code/skills/create-verification-skill (the same skill name in another path); the copies may have drifted apart",
+          "file": "/tmp/task5/cursor__plugins/pstack/skills/create-verification-skill/SKILL.md"
+        }
+      ]
+    },
+    {
+      "subject": "cursor-sdk",
+      "verdict": "fail",
+      "findings": [
+        {
+          "level": "error",
+          "code": "description-too-long",
+          "message": "description is 1045 characters; the limit is 1024; shorten it to 1024 characters or fewer",
+          "file": "/tmp/task5/cursor__plugins/cursor-sdk/skills/cursor-sdk/SKILL.md",
+          "line": 3
+        }
+      ]
+    },
+    {
+      "subject": "debug-voice",
+      "verdict": "pass",
+      "findings": []
+    },
+    {
+      "subject": "deslop",
+      "verdict": "pass",
+      "findings": [
+        {
+          "level": "warn",
+          "code": "description-no-when",
+          "message": "no recognized trigger phrase (e.g. 'use when ...'); check whether the description makes clear when to choose this skill",
+          "file": "/tmp/task5/cursor__plugins/cursor-team-kit/skills/deslop/SKILL.md"
+        }
+      ]
+    },
+    {
+      "subject": "docs-canvas",
+      "verdict": "pass",
+      "findings": []
+    },
+    {
+      "subject": "dyl-mode",
+      "verdict": "pass",
+      "findings": [
+        {
+          "level": "note",
+          "code": "frontmatter-unknown-key",
+          "message": "frontmatter keys 'color', 'icon', 'mode', 'reminder' are outside the Agent Skills spec and Claude Code conventions. These keys may be read by another harness or may be typos; remove or rename any that are typos.",
+          "file": "/tmp/task5/cursor__plugins/dyl-stack/skills/dyl-mode/SKILL.md"
+        }
+      ]
+    },
+    {
+      "subject": "dyl-ready-pr",
+      "verdict": "pass",
+      "findings": [
+        {
+          "level": "note",
+          "code": "frontmatter-unknown-key",
+          "message": "frontmatter keys 'color', 'icon' are outside the Agent Skills spec and Claude Code conventions. These keys may be read by another harness or may be typos; remove or rename any that are typos.",
+          "file": "/tmp/task5/cursor__plugins/dyl-stack/skills/dyl-ready-pr/SKILL.md"
+        },
+        {
+          "level": "warn",
+          "code": "link-escapes-skill",
+          "message": "link '../dyl-mode/references/requirements.md' points outside the skill directory; it breaks when the skill is installed alone",
+          "file": "/tmp/task5/cursor__plugins/dyl-stack/skills/dyl-ready-pr/SKILL.md",
+          "line": 17
+        }
+      ]
+    },
+    {
+      "subject": "dyl-review",
+      "verdict": "pass",
+      "findings": [
+        {
+          "level": "note",
+          "code": "frontmatter-unknown-key",
+          "message": "frontmatter keys 'color', 'icon' are outside the Agent Skills spec and Claude Code conventions. These keys may be read by another harness or may be typos; remove or rename any that are typos.",
+          "file": "/tmp/task5/cursor__plugins/dyl-stack/skills/dyl-review/SKILL.md"
+        },
+        {
+          "level": "warn",
+          "code": "link-escapes-skill",
+          "message": "link '../dyl-mode/references/requirements.md' points outside the skill directory; it breaks when the skill is installed alone",
+          "file": "/tmp/task5/cursor__plugins/dyl-stack/skills/dyl-review/SKILL.md",
+          "line": 19
+        }
+      ]
+    },
+    {
+      "subject": "figure-it-out",
+      "verdict": "pass",
+      "findings": [
+        {
+          "level": "warn",
+          "code": "link-escapes-skill",
+          "message": "link '../../docs/harness/claude-code.md' points outside the skill directory; it breaks when the skill is installed alone",
+          "file": "/tmp/task5/cursor__plugins/harness/pstack/claude-code/skills/figure-it-out/SKILL.md",
+          "line": 9
+        },
+        {
+          "level": "warn",
+          "code": "mirror-drift",
+          "message": "SKILL.md differs from pstack/skills/figure-it-out (the same skill name in another path); the copies may have drifted apart",
+          "file": "/tmp/task5/cursor__plugins/harness/pstack/claude-code/skills/figure-it-out/SKILL.md"
+        }
+      ]
+    },
+    {
+      "subject": "figure-it-out",
+      "verdict": "fail",
+      "findings": [
+        {
+          "level": "error",
+          "code": "duplicate-skill",
+          "message": "duplicate skill identity",
+          "file": "/tmp/task5/cursor__plugins/pstack/skills/figure-it-out/SKILL.md"
+        },
+        {
+          "level": "warn",
+          "code": "mirror-drift",
+          "message": "SKILL.md differs from harness/pstack/claude-code/skills/figure-it-out (the same skill name in another path); the copies may have drifted apart",
+          "file": "/tmp/task5/cursor__plugins/pstack/skills/figure-it-out/SKILL.md"
+        }
+      ]
+    },
+    {
+      "subject": "fix-ci",
+      "verdict": "pass",
+      "findings": [
+        {
+          "level": "warn",
+          "code": "description-no-when",
+          "message": "no recognized trigger phrase (e.g. 'use when ...'); check whether the description makes clear when to choose this skill",
+          "file": "/tmp/task5/cursor__plugins/cursor-team-kit/skills/fix-ci/SKILL.md"
+        }
+      ]
+    },
+    {
+      "subject": "fix-merge-conflicts",
+      "verdict": "pass",
+      "findings": [
+        {
+          "level": "warn",
+          "code": "description-no-when",
+          "message": "no recognized trigger phrase (e.g. 'use when ...'); check whether the description makes clear when to choose this skill",
+          "file": "/tmp/task5/cursor__plugins/cursor-team-kit/skills/fix-merge-conflicts/SKILL.md"
+        }
+      ]
+    },
+    {
+      "subject": "get-pr-comments",
+      "verdict": "pass",
+      "findings": [
+        {
+          "level": "warn",
+          "code": "description-no-when",
+          "message": "no recognized trigger phrase (e.g. 'use when ...'); check whether the description makes clear when to choose this skill",
+          "file": "/tmp/task5/cursor__plugins/cursor-team-kit/skills/get-pr-comments/SKILL.md"
+        }
+      ]
+    },
+    {
+      "subject": "google-docs",
+      "verdict": "pass",
+      "findings": []
+    },
+    {
+      "subject": "google-drive",
+      "verdict": "pass",
+      "findings": []
+    },
+    {
+      "subject": "google-sheets",
+      "verdict": "pass",
+      "findings": []
+    },
+    {
+      "subject": "google-slides",
+      "verdict": "pass",
+      "findings": []
+    },
+    {
+      "subject": "how",
+      "verdict": "pass",
+      "findings": [
+        {
+          "level": "warn",
+          "code": "link-escapes-skill",
+          "message": "link '../../docs/harness/claude-code.md' points outside the skill directory; it breaks when the skill is installed alone",
+          "file": "/tmp/task5/cursor__plugins/harness/pstack/claude-code/skills/how/SKILL.md",
+          "line": 9
+        },
+        {
+          "level": "warn",
+          "code": "mirror-drift",
+          "message": "SKILL.md differs from pstack/skills/how (the same skill name in another path); the copies may have drifted apart",
+          "file": "/tmp/task5/cursor__plugins/harness/pstack/claude-code/skills/how/SKILL.md"
+        }
+      ]
+    },
+    {
+      "subject": "how",
+      "verdict": "fail",
+      "findings": [
+        {
+          "level": "error",
+          "code": "duplicate-skill",
+          "message": "duplicate skill identity",
+          "file": "/tmp/task5/cursor__plugins/pstack/skills/how/SKILL.md"
+        },
+        {
+          "level": "warn",
+          "code": "mirror-drift",
+          "message": "SKILL.md differs from harness/pstack/claude-code/skills/how (the same skill name in another path); the copies may have drifted apart",
+          "file": "/tmp/task5/cursor__plugins/pstack/skills/how/SKILL.md"
+        }
+      ]
+    },
+    {
+      "subject": "in-your-own-words",
+      "verdict": "pass",
+      "findings": [
+        {
+          "level": "warn",
+          "code": "duplicate",
+          "message": "SKILL.md is identical to pstack/skills/in-your-own-words; the same skill is counted twice",
+          "file": "/tmp/task5/cursor__plugins/harness/pstack/claude-code/skills/in-your-own-words/SKILL.md"
+        }
+      ]
+    },
+    {
+      "subject": "in-your-own-words",
+      "verdict": "fail",
+      "findings": [
+        {
+          "level": "error",
+          "code": "duplicate-skill",
+          "message": "duplicate skill identity",
+          "file": "/tmp/task5/cursor__plugins/pstack/skills/in-your-own-words/SKILL.md"
+        }
+      ]
+    },
+    {
+      "subject": "interrogate",
+      "verdict": "pass",
+      "findings": [
+        {
+          "level": "warn",
+          "code": "link-escapes-skill",
+          "message": "link '../../docs/harness/claude-code.md' points outside the skill directory; it breaks when the skill is installed alone",
+          "file": "/tmp/task5/cursor__plugins/harness/pstack/claude-code/skills/interrogate/SKILL.md",
+          "line": 9
+        },
+        {
+          "level": "warn",
+          "code": "mirror-drift",
+          "message": "SKILL.md differs from pstack/skills/interrogate (the same skill name in another path); the copies may have drifted apart",
+          "file": "/tmp/task5/cursor__plugins/harness/pstack/claude-code/skills/interrogate/SKILL.md"
+        }
+      ]
+    },
+    {
+      "subject": "interrogate",
+      "verdict": "fail",
+      "findings": [
+        {
+          "level": "error",
+          "code": "duplicate-skill",
+          "message": "duplicate skill identity",
+          "file": "/tmp/task5/cursor__plugins/pstack/skills/interrogate/SKILL.md"
+        },
+        {
+          "level": "warn",
+          "code": "mirror-drift",
+          "message": "SKILL.md differs from harness/pstack/claude-code/skills/interrogate (the same skill name in another path); the copies may have drifted apart",
+          "file": "/tmp/task5/cursor__plugins/pstack/skills/interrogate/SKILL.md"
+        }
+      ]
+    },
+    {
+      "subject": "ketchup",
+      "verdict": "pass",
+      "findings": [
+        {
+          "level": "warn",
+          "code": "duplicate",
+          "message": "SKILL.md is identical to pstack/skills/ketchup; the same skill is counted twice",
+          "file": "/tmp/task5/cursor__plugins/harness/pstack/claude-code/skills/ketchup/SKILL.md"
+        },
+        {
+          "level": "warn",
+          "code": "link-escapes-skill",
+          "message": "link '../bro/SKILL.md' points outside the skill directory; it breaks when the skill is installed alone",
+          "file": "/tmp/task5/cursor__plugins/harness/pstack/claude-code/skills/ketchup/SKILL.md",
+          "line": 11
+        }
+      ]
+    },
+    {
+      "subject": "ketchup",
+      "verdict": "fail",
+      "findings": [
+        {
+          "level": "error",
+          "code": "duplicate-skill",
+          "message": "duplicate skill identity",
+          "file": "/tmp/task5/cursor__plugins/pstack/skills/ketchup/SKILL.md"
+        },
+        {
+          "level": "warn",
+          "code": "link-escapes-skill",
+          "message": "link '../bro/SKILL.md' points outside the skill directory; it breaks when the skill is installed alone",
+          "file": "/tmp/task5/cursor__plugins/pstack/skills/ketchup/SKILL.md",
+          "line": 11
+        }
+      ]
+    },
+    {
+      "subject": "ketchup-video",
+      "verdict": "pass",
+      "findings": [
+        {
+          "level": "warn",
+          "code": "duplicate",
+          "message": "SKILL.md is identical to pstack/skills/ketchup-video; the same skill is counted twice",
+          "file": "/tmp/task5/cursor__plugins/harness/pstack/claude-code/skills/ketchup-video/SKILL.md"
+        },
+        {
+          "level": "warn",
+          "code": "link-escapes-skill",
+          "message": "link '../ketchup/SKILL.md' points outside the skill directory; it breaks when the skill is installed alone",
+          "file": "/tmp/task5/cursor__plugins/harness/pstack/claude-code/skills/ketchup-video/SKILL.md",
+          "line": 9
+        }
+      ]
+    },
+    {
+      "subject": "ketchup-video",
+      "verdict": "fail",
+      "findings": [
+        {
+          "level": "error",
+          "code": "duplicate-skill",
+          "message": "duplicate skill identity",
+          "file": "/tmp/task5/cursor__plugins/pstack/skills/ketchup-video/SKILL.md"
+        },
+        {
+          "level": "warn",
+          "code": "link-escapes-skill",
+          "message": "link '../ketchup/SKILL.md' points outside the skill directory; it breaks when the skill is installed alone",
+          "file": "/tmp/task5/cursor__plugins/pstack/skills/ketchup-video/SKILL.md",
+          "line": 9
+        }
+      ]
+    },
+    {
+      "subject": "loop-on-ci",
+      "verdict": "pass",
+      "findings": [
+        {
+          "level": "warn",
+          "code": "description-no-when",
+          "message": "no recognized trigger phrase (e.g. 'use when ...'); check whether the description makes clear when to choose this skill",
+          "file": "/tmp/task5/cursor__plugins/cursor-team-kit/skills/loop-on-ci/SKILL.md"
+        }
+      ]
+    },
+    {
+      "subject": "maintain-formal-verification-skill",
+      "verdict": "pass",
+      "findings": [
+        {
+          "level": "warn",
+          "code": "link-escapes-skill",
+          "message": "link '../../docs/harness/claude-code.md' points outside the skill directory; it breaks when the skill is installed alone",
+          "file": "/tmp/task5/cursor__plugins/harness/pstack/claude-code/skills/maintain-formal-verification-skill/SKILL.md",
+          "line": 9
+        },
+        {
+          "level": "warn",
+          "code": "mirror-drift",
+          "message": "SKILL.md differs from pstack/skills/maintain-formal-verification-skill (the same skill name in another path); the copies may have drifted apart",
+          "file": "/tmp/task5/cursor__plugins/harness/pstack/claude-code/skills/maintain-formal-verification-skill/SKILL.md"
+        }
+      ]
+    },
+    {
+      "subject": "maintain-formal-verification-skill",
+      "verdict": "fail",
+      "findings": [
+        {
+          "level": "error",
+          "code": "duplicate-skill",
+          "message": "duplicate skill identity",
+          "file": "/tmp/task5/cursor__plugins/pstack/skills/maintain-formal-verification-skill/SKILL.md"
+        },
+        {
+          "level": "warn",
+          "code": "mirror-drift",
+          "message": "SKILL.md differs from harness/pstack/claude-code/skills/maintain-formal-verification-skill (the same skill name in another path); the copies may have drifted apart",
+          "file": "/tmp/task5/cursor__plugins/pstack/skills/maintain-formal-verification-skill/SKILL.md"
+        }
+      ]
+    },
+    {
+      "subject": "maintain-verification-skill",
+      "verdict": "pass",
+      "findings": [
+        {
+          "level": "warn",
+          "code": "link-escapes-skill",
+          "message": "link '../../docs/harness/claude-code.md' points outside the skill directory; it breaks when the skill is installed alone",
+          "file": "/tmp/task5/cursor__plugins/harness/pstack/claude-code/skills/maintain-verification-skill/SKILL.md",
+          "line": 9
+        },
+        {
+          "level": "warn",
+          "code": "mirror-drift",
+          "message": "SKILL.md differs from pstack/skills/maintain-verification-skill (the same skill name in another path); the copies may have drifted apart",
+          "file": "/tmp/task5/cursor__plugins/harness/pstack/claude-code/skills/maintain-verification-skill/SKILL.md"
+        }
+      ]
+    },
+    {
+      "subject": "maintain-verification-skill",
+      "verdict": "fail",
+      "findings": [
+        {
+          "level": "error",
+          "code": "duplicate-skill",
+          "message": "duplicate skill identity",
+          "file": "/tmp/task5/cursor__plugins/pstack/skills/maintain-verification-skill/SKILL.md"
+        },
+        {
+          "level": "warn",
+          "code": "mirror-drift",
+          "message": "SKILL.md differs from harness/pstack/claude-code/skills/maintain-verification-skill (the same skill name in another path); the copies may have drifted apart",
+          "file": "/tmp/task5/cursor__plugins/pstack/skills/maintain-verification-skill/SKILL.md"
+        }
+      ]
+    },
+    {
+      "subject": "make-bot-ui",
+      "verdict": "pass",
+      "findings": [
+        {
+          "level": "warn",
+          "code": "link-escapes-skill",
+          "message": "link '../../docs/harness/claude-code.md' points outside the skill directory; it breaks when the skill is installed alone",
+          "file": "/tmp/task5/cursor__plugins/harness/pstack/claude-code/skills/make-bot-ui/SKILL.md",
+          "line": 11
+        },
+        {
+          "level": "warn",
+          "code": "mirror-drift",
+          "message": "SKILL.md differs from pstack/skills/make-bot-ui (the same skill name in another path); the copies may have drifted apart",
+          "file": "/tmp/task5/cursor__plugins/harness/pstack/claude-code/skills/make-bot-ui/SKILL.md"
+        },
+        {
+          "level": "warn",
+          "code": "pipe-to-shell",
+          "message": "a download is piped into a shell or interpreter in SKILL.md (line 91); save the file, read it, then run it",
+          "file": "/tmp/task5/cursor__plugins/harness/pstack/claude-code/skills/make-bot-ui/SKILL.md"
+        }
+      ]
+    },
+    {
+      "subject": "make-bot-ui",
+      "verdict": "fail",
+      "findings": [
+        {
+          "level": "error",
+          "code": "duplicate-skill",
+          "message": "duplicate skill identity",
+          "file": "/tmp/task5/cursor__plugins/pstack/skills/make-bot-ui/SKILL.md"
+        },
+        {
+          "level": "warn",
+          "code": "mirror-drift",
+          "message": "SKILL.md differs from harness/pstack/claude-code/skills/make-bot-ui (the same skill name in another path); the copies may have drifted apart",
+          "file": "/tmp/task5/cursor__plugins/pstack/skills/make-bot-ui/SKILL.md"
+        },
+        {
+          "level": "warn",
+          "code": "pipe-to-shell",
+          "message": "a download is piped into a shell or interpreter in SKILL.md (line 89); save the file, read it, then run it",
+          "file": "/tmp/task5/cursor__plugins/pstack/skills/make-bot-ui/SKILL.md"
+        }
+      ]
+    },
+    {
+      "subject": "make-pr-easy-to-review",
+      "verdict": "pass",
+      "findings": []
+    },
+    {
+      "subject": "new-branch-and-pr",
+      "verdict": "pass",
+      "findings": [
+        {
+          "level": "warn",
+          "code": "description-no-when",
+          "message": "no recognized trigger phrase (e.g. 'use when ...'); check whether the description makes clear when to choose this skill",
+          "file": "/tmp/task5/cursor__plugins/cursor-team-kit/skills/new-branch-and-pr/SKILL.md"
+        }
+      ]
+    },
+    {
+      "subject": "no-comments",
+      "verdict": "pass",
+      "findings": [
+        {
+          "level": "warn",
+          "code": "link-escapes-skill",
+          "message": "link '../../docs/harness/claude-code.md' points outside the skill directory; it breaks when the skill is installed alone",
+          "file": "/tmp/task5/cursor__plugins/harness/pstack/claude-code/skills/no-comments/SKILL.md",
+          "line": 9
+        },
+        {
+          "level": "warn",
+          "code": "mirror-drift",
+          "message": "SKILL.md differs from pstack/skills/no-comments (the same skill name in another path); the copies may have drifted apart",
+          "file": "/tmp/task5/cursor__plugins/harness/pstack/claude-code/skills/no-comments/SKILL.md"
+        }
+      ]
+    },
+    {
+      "subject": "no-comments",
+      "verdict": "fail",
+      "findings": [
+        {
+          "level": "error",
+          "code": "duplicate-skill",
+          "message": "duplicate skill identity",
+          "file": "/tmp/task5/cursor__plugins/pstack/skills/no-comments/SKILL.md"
+        },
+        {
+          "level": "warn",
+          "code": "mirror-drift",
+          "message": "SKILL.md differs from harness/pstack/claude-code/skills/no-comments (the same skill name in another path); the copies may have drifted apart",
+          "file": "/tmp/task5/cursor__plugins/pstack/skills/no-comments/SKILL.md"
+        }
+      ]
+    },
+    {
+      "subject": "orchestrate",
+      "verdict": "pass",
+      "findings": [
+        {
+          "level": "warn",
+          "code": "bundle-file-unreferenced",
+          "message": "12 of 42 bundled scripts and documents are never named in SKILL.md or a document it names (prompts/andon-block.md, prompts/empty-error-handoff.md, prompts/failure-handoff.md, ...); no document names them. Name each one where it is used, or remove it",
+          "file": "/tmp/task5/cursor__plugins/orchestrate/skills/orchestrate/SKILL.md"
+        }
+      ]
+    },
+    {
+      "subject": "origin-api",
+      "verdict": "pass",
+      "findings": []
+    },
+    {
+      "subject": "port-github-app-to-origin",
+      "verdict": "pass",
+      "findings": []
+    },
+    {
+      "subject": "poteto-help",
+      "verdict": "pass",
+      "findings": [
+        {
+          "level": "warn",
+          "code": "link-escapes-skill",
+          "message": "link '../../README.md' points outside the skill directory; it breaks when the skill is installed alone",
+          "file": "/tmp/task5/cursor__plugins/harness/pstack/claude-code/skills/poteto-help/SKILL.md",
+          "line": 44
+        },
+        {
+          "level": "warn",
+          "code": "link-escapes-skill",
+          "message": "link '../../docs/guide/01-setup.md' points outside the skill directory; it breaks when the skill is installed alone",
+          "file": "/tmp/task5/cursor__plugins/harness/pstack/claude-code/skills/poteto-help/SKILL.md",
+          "line": 44
+        },
+        {
+          "level": "warn",
+          "code": "link-escapes-skill",
+          "message": "link '../../docs/guide/02-poteto-mode.md' points outside the skill directory; it breaks when the skill is installed alone",
+          "file": "/tmp/task5/cursor__plugins/harness/pstack/claude-code/skills/poteto-help/SKILL.md",
+          "line": 54
+        },
+        {
+          "level": "warn",
+          "code": "link-escapes-skill",
+          "message": "link '../../docs/guide/06-verify-and-ship.md' points outside the skill directory; it breaks when the skill is installed alone",
+          "file": "/tmp/task5/cursor__plugins/harness/pstack/claude-code/skills/poteto-help/SKILL.md",
+          "line": 133
+        },
+        {
+          "level": "warn",
+          "code": "link-escapes-skill",
+          "message": "link '../../docs/guide/07-overnight.md' points outside the skill directory; it breaks when the skill is installed alone",
+          "file": "/tmp/task5/cursor__plugins/harness/pstack/claude-code/skills/poteto-help/SKILL.md",
+          "line": 149
+        },
+        {
+          "level": "warn",
+          "code": "link-escapes-skill",
+          "message": "link '../../docs/guide/08-principles.md' points outside the skill directory; it breaks when the skill is installed alone",
+          "file": "/tmp/task5/cursor__plugins/harness/pstack/claude-code/skills/poteto-help/SKILL.md",
+          "line": 137
+        },
+        {
+          "level": "warn",
+          "code": "link-escapes-skill",
+          "message": "link '../../docs/guide/09-make-it-yours.md' points outside the skill directory; it breaks when the skill is installed alone",
+          "file": "/tmp/task5/cursor__plugins/harness/pstack/claude-code/skills/poteto-help/SKILL.md",
+          "line": 161
+        },
+        {
+          "level": "warn",
+          "code": "link-escapes-skill",
+          "message": "link '../../docs/guide/10-recipes-and-pitfalls.md' points outside the skill directory; it breaks when the skill is installed alone",
+          "file": "/tmp/task5/cursor__plugins/harness/pstack/claude-code/skills/poteto-help/SKILL.md",
+          "line": 152
+        },
+        {
+          "level": "warn",
+          "code": "link-escapes-skill",
+          "message": "link '../../docs/harness/claude-code.md' points outside the skill directory; it breaks when the skill is installed alone",
+          "file": "/tmp/task5/cursor__plugins/harness/pstack/claude-code/skills/poteto-help/SKILL.md",
+          "line": 9
+        },
+        {
+          "level": "warn",
+          "code": "link-escapes-skill",
+          "message": "link '../architect/SKILL.md' points outside the skill directory; it breaks when the skill is installed alone",
+          "file": "/tmp/task5/cursor__plugins/harness/pstack/claude-code/skills/poteto-help/SKILL.md",
+          "line": 81
+        },
+        {
+          "level": "warn",
+          "code": "link-escapes-skill",
+          "message": "link '../arena/SKILL.md' points outside the skill directory; it breaks when the skill is installed alone",
+          "file": "/tmp/task5/cursor__plugins/harness/pstack/claude-code/skills/poteto-help/SKILL.md",
+          "line": 82
+        },
+        {
+          "level": "warn",
+          "code": "link-escapes-skill",
+          "message": "link '../automate-me/SKILL.md' points outside the skill directory; it breaks when the skill is installed alone",
+          "file": "/tmp/task5/cursor__plugins/harness/pstack/claude-code/skills/poteto-help/SKILL.md",
+          "line": 100
+        },
+        {
+          "level": "warn",
+          "code": "link-escapes-skill",
+          "message": "link '../benchmark-checklist/SKILL.md' points outside the skill directory; it breaks when the skill is installed alone",
+          "file": "/tmp/task5/cursor__plugins/harness/pstack/claude-code/skills/poteto-help/SKILL.md",
+          "line": 96
+        },
+        {
+          "level": "warn",
+          "code": "link-escapes-skill",
+          "message": "link '../blast-radius/SKILL.md' points outside the skill directory; it breaks when the skill is installed alone",
+          "file": "/tmp/task5/cursor__plugins/harness/pstack/claude-code/skills/poteto-help/SKILL.md",
+          "line": 80
+        },
+        {
+          "level": "warn",
+          "code": "link-escapes-skill",
+          "message": "link '../bro/SKILL.md' points outside the skill directory; it breaks when the skill is installed alone",
+          "file": "/tmp/task5/cursor__plugins/harness/pstack/claude-code/skills/poteto-help/SKILL.md",
+          "line": 90
+        },
+        {
+          "level": "warn",
+          "code": "link-escapes-skill",
+          "message": "link '../correct/SKILL.md' points outside the skill directory; it breaks when the skill is installed alone",
+          "file": "/tmp/task5/cursor__plugins/harness/pstack/claude-code/skills/poteto-help/SKILL.md",
+          "line": 102
+        },
+        {
+          "level": "warn",
+          "code": "link-escapes-skill",
+          "message": "link '../create-formal-verification-skill/SKILL.md' points outside the skill directory; it breaks when the skill is installed alone",
+          "file": "/tmp/task5/cursor__plugins/harness/pstack/claude-code/skills/poteto-help/SKILL.md",
+          "line": 93
+        },
+        {
+          "level": "warn",
+          "code": "link-escapes-skill",
+          "message": "link '../create-verification-skill/SKILL.md' points outside the skill directory; it breaks when the skill is installed alone",
+          "file": "/tmp/task5/cursor__plugins/harness/pstack/claude-code/skills/poteto-help/SKILL.md",
+          "line": 91
+        },
+        {
+          "level": "warn",
+          "code": "link-escapes-skill",
+          "message": "link '../figure-it-out/SKILL.md' points outside the skill directory; it breaks when the skill is installed alone",
+          "file": "/tmp/task5/cursor__plugins/harness/pstack/claude-code/skills/poteto-help/SKILL.md",
+          "line": 97
+        },
+        {
+          "level": "warn",
+          "code": "link-escapes-skill",
+          "message": "link '../how/SKILL.md' points outside the skill directory; it breaks when the skill is installed alone",
+          "file": "/tmp/task5/cursor__plugins/harness/pstack/claude-code/skills/poteto-help/SKILL.md",
+          "line": 74
+        },
+        {
+          "level": "warn",
+          "code": "link-escapes-skill",
+          "message": "link '../in-your-own-words/SKILL.md' points outside the skill directory; it breaks when the skill is installed alone",
+          "file": "/tmp/task5/cursor__plugins/harness/pstack/claude-code/skills/poteto-help/SKILL.md",
+          "line": 71
+        },
+        {
+          "level": "warn",
+          "code": "link-escapes-skill",
+          "message": "link '../interrogate/SKILL.md' points outside the skill directory; it breaks when the skill is installed alone",
+          "file": "/tmp/task5/cursor__plugins/harness/pstack/claude-code/skills/poteto-help/SKILL.md",
+          "line": 84
+        },
+        {
+          "level": "warn",
+          "code": "link-escapes-skill",
+          "message": "link '../ketchup-video/SKILL.md' points outside the skill directory; it breaks when the skill is installed alone",
+          "file": "/tmp/task5/cursor__plugins/harness/pstack/claude-code/skills/poteto-help/SKILL.md",
+          "line": 79
+        },
+        {
+          "level": "warn",
+          "code": "link-escapes-skill",
+          "message": "link '../ketchup/SKILL.md' points outside the skill directory; it breaks when the skill is installed alone",
+          "file": "/tmp/task5/cursor__plugins/harness/pstack/claude-code/skills/poteto-help/SKILL.md",
+          "line": 78
+        },
+        {
+          "level": "warn",
+          "code": "link-escapes-skill",
+          "message": "link '../maintain-formal-verification-skill/SKILL.md' points outside the skill directory; it breaks when the skill is installed alone",
+          "file": "/tmp/task5/cursor__plugins/harness/pstack/claude-code/skills/poteto-help/SKILL.md",
+          "line": 94
+        },
+        {
+          "level": "warn",
+          "code": "link-escapes-skill",
+          "message": "link '../maintain-verification-skill/SKILL.md' points outside the skill directory; it breaks when the skill is installed alone",
+          "file": "/tmp/task5/cursor__plugins/harness/pstack/claude-code/skills/poteto-help/SKILL.md",
+          "line": 92
+        },
+        {
+          "level": "warn",
+          "code": "link-escapes-skill",
+          "message": "link '../make-bot-ui/SKILL.md' points outside the skill directory; it breaks when the skill is installed alone",
+          "file": "/tmp/task5/cursor__plugins/harness/pstack/claude-code/skills/poteto-help/SKILL.md",
+          "line": 103
+        },
+        {
+          "level": "warn",
+          "code": "link-escapes-skill",
+          "message": "link '../no-comments/SKILL.md' points outside the skill directory; it breaks when the skill is installed alone",
+          "file": "/tmp/task5/cursor__plugins/harness/pstack/claude-code/skills/poteto-help/SKILL.md",
+          "line": 87
+        },
+        {
+          "level": "warn",
+          "code": "link-escapes-skill",
+          "message": "link '../poteto-mode/SKILL.md' points outside the skill directory; it breaks when the skill is installed alone",
+          "file": "/tmp/task5/cursor__plugins/harness/pstack/claude-code/skills/poteto-help/SKILL.md",
+          "line": 13
+        },
+        {
+          "level": "warn",
+          "code": "link-escapes-skill",
+          "message": "link '../poteto-mode/playbooks/multi-phase-plan.md' points outside the skill directory; it breaks when the skill is installed alone",
+          "file": "/tmp/task5/cursor__plugins/harness/pstack/claude-code/skills/poteto-help/SKILL.md",
+          "line": 135
+        },
+        {
+          "level": "warn",
+          "code": "link-escapes-skill",
+          "message": "link '../recall/SKILL.md' points outside the skill directory; it breaks when the skill is installed alone",
+          "file": "/tmp/task5/cursor__plugins/harness/pstack/claude-code/skills/poteto-help/SKILL.md",
+          "line": 77
+        },
+        {
+          "level": "warn",
+          "code": "link-escapes-skill",
+          "message": "link '../reflect/SKILL.md' points outside the skill directory; it breaks when the skill is installed alone",
+          "file": "/tmp/task5/cursor__plugins/harness/pstack/claude-code/skills/poteto-help/SKILL.md",
+          "line": 101
+        },
+        {
+          "level": "warn",
+          "code": "link-escapes-skill",
+          "message": "link '../reframe/SKILL.md' points outside the skill directory; it breaks when the skill is installed alone",
+          "file": "/tmp/task5/cursor__plugins/harness/pstack/claude-code/skills/poteto-help/SKILL.md",
+          "line": 73
+        },
+        {
+          "level": "warn",
+          "code": "link-escapes-skill",
+          "message": "link '../setup-pstack/SKILL.md' points outside the skill directory; it breaks when the skill is installed alone",
+          "file": "/tmp/task5/cursor__plugins/harness/pstack/claude-code/skills/poteto-help/SKILL.md",
+          "line": 41
+        },
+        {
+          "level": "warn",
+          "code": "link-escapes-skill",
+          "message": "link '../sharpen/SKILL.md' points outside the skill directory; it breaks when the skill is installed alone",
+          "file": "/tmp/task5/cursor__plugins/harness/pstack/claude-code/skills/poteto-help/SKILL.md",
+          "line": 72
+        },
+        {
+          "level": "warn",
+          "code": "link-escapes-skill",
+          "message": "link '../show-me-your-work/SKILL.md' points outside the skill directory; it breaks when the skill is installed alone",
+          "file": "/tmp/task5/cursor__plugins/harness/pstack/claude-code/skills/poteto-help/SKILL.md",
+          "line": 98
+        },
+        {
+          "level": "warn",
+          "code": "link-escapes-skill",
+          "message": "link '../statechart/SKILL.md' points outside the skill directory; it breaks when the skill is installed alone",
+          "file": "/tmp/task5/cursor__plugins/harness/pstack/claude-code/skills/poteto-help/SKILL.md",
+          "line": 95
+        },
+        {
+          "level": "warn",
+          "code": "link-escapes-skill",
+          "message": "link '../swarm/SKILL.md' points outside the skill directory; it breaks when the skill is installed alone",
+          "file": "/tmp/task5/cursor__plugins/harness/pstack/claude-code/skills/poteto-help/SKILL.md",
+          "line": 83
+        },
+        {
+          "level": "warn",
+          "code": "link-escapes-skill",
+          "message": "link '../tdd/SKILL.md' points outside the skill directory; it breaks when the skill is installed alone",
+          "file": "/tmp/task5/cursor__plugins/harness/pstack/claude-code/skills/poteto-help/SKILL.md",
+          "line": 85
+        },
+        {
+          "level": "warn",
+          "code": "link-escapes-skill",
+          "message": "link '../teach/SKILL.md' points outside the skill directory; it breaks when the skill is installed alone",
+          "file": "/tmp/task5/cursor__plugins/harness/pstack/claude-code/skills/poteto-help/SKILL.md",
+          "line": 76
+        },
+        {
+          "level": "warn",
+          "code": "link-escapes-skill",
+          "message": "link '../technical-writing/SKILL.md' points outside the skill directory; it breaks when the skill is installed alone",
+          "file": "/tmp/task5/cursor__plugins/harness/pstack/claude-code/skills/poteto-help/SKILL.md",
+          "line": 89
+        },
+        {
+          "level": "warn",
+          "code": "link-escapes-skill",
+          "message": "link '../typescript-best-practices/SKILL.md' points outside the skill directory; it breaks when the skill is installed alone",
+          "file": "/tmp/task5/cursor__plugins/harness/pstack/claude-code/skills/poteto-help/SKILL.md",
+          "line": 86
+        },
+        {
+          "level": "warn",
+          "code": "link-escapes-skill",
+          "message": "link '../unslop/SKILL.md' points outside the skill directory; it breaks when the skill is installed alone",
+          "file": "/tmp/task5/cursor__plugins/harness/pstack/claude-code/skills/poteto-help/SKILL.md",
+          "line": 88
+        },
+        {
+          "level": "warn",
+          "code": "link-escapes-skill",
+          "message": "link '../why/SKILL.md' points outside the skill directory; it breaks when the skill is installed alone",
+          "file": "/tmp/task5/cursor__plugins/harness/pstack/claude-code/skills/poteto-help/SKILL.md",
+          "line": 75
+        },
+        {
+          "level": "warn",
+          "code": "mirror-drift",
+          "message": "SKILL.md differs from pstack/skills/poteto-help (the same skill name in another path); the copies may have drifted apart",
+          "file": "/tmp/task5/cursor__plugins/harness/pstack/claude-code/skills/poteto-help/SKILL.md"
+        }
+      ]
+    },
+    {
+      "subject": "poteto-help",
+      "verdict": "fail",
+      "findings": [
+        {
+          "level": "error",
+          "code": "duplicate-skill",
+          "message": "duplicate skill identity",
+          "file": "/tmp/task5/cursor__plugins/pstack/skills/poteto-help/SKILL.md"
+        },
+        {
+          "level": "warn",
+          "code": "link-escapes-skill",
+          "message": "link '../../README.md' points outside the skill directory; it breaks when the skill is installed alone",
+          "file": "/tmp/task5/cursor__plugins/pstack/skills/poteto-help/SKILL.md",
+          "line": 42
+        },
+        {
+          "level": "warn",
+          "code": "link-escapes-skill",
+          "message": "link '../../docs/guide/01-setup.md' points outside the skill directory; it breaks when the skill is installed alone",
+          "file": "/tmp/task5/cursor__plugins/pstack/skills/poteto-help/SKILL.md",
+          "line": 42
+        },
+        {
+          "level": "warn",
+          "code": "link-escapes-skill",
+          "message": "link '../../docs/guide/02-poteto-mode.md' points outside the skill directory; it breaks when the skill is installed alone",
+          "file": "/tmp/task5/cursor__plugins/pstack/skills/poteto-help/SKILL.md",
+          "line": 52
+        },
+        {
+          "level": "warn",
+          "code": "link-escapes-skill",
+          "message": "link '../../docs/guide/06-verify-and-ship.md' points outside the skill directory; it breaks when the skill is installed alone",
+          "file": "/tmp/task5/cursor__plugins/pstack/skills/poteto-help/SKILL.md",
+          "line": 131
+        },
+        {
+          "level": "warn",
+          "code": "link-escapes-skill",
+          "message": "link '../../docs/guide/07-overnight.md' points outside the skill directory; it breaks when the skill is installed alone",
+          "file": "/tmp/task5/cursor__plugins/pstack/skills/poteto-help/SKILL.md",
+          "line": 147
+        },
+        {
+          "level": "warn",
+          "code": "link-escapes-skill",
+          "message": "link '../../docs/guide/08-principles.md' points outside the skill directory; it breaks when the skill is installed alone",
+          "file": "/tmp/task5/cursor__plugins/pstack/skills/poteto-help/SKILL.md",
+          "line": 135
+        },
+        {
+          "level": "warn",
+          "code": "link-escapes-skill",
+          "message": "link '../../docs/guide/09-make-it-yours.md' points outside the skill directory; it breaks when the skill is installed alone",
+          "file": "/tmp/task5/cursor__plugins/pstack/skills/poteto-help/SKILL.md",
+          "line": 159
+        },
+        {
+          "level": "warn",
+          "code": "link-escapes-skill",
+          "message": "link '../../docs/guide/10-recipes-and-pitfalls.md' points outside the skill directory; it breaks when the skill is installed alone",
+          "file": "/tmp/task5/cursor__plugins/pstack/skills/poteto-help/SKILL.md",
+          "line": 150
+        },
+        {
+          "level": "warn",
+          "code": "link-escapes-skill",
+          "message": "link '../../docs/harness/claude-code.md' points outside the skill directory; it breaks when the skill is installed alone",
+          "file": "/tmp/task5/cursor__plugins/pstack/skills/poteto-help/SKILL.md",
+          "line": 46
+        },
+        {
+          "level": "warn",
+          "code": "link-escapes-skill",
+          "message": "link '../architect/SKILL.md' points outside the skill directory; it breaks when the skill is installed alone",
+          "file": "/tmp/task5/cursor__plugins/pstack/skills/poteto-help/SKILL.md",
+          "line": 79
+        },
+        {
+          "level": "warn",
+          "code": "link-escapes-skill",
+          "message": "link '../arena/SKILL.md' points outside the skill directory; it breaks when the skill is installed alone",
+          "file": "/tmp/task5/cursor__plugins/pstack/skills/poteto-help/SKILL.md",
+          "line": 80
+        },
+        {
+          "level": "warn",
+          "code": "link-escapes-skill",
+          "message": "link '../automate-me/SKILL.md' points outside the skill directory; it breaks when the skill is installed alone",
+          "file": "/tmp/task5/cursor__plugins/pstack/skills/poteto-help/SKILL.md",
+          "line": 98
+        },
+        {
+          "level": "warn",
+          "code": "link-escapes-skill",
+          "message": "link '../benchmark-checklist/SKILL.md' points outside the skill directory; it breaks when the skill is installed alone",
+          "file": "/tmp/task5/cursor__plugins/pstack/skills/poteto-help/SKILL.md",
+          "line": 94
+        },
+        {
+          "level": "warn",
+          "code": "link-escapes-skill",
+          "message": "link '../blast-radius/SKILL.md' points outside the skill directory; it breaks when the skill is installed alone",
+          "file": "/tmp/task5/cursor__plugins/pstack/skills/poteto-help/SKILL.md",
+          "line": 78
+        },
+        {
+          "level": "warn",
+          "code": "link-escapes-skill",
+          "message": "link '../bro/SKILL.md' points outside the skill directory; it breaks when the skill is installed alone",
+          "file": "/tmp/task5/cursor__plugins/pstack/skills/poteto-help/SKILL.md",
+          "line": 88
+        },
+        {
+          "level": "warn",
+          "code": "link-escapes-skill",
+          "message": "link '../correct/SKILL.md' points outside the skill directory; it breaks when the skill is installed alone",
+          "file": "/tmp/task5/cursor__plugins/pstack/skills/poteto-help/SKILL.md",
+          "line": 100
+        },
+        {
+          "level": "warn",
+          "code": "link-escapes-skill",
+          "message": "link '../create-formal-verification-skill/SKILL.md' points outside the skill directory; it breaks when the skill is installed alone",
+          "file": "/tmp/task5/cursor__plugins/pstack/skills/poteto-help/SKILL.md",
+          "line": 91
+        },
+        {
+          "level": "warn",
+          "code": "link-escapes-skill",
+          "message": "link '../create-verification-skill/SKILL.md' points outside the skill directory; it breaks when the skill is installed alone",
+          "file": "/tmp/task5/cursor__plugins/pstack/skills/poteto-help/SKILL.md",
+          "line": 89
+        },
+        {
+          "level": "warn",
+          "code": "link-escapes-skill",
+          "message": "link '../figure-it-out/SKILL.md' points outside the skill directory; it breaks when the skill is installed alone",
+          "file": "/tmp/task5/cursor__plugins/pstack/skills/poteto-help/SKILL.md",
+          "line": 95
+        },
+        {
+          "level": "warn",
+          "code": "link-escapes-skill",
+          "message": "link '../how/SKILL.md' points outside the skill directory; it breaks when the skill is installed alone",
+          "file": "/tmp/task5/cursor__plugins/pstack/skills/poteto-help/SKILL.md",
+          "line": 72
+        },
+        {
+          "level": "warn",
+          "code": "link-escapes-skill",
+          "message": "link '../in-your-own-words/SKILL.md' points outside the skill directory; it breaks when the skill is installed alone",
+          "file": "/tmp/task5/cursor__plugins/pstack/skills/poteto-help/SKILL.md",
+          "line": 69
+        },
+        {
+          "level": "warn",
+          "code": "link-escapes-skill",
+          "message": "link '../interrogate/SKILL.md' points outside the skill directory; it breaks when the skill is installed alone",
+          "file": "/tmp/task5/cursor__plugins/pstack/skills/poteto-help/SKILL.md",
+          "line": 82
+        },
+        {
+          "level": "warn",
+          "code": "link-escapes-skill",
+          "message": "link '../ketchup-video/SKILL.md' points outside the skill directory; it breaks when the skill is installed alone",
+          "file": "/tmp/task5/cursor__plugins/pstack/skills/poteto-help/SKILL.md",
+          "line": 77
+        },
+        {
+          "level": "warn",
+          "code": "link-escapes-skill",
+          "message": "link '../ketchup/SKILL.md' points outside the skill directory; it breaks when the skill is installed alone",
+          "file": "/tmp/task5/cursor__plugins/pstack/skills/poteto-help/SKILL.md",
+          "line": 76
+        },
+        {
+          "level": "warn",
+          "code": "link-escapes-skill",
+          "message": "link '../maintain-formal-verification-skill/SKILL.md' points outside the skill directory; it breaks when the skill is installed alone",
+          "file": "/tmp/task5/cursor__plugins/pstack/skills/poteto-help/SKILL.md",
+          "line": 92
+        },
+        {
+          "level": "warn",
+          "code": "link-escapes-skill",
+          "message": "link '../maintain-verification-skill/SKILL.md' points outside the skill directory; it breaks when the skill is installed alone",
+          "file": "/tmp/task5/cursor__plugins/pstack/skills/poteto-help/SKILL.md",
+          "line": 90
+        },
+        {
+          "level": "warn",
+          "code": "link-escapes-skill",
+          "message": "link '../make-bot-ui/SKILL.md' points outside the skill directory; it breaks when the skill is installed alone",
+          "file": "/tmp/task5/cursor__plugins/pstack/skills/poteto-help/SKILL.md",
+          "line": 101
+        },
+        {
+          "level": "warn",
+          "code": "link-escapes-skill",
+          "message": "link '../no-comments/SKILL.md' points outside the skill directory; it breaks when the skill is installed alone",
+          "file": "/tmp/task5/cursor__plugins/pstack/skills/poteto-help/SKILL.md",
+          "line": 85
+        },
+        {
+          "level": "warn",
+          "code": "link-escapes-skill",
+          "message": "link '../poteto-mode/SKILL.md' points outside the skill directory; it breaks when the skill is installed alone",
+          "file": "/tmp/task5/cursor__plugins/pstack/skills/poteto-help/SKILL.md",
+          "line": 11
+        },
+        {
+          "level": "warn",
+          "code": "link-escapes-skill",
+          "message": "link '../poteto-mode/playbooks/multi-phase-plan.md' points outside the skill directory; it breaks when the skill is installed alone",
+          "file": "/tmp/task5/cursor__plugins/pstack/skills/poteto-help/SKILL.md",
+          "line": 133
+        },
+        {
+          "level": "warn",
+          "code": "link-escapes-skill",
+          "message": "link '../recall/SKILL.md' points outside the skill directory; it breaks when the skill is installed alone",
+          "file": "/tmp/task5/cursor__plugins/pstack/skills/poteto-help/SKILL.md",
+          "line": 75
+        },
+        {
+          "level": "warn",
+          "code": "link-escapes-skill",
+          "message": "link '../reflect/SKILL.md' points outside the skill directory; it breaks when the skill is installed alone",
+          "file": "/tmp/task5/cursor__plugins/pstack/skills/poteto-help/SKILL.md",
+          "line": 99
+        },
+        {
+          "level": "warn",
+          "code": "link-escapes-skill",
+          "message": "link '../reframe/SKILL.md' points outside the skill directory; it breaks when the skill is installed alone",
+          "file": "/tmp/task5/cursor__plugins/pstack/skills/poteto-help/SKILL.md",
+          "line": 71
+        },
+        {
+          "level": "warn",
+          "code": "link-escapes-skill",
+          "message": "link '../setup-pstack/SKILL.md' points outside the skill directory; it breaks when the skill is installed alone",
+          "file": "/tmp/task5/cursor__plugins/pstack/skills/poteto-help/SKILL.md",
+          "line": 39
+        },
+        {
+          "level": "warn",
+          "code": "link-escapes-skill",
+          "message": "link '../sharpen/SKILL.md' points outside the skill directory; it breaks when the skill is installed alone",
+          "file": "/tmp/task5/cursor__plugins/pstack/skills/poteto-help/SKILL.md",
+          "line": 70
+        },
+        {
+          "level": "warn",
+          "code": "link-escapes-skill",
+          "message": "link '../show-me-your-work/SKILL.md' points outside the skill directory; it breaks when the skill is installed alone",
+          "file": "/tmp/task5/cursor__plugins/pstack/skills/poteto-help/SKILL.md",
+          "line": 96
+        },
+        {
+          "level": "warn",
+          "code": "link-escapes-skill",
+          "message": "link '../statechart/SKILL.md' points outside the skill directory; it breaks when the skill is installed alone",
+          "file": "/tmp/task5/cursor__plugins/pstack/skills/poteto-help/SKILL.md",
+          "line": 93
+        },
+        {
+          "level": "warn",
+          "code": "link-escapes-skill",
+          "message": "link '../swarm/SKILL.md' points outside the skill directory; it breaks when the skill is installed alone",
+          "file": "/tmp/task5/cursor__plugins/pstack/skills/poteto-help/SKILL.md",
+          "line": 81
+        },
+        {
+          "level": "warn",
+          "code": "link-escapes-skill",
+          "message": "link '../tdd/SKILL.md' points outside the skill directory; it breaks when the skill is installed alone",
+          "file": "/tmp/task5/cursor__plugins/pstack/skills/poteto-help/SKILL.md",
+          "line": 83
+        },
+        {
+          "level": "warn",
+          "code": "link-escapes-skill",
+          "message": "link '../teach/SKILL.md' points outside the skill directory; it breaks when the skill is installed alone",
+          "file": "/tmp/task5/cursor__plugins/pstack/skills/poteto-help/SKILL.md",
+          "line": 74
+        },
+        {
+          "level": "warn",
+          "code": "link-escapes-skill",
+          "message": "link '../technical-writing/SKILL.md' points outside the skill directory; it breaks when the skill is installed alone",
+          "file": "/tmp/task5/cursor__plugins/pstack/skills/poteto-help/SKILL.md",
+          "line": 87
+        },
+        {
+          "level": "warn",
+          "code": "link-escapes-skill",
+          "message": "link '../typescript-best-practices/SKILL.md' points outside the skill directory; it breaks when the skill is installed alone",
+          "file": "/tmp/task5/cursor__plugins/pstack/skills/poteto-help/SKILL.md",
+          "line": 84
+        },
+        {
+          "level": "warn",
+          "code": "link-escapes-skill",
+          "message": "link '../unslop/SKILL.md' points outside the skill directory; it breaks when the skill is installed alone",
+          "file": "/tmp/task5/cursor__plugins/pstack/skills/poteto-help/SKILL.md",
+          "line": 86
+        },
+        {
+          "level": "warn",
+          "code": "link-escapes-skill",
+          "message": "link '../why/SKILL.md' points outside the skill directory; it breaks when the skill is installed alone",
+          "file": "/tmp/task5/cursor__plugins/pstack/skills/poteto-help/SKILL.md",
+          "line": 73
+        },
+        {
+          "level": "warn",
+          "code": "mirror-drift",
+          "message": "SKILL.md differs from harness/pstack/claude-code/skills/poteto-help (the same skill name in another path); the copies may have drifted apart",
+          "file": "/tmp/task5/cursor__plugins/pstack/skills/poteto-help/SKILL.md"
+        }
+      ]
+    },
+    {
+      "subject": "poteto-mode",
+      "verdict": "pass",
+      "findings": [
+        {
+          "level": "warn",
+          "code": "bundle-file-unreferenced",
+          "message": "8 of 33 bundled scripts and documents are never named in SKILL.md or a document it names (scripts/bootstrap.ts, scripts/watch-pr/cli.ts, scripts/watch-pr/fakes.test-helper.ts, ...); no document names them. Name each one where it is used, or remove it",
+          "file": "/tmp/task5/cursor__plugins/harness/pstack/claude-code/skills/poteto-mode/SKILL.md"
+        },
+        {
+          "level": "note",
+          "code": "frontmatter-unknown-key",
+          "message": "frontmatter keys 'color', 'icon' are outside the Agent Skills spec and Claude Code conventions. These keys may be read by another harness or may be typos; remove or rename any that are typos.",
+          "file": "/tmp/task5/cursor__plugins/harness/pstack/claude-code/skills/poteto-mode/SKILL.md"
+        },
+        {
+          "level": "warn",
+          "code": "link-escapes-skill",
+          "message": "link '../../docs/harness/claude-code.md' points outside the skill directory; it breaks when the skill is installed alone",
+          "file": "/tmp/task5/cursor__plugins/harness/pstack/claude-code/skills/poteto-mode/SKILL.md",
+          "line": 11
+        },
+        {
+          "level": "warn",
+          "code": "mirror-drift",
+          "message": "SKILL.md differs from pstack/skills/poteto-mode (the same skill name in another path); the copies may have drifted apart",
+          "file": "/tmp/task5/cursor__plugins/harness/pstack/claude-code/skills/poteto-mode/SKILL.md"
+        }
+      ]
+    },
+    {
+      "subject": "poteto-mode",
+      "verdict": "fail",
+      "findings": [
+        {
+          "level": "warn",
+          "code": "bundle-file-unreferenced",
+          "message": "8 of 33 bundled scripts and documents are never named in SKILL.md or a document it names (scripts/bootstrap.ts, scripts/watch-pr/cli.ts, scripts/watch-pr/fakes.test-helper.ts, ...); no document names them. Name each one where it is used, or remove it",
+          "file": "/tmp/task5/cursor__plugins/pstack/skills/poteto-mode/SKILL.md"
+        },
+        {
+          "level": "error",
+          "code": "duplicate-skill",
+          "message": "duplicate skill identity",
+          "file": "/tmp/task5/cursor__plugins/pstack/skills/poteto-mode/SKILL.md"
+        },
+        {
+          "level": "note",
+          "code": "frontmatter-unknown-key",
+          "message": "frontmatter keys 'color', 'icon' are outside the Agent Skills spec and Claude Code conventions. These keys may be read by another harness or may be typos; remove or rename any that are typos.",
+          "file": "/tmp/task5/cursor__plugins/pstack/skills/poteto-mode/SKILL.md"
+        },
+        {
+          "level": "warn",
+          "code": "mirror-drift",
+          "message": "SKILL.md differs from harness/pstack/claude-code/skills/poteto-mode (the same skill name in another path); the copies may have drifted apart",
+          "file": "/tmp/task5/cursor__plugins/pstack/skills/poteto-mode/SKILL.md"
+        }
+      ]
+    },
+    {
+      "subject": "pr-review-canvas",
+      "verdict": "pass",
+      "findings": []
+    },
+    {
+      "subject": "pr-review-canvas",
+      "verdict": "fail",
+      "findings": [
+        {
+          "level": "error",
+          "code": "duplicate-skill",
+          "message": "duplicate skill identity",
+          "file": "/tmp/task5/cursor__plugins/pr-review-canvas/skills/pr-review-canvas/SKILL.md"
+        }
+      ]
+    },
+    {
+      "subject": "principle-attack-the-premise",
+      "verdict": "pass",
+      "findings": [
+        {
+          "level": "warn",
+          "code": "duplicate",
+          "message": "SKILL.md is identical to pstack/skills/principle-attack-the-premise; the same skill is counted twice",
+          "file": "/tmp/task5/cursor__plugins/harness/pstack/claude-code/skills/principle-attack-the-premise/SKILL.md"
+        }
+      ]
+    },
+    {
+      "subject": "principle-attack-the-premise",
+      "verdict": "fail",
+      "findings": [
+        {
+          "level": "error",
+          "code": "duplicate-skill",
+          "message": "duplicate skill identity",
+          "file": "/tmp/task5/cursor__plugins/pstack/skills/principle-attack-the-premise/SKILL.md"
+        }
+      ]
+    },
+    {
+      "subject": "principle-boundary-discipline",
+      "verdict": "pass",
+      "findings": [
+        {
+          "level": "warn",
+          "code": "duplicate",
+          "message": "SKILL.md is identical to pstack/skills/principle-boundary-discipline; the same skill is counted twice",
+          "file": "/tmp/task5/cursor__plugins/harness/pstack/claude-code/skills/principle-boundary-discipline/SKILL.md"
+        }
+      ]
+    },
+    {
+      "subject": "principle-boundary-discipline",
+      "verdict": "fail",
+      "findings": [
+        {
+          "level": "error",
+          "code": "duplicate-skill",
+          "message": "duplicate skill identity",
+          "file": "/tmp/task5/cursor__plugins/pstack/skills/principle-boundary-discipline/SKILL.md"
+        }
+      ]
+    },
+    {
+      "subject": "principle-build-the-lever",
+      "verdict": "pass",
+      "findings": [
+        {
+          "level": "warn",
+          "code": "duplicate",
+          "message": "SKILL.md is identical to pstack/skills/principle-build-the-lever; the same skill is counted twice",
+          "file": "/tmp/task5/cursor__plugins/harness/pstack/claude-code/skills/principle-build-the-lever/SKILL.md"
+        }
+      ]
+    },
+    {
+      "subject": "principle-build-the-lever",
+      "verdict": "fail",
+      "findings": [
+        {
+          "level": "error",
+          "code": "duplicate-skill",
+          "message": "duplicate skill identity",
+          "file": "/tmp/task5/cursor__plugins/pstack/skills/principle-build-the-lever/SKILL.md"
+        }
+      ]
+    },
+    {
+      "subject": "principle-encode-lessons-in-structure",
+      "verdict": "pass",
+      "findings": [
+        {
+          "level": "warn",
+          "code": "duplicate",
+          "message": "SKILL.md is identical to pstack/skills/principle-encode-lessons-in-structure; the same skill is counted twice",
+          "file": "/tmp/task5/cursor__plugins/harness/pstack/claude-code/skills/principle-encode-lessons-in-structure/SKILL.md"
+        }
+      ]
+    },
+    {
+      "subject": "principle-encode-lessons-in-structure",
+      "verdict": "fail",
+      "findings": [
+        {
+          "level": "error",
+          "code": "duplicate-skill",
+          "message": "duplicate skill identity",
+          "file": "/tmp/task5/cursor__plugins/pstack/skills/principle-encode-lessons-in-structure/SKILL.md"
+        }
+      ]
+    },
+    {
+      "subject": "principle-exhaust-the-design-space",
+      "verdict": "pass",
+      "findings": [
+        {
+          "level": "warn",
+          "code": "duplicate",
+          "message": "SKILL.md is identical to pstack/skills/principle-exhaust-the-design-space; the same skill is counted twice",
+          "file": "/tmp/task5/cursor__plugins/harness/pstack/claude-code/skills/principle-exhaust-the-design-space/SKILL.md"
+        }
+      ]
+    },
+    {
+      "subject": "principle-exhaust-the-design-space",
+      "verdict": "fail",
+      "findings": [
+        {
+          "level": "error",
+          "code": "duplicate-skill",
+          "message": "duplicate skill identity",
+          "file": "/tmp/task5/cursor__plugins/pstack/skills/principle-exhaust-the-design-space/SKILL.md"
+        }
+      ]
+    },
+    {
+      "subject": "principle-experience-first",
+      "verdict": "pass",
+      "findings": [
+        {
+          "level": "warn",
+          "code": "duplicate",
+          "message": "SKILL.md is identical to pstack/skills/principle-experience-first; the same skill is counted twice",
+          "file": "/tmp/task5/cursor__plugins/harness/pstack/claude-code/skills/principle-experience-first/SKILL.md"
+        }
+      ]
+    },
+    {
+      "subject": "principle-experience-first",
+      "verdict": "fail",
+      "findings": [
+        {
+          "level": "error",
+          "code": "duplicate-skill",
+          "message": "duplicate skill identity",
+          "file": "/tmp/task5/cursor__plugins/pstack/skills/principle-experience-first/SKILL.md"
+        }
+      ]
+    },
+    {
+      "subject": "principle-explain-the-number",
+      "verdict": "pass",
+      "findings": [
+        {
+          "level": "warn",
+          "code": "duplicate",
+          "message": "SKILL.md is identical to pstack/skills/principle-explain-the-number; the same skill is counted twice",
+          "file": "/tmp/task5/cursor__plugins/harness/pstack/claude-code/skills/principle-explain-the-number/SKILL.md"
+        },
+        {
+          "level": "warn",
+          "code": "link-escapes-skill",
+          "message": "link '../benchmark-checklist/SKILL.md' points outside the skill directory; it breaks when the skill is installed alone",
+          "file": "/tmp/task5/cursor__plugins/harness/pstack/claude-code/skills/principle-explain-the-number/SKILL.md",
+          "line": 14
+        }
+      ]
+    },
+    {
+      "subject": "principle-explain-the-number",
+      "verdict": "fail",
+      "findings": [
+        {
+          "level": "error",
+          "code": "duplicate-skill",
+          "message": "duplicate skill identity",
+          "file": "/tmp/task5/cursor__plugins/pstack/skills/principle-explain-the-number/SKILL.md"
+        },
+        {
+          "level": "warn",
+          "code": "link-escapes-skill",
+          "message": "link '../benchmark-checklist/SKILL.md' points outside the skill directory; it breaks when the skill is installed alone",
+          "file": "/tmp/task5/cursor__plugins/pstack/skills/principle-explain-the-number/SKILL.md",
+          "line": 14
+        }
+      ]
+    },
+    {
+      "subject": "principle-fix-root-causes",
+      "verdict": "pass",
+      "findings": [
+        {
+          "level": "warn",
+          "code": "duplicate",
+          "message": "SKILL.md is identical to pstack/skills/principle-fix-root-causes; the same skill is counted twice",
+          "file": "/tmp/task5/cursor__plugins/harness/pstack/claude-code/skills/principle-fix-root-causes/SKILL.md"
+        }
+      ]
+    },
+    {
+      "subject": "principle-fix-root-causes",
+      "verdict": "fail",
+      "findings": [
+        {
+          "level": "error",
+          "code": "duplicate-skill",
+          "message": "duplicate skill identity",
+          "file": "/tmp/task5/cursor__plugins/pstack/skills/principle-fix-root-causes/SKILL.md"
+        }
+      ]
+    },
+    {
+      "subject": "principle-foundational-thinking",
+      "verdict": "pass",
+      "findings": [
+        {
+          "level": "warn",
+          "code": "duplicate",
+          "message": "SKILL.md is identical to pstack/skills/principle-foundational-thinking; the same skill is counted twice",
+          "file": "/tmp/task5/cursor__plugins/harness/pstack/claude-code/skills/principle-foundational-thinking/SKILL.md"
+        }
+      ]
+    },
+    {
+      "subject": "principle-foundational-thinking",
+      "verdict": "fail",
+      "findings": [
+        {
+          "level": "error",
+          "code": "duplicate-skill",
+          "message": "duplicate skill identity",
+          "file": "/tmp/task5/cursor__plugins/pstack/skills/principle-foundational-thinking/SKILL.md"
+        }
+      ]
+    },
+    {
+      "subject": "principle-guard-the-context-window",
+      "verdict": "pass",
+      "findings": [
+        {
+          "level": "warn",
+          "code": "duplicate",
+          "message": "SKILL.md is identical to pstack/skills/principle-guard-the-context-window; the same skill is counted twice",
+          "file": "/tmp/task5/cursor__plugins/harness/pstack/claude-code/skills/principle-guard-the-context-window/SKILL.md"
+        }
+      ]
+    },
+    {
+      "subject": "principle-guard-the-context-window",
+      "verdict": "fail",
+      "findings": [
+        {
+          "level": "error",
+          "code": "duplicate-skill",
+          "message": "duplicate skill identity",
+          "file": "/tmp/task5/cursor__plugins/pstack/skills/principle-guard-the-context-window/SKILL.md"
+        }
+      ]
+    },
+    {
+      "subject": "principle-laziness-protocol",
+      "verdict": "pass",
+      "findings": [
+        {
+          "level": "warn",
+          "code": "duplicate",
+          "message": "SKILL.md is identical to pstack/skills/principle-laziness-protocol; the same skill is counted twice",
+          "file": "/tmp/task5/cursor__plugins/harness/pstack/claude-code/skills/principle-laziness-protocol/SKILL.md"
+        }
+      ]
+    },
+    {
+      "subject": "principle-laziness-protocol",
+      "verdict": "fail",
+      "findings": [
+        {
+          "level": "error",
+          "code": "duplicate-skill",
+          "message": "duplicate skill identity",
+          "file": "/tmp/task5/cursor__plugins/pstack/skills/principle-laziness-protocol/SKILL.md"
+        }
+      ]
+    },
+    {
+      "subject": "principle-make-operations-idempotent",
+      "verdict": "pass",
+      "findings": [
+        {
+          "level": "warn",
+          "code": "duplicate",
+          "message": "SKILL.md is identical to pstack/skills/principle-make-operations-idempotent; the same skill is counted twice",
+          "file": "/tmp/task5/cursor__plugins/harness/pstack/claude-code/skills/principle-make-operations-idempotent/SKILL.md"
+        }
+      ]
+    },
+    {
+      "subject": "principle-make-operations-idempotent",
+      "verdict": "fail",
+      "findings": [
+        {
+          "level": "error",
+          "code": "duplicate-skill",
+          "message": "duplicate skill identity",
+          "file": "/tmp/task5/cursor__plugins/pstack/skills/principle-make-operations-idempotent/SKILL.md"
+        }
+      ]
+    },
+    {
+      "subject": "principle-migrate-callers-then-delete-legacy-apis",
+      "verdict": "pass",
+      "findings": [
+        {
+          "level": "warn",
+          "code": "duplicate",
+          "message": "SKILL.md is identical to pstack/skills/principle-migrate-callers-then-delete-legacy-apis; the same skill is counted twice",
+          "file": "/tmp/task5/cursor__plugins/harness/pstack/claude-code/skills/principle-migrate-callers-then-delete-legacy-apis/SKILL.md"
+        }
+      ]
+    },
+    {
+      "subject": "principle-migrate-callers-then-delete-legacy-apis",
+      "verdict": "fail",
+      "findings": [
+        {
+          "level": "error",
+          "code": "duplicate-skill",
+          "message": "duplicate skill identity",
+          "file": "/tmp/task5/cursor__plugins/pstack/skills/principle-migrate-callers-then-delete-legacy-apis/SKILL.md"
+        }
+      ]
+    },
+    {
+      "subject": "principle-minimize-reader-load",
+      "verdict": "pass",
+      "findings": [
+        {
+          "level": "warn",
+          "code": "duplicate",
+          "message": "SKILL.md is identical to pstack/skills/principle-minimize-reader-load; the same skill is counted twice",
+          "file": "/tmp/task5/cursor__plugins/harness/pstack/claude-code/skills/principle-minimize-reader-load/SKILL.md"
+        }
+      ]
+    },
+    {
+      "subject": "principle-minimize-reader-load",
+      "verdict": "fail",
+      "findings": [
+        {
+          "level": "error",
+          "code": "duplicate-skill",
+          "message": "duplicate skill identity",
+          "file": "/tmp/task5/cursor__plugins/pstack/skills/principle-minimize-reader-load/SKILL.md"
+        }
+      ]
+    },
+    {
+      "subject": "principle-model-the-domain",
+      "verdict": "pass",
+      "findings": [
+        {
+          "level": "warn",
+          "code": "duplicate",
+          "message": "SKILL.md is identical to pstack/skills/principle-model-the-domain; the same skill is counted twice",
+          "file": "/tmp/task5/cursor__plugins/harness/pstack/claude-code/skills/principle-model-the-domain/SKILL.md"
+        }
+      ]
+    },
+    {
+      "subject": "principle-model-the-domain",
+      "verdict": "fail",
+      "findings": [
+        {
+          "level": "error",
+          "code": "duplicate-skill",
+          "message": "duplicate skill identity",
+          "file": "/tmp/task5/cursor__plugins/pstack/skills/principle-model-the-domain/SKILL.md"
+        }
+      ]
+    },
+    {
+      "subject": "principle-never-block-on-the-human",
+      "verdict": "pass",
+      "findings": [
+        {
+          "level": "warn",
+          "code": "duplicate",
+          "message": "SKILL.md is identical to pstack/skills/principle-never-block-on-the-human; the same skill is counted twice",
+          "file": "/tmp/task5/cursor__plugins/harness/pstack/claude-code/skills/principle-never-block-on-the-human/SKILL.md"
+        }
+      ]
+    },
+    {
+      "subject": "principle-never-block-on-the-human",
+      "verdict": "fail",
+      "findings": [
+        {
+          "level": "error",
+          "code": "duplicate-skill",
+          "message": "duplicate skill identity",
+          "file": "/tmp/task5/cursor__plugins/pstack/skills/principle-never-block-on-the-human/SKILL.md"
+        }
+      ]
+    },
+    {
+      "subject": "principle-outcome-oriented-execution",
+      "verdict": "pass",
+      "findings": [
+        {
+          "level": "warn",
+          "code": "duplicate",
+          "message": "SKILL.md is identical to pstack/skills/principle-outcome-oriented-execution; the same skill is counted twice",
+          "file": "/tmp/task5/cursor__plugins/harness/pstack/claude-code/skills/principle-outcome-oriented-execution/SKILL.md"
+        }
+      ]
+    },
+    {
+      "subject": "principle-outcome-oriented-execution",
+      "verdict": "fail",
+      "findings": [
+        {
+          "level": "error",
+          "code": "duplicate-skill",
+          "message": "duplicate skill identity",
+          "file": "/tmp/task5/cursor__plugins/pstack/skills/principle-outcome-oriented-execution/SKILL.md"
+        }
+      ]
+    },
+    {
+      "subject": "principle-prove-it-works",
+      "verdict": "pass",
+      "findings": [
+        {
+          "level": "warn",
+          "code": "duplicate",
+          "message": "SKILL.md is identical to pstack/skills/principle-prove-it-works; the same skill is counted twice",
+          "file": "/tmp/task5/cursor__plugins/harness/pstack/claude-code/skills/principle-prove-it-works/SKILL.md"
+        }
+      ]
+    },
+    {
+      "subject": "principle-prove-it-works",
+      "verdict": "fail",
+      "findings": [
+        {
+          "level": "error",
+          "code": "duplicate-skill",
+          "message": "duplicate skill identity",
+          "file": "/tmp/task5/cursor__plugins/pstack/skills/principle-prove-it-works/SKILL.md"
+        }
+      ]
+    },
+    {
+      "subject": "principle-redesign-from-first-principles",
+      "verdict": "pass",
+      "findings": [
+        {
+          "level": "warn",
+          "code": "duplicate",
+          "message": "SKILL.md is identical to pstack/skills/principle-redesign-from-first-principles; the same skill is counted twice",
+          "file": "/tmp/task5/cursor__plugins/harness/pstack/claude-code/skills/principle-redesign-from-first-principles/SKILL.md"
+        }
+      ]
+    },
+    {
+      "subject": "principle-redesign-from-first-principles",
+      "verdict": "fail",
+      "findings": [
+        {
+          "level": "error",
+          "code": "duplicate-skill",
+          "message": "duplicate skill identity",
+          "file": "/tmp/task5/cursor__plugins/pstack/skills/principle-redesign-from-first-principles/SKILL.md"
+        }
+      ]
+    },
+    {
+      "subject": "principle-separate-before-serializing-shared-state",
+      "verdict": "pass",
+      "findings": [
+        {
+          "level": "warn",
+          "code": "duplicate",
+          "message": "SKILL.md is identical to pstack/skills/principle-separate-before-serializing-shared-state; the same skill is counted twice",
+          "file": "/tmp/task5/cursor__plugins/harness/pstack/claude-code/skills/principle-separate-before-serializing-shared-state/SKILL.md"
+        }
+      ]
+    },
+    {
+      "subject": "principle-separate-before-serializing-shared-state",
+      "verdict": "fail",
+      "findings": [
+        {
+          "level": "error",
+          "code": "duplicate-skill",
+          "message": "duplicate skill identity",
+          "file": "/tmp/task5/cursor__plugins/pstack/skills/principle-separate-before-serializing-shared-state/SKILL.md"
+        }
+      ]
+    },
+    {
+      "subject": "principle-sequence-verifiable-units",
+      "verdict": "pass",
+      "findings": [
+        {
+          "level": "warn",
+          "code": "duplicate",
+          "message": "SKILL.md is identical to pstack/skills/principle-sequence-verifiable-units; the same skill is counted twice",
+          "file": "/tmp/task5/cursor__plugins/harness/pstack/claude-code/skills/principle-sequence-verifiable-units/SKILL.md"
+        }
+      ]
+    },
+    {
+      "subject": "principle-sequence-verifiable-units",
+      "verdict": "fail",
+      "findings": [
+        {
+          "level": "error",
+          "code": "duplicate-skill",
+          "message": "duplicate skill identity",
+          "file": "/tmp/task5/cursor__plugins/pstack/skills/principle-sequence-verifiable-units/SKILL.md"
+        }
+      ]
+    },
+    {
+      "subject": "principle-subtract-before-you-add",
+      "verdict": "pass",
+      "findings": [
+        {
+          "level": "warn",
+          "code": "duplicate",
+          "message": "SKILL.md is identical to pstack/skills/principle-subtract-before-you-add; the same skill is counted twice",
+          "file": "/tmp/task5/cursor__plugins/harness/pstack/claude-code/skills/principle-subtract-before-you-add/SKILL.md"
+        }
+      ]
+    },
+    {
+      "subject": "principle-subtract-before-you-add",
+      "verdict": "fail",
+      "findings": [
+        {
+          "level": "error",
+          "code": "duplicate-skill",
+          "message": "duplicate skill identity",
+          "file": "/tmp/task5/cursor__plugins/pstack/skills/principle-subtract-before-you-add/SKILL.md"
+        }
+      ]
+    },
+    {
+      "subject": "principle-test-behavior-not-implementation",
+      "verdict": "pass",
+      "findings": [
+        {
+          "level": "warn",
+          "code": "duplicate",
+          "message": "SKILL.md is identical to pstack/skills/principle-test-behavior-not-implementation; the same skill is counted twice",
+          "file": "/tmp/task5/cursor__plugins/harness/pstack/claude-code/skills/principle-test-behavior-not-implementation/SKILL.md"
+        }
+      ]
+    },
+    {
+      "subject": "principle-test-behavior-not-implementation",
+      "verdict": "fail",
+      "findings": [
+        {
+          "level": "error",
+          "code": "duplicate-skill",
+          "message": "duplicate skill identity",
+          "file": "/tmp/task5/cursor__plugins/pstack/skills/principle-test-behavior-not-implementation/SKILL.md"
+        }
+      ]
+    },
+    {
+      "subject": "principle-the-algorithm",
+      "verdict": "pass",
+      "findings": []
+    },
+    {
+      "subject": "principle-type-system-discipline",
+      "verdict": "pass",
+      "findings": [
+        {
+          "level": "warn",
+          "code": "link-escapes-skill",
+          "message": "link '../../docs/harness/claude-code.md' points outside the skill directory; it breaks when the skill is installed alone",
+          "file": "/tmp/task5/cursor__plugins/harness/pstack/claude-code/skills/principle-type-system-discipline/SKILL.md",
+          "line": 9
+        },
+        {
+          "level": "warn",
+          "code": "mirror-drift",
+          "message": "SKILL.md differs from pstack/skills/principle-type-system-discipline (the same skill name in another path); the copies may have drifted apart",
+          "file": "/tmp/task5/cursor__plugins/harness/pstack/claude-code/skills/principle-type-system-discipline/SKILL.md"
+        }
+      ]
+    },
+    {
+      "subject": "principle-type-system-discipline",
+      "verdict": "fail",
+      "findings": [
+        {
+          "level": "error",
+          "code": "duplicate-skill",
+          "message": "duplicate skill identity",
+          "file": "/tmp/task5/cursor__plugins/pstack/skills/principle-type-system-discipline/SKILL.md"
+        },
+        {
+          "level": "warn",
+          "code": "mirror-drift",
+          "message": "SKILL.md differs from harness/pstack/claude-code/skills/principle-type-system-discipline (the same skill name in another path); the copies may have drifted apart",
+          "file": "/tmp/task5/cursor__plugins/pstack/skills/principle-type-system-discipline/SKILL.md"
+        }
+      ]
+    },
+    {
+      "subject": "ralph-loop",
+      "verdict": "pass",
+      "findings": []
+    },
+    {
+      "subject": "ralph-loop-help",
+      "verdict": "pass",
+      "findings": []
+    },
+    {
+      "subject": "recall",
+      "verdict": "pass",
+      "findings": [
+        {
+          "level": "warn",
+          "code": "link-escapes-skill",
+          "message": "link '../../docs/harness/claude-code.md' points outside the skill directory; it breaks when the skill is installed alone",
+          "file": "/tmp/task5/cursor__plugins/harness/pstack/claude-code/skills/recall/SKILL.md",
+          "line": 9
+        },
+        {
+          "level": "warn",
+          "code": "mirror-drift",
+          "message": "SKILL.md differs from pstack/skills/recall (the same skill name in another path); the copies may have drifted apart",
+          "file": "/tmp/task5/cursor__plugins/harness/pstack/claude-code/skills/recall/SKILL.md"
+        }
+      ]
+    },
+    {
+      "subject": "recall",
+      "verdict": "fail",
+      "findings": [
+        {
+          "level": "error",
+          "code": "duplicate-skill",
+          "message": "duplicate skill identity",
+          "file": "/tmp/task5/cursor__plugins/pstack/skills/recall/SKILL.md"
+        },
+        {
+          "level": "warn",
+          "code": "mirror-drift",
+          "message": "SKILL.md differs from harness/pstack/claude-code/skills/recall (the same skill name in another path); the copies may have drifted apart",
+          "file": "/tmp/task5/cursor__plugins/pstack/skills/recall/SKILL.md"
+        }
+      ]
+    },
+    {
+      "subject": "reflect",
+      "verdict": "pass",
+      "findings": [
+        {
+          "level": "warn",
+          "code": "link-escapes-skill",
+          "message": "link '../../docs/harness/claude-code.md' points outside the skill directory; it breaks when the skill is installed alone",
+          "file": "/tmp/task5/cursor__plugins/harness/pstack/claude-code/skills/reflect/SKILL.md",
+          "line": 9
+        },
+        {
+          "level": "warn",
+          "code": "mirror-drift",
+          "message": "SKILL.md differs from pstack/skills/reflect (the same skill name in another path); the copies may have drifted apart",
+          "file": "/tmp/task5/cursor__plugins/harness/pstack/claude-code/skills/reflect/SKILL.md"
+        }
+      ]
+    },
+    {
+      "subject": "reflect",
+      "verdict": "fail",
+      "findings": [
+        {
+          "level": "error",
+          "code": "duplicate-skill",
+          "message": "duplicate skill identity",
+          "file": "/tmp/task5/cursor__plugins/pstack/skills/reflect/SKILL.md"
+        },
+        {
+          "level": "warn",
+          "code": "mirror-drift",
+          "message": "SKILL.md differs from harness/pstack/claude-code/skills/reflect (the same skill name in another path); the copies may have drifted apart",
+          "file": "/tmp/task5/cursor__plugins/pstack/skills/reflect/SKILL.md"
+        }
+      ]
+    },
+    {
+      "subject": "reframe",
+      "verdict": "pass",
+      "findings": [
+        {
+          "level": "warn",
+          "code": "duplicate",
+          "message": "SKILL.md is identical to pstack/skills/reframe; the same skill is counted twice",
+          "file": "/tmp/task5/cursor__plugins/harness/pstack/claude-code/skills/reframe/SKILL.md"
+        }
+      ]
+    },
+    {
+      "subject": "reframe",
+      "verdict": "fail",
+      "findings": [
+        {
+          "level": "error",
+          "code": "duplicate-skill",
+          "message": "duplicate skill identity",
+          "file": "/tmp/task5/cursor__plugins/pstack/skills/reframe/SKILL.md"
+        }
+      ]
+    },
+    {
+      "subject": "reproduce-and-fix-issues",
+      "verdict": "pass",
+      "findings": []
+    },
+    {
+      "subject": "review-and-ship",
+      "verdict": "pass",
+      "findings": [
+        {
+          "level": "warn",
+          "code": "description-no-when",
+          "message": "no recognized trigger phrase (e.g. 'use when ...'); check whether the description makes clear when to choose this skill",
+          "file": "/tmp/task5/cursor__plugins/cursor-team-kit/skills/review-and-ship/SKILL.md"
+        }
+      ]
+    },
+    {
+      "subject": "review-plugin-submission",
+      "verdict": "pass",
+      "findings": []
+    },
+    {
+      "subject": "run-learning-retrospective",
+      "verdict": "pass",
+      "findings": [
+        {
+          "level": "warn",
+          "code": "description-no-when",
+          "message": "no recognized trigger phrase (e.g. 'use when ...'); check whether the description makes clear when to choose this skill",
+          "file": "/tmp/task5/cursor__plugins/teaching/skills/run-learning-retrospective/SKILL.md"
+        }
+      ]
+    },
+    {
+      "subject": "run-smoke-tests",
+      "verdict": "pass",
+      "findings": [
+        {
+          "level": "warn",
+          "code": "description-no-when",
+          "message": "no recognized trigger phrase (e.g. 'use when ...'); check whether the description makes clear when to choose this skill",
+          "file": "/tmp/task5/cursor__plugins/cursor-team-kit/skills/run-smoke-tests/SKILL.md"
+        }
+      ]
+    },
+    {
+      "subject": "setup-benny",
+      "verdict": "pass",
+      "findings": [
+        {
+          "level": "warn",
+          "code": "path-escapes-skill",
+          "message": "'../../FOR_AGENTS.md' points outside the skill directory; it breaks when the skill is installed alone",
+          "file": "/tmp/task5/cursor__plugins/pstack/automations/benny/skills/setup-benny/SKILL.md",
+          "line": 170
+        },
+        {
+          "level": "warn",
+          "code": "path-escapes-skill",
+          "message": "'../../templates/configuration.example.yaml' points outside the skill directory; it breaks when the skill is installed alone",
+          "file": "/tmp/task5/cursor__plugins/pstack/automations/benny/skills/setup-benny/SKILL.md",
+          "line": 74
+        },
+        {
+          "level": "warn",
+          "code": "path-escapes-skill",
+          "message": "'../reproduce-and-fix-issues/references/control-adapter.md' points outside the skill directory; it breaks when the skill is installed alone",
+          "file": "/tmp/task5/cursor__plugins/pstack/automations/benny/skills/setup-benny/SKILL.md",
+          "line": 152
+        },
+        {
+          "level": "warn",
+          "code": "path-escapes-skill",
+          "message": "'../reproduce-and-fix-issues/references/feature-map.example.md' points outside the skill directory; it breaks when the skill is installed alone",
+          "file": "/tmp/task5/cursor__plugins/pstack/automations/benny/skills/setup-benny/SKILL.md",
+          "line": 75
+        },
+        {
+          "level": "warn",
+          "code": "path-escapes-skill",
+          "message": "'../triage-issue-reports/references/routing.example.md' points outside the skill directory; it breaks when the skill is installed alone",
+          "file": "/tmp/task5/cursor__plugins/pstack/automations/benny/skills/setup-benny/SKILL.md",
+          "line": 143
+        }
+      ]
+    },
+    {
+      "subject": "setup-pstack",
+      "verdict": "pass",
+      "findings": [
+        {
+          "level": "warn",
+          "code": "link-escapes-skill",
+          "message": "link '../../docs/harness/claude-code.md' points outside the skill directory; it breaks when the skill is installed alone",
+          "file": "/tmp/task5/cursor__plugins/harness/pstack/claude-code/skills/setup-pstack/SKILL.md",
+          "line": 8
+        },
+        {
+          "level": "warn",
+          "code": "mirror-drift",
+          "message": "SKILL.md differs from pstack/skills/setup-pstack (the same skill name in another path); the copies may have drifted apart",
+          "file": "/tmp/task5/cursor__plugins/harness/pstack/claude-code/skills/setup-pstack/SKILL.md"
+        },
+        {
+          "level": "warn",
+          "code": "name-conflict",
+          "message": "name 'setup-pstack' is also used by pstack/skills/setup-pstack, with different content; `skill routing --against` (or `catalog routing ROOT`) leaves this name out of the field until one is renamed or removed",
+          "file": "/tmp/task5/cursor__plugins/harness/pstack/claude-code/skills/setup-pstack/SKILL.md"
+        }
+      ]
+    },
+    {
+      "subject": "setup-pstack",
+      "verdict": "fail",
+      "findings": [
+        {
+          "level": "error",
+          "code": "duplicate-skill",
+          "message": "duplicate skill identity",
+          "file": "/tmp/task5/cursor__plugins/pstack/skills/setup-pstack/SKILL.md"
+        },
+        {
+          "level": "warn",
+          "code": "mirror-drift",
+          "message": "SKILL.md differs from harness/pstack/claude-code/skills/setup-pstack (the same skill name in another path); the copies may have drifted apart",
+          "file": "/tmp/task5/cursor__plugins/pstack/skills/setup-pstack/SKILL.md"
+        },
+        {
+          "level": "warn",
+          "code": "name-conflict",
+          "message": "name 'setup-pstack' is also used by harness/pstack/claude-code/skills/setup-pstack, with different content; `skill routing --against` (or `catalog routing ROOT`) leaves this name out of the field until one is renamed or removed",
+          "file": "/tmp/task5/cursor__plugins/pstack/skills/setup-pstack/SKILL.md"
+        }
+      ]
+    },
+    {
+      "subject": "sharpen",
+      "verdict": "pass",
+      "findings": [
+        {
+          "level": "warn",
+          "code": "duplicate",
+          "message": "SKILL.md is identical to pstack/skills/sharpen; the same skill is counted twice",
+          "file": "/tmp/task5/cursor__plugins/harness/pstack/claude-code/skills/sharpen/SKILL.md"
+        }
+      ]
+    },
+    {
+      "subject": "sharpen",
+      "verdict": "fail",
+      "findings": [
+        {
+          "level": "error",
+          "code": "duplicate-skill",
+          "message": "duplicate skill identity",
+          "file": "/tmp/task5/cursor__plugins/pstack/skills/sharpen/SKILL.md"
+        }
+      ]
+    },
+    {
+      "subject": "show-me-your-work",
+      "verdict": "pass",
+      "findings": [
+        {
+          "level": "warn",
+          "code": "link-escapes-skill",
+          "message": "link '../../docs/harness/claude-code.md' points outside the skill directory; it breaks when the skill is installed alone",
+          "file": "/tmp/task5/cursor__plugins/harness/pstack/claude-code/skills/show-me-your-work/SKILL.md",
+          "line": 9
+        },
+        {
+          "level": "warn",
+          "code": "mirror-drift",
+          "message": "SKILL.md differs from pstack/skills/show-me-your-work (the same skill name in another path); the copies may have drifted apart",
+          "file": "/tmp/task5/cursor__plugins/harness/pstack/claude-code/skills/show-me-your-work/SKILL.md"
+        }
+      ]
+    },
+    {
+      "subject": "show-me-your-work",
+      "verdict": "fail",
+      "findings": [
+        {
+          "level": "error",
+          "code": "duplicate-skill",
+          "message": "duplicate skill identity",
+          "file": "/tmp/task5/cursor__plugins/pstack/skills/show-me-your-work/SKILL.md"
+        },
+        {
+          "level": "warn",
+          "code": "mirror-drift",
+          "message": "SKILL.md differs from harness/pstack/claude-code/skills/show-me-your-work (the same skill name in another path); the copies may have drifted apart",
+          "file": "/tmp/task5/cursor__plugins/pstack/skills/show-me-your-work/SKILL.md"
+        }
+      ]
+    },
+    {
+      "subject": "statechart",
+      "verdict": "pass",
+      "findings": [
+        {
+          "level": "warn",
+          "code": "bundle-file-unreferenced",
+          "message": "48 of 50 bundled scripts and documents are never named in SKILL.md or a document it names (scripts/backends/cfg.ts, scripts/backends/mermaid.ts, scripts/backends/plain-text.ts, ...); no document names them. Name each one where it is used, or remove it",
+          "file": "/tmp/task5/cursor__plugins/harness/pstack/claude-code/skills/statechart/SKILL.md"
+        },
+        {
+          "level": "warn",
+          "code": "duplicate",
+          "message": "SKILL.md is identical to pstack/skills/statechart; the same skill is counted twice",
+          "file": "/tmp/task5/cursor__plugins/harness/pstack/claude-code/skills/statechart/SKILL.md"
+        }
+      ]
+    },
+    {
+      "subject": "statechart",
+      "verdict": "fail",
+      "findings": [
+        {
+          "level": "warn",
+          "code": "bundle-file-unreferenced",
+          "message": "48 of 50 bundled scripts and documents are never named in SKILL.md or a document it names (scripts/backends/cfg.ts, scripts/backends/mermaid.ts, scripts/backends/plain-text.ts, ...); no document names them. Name each one where it is used, or remove it",
+          "file": "/tmp/task5/cursor__plugins/pstack/skills/statechart/SKILL.md"
+        },
+        {
+          "level": "error",
+          "code": "duplicate-skill",
+          "message": "duplicate skill identity",
+          "file": "/tmp/task5/cursor__plugins/pstack/skills/statechart/SKILL.md"
+        }
+      ]
+    },
+    {
+      "subject": "swarm",
+      "verdict": "pass",
+      "findings": [
+        {
+          "level": "warn",
+          "code": "link-escapes-skill",
+          "message": "link '../../docs/harness/claude-code.md' points outside the skill directory; it breaks when the skill is installed alone",
+          "file": "/tmp/task5/cursor__plugins/harness/pstack/claude-code/skills/swarm/SKILL.md",
+          "line": 9
+        },
+        {
+          "level": "warn",
+          "code": "mirror-drift",
+          "message": "SKILL.md differs from pstack/skills/swarm (the same skill name in another path); the copies may have drifted apart",
+          "file": "/tmp/task5/cursor__plugins/harness/pstack/claude-code/skills/swarm/SKILL.md"
+        }
+      ]
+    },
+    {
+      "subject": "swarm",
+      "verdict": "fail",
+      "findings": [
+        {
+          "level": "error",
+          "code": "duplicate-skill",
+          "message": "duplicate skill identity",
+          "file": "/tmp/task5/cursor__plugins/pstack/skills/swarm/SKILL.md"
+        },
+        {
+          "level": "warn",
+          "code": "mirror-drift",
+          "message": "SKILL.md differs from harness/pstack/claude-code/skills/swarm (the same skill name in another path); the copies may have drifted apart",
+          "file": "/tmp/task5/cursor__plugins/pstack/skills/swarm/SKILL.md"
+        }
+      ]
+    },
+    {
+      "subject": "tailscale-setup",
+      "verdict": "pass",
+      "findings": []
+    },
+    {
+      "subject": "tdd",
+      "verdict": "pass",
+      "findings": [
+        {
+          "level": "warn",
+          "code": "duplicate",
+          "message": "SKILL.md is identical to pstack/skills/tdd; the same skill is counted twice",
+          "file": "/tmp/task5/cursor__plugins/harness/pstack/claude-code/skills/tdd/SKILL.md"
+        }
+      ]
+    },
+    {
+      "subject": "tdd",
+      "verdict": "fail",
+      "findings": [
+        {
+          "level": "error",
+          "code": "duplicate-skill",
+          "message": "duplicate skill identity",
+          "file": "/tmp/task5/cursor__plugins/pstack/skills/tdd/SKILL.md"
+        }
+      ]
+    },
+    {
+      "subject": "teach",
+      "verdict": "pass",
+      "findings": [
+        {
+          "level": "warn",
+          "code": "link-escapes-skill",
+          "message": "link '../../docs/harness/claude-code.md' points outside the skill directory; it breaks when the skill is installed alone",
+          "file": "/tmp/task5/cursor__plugins/harness/pstack/claude-code/skills/teach/SKILL.md",
+          "line": 9
+        },
+        {
+          "level": "warn",
+          "code": "mirror-drift",
+          "message": "SKILL.md differs from pstack/skills/teach (the same skill name in another path); the copies may have drifted apart",
+          "file": "/tmp/task5/cursor__plugins/harness/pstack/claude-code/skills/teach/SKILL.md"
+        }
+      ]
+    },
+    {
+      "subject": "teach",
+      "verdict": "fail",
+      "findings": [
+        {
+          "level": "error",
+          "code": "duplicate-skill",
+          "message": "duplicate skill identity",
+          "file": "/tmp/task5/cursor__plugins/pstack/skills/teach/SKILL.md"
+        },
+        {
+          "level": "warn",
+          "code": "mirror-drift",
+          "message": "SKILL.md differs from harness/pstack/claude-code/skills/teach (the same skill name in another path); the copies may have drifted apart",
+          "file": "/tmp/task5/cursor__plugins/pstack/skills/teach/SKILL.md"
+        }
+      ]
+    },
+    {
+      "subject": "technical-writing",
+      "verdict": "pass",
+      "findings": [
+        {
+          "level": "warn",
+          "code": "link-escapes-skill",
+          "message": "link '../../docs/harness/claude-code.md' points outside the skill directory; it breaks when the skill is installed alone",
+          "file": "/tmp/task5/cursor__plugins/harness/pstack/claude-code/skills/technical-writing/SKILL.md",
+          "line": 9
+        },
+        {
+          "level": "warn",
+          "code": "mirror-drift",
+          "message": "SKILL.md differs from pstack/skills/technical-writing (the same skill name in another path); the copies may have drifted apart",
+          "file": "/tmp/task5/cursor__plugins/harness/pstack/claude-code/skills/technical-writing/SKILL.md"
+        }
+      ]
+    },
+    {
+      "subject": "technical-writing",
+      "verdict": "fail",
+      "findings": [
+        {
+          "level": "error",
+          "code": "duplicate-skill",
+          "message": "duplicate skill identity",
+          "file": "/tmp/task5/cursor__plugins/pstack/skills/technical-writing/SKILL.md"
+        },
+        {
+          "level": "warn",
+          "code": "mirror-drift",
+          "message": "SKILL.md differs from harness/pstack/claude-code/skills/technical-writing (the same skill name in another path); the copies may have drifted apart",
+          "file": "/tmp/task5/cursor__plugins/pstack/skills/technical-writing/SKILL.md"
+        }
+      ]
+    },
+    {
+      "subject": "thermo-nuclear-code-quality-review",
+      "verdict": "pass",
+      "findings": []
+    },
+    {
+      "subject": "thermo-nuclear-code-quality-review",
+      "verdict": "fail",
+      "findings": [
+        {
+          "level": "warn",
+          "code": "duplicate",
+          "message": "SKILL.md is identical to cursor-team-kit/skills/thermo-nuclear-code-quality-review; the same skill is counted twice",
+          "file": "/tmp/task5/cursor__plugins/thermos/skills/thermo-nuclear-code-quality-review/SKILL.md"
+        },
+        {
+          "level": "error",
+          "code": "duplicate-skill",
+          "message": "duplicate skill identity",
+          "file": "/tmp/task5/cursor__plugins/thermos/skills/thermo-nuclear-code-quality-review/SKILL.md"
+        }
+      ]
+    },
+    {
+      "subject": "thermo-nuclear-review",
+      "verdict": "pass",
+      "findings": []
+    },
+    {
+      "subject": "thermos",
+      "verdict": "pass",
+      "findings": []
+    },
+    {
+      "subject": "triage-issue-reports",
+      "verdict": "pass",
+      "findings": [
+        {
+          "level": "warn",
+          "code": "bundle-file-unreferenced",
+          "message": "1 of 1 bundled scripts and documents are never named in SKILL.md or a document it names (references/routing.example.md); no document names them. Name each one where it is used, or remove it",
+          "file": "/tmp/task5/cursor__plugins/pstack/automations/benny/skills/triage-issue-reports/SKILL.md"
+        }
+      ]
+    },
+    {
+      "subject": "typescript-best-practices",
+      "verdict": "pass",
+      "findings": [
+        {
+          "level": "warn",
+          "code": "duplicate",
+          "message": "SKILL.md is identical to pstack/skills/typescript-best-practices; the same skill is counted twice",
+          "file": "/tmp/task5/cursor__plugins/harness/pstack/claude-code/skills/typescript-best-practices/SKILL.md"
+        }
+      ]
+    },
+    {
+      "subject": "typescript-best-practices",
+      "verdict": "fail",
+      "findings": [
+        {
+          "level": "error",
+          "code": "duplicate-skill",
+          "message": "duplicate skill identity",
+          "file": "/tmp/task5/cursor__plugins/pstack/skills/typescript-best-practices/SKILL.md"
+        }
+      ]
+    },
+    {
+      "subject": "unslop",
+      "verdict": "pass",
+      "findings": [
+        {
+          "level": "warn",
+          "code": "duplicate",
+          "message": "SKILL.md is identical to pstack/skills/unslop; the same skill is counted twice",
+          "file": "/tmp/task5/cursor__plugins/harness/pstack/claude-code/skills/unslop/SKILL.md"
+        }
+      ]
+    },
+    {
+      "subject": "unslop",
+      "verdict": "fail",
+      "findings": [
+        {
+          "level": "error",
+          "code": "duplicate-skill",
+          "message": "duplicate skill identity",
+          "file": "/tmp/task5/cursor__plugins/pstack/skills/unslop/SKILL.md"
+        }
+      ]
+    },
+    {
+      "subject": "verify-this",
+      "verdict": "pass",
+      "findings": [
+        {
+          "level": "warn",
+          "code": "description-no-when",
+          "message": "no recognized trigger phrase (e.g. 'use when ...'); check whether the description makes clear when to choose this skill",
+          "file": "/tmp/task5/cursor__plugins/cursor-team-kit/skills/verify-this/SKILL.md"
+        }
+      ]
+    },
+    {
+      "subject": "weekly-review",
+      "verdict": "pass",
+      "findings": [
+        {
+          "level": "warn",
+          "code": "description-no-when",
+          "message": "no recognized trigger phrase (e.g. 'use when ...'); check whether the description makes clear when to choose this skill",
+          "file": "/tmp/task5/cursor__plugins/cursor-team-kit/skills/weekly-review/SKILL.md"
+        }
+      ]
+    },
+    {
+      "subject": "what-did-i-get-done",
+      "verdict": "pass",
+      "findings": [
+        {
+          "level": "warn",
+          "code": "description-no-when",
+          "message": "no recognized trigger phrase (e.g. 'use when ...'); check whether the description makes clear when to choose this skill",
+          "file": "/tmp/task5/cursor__plugins/cursor-team-kit/skills/what-did-i-get-done/SKILL.md"
+        }
+      ]
+    },
+    {
+      "subject": "why",
+      "verdict": "pass",
+      "findings": [
+        {
+          "level": "warn",
+          "code": "duplicate",
+          "message": "SKILL.md is identical to pstack/skills/why; the same skill is counted twice",
+          "file": "/tmp/task5/cursor__plugins/harness/pstack/claude-code/skills/why/SKILL.md"
+        }
+      ]
+    },
+    {
+      "subject": "why",
+      "verdict": "fail",
+      "findings": [
+        {
+          "level": "error",
+          "code": "duplicate-skill",
+          "message": "duplicate skill identity",
+          "file": "/tmp/task5/cursor__plugins/pstack/skills/why/SKILL.md"
+        }
+      ]
+    },
+    {
+      "subject": "workflow-from-chats",
+      "verdict": "pass",
+      "findings": []
+    }
+  ],
+  "artifacts": {
+    "out_dir": "/tmp/evidence/cursor__plugins/evaluation",
+    "files": [
+      "/tmp/evidence/cursor__plugins/evaluation/catalog.json",
+      "/tmp/evidence/cursor__plugins/evaluation/plan.json",
+      "/tmp/evidence/cursor__plugins/evaluation/result.json",
+      "/tmp/evidence/cursor__plugins/evaluation/report.md"
+    ]
+  },
+  "cost": {
+    "spent_usd": 0.0,
+    "cap_usd": null,
+    "remaining_usd": null,
+    "estimate_kind": null,
+    "calls": 0,
+    "priced": null
+  },
+  "limits": [],
+  "next": [],
+  "data": {
+    "evaluation": {
+      "X MCP guide": "no_tasks",
+      "X Money guide": "no_tasks",
+      "add-dictation": "no_tasks",
+      "add-read-aloud": "no_tasks",
+      "add-voice": "no_tasks",
+      "advisor": "no_tasks",
+      "architect": "no_tasks",
+      "arena": "no_tasks",
+      "automate-me": "no_tasks",
+      "benchmark-checklist": "no_tasks",
+      "blast-radius": "no_tasks",
+      "bro": "no_tasks",
+      "build-figma": "no_tasks",
+      "cancel-ralph": "no_tasks",
+      "check-agent-compatibility": "no_tasks",
+      "check-compiler-errors": "no_tasks",
+      "cli-for-agents": "no_tasks",
+      "continual-learning": "no_tasks",
+      "control-cli": "no_tasks",
+      "control-ui": "no_tasks",
+      "correct": "no_tasks",
+      "create-formal-verification-skill": "no_tasks",
+      "create-learning-path": "no_tasks",
+      "create-plugin-scaffold": "no_tasks",
+      "create-verification-skill": "no_tasks",
+      "cursor-sdk": "no_tasks",
+      "debug-voice": "no_tasks",
+      "deslop": "no_tasks",
+      "docs-canvas": "no_tasks",
+      "dyl-mode": "no_tasks",
+      "dyl-ready-pr": "no_tasks",
+      "dyl-review": "no_tasks",
+      "figure-it-out": "no_tasks",
+      "fix-ci": "no_tasks",
+      "fix-merge-conflicts": "no_tasks",
+      "get-pr-comments": "no_tasks",
+      "google-docs": "no_tasks",
+      "google-drive": "no_tasks",
+      "google-sheets": "no_tasks",
+      "google-slides": "no_tasks",
+      "how": "no_tasks",
+      "in-your-own-words": "no_tasks",
+      "interrogate": "no_tasks",
+      "ketchup": "no_tasks",
+      "ketchup-video": "no_tasks",
+      "loop-on-ci": "no_tasks",
+      "maintain-formal-verification-skill": "no_tasks",
+      "maintain-verification-skill": "no_tasks",
+      "make-bot-ui": "no_tasks",
+      "make-pr-easy-to-review": "no_tasks",
+      "new-branch-and-pr": "no_tasks",
+      "no-comments": "no_tasks",
+      "orchestrate": "no_tasks",
+      "origin-api": "no_tasks",
+      "port-github-app-to-origin": "no_tasks",
+      "poteto-help": "no_tasks",
+      "poteto-mode": "no_tasks",
+      "pr-review-canvas": "no_tasks",
+      "principle-attack-the-premise": "no_tasks",
+      "principle-boundary-discipline": "no_tasks",
+      "principle-build-the-lever": "no_tasks",
+      "principle-encode-lessons-in-structure": "no_tasks",
+      "principle-exhaust-the-design-space": "no_tasks",
+      "principle-experience-first": "no_tasks",
+      "principle-explain-the-number": "no_tasks",
+      "principle-fix-root-causes": "no_tasks",
+      "principle-foundational-thinking": "no_tasks",
+      "principle-guard-the-context-window": "no_tasks",
+      "principle-laziness-protocol": "no_tasks",
+      "principle-make-operations-idempotent": "no_tasks",
+      "principle-migrate-callers-then-delete-legacy-apis": "no_tasks",
+      "principle-minimize-reader-load": "no_tasks",
+      "principle-model-the-domain": "no_tasks",
+      "principle-never-block-on-the-human": "no_tasks",
+      "principle-outcome-oriented-execution": "no_tasks",
+      "principle-prove-it-works": "no_tasks",
+      "principle-redesign-from-first-principles": "no_tasks",
+      "principle-separate-before-serializing-shared-state": "no_tasks",
+      "principle-sequence-verifiable-units": "no_tasks",
+      "principle-subtract-before-you-add": "no_tasks",
+      "principle-test-behavior-not-implementation": "no_tasks",
+      "principle-the-algorithm": "no_tasks",
+      "principle-type-system-discipline": "no_tasks",
+      "ralph-loop": "no_tasks",
+      "ralph-loop-help": "no_tasks",
+      "recall": "no_tasks",
+      "reflect": "no_tasks",
+      "reframe": "no_tasks",
+      "reproduce-and-fix-issues": "no_tasks",
+      "review-and-ship": "no_tasks",
+      "review-plugin-submission": "no_tasks",
+      "run-learning-retrospective": "no_tasks",
+      "run-smoke-tests": "no_tasks",
+      "setup-benny": "no_tasks",
+      "setup-pstack": "no_tasks",
+      "sharpen": "no_tasks",
+      "show-me-your-work": "no_tasks",
+      "statechart": "no_tasks",
+      "swarm": "no_tasks",
+      "tailscale-setup": "no_tasks",
+      "tdd": "no_tasks",
+      "teach": "no_tasks",
+      "technical-writing": "no_tasks",
+      "thermo-nuclear-code-quality-review": "no_tasks",
+      "thermo-nuclear-review": "no_tasks",
+      "thermos": "no_tasks",
+      "triage-issue-reports": "no_tasks",
+      "typescript-best-practices": "no_tasks",
+      "unslop": "no_tasks",
+      "verify-this": "no_tasks",
+      "weekly-review": "no_tasks",
+      "what-did-i-get-done": "no_tasks",
+      "why": "no_tasks",
+      "workflow-from-chats": "no_tasks"
+    },
+    "evaluation_rows": [
+      {
+        "name": "X MCP guide",
+        "path": "third_party/x/skills/x-api-mcp-guide",
+        "evaluation": "no_tasks"
+      },
+      {
+        "name": "X Money guide",
+        "path": "third_party/x-money/skills/x-money-guide",
+        "evaluation": "no_tasks"
+      },
+      {
+        "name": "add-dictation",
+        "path": "grok-voice/skills/add-dictation",
+        "evaluation": "no_tasks"
+      },
+      {
+        "name": "add-read-aloud",
+        "path": "grok-voice/skills/add-read-aloud",
+        "evaluation": "no_tasks"
+      },
+      {
+        "name": "add-voice",
+        "path": "grok-voice/skills/add-voice",
+        "evaluation": "no_tasks"
+      },
+      {
+        "name": "advisor",
+        "path": "advisor/skills/advisor",
+        "evaluation": "no_tasks"
+      },
+      {
+        "name": "architect",
+        "path": "harness/pstack/claude-code/skills/architect",
+        "evaluation": "no_tasks"
+      },
+      {
+        "name": "architect",
+        "path": "pstack/skills/architect",
+        "evaluation": "no_tasks"
+      },
+      {
+        "name": "arena",
+        "path": "harness/pstack/claude-code/skills/arena",
+        "evaluation": "no_tasks"
+      },
+      {
+        "name": "arena",
+        "path": "pstack/skills/arena",
+        "evaluation": "no_tasks"
+      },
+      {
+        "name": "automate-me",
+        "path": "harness/pstack/claude-code/skills/automate-me",
+        "evaluation": "no_tasks"
+      },
+      {
+        "name": "automate-me",
+        "path": "pstack/skills/automate-me",
+        "evaluation": "no_tasks"
+      },
+      {
+        "name": "benchmark-checklist",
+        "path": "harness/pstack/claude-code/skills/benchmark-checklist",
+        "evaluation": "no_tasks"
+      },
+      {
+        "name": "benchmark-checklist",
+        "path": "pstack/skills/benchmark-checklist",
+        "evaluation": "no_tasks"
+      },
+      {
+        "name": "blast-radius",
+        "path": "harness/pstack/claude-code/skills/blast-radius",
+        "evaluation": "no_tasks"
+      },
+      {
+        "name": "blast-radius",
+        "path": "pstack/skills/blast-radius",
+        "evaluation": "no_tasks"
+      },
+      {
+        "name": "bro",
+        "path": "harness/pstack/claude-code/skills/bro",
+        "evaluation": "no_tasks"
+      },
+      {
+        "name": "bro",
+        "path": "pstack/skills/bro",
+        "evaluation": "no_tasks"
+      },
+      {
+        "name": "build-figma",
+        "path": "dyl-stack/skills/build-figma",
+        "evaluation": "no_tasks"
+      },
+      {
+        "name": "cancel-ralph",
+        "path": "ralph-loop/skills/cancel-ralph",
+        "evaluation": "no_tasks"
+      },
+      {
+        "name": "check-agent-compatibility",
+        "path": "agent-compatibility/skills/check-agent-compatibility",
+        "evaluation": "no_tasks"
+      },
+      {
+        "name": "check-compiler-errors",
+        "path": "cursor-team-kit/skills/check-compiler-errors",
+        "evaluation": "no_tasks"
+      },
+      {
+        "name": "cli-for-agents",
+        "path": "cli-for-agent/skills/cli-for-agents",
+        "evaluation": "no_tasks"
+      },
+      {
+        "name": "continual-learning",
+        "path": "continual-learning/skills/continual-learning",
+        "evaluation": "no_tasks"
+      },
+      {
+        "name": "control-cli",
+        "path": "cursor-team-kit/skills/control-cli",
+        "evaluation": "no_tasks"
+      },
+      {
+        "name": "control-ui",
+        "path": "cursor-team-kit/skills/control-ui",
+        "evaluation": "no_tasks"
+      },
+      {
+        "name": "correct",
+        "path": "harness/pstack/claude-code/skills/correct",
+        "evaluation": "no_tasks"
+      },
+      {
+        "name": "correct",
+        "path": "pstack/skills/correct",
+        "evaluation": "no_tasks"
+      },
+      {
+        "name": "create-formal-verification-skill",
+        "path": "harness/pstack/claude-code/skills/create-formal-verification-skill",
+        "evaluation": "no_tasks"
+      },
+      {
+        "name": "create-formal-verification-skill",
+        "path": "pstack/skills/create-formal-verification-skill",
+        "evaluation": "no_tasks"
+      },
+      {
+        "name": "create-learning-path",
+        "path": "teaching/skills/create-learning-path",
+        "evaluation": "no_tasks"
+      },
+      {
+        "name": "create-plugin-scaffold",
+        "path": "create-plugin/skills/create-plugin-scaffold",
+        "evaluation": "no_tasks"
+      },
+      {
+        "name": "create-verification-skill",
+        "path": "harness/pstack/claude-code/skills/create-verification-skill",
+        "evaluation": "no_tasks"
+      },
+      {
+        "name": "create-verification-skill",
+        "path": "pstack/skills/create-verification-skill",
+        "evaluation": "no_tasks"
+      },
+      {
+        "name": "cursor-sdk",
+        "path": "cursor-sdk/skills/cursor-sdk",
+        "evaluation": "no_tasks"
+      },
+      {
+        "name": "debug-voice",
+        "path": "grok-voice/skills/debug-voice",
+        "evaluation": "no_tasks"
+      },
+      {
+        "name": "deslop",
+        "path": "cursor-team-kit/skills/deslop",
+        "evaluation": "no_tasks"
+      },
+      {
+        "name": "docs-canvas",
+        "path": "docs-canvas/skills/docs-canvas",
+        "evaluation": "no_tasks"
+      },
+      {
+        "name": "dyl-mode",
+        "path": "dyl-stack/skills/dyl-mode",
+        "evaluation": "no_tasks"
+      },
+      {
+        "name": "dyl-ready-pr",
+        "path": "dyl-stack/skills/dyl-ready-pr",
+        "evaluation": "no_tasks"
+      },
+      {
+        "name": "dyl-review",
+        "path": "dyl-stack/skills/dyl-review",
+        "evaluation": "no_tasks"
+      },
+      {
+        "name": "figure-it-out",
+        "path": "harness/pstack/claude-code/skills/figure-it-out",
+        "evaluation": "no_tasks"
+      },
+      {
+        "name": "figure-it-out",
+        "path": "pstack/skills/figure-it-out",
+        "evaluation": "no_tasks"
+      },
+      {
+        "name": "fix-ci",
+        "path": "cursor-team-kit/skills/fix-ci",
+        "evaluation": "no_tasks"
+      },
+      {
+        "name": "fix-merge-conflicts",
+        "path": "cursor-team-kit/skills/fix-merge-conflicts",
+        "evaluation": "no_tasks"
+      },
+      {
+        "name": "get-pr-comments",
+        "path": "cursor-team-kit/skills/get-pr-comments",
+        "evaluation": "no_tasks"
+      },
+      {
+        "name": "google-docs",
+        "path": "third_party/google-docs/skills/google-docs",
+        "evaluation": "no_tasks"
+      },
+      {
+        "name": "google-drive",
+        "path": "third_party/google-drive/skills/google-drive",
+        "evaluation": "no_tasks"
+      },
+      {
+        "name": "google-sheets",
+        "path": "third_party/google-sheets/skills/google-sheets",
+        "evaluation": "no_tasks"
+      },
+      {
+        "name": "google-slides",
+        "path": "third_party/google-slides/skills/google-slides",
+        "evaluation": "no_tasks"
+      },
+      {
+        "name": "how",
+        "path": "harness/pstack/claude-code/skills/how",
+        "evaluation": "no_tasks"
+      },
+      {
+        "name": "how",
+        "path": "pstack/skills/how",
+        "evaluation": "no_tasks"
+      },
+      {
+        "name": "in-your-own-words",
+        "path": "harness/pstack/claude-code/skills/in-your-own-words",
+        "evaluation": "no_tasks"
+      },
+      {
+        "name": "in-your-own-words",
+        "path": "pstack/skills/in-your-own-words",
+        "evaluation": "no_tasks"
+      },
+      {
+        "name": "interrogate",
+        "path": "harness/pstack/claude-code/skills/interrogate",
+        "evaluation": "no_tasks"
+      },
+      {
+        "name": "interrogate",
+        "path": "pstack/skills/interrogate",
+        "evaluation": "no_tasks"
+      },
+      {
+        "name": "ketchup",
+        "path": "harness/pstack/claude-code/skills/ketchup",
+        "evaluation": "no_tasks"
+      },
+      {
+        "name": "ketchup",
+        "path": "pstack/skills/ketchup",
+        "evaluation": "no_tasks"
+      },
+      {
+        "name": "ketchup-video",
+        "path": "harness/pstack/claude-code/skills/ketchup-video",
+        "evaluation": "no_tasks"
+      },
+      {
+        "name": "ketchup-video",
+        "path": "pstack/skills/ketchup-video",
+        "evaluation": "no_tasks"
+      },
+      {
+        "name": "loop-on-ci",
+        "path": "cursor-team-kit/skills/loop-on-ci",
+        "evaluation": "no_tasks"
+      },
+      {
+        "name": "maintain-formal-verification-skill",
+        "path": "harness/pstack/claude-code/skills/maintain-formal-verification-skill",
+        "evaluation": "no_tasks"
+      },
+      {
+        "name": "maintain-formal-verification-skill",
+        "path": "pstack/skills/maintain-formal-verification-skill",
+        "evaluation": "no_tasks"
+      },
+      {
+        "name": "maintain-verification-skill",
+        "path": "harness/pstack/claude-code/skills/maintain-verification-skill",
+        "evaluation": "no_tasks"
+      },
+      {
+        "name": "maintain-verification-skill",
+        "path": "pstack/skills/maintain-verification-skill",
+        "evaluation": "no_tasks"
+      },
+      {
+        "name": "make-bot-ui",
+        "path": "harness/pstack/claude-code/skills/make-bot-ui",
+        "evaluation": "no_tasks"
+      },
+      {
+        "name": "make-bot-ui",
+        "path": "pstack/skills/make-bot-ui",
+        "evaluation": "no_tasks"
+      },
+      {
+        "name": "make-pr-easy-to-review",
+        "path": "cursor-team-kit/skills/make-pr-easy-to-review",
+        "evaluation": "no_tasks"
+      },
+      {
+        "name": "new-branch-and-pr",
+        "path": "cursor-team-kit/skills/new-branch-and-pr",
+        "evaluation": "no_tasks"
+      },
+      {
+        "name": "no-comments",
+        "path": "harness/pstack/claude-code/skills/no-comments",
+        "evaluation": "no_tasks"
+      },
+      {
+        "name": "no-comments",
+        "path": "pstack/skills/no-comments",
+        "evaluation": "no_tasks"
+      },
+      {
+        "name": "orchestrate",
+        "path": "orchestrate/skills/orchestrate",
+        "evaluation": "no_tasks"
+      },
+      {
+        "name": "origin-api",
+        "path": "origin-apps/skills/origin-api",
+        "evaluation": "no_tasks"
+      },
+      {
+        "name": "port-github-app-to-origin",
+        "path": "origin-apps/skills/port-github-app-to-origin",
+        "evaluation": "no_tasks"
+      },
+      {
+        "name": "poteto-help",
+        "path": "harness/pstack/claude-code/skills/poteto-help",
+        "evaluation": "no_tasks"
+      },
+      {
+        "name": "poteto-help",
+        "path": "pstack/skills/poteto-help",
+        "evaluation": "no_tasks"
+      },
+      {
+        "name": "poteto-mode",
+        "path": "harness/pstack/claude-code/skills/poteto-mode",
+        "evaluation": "no_tasks"
+      },
+      {
+        "name": "poteto-mode",
+        "path": "pstack/skills/poteto-mode",
+        "evaluation": "no_tasks"
+      },
+      {
+        "name": "pr-review-canvas",
+        "path": "cursor-team-kit/skills/pr-review-canvas",
+        "evaluation": "no_tasks"
+      },
+      {
+        "name": "pr-review-canvas",
+        "path": "pr-review-canvas/skills/pr-review-canvas",
+        "evaluation": "no_tasks"
+      },
+      {
+        "name": "principle-attack-the-premise",
+        "path": "harness/pstack/claude-code/skills/principle-attack-the-premise",
+        "evaluation": "no_tasks"
+      },
+      {
+        "name": "principle-attack-the-premise",
+        "path": "pstack/skills/principle-attack-the-premise",
+        "evaluation": "no_tasks"
+      },
+      {
+        "name": "principle-boundary-discipline",
+        "path": "harness/pstack/claude-code/skills/principle-boundary-discipline",
+        "evaluation": "no_tasks"
+      },
+      {
+        "name": "principle-boundary-discipline",
+        "path": "pstack/skills/principle-boundary-discipline",
+        "evaluation": "no_tasks"
+      },
+      {
+        "name": "principle-build-the-lever",
+        "path": "harness/pstack/claude-code/skills/principle-build-the-lever",
+        "evaluation": "no_tasks"
+      },
+      {
+        "name": "principle-build-the-lever",
+        "path": "pstack/skills/principle-build-the-lever",
+        "evaluation": "no_tasks"
+      },
+      {
+        "name": "principle-encode-lessons-in-structure",
+        "path": "harness/pstack/claude-code/skills/principle-encode-lessons-in-structure",
+        "evaluation": "no_tasks"
+      },
+      {
+        "name": "principle-encode-lessons-in-structure",
+        "path": "pstack/skills/principle-encode-lessons-in-structure",
+        "evaluation": "no_tasks"
+      },
+      {
+        "name": "principle-exhaust-the-design-space",
+        "path": "harness/pstack/claude-code/skills/principle-exhaust-the-design-space",
+        "evaluation": "no_tasks"
+      },
+      {
+        "name": "principle-exhaust-the-design-space",
+        "path": "pstack/skills/principle-exhaust-the-design-space",
+        "evaluation": "no_tasks"
+      },
+      {
+        "name": "principle-experience-first",
+        "path": "harness/pstack/claude-code/skills/principle-experience-first",
+        "evaluation": "no_tasks"
+      },
+      {
+        "name": "principle-experience-first",
+        "path": "pstack/skills/principle-experience-first",
+        "evaluation": "no_tasks"
+      },
+      {
+        "name": "principle-explain-the-number",
+        "path": "harness/pstack/claude-code/skills/principle-explain-the-number",
+        "evaluation": "no_tasks"
+      },
+      {
+        "name": "principle-explain-the-number",
+        "path": "pstack/skills/principle-explain-the-number",
+        "evaluation": "no_tasks"
+      },
+      {
+        "name": "principle-fix-root-causes",
+        "path": "harness/pstack/claude-code/skills/principle-fix-root-causes",
+        "evaluation": "no_tasks"
+      },
+      {
+        "name": "principle-fix-root-causes",
+        "path": "pstack/skills/principle-fix-root-causes",
+        "evaluation": "no_tasks"
+      },
+      {
+        "name": "principle-foundational-thinking",
+        "path": "harness/pstack/claude-code/skills/principle-foundational-thinking",
+        "evaluation": "no_tasks"
+      },
+      {
+        "name": "principle-foundational-thinking",
+        "path": "pstack/skills/principle-foundational-thinking",
+        "evaluation": "no_tasks"
+      },
+      {
+        "name": "principle-guard-the-context-window",
+        "path": "harness/pstack/claude-code/skills/principle-guard-the-context-window",
+        "evaluation": "no_tasks"
+      },
+      {
+        "name": "principle-guard-the-context-window",
+        "path": "pstack/skills/principle-guard-the-context-window",
+        "evaluation": "no_tasks"
+      },
+      {
+        "name": "principle-laziness-protocol",
+        "path": "harness/pstack/claude-code/skills/principle-laziness-protocol",
+        "evaluation": "no_tasks"
+      },
+      {
+        "name": "principle-laziness-protocol",
+        "path": "pstack/skills/principle-laziness-protocol",
+        "evaluation": "no_tasks"
+      },
+      {
+        "name": "principle-make-operations-idempotent",
+        "path": "harness/pstack/claude-code/skills/principle-make-operations-idempotent",
+        "evaluation": "no_tasks"
+      },
+      {
+        "name": "principle-make-operations-idempotent",
+        "path": "pstack/skills/principle-make-operations-idempotent",
+        "evaluation": "no_tasks"
+      },
+      {
+        "name": "principle-migrate-callers-then-delete-legacy-apis",
+        "path": "harness/pstack/claude-code/skills/principle-migrate-callers-then-delete-legacy-apis",
+        "evaluation": "no_tasks"
+      },
+      {
+        "name": "principle-migrate-callers-then-delete-legacy-apis",
+        "path": "pstack/skills/principle-migrate-callers-then-delete-legacy-apis",
+        "evaluation": "no_tasks"
+      },
+      {
+        "name": "principle-minimize-reader-load",
+        "path": "harness/pstack/claude-code/skills/principle-minimize-reader-load",
+        "evaluation": "no_tasks"
+      },
+      {
+        "name": "principle-minimize-reader-load",
+        "path": "pstack/skills/principle-minimize-reader-load",
+        "evaluation": "no_tasks"
+      },
+      {
+        "name": "principle-model-the-domain",
+        "path": "harness/pstack/claude-code/skills/principle-model-the-domain",
+        "evaluation": "no_tasks"
+      },
+      {
+        "name": "principle-model-the-domain",
+        "path": "pstack/skills/principle-model-the-domain",
+        "evaluation": "no_tasks"
+      },
+      {
+        "name": "principle-never-block-on-the-human",
+        "path": "harness/pstack/claude-code/skills/principle-never-block-on-the-human",
+        "evaluation": "no_tasks"
+      },
+      {
+        "name": "principle-never-block-on-the-human",
+        "path": "pstack/skills/principle-never-block-on-the-human",
+        "evaluation": "no_tasks"
+      },
+      {
+        "name": "principle-outcome-oriented-execution",
+        "path": "harness/pstack/claude-code/skills/principle-outcome-oriented-execution",
+        "evaluation": "no_tasks"
+      },
+      {
+        "name": "principle-outcome-oriented-execution",
+        "path": "pstack/skills/principle-outcome-oriented-execution",
+        "evaluation": "no_tasks"
+      },
+      {
+        "name": "principle-prove-it-works",
+        "path": "harness/pstack/claude-code/skills/principle-prove-it-works",
+        "evaluation": "no_tasks"
+      },
+      {
+        "name": "principle-prove-it-works",
+        "path": "pstack/skills/principle-prove-it-works",
+        "evaluation": "no_tasks"
+      },
+      {
+        "name": "principle-redesign-from-first-principles",
+        "path": "harness/pstack/claude-code/skills/principle-redesign-from-first-principles",
+        "evaluation": "no_tasks"
+      },
+      {
+        "name": "principle-redesign-from-first-principles",
+        "path": "pstack/skills/principle-redesign-from-first-principles",
+        "evaluation": "no_tasks"
+      },
+      {
+        "name": "principle-separate-before-serializing-shared-state",
+        "path": "harness/pstack/claude-code/skills/principle-separate-before-serializing-shared-state",
+        "evaluation": "no_tasks"
+      },
+      {
+        "name": "principle-separate-before-serializing-shared-state",
+        "path": "pstack/skills/principle-separate-before-serializing-shared-state",
+        "evaluation": "no_tasks"
+      },
+      {
+        "name": "principle-sequence-verifiable-units",
+        "path": "harness/pstack/claude-code/skills/principle-sequence-verifiable-units",
+        "evaluation": "no_tasks"
+      },
+      {
+        "name": "principle-sequence-verifiable-units",
+        "path": "pstack/skills/principle-sequence-verifiable-units",
+        "evaluation": "no_tasks"
+      },
+      {
+        "name": "principle-subtract-before-you-add",
+        "path": "harness/pstack/claude-code/skills/principle-subtract-before-you-add",
+        "evaluation": "no_tasks"
+      },
+      {
+        "name": "principle-subtract-before-you-add",
+        "path": "pstack/skills/principle-subtract-before-you-add",
+        "evaluation": "no_tasks"
+      },
+      {
+        "name": "principle-test-behavior-not-implementation",
+        "path": "harness/pstack/claude-code/skills/principle-test-behavior-not-implementation",
+        "evaluation": "no_tasks"
+      },
+      {
+        "name": "principle-test-behavior-not-implementation",
+        "path": "pstack/skills/principle-test-behavior-not-implementation",
+        "evaluation": "no_tasks"
+      },
+      {
+        "name": "principle-the-algorithm",
+        "path": "dyl-stack/skills/principle-the-algorithm",
+        "evaluation": "no_tasks"
+      },
+      {
+        "name": "principle-type-system-discipline",
+        "path": "harness/pstack/claude-code/skills/principle-type-system-discipline",
+        "evaluation": "no_tasks"
+      },
+      {
+        "name": "principle-type-system-discipline",
+        "path": "pstack/skills/principle-type-system-discipline",
+        "evaluation": "no_tasks"
+      },
+      {
+        "name": "ralph-loop",
+        "path": "ralph-loop/skills/ralph-loop",
+        "evaluation": "no_tasks"
+      },
+      {
+        "name": "ralph-loop-help",
+        "path": "ralph-loop/skills/ralph-loop-help",
+        "evaluation": "no_tasks"
+      },
+      {
+        "name": "recall",
+        "path": "harness/pstack/claude-code/skills/recall",
+        "evaluation": "no_tasks"
+      },
+      {
+        "name": "recall",
+        "path": "pstack/skills/recall",
+        "evaluation": "no_tasks"
+      },
+      {
+        "name": "reflect",
+        "path": "harness/pstack/claude-code/skills/reflect",
+        "evaluation": "no_tasks"
+      },
+      {
+        "name": "reflect",
+        "path": "pstack/skills/reflect",
+        "evaluation": "no_tasks"
+      },
+      {
+        "name": "reframe",
+        "path": "harness/pstack/claude-code/skills/reframe",
+        "evaluation": "no_tasks"
+      },
+      {
+        "name": "reframe",
+        "path": "pstack/skills/reframe",
+        "evaluation": "no_tasks"
+      },
+      {
+        "name": "reproduce-and-fix-issues",
+        "path": "pstack/automations/benny/skills/reproduce-and-fix-issues",
+        "evaluation": "no_tasks"
+      },
+      {
+        "name": "review-and-ship",
+        "path": "cursor-team-kit/skills/review-and-ship",
+        "evaluation": "no_tasks"
+      },
+      {
+        "name": "review-plugin-submission",
+        "path": "create-plugin/skills/review-plugin-submission",
+        "evaluation": "no_tasks"
+      },
+      {
+        "name": "run-learning-retrospective",
+        "path": "teaching/skills/run-learning-retrospective",
+        "evaluation": "no_tasks"
+      },
+      {
+        "name": "run-smoke-tests",
+        "path": "cursor-team-kit/skills/run-smoke-tests",
+        "evaluation": "no_tasks"
+      },
+      {
+        "name": "setup-benny",
+        "path": "pstack/automations/benny/skills/setup-benny",
+        "evaluation": "no_tasks"
+      },
+      {
+        "name": "setup-pstack",
+        "path": "harness/pstack/claude-code/skills/setup-pstack",
+        "evaluation": "no_tasks"
+      },
+      {
+        "name": "setup-pstack",
+        "path": "pstack/skills/setup-pstack",
+        "evaluation": "no_tasks"
+      },
+      {
+        "name": "sharpen",
+        "path": "harness/pstack/claude-code/skills/sharpen",
+        "evaluation": "no_tasks"
+      },
+      {
+        "name": "sharpen",
+        "path": "pstack/skills/sharpen",
+        "evaluation": "no_tasks"
+      },
+      {
+        "name": "show-me-your-work",
+        "path": "harness/pstack/claude-code/skills/show-me-your-work",
+        "evaluation": "no_tasks"
+      },
+      {
+        "name": "show-me-your-work",
+        "path": "pstack/skills/show-me-your-work",
+        "evaluation": "no_tasks"
+      },
+      {
+        "name": "statechart",
+        "path": "harness/pstack/claude-code/skills/statechart",
+        "evaluation": "no_tasks"
+      },
+      {
+        "name": "statechart",
+        "path": "pstack/skills/statechart",
+        "evaluation": "no_tasks"
+      },
+      {
+        "name": "swarm",
+        "path": "harness/pstack/claude-code/skills/swarm",
+        "evaluation": "no_tasks"
+      },
+      {
+        "name": "swarm",
+        "path": "pstack/skills/swarm",
+        "evaluation": "no_tasks"
+      },
+      {
+        "name": "tailscale-setup",
+        "path": "third_party/tailscale/skills/tailscale-setup",
+        "evaluation": "no_tasks"
+      },
+      {
+        "name": "tdd",
+        "path": "harness/pstack/claude-code/skills/tdd",
+        "evaluation": "no_tasks"
+      },
+      {
+        "name": "tdd",
+        "path": "pstack/skills/tdd",
+        "evaluation": "no_tasks"
+      },
+      {
+        "name": "teach",
+        "path": "harness/pstack/claude-code/skills/teach",
+        "evaluation": "no_tasks"
+      },
+      {
+        "name": "teach",
+        "path": "pstack/skills/teach",
+        "evaluation": "no_tasks"
+      },
+      {
+        "name": "technical-writing",
+        "path": "harness/pstack/claude-code/skills/technical-writing",
+        "evaluation": "no_tasks"
+      },
+      {
+        "name": "technical-writing",
+        "path": "pstack/skills/technical-writing",
+        "evaluation": "no_tasks"
+      },
+      {
+        "name": "thermo-nuclear-code-quality-review",
+        "path": "cursor-team-kit/skills/thermo-nuclear-code-quality-review",
+        "evaluation": "no_tasks"
+      },
+      {
+        "name": "thermo-nuclear-code-quality-review",
+        "path": "thermos/skills/thermo-nuclear-code-quality-review",
+        "evaluation": "no_tasks"
+      },
+      {
+        "name": "thermo-nuclear-review",
+        "path": "thermos/skills/thermo-nuclear-review",
+        "evaluation": "no_tasks"
+      },
+      {
+        "name": "thermos",
+        "path": "thermos/skills/thermos",
+        "evaluation": "no_tasks"
+      },
+      {
+        "name": "triage-issue-reports",
+        "path": "pstack/automations/benny/skills/triage-issue-reports",
+        "evaluation": "no_tasks"
+      },
+      {
+        "name": "typescript-best-practices",
+        "path": "harness/pstack/claude-code/skills/typescript-best-practices",
+        "evaluation": "no_tasks"
+      },
+      {
+        "name": "typescript-best-practices",
+        "path": "pstack/skills/typescript-best-practices",
+        "evaluation": "no_tasks"
+      },
+      {
+        "name": "unslop",
+        "path": "harness/pstack/claude-code/skills/unslop",
+        "evaluation": "no_tasks"
+      },
+      {
+        "name": "unslop",
+        "path": "pstack/skills/unslop",
+        "evaluation": "no_tasks"
+      },
+      {
+        "name": "verify-this",
+        "path": "cursor-team-kit/skills/verify-this",
+        "evaluation": "no_tasks"
+      },
+      {
+        "name": "weekly-review",
+        "path": "cursor-team-kit/skills/weekly-review",
+        "evaluation": "no_tasks"
+      },
+      {
+        "name": "what-did-i-get-done",
+        "path": "cursor-team-kit/skills/what-did-i-get-done",
+        "evaluation": "no_tasks"
+      },
+      {
+        "name": "why",
+        "path": "harness/pstack/claude-code/skills/why",
+        "evaluation": "no_tasks"
+      },
+      {
+        "name": "why",
+        "path": "pstack/skills/why",
+        "evaluation": "no_tasks"
+      },
+      {
+        "name": "workflow-from-chats",
+        "path": "cursor-team-kit/skills/workflow-from-chats",
+        "evaluation": "no_tasks"
+      }
+    ],
+    "shared_findings": [],
+    "plan_digest": "sha256:15c8f1f944d9d89653a1d38c4ac28309ac48358d6a9af1f5f965ce8845a895a2"
+  }
+}

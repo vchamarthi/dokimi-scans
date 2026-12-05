@@ -1,0 +1,593 @@
+{
+  "schema_version": "cli_output.v1",
+  "kind": "repo inspect",
+  "run_id": "20261201T195603Z-0f4155d7",
+  "status": "complete",
+  "verdict": null,
+  "reason": null,
+  "error": null,
+  "summary": {
+    "dokimi_version": "0.2.0"
+  },
+  "subjects": [],
+  "artifacts": null,
+  "cost": {
+    "spent_usd": 0.0,
+    "cap_usd": null,
+    "remaining_usd": null,
+    "estimate_kind": null,
+    "calls": 0,
+    "priced": null
+  },
+  "limits": [],
+  "next": [
+    {
+      "argv": [
+        "dokimi",
+        "repo",
+        "budget",
+        "<checkouts>/mkl-service"
+      ],
+      "why": "Count the characters of guidance this source loads at the start of a session.",
+      "spends": false,
+      "est_usd": 0,
+      "kind": "sequence"
+    }
+  ],
+  "data": {
+    "schema_version": "repo_environment.v1",
+    "run_id": "20261201T195603Z-0f4155d7",
+    "dokimi_version": "0.2.0",
+    "repo": {
+      "tree": "<checkouts>/mkl-service",
+      "sha": null
+    },
+    "instructions": [
+      {
+        "path": ".github/AGENTS.md",
+        "harnesses": [
+          "codex",
+          "github-copilot",
+          "cursor",
+          "windsurf",
+          "cline",
+          "generic"
+        ],
+        "scope": "path-specific",
+        "activation": "path-scoped",
+        "directory": ".github",
+        "mode": null,
+        "legacy": false,
+        "local_private": false,
+        "size_bytes": 5282,
+        "notes": []
+      },
+      {
+        "path": ".github/copilot-instructions.md",
+        "harnesses": [
+          "github-copilot"
+        ],
+        "scope": "root",
+        "activation": "always",
+        "directory": null,
+        "mode": null,
+        "legacy": false,
+        "local_private": false,
+        "size_bytes": 2275,
+        "notes": []
+      },
+      {
+        "path": "AGENTS.md",
+        "harnesses": [
+          "codex",
+          "github-copilot",
+          "cursor",
+          "windsurf",
+          "cline",
+          "generic",
+          "claude-code"
+        ],
+        "scope": "root",
+        "activation": "always",
+        "directory": null,
+        "mode": null,
+        "legacy": false,
+        "local_private": false,
+        "size_bytes": 5897,
+        "notes": []
+      },
+      {
+        "path": "conda-recipe/AGENTS.md",
+        "harnesses": [
+          "codex",
+          "github-copilot",
+          "cursor",
+          "windsurf",
+          "cline",
+          "generic"
+        ],
+        "scope": "path-specific",
+        "activation": "path-scoped",
+        "directory": "conda-recipe",
+        "mode": null,
+        "legacy": false,
+        "local_private": false,
+        "size_bytes": 896,
+        "notes": []
+      },
+      {
+        "path": "examples/AGENTS.md",
+        "harnesses": [
+          "codex",
+          "github-copilot",
+          "cursor",
+          "windsurf",
+          "cline",
+          "generic"
+        ],
+        "scope": "path-specific",
+        "activation": "path-scoped",
+        "directory": "examples",
+        "mode": null,
+        "legacy": false,
+        "local_private": false,
+        "size_bytes": 669,
+        "notes": []
+      },
+      {
+        "path": "mkl/AGENTS.md",
+        "harnesses": [
+          "codex",
+          "github-copilot",
+          "cursor",
+          "windsurf",
+          "cline",
+          "generic"
+        ],
+        "scope": "path-specific",
+        "activation": "path-scoped",
+        "directory": "mkl",
+        "mode": null,
+        "legacy": false,
+        "local_private": false,
+        "size_bytes": 7606,
+        "notes": []
+      },
+      {
+        "path": "mkl/tests/AGENTS.md",
+        "harnesses": [
+          "codex",
+          "github-copilot",
+          "cursor",
+          "windsurf",
+          "cline",
+          "generic"
+        ],
+        "scope": "path-specific",
+        "activation": "path-scoped",
+        "directory": "mkl/tests",
+        "mode": null,
+        "legacy": false,
+        "local_private": false,
+        "size_bytes": 5409,
+        "notes": []
+      }
+    ],
+    "checks": [
+      {
+        "ecosystem": "python",
+        "kind": "build",
+        "basis": "declared",
+        "directory": ".",
+        "evidence": "pyproject.toml",
+        "name": "build-system"
+      },
+      {
+        "ecosystem": "python",
+        "kind": "lint",
+        "basis": "declared",
+        "directory": ".",
+        "evidence": ".flake8",
+        "name": null
+      },
+      {
+        "ecosystem": "python",
+        "kind": "lint",
+        "basis": "declared",
+        "directory": ".",
+        "evidence": "pyproject.toml",
+        "name": "tool.black"
+      },
+      {
+        "ecosystem": "python",
+        "kind": "lint",
+        "basis": "declared",
+        "directory": ".",
+        "evidence": "pyproject.toml",
+        "name": "tool.isort"
+      },
+      {
+        "ecosystem": "pre-commit",
+        "kind": "lint",
+        "basis": "declared",
+        "directory": ".",
+        "evidence": ".pre-commit-config.yaml",
+        "name": "actionlint"
+      },
+      {
+        "ecosystem": "pre-commit",
+        "kind": "lint",
+        "basis": "declared",
+        "directory": ".",
+        "evidence": ".pre-commit-config.yaml",
+        "name": "black"
+      },
+      {
+        "ecosystem": "pre-commit",
+        "kind": "lint",
+        "basis": "declared",
+        "directory": ".",
+        "evidence": ".pre-commit-config.yaml",
+        "name": "check-added-large-files"
+      },
+      {
+        "ecosystem": "pre-commit",
+        "kind": "lint",
+        "basis": "declared",
+        "directory": ".",
+        "evidence": ".pre-commit-config.yaml",
+        "name": "check-ast"
+      },
+      {
+        "ecosystem": "pre-commit",
+        "kind": "lint",
+        "basis": "declared",
+        "directory": ".",
+        "evidence": ".pre-commit-config.yaml",
+        "name": "check-builtin-literals"
+      },
+      {
+        "ecosystem": "pre-commit",
+        "kind": "lint",
+        "basis": "declared",
+        "directory": ".",
+        "evidence": ".pre-commit-config.yaml",
+        "name": "check-case-conflict"
+      },
+      {
+        "ecosystem": "pre-commit",
+        "kind": "lint",
+        "basis": "declared",
+        "directory": ".",
+        "evidence": ".pre-commit-config.yaml",
+        "name": "check-executables-have-shebangs"
+      },
+      {
+        "ecosystem": "pre-commit",
+        "kind": "lint",
+        "basis": "declared",
+        "directory": ".",
+        "evidence": ".pre-commit-config.yaml",
+        "name": "check-illegal-windows-names"
+      },
+      {
+        "ecosystem": "pre-commit",
+        "kind": "lint",
+        "basis": "declared",
+        "directory": ".",
+        "evidence": ".pre-commit-config.yaml",
+        "name": "check-merge-conflict"
+      },
+      {
+        "ecosystem": "pre-commit",
+        "kind": "lint",
+        "basis": "declared",
+        "directory": ".",
+        "evidence": ".pre-commit-config.yaml",
+        "name": "check-toml"
+      },
+      {
+        "ecosystem": "pre-commit",
+        "kind": "lint",
+        "basis": "declared",
+        "directory": ".",
+        "evidence": ".pre-commit-config.yaml",
+        "name": "clang-format"
+      },
+      {
+        "ecosystem": "pre-commit",
+        "kind": "lint",
+        "basis": "declared",
+        "directory": ".",
+        "evidence": ".pre-commit-config.yaml",
+        "name": "codespell"
+      },
+      {
+        "ecosystem": "pre-commit",
+        "kind": "lint",
+        "basis": "declared",
+        "directory": ".",
+        "evidence": ".pre-commit-config.yaml",
+        "name": "cython-lint"
+      },
+      {
+        "ecosystem": "pre-commit",
+        "kind": "lint",
+        "basis": "declared",
+        "directory": ".",
+        "evidence": ".pre-commit-config.yaml",
+        "name": "debug-statements"
+      },
+      {
+        "ecosystem": "pre-commit",
+        "kind": "lint",
+        "basis": "declared",
+        "directory": ".",
+        "evidence": ".pre-commit-config.yaml",
+        "name": "destroyed-symlinks"
+      },
+      {
+        "ecosystem": "pre-commit",
+        "kind": "lint",
+        "basis": "declared",
+        "directory": ".",
+        "evidence": ".pre-commit-config.yaml",
+        "name": "double-quote-cython-strings"
+      },
+      {
+        "ecosystem": "pre-commit",
+        "kind": "lint",
+        "basis": "declared",
+        "directory": ".",
+        "evidence": ".pre-commit-config.yaml",
+        "name": "end-of-file-fixer"
+      },
+      {
+        "ecosystem": "pre-commit",
+        "kind": "lint",
+        "basis": "declared",
+        "directory": ".",
+        "evidence": ".pre-commit-config.yaml",
+        "name": "fix-byte-order-marker"
+      },
+      {
+        "ecosystem": "pre-commit",
+        "kind": "lint",
+        "basis": "declared",
+        "directory": ".",
+        "evidence": ".pre-commit-config.yaml",
+        "name": "flake8"
+      },
+      {
+        "ecosystem": "pre-commit",
+        "kind": "lint",
+        "basis": "declared",
+        "directory": ".",
+        "evidence": ".pre-commit-config.yaml",
+        "name": "gitleaks"
+      },
+      {
+        "ecosystem": "pre-commit",
+        "kind": "lint",
+        "basis": "declared",
+        "directory": ".",
+        "evidence": ".pre-commit-config.yaml",
+        "name": "isort"
+      },
+      {
+        "ecosystem": "pre-commit",
+        "kind": "lint",
+        "basis": "declared",
+        "directory": ".",
+        "evidence": ".pre-commit-config.yaml",
+        "name": "mixed-line-ending"
+      },
+      {
+        "ecosystem": "pre-commit",
+        "kind": "lint",
+        "basis": "declared",
+        "directory": ".",
+        "evidence": ".pre-commit-config.yaml",
+        "name": "no-commit-to-branch"
+      },
+      {
+        "ecosystem": "pre-commit",
+        "kind": "lint",
+        "basis": "declared",
+        "directory": ".",
+        "evidence": ".pre-commit-config.yaml",
+        "name": "pretty-format-toml"
+      },
+      {
+        "ecosystem": "pre-commit",
+        "kind": "lint",
+        "basis": "declared",
+        "directory": ".",
+        "evidence": ".pre-commit-config.yaml",
+        "name": "pylint"
+      },
+      {
+        "ecosystem": "pre-commit",
+        "kind": "lint",
+        "basis": "declared",
+        "directory": ".",
+        "evidence": ".pre-commit-config.yaml",
+        "name": "python-check-blanket-noqa"
+      },
+      {
+        "ecosystem": "pre-commit",
+        "kind": "lint",
+        "basis": "declared",
+        "directory": ".",
+        "evidence": ".pre-commit-config.yaml",
+        "name": "python-check-blanket-type-ignore"
+      },
+      {
+        "ecosystem": "pre-commit",
+        "kind": "lint",
+        "basis": "declared",
+        "directory": ".",
+        "evidence": ".pre-commit-config.yaml",
+        "name": "python-check-mock-methods"
+      },
+      {
+        "ecosystem": "pre-commit",
+        "kind": "lint",
+        "basis": "declared",
+        "directory": ".",
+        "evidence": ".pre-commit-config.yaml",
+        "name": "python-no-eval"
+      },
+      {
+        "ecosystem": "pre-commit",
+        "kind": "lint",
+        "basis": "declared",
+        "directory": ".",
+        "evidence": ".pre-commit-config.yaml",
+        "name": "python-no-log-warn"
+      },
+      {
+        "ecosystem": "pre-commit",
+        "kind": "lint",
+        "basis": "declared",
+        "directory": ".",
+        "evidence": ".pre-commit-config.yaml",
+        "name": "python-use-type-annotations"
+      },
+      {
+        "ecosystem": "pre-commit",
+        "kind": "lint",
+        "basis": "declared",
+        "directory": ".",
+        "evidence": ".pre-commit-config.yaml",
+        "name": "rst-backticks"
+      },
+      {
+        "ecosystem": "pre-commit",
+        "kind": "lint",
+        "basis": "declared",
+        "directory": ".",
+        "evidence": ".pre-commit-config.yaml",
+        "name": "rst-directive-colons"
+      },
+      {
+        "ecosystem": "pre-commit",
+        "kind": "lint",
+        "basis": "declared",
+        "directory": ".",
+        "evidence": ".pre-commit-config.yaml",
+        "name": "rst-inline-touching-normal"
+      },
+      {
+        "ecosystem": "pre-commit",
+        "kind": "lint",
+        "basis": "declared",
+        "directory": ".",
+        "evidence": ".pre-commit-config.yaml",
+        "name": "shellcheck"
+      },
+      {
+        "ecosystem": "pre-commit",
+        "kind": "lint",
+        "basis": "declared",
+        "directory": ".",
+        "evidence": ".pre-commit-config.yaml",
+        "name": "text-unicode-replacement-char"
+      },
+      {
+        "ecosystem": "pre-commit",
+        "kind": "lint",
+        "basis": "declared",
+        "directory": ".",
+        "evidence": ".pre-commit-config.yaml",
+        "name": "trailing-whitespace"
+      }
+    ],
+    "capabilities": [],
+    "scripts": [],
+    "hook_risks": [],
+    "files": {
+      "files": 53,
+      "bytes": 272359,
+      "generated": {
+        "files": 0,
+        "bytes": 0
+      },
+      "minified": [],
+      "test_files": 2,
+      "large_threshold_bytes": 100000,
+      "large": []
+    },
+    "findings": [
+      {
+        "id": "checks.test.runner-unknown",
+        "rule": "checks.test.runner-unknown",
+        "severity": "warning",
+        "confidence": "low",
+        "stages": [
+          "verify"
+        ],
+        "path": null,
+        "why": "2 test files found but no runner is known"
+      },
+      {
+        "id": "checks.typecheck.missing",
+        "rule": "checks.typecheck.missing",
+        "severity": "info",
+        "confidence": "low",
+        "stages": [
+          "verify"
+        ],
+        "path": null,
+        "why": "python code, no type-check script or config found"
+      }
+    ],
+    "counts": {
+      "error": 0,
+      "warning": 1,
+      "info": 1
+    },
+    "stages": [
+      {
+        "stage": "orient",
+        "status": "no_known_blocker",
+        "findings": []
+      },
+      {
+        "stage": "bootstrap",
+        "status": "no_known_blocker",
+        "findings": []
+      },
+      {
+        "stage": "navigate",
+        "status": "no_known_blocker",
+        "findings": []
+      },
+      {
+        "stage": "edit",
+        "status": "no_known_blocker",
+        "findings": []
+      },
+      {
+        "stage": "verify",
+        "status": "attention",
+        "findings": [
+          "checks.test.runner-unknown"
+        ]
+      },
+      {
+        "stage": "deploy",
+        "status": "no_known_blocker",
+        "findings": []
+      }
+    ],
+    "risk": "low",
+    "not_observed": [
+      "whether the commands found run and pass",
+      "CI secrets, runners and required checks",
+      "network access and credentials in the agent's environment",
+      "which instruction files a given harness version loads (measure with `repo reach`)",
+      "how a change is reviewed and merged (branch protection, required reviews)"
+    ]
+  }
+}

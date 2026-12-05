@@ -1,0 +1,22 @@
+usage: dokimi skill novelty ground [-h] --atoms ATOMS [--tool TOOL]
+                                   [--tool-version TOOL_VERSION]
+                                   [--header PATH] [--shared-lib PATH]
+                                   [--prefix PREFIX] [--out OUT]
+
+options:
+  -h, --help            show this help message and exit
+  --atoms ATOMS         atoms.json from `skill novelty atoms`
+  --tool TOOL           Command whose --help lists the valid options, e.g.
+                        'perf report'. Repeatable; an atom gets the check of
+                        each tool it names
+  --tool-version TOOL_VERSION
+                        Version recorded with the help snapshot
+  --header PATH         C header whose API names are known (glob ok; a
+                        directory it cannot list is an error). Repeatable;
+                        needs --prefix
+  --shared-lib PATH     Shared library whose exported symbols (nm -D) are
+                        known. Repeatable; needs --prefix
+  --prefix PREFIX       C identifier prefix ending in '_' (e.g. cblas_) that
+                        scopes --header and --shared-lib: only names with it
+                        are checked. Repeatable
+  --out OUT             Default: rewrite --atoms in place

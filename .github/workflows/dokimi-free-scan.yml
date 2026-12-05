@@ -1,0 +1,41 @@
+# Dokimi free scan: checks your AI skills and guidance files on every change.
+# Free: no AI model is called, no account, no secret. Read-only.
+# Copy this file to .github/workflows/dokimi-free-scan.yml in your repository.
+name: Dokimi free scan
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  scan:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1  # v7.0.1
+        with:
+          persist-credentials: false
+
+      # Installs Dokimi 0.2.0 at its exact commit, with locked dependencies.
+      - uses: intel/dokimi/actions/setup@0883b7e92337c5e860a0c340fba8c1d76421851a  # v0.2.0
+        with:
+          dokimi-ref: 0883b7e92337c5e860a0c340fba8c1d76421851a
+
+      # Fails the check if a skill cannot load or breaks the skill format.
+      # Warnings (missing "use when", unpinned installs, missing links) are listed but do not fail.
+      - name: Check skills
+        run: dokimi catalog check --root . --kind skills --strict
+
+      # Checks that files, commands and links named in AGENTS.md, CLAUDE.md and similar files exist.
+      - name: Check guidance files
+        run: dokimi repo scan .
+
+      # Shows how much guidance text the assistant loads at the start, and what it skips. Never fails.
+      - name: Show what the assistant loads
+        if: always()
+        run: dokimi repo budget . || true

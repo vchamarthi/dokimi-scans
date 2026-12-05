@@ -1,0 +1,11 @@
+usage: dokimi eval score ragas [-h] --answers ANSWERS
+                               [--ragas-model RAGAS_MODEL]
+                               [--ragas-provider {openai,anthropic}]
+
+options:
+  -h, --help            show this help message and exit
+  --answers ANSWERS     Path to answers JSON file
+  --ragas-model RAGAS_MODEL
+                        LLM for RAGAS judge (default: claude-sonnet-5-5)
+  --ragas-provider {openai,anthropic}
+                        Provider for RAGAS judge LLM (default: anthropic)

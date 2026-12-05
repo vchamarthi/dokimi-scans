@@ -1,0 +1,25 @@
+{
+  "slug": "vercel-labs/agent-skills",
+  "url": "https://github.com/vercel-labs/agent-skills.git",
+  "public": true,
+  "default_branch": "main",
+  "commit": "5a37a6329fbad3666c3207392a6a7c0110e92efb",
+  "snapshot_commit_date": "2026-11-20T11:19:46-08:00",
+  "git_push_url": "DISABLED",
+  "tracked_skill_files": 9,
+  "distinct_skill_bodies": 9,
+  "skill_sha256": {
+    "skills/composition-patterns/SKILL.md": "e38e0eaa609316b10423a9a138ed95e35099accd3f735585295c8a8f165c28a3",
+    "skills/deploy-to-vercel/SKILL.md": "418ca2a60d35c551e6cb645f4e82c1b704a8335486ffe74b1b3d0617a17504e5",
+    "skills/react-best-practices/SKILL.md": "71ed7794962fa6e803ee83030517b5b93a9f70fbfeb431ec4535c5480a8d8355",
+    "skills/react-native-skills/SKILL.md": "4012750a5ccbe064ca04af3835d5d1b011979d2d09d9b6df1c8128fac58e0a66",
+    "skills/react-view-transitions/SKILL.md": "693acbddd1d2dcf774286867efbc9a5c09dce2da6f21f8e12618187a92f2106a",
+    "skills/vercel-cli-with-tokens/SKILL.md": "c06bea99e75eab07fde4fae26069baa002f82f39b53f07981704c2901551dd4c",
+    "skills/vercel-optimize/SKILL.md": "95ae2683b30d892d165af92a350c5628b68106f395a59b448857b654e306ed91",
+    "skills/web-design-guidelines/SKILL.md": "360b1240acfffa95e76373db9f837a1f28aba8f6d4c361e3d588be0eaefaa070",
+    "skills/writing-guidelines/SKILL.md": "89a5f581193289b80af58b980090aeed535047c8df2b55ccbaae0de40283a99d"
+  },
+  "root_guidance_symlinks": {
+    "CLAUDE.md": "AGENTS.md"
+  }
+}

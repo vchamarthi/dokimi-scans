@@ -1,0 +1,216 @@
+{
+  "schema_version": "cli_output.v1",
+  "kind": "catalog formats",
+  "run_id": "20261202T223629Z-069bba2b",
+  "status": "complete",
+  "verdict": null,
+  "reason": null,
+  "error": null,
+  "summary": {
+    "dokimi_version": "0.2.0"
+  },
+  "subjects": [],
+  "artifacts": null,
+  "cost": {
+    "spent_usd": 0.0,
+    "cap_usd": null,
+    "remaining_usd": null,
+    "estimate_kind": null,
+    "calls": 0,
+    "priced": null
+  },
+  "limits": [],
+  "next": [],
+  "data": {
+    "root": "/tmp/task5/github__lever",
+    "summary": {
+      "agent-skill": {
+        "n": 16,
+        "loadable": 16,
+        "with_problems": 0,
+        "selected_by": {
+          "description": 16
+        },
+        "hosts": {}
+      }
+    },
+    "packages": [
+      {
+        "path": "skills/automate-it/SKILL.md",
+        "format": "agent-skill",
+        "name": "automate-it",
+        "selected_by": "description",
+        "loadable": true,
+        "host": null,
+        "description_chars": 556,
+        "problems": [],
+        "details": {}
+      },
+      {
+        "path": "skills/autonomous-delivery/SKILL.md",
+        "format": "agent-skill",
+        "name": "autonomous-delivery",
+        "selected_by": "description",
+        "loadable": true,
+        "host": null,
+        "description_chars": 481,
+        "problems": [],
+        "details": {}
+      },
+      {
+        "path": "skills/autonomy-dial/SKILL.md",
+        "format": "agent-skill",
+        "name": "autonomy-dial",
+        "selected_by": "description",
+        "loadable": true,
+        "host": null,
+        "description_chars": 604,
+        "problems": [],
+        "details": {}
+      },
+      {
+        "path": "skills/brief/SKILL.md",
+        "format": "agent-skill",
+        "name": "brief",
+        "selected_by": "description",
+        "loadable": true,
+        "host": null,
+        "description_chars": 577,
+        "problems": [],
+        "details": {}
+      },
+      {
+        "path": "skills/cross-model-review/SKILL.md",
+        "format": "agent-skill",
+        "name": "cross-model-review",
+        "selected_by": "description",
+        "loadable": true,
+        "host": null,
+        "description_chars": 592,
+        "problems": [],
+        "details": {}
+      },
+      {
+        "path": "skills/experiment-arms/SKILL.md",
+        "format": "agent-skill",
+        "name": "experiment-arms",
+        "selected_by": "description",
+        "loadable": true,
+        "host": null,
+        "description_chars": 597,
+        "problems": [],
+        "details": {}
+      },
+      {
+        "path": "skills/find-the-loop/SKILL.md",
+        "format": "agent-skill",
+        "name": "find-the-loop",
+        "selected_by": "description",
+        "loadable": true,
+        "host": null,
+        "description_chars": 656,
+        "problems": [],
+        "details": {}
+      },
+      {
+        "path": "skills/keep-the-pool-full/SKILL.md",
+        "format": "agent-skill",
+        "name": "keep-the-pool-full",
+        "selected_by": "description",
+        "loadable": true,
+        "host": null,
+        "description_chars": 454,
+        "problems": [],
+        "details": {}
+      },
+      {
+        "path": "skills/landing-plan/SKILL.md",
+        "format": "agent-skill",
+        "name": "landing-plan",
+        "selected_by": "description",
+        "loadable": true,
+        "host": null,
+        "description_chars": 482,
+        "problems": [],
+        "details": {}
+      },
+      {
+        "path": "skills/lever/SKILL.md",
+        "format": "agent-skill",
+        "name": "lever",
+        "selected_by": "description",
+        "loadable": true,
+        "host": null,
+        "description_chars": 505,
+        "problems": [],
+        "details": {}
+      },
+      {
+        "path": "skills/pr-shepherd/SKILL.md",
+        "format": "agent-skill",
+        "name": "pr-shepherd",
+        "selected_by": "description",
+        "loadable": true,
+        "host": null,
+        "description_chars": 512,
+        "problems": [],
+        "details": {}
+      },
+      {
+        "path": "skills/progress-contract/SKILL.md",
+        "format": "agent-skill",
+        "name": "progress-contract",
+        "selected_by": "description",
+        "loadable": true,
+        "host": null,
+        "description_chars": 557,
+        "problems": [],
+        "details": {}
+      },
+      {
+        "path": "skills/prompt-mirror/SKILL.md",
+        "format": "agent-skill",
+        "name": "prompt-mirror",
+        "selected_by": "description",
+        "loadable": true,
+        "host": null,
+        "description_chars": 356,
+        "problems": [],
+        "details": {}
+      },
+      {
+        "path": "skills/refactor-pipeline/SKILL.md",
+        "format": "agent-skill",
+        "name": "refactor-pipeline",
+        "selected_by": "description",
+        "loadable": true,
+        "host": null,
+        "description_chars": 420,
+        "problems": [],
+        "details": {}
+      },
+      {
+        "path": "skills/run-health-review/SKILL.md",
+        "format": "agent-skill",
+        "name": "run-health-review",
+        "selected_by": "description",
+        "loadable": true,
+        "host": null,
+        "description_chars": 486,
+        "problems": [],
+        "details": {}
+      },
+      {
+        "path": "skills/steer-once/SKILL.md",
+        "format": "agent-skill",
+        "name": "steer-once",
+        "selected_by": "description",
+        "loadable": true,
+        "host": null,
+        "description_chars": 567,
+        "problems": [],
+        "details": {}
+      }
+    ]
+  }
+}

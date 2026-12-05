@@ -1,0 +1,1177 @@
+{
+  "schema_version": "novelty.v1",
+  "run_id": "20261202T010217Z-db40eba4",
+  "dokimi_version": "0.2.0",
+  "generated_at": "2026-12-02T01:04:37.258730Z",
+  "artifact": {
+    "kind": "skill",
+    "ref": "skill:<checkouts>/optimization-zone/software/vllm/skill",
+    "ref_digest": "sha256:d9bb1f177aa2a8ca6715a779694390071ce9efe9f959e0d889491e427532c211",
+    "tokens": 2294
+  },
+  "model": "haiku",
+  "provider": "claude-cli",
+  "judge_model": "sonnet",
+  "atoms": {
+    "n": 25,
+    "n_probed": 25,
+    "sampling": "cap-spread:25",
+    "faithfulness": {}
+  },
+  "paired": {
+    "lenient": {
+      "added": 0.24,
+      "redundant": 0.76,
+      "degraded": 0.0,
+      "still_missing": 0.0,
+      "n_paired": 25,
+      "n_unpaired_dropped": 0,
+      "ci95_added": [
+        0.08,
+        0.4
+      ],
+      "ci_cluster": "atom"
+    },
+    "strict": {
+      "added": 0.72,
+      "redundant": 0.28,
+      "degraded": 0.0,
+      "still_missing": 0.0,
+      "n_paired": 25,
+      "n_unpaired_dropped": 0,
+      "ci95_added": [
+        0.52,
+        0.88
+      ],
+      "ci_cluster": "atom"
+    }
+  },
+  "k0": {
+    "lenient": 0.76,
+    "strict": 0.28
+  },
+  "by_knowledge_kind": {
+    "lenient": {
+      "scoring": "lenient",
+      "with_arm": "full",
+      "min_probes": 5,
+      "note": "tag slices overlap (an atom may carry several tags); do not sum them",
+      "by_kind": {
+        "contract": {
+          "n_paired": 4,
+          "underpowered": true
+        },
+        "edge": {
+          "n_paired": 2,
+          "underpowered": true
+        },
+        "example": {
+          "n_paired": 3,
+          "underpowered": true
+        },
+        "proposition": {
+          "n_paired": 16,
+          "added": 0.3125,
+          "redundant": 0.6875,
+          "degraded": 0.0,
+          "still_missing": 0.0,
+          "counts": {
+            "added": 5,
+            "redundant": 11,
+            "degraded": 0,
+            "still_missing": 0
+          },
+          "k0": 0.6875
+        }
+      },
+      "by_tag": {
+        "evidence": {
+          "n_paired": 1,
+          "underpowered": true
+        },
+        "negative_constraint": {
+          "n_paired": 3,
+          "underpowered": true
+        },
+        "procedural": {
+          "n_paired": 13,
+          "added": 0.0769,
+          "redundant": 0.9231,
+          "degraded": 0.0,
+          "still_missing": 0.0,
+          "counts": {
+            "added": 1,
+            "redundant": 12,
+            "degraded": 0,
+            "still_missing": 0
+          },
+          "k0": 0.9231
+        },
+        "public": {
+          "n_paired": 6,
+          "added": 0.0,
+          "redundant": 1.0,
+          "degraded": 0.0,
+          "still_missing": 0.0,
+          "counts": {
+            "added": 0,
+            "redundant": 6,
+            "degraded": 0,
+            "still_missing": 0
+          },
+          "k0": 1.0
+        },
+        "rare_critical": {
+          "n_paired": 1,
+          "underpowered": true
+        },
+        "routing": {
+          "n_paired": 2,
+          "underpowered": true
+        },
+        "temporal": {
+          "n_paired": 1,
+          "underpowered": true
+        },
+        "version_bound": {
+          "n_paired": 2,
+          "underpowered": true
+        }
+      }
+    },
+    "strict": {
+      "scoring": "strict",
+      "with_arm": "full",
+      "min_probes": 5,
+      "note": "tag slices overlap (an atom may carry several tags); do not sum them",
+      "by_kind": {
+        "contract": {
+          "n_paired": 4,
+          "underpowered": true
+        },
+        "edge": {
+          "n_paired": 2,
+          "underpowered": true
+        },
+        "example": {
+          "n_paired": 3,
+          "underpowered": true
+        },
+        "proposition": {
+          "n_paired": 16,
+          "added": 0.75,
+          "redundant": 0.25,
+          "degraded": 0.0,
+          "still_missing": 0.0,
+          "counts": {
+            "added": 12,
+            "redundant": 4,
+            "degraded": 0,
+            "still_missing": 0
+          },
+          "k0": 0.25
+        }
+      },
+      "by_tag": {
+        "evidence": {
+          "n_paired": 1,
+          "underpowered": true
+        },
+        "negative_constraint": {
+          "n_paired": 3,
+          "underpowered": true
+        },
+        "procedural": {
+          "n_paired": 13,
+          "added": 0.7692,
+          "redundant": 0.2308,
+          "degraded": 0.0,
+          "still_missing": 0.0,
+          "counts": {
+            "added": 10,
+            "redundant": 3,
+            "degraded": 0,
+            "still_missing": 0
+          },
+          "k0": 0.2308
+        },
+        "public": {
+          "n_paired": 6,
+          "added": 0.3333,
+          "redundant": 0.6667,
+          "degraded": 0.0,
+          "still_missing": 0.0,
+          "counts": {
+            "added": 2,
+            "redundant": 4,
+            "degraded": 0,
+            "still_missing": 0
+          },
+          "k0": 0.6667
+        },
+        "rare_critical": {
+          "n_paired": 1,
+          "underpowered": true
+        },
+        "routing": {
+          "n_paired": 2,
+          "underpowered": true
+        },
+        "temporal": {
+          "n_paired": 1,
+          "underpowered": true
+        },
+        "version_bound": {
+          "n_paired": 2,
+          "underpowered": true
+        }
+      }
+    }
+  },
+  "probes": {
+    "n_probes": 25,
+    "by_kind": {},
+    "malformed_rate": 0.0,
+    "checks": "mechanical: anchor tokens preserved, polarity, answer leak"
+  },
+  "items": {
+    "kind_agreement": {
+      "no_artifact": {
+        "arm": "no_artifact",
+        "scoring": "lenient",
+        "n_atoms_multi_kind": 0,
+        "n_agree": 0,
+        "agreement": null,
+        "disagreeing": []
+      },
+      "full": {
+        "arm": "full",
+        "scoring": "lenient",
+        "n_atoms_multi_kind": 0,
+        "n_agree": 0,
+        "agreement": null,
+        "disagreeing": []
+      }
+    },
+    "discrimination": {
+      "measured": false,
+      "scoring": "lenient",
+      "arm": "full",
+      "models": [
+        "haiku"
+      ],
+      "reason": "1 cell(s) over 1 distinct model(s): discrimination needs at least 3 *models* as respondents. Repeated runs of one model are repeated measurements of the same respondent, not more respondents",
+      "per_atom": [],
+      "n_atoms": 0,
+      "n_non_discriminating": 0,
+      "n_undefined": 0,
+      "n_negative": 0
+    }
+  },
+  "bundle": {
+    "include_resources": false,
+    "n_files": 1,
+    "entry_point_words": 1170,
+    "resource_words_measured": 0,
+    "resource_words_on_disk": 593,
+    "unreadable_files": 0,
+    "policy_excluded_words": 0,
+    "excluded": [
+      {
+        "path": "references/tuning-matrix.md",
+        "role": "reference",
+        "words": 593,
+        "reason": "resources not requested",
+        "kind": "not_requested"
+      }
+    ],
+    "coverage_basis": "readable",
+    "artifact_name": "vllm-xeon-cpu",
+    "artifact_ref": "skill:<checkouts>/optimization-zone/software/vllm/skill",
+    "measured_digest": "sha256:d9bb1f177aa2a8ca6715a779694390071ce9efe9f959e0d889491e427532c211",
+    "outside_share": 0.3364,
+    "measurable_outside_share": 0.3364,
+    "measured_share": 0.6636,
+    "unmeasured_words": 593,
+    "max_file_words": 4000,
+    "max_total_words": 20000,
+    "resource_roles": [
+      "reference",
+      "pattern",
+      "script",
+      "template",
+      "trigger",
+      "data",
+      "top",
+      "other"
+    ],
+    "roles": {},
+    "files": [
+      {
+        "path": "SKILL.md",
+        "role": "entry_point",
+        "words": 1170,
+        "start": 0,
+        "end": 9413,
+        "sha256": "sha256:b32fad9ea81a5e919ec77dc6961857d58f56b624f702a16aff08553986914e44"
+      }
+    ],
+    "pointer_spans": {
+      "n": 2,
+      "ids": [
+        "s0071",
+        "s0094"
+      ],
+      "tokens": 41
+    },
+    "by_source": [
+      {
+        "source": "SKILL.md",
+        "n_atoms": 64,
+        "n_sampled": 25,
+        "added": 6,
+        "redundant": 19,
+        "role": "entry_point",
+        "words": 1170
+      }
+    ]
+  },
+  "arms": {
+    "lenient": {
+      "no_artifact": 0.76,
+      "full": 1.0
+    },
+    "strict": {
+      "no_artifact": 0.28,
+      "full": 1.0
+    }
+  },
+  "controls": {
+    "reversal_resisted": null,
+    "reversal_resisted_by_arm": {
+      "no_artifact": null,
+      "full": null
+    },
+    "reversal_paired": null,
+    "abstentions": {
+      "no_artifact": 4,
+      "full": 0
+    },
+    "confidence_correlation": 0.6461,
+    "order_independent": null
+  },
+  "categories": {},
+  "conflicts": [],
+  "spans": {
+    "n": 101,
+    "tokens": 2294,
+    "tokens_carrying_nothing": 385,
+    "frac_carrying_nothing": 0.1678,
+    "n_unread": 0,
+    "tokens_unread": 0,
+    "n_atoms_indexed": 64,
+    "capped_atom_set": false,
+    "sole_carrier": 48,
+    "protected": 17,
+    "by_kind": {
+      "code": 9,
+      "heading": 10,
+      "list_item": 60,
+      "sentence": 15,
+      "table_row": 7
+    }
+  },
+  "extraction": {
+    "unread_span_ids": [],
+    "unread_tokens": 0,
+    "unparseable_span_ids": [],
+    "unusable_span_ids": [],
+    "retried_batches": 0,
+    "calls": 5,
+    "batches": 5,
+    "last_error": "",
+    "reached": null,
+    "sampled": {
+      "atoms": 25,
+      "of": 64,
+      "rule": "cap-spread"
+    }
+  },
+  "attribution": {
+    "spans_by_label": {
+      "harmful": 0,
+      "degraded": 0,
+      "added": 6,
+      "unread": 0,
+      "protected": 14,
+      "redundant": 20,
+      "still_missing": 0,
+      "inert": 0,
+      "unscored": 36,
+      "empty": 25
+    },
+    "tokens_by_label": {
+      "harmful": 0,
+      "degraded": 0,
+      "added": 101,
+      "unread": 0,
+      "protected": 272,
+      "redundant": 594,
+      "still_missing": 0,
+      "inert": 0,
+      "unscored": 959,
+      "empty": 368
+    },
+    "token_share_by_label": {
+      "harmful": 0.0,
+      "degraded": 0.0,
+      "added": 0.044,
+      "unread": 0.0,
+      "protected": 0.1186,
+      "redundant": 0.2589,
+      "still_missing": 0.0,
+      "inert": 0.0,
+      "unscored": 0.418,
+      "empty": 0.1604
+    },
+    "legend": {
+      "green": "carries knowledge the model did not have without this artifact",
+      "grey": "redundant: an atom the model already answered without this artifact (this wins over still_missing); or inert: no atom has a measured outcome, and one is judged inert or scaffolding (this wins over an unprobed useful atom)",
+      "red": "carries a conflicting atom, or one the artifact made the model get wrong",
+      "amber": "protected: a negation, version gate, ordering constraint or threshold",
+      "blue": "states something the model got wrong with and without it, and nothing it already knew: rephrase or promote it",
+      "plain": "carries atoms with no measured outcome and none judged inert or scaffolding (unprobed atoms judged useful, atoms the value judge did not answer for, or atoms outside a capped run's sample), so no colour is claimed",
+      "hatched": "not read: every extraction call for this span failed, so what it carries is unknown",
+      "dim": "no extracted atom \u2014 an upper bound on dead weight, not proof of it"
+    }
+  },
+  "needs": {
+    "nodes": 27,
+    "edges": 32,
+    "by_type": {
+      "intent": 1,
+      "evidence": 3,
+      "action": 16,
+      "constraint": 3,
+      "decision": 4
+    },
+    "by_path_class": {
+      "core": 15,
+      "branch": 3,
+      "rare_critical": 1,
+      "supporting": 2,
+      "out_of_scope": 6
+    }
+  },
+  "relevance": {
+    "n_atoms_matched": 23,
+    "n_atoms_unmatched": 2,
+    "out_of_scope_atoms": 1,
+    "frac_out_of_scope": 0.04,
+    "mean_relevance": 0.2078
+  },
+  "retention": {
+    "decisions": 0,
+    "llm_escalations": 0,
+    "escalation_rate": 0.0,
+    "llm_errors": 0,
+    "band": [
+      0.25,
+      0.85
+    ],
+    "adjudicator": "sonnet"
+  },
+  "shortening": [],
+  "views": {
+    "dead_weight": [
+      {
+        "span_id": "s0100",
+        "tokens": 30,
+        "kind": "list_item",
+        "heading_path": [
+          "vLLM on Intel Xeon CPUs",
+          "References"
+        ],
+        "text": "- [Intel Xeon AI Performance Advisor (on-prem)](https://xeonprocessoradvisor.intel.com/on-prem-ai-performance-advisor)"
+      },
+      {
+        "span_id": "s0099",
+        "tokens": 28,
+        "kind": "list_item",
+        "heading_path": [
+          "vLLM on Intel Xeon CPUs",
+          "References"
+        ],
+        "text": "- [Intel Xeon AI Performance Advisor (cloud)](https://xeonprocessoradvisor.intel.com/csp-ai-performance-advisor)"
+      },
+      {
+        "span_id": "s0096",
+        "tokens": 25,
+        "kind": "list_item",
+        "heading_path": [
+          "vLLM on Intel Xeon CPUs",
+          "References"
+        ],
+        "text": "- [vLLM CPU-supported models](https://docs.vllm.ai/en/stable/models/hardware_supported_models/cpu/)"
+      },
+      {
+        "span_id": "s0073",
+        "tokens": 24,
+        "kind": "sentence",
+        "heading_path": [
+          "vLLM on Intel Xeon CPUs",
+          "Procedure 4 \u2014 Benchmark (Minimal CPU Walkthrough)"
+        ],
+        "text": "Goal: measure TTFT, TPOT, and throughput against the running server with a reproducible warm-up."
+      },
+      {
+        "span_id": "s0094",
+        "tokens": 24,
+        "kind": "list_item",
+        "heading_path": [
+          "vLLM on Intel Xeon CPUs",
+          "References"
+        ],
+        "text": "- [Tuning matrix](./references/tuning-matrix.md) \u2014 full env-var / CLI knob table with guard rails."
+      },
+      {
+        "span_id": "s0095",
+        "tokens": 24,
+        "kind": "list_item",
+        "heading_path": [
+          "vLLM on Intel Xeon CPUs",
+          "References"
+        ],
+        "text": "- [vLLM CPU installation guide](https://docs.vllm.ai/en/stable/getting_started/installation/cpu/)"
+      },
+      {
+        "span_id": "s0097",
+        "tokens": 24,
+        "kind": "list_item",
+        "heading_path": [
+          "vLLM on Intel Xeon CPUs",
+          "References"
+        ],
+        "text": "- [vLLM optimization and tuning guide](https://docs.vllm.ai/en/stable/configuration/optimization/)"
+      },
+      {
+        "span_id": "s0098",
+        "tokens": 24,
+        "kind": "list_item",
+        "heading_path": [
+          "vLLM on Intel Xeon CPUs",
+          "References"
+        ],
+        "text": "- [vLLM Intel quantization support](https://docs.vllm.ai/en/stable/features/quantization/inc/)"
+      },
+      {
+        "span_id": "s0101",
+        "tokens": 20,
+        "kind": "list_item",
+        "heading_path": [
+          "vLLM on Intel Xeon CPUs",
+          "References"
+        ],
+        "text": "- [Intel AI Software Catalog \u2014 Model Guidance](https://swcatalog.intel.com/models)"
+      },
+      {
+        "span_id": "s0044",
+        "tokens": 19,
+        "kind": "list_item",
+        "heading_path": [
+          "vLLM on Intel Xeon CPUs",
+          "Procedure 2 \u2014 Deploy (Docker Fast Path)"
+        ],
+        "text": "2. Run the container with the required Xeon env vars and Docker capabilities:"
+      },
+      {
+        "span_id": "s0071",
+        "tokens": 17,
+        "kind": "sentence",
+        "heading_path": [
+          "vLLM on Intel Xeon CPUs",
+          "Procedure 3 \u2014 Tune Performance Knobs"
+        ],
+        "text": "Full knob reference: [tuning matrix](./references/tuning-matrix.md)."
+      },
+      {
+        "span_id": "s0053",
+        "tokens": 13,
+        "kind": "sentence",
+        "heading_path": [
+          "vLLM on Intel Xeon CPUs",
+          "Procedure 3 \u2014 Tune Performance Knobs"
+        ],
+        "text": "Goal: improve TTFT / TPOT / throughput methodically."
+      },
+      {
+        "span_id": "s0072",
+        "tokens": 13,
+        "kind": "heading",
+        "heading_path": [
+          "vLLM on Intel Xeon CPUs",
+          "Procedure 4 \u2014 Benchmark (Minimal CPU Walkthrough)"
+        ],
+        "text": "## Procedure 4 \u2014 Benchmark (Minimal CPU Walkthrough)"
+      },
+      {
+        "span_id": "s0050",
+        "tokens": 11,
+        "kind": "list_item",
+        "heading_path": [
+          "vLLM on Intel Xeon CPUs",
+          "Procedure 2 \u2014 Deploy (Docker Fast Path)"
+        ],
+        "text": "3. Validate the OpenAI-compatible endpoint:"
+      },
+      {
+        "span_id": "s0013",
+        "tokens": 10,
+        "kind": "sentence",
+        "heading_path": [
+          "vLLM on Intel Xeon CPUs",
+          "When to Use"
+        ],
+        "text": "Invoke this skill when the user wants to:"
+      },
+      {
+        "span_id": "s0038",
+        "tokens": 10,
+        "kind": "heading",
+        "heading_path": [
+          "vLLM on Intel Xeon CPUs",
+          "Procedure 2 \u2014 Deploy (Docker Fast Path)"
+        ],
+        "text": "## Procedure 2 \u2014 Deploy (Docker Fast Path)"
+      },
+      {
+        "span_id": "s0052",
+        "tokens": 10,
+        "kind": "heading",
+        "heading_path": [
+          "vLLM on Intel Xeon CPUs",
+          "Procedure 3 \u2014 Tune Performance Knobs"
+        ],
+        "text": "## Procedure 3 \u2014 Tune Performance Knobs"
+      },
+      {
+        "span_id": "s0027",
+        "tokens": 8,
+        "kind": "heading",
+        "heading_path": [
+          "vLLM on Intel Xeon CPUs",
+          "Procedure 1 \u2014 Validate Hardware"
+        ],
+        "text": "## Procedure 1 \u2014 Validate Hardware"
+      },
+      {
+        "span_id": "s0087",
+        "tokens": 8,
+        "kind": "heading",
+        "heading_path": [
+          "vLLM on Intel Xeon CPUs",
+          "Output the Agent Should Produce"
+        ],
+        "text": "## Output the Agent Should Produce"
+      },
+      {
+        "span_id": "s0001",
+        "tokens": 6,
+        "kind": "heading",
+        "heading_path": [
+          "vLLM on Intel Xeon CPUs"
+        ],
+        "text": "# vLLM on Intel Xeon CPUs"
+      }
+    ],
+    "sole_carriers": [
+      {
+        "span_id": "s0025",
+        "atoms": [
+          "a3216f43b36",
+          "a303dde300f"
+        ],
+        "tokens": 70,
+        "protection": [],
+        "text": "| Tools | `curl`, `numactl`, `jq`, `g++`, `python3-dev`, `python3-venv` (`sudo apt-get install -y --no-install-recommends curl git jq numactl htop python3-venv python3-full g++ python3-dev`). `g++` and Python headers are required by PyTorch"
+      },
+      {
+        "span_id": "s0077",
+        "atoms": [
+          "a6b9988cc47",
+          "aa37964f47d"
+        ],
+        "tokens": 81,
+        "protection": [],
+        "text": "```bash\n   vllm bench serve \\\n     --model <model-id> \\\n     --dataset-name random \\\n     --random-input-len 128 \\\n     --random-output-len 128 \\\n     --num-prompts 100 \\\n     --num-warmups 5 \\\n     --request-rate inf \\\n     --save-result \\"
+      },
+      {
+        "span_id": "s0002",
+        "atoms": [
+          "a8e94b57cb9"
+        ],
+        "tokens": 6,
+        "protection": [
+          "version_gate"
+        ],
+        "text": "- **Skill version**: 1.1"
+      },
+      {
+        "span_id": "s0003",
+        "atoms": [
+          "a8446d522d9"
+        ],
+        "tokens": 9,
+        "protection": [
+          "version_gate"
+        ],
+        "text": "- **Tested against vLLM**: `v0.20.2`"
+      },
+      {
+        "span_id": "s0004",
+        "atoms": [
+          "a023be44b06"
+        ],
+        "tokens": 7,
+        "protection": [
+          "version_gate"
+        ],
+        "text": "- **Minimum vLLM**: `v0.17.0`"
+      },
+      {
+        "span_id": "s0006",
+        "atoms": [
+          "a7058a3ae72"
+        ],
+        "tokens": 14,
+        "protection": [],
+        "text": "Intel upstreams Xeon CPU optimizations directly to vLLM."
+      },
+      {
+        "span_id": "s0007",
+        "atoms": [
+          "addad33c9b3"
+        ],
+        "tokens": 32,
+        "protection": [],
+        "text": "This skill encodes deployment, tuning, validation, and a short benchmarking walkthrough \u2014 always consult upstream for the latest:"
+      },
+      {
+        "span_id": "s0014",
+        "atoms": [
+          "ab0f85313c6"
+        ],
+        "tokens": 13,
+        "protection": [],
+        "text": "- Deploy or serve vLLM on an Intel Xeon CPU (no GPU)."
+      },
+      {
+        "span_id": "s0015",
+        "atoms": [
+          "a14a0b174cc"
+        ],
+        "tokens": 21,
+        "protection": [],
+        "text": "- Tune CPU-serving performance knobs (KV cache, OMP bind, batched tokens, num seqs)."
+      },
+      {
+        "span_id": "s0016",
+        "atoms": [
+          "a9b5fad8e24"
+        ],
+        "tokens": 17,
+        "protection": [
+          "ordering"
+        ],
+        "text": "- Validate Xeon hardware (AMX flags, NUMA topology) before deploying."
+      },
+      {
+        "span_id": "s0017",
+        "atoms": [
+          "a911aa0eb68"
+        ],
+        "tokens": 16,
+        "protection": [],
+        "text": "- Run a minimal CPU benchmark to measure TTFT / TPOT / throughput."
+      },
+      {
+        "span_id": "s0018",
+        "atoms": [
+          "a74784e822e"
+        ],
+        "tokens": 57,
+        "protection": [
+          "negation"
+        ],
+        "text": "**Do not use** for GPU vLLM, model training, deep quantization tuning, model selection (point users at the [Intel Xeon AI Performance Advisor](https://xeonprocessoradvisor.intel.com/csp-ai-performance-advisor)), or non-Xeon CPUs."
+      },
+      {
+        "span_id": "s0022",
+        "atoms": [
+          "a6ea440fb73"
+        ],
+        "tokens": 4,
+        "protection": [],
+        "text": "| OS | Linux |"
+      },
+      {
+        "span_id": "s0023",
+        "atoms": [
+          "a5b8dfad773"
+        ],
+        "tokens": 12,
+        "protection": [
+          "version_gate"
+        ],
+        "text": "| Python | 3.10\u20133.13 (only if not using Docker) |"
+      },
+      {
+        "span_id": "s0024",
+        "atoms": [
+          "a18449d8298"
+        ],
+        "tokens": 29,
+        "protection": [],
+        "text": "| CPU | 4th Gen Intel Xeon or newer; must expose `amx_tile`, `amx_bf16`, `amx_int8` for best BF16/INT8 performance |"
+      },
+      {
+        "span_id": "s0026",
+        "atoms": [
+          "ab193aac3a2"
+        ],
+        "tokens": 26,
+        "protection": [],
+        "text": "| Docker | Recent Docker with `--cap-add SYS_NICE` and `--security-opt seccomp=unconfined` permitted |"
+      },
+      {
+        "span_id": "s0028",
+        "atoms": [
+          "a7d117fc5fd"
+        ],
+        "tokens": 20,
+        "protection": [
+          "ordering"
+        ],
+        "text": "Goal: confirm Xeon generation, AMX support, and NUMA topology before deploying."
+      },
+      {
+        "span_id": "s0033",
+        "atoms": [
+          "a46ff5e8c73"
+        ],
+        "tokens": 24,
+        "protection": [],
+        "text": "- **All of `amx_tile`, `amx_bf16`, `amx_int8` present** \u2192 proceed; BF16 AMX kernels will activate."
+      },
+      {
+        "span_id": "s0034",
+        "atoms": [
+          "ad360bd938c"
+        ],
+        "tokens": 40,
+        "protection": [],
+        "text": "- **AMX missing** --> Warn user. vLLM will still run, but inference throughput will be substantially lower. Recommend a 4th Gen Xeon (Sapphire Rapids) or newer."
+      },
+      {
+        "span_id": "s0037",
+        "atoms": [
+          "afeebddd934"
+        ],
+        "tokens": 22,
+        "protection": [],
+        "text": "Record the NUMA node count `N` \u2014 it drives `--tensor-parallel-size` and KV cache sizing."
+      }
+    ],
+    "topics": [
+      {
+        "heading_path": [
+          "vLLM on Intel Xeon CPUs",
+          "Procedure 4 \u2014 Benchmark (Minimal CPU Walkthrough)"
+        ],
+        "spans": 15,
+        "tokens": 509,
+        "labels": {
+          "empty": 2,
+          "redundant": 4,
+          "protected": 2,
+          "unscored": 5,
+          "added": 2
+        },
+        "added_spans": 2,
+        "dead_tokens": 37,
+        "unread_tokens": 0
+      },
+      {
+        "heading_path": [
+          "vLLM on Intel Xeon CPUs",
+          "Procedure 2 \u2014 Deploy (Docker Fast Path)"
+        ],
+        "spans": 14,
+        "tokens": 504,
+        "labels": {
+          "empty": 3,
+          "redundant": 3,
+          "protected": 3,
+          "unscored": 5
+        },
+        "added_spans": 0,
+        "dead_tokens": 40,
+        "unread_tokens": 0
+      },
+      {
+        "heading_path": [
+          "vLLM on Intel Xeon CPUs",
+          "Procedure 3 \u2014 Tune Performance Knobs"
+        ],
+        "spans": 20,
+        "tokens": 331,
+        "labels": {
+          "empty": 3,
+          "redundant": 5,
+          "unscored": 10,
+          "added": 1,
+          "protected": 1
+        },
+        "added_spans": 1,
+        "dead_tokens": 40,
+        "unread_tokens": 0
+      },
+      {
+        "heading_path": [
+          "vLLM on Intel Xeon CPUs",
+          "References"
+        ],
+        "spans": 9,
+        "tokens": 202,
+        "labels": {
+          "empty": 9
+        },
+        "added_spans": 0,
+        "dead_tokens": 202,
+        "unread_tokens": 0
+      },
+      {
+        "heading_path": [
+          "vLLM on Intel Xeon CPUs",
+          "Procedure 1 \u2014 Validate Hardware"
+        ],
+        "spans": 11,
+        "tokens": 191,
+        "labels": {
+          "empty": 1,
+          "protected": 1,
+          "unscored": 6,
+          "redundant": 3
+        },
+        "added_spans": 0,
+        "dead_tokens": 8,
+        "unread_tokens": 0
+      },
+      {
+        "heading_path": [
+          "vLLM on Intel Xeon CPUs",
+          "Prerequisites"
+        ],
+        "spans": 8,
+        "tokens": 154,
+        "labels": {
+          "empty": 3,
+          "added": 1,
+          "protected": 1,
+          "unscored": 1,
+          "redundant": 2
+        },
+        "added_spans": 1,
+        "dead_tokens": 13,
+        "unread_tokens": 0
+      },
+      {
+        "heading_path": [
+          "vLLM on Intel Xeon CPUs",
+          "When to Use"
+        ],
+        "spans": 7,
+        "tokens": 138,
+        "labels": {
+          "empty": 2,
+          "added": 1,
+          "unscored": 2,
+          "protected": 2
+        },
+        "added_spans": 1,
+        "dead_tokens": 14,
+        "unread_tokens": 0
+      },
+      {
+        "heading_path": [
+          "vLLM on Intel Xeon CPUs",
+          "Upstream First"
+        ],
+        "spans": 7,
+        "tokens": 128,
+        "labels": {
+          "protected": 1,
+          "redundant": 1,
+          "unscored": 5
+        },
+        "added_spans": 0,
+        "dead_tokens": 0,
+        "unread_tokens": 0
+      },
+      {
+        "heading_path": [
+          "vLLM on Intel Xeon CPUs",
+          "Output the Agent Should Produce"
+        ],
+        "spans": 6,
+        "tokens": 109,
+        "labels": {
+          "empty": 1,
+          "protected": 1,
+          "redundant": 2,
+          "unscored": 2
+        },
+        "added_spans": 0,
+        "dead_tokens": 8,
+        "unread_tokens": 0
+      },
+      {
+        "heading_path": [
+          "vLLM on Intel Xeon CPUs"
+        ],
+        "spans": 4,
+        "tokens": 28,
+        "labels": {
+          "empty": 1,
+          "protected": 2,
+          "added": 1
+        },
+        "added_spans": 1,
+        "dead_tokens": 6,
+        "unread_tokens": 0
+      }
+    ]
+  },
+  "cost": {
+    "llm_calls": 106,
+    "input_tokens": 211498,
+    "output_tokens": 38519,
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 211286,
+    "replayed_calls": 0,
+    "usd": null,
+    "by_role": [
+      {
+        "model": "sonnet",
+        "provider": "claude-cli",
+        "role": "extractor",
+        "llm_calls": 6,
+        "input_tokens": 11539,
+        "output_tokens": 13213,
+        "cache_read_tokens": 0,
+        "cache_write_tokens": 11527,
+        "replayed_calls": 0,
+        "usd": null
+      },
+      {
+        "model": "haiku",
+        "provider": "claude-cli",
+        "role": "answerer",
+        "llm_calls": 50,
+        "input_tokens": 142797,
+        "output_tokens": 21345,
+        "cache_read_tokens": 0,
+        "cache_write_tokens": 142697,
+        "replayed_calls": 0,
+        "usd": null
+      },
+      {
+        "model": "sonnet",
+        "provider": "claude-cli",
+        "role": "judge",
+        "llm_calls": 50,
+        "input_tokens": 57162,
+        "output_tokens": 3961,
+        "cache_read_tokens": 0,
+        "cache_write_tokens": 57062,
+        "replayed_calls": 0,
+        "usd": null
+      }
+    ]
+  },
+  "caveats": [
+    "Rates are paired per probe; trust signs and rankings, not second decimals. Two independent judges agreed 0.664 on the 6-way verdict scale and 0.852 on the correct-ish binary collapse, so every rate is reported under both scorings.",
+    "`frac_carrying_nothing` is an upper bound on dead weight, and is only a property of the artifact when `spans.capped_atom_set` is false. Three extractors agreed on which spans carry knowledge (Jaccard 0.87-0.99), so it is not mostly unformalizable knowledge; a capped atom set, however, inflated it tenfold in the study.",
+    "Novelty is a property of the (artifact, model) pair. Do not compare across models.",
+    "Per-atom-kind and per-tag rates are labels, not measurements. With extraction held fixed, two independent relabellings reproduced the tag rates to within 0.08 (six of nine tags at kappa 0.52-0.73), so tag slices are quotable; `rare-critical` (0.39-0.45) and `temporal` are not, and the 5-way atom `type` vocabulary agrees at only 0.32-0.38. Gate on the protection tags (`routing`, `negative-constraint`, `version-bound`) or on nothing; report shape slices without gating on them.",
+    "Per-artifact `added` is a profile, not a ranking: the cross-artifact ranking destabilizes below a 0.75 probe budget, so keep any `added` gate soft."
+  ],
+  "warnings": [
+    "atom extraction read the whole input, and the atom cap probes 25 of the input's 64 atoms, spread over all of it (a stride of 2.56 atoms in document order): rates are estimated from that sample; pass --all-atoms to probe every atom",
+    "atoms were not checked against the spans they came from (--no-verify): `faithfulness` is empty, so distortion by the extractor is unbounded for this run",
+    "content categories were not judged (--no-classify)",
+    "span citations were not confirmed (--no-confirm-carriers): the span views report the extractor's citation as given",
+    "the judge and the answerer are both anthropic models: a judge can favour answers of its own vendor; pass a --judge-model of another vendor",
+    "tier `triage` forfeits: `added` is a rate over the sample of extracted atoms the cap kept, not over every atom: usable as a sign, not as a figure, and not comparable with another artifact's; pass --all-atoms for the full sweep",
+    "tier `triage` forfeits: atoms are not checked against the spans cited for them, so no span colour is confirmed",
+    "tier `triage` forfeits: atoms are not checked against the spans they were extracted from, so `faithfulness` is empty and distortion is unbounded",
+    "tier `triage` forfeits: content categories are not judged, so `harmful_conflicting` is unmeasured -- the one category that can make an artifact worse than nothing",
+    "tier `triage` forfeits: no paraphrase probe, so a `redundant` verdict is unprotected against the model matching the artifact's own wording",
+    "tier `triage` forfeits: no reversal probe, so planted-inversion resistance is unmeasured",
+    "tier `triage` forfeits: no shortening candidates are scored, so nothing here says what could be cut"
+  ],
+  "run_config": {
+    "seed": 0,
+    "max_atoms": 25,
+    "paraphrases": 0,
+    "reversals": false,
+    "arms": [
+      "no_artifact",
+      "full"
+    ],
+    "budgets": [
+      0.75,
+      0.5
+    ],
+    "include_resources": false,
+    "resource_roles": null,
+    "stages": {
+      "verify": false,
+      "classify": false,
+      "shorten": false,
+      "confirm_carriers": false
+    },
+    "prompts_sha256": "sha256:147466c706fbe1bfcee9a66861aa48271d7129a63b0b430ee99ada6b4675b5bf",
+    "tier": {
+      "name": "triage",
+      "forfeits": [
+        "`added` is a rate over the sample of extracted atoms the cap kept, not over every atom: usable as a sign, not as a figure, and not comparable with another artifact's; pass --all-atoms for the full sweep",
+        "atoms are not checked against the spans they were extracted from, so `faithfulness` is empty and distortion is unbounded",
+        "no shortening candidates are scored, so nothing here says what could be cut",
+        "no paraphrase probe, so a `redundant` verdict is unprotected against the model matching the artifact's own wording",
+        "no reversal probe, so planted-inversion resistance is unmeasured",
+        "atoms are not checked against the spans cited for them, so no span colour is confirmed",
+        "content categories are not judged, so `harmful_conflicting` is unmeasured -- the one category that can make an artifact worse than nothing"
+      ],
+      "overrides": {}
+    },
+    "extractor_judge": {
+      "extractor": "sonnet",
+      "judge": "sonnet",
+      "same_model": true,
+      "same_vendor": true
+    }
+  },
+  "provenance": {
+    "dokimi_version": "0.2.0",
+    "git_commit": "f310d2873afa004d9e5ffc621fffc540a016f117",
+    "artifact_digest": "sha256:d9bb1f177aa2a8ca6715a779694390071ce9efe9f959e0d889491e427532c211",
+    "prompts_sha256": "sha256:147466c706fbe1bfcee9a66861aa48271d7129a63b0b430ee99ada6b4675b5bf",
+    "answerer_model": "haiku",
+    "judge_model": "sonnet",
+    "context_framing": "reference",
+    "answerer_vendor": "anthropic",
+    "judge_vendor": "anthropic",
+    "same_vendor": true
+  }
+}

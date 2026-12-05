@@ -1,0 +1,217 @@
+{
+  "schema_version": "catalog_eval.v1",
+  "run_id": "20261202T223642Z-6ff6ae44",
+  "dokimi_version": "0.2.0",
+  "tier": "static",
+  "root": "/tmp/task5/microsoft__typescript-skills",
+  "catalog_digest": "2b457d45f51d38385fa17b42fa3f7564f9d18c5dabb612d8597f05787341e772",
+  "selection": {
+    "mode": "all",
+    "changed_paths": [],
+    "selected": [
+      "typescript-build-references",
+      "typescript-project-setup",
+      "typescript-publish-types",
+      "typescript-report-issue",
+      "typescript-strict",
+      "typescript-update"
+    ],
+    "reasons": {
+      "typescript-build-references": [
+        "full catalog requested"
+      ],
+      "typescript-project-setup": [
+        "full catalog requested"
+      ],
+      "typescript-publish-types": [
+        "full catalog requested"
+      ],
+      "typescript-report-issue": [
+        "full catalog requested"
+      ],
+      "typescript-strict": [
+        "full catalog requested"
+      ],
+      "typescript-update": [
+        "full catalog requested"
+      ]
+    },
+    "unclaimed": [],
+    "removed": []
+  },
+  "skills": [
+    {
+      "name": "typescript-build-references",
+      "path": "plugins/typescript/skills/typescript-build-references",
+      "bundle_digest": "f425bf1921721a1d202e6851ff2b2ded24fb7937ccab3c11c52642eb03b792f2",
+      "checks": {
+        "status": "pass",
+        "findings": [
+          {
+            "level": "warn",
+            "code": "install-unpinned",
+            "message": "1 install name no version (npx @monorepo-utils/workspaces-to-typescript-project-references); pin each as `pkg==1.2.3` (pip) or `pkg@1.2.3` (npm)",
+            "path": "plugins/typescript/skills/typescript-build-references"
+          }
+        ]
+      },
+      "evaluation": "no_tasks",
+      "evaluated_here": true,
+      "tasks": [],
+      "planned_tasks": [],
+      "evaluation_reason": "no loadable executable tasks owned by metadata.skill"
+    },
+    {
+      "name": "typescript-project-setup",
+      "path": "plugins/typescript/skills/typescript-project-setup",
+      "bundle_digest": "094b441ff1ec829351fbd68453411b4c680312acdc5265a46d8cb8d681899cd6",
+      "checks": {
+        "status": "pass",
+        "findings": [
+          {
+            "level": "warn",
+            "code": "description-no-when",
+            "message": "no recognized trigger phrase (e.g. 'use when ...'); check whether the description makes clear when to choose this skill",
+            "path": "plugins/typescript/skills/typescript-project-setup"
+          },
+          {
+            "level": "warn",
+            "code": "install-unpinned",
+            "message": "2 installs name no version (npm typescript, npm @types/node); pin each as `pkg==1.2.3` (pip) or `pkg@1.2.3` (npm)",
+            "path": "plugins/typescript/skills/typescript-project-setup"
+          }
+        ]
+      },
+      "evaluation": "no_tasks",
+      "evaluated_here": true,
+      "tasks": [],
+      "planned_tasks": [],
+      "evaluation_reason": "no loadable executable tasks owned by metadata.skill"
+    },
+    {
+      "name": "typescript-publish-types",
+      "path": "plugins/typescript/skills/typescript-publish-types",
+      "bundle_digest": "9564df4be774b43c721e188be641600b7b54fc347dc005881dd6390feb4e245e",
+      "checks": {
+        "status": "pass",
+        "findings": [
+          {
+            "level": "warn",
+            "code": "body-too-large",
+            "message": "SKILL.md body is 420 lines and about 6157 tokens (characters / 4); the limit is 500 lines or 5000 tokens. Move the detail into bundled files.",
+            "path": "plugins/typescript/skills/typescript-publish-types"
+          },
+          {
+            "level": "warn",
+            "code": "install-unpinned",
+            "message": "2 installs name no version (npx publint, npx @arethetypeswrong/cli); pin each as `pkg==1.2.3` (pip) or `pkg@1.2.3` (npm)",
+            "path": "plugins/typescript/skills/typescript-publish-types"
+          }
+        ]
+      },
+      "evaluation": "no_tasks",
+      "evaluated_here": true,
+      "tasks": [],
+      "planned_tasks": [],
+      "evaluation_reason": "no loadable executable tasks owned by metadata.skill"
+    },
+    {
+      "name": "typescript-report-issue",
+      "path": "plugins/typescript/skills/typescript-report-issue",
+      "bundle_digest": "291ec80d70c006caa8c8558e52127716edaef95a50659c979b55b0b7df683ac5",
+      "checks": {
+        "status": "pass",
+        "findings": []
+      },
+      "evaluation": "no_tasks",
+      "evaluated_here": true,
+      "tasks": [],
+      "planned_tasks": [],
+      "evaluation_reason": "no loadable executable tasks owned by metadata.skill"
+    },
+    {
+      "name": "typescript-strict",
+      "path": "plugins/typescript/skills/typescript-strict",
+      "bundle_digest": "e7173430ec9c95f3d2097ec79355b31f8643a82dd6a678488748c43157253f01",
+      "checks": {
+        "status": "pass",
+        "findings": []
+      },
+      "evaluation": "no_tasks",
+      "evaluated_here": true,
+      "tasks": [],
+      "planned_tasks": [],
+      "evaluation_reason": "no loadable executable tasks owned by metadata.skill"
+    },
+    {
+      "name": "typescript-update",
+      "path": "plugins/typescript/skills/typescript-update",
+      "bundle_digest": "cc7407fe222ac90d77bb5628161bb5fcaa567c7bb0a55439758c5970a9fbf3b6",
+      "checks": {
+        "status": "pass",
+        "findings": [
+          {
+            "level": "warn",
+            "code": "install-unpinned",
+            "message": "5 installs name no version (npx tsc6, npx patch-package, npx tsc, ...); pin each as `pkg==1.2.3` (pip) or `pkg@1.2.3` (npm)",
+            "path": "plugins/typescript/skills/typescript-update"
+          }
+        ]
+      },
+      "evaluation": "no_tasks",
+      "evaluated_here": true,
+      "tasks": [],
+      "planned_tasks": [],
+      "evaluation_reason": "no loadable executable tasks owned by metadata.skill"
+    }
+  ],
+  "problems": [
+    {
+      "level": "warn",
+      "code": "install-unpinned",
+      "message": "1 install name no version (npx @monorepo-utils/workspaces-to-typescript-project-references); pin each as `pkg==1.2.3` (pip) or `pkg@1.2.3` (npm)",
+      "path": "plugins/typescript/skills/typescript-build-references"
+    },
+    {
+      "level": "warn",
+      "code": "description-no-when",
+      "message": "no recognized trigger phrase (e.g. 'use when ...'); check whether the description makes clear when to choose this skill",
+      "path": "plugins/typescript/skills/typescript-project-setup"
+    },
+    {
+      "level": "warn",
+      "code": "install-unpinned",
+      "message": "2 installs name no version (npm typescript, npm @types/node); pin each as `pkg==1.2.3` (pip) or `pkg@1.2.3` (npm)",
+      "path": "plugins/typescript/skills/typescript-project-setup"
+    },
+    {
+      "level": "warn",
+      "code": "body-too-large",
+      "message": "SKILL.md body is 420 lines and about 6157 tokens (characters / 4); the limit is 500 lines or 5000 tokens. Move the detail into bundled files.",
+      "path": "plugins/typescript/skills/typescript-publish-types"
+    },
+    {
+      "level": "warn",
+      "code": "install-unpinned",
+      "message": "2 installs name no version (npx publint, npx @arethetypeswrong/cli); pin each as `pkg==1.2.3` (pip) or `pkg@1.2.3` (npm)",
+      "path": "plugins/typescript/skills/typescript-publish-types"
+    },
+    {
+      "level": "warn",
+      "code": "install-unpinned",
+      "message": "5 installs name no version (npx tsc6, npx patch-package, npx tsc, ...); pin each as `pkg==1.2.3` (pip) or `pkg@1.2.3` (npm)",
+      "path": "plugins/typescript/skills/typescript-update"
+    }
+  ],
+  "status": "pass",
+  "source": {
+    "commit": "479d4dd7022e9a3a1567591f71ad22f5b0f7fa80",
+    "dirty": false
+  },
+  "checker": {
+    "dokimi_version": "0.2.0",
+    "python_version": "3.13.17",
+    "package_sha256": "sha256:f8e3c559e4aa9072ebe7f9328d4e149e856a97c8556b42126e635621cb91a7a8"
+  },
+  "plan_digest": "sha256:a8e574f6eb2689a1034f20012b7162a7cf91c17a5cd9a6caa347aabbcf48c435"
+}

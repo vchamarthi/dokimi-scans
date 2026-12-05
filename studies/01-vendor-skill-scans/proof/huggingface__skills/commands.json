@@ -1,0 +1,94 @@
+{
+  "source": "b76dfd959d2b2efdd4ccd385df702a962b659cf2",
+  "dokimi": "cdec9bd9edf489ca551340282cd6041053cdb859",
+  "cwd": "/tmp/task5-engine/dokimi",
+  "commands": [
+    {
+      "check": "scan",
+      "argv": [
+        "python",
+        "cli.py",
+        "repo",
+        "scan",
+        "/tmp/task5/huggingface__skills",
+        "--json"
+      ],
+      "exit": 0,
+      "seconds": 0.936
+    },
+    {
+      "check": "inspect",
+      "argv": [
+        "python",
+        "cli.py",
+        "repo",
+        "inspect",
+        "/tmp/task5/huggingface__skills",
+        "--json"
+      ],
+      "exit": 0,
+      "seconds": 0.42
+    },
+    {
+      "check": "budget",
+      "argv": [
+        "python",
+        "cli.py",
+        "repo",
+        "budget",
+        "/tmp/task5/huggingface__skills",
+        "--json"
+      ],
+      "exit": 0,
+      "seconds": 0.468
+    },
+    {
+      "check": "formats",
+      "argv": [
+        "python",
+        "cli.py",
+        "catalog",
+        "formats",
+        "--root",
+        "/tmp/task5/huggingface__skills",
+        "--json"
+      ],
+      "exit": 0,
+      "seconds": 0.453
+    },
+    {
+      "check": "check",
+      "argv": [
+        "python",
+        "cli.py",
+        "catalog",
+        "check",
+        "--root",
+        "/tmp/task5/huggingface__skills",
+        "--kind",
+        "skills",
+        "--strict",
+        "--json"
+      ],
+      "exit": 0,
+      "seconds": 2.945
+    },
+    {
+      "check": "eval",
+      "argv": [
+        "python",
+        "cli.py",
+        "catalog",
+        "eval",
+        "/tmp/task5/huggingface__skills",
+        "--tier",
+        "static",
+        "--out-dir",
+        "/tmp/evidence/baseline/huggingface__skills/evaluation",
+        "--json"
+      ],
+      "exit": 0,
+      "seconds": 2.781
+    }
+  ]
+}

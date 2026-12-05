@@ -1,0 +1,22 @@
+usage: dokimi eval questions review [-h] --questions QUESTIONS
+                                    --product PRODUCT [--out OUTPUT]
+                                    [--model MODEL]
+                                    [--provider {openai,openai-codex,anthropic,amazon-bedrock,google-vertex,openrouter,claude-cli,codex-cli,copilot-cli}]
+                                    [--reviewers REVIEWERS]
+                                    [--concurrency CONCURRENCY]
+                                    [--limit LIMIT]
+
+options:
+  -h, --help            show this help message and exit
+  --questions QUESTIONS
+                        Path to questions JSON file
+  --product PRODUCT     Product name (e.g., oneDAL)
+  --out OUTPUT          Output report JSON (default:
+                        reports/{product}_question_panel.json)
+  --model MODEL
+  --provider {openai,openai-codex,anthropic,amazon-bedrock,google-vertex,openrouter,claude-cli,codex-cli,copilot-cli}
+  --reviewers REVIEWERS
+                        Comma-separated reviewers (default:
+                        domain_expert,user_advocate,qa_engineer)
+  --concurrency CONCURRENCY
+  --limit LIMIT         Review only first N questions

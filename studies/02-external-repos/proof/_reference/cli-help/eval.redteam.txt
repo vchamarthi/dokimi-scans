@@ -1,0 +1,13 @@
+usage: dokimi eval redteam [-h] [--judge PROVIDER/MODEL] [--out FILE]
+                           questions
+
+positional arguments:
+  questions             questions JSON with grading blocks (from `eval
+                        import`)
+
+options:
+  -h, --help            show this help message and exit
+  --judge PROVIDER/MODEL
+                        Grade judge checks with this judge model (model
+                        calls); default leaves them unscored
+  --out FILE            redteam.v1 JSON to write

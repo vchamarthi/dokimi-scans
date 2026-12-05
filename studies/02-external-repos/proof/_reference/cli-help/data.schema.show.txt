@@ -1,0 +1,7 @@
+usage: dokimi data schema show [-h] {cli_output.v1,cli_routes}
+
+positional arguments:
+  {cli_output.v1,cli_routes}
+
+options:
+  -h, --help            show this help message and exit

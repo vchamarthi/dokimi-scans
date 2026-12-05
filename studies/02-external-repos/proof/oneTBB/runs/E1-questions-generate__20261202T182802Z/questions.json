@@ -1,0 +1,314 @@
+{
+  "schema_version": "questions.v2",
+  "product": "oneTBB C++ threading library",
+  "generated_at": "2026-12-02T18:28:44.899592Z",
+  "model": "sonnet",
+  "provider": "claude-cli",
+  "total_questions": 16,
+  "questions": [
+    {
+      "question": "When nesting an inner tbb::parallel_for inside an outer tbb::parallel_for in oneTBB, what is the difference between parallelizing both loops versus parallelizing only the outer loop and keeping the inner loop serial, and how does the work-stealing scheduler and task_arena behavior affect which approach performs better?",
+      "personas": [
+        "cpp_dev"
+      ],
+      "difficulty": "intermediate",
+      "topics": [
+        "and\ninner loop over"
+      ],
+      "metadata": {
+        "generated_for_persona": "C++ application developer",
+        "model": "sonnet",
+        "provider": "claude-cli"
+      },
+      "id": "q_001",
+      "provenance": {
+        "source": "generated:dokimi-questions-persona@0.2.0"
+      }
+    },
+    {
+      "question": "What is the difference between cancelling work via task_group_context::cancel_group_execution() and throwing an exception from within a parallel_for body in oneTBB, and how does each affect whether sibling tasks and nested algorithms in the same context keep running?",
+      "personas": [
+        "cpp_dev"
+      ],
+      "difficulty": "intermediate",
+      "topics": [
+        "objects. Cancelling a"
+      ],
+      "metadata": {
+        "generated_for_persona": "C++ application developer",
+        "model": "sonnet",
+        "provider": "claude-cli"
+      },
+      "id": "q_002",
+      "provenance": {
+        "source": "generated:dokimi-questions-persona@0.2.0"
+      }
+    },
+    {
+      "question": "What does tbb::task_arena::constraints::max_threads_per_core do in oneTBB, and when would I set it to 1 instead of leaving it at the default on a hyperthreaded CPU?",
+      "personas": [
+        "cpp_dev"
+      ],
+      "difficulty": "intermediate",
+      "topics": [
+        "constraints::max_threads_per_core"
+      ],
+      "metadata": {
+        "generated_for_persona": "C++ application developer",
+        "model": "sonnet",
+        "provider": "claude-cli"
+      },
+      "id": "q_003",
+      "provenance": {
+        "source": "generated:dokimi-questions-persona@0.2.0"
+      }
+    },
+    {
+      "question": "In oneTBB, tasks are associated with a task_arena and a task_group_context; what performance trade-offs should I expect when I run parallel_for inside a task_arena with max_concurrency set lower than the number of hardware threads, and how does this affect speedup compared to the default arena?",
+      "personas": [
+        "cpp_dev"
+      ],
+      "difficulty": "intermediate",
+      "topics": [
+        "objects are\nassociated with a"
+      ],
+      "metadata": {
+        "generated_for_persona": "C++ application developer",
+        "model": "sonnet",
+        "provider": "claude-cli"
+      },
+      "id": "q_004",
+      "provenance": {
+        "source": "generated:dokimi-questions-persona@0.2.0"
+      }
+    },
+    {
+      "question": "How do I use tbb::info::core_types() and tbb::core_type_id with tbb::task_arena::constraints to pin a parallel_for to the performance cores on a hybrid CPU, and what do I need to define or include to get this API compiled in my oneTBB setup?",
+      "personas": [
+        "cpp_dev"
+      ],
+      "difficulty": "intermediate",
+      "topics": [
+        "tbb::core_type_id"
+      ],
+      "metadata": {
+        "generated_for_persona": "C++ application developer",
+        "model": "sonnet",
+        "provider": "claude-cli"
+      },
+      "id": "q_005",
+      "provenance": {
+        "source": "generated:dokimi-questions-persona@0.2.0"
+      }
+    },
+    {
+      "question": "What happens in oneTBB if a body passed to tbb::parallel_for throws an exception in one iteration, and why do other iterations sometimes still run afterward?",
+      "personas": [
+        "cpp_dev"
+      ],
+      "difficulty": "intermediate",
+      "topics": [
+        "root"
+      ],
+      "metadata": {
+        "generated_for_persona": "C++ application developer",
+        "model": "sonnet",
+        "provider": "claude-cli"
+      },
+      "id": "q_006",
+      "provenance": {
+        "source": "generated:dokimi-questions-persona@0.2.0"
+      }
+    },
+    {
+      "question": "When I call push_back on a std::vector from multiple threads inside a tbb::parallel_for, I get data races, so how much slower or faster is it to switch to tbb::concurrent_vector, and what performance trade-offs (e.g., growth cost, element access overhead, lack of contiguous memory) should I expect compared with a std::vector that is pre-sized and written by index in parallel_for?",
+      "personas": [
+        "cpp_dev"
+      ],
+      "difficulty": "intermediate",
+      "topics": [
+        "std::vector"
+      ],
+      "metadata": {
+        "generated_for_persona": "C++ application developer",
+        "model": "sonnet",
+        "provider": "claude-cli"
+      },
+      "id": "q_007",
+      "provenance": {
+        "source": "generated:dokimi-questions-persona@0.2.0"
+      }
+    },
+    {
+      "question": "What is the difference between tbb::parallel_reduce and tbb::parallel_deterministic_reduce in oneTBB, and when does the deterministic version's lack of dynamic splitting affect performance compared to the regular one?",
+      "personas": [
+        "cpp_dev"
+      ],
+      "difficulty": "intermediate",
+      "topics": [
+        "outer"
+      ],
+      "metadata": {
+        "generated_for_persona": "C++ application developer",
+        "model": "sonnet",
+        "provider": "claude-cli"
+      },
+      "id": "q_008",
+      "provenance": {
+        "source": "generated:dokimi-questions-persona@0.2.0"
+      }
+    },
+    {
+      "question": "How do I build and install oneTBB from source with CMake so that the scalable memory allocator proxy (tbbmalloc_proxy) is available, and how do I link a nested parallel_for (outer loop over rows, inner loop over columns) against it so that affinity_partitioner is used on the inner loop within a task_arena limited to a specific number of threads?",
+      "personas": [
+        "perf_engineer"
+      ],
+      "difficulty": "advanced",
+      "topics": [
+        "and\ninner loop over"
+      ],
+      "metadata": {
+        "generated_for_persona": "Performance engineer",
+        "model": "sonnet",
+        "provider": "claude-cli"
+      },
+      "id": "q_009",
+      "provenance": {
+        "source": "generated:dokimi-questions-persona@0.2.0"
+      }
+    },
+    {
+      "question": "Why does a oneTBB parallel_for running inside tbb::this_task_arena::isolate still deadlock or stall when an outer task holds a lock and waits on nested parallelism, and what happens if a thread inside an isolated region blocks on work that was spawned outside that isolation?",
+      "personas": [
+        "perf_engineer"
+      ],
+      "difficulty": "advanced",
+      "topics": [
+        ". The creation of the isolated"
+      ],
+      "metadata": {
+        "generated_for_persona": "Performance engineer",
+        "model": "sonnet",
+        "provider": "claude-cli"
+      },
+      "id": "q_010",
+      "provenance": {
+        "source": "generated:dokimi-questions-persona@0.2.0"
+      }
+    },
+    {
+      "question": "How do I build oneTBB from source with CMake so that tbbmalloc and tbbmalloc_proxy are included, and what must I do so that a parallel_for using affinity_partitioner on a multi-socket Linux server picks up the scalable allocator without changing application code?",
+      "personas": [
+        "perf_engineer"
+      ],
+      "difficulty": "advanced",
+      "topics": [
+        "parallel_for"
+      ],
+      "metadata": {
+        "generated_for_persona": "Performance engineer",
+        "model": "sonnet",
+        "provider": "claude-cli"
+      },
+      "id": "q_011",
+      "provenance": {
+        "source": "generated:dokimi-questions-persona@0.2.0"
+      }
+    },
+    {
+      "question": "When using tbb::parallel_for with tbb::affinity_partitioner on a repeated loop over the same array, what speedup over auto_partitioner can I expect from cache affinity, and under what conditions (e.g., working set size relative to L2/L3 cache, or other concurrent work in the same task_arena) does that benefit disappear or turn into a slowdown?",
+      "personas": [
+        "perf_engineer"
+      ],
+      "difficulty": "advanced",
+      "topics": [
+        "outer"
+      ],
+      "metadata": {
+        "generated_for_persona": "Performance engineer",
+        "model": "sonnet",
+        "provider": "claude-cli"
+      },
+      "id": "q_012",
+      "provenance": {
+        "source": "generated:dokimi-questions-persona@0.2.0"
+      }
+    },
+    {
+      "question": "When multiple tbb::task_arena instances with max_concurrency set to a value smaller than the machine's hardware thread count are used concurrently from different application threads, what is the performance trade-off of reserved_for_masters slots versus worker thread availability, and how much throughput loss should I expect from the arena-migration overhead of workers moving between arenas compared to using a single global arena with tbb::global_control?",
+      "personas": [
+        "perf_engineer"
+      ],
+      "difficulty": "advanced",
+      "topics": [
+        "tbb::task_arena"
+      ],
+      "metadata": {
+        "generated_for_persona": "Performance engineer",
+        "model": "sonnet",
+        "provider": "claude-cli"
+      },
+      "id": "q_013",
+      "provenance": {
+        "source": "generated:dokimi-questions-persona@0.2.0"
+      }
+    },
+    {
+      "question": "Why does a tbb::task_arena with max_concurrency set to N still show worker threads from another arena running my parallel_for tasks when I call arena.execute() from a thread that is already inside a different arena, and what happens to work isolation if I don't use tbb::this_task_arena::isolate around nested parallel calls?",
+      "personas": [
+        "perf_engineer"
+      ],
+      "difficulty": "advanced",
+      "topics": [
+        "objects are\nassociated with a"
+      ],
+      "metadata": {
+        "generated_for_persona": "Performance engineer",
+        "model": "sonnet",
+        "provider": "claude-cli"
+      },
+      "id": "q_014",
+      "provenance": {
+        "source": "generated:dokimi-questions-persona@0.2.0"
+      }
+    },
+    {
+      "question": "How do I set up a tbb::task_arena constrained to a specific tbb::core_type_id on a hybrid CPU (e.g., Intel Alder Lake) using tbb::info::core_types() and tbb::task_arena::constraints, and what build or runtime requirements (such as hwloc availability) must be met for core_type_id to be reported correctly?",
+      "personas": [
+        "perf_engineer"
+      ],
+      "difficulty": "advanced",
+      "topics": [
+        "tbb::core_type_id"
+      ],
+      "metadata": {
+        "generated_for_persona": "Performance engineer",
+        "model": "sonnet",
+        "provider": "claude-cli"
+      },
+      "id": "q_015",
+      "provenance": {
+        "source": "generated:dokimi-questions-persona@0.2.0"
+      }
+    },
+    {
+      "question": "In oneTBB, how does tbb::affinity_partitioner differ from tbb::static_partitioner in terms of cache affinity across repeated parallel_for invocations over the same range, and when does static_partitioner with a tbb::task_arena constrained to a fixed number of threads give more predictable data-to-thread mapping than affinity_partitioner?",
+      "personas": [
+        "perf_engineer"
+      ],
+      "difficulty": "advanced",
+      "topics": [
+        "root"
+      ],
+      "metadata": {
+        "generated_for_persona": "Performance engineer",
+        "model": "sonnet",
+        "provider": "claude-cli"
+      },
+      "id": "q_016",
+      "provenance": {
+        "source": "generated:dokimi-questions-persona@0.2.0"
+      }
+    }
+  ]
+}

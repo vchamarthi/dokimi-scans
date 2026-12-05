@@ -1,0 +1,1943 @@
+{
+  "schema_version": "cli_output.v1",
+  "kind": "repo scan",
+  "run_id": "20261201T195602Z-238e29b8",
+  "status": "complete",
+  "verdict": null,
+  "reason": null,
+  "error": null,
+  "summary": {
+    "dokimi_version": "0.2.0",
+    "claims": {
+      "ok": 156,
+      "unresolved": 15,
+      "fail": 1,
+      "total": 172
+    },
+    "files": 7,
+    "adapters": "pre-commit"
+  },
+  "subjects": [
+    {
+      "subject": ".github/AGENTS.md",
+      "verdict": null,
+      "findings": [
+        {
+          "level": "warn",
+          "code": "fail",
+          "message": "path: `actions/cache`: .github/actions/ exists but .github/actions/cache does not",
+          "file": ".github/AGENTS.md",
+          "line": 45
+        },
+        {
+          "level": "warn",
+          "code": "scan-warning",
+          "message": "guidance glob matches no file: **/CLAUDE.md",
+          "file": null,
+          "line": null
+        },
+        {
+          "level": "warn",
+          "code": "scan-warning",
+          "message": "guidance glob matches no file: .github/instructions/*.md",
+          "file": null,
+          "line": null
+        }
+      ]
+    },
+    {
+      "subject": ".github/copilot-instructions.md",
+      "verdict": null,
+      "findings": []
+    },
+    {
+      "subject": "AGENTS.md",
+      "verdict": null,
+      "findings": []
+    },
+    {
+      "subject": "conda-recipe/AGENTS.md",
+      "verdict": null,
+      "findings": []
+    },
+    {
+      "subject": "examples/AGENTS.md",
+      "verdict": null,
+      "findings": []
+    },
+    {
+      "subject": "mkl/AGENTS.md",
+      "verdict": null,
+      "findings": []
+    },
+    {
+      "subject": "mkl/tests/AGENTS.md",
+      "verdict": null,
+      "findings": []
+    }
+  ],
+  "artifacts": null,
+  "cost": {
+    "spent_usd": 0.0,
+    "cap_usd": null,
+    "remaining_usd": null,
+    "estimate_kind": null,
+    "calls": 0,
+    "priced": null
+  },
+  "limits": [],
+  "next": [
+    {
+      "argv": [
+        "dokimi",
+        "repo",
+        "budget",
+        "<checkouts>/mkl-service"
+      ],
+      "why": "Count the characters of guidance this source loads at the start of a session.",
+      "spends": false,
+      "est_usd": 0,
+      "kind": "sequence"
+    }
+  ],
+  "data": {
+    "schema_version": "repo_readiness.v1",
+    "run_id": "20261201T195602Z-238e29b8",
+    "dokimi_version": "0.2.0",
+    "repo": {
+      "id": "mkl-service",
+      "tree": "<checkouts>/mkl-service",
+      "sha": null,
+      "manifest": "<default>"
+    },
+    "files": [
+      ".github/AGENTS.md",
+      ".github/copilot-instructions.md",
+      "AGENTS.md",
+      "conda-recipe/AGENTS.md",
+      "examples/AGENTS.md",
+      "mkl/AGENTS.md",
+      "mkl/tests/AGENTS.md"
+    ],
+    "adapters": [
+      "pre-commit"
+    ],
+    "adapters_detected": true,
+    "counts": {
+      "ok": 156,
+      "unresolved": 15,
+      "fail": 1,
+      "total": 172
+    },
+    "by_source": {
+      "framework": {
+        "ok": 156,
+        "unresolved": 15,
+        "fail": 1,
+        "total": 172
+      },
+      "repository": null
+    },
+    "by_kind": {
+      "identifier": {
+        "ok": 39,
+        "unresolved": 10,
+        "fail": 0,
+        "total": 49
+      },
+      "path": {
+        "ok": 115,
+        "unresolved": 5,
+        "fail": 1,
+        "total": 121
+      },
+      "script_path": {
+        "ok": 2,
+        "unresolved": 0,
+        "fail": 0,
+        "total": 2
+      }
+    },
+    "by_file": {
+      ".github/AGENTS.md": {
+        "ok": 32,
+        "unresolved": 3,
+        "fail": 1,
+        "total": 36
+      },
+      ".github/copilot-instructions.md": {
+        "ok": 20,
+        "unresolved": 0,
+        "fail": 0,
+        "total": 20
+      },
+      "AGENTS.md": {
+        "ok": 50,
+        "unresolved": 3,
+        "fail": 0,
+        "total": 53
+      },
+      "conda-recipe/AGENTS.md": {
+        "ok": 6,
+        "unresolved": 1,
+        "fail": 0,
+        "total": 7
+      },
+      "examples/AGENTS.md": {
+        "ok": 1,
+        "unresolved": 0,
+        "fail": 0,
+        "total": 1
+      },
+      "mkl/AGENTS.md": {
+        "ok": 29,
+        "unresolved": 7,
+        "fail": 0,
+        "total": 36
+      },
+      "mkl/tests/AGENTS.md": {
+        "ok": 18,
+        "unresolved": 1,
+        "fail": 0,
+        "total": 19
+      }
+    },
+    "static": null,
+    "typecheck": null,
+    "warnings": [
+      "guidance glob matches no file: **/CLAUDE.md",
+      "guidance glob matches no file: .github/instructions/*.md"
+    ],
+    "incomplete": false,
+    "incomplete_reasons": [],
+    "scan_config": {
+      "source": null,
+      "identifiers": "unresolved",
+      "identifiers_demoted": 10,
+      "ignore": [],
+      "errors": []
+    },
+    "claims": [
+      {
+        "file": ".github/AGENTS.md",
+        "line": 6,
+        "kind": "path",
+        "claim": "conda_build_config.yaml",
+        "status": "ok_basename",
+        "why": "bare name; 1 match(es), e.g. conda-recipe/conda_build_config.yaml",
+        "ctx": "The conda workflows build and test the Python versions in the `python:` list of their recipe's `conda_build_config.yaml`; `intel-ci.yml` takes its wheels' versions from the Python classifiers in `pypr",
+        "source": "framework"
+      },
+      {
+        "file": ".github/AGENTS.md",
+        "line": 6,
+        "kind": "path",
+        "claim": "intel-ci.yml",
+        "status": "ok_basename",
+        "why": "bare name; 1 match(es), e.g. .github/workflows/intel-ci.yml",
+        "ctx": "The conda workflows build and test the Python versions in the `python:` list of their recipe's `conda_build_config.yaml`; `intel-ci.yml` takes its wheels' versions from the Python classifiers in `pypr",
+        "source": "framework"
+      },
+      {
+        "file": ".github/AGENTS.md",
+        "line": 6,
+        "kind": "path",
+        "claim": "pyproject.toml",
+        "status": "ok",
+        "why": "pyproject.toml",
+        "ctx": "The conda workflows build and test the Python versions in the `python:` list of their recipe's `conda_build_config.yaml`; `intel-ci.yml` takes its wheels' versions from the Python classifiers in `pypr",
+        "source": "framework"
+      },
+      {
+        "file": ".github/AGENTS.md",
+        "line": 8,
+        "kind": "path",
+        "claim": "conda-forge/mkl-service-feedstock",
+        "status": "unresolved",
+        "why": "tried conda-forge/mkl-service-feedstock, .github/conda-forge/mkl-service-feedstock",
+        "ctx": "- **conda-package-cf.yml** \u2014 build/test using only conda-forge channel (Linux/Windows/macOS), set up like `conda-forge/mkl-service-feedstock`: Windows uses `windows-2022` (Visual Studio 2022)",
+        "source": "framework"
+      },
+      {
+        "file": ".github/AGENTS.md",
+        "line": 14,
+        "kind": "path",
+        "claim": "pyproject.toml",
+        "status": "ok",
+        "why": "pyproject.toml",
+        "ctx": "- **intel-ci.yml** \u2014 Intel CI: builds and tests the conda packages of `conda-recipe` and the wheels, for the platforms and Python versions the recipe and `pyproject.toml` declare (`ci/matrix.py`); see",
+        "source": "framework"
+      },
+      {
+        "file": ".github/AGENTS.md",
+        "line": 14,
+        "kind": "path",
+        "claim": "ci/matrix.py",
+        "status": "ok",
+        "why": "ci/matrix.py",
+        "ctx": "- **intel-ci.yml** \u2014 Intel CI: builds and tests the conda packages of `conda-recipe` and the wheels, for the platforms and Python versions the recipe and `pyproject.toml` declare (`ci/matrix.py`); see",
+        "source": "framework"
+      },
+      {
+        "file": ".github/AGENTS.md",
+        "line": 14,
+        "kind": "path",
+        "claim": "ci/README.md",
+        "status": "ok",
+        "why": "ci/README.md",
+        "ctx": "- **intel-ci.yml** \u2014 Intel CI: builds and tests the conda packages of `conda-recipe` and the wheels, for the platforms and Python versions the recipe and `pyproject.toml` declare (`ci/matrix.py`); see",
+        "source": "framework"
+      },
+      {
+        "file": ".github/AGENTS.md",
+        "line": 18,
+        "kind": "path",
+        "claim": "conda_build_config.yaml",
+        "status": "ok_basename",
+        "why": "bare name; 1 match(es), e.g. conda-recipe/conda_build_config.yaml",
+        "ctx": "- **actions/conda-python-matrix/** \u2014 composite action that reads the `python:` list of a recipe's `conda_build_config.yaml` and outputs the build/test matrix. `action.yml` and `conda_python_matrix.py`",
+        "source": "framework"
+      },
+      {
+        "file": ".github/AGENTS.md",
+        "line": 18,
+        "kind": "path",
+        "claim": "action.yml",
+        "status": "ok_basename",
+        "why": "bare name; 1 match(es), e.g. .github/actions/conda-python-matrix/action.yml",
+        "ctx": "- **actions/conda-python-matrix/** \u2014 composite action that reads the `python:` list of a recipe's `conda_build_config.yaml` and outputs the build/test matrix. `action.yml` and `conda_python_matrix.py`",
+        "source": "framework"
+      },
+      {
+        "file": ".github/AGENTS.md",
+        "line": 18,
+        "kind": "path",
+        "claim": "conda_python_matrix.py",
+        "status": "ok_basename",
+        "why": "bare name; 1 match(es), e.g. .github/actions/conda-python-matrix/conda_python_matrix.py",
+        "ctx": "- **actions/conda-python-matrix/** \u2014 composite action that reads the `python:` list of a recipe's `conda_build_config.yaml` and outputs the build/test matrix. `action.yml` and `conda_python_matrix.py`",
+        "source": "framework"
+      },
+      {
+        "file": ".github/AGENTS.md",
+        "line": 18,
+        "kind": "path",
+        "claim": "conda-build-test.yml",
+        "status": "ok_basename",
+        "why": "bare name; 1 match(es), e.g. .github/workflows/conda-build-test.yml",
+        "ctx": "- **actions/conda-python-matrix/** \u2014 composite action that reads the `python:` list of a recipe's `conda_build_config.yaml` and outputs the build/test matrix. `action.yml` and `conda_python_matrix.py`",
+        "source": "framework"
+      },
+      {
+        "file": ".github/AGENTS.md",
+        "line": 18,
+        "kind": "path",
+        "claim": "./.github/actions/conda-python-matrix",
+        "status": "ok",
+        "why": ".github/actions/conda-python-matrix",
+        "ctx": "- **actions/conda-python-matrix/** \u2014 composite action that reads the `python:` list of a recipe's `conda_build_config.yaml` and outputs the build/test matrix. `action.yml` and `conda_python_matrix.py`",
+        "source": "framework"
+      },
+      {
+        "file": ".github/AGENTS.md",
+        "line": 18,
+        "kind": "script_path",
+        "claim": ".github/actions/conda-python-matrix/conda_python_matrix.py",
+        "status": "ok",
+        "why": ".github/actions/conda-python-matrix/conda_python_matrix.py",
+        "ctx": "python .github/actions/conda-python-matrix/conda_python_matrix.py conda-recipe/conda_build_config.yaml",
+        "source": "framework"
+      },
+      {
+        "file": ".github/AGENTS.md",
+        "line": 21,
+        "kind": "path",
+        "claim": "conda_build_config.yaml",
+        "status": "ok_basename",
+        "why": "bare name; 1 match(es), e.g. conda-recipe/conda_build_config.yaml",
+        "ctx": "- Platforms are set in the caller workflows. The conda workflows read their Python versions from the `python:` list in the recipe's `conda_build_config.yaml`: the `variants` job of `conda-build-test.y",
+        "source": "framework"
+      },
+      {
+        "file": ".github/AGENTS.md",
+        "line": 21,
+        "kind": "path",
+        "claim": "conda-build-test.yml",
+        "status": "ok_basename",
+        "why": "bare name; 1 match(es), e.g. .github/workflows/conda-build-test.yml",
+        "ctx": "- Platforms are set in the caller workflows. The conda workflows read their Python versions from the `python:` list in the recipe's `conda_build_config.yaml`: the `variants` job of `conda-build-test.y",
+        "source": "framework"
+      },
+      {
+        "file": ".github/AGENTS.md",
+        "line": 21,
+        "kind": "path",
+        "claim": ".github/actions/conda-python-matrix",
+        "status": "ok",
+        "why": ".github/actions/conda-python-matrix",
+        "ctx": "- Platforms are set in the caller workflows. The conda workflows read their Python versions from the `python:` list in the recipe's `conda_build_config.yaml`: the `variants` job of `conda-build-test.y",
+        "source": "framework"
+      },
+      {
+        "file": ".github/AGENTS.md",
+        "line": 24,
+        "kind": "path",
+        "claim": "intel-ci.yml",
+        "status": "ok_basename",
+        "why": "bare name; 1 match(es), e.g. .github/workflows/intel-ci.yml",
+        "ctx": "- `intel-ci.yml` reads its conda matrix from the same `python:` list of `conda-recipe/conda_build_config.yaml`, and its wheel matrix from the Python classifiers in `pyproject.toml`, with `ci/matrix.py",
+        "source": "framework"
+      },
+      {
+        "file": ".github/AGENTS.md",
+        "line": 24,
+        "kind": "path",
+        "claim": "conda-recipe/conda_build_config.yaml",
+        "status": "ok",
+        "why": "conda-recipe/conda_build_config.yaml",
+        "ctx": "- `intel-ci.yml` reads its conda matrix from the same `python:` list of `conda-recipe/conda_build_config.yaml`, and its wheel matrix from the Python classifiers in `pyproject.toml`, with `ci/matrix.py",
+        "source": "framework"
+      },
+      {
+        "file": ".github/AGENTS.md",
+        "line": 24,
+        "kind": "path",
+        "claim": "pyproject.toml",
+        "status": "ok",
+        "why": "pyproject.toml",
+        "ctx": "- `intel-ci.yml` reads its conda matrix from the same `python:` list of `conda-recipe/conda_build_config.yaml`, and its wheel matrix from the Python classifiers in `pyproject.toml`, with `ci/matrix.py",
+        "source": "framework"
+      },
+      {
+        "file": ".github/AGENTS.md",
+        "line": 24,
+        "kind": "path",
+        "claim": "ci/matrix.py",
+        "status": "ok",
+        "why": "ci/matrix.py",
+        "ctx": "- `intel-ci.yml` reads its conda matrix from the same `python:` list of `conda-recipe/conda_build_config.yaml`, and its wheel matrix from the Python classifiers in `pyproject.toml`, with `ci/matrix.py",
+        "source": "framework"
+      },
+      {
+        "file": ".github/AGENTS.md",
+        "line": 26,
+        "kind": "path",
+        "claim": "build_pip.yml",
+        "status": "ok_basename",
+        "why": "bare name; 1 match(es), e.g. .github/workflows/build_pip.yml",
+        "ctx": "- In workflow-file matrices (`build_pip.yml`), Python 3.14 is expressed as two `include` rows carrying `python_spec` (`3.14.* *_cp314` and `3.14.* *_cp314t`); a bare `--python 3.14` has been observed ",
+        "source": "framework"
+      },
+      {
+        "file": ".github/AGENTS.md",
+        "line": 26,
+        "kind": "identifier",
+        "claim": "python_spec",
+        "status": "ok",
+        "why": "`python_spec` found in tracked non-doc files",
+        "ctx": "- In workflow-file matrices (`build_pip.yml`), Python 3.14 is expressed as two `include` rows carrying `python_spec` (`3.14.* *_cp314` and `3.14.* *_cp314t`); a bare `--python 3.14` has been observed ",
+        "source": "framework"
+      },
+      {
+        "file": ".github/AGENTS.md",
+        "line": 27,
+        "kind": "identifier",
+        "claim": "python_spec",
+        "status": "ok",
+        "why": "`python_spec` found in tracked non-doc files",
+        "ctx": "- Python 3.15 follows the same pattern as 3.14: two `include` rows with `python_spec` `3.15.* *_cp315` and `3.15.* *_cp315t`",
+        "source": "framework"
+      },
+      {
+        "file": ".github/AGENTS.md",
+        "line": 28,
+        "kind": "identifier",
+        "claim": "python_tag",
+        "status": "ok",
+        "why": "`python_tag` found in tracked non-doc files",
+        "ctx": "- Artifact naming: `$PACKAGE_NAME $OS Python $VERSION`, where `$VERSION` is `python_tag`: the Python version, with a `t` suffix for free-threaded builds (`3.12`, `3.14`, `3.14t`)",
+        "source": "framework"
+      },
+      {
+        "file": ".github/AGENTS.md",
+        "line": 31,
+        "kind": "path",
+        "claim": "conda-package-cf.yml",
+        "status": "ok_basename",
+        "why": "bare name; 1 match(es), e.g. .github/workflows/conda-package-cf.yml",
+        "ctx": "- `conda-package-cf.yml` and `conda-recipe/` follow `conda-forge/mkl-service-feedstock`. The feedstock's pins are kept only in `conda-recipe/conda_build_config.yaml` (compiler versions, `mkl_devel`, a",
+        "source": "framework"
+      },
+      {
+        "file": ".github/AGENTS.md",
+        "line": 31,
+        "kind": "path",
+        "claim": "conda-recipe/",
+        "status": "ok",
+        "why": "conda-recipe",
+        "ctx": "- `conda-package-cf.yml` and `conda-recipe/` follow `conda-forge/mkl-service-feedstock`. The feedstock's pins are kept only in `conda-recipe/conda_build_config.yaml` (compiler versions, `mkl_devel`, a",
+        "source": "framework"
+      },
+      {
+        "file": ".github/AGENTS.md",
+        "line": 31,
+        "kind": "path",
+        "claim": "conda-forge/mkl-service-feedstock",
+        "status": "unresolved",
+        "why": "tried conda-forge/mkl-service-feedstock, .github/conda-forge/mkl-service-feedstock",
+        "ctx": "- `conda-package-cf.yml` and `conda-recipe/` follow `conda-forge/mkl-service-feedstock`. The feedstock's pins are kept only in `conda-recipe/conda_build_config.yaml` (compiler versions, `mkl_devel`, a",
+        "source": "framework"
+      },
+      {
+        "file": ".github/AGENTS.md",
+        "line": 31,
+        "kind": "path",
+        "claim": "conda-recipe/conda_build_config.yaml",
+        "status": "ok",
+        "why": "conda-recipe/conda_build_config.yaml",
+        "ctx": "- `conda-package-cf.yml` and `conda-recipe/` follow `conda-forge/mkl-service-feedstock`. The feedstock's pins are kept only in `conda-recipe/conda_build_config.yaml` (compiler versions, `mkl_devel`, a",
+        "source": "framework"
+      },
+      {
+        "file": ".github/AGENTS.md",
+        "line": 31,
+        "kind": "identifier",
+        "claim": "mkl_devel",
+        "status": "ok",
+        "why": "`mkl_devel` found in tracked non-doc files",
+        "ctx": "- `conda-package-cf.yml` and `conda-recipe/` follow `conda-forge/mkl-service-feedstock`. The feedstock's pins are kept only in `conda-recipe/conda_build_config.yaml` (compiler versions, `mkl_devel`, a",
+        "source": "framework"
+      },
+      {
+        "file": ".github/AGENTS.md",
+        "line": 31,
+        "kind": "path",
+        "claim": "AGENTS.md",
+        "status": "ok",
+        "why": "AGENTS.md",
+        "ctx": "- `conda-package-cf.yml` and `conda-recipe/` follow `conda-forge/mkl-service-feedstock`. The feedstock's pins are kept only in `conda-recipe/conda_build_config.yaml` (compiler versions, `mkl_devel`, a",
+        "source": "framework"
+      },
+      {
+        "file": ".github/AGENTS.md",
+        "line": 35,
+        "kind": "path",
+        "claim": "coverity.yml",
+        "status": "ok_basename",
+        "why": "bare name; 1 match(es), e.g. .github/workflows/coverity.yml",
+        "ctx": "- Coverity Scan runs weekly via `coverity.yml` (project `IntelPython/mkl-service` on scan.coverity.com; needs the `COVERITY_SCAN_TOKEN`/`COVERITY_SCAN_EMAIL` secrets)",
+        "source": "framework"
+      },
+      {
+        "file": ".github/AGENTS.md",
+        "line": 35,
+        "kind": "path",
+        "claim": "IntelPython/mkl-service",
+        "status": "unresolved",
+        "why": "tried IntelPython/mkl-service, .github/IntelPython/mkl-service",
+        "ctx": "- Coverity Scan runs weekly via `coverity.yml` (project `IntelPython/mkl-service` on scan.coverity.com; needs the `COVERITY_SCAN_TOKEN`/`COVERITY_SCAN_EMAIL` secrets)",
+        "source": "framework"
+      },
+      {
+        "file": ".github/AGENTS.md",
+        "line": 35,
+        "kind": "identifier",
+        "claim": "COVERITY_SCAN_TOKEN",
+        "status": "ok",
+        "why": "`COVERITY_SCAN_TOKEN` found in tracked non-doc files",
+        "ctx": "- Coverity Scan runs weekly via `coverity.yml` (project `IntelPython/mkl-service` on scan.coverity.com; needs the `COVERITY_SCAN_TOKEN`/`COVERITY_SCAN_EMAIL` secrets)",
+        "source": "framework"
+      },
+      {
+        "file": ".github/AGENTS.md",
+        "line": 35,
+        "kind": "identifier",
+        "claim": "COVERITY_SCAN_EMAIL",
+        "status": "ok",
+        "why": "`COVERITY_SCAN_EMAIL` found in tracked non-doc files",
+        "ctx": "- Coverity Scan runs weekly via `coverity.yml` (project `IntelPython/mkl-service` on scan.coverity.com; needs the `COVERITY_SCAN_TOKEN`/`COVERITY_SCAN_EMAIL` secrets)",
+        "source": "framework"
+      },
+      {
+        "file": ".github/AGENTS.md",
+        "line": 37,
+        "kind": "path",
+        "claim": ".github/dependabot.yml",
+        "status": "ok",
+        "why": ".github/dependabot.yml",
+        "ctx": "- Dependabot monitors dependencies (`.github/dependabot.yml`)",
+        "source": "framework"
+      },
+      {
+        "file": ".github/AGENTS.md",
+        "line": 45,
+        "kind": "path",
+        "claim": "actions/cache",
+        "status": "fail",
+        "why": ".github/actions/ exists but .github/actions/cache does not",
+        "ctx": "- Conda jobs do not cache the conda package directory: the channel downloads were faster than restoring the ~1 GB `actions/cache` entries, which were also evicted before the next run",
+        "source": "framework"
+      },
+      {
+        "file": ".github/copilot-instructions.md",
+        "line": 9,
+        "kind": "path",
+        "claim": "AGENTS.md",
+        "status": "ok",
+        "why": "AGENTS.md",
+        "ctx": "`AGENTS.md` files provide project context.",
+        "source": "framework"
+      },
+      {
+        "file": ".github/copilot-instructions.md",
+        "line": 16,
+        "kind": "path",
+        "claim": "AGENTS.md",
+        "status": "ok",
+        "why": "AGENTS.md",
+        "ctx": "1. Read root `AGENTS.md`. If absent, stop and report.",
+        "source": "framework"
+      },
+      {
+        "file": ".github/copilot-instructions.md",
+        "line": 17,
+        "kind": "path",
+        "claim": "AGENTS.md",
+        "status": "ok",
+        "why": "AGENTS.md",
+        "ctx": "2. For each edited file, locate and follow the nearest `AGENTS.md`.",
+        "source": "framework"
+      },
+      {
+        "file": ".github/copilot-instructions.md",
+        "line": 18,
+        "kind": "path",
+        "claim": "AGENTS.md",
+        "status": "ok",
+        "why": "AGENTS.md",
+        "ctx": "3. If no local file exists, inherit rules from root `AGENTS.md`.",
+        "source": "framework"
+      },
+      {
+        "file": ".github/copilot-instructions.md",
+        "line": 22,
+        "kind": "path",
+        "claim": "mkl/__init__.py",
+        "status": "ok",
+        "why": "mkl/__init__.py",
+        "ctx": "- Preserve public API signatures in `mkl/__init__.py` unless change is explicitly requested.",
+        "source": "framework"
+      },
+      {
+        "file": ".github/copilot-instructions.md",
+        "line": 23,
+        "kind": "path",
+        "claim": "mkl/tests/test_mkl_service.py",
+        "status": "ok",
+        "why": "mkl/tests/test_mkl_service.py",
+        "ctx": "- For user-visible behavior changes: update tests in `mkl/tests/test_mkl_service.py`, or `mkl/tests/test_mkl_memory.py` for `MKLMemory`.",
+        "source": "framework"
+      },
+      {
+        "file": ".github/copilot-instructions.md",
+        "line": 23,
+        "kind": "path",
+        "claim": "mkl/tests/test_mkl_memory.py",
+        "status": "ok",
+        "why": "mkl/tests/test_mkl_memory.py",
+        "ctx": "- For user-visible behavior changes: update tests in `mkl/tests/test_mkl_service.py`, or `mkl/tests/test_mkl_memory.py` for `MKLMemory`.",
+        "source": "framework"
+      },
+      {
+        "file": ".github/copilot-instructions.md",
+        "line": 26,
+        "kind": "path",
+        "claim": ".pre-commit-config.yaml",
+        "status": "ok",
+        "why": ".pre-commit-config.yaml",
+        "ctx": "- Run `pre-commit run --all-files` when `.pre-commit-config.yaml` is present.",
+        "source": "framework"
+      },
+      {
+        "file": ".github/copilot-instructions.md",
+        "line": 37,
+        "kind": "path",
+        "claim": "pyproject.toml",
+        "status": "ok",
+        "why": "pyproject.toml",
+        "ctx": "- Build/config: `pyproject.toml`, `meson.build`",
+        "source": "framework"
+      },
+      {
+        "file": ".github/copilot-instructions.md",
+        "line": 38,
+        "kind": "path",
+        "claim": "conda-recipe/meta.yaml",
+        "status": "ok",
+        "why": "conda-recipe/meta.yaml",
+        "ctx": "- Recipe/deps: `conda-recipe/meta.yaml`, `conda-recipe/conda_build_config.yaml`",
+        "source": "framework"
+      },
+      {
+        "file": ".github/copilot-instructions.md",
+        "line": 38,
+        "kind": "path",
+        "claim": "conda-recipe/conda_build_config.yaml",
+        "status": "ok",
+        "why": "conda-recipe/conda_build_config.yaml",
+        "ctx": "- Recipe/deps: `conda-recipe/meta.yaml`, `conda-recipe/conda_build_config.yaml`",
+        "source": "framework"
+      },
+      {
+        "file": ".github/copilot-instructions.md",
+        "line": 39,
+        "kind": "path",
+        "claim": ".github/workflows/*.{yml,yaml}",
+        "status": "ok",
+        "why": "glob .github/workflows/*.* -> e.g. .github/workflows/build-with-clang.yml",
+        "ctx": "- CI: `.github/workflows/*.{yml,yaml}`",
+        "source": "framework"
+      },
+      {
+        "file": ".github/copilot-instructions.md",
+        "line": 40,
+        "kind": "path",
+        "claim": "mkl/__init__.py",
+        "status": "ok",
+        "why": "mkl/__init__.py",
+        "ctx": "- API contracts: `mkl/__init__.py`, `mkl/_py_mkl_service.pyx`, `mkl/_mkl_memory.pyx`",
+        "source": "framework"
+      },
+      {
+        "file": ".github/copilot-instructions.md",
+        "line": 40,
+        "kind": "path",
+        "claim": "mkl/_py_mkl_service.pyx",
+        "status": "ok",
+        "why": "mkl/_py_mkl_service.pyx",
+        "ctx": "- API contracts: `mkl/__init__.py`, `mkl/_py_mkl_service.pyx`, `mkl/_mkl_memory.pyx`",
+        "source": "framework"
+      },
+      {
+        "file": ".github/copilot-instructions.md",
+        "line": 40,
+        "kind": "path",
+        "claim": "mkl/_mkl_memory.pyx",
+        "status": "ok",
+        "why": "mkl/_mkl_memory.pyx",
+        "ctx": "- API contracts: `mkl/__init__.py`, `mkl/_py_mkl_service.pyx`, `mkl/_mkl_memory.pyx`",
+        "source": "framework"
+      },
+      {
+        "file": ".github/copilot-instructions.md",
+        "line": 41,
+        "kind": "path",
+        "claim": "mkl/tests/test_mkl_service.py",
+        "status": "ok",
+        "why": "mkl/tests/test_mkl_service.py",
+        "ctx": "- Tests: `mkl/tests/test_mkl_service.py`, `mkl/tests/test_mkl_memory.py`",
+        "source": "framework"
+      },
+      {
+        "file": ".github/copilot-instructions.md",
+        "line": 41,
+        "kind": "path",
+        "claim": "mkl/tests/test_mkl_memory.py",
+        "status": "ok",
+        "why": "mkl/tests/test_mkl_memory.py",
+        "ctx": "- Tests: `mkl/tests/test_mkl_service.py`, `mkl/tests/test_mkl_memory.py`",
+        "source": "framework"
+      },
+      {
+        "file": ".github/copilot-instructions.md",
+        "line": 44,
+        "kind": "identifier",
+        "claim": "RTLD_GLOBAL",
+        "status": "ok",
+        "why": "`RTLD_GLOBAL` found in tracked non-doc files",
+        "ctx": "- Linux runtime init path may require `RTLD_GLOBAL` preloading (`mkl/_mklinitmodule.c`).",
+        "source": "framework"
+      },
+      {
+        "file": ".github/copilot-instructions.md",
+        "line": 44,
+        "kind": "path",
+        "claim": "mkl/_mklinitmodule.c",
+        "status": "ok",
+        "why": "mkl/_mklinitmodule.c",
+        "ctx": "- Linux runtime init path may require `RTLD_GLOBAL` preloading (`mkl/_mklinitmodule.c`).",
+        "source": "framework"
+      },
+      {
+        "file": ".github/copilot-instructions.md",
+        "line": 45,
+        "kind": "path",
+        "claim": "mkl/_init_helper.py",
+        "status": "ok",
+        "why": "mkl/_init_helper.py",
+        "ctx": "- Windows venv DLL handling is in `mkl/_init_helper.py`.",
+        "source": "framework"
+      },
+      {
+        "file": "AGENTS.md",
+        "line": 10,
+        "kind": "identifier",
+        "claim": "mkl_malloc",
+        "status": "ok",
+        "why": "`mkl_malloc` found in tracked non-doc files",
+        "ctx": "- Aligned memory allocation (`MKLMemory`, a buffer-protocol object backed by `mkl_malloc`)",
+        "source": "framework"
+      },
+      {
+        "file": "AGENTS.md",
+        "line": 18,
+        "kind": "path",
+        "claim": "mkl/__init__.py",
+        "status": "ok",
+        "why": "mkl/__init__.py",
+        "ctx": "- **Python interface:** `mkl/__init__.py` \u2014 public API surface",
+        "source": "framework"
+      },
+      {
+        "file": "AGENTS.md",
+        "line": 19,
+        "kind": "path",
+        "claim": "mkl/_py_mkl_service.pyx",
+        "status": "ok",
+        "why": "mkl/_py_mkl_service.pyx",
+        "ctx": "- **Cython wrapper:** `mkl/_py_mkl_service.pyx` \u2014 wraps MKL support functions",
+        "source": "framework"
+      },
+      {
+        "file": "AGENTS.md",
+        "line": 20,
+        "kind": "path",
+        "claim": "mkl/_mkl_memory.pyx",
+        "status": "ok",
+        "why": "mkl/_mkl_memory.pyx",
+        "ctx": "- **Cython allocator:** `mkl/_mkl_memory.pyx` \u2014 `MKLMemory`, wraps `mkl_malloc`/`mkl_calloc`/`mkl_realloc`/`mkl_free`",
+        "source": "framework"
+      },
+      {
+        "file": "AGENTS.md",
+        "line": 20,
+        "kind": "identifier",
+        "claim": "mkl_malloc",
+        "status": "ok",
+        "why": "`mkl_malloc` found in tracked non-doc files",
+        "ctx": "- **Cython allocator:** `mkl/_mkl_memory.pyx` \u2014 `MKLMemory`, wraps `mkl_malloc`/`mkl_calloc`/`mkl_realloc`/`mkl_free`",
+        "source": "framework"
+      },
+      {
+        "file": "AGENTS.md",
+        "line": 20,
+        "kind": "identifier",
+        "claim": "mkl_calloc",
+        "status": "ok",
+        "why": "`mkl_calloc` found in tracked non-doc files",
+        "ctx": "- **Cython allocator:** `mkl/_mkl_memory.pyx` \u2014 `MKLMemory`, wraps `mkl_malloc`/`mkl_calloc`/`mkl_realloc`/`mkl_free`",
+        "source": "framework"
+      },
+      {
+        "file": "AGENTS.md",
+        "line": 20,
+        "kind": "identifier",
+        "claim": "mkl_realloc",
+        "status": "ok",
+        "why": "`mkl_realloc` found in tracked non-doc files",
+        "ctx": "- **Cython allocator:** `mkl/_mkl_memory.pyx` \u2014 `MKLMemory`, wraps `mkl_malloc`/`mkl_calloc`/`mkl_realloc`/`mkl_free`",
+        "source": "framework"
+      },
+      {
+        "file": "AGENTS.md",
+        "line": 20,
+        "kind": "identifier",
+        "claim": "mkl_free",
+        "status": "ok",
+        "why": "`mkl_free` found in tracked non-doc files",
+        "ctx": "- **Cython allocator:** `mkl/_mkl_memory.pyx` \u2014 `MKLMemory`, wraps `mkl_malloc`/`mkl_calloc`/`mkl_realloc`/`mkl_free`",
+        "source": "framework"
+      },
+      {
+        "file": "AGENTS.md",
+        "line": 21,
+        "kind": "path",
+        "claim": "mkl/_mklinitmodule.c",
+        "status": "ok",
+        "why": "mkl/_mklinitmodule.c",
+        "ctx": "- **C init module:** `mkl/_mklinitmodule.c` \u2014 Linux-side MKL runtime preloading / initialization",
+        "source": "framework"
+      },
+      {
+        "file": "AGENTS.md",
+        "line": 22,
+        "kind": "path",
+        "claim": "mkl/_init_helper.py",
+        "status": "ok",
+        "why": "mkl/_init_helper.py",
+        "ctx": "- **Helper:** `mkl/_init_helper.py` \u2014 Windows venv DLL loading helper",
+        "source": "framework"
+      },
+      {
+        "file": "AGENTS.md",
+        "line": 24,
+        "kind": "path",
+        "claim": "ci/",
+        "status": "ok",
+        "why": "ci",
+        "ctx": "- **Intel CI:** `ci/`, `.github/workflows/intel-ci.yml`; see `ci/README.md`",
+        "source": "framework"
+      },
+      {
+        "file": "AGENTS.md",
+        "line": 24,
+        "kind": "path",
+        "claim": ".github/workflows/intel-ci.yml",
+        "status": "ok",
+        "why": ".github/workflows/intel-ci.yml",
+        "ctx": "- **Intel CI:** `ci/`, `.github/workflows/intel-ci.yml`; see `ci/README.md`",
+        "source": "framework"
+      },
+      {
+        "file": "AGENTS.md",
+        "line": 24,
+        "kind": "path",
+        "claim": "ci/README.md",
+        "status": "ok",
+        "why": "ci/README.md",
+        "ctx": "- **Intel CI:** `ci/`, `.github/workflows/intel-ci.yml`; see `ci/README.md`",
+        "source": "framework"
+      },
+      {
+        "file": "AGENTS.md",
+        "line": 32,
+        "kind": "identifier",
+        "claim": "freethreading_compatible",
+        "status": "ok",
+        "why": "`freethreading_compatible` found in tracked non-doc files",
+        "ctx": "- Cython 3.1+ (required for the `freethreading_compatible` directive)",
+        "source": "framework"
+      },
+      {
+        "file": "AGENTS.md",
+        "line": 51,
+        "kind": "path",
+        "claim": "conda-package-cf.yml",
+        "status": "ok_basename",
+        "why": "bare name; 1 match(es), e.g. .github/workflows/conda-package-cf.yml",
+        "ctx": "- **Platforms in CI workflows:** Linux, Windows and macOS for the conda packages (`conda-package-cf.yml`, `intel-ci.yml`), Linux and Windows for the wheels (`intel-ci.yml`); the other workflows run on",
+        "source": "framework"
+      },
+      {
+        "file": "AGENTS.md",
+        "line": 51,
+        "kind": "path",
+        "claim": "intel-ci.yml",
+        "status": "ok_basename",
+        "why": "bare name; 1 match(es), e.g. .github/workflows/intel-ci.yml",
+        "ctx": "- **Platforms in CI workflows:** Linux, Windows and macOS for the conda packages (`conda-package-cf.yml`, `intel-ci.yml`), Linux and Windows for the wheels (`intel-ci.yml`); the other workflows run on",
+        "source": "framework"
+      },
+      {
+        "file": "AGENTS.md",
+        "line": 51,
+        "kind": "path",
+        "claim": "intel-ci.yml",
+        "status": "ok_basename",
+        "why": "bare name; 1 match(es), e.g. .github/workflows/intel-ci.yml",
+        "ctx": "- **Platforms in CI workflows:** Linux, Windows and macOS for the conda packages (`conda-package-cf.yml`, `intel-ci.yml`), Linux and Windows for the wheels (`intel-ci.yml`); the other workflows run on",
+        "source": "framework"
+      },
+      {
+        "file": "AGENTS.md",
+        "line": 52,
+        "kind": "path",
+        "claim": "conda-package-cf.yml",
+        "status": "ok_basename",
+        "why": "bare name; 1 match(es), e.g. .github/workflows/conda-package-cf.yml",
+        "ctx": "- **Python versions:** `conda-package-cf.yml` builds and tests the entries of the `python:` list in `conda-recipe/conda_build_config.yaml`, one build and one test job per entry. `intel-ci.yml` reads t",
+        "source": "framework"
+      },
+      {
+        "file": "AGENTS.md",
+        "line": 52,
+        "kind": "path",
+        "claim": "conda-recipe/conda_build_config.yaml",
+        "status": "ok",
+        "why": "conda-recipe/conda_build_config.yaml",
+        "ctx": "- **Python versions:** `conda-package-cf.yml` builds and tests the entries of the `python:` list in `conda-recipe/conda_build_config.yaml`, one build and one test job per entry. `intel-ci.yml` reads t",
+        "source": "framework"
+      },
+      {
+        "file": "AGENTS.md",
+        "line": 52,
+        "kind": "path",
+        "claim": "intel-ci.yml",
+        "status": "ok_basename",
+        "why": "bare name; 1 match(es), e.g. .github/workflows/intel-ci.yml",
+        "ctx": "- **Python versions:** `conda-package-cf.yml` builds and tests the entries of the `python:` list in `conda-recipe/conda_build_config.yaml`, one build and one test job per entry. `intel-ci.yml` reads t",
+        "source": "framework"
+      },
+      {
+        "file": "AGENTS.md",
+        "line": 52,
+        "kind": "path",
+        "claim": "pyproject.toml",
+        "status": "ok",
+        "why": "pyproject.toml",
+        "ctx": "- **Python versions:** `conda-package-cf.yml` builds and tests the entries of the `python:` list in `conda-recipe/conda_build_config.yaml`, one build and one test job per entry. `intel-ci.yml` reads t",
+        "source": "framework"
+      },
+      {
+        "file": "AGENTS.md",
+        "line": 52,
+        "kind": "path",
+        "claim": "ci/matrix.py",
+        "status": "ok",
+        "why": "ci/matrix.py",
+        "ctx": "- **Python versions:** `conda-package-cf.yml` builds and tests the entries of the `python:` list in `conda-recipe/conda_build_config.yaml`, one build and one test job per entry. `intel-ci.yml` reads t",
+        "source": "framework"
+      },
+      {
+        "file": "AGENTS.md",
+        "line": 55,
+        "kind": "path",
+        "claim": ".github/workflows/",
+        "status": "ok",
+        "why": ".github/workflows",
+        "ctx": "- **Workflows:** `.github/workflows/`",
+        "source": "framework"
+      },
+      {
+        "file": "AGENTS.md",
+        "line": 56,
+        "kind": "path",
+        "claim": "conda-package-cf.yml",
+        "status": "ok_basename",
+        "why": "bare name; 1 match(es), e.g. .github/workflows/conda-package-cf.yml",
+        "ctx": "- `conda-package-cf.yml` \u2014 conda build/test using only conda-forge channel, set up like `conda-forge/mkl-service-feedstock`",
+        "source": "framework"
+      },
+      {
+        "file": "AGENTS.md",
+        "line": 56,
+        "kind": "path",
+        "claim": "conda-forge/mkl-service-feedstock",
+        "status": "unresolved",
+        "why": "tried conda-forge/mkl-service-feedstock",
+        "ctx": "- `conda-package-cf.yml` \u2014 conda build/test using only conda-forge channel, set up like `conda-forge/mkl-service-feedstock`",
+        "source": "framework"
+      },
+      {
+        "file": "AGENTS.md",
+        "line": 57,
+        "kind": "path",
+        "claim": "intel-ci.yml",
+        "status": "ok_basename",
+        "why": "bare name; 1 match(es), e.g. .github/workflows/intel-ci.yml",
+        "ctx": "- `intel-ci.yml` \u2014 Intel CI: builds and tests the conda packages and the wheels; see `ci/README.md`",
+        "source": "framework"
+      },
+      {
+        "file": "AGENTS.md",
+        "line": 57,
+        "kind": "path",
+        "claim": "ci/README.md",
+        "status": "ok",
+        "why": "ci/README.md",
+        "ctx": "- `intel-ci.yml` \u2014 Intel CI: builds and tests the conda packages and the wheels; see `ci/README.md`",
+        "source": "framework"
+      },
+      {
+        "file": "AGENTS.md",
+        "line": 58,
+        "kind": "path",
+        "claim": "build-with-clang.yml",
+        "status": "ok_basename",
+        "why": "bare name; 1 match(es), e.g. .github/workflows/build-with-clang.yml",
+        "ctx": "- `build-with-clang.yml` \u2014 Linux Clang compatibility",
+        "source": "framework"
+      },
+      {
+        "file": "AGENTS.md",
+        "line": 59,
+        "kind": "path",
+        "claim": "build-with-standard-clang.yml",
+        "status": "ok_basename",
+        "why": "bare name; 1 match(es), e.g. .github/workflows/build-with-standard-clang.yml",
+        "ctx": "- `build-with-standard-clang.yml` \u2014 standard Clang compiler compatibility validation",
+        "source": "framework"
+      },
+      {
+        "file": "AGENTS.md",
+        "line": 60,
+        "kind": "path",
+        "claim": "build_pip.yml",
+        "status": "ok_basename",
+        "why": "bare name; 1 match(es), e.g. .github/workflows/build_pip.yml",
+        "ctx": "- `build_pip.yml` \u2014 validates editable build",
+        "source": "framework"
+      },
+      {
+        "file": "AGENTS.md",
+        "line": 61,
+        "kind": "path",
+        "claim": "pre-commit.yml",
+        "status": "ok_basename",
+        "why": "bare name; 1 match(es), e.g. .github/workflows/pre-commit.yml",
+        "ctx": "- `pre-commit.yml` \u2014 code quality checks",
+        "source": "framework"
+      },
+      {
+        "file": "AGENTS.md",
+        "line": 62,
+        "kind": "path",
+        "claim": "openssf-scorecard.yml",
+        "status": "ok_basename",
+        "why": "bare name; 1 match(es), e.g. .github/workflows/openssf-scorecard.yml",
+        "ctx": "- `openssf-scorecard.yml` \u2014 security scanning",
+        "source": "framework"
+      },
+      {
+        "file": "AGENTS.md",
+        "line": 63,
+        "kind": "path",
+        "claim": "coverity.yml",
+        "status": "ok_basename",
+        "why": "bare name; 1 match(es), e.g. .github/workflows/coverity.yml",
+        "ctx": "- `coverity.yml` \u2014 weekly Coverity Scan static analysis",
+        "source": "framework"
+      },
+      {
+        "file": "AGENTS.md",
+        "line": 81,
+        "kind": "path",
+        "claim": "mkl/tests/test_mkl_service.py",
+        "status": "ok",
+        "why": "mkl/tests/test_mkl_service.py",
+        "ctx": "- **Testing:** Add tests to `mkl/tests/test_mkl_service.py`, or `mkl/tests/test_mkl_memory.py` for `MKLMemory`",
+        "source": "framework"
+      },
+      {
+        "file": "AGENTS.md",
+        "line": 81,
+        "kind": "path",
+        "claim": "mkl/tests/test_mkl_memory.py",
+        "status": "ok",
+        "why": "mkl/tests/test_mkl_memory.py",
+        "ctx": "- **Testing:** Add tests to `mkl/tests/test_mkl_service.py`, or `mkl/tests/test_mkl_memory.py` for `MKLMemory`",
+        "source": "framework"
+      },
+      {
+        "file": "AGENTS.md",
+        "line": 85,
+        "kind": "path",
+        "claim": "_py_mkl_service.pyx",
+        "status": "ok_basename",
+        "why": "bare name; 1 match(es), e.g. mkl/_py_mkl_service.pyx",
+        "ctx": "- **Cython layer:** `_py_mkl_service.pyx` and `_mkl_memory.pyx` + `_mkl_service.pxd` (C declarations)",
+        "source": "framework"
+      },
+      {
+        "file": "AGENTS.md",
+        "line": 85,
+        "kind": "path",
+        "claim": "_mkl_memory.pyx",
+        "status": "ok_basename",
+        "why": "bare name; 1 match(es), e.g. mkl/_mkl_memory.pyx",
+        "ctx": "- **Cython layer:** `_py_mkl_service.pyx` and `_mkl_memory.pyx` + `_mkl_service.pxd` (C declarations)",
+        "source": "framework"
+      },
+      {
+        "file": "AGENTS.md",
+        "line": 85,
+        "kind": "path",
+        "claim": "_mkl_service.pxd",
+        "status": "ok_basename",
+        "why": "bare name; 1 match(es), e.g. mkl/_mkl_service.pxd",
+        "ctx": "- **Cython layer:** `_py_mkl_service.pyx` and `_mkl_memory.pyx` + `_mkl_service.pxd` (C declarations)",
+        "source": "framework"
+      },
+      {
+        "file": "AGENTS.md",
+        "line": 86,
+        "kind": "path",
+        "claim": "_mklinitmodule.c",
+        "status": "ok_basename",
+        "why": "bare name; 1 match(es), e.g. mkl/_mklinitmodule.c",
+        "ctx": "- **C init:** `_mklinitmodule.c` handles Linux preloading (`dlopen(..., RTLD_GLOBAL)`) for MKL runtime",
+        "source": "framework"
+      },
+      {
+        "file": "AGENTS.md",
+        "line": 87,
+        "kind": "path",
+        "claim": "_init_helper.py",
+        "status": "ok_basename",
+        "why": "bare name; 1 match(es), e.g. mkl/_init_helper.py",
+        "ctx": "- **Windows loading helper:** `_init_helper.py` handles DLL path setup in Windows venv",
+        "source": "framework"
+      },
+      {
+        "file": "AGENTS.md",
+        "line": 88,
+        "kind": "path",
+        "claim": "__init__.py",
+        "status": "ok_basename",
+        "why": "bare name; 1 match(es), e.g. mkl/__init__.py",
+        "ctx": "- **Python wrapper:** `__init__.py` imports `_py_mkl_service` (generated from `.pyx`)",
+        "source": "framework"
+      },
+      {
+        "file": "AGENTS.md",
+        "line": 89,
+        "kind": "path",
+        "claim": "_version.py",
+        "status": "ok_basename",
+        "why": "bare name; 1 match(es), e.g. mkl/_version.py",
+        "ctx": "- **Version:** `_version.py`",
+        "source": "framework"
+      },
+      {
+        "file": "AGENTS.md",
+        "line": 92,
+        "kind": "identifier",
+        "claim": "RTLD_for_MKL",
+        "status": "ok",
+        "why": "`RTLD_for_MKL` found in tracked non-doc files",
+        "ctx": "- RTLD_GLOBAL preloading is required on Linux (handled by `RTLD_for_MKL` context manager)",
+        "source": "framework"
+      },
+      {
+        "file": "AGENTS.md",
+        "line": 94,
+        "kind": "path",
+        "claim": "pyproject.toml",
+        "status": "ok",
+        "why": "pyproject.toml",
+        "ctx": "- Do **not** add `mkl` to `[project].dependencies` in `pyproject.toml` (its PyPI wheel lacks `.dist-info`, which breaks `pip check`).",
+        "source": "framework"
+      },
+      {
+        "file": "AGENTS.md",
+        "line": 98,
+        "kind": "path",
+        "claim": "AGENTS.md",
+        "status": "ok",
+        "why": "AGENTS.md",
+        "ctx": "Below directories have local `AGENTS.md` for deeper context:",
+        "source": "framework"
+      },
+      {
+        "file": "AGENTS.md",
+        "line": 99,
+        "kind": "path",
+        "claim": ".github/AGENTS.md",
+        "status": "ok",
+        "why": ".github/AGENTS.md",
+        "ctx": "- `.github/AGENTS.md` \u2014 CI/CD workflows and automation",
+        "source": "framework"
+      },
+      {
+        "file": "AGENTS.md",
+        "line": 100,
+        "kind": "path",
+        "claim": "mkl/AGENTS.md",
+        "status": "ok",
+        "why": "mkl/AGENTS.md",
+        "ctx": "- `mkl/AGENTS.md` \u2014 Python/Cython implementation",
+        "source": "framework"
+      },
+      {
+        "file": "AGENTS.md",
+        "line": 101,
+        "kind": "path",
+        "claim": "mkl/tests/AGENTS.md",
+        "status": "ok",
+        "why": "mkl/tests/AGENTS.md",
+        "ctx": "- `mkl/tests/AGENTS.md` \u2014 unit tests",
+        "source": "framework"
+      },
+      {
+        "file": "AGENTS.md",
+        "line": 102,
+        "kind": "path",
+        "claim": "conda-recipe/AGENTS.md",
+        "status": "ok",
+        "why": "conda-recipe/AGENTS.md",
+        "ctx": "- `conda-recipe/AGENTS.md` \u2014 conda packaging",
+        "source": "framework"
+      },
+      {
+        "file": "AGENTS.md",
+        "line": 103,
+        "kind": "path",
+        "claim": "examples/AGENTS.md",
+        "status": "ok",
+        "why": "examples/AGENTS.md",
+        "ctx": "- `examples/AGENTS.md` \u2014 usage examples",
+        "source": "framework"
+      },
+      {
+        "file": "AGENTS.md",
+        "line": 108,
+        "kind": "identifier",
+        "claim": "mkl_umath",
+        "status": "unresolved_identifier",
+        "why": "`mkl_umath` not found in tracked non-doc files; a bare name may be external (an API, a sibling package, a builtin), so it does not fail unless .dokimi/scan.toml sets identifiers = \"fail\"",
+        "ctx": "- `mkl_umath` (MKL-backed NumPy ufuncs)",
+        "source": "framework"
+      },
+      {
+        "file": "AGENTS.md",
+        "line": 109,
+        "kind": "identifier",
+        "claim": "mkl_random",
+        "status": "unresolved_identifier",
+        "why": "`mkl_random` not found in tracked non-doc files; a bare name may be external (an API, a sibling package, a builtin), so it does not fail unless .dokimi/scan.toml sets identifiers = \"fail\"",
+        "ctx": "- `mkl_random` (MKL-based random number generation)",
+        "source": "framework"
+      },
+      {
+        "file": "AGENTS.md",
+        "line": 110,
+        "kind": "identifier",
+        "claim": "mkl_fft",
+        "status": "ok",
+        "why": "`mkl_fft` found in tracked non-doc files",
+        "ctx": "- `mkl_fft` (MKL-based fast fourier transform functions)",
+        "source": "framework"
+      },
+      {
+        "file": "conda-recipe/AGENTS.md",
+        "line": 3,
+        "kind": "path",
+        "claim": "conda-forge/mkl-service-feedstock",
+        "status": "unresolved",
+        "why": "tried conda-forge/mkl-service-feedstock, conda-recipe/conda-forge/mkl-service-feedstock",
+        "ctx": "The conda recipe, built against `conda-forge` only and set up like `conda-forge/mkl-service-feedstock`.",
+        "source": "framework"
+      },
+      {
+        "file": "conda-recipe/AGENTS.md",
+        "line": 9,
+        "kind": "identifier",
+        "claim": "mkl_devel",
+        "status": "ok",
+        "why": "`mkl_devel` found in tracked non-doc files",
+        "ctx": "- **conda_build_config.yaml** \u2014 the feedstock's compiler, stdlib and `mkl_devel` pins, and the `python:` list CI builds",
+        "source": "framework"
+      },
+      {
+        "file": "conda-recipe/AGENTS.md",
+        "line": 12,
+        "kind": "path",
+        "claim": ".github/workflows/conda-package-cf.yml",
+        "status": "ok",
+        "why": ".github/workflows/conda-package-cf.yml",
+        "ctx": "- Built on Linux, Windows and macOS in `.github/workflows/conda-package-cf.yml` and `.github/workflows/intel-ci.yml`",
+        "source": "framework"
+      },
+      {
+        "file": "conda-recipe/AGENTS.md",
+        "line": 12,
+        "kind": "path",
+        "claim": ".github/workflows/intel-ci.yml",
+        "status": "ok",
+        "why": ".github/workflows/intel-ci.yml",
+        "ctx": "- Built on Linux, Windows and macOS in `.github/workflows/conda-package-cf.yml` and `.github/workflows/intel-ci.yml`",
+        "source": "framework"
+      },
+      {
+        "file": "conda-recipe/AGENTS.md",
+        "line": 14,
+        "kind": "path",
+        "claim": "intel-ci.yml",
+        "status": "ok_basename",
+        "why": "bare name; 1 match(es), e.g. .github/workflows/intel-ci.yml",
+        "ctx": "- Wheels don't come from this recipe: `intel-ci.yml` builds them from `pyproject.toml` with `ci/build.py`",
+        "source": "framework"
+      },
+      {
+        "file": "conda-recipe/AGENTS.md",
+        "line": 14,
+        "kind": "path",
+        "claim": "pyproject.toml",
+        "status": "ok",
+        "why": "pyproject.toml",
+        "ctx": "- Wheels don't come from this recipe: `intel-ci.yml` builds them from `pyproject.toml` with `ci/build.py`",
+        "source": "framework"
+      },
+      {
+        "file": "conda-recipe/AGENTS.md",
+        "line": 14,
+        "kind": "path",
+        "claim": "ci/build.py",
+        "status": "ok",
+        "why": "ci/build.py",
+        "ctx": "- Wheels don't come from this recipe: `intel-ci.yml` builds them from `pyproject.toml` with `ci/build.py`",
+        "source": "framework"
+      },
+      {
+        "file": "examples/AGENTS.md",
+        "line": 15,
+        "kind": "script_path",
+        "claim": "examples/example.py",
+        "status": "ok",
+        "why": "examples/example.py",
+        "ctx": "python examples/example.py",
+        "source": "framework"
+      },
+      {
+        "file": "mkl/AGENTS.md",
+        "line": 6,
+        "kind": "path",
+        "claim": "__init__.py",
+        "status": "ok",
+        "why": "mkl/__init__.py",
+        "ctx": "- `__init__.py` \u2014 public API, RTLD_GLOBAL context manager, module initialization",
+        "source": "framework"
+      },
+      {
+        "file": "mkl/AGENTS.md",
+        "line": 7,
+        "kind": "path",
+        "claim": "_py_mkl_service.pyx",
+        "status": "ok",
+        "why": "mkl/_py_mkl_service.pyx",
+        "ctx": "- `_py_mkl_service.pyx` \u2014 Cython wrappers for MKL support functions",
+        "source": "framework"
+      },
+      {
+        "file": "mkl/AGENTS.md",
+        "line": 8,
+        "kind": "path",
+        "claim": "_mkl_memory.pyx",
+        "status": "ok",
+        "why": "mkl/_mkl_memory.pyx",
+        "ctx": "- `_mkl_memory.pyx` \u2014 `MKLMemory`, a buffer-protocol object over MKL's allocator",
+        "source": "framework"
+      },
+      {
+        "file": "mkl/AGENTS.md",
+        "line": 9,
+        "kind": "path",
+        "claim": "_mkl_service.pxd",
+        "status": "ok",
+        "why": "mkl/_mkl_service.pxd",
+        "ctx": "- `_mkl_service.pxd` \u2014 Cython declarations (C function signatures)",
+        "source": "framework"
+      },
+      {
+        "file": "mkl/AGENTS.md",
+        "line": 10,
+        "kind": "path",
+        "claim": "_mklinitmodule.c",
+        "status": "ok",
+        "why": "mkl/_mklinitmodule.c",
+        "ctx": "- `_mklinitmodule.c` \u2014 C extension for Linux-side MKL runtime preloading/init",
+        "source": "framework"
+      },
+      {
+        "file": "mkl/AGENTS.md",
+        "line": 11,
+        "kind": "path",
+        "claim": "_init_helper.py",
+        "status": "ok",
+        "why": "mkl/_init_helper.py",
+        "ctx": "- `_init_helper.py` \u2014 Windows loading helper (DLL path setup in venv)",
+        "source": "framework"
+      },
+      {
+        "file": "mkl/AGENTS.md",
+        "line": 12,
+        "kind": "path",
+        "claim": "_version.py",
+        "status": "ok",
+        "why": "mkl/_version.py",
+        "ctx": "- `_version.py` \u2014 version string",
+        "source": "framework"
+      },
+      {
+        "file": "mkl/AGENTS.md",
+        "line": 13,
+        "kind": "path",
+        "claim": "tests/",
+        "status": "ok",
+        "why": "mkl/tests",
+        "ctx": "- `tests/` \u2014 unit tests for API functionality",
+        "source": "framework"
+      },
+      {
+        "file": "mkl/AGENTS.md",
+        "line": 31,
+        "kind": "identifier",
+        "claim": "mkl_malloc",
+        "status": "ok",
+        "why": "`mkl_malloc` found in tracked non-doc files",
+        "ctx": "- `MKLMemory(nbytes, alignment=64)` \u2014 aligned allocation via `mkl_malloc`; `alignment` must be a power of two",
+        "source": "framework"
+      },
+      {
+        "file": "mkl/AGENTS.md",
+        "line": 32,
+        "kind": "identifier",
+        "claim": "mkl_calloc",
+        "status": "ok",
+        "why": "`mkl_calloc` found in tracked non-doc files",
+        "ctx": "- `MKLMemory(num, elem_size, alignment=64)` \u2014 zeroed allocation via `mkl_calloc`",
+        "source": "framework"
+      },
+      {
+        "file": "mkl/AGENTS.md",
+        "line": 34,
+        "kind": "identifier",
+        "claim": "mkl_realloc",
+        "status": "ok",
+        "why": "`mkl_realloc` found in tracked non-doc files",
+        "ctx": "- `realloc(new_nbytes, refcheck=True)` \u2014 resize in place via `mkl_realloc`",
+        "source": "framework"
+      },
+      {
+        "file": "mkl/AGENTS.md",
+        "line": 48,
+        "kind": "path",
+        "claim": "pyproject.toml",
+        "status": "ok",
+        "why": "pyproject.toml",
+        "ctx": "- **MKL dependency:** Assumes MKL is available at runtime (conda: mkl package). Do **not** list `mkl` in `pyproject.toml` `[project].dependencies` \u2014 its PyPI wheel lacks `.dist-info`, which breaks `pi",
+        "source": "framework"
+      },
+      {
+        "file": "mkl/AGENTS.md",
+        "line": 49,
+        "kind": "path",
+        "claim": "_mklinitmodule.c",
+        "status": "ok",
+        "why": "mkl/_mklinitmodule.c",
+        "ctx": "- **RTLD_GLOBAL preload path:** Linux preload is handled in `_mklinitmodule.c`; Windows DLL setup is in `_init_helper.py`",
+        "source": "framework"
+      },
+      {
+        "file": "mkl/AGENTS.md",
+        "line": 49,
+        "kind": "path",
+        "claim": "_init_helper.py",
+        "status": "ok",
+        "why": "mkl/_init_helper.py",
+        "ctx": "- **RTLD_GLOBAL preload path:** Linux preload is handled in `_mklinitmodule.c`; Windows DLL setup is in `_init_helper.py`",
+        "source": "framework"
+      },
+      {
+        "file": "mkl/AGENTS.md",
+        "line": 50,
+        "kind": "identifier",
+        "claim": "PyArray_Resize",
+        "status": "unresolved_identifier",
+        "why": "`PyArray_Resize` not found in tracked non-doc files; a bare name may be external (an API, a sibling package, a builtin), so it does not fail unless .dokimi/scan.toml sets identifiers = \"fail\"",
+        "ctx": "- **`MKLMemory` mutation:** `realloc` moves the underlying block, so it must refuse while a buffer is exported, while another thread is resizing, or (unless `refcheck=False`) while the object looks re",
+        "source": "framework"
+      },
+      {
+        "file": "mkl/AGENTS.md",
+        "line": 50,
+        "kind": "identifier",
+        "claim": "PyUnstable_Object_IsUniquelyReferenced",
+        "status": "ok",
+        "why": "`PyUnstable_Object_IsUniquelyReferenced` found in tracked non-doc files",
+        "ctx": "- **`MKLMemory` mutation:** `realloc` moves the underlying block, so it must refuse while a buffer is exported, while another thread is resizing, or (unless `refcheck=False`) while the object looks re",
+        "source": "framework"
+      },
+      {
+        "file": "mkl/AGENTS.md",
+        "line": 50,
+        "kind": "identifier",
+        "claim": "PY_VERSION_HEX",
+        "status": "ok",
+        "why": "`PY_VERSION_HEX` found in tracked non-doc files",
+        "ctx": "- **`MKLMemory` mutation:** `realloc` moves the underlying block, so it must refuse while a buffer is exported, while another thread is resizing, or (unless `refcheck=False`) while the object looks re",
+        "source": "framework"
+      },
+      {
+        "file": "mkl/AGENTS.md",
+        "line": 50,
+        "kind": "identifier",
+        "claim": "Py_GIL_DISABLED",
+        "status": "ok",
+        "why": "`Py_GIL_DISABLED` found in tracked non-doc files",
+        "ctx": "- **`MKLMemory` mutation:** `realloc` moves the underlying block, so it must refuse while a buffer is exported, while another thread is resizing, or (unless `refcheck=False`) while the object looks re",
+        "source": "framework"
+      },
+      {
+        "file": "mkl/AGENTS.md",
+        "line": 51,
+        "kind": "identifier",
+        "claim": "mkl_malloc",
+        "status": "ok",
+        "why": "`mkl_malloc` found in tracked non-doc files",
+        "ctx": "- **`MKLMemory` alignment:** `mkl_malloc`/`mkl_calloc` honor only power-of-two alignments and silently fall back to their own (64 bytes, measured) for anything else, so `_check_alignment` rejects non-",
+        "source": "framework"
+      },
+      {
+        "file": "mkl/AGENTS.md",
+        "line": 51,
+        "kind": "identifier",
+        "claim": "mkl_calloc",
+        "status": "ok",
+        "why": "`mkl_calloc` found in tracked non-doc files",
+        "ctx": "- **`MKLMemory` alignment:** `mkl_malloc`/`mkl_calloc` honor only power-of-two alignments and silently fall back to their own (64 bytes, measured) for anything else, so `_check_alignment` rejects non-",
+        "source": "framework"
+      },
+      {
+        "file": "mkl/AGENTS.md",
+        "line": 53,
+        "kind": "identifier",
+        "claim": "PyBuffer_FillInfo",
+        "status": "ok",
+        "why": "`PyBuffer_FillInfo` found in tracked non-doc files",
+        "ctx": "- **`MKLMemory` buffer export:** `__getbuffer__` hands the view to `PyBuffer_FillInfo`, which describes a flat block of unsigned bytes and answers `flags` \u2014 `format` only under `PyBUF_FORMAT`, `shape`",
+        "source": "framework"
+      },
+      {
+        "file": "mkl/AGENTS.md",
+        "line": 53,
+        "kind": "identifier",
+        "claim": "PyBUF_FORMAT",
+        "status": "unresolved_identifier",
+        "why": "`PyBUF_FORMAT` not found in tracked non-doc files; a bare name may be external (an API, a sibling package, a builtin), so it does not fail unless .dokimi/scan.toml sets identifiers = \"fail\"",
+        "ctx": "- **`MKLMemory` buffer export:** `__getbuffer__` hands the view to `PyBuffer_FillInfo`, which describes a flat block of unsigned bytes and answers `flags` \u2014 `format` only under `PyBUF_FORMAT`, `shape`",
+        "source": "framework"
+      },
+      {
+        "file": "mkl/AGENTS.md",
+        "line": 53,
+        "kind": "identifier",
+        "claim": "PyBUF_ND",
+        "status": "unresolved_identifier",
+        "why": "`PyBUF_ND` not found in tracked non-doc files; a bare name may be external (an API, a sibling package, a builtin), so it does not fail unless .dokimi/scan.toml sets identifiers = \"fail\"",
+        "ctx": "- **`MKLMemory` buffer export:** `__getbuffer__` hands the view to `PyBuffer_FillInfo`, which describes a flat block of unsigned bytes and answers `flags` \u2014 `format` only under `PyBUF_FORMAT`, `shape`",
+        "source": "framework"
+      },
+      {
+        "file": "mkl/AGENTS.md",
+        "line": 53,
+        "kind": "identifier",
+        "claim": "PyBUF_STRIDES",
+        "status": "unresolved_identifier",
+        "why": "`PyBUF_STRIDES` not found in tracked non-doc files; a bare name may be external (an API, a sibling package, a builtin), so it does not fail unless .dokimi/scan.toml sets identifiers = \"fail\"",
+        "ctx": "- **`MKLMemory` buffer export:** `__getbuffer__` hands the view to `PyBuffer_FillInfo`, which describes a flat block of unsigned bytes and answers `flags` \u2014 `format` only under `PyBUF_FORMAT`, `shape`",
+        "source": "framework"
+      },
+      {
+        "file": "mkl/AGENTS.md",
+        "line": 53,
+        "kind": "identifier",
+        "claim": "exported_buffers",
+        "status": "ok",
+        "why": "`exported_buffers` found in tracked non-doc files",
+        "ctx": "- **`MKLMemory` buffer export:** `__getbuffer__` hands the view to `PyBuffer_FillInfo`, which describes a flat block of unsigned bytes and answers `flags` \u2014 `format` only under `PyBUF_FORMAT`, `shape`",
+        "source": "framework"
+      },
+      {
+        "file": "mkl/AGENTS.md",
+        "line": 54,
+        "kind": "identifier",
+        "claim": "PyBuffer_FillInfo",
+        "status": "ok",
+        "why": "`PyBuffer_FillInfo` found in tracked non-doc files",
+        "ctx": "- **Claim before fill:** the `atomic_fetch_add(&self.exported_buffers, 1)` comes *before* the fill, with the claim given back in an `except` clause if the fill raises (`PyBuffer_FillInfo` is declared ",
+        "source": "framework"
+      },
+      {
+        "file": "mkl/AGENTS.md",
+        "line": 54,
+        "kind": "identifier",
+        "claim": "array_tobytes",
+        "status": "unresolved_identifier",
+        "why": "`array_tobytes` not found in tracked non-doc files; a bare name may be external (an API, a sibling package, a builtin), so it does not fail unless .dokimi/scan.toml sets identifiers = \"fail\"",
+        "ctx": "- **Claim before fill:** the `atomic_fetch_add(&self.exported_buffers, 1)` comes *before* the fill, with the claim given back in an `except` clause if the fill raises (`PyBuffer_FillInfo` is declared ",
+        "source": "framework"
+      },
+      {
+        "file": "mkl/AGENTS.md",
+        "line": 55,
+        "kind": "identifier",
+        "claim": "BufferError",
+        "status": "ok",
+        "why": "`BufferError` found in tracked non-doc files",
+        "ctx": "- **Backing a NumPy array:** `np.asarray(mem)` and `np.frombuffer(mem, dtype=...)` keep a `memoryview` as `.base` and hold the export for the array's whole lifetime, so `realloc` is refused with `Buff",
+        "source": "framework"
+      },
+      {
+        "file": "mkl/AGENTS.md",
+        "line": 55,
+        "kind": "identifier",
+        "claim": "PyArray_Resize",
+        "status": "unresolved_identifier",
+        "why": "`PyArray_Resize` not found in tracked non-doc files; a bare name may be external (an API, a sibling package, a builtin), so it does not fail unless .dokimi/scan.toml sets identifiers = \"fail\"",
+        "ctx": "- **Backing a NumPy array:** `np.asarray(mem)` and `np.frombuffer(mem, dtype=...)` keep a `memoryview` as `.base` and hold the export for the array's whole lifetime, so `realloc` is refused with `Buff",
+        "source": "framework"
+      },
+      {
+        "file": "mkl/AGENTS.md",
+        "line": 55,
+        "kind": "identifier",
+        "claim": "PyArray_Resize",
+        "status": "unresolved_identifier",
+        "why": "`PyArray_Resize` not found in tracked non-doc files; a bare name may be external (an API, a sibling package, a builtin), so it does not fail unless .dokimi/scan.toml sets identifiers = \"fail\"",
+        "ctx": "- **Backing a NumPy array:** `np.asarray(mem)` and `np.frombuffer(mem, dtype=...)` keep a `memoryview` as `.base` and hold the export for the array's whole lifetime, so `realloc` is refused with `Buff",
+        "source": "framework"
+      },
+      {
+        "file": "mkl/AGENTS.md",
+        "line": 59,
+        "kind": "path",
+        "claim": "_py_mkl_service.pyx",
+        "status": "ok",
+        "why": "mkl/_py_mkl_service.pyx",
+        "ctx": "- `_py_mkl_service.pyx` \u2192 generates `_py_mkl_service` extension module",
+        "source": "framework"
+      },
+      {
+        "file": "mkl/AGENTS.md",
+        "line": 60,
+        "kind": "path",
+        "claim": "_mkl_memory.pyx",
+        "status": "ok",
+        "why": "mkl/_mkl_memory.pyx",
+        "ctx": "- `_mkl_memory.pyx` \u2192 generates `_mkl_memory` extension module",
+        "source": "framework"
+      },
+      {
+        "file": "mkl/AGENTS.md",
+        "line": 63,
+        "kind": "path",
+        "claim": "_mkl_memory.pyx",
+        "status": "ok",
+        "why": "mkl/_mkl_memory.pyx",
+        "ctx": "- `_mkl_memory.pyx` uses C11 atomics (`<stdatomic.h>`); `meson.build` scopes MSVC's `/experimental:c11atomics` to that one target",
+        "source": "framework"
+      },
+      {
+        "file": "mkl/AGENTS.md",
+        "line": 66,
+        "kind": "path",
+        "claim": "_mklinitmodule.c",
+        "status": "ok",
+        "why": "mkl/_mklinitmodule.c",
+        "ctx": "- `_mklinitmodule.c` \u2192 `_mklinit` extension",
+        "source": "framework"
+      },
+      {
+        "file": "mkl/AGENTS.md",
+        "line": 70,
+        "kind": "path",
+        "claim": "_init_helper.py",
+        "status": "ok",
+        "why": "mkl/_init_helper.py",
+        "ctx": "- Windows: runtime DLL loading support is handled by `_init_helper.py`",
+        "source": "framework"
+      },
+      {
+        "file": "mkl/AGENTS.md",
+        "line": 75,
+        "kind": "identifier",
+        "claim": "MKL_VERBOSE",
+        "status": "ok",
+        "why": "`MKL_VERBOSE` found in tracked non-doc files",
+        "ctx": "- `MKL_VERBOSE` environment variable controls MKL diagnostic output",
+        "source": "framework"
+      },
+      {
+        "file": "mkl/tests/AGENTS.md",
+        "line": 10,
+        "kind": "identifier",
+        "claim": "set_num_threads",
+        "status": "ok",
+        "why": "`set_num_threads` found in tracked non-doc files",
+        "ctx": "- Threading: `set_num_threads`, `get_max_threads`, domain-specific threading",
+        "source": "framework"
+      },
+      {
+        "file": "mkl/tests/AGENTS.md",
+        "line": 10,
+        "kind": "identifier",
+        "claim": "get_max_threads",
+        "status": "ok",
+        "why": "`get_max_threads` found in tracked non-doc files",
+        "ctx": "- Threading: `set_num_threads`, `get_max_threads`, domain-specific threading",
+        "source": "framework"
+      },
+      {
+        "file": "mkl/tests/AGENTS.md",
+        "line": 11,
+        "kind": "identifier",
+        "claim": "get_version",
+        "status": "ok",
+        "why": "`get_version` found in tracked non-doc files",
+        "ctx": "- Version: `get_version`, `get_version_string` format validation",
+        "source": "framework"
+      },
+      {
+        "file": "mkl/tests/AGENTS.md",
+        "line": 11,
+        "kind": "identifier",
+        "claim": "get_version_string",
+        "status": "ok",
+        "why": "`get_version_string` found in tracked non-doc files",
+        "ctx": "- Version: `get_version`, `get_version_string` format validation",
+        "source": "framework"
+      },
+      {
+        "file": "mkl/tests/AGENTS.md",
+        "line": 12,
+        "kind": "identifier",
+        "claim": "peak_mem_usage",
+        "status": "ok",
+        "why": "`peak_mem_usage` found in tracked non-doc files",
+        "ctx": "- Memory: `peak_mem_usage`, `mem_stat` (if supported by MKL build)",
+        "source": "framework"
+      },
+      {
+        "file": "mkl/tests/AGENTS.md",
+        "line": 12,
+        "kind": "identifier",
+        "claim": "mem_stat",
+        "status": "ok",
+        "why": "`mem_stat` found in tracked non-doc files",
+        "ctx": "- Memory: `peak_mem_usage`, `mem_stat` (if supported by MKL build)",
+        "source": "framework"
+      },
+      {
+        "file": "mkl/tests/AGENTS.md",
+        "line": 15,
+        "kind": "identifier",
+        "claim": "mkl_calloc",
+        "status": "ok",
+        "why": "`mkl_calloc` found in tracked non-doc files",
+        "ctx": "- `MKLMemory` construction: all three forms, argument count/type errors, non-positive sizes, `num * elem_size` overflow, alignment bounds and types, non-power-of-two alignments refused in all three fo",
+        "source": "framework"
+      },
+      {
+        "file": "mkl/tests/AGENTS.md",
+        "line": 28,
+        "kind": "path",
+        "claim": "conda-package-cf.yml",
+        "status": "ok_basename",
+        "why": "bare name; 1 match(es), e.g. .github/workflows/conda-package-cf.yml",
+        "ctx": "- Tests run in the `conda-package-cf.yml` workflow, through `conda build --test`, which runs the `test:` section of `conda-recipe/meta.yaml`, and in `intel-ci.yml` through `ci/test.py`, against the co",
+        "source": "framework"
+      },
+      {
+        "file": "mkl/tests/AGENTS.md",
+        "line": 28,
+        "kind": "path",
+        "claim": "conda-recipe/meta.yaml",
+        "status": "ok",
+        "why": "conda-recipe/meta.yaml",
+        "ctx": "- Tests run in the `conda-package-cf.yml` workflow, through `conda build --test`, which runs the `test:` section of `conda-recipe/meta.yaml`, and in `intel-ci.yml` through `ci/test.py`, against the co",
+        "source": "framework"
+      },
+      {
+        "file": "mkl/tests/AGENTS.md",
+        "line": 28,
+        "kind": "path",
+        "claim": "intel-ci.yml",
+        "status": "ok_basename",
+        "why": "bare name; 1 match(es), e.g. .github/workflows/intel-ci.yml",
+        "ctx": "- Tests run in the `conda-package-cf.yml` workflow, through `conda build --test`, which runs the `test:` section of `conda-recipe/meta.yaml`, and in `intel-ci.yml` through `ci/test.py`, against the co",
+        "source": "framework"
+      },
+      {
+        "file": "mkl/tests/AGENTS.md",
+        "line": 28,
+        "kind": "path",
+        "claim": "ci/test.py",
+        "status": "ok",
+        "why": "ci/test.py",
+        "ctx": "- Tests run in the `conda-package-cf.yml` workflow, through `conda build --test`, which runs the `test:` section of `conda-recipe/meta.yaml`, and in `intel-ci.yml` through `ci/test.py`, against the co",
+        "source": "framework"
+      },
+      {
+        "file": "mkl/tests/AGENTS.md",
+        "line": 29,
+        "kind": "path",
+        "claim": "conda-recipe/meta.yaml",
+        "status": "ok",
+        "why": "conda-recipe/meta.yaml",
+        "ctx": "- Test-only dependencies go in `test: requires:` of `conda-recipe/meta.yaml` and of `ci/config.yml`; CI installs nothing else",
+        "source": "framework"
+      },
+      {
+        "file": "mkl/tests/AGENTS.md",
+        "line": 29,
+        "kind": "path",
+        "claim": "ci/config.yml",
+        "status": "ok",
+        "why": "ci/config.yml",
+        "ctx": "- Test-only dependencies go in `test: requires:` of `conda-recipe/meta.yaml` and of `ci/config.yml`; CI installs nothing else",
+        "source": "framework"
+      },
+      {
+        "file": "mkl/tests/AGENTS.md",
+        "line": 34,
+        "kind": "path",
+        "claim": "test_mkl_service.py",
+        "status": "ok",
+        "why": "mkl/tests/test_mkl_service.py",
+        "ctx": "- New API functions \u2192 add to `test_mkl_service.py` with validation",
+        "source": "framework"
+      },
+      {
+        "file": "mkl/tests/AGENTS.md",
+        "line": 35,
+        "kind": "path",
+        "claim": "test_mkl_memory.py",
+        "status": "ok",
+        "why": "mkl/tests/test_mkl_memory.py",
+        "ctx": "- `MKLMemory` behavior \u2192 add to `test_mkl_memory.py`",
+        "source": "framework"
+      },
+      {
+        "file": "mkl/tests/AGENTS.md",
+        "line": 38,
+        "kind": "identifier",
+        "claim": "mkl_realloc",
+        "status": "ok",
+        "why": "`mkl_realloc` found in tracked non-doc files",
+        "ctx": "- Concurrency tests must be checked for vacuity by counting outcomes, not by reading the code: a `realloc` refused by every thread satisfies loose assertions without ever reaching `mkl_realloc`. The p",
+        "source": "framework"
+      },
+      {
+        "file": "mkl/tests/AGENTS.md",
+        "line": 38,
+        "kind": "identifier",
+        "claim": "test_concurrent_reads_across_reallocs",
+        "status": "ok",
+        "why": "`test_concurrent_reads_across_reallocs` found in tracked non-doc files",
+        "ctx": "- Concurrency tests must be checked for vacuity by counting outcomes, not by reading the code: a `realloc` refused by every thread satisfies loose assertions without ever reaching `mkl_realloc`. The p",
+        "source": "framework"
+      },
+      {
+        "file": "mkl/tests/AGENTS.md",
+        "line": 41,
+        "kind": "identifier",
+        "claim": "ModuleNotFoundError",
+        "status": "ok",
+        "why": "`ModuleNotFoundError` found in tracked non-doc files",
+        "ctx": "- `numpy` is not a dependency of this package and CI does not install it for the test job, so any test that needs it must call `pytest.importorskip(\"numpy\")` in the body \u2014 not import it at module leve",
+        "source": "framework"
+      },
+      {
+        "file": "mkl/tests/AGENTS.md",
+        "line": 41,
+        "kind": "identifier",
+        "claim": "ImportError",
+        "status": "unresolved_identifier",
+        "why": "`ImportError` not found in tracked non-doc files; a bare name may be external (an API, a sibling package, a builtin), so it does not fail unless .dokimi/scan.toml sets identifiers = \"fail\"",
+        "ctx": "- `numpy` is not a dependency of this package and CI does not install it for the test job, so any test that needs it must call `pytest.importorskip(\"numpy\")` in the body \u2014 not import it at module leve",
+        "source": "framework"
+      }
+    ]
+  }
+}

@@ -1,0 +1,34 @@
+claude-code 2.1.333  model=haiku  cost=$0.0312
+  [0] cwd=.
+  [1] cwd=.ci
+  [2] cwd=daal4py
+  [3] cwd=doc
+  [4] cwd=examples
+  [5] cwd=onedal
+  [6] cwd=onedal/datatypes
+  [7] cwd=sklearnex
+  [8] cwd=src
+  [9] cwd=tests
+  [10] read=.ci
+  [11] read=daal4py
+  [12] read=doc
+  [13] read=examples
+  [14] read=onedal
+  [15] read=onedal/datatypes
+  [16] read=sklearnex
+  [17] read=src
+  [18] read=tests
+                             0  1  2  3  4  5  6  7  8  9 10 11 12 13 14 15 16 17 18
+.ci/AGENTS.md                .  L  .  .  .  .  .  .  .  .  L  .  .  .  .  .  .  .  .
+AGENTS.md                    L  L  L  T  L  L  L  L  L  T  L  L  L  L  L  L  L  L  L
+daal4py/AGENTS.md            .  .  L  .  .  .  .  .  .  .  .  L  .  .  .  .  .  .  .
+doc/AGENTS.md                .  .  .  L  .  .  .  .  .  .  .  .  L  .  .  .  .  .  .
+examples/AGENTS.md           .  .  .  .  L  .  .  .  .  .  .  .  .  L  .  .  .  .  .
+onedal/AGENTS.md             .  .  .  .  .  L  L  .  .  .  .  .  .  .  L  L  .  .  .
+onedal/datatypes/AGENTS.md   .  .  .  .  .  .  L  .  .  .  .  .  .  .  .  L  .  .  .
+sklearnex/AGENTS.md          .  .  .  .  .  .  .  L  .  .  .  .  .  .  .  .  L  .  .
+src/AGENTS.md                .  .  .  .  .  .  .  .  L  .  .  .  .  .  .  .  .  L  .
+tests/AGENTS.md              .  .  .  .  .  .  .  .  .  L  .  .  .  .  .  .  .  .  L
+L loaded  T truncated  F fetched (after a tool read)  . not loaded  E error
+unknown tokens in cwd=tests: RC9F3C2E
+wrote <lab>/scikit-learn-intelex/runs/B1-reach-claude-haiku__20261201T222026Z/out/reach.json

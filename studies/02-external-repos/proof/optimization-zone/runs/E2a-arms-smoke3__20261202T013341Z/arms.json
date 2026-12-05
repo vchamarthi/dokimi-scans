@@ -1,0 +1,614 @@
+{
+  "schema_version": "arms.v1",
+  "run_id": "20261202T013343Z-3d3ddb7e",
+  "dokimi_version": "0.2.0",
+  "generated_at": "2026-12-02T01:34:39.833636Z",
+  "library_name": "NumPy, scikit-learn and XGBoost on Intel Xeon",
+  "model": "haiku",
+  "provider": "claude-cli",
+  "harness": "arms-runner",
+  "plugin_set": "none",
+  "plugin_set_id": "sha256:e3b0c44298fc1c149afbf4c8996fb924",
+  "plugins": [],
+  "cell": "haiku|arms-runner|none",
+  "arms": [
+    "baseline",
+    "docs"
+  ],
+  "baseline_arm": "baseline",
+  "total_questions": 3,
+  "run_config": {
+    "max_tokens": null,
+    "max_iterations": 6,
+    "grounded_from_topics": false,
+    "temperature": null,
+    "seed": null
+  },
+  "grounded_from_topics": false,
+  "grounded_questions": 0,
+  "answers": [
+    {
+      "question_id": "q_001",
+      "question_text": "On an Intel Xeon server, what is the difference between installing scikit-learn via plain `pip install scikit-learn` versus installing `scikit-learn-intelex` and using `patch_sklearn()`, and which one gives faster training for algorithms like KMeans and RandomForest?",
+      "library_name": "NumPy, scikit-learn and XGBoost on Intel Xeon",
+      "category": null,
+      "difficulty": "intermediate",
+      "persona": null,
+      "arms": {
+        "baseline": {
+          "answer": "# Stock scikit-learn vs. scikit-learn-intelex (`patch_sklearn`) on Intel Xeon\n\nBoth install the same scikit-learn API. The difference is which compute backend runs underneath. For KMeans and RandomForest on a Xeon, the patched version is often faster, but the size of the gain depends on your data and core count, so you should benchmark it yourself.\n\n## What each option installs\n\n**Plain `pip install scikit-learn`**\n- Linux x86_64 wheels from PyPI use OpenMP for parallelism and OpenBLAS for linear algebra.\n- Cython-based algorithms (KMeans, RandomForest tree building, etc.) run on those native kernels. The wheels are not tuned for Intel's instruction sets beyond general compiler optimizations.\n\n**`pip install scikit-learn-intelex`**\n- Adds the `sklearnex` package, which replaces selected estimators with implementations from Intel's oneDAL (oneAPI Data Analytics Library).\n- oneDAL uses AVX2/AVX-512 kernels and Intel's threading layer, and it is tuned for Xeon.\n- Only supported estimators and parameter combinations are accelerated. Anything unsupported silently falls back to stock scikit-learn.\n- Results can differ slightly from stock scikit-learn (floating-point differences, different tie-breaking, and for trees, a different split-finding implementation). Accuracy is usually comparable, but results are not bit-identical.\n\n## Usage\n\nApply the patch **before** importing the estimators:\n\n```python\nfrom sklearnex import patch_sklearn\npatch_sklearn()   # must run before sklearn.cluster / sklearn.ensemble are imported\n\nfrom sklearn.cluster import KMeans\nfrom sklearn.ensemble import RandomForestClassifier\n```\n\nYou can also patch without editing code:\n\n```bash\npython -m sklearnex my_script.py\n```\n\nVerify that the patch took effect:\n\n```python\nfrom sklearnex import patch_sklearn\npatch_sklearn()\nimport sklearn.cluster as c\nprint(c.KMeans.__module__)   # sklearnex.cluster._kmeans... means patched\n```\n\nRevert with `from sklearnex import unpatch_sklearn; unpatch_sklearn()`.\n\n## Benchmark both\n\nSave this as `bench.py`:\n\n```python\nimport time\nfrom sklearn.datasets import make_classification\nfrom sklearn.cluster import KMeans\nfrom sklearn.ensemble import RandomForestClassifier\n\nX, y = make_classification(n_samples=500_000, n_features=50,\n                           n_informative=20, random_state=0)\n\ndef timeit(fn):\n    t0 = time.perf_counter()\n    fn()\n    return time.perf_counter() - t0\n\nkm = timeit(lambda: KMeans(n_clusters=20, n_init=3, random_state=0).fit(X))\nrf = timeit(lambda: RandomForestClassifier(n_estimators=100, n_jobs=-1,\n                                           random_state=0).fit(X, y))\nprint(f\"KMeans fit: {km:.2f}s   RandomForest fit: {rf:.2f}s\")\n```\n\nRun it stock, then with the patch:\n\n```bash\npython bench.py                  # stock scikit-learn\npython -m sklearnex bench.py     # patched with scikit-learn-intelex\n```\n\nRun each several times and compare medians. Keep the number of threads the same in both runs (for example `OMP_NUM_THREADS=16`) so the comparison is fair.\n\n## Expected results and caveats\n\n- **KMeans:** usually the biggest win on Xeon, often several times faster on large dense data.\n- **RandomForest:** usually a smaller gain, and it depends heavily on tree depth, feature count, and `n_jobs`. Check the patched output for accuracy as well as speed.\n- **Unsupported cases:** sparse input, some parameter combinations, and some estimators are not accelerated and run at stock speed.\n- **Version matching:** the `scikit-learn-intelex` release must match your scikit-learn version. Check the compatibility table in its documentation after upgrading either package.\n- **Alternative:** conda-forge builds of scikit-learn link against Intel MKL, which can also speed up linear algebra-heavy code without patching.\n- **Optional GPU offload:** with Intel GPUs and the right drivers, you can use `sklearnex.config_context(target_offload=\"gpu\")`.\n\n## Bottom line\n\nOn an Intel Xeon, `scikit-learn-intelex` with `patch_sklearn()` usually gives faster KMeans and RandomForest training than plain `pip install scikit-learn`. The gain is not guaranteed for every workload, so measure it with a script like the one above on your actual data.",
+          "raw_answer": null,
+          "model": "haiku",
+          "harness": "arms-runner",
+          "plugin_set": "none",
+          "plugin_set_id": "sha256:e3b0c44298fc1c149afbf4c8996fb924",
+          "used_system_prompt": false,
+          "replayed": false,
+          "context_chunks": [],
+          "token_usage": {
+            "prompt_tokens": 724,
+            "completion_tokens": 3534,
+            "total_tokens": 4258
+          },
+          "metrics": {
+            "prompt_tokens": 724,
+            "completion_tokens": 3534,
+            "total_tokens": 4258,
+            "reasoning_tokens": 0,
+            "cache_read_tokens": 0,
+            "cache_write_tokens": 722,
+            "cost_usd": null,
+            "latency_sec": 16.9096,
+            "ttft_sec": null,
+            "n_calls": 1,
+            "cost_known_calls": 0,
+            "role": "main",
+            "resolved_model": "claude-haiku-5-5",
+            "raw_answer_chars": 4196,
+            "final_answer_chars": 4196
+          },
+          "metadata": {
+            "arm_kind": "baseline"
+          },
+          "elapsed_sec": 16.93,
+          "judge_context_sha256": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "docs": {
+          "answer": "**Short answer:** On an Intel Xeon, `scikit-learn-intelex` with `patch_sklearn()` will usually train KMeans and RandomForest faster than plain `pip install scikit-learn`. Both are covered by the Extension, though you should confirm the exact estimators and parameters on the [supported algorithms page](https://uxlfoundation.github.io/scikit-learn-intelex/latest/algorithms.html). The gap is often largest for KMeans, but results vary with data size, hardware, and parameters, so benchmark on your own data.\n\n## What each option changes\n\n**Plain `pip install scikit-learn`:** The estimators run stock scikit-learn code. The wheels use OpenBLAS for linear algebra and the bundled OpenMP runtime, which is not the most performant choice on Intel hardware. Tree ensembles such as RandomForest rely on OpenMP, so the runtime matters there too.\n\n**`scikit-learn-intelex` + `patch_sklearn()`:** The Extension replaces supported estimators with versions backed by Intel's oneAPI Data Analytics Library (oneDAL), which has kernels tuned for Xeon vector instructions. Unsupported estimators or parameter combinations fall back to stock scikit-learn.\n\n```python\nfrom sklearnex import patch_sklearn\npatch_sklearn()  # must run before importing the sklearn estimators\n\nfrom sklearn.cluster import KMeans\nfrom sklearn.ensemble import RandomForestClassifier\n\nKMeans(n_clusters=8, n_init=\"auto\").fit(X)\nRandomForestClassifier(n_estimators=300, n_jobs=-1).fit(X, y)\n```\n\nInstall it with:\n\n```shell\npip install scikit-learn-intelex\n```\n\n## Getting the most out of it\n\n- **Set `n_jobs=-1`** on RandomForest. The patch does not change the fact that `n_jobs` controls parallelism for these estimators.\n- **Check which estimators were patched.** Passing `verbose=True` to `patch_sklearn` logs the patched estimators, so you can confirm that KMeans and RandomForest are accelerated in your setup.\n- **Consider the backends too.** The guide recommends conda-forge with oneMKL (`libblas=*=*mkl*`, `liblapack=*=*mkl*`) and LLVM's LibOMP (`_openmp_mutex=*=*_llvm`). These mainly help linear algebra (KMeans benefits, RandomForest mostly doesn't) and OpenMP-based tree building. Combining them with the Extension gives the best results.\n- **Verify backends** with `python -m threadpoolctl -i sklearn`.\n\n## Caveats\n\n- Patched results can differ slightly from stock results because of floating-point ordering and implementation differences. Usually this is negligible, but it matters if you need bit-for-bit reproducibility against a previous stock run.\n- The Extension only accelerates supported parameter combinations. If a configuration isn't supported, it silently falls back to stock scikit-learn, so you can see no speedup without any error.\n- Run a quick benchmark (for example, `time.perf_counter()` around `.fit()` with and without `patch_sklearn()`) on data that resembles your production workload before committing to one setup.",
+          "raw_answer": null,
+          "model": "haiku",
+          "harness": "arms-runner",
+          "plugin_set": "none",
+          "plugin_set_id": "sha256:e3b0c44298fc1c149afbf4c8996fb924",
+          "used_system_prompt": false,
+          "replayed": false,
+          "context_chunks": [
+            {
+              "source": "local",
+              "snippet": "# Scikit-learn Optimization Guide\n\nThis guide describes best practices for ensuring optimal performance in machine learning workflows that use the [scikit-learn](https://scikit-learn.org) Python libra\u2026",
+              "relevance_score": 0.655
+            },
+            {
+              "source": "local",
+              "snippet": "# Intel\u00ae Optimized NumPy With oneMKL\n\nThis guide describes how to get optimal NumPy performance on Intel\u00ae processors, from servers to laptops, by using Intel\u00ae oneAPI Math Kernel Library (oneMKL) as th\u2026",
+              "relevance_score": 0.655
+            },
+            {
+              "source": "local",
+              "snippet": "# Gradient Boosting Inference Optimization on Intel\u00ae Processors\n\n## Introduction\n\n[XGBoost](https://xgboost.readthedocs.io/), [LightGBM](https://lightgbm.readthedocs.io/), and [CatBoost](https://catbo\u2026",
+              "relevance_score": 0.552
+            }
+          ],
+          "token_usage": {
+            "prompt_tokens": 6280,
+            "completion_tokens": 2046,
+            "total_tokens": 8326
+          },
+          "metrics": {
+            "prompt_tokens": 6280,
+            "completion_tokens": 2046,
+            "total_tokens": 8326,
+            "reasoning_tokens": 0,
+            "cache_read_tokens": 0,
+            "cache_write_tokens": 6278,
+            "cost_usd": null,
+            "latency_sec": 10.4288,
+            "ttft_sec": null,
+            "n_calls": 1,
+            "cost_known_calls": 0,
+            "role": "main",
+            "resolved_model": "claude-haiku-5-5",
+            "raw_answer_chars": 2910,
+            "final_answer_chars": 2910
+          },
+          "metadata": {
+            "arm_kind": "docs",
+            "library_id": "local:<lab>/optimization-zone/inputs/docs-pyml",
+            "raw_count": 3,
+            "after_rerank": 3,
+            "top_score": 0.655
+          },
+          "elapsed_sec": 10.43,
+          "judge_context_sha256": "sha256:822395f95bbd891001bb2b5e49b2afcf2c858033984a2834d6120f87d65fe7ea"
+        }
+      }
+    },
+    {
+      "question_id": "q_002",
+      "question_text": "On an Intel Xeon server, how does installing scikit-learn via `sudo apt install python3-sklearn` compare to `pip install scikit-learn` or the Intel Extension for Scikit-learn (scikit-learn-intelex) in terms of training speed and inference latency for estimators like RandomForestClassifier and KMeans, and which NumPy BLAS backend (OpenBLAS vs MKL) does each option end up using?",
+      "library_name": "NumPy, scikit-learn and XGBoost on Intel Xeon",
+      "category": null,
+      "difficulty": "intermediate",
+      "persona": null,
+      "arms": {
+        "baseline": {
+          "answer": "# Summary\n\n| Option | NumPy BLAS | scikit-learn's estimators | RF/KMeans speed vs. the others |\n|---|---|---|---|\n| `apt install python3-sklearn` (Debian/Ubuntu) | System OpenBLAS (`libopenblas`, via the BLAS alternatives system). Not MKL. | Upstream sklearn, built against the distro's BLAS/LAPACK. Often an older release. | Baseline |\n| `pip install scikit-learn` | Bundled OpenBLAS inside the NumPy/SciPy wheels. Not MKL. | Upstream sklearn, typically the newest release. | Usually within ~0-20% of apt for RF and KMeans. Its gains come from the newer release, not the BLAS. |\n| `pip install scikit-learn-intelex` | NumPy stays on OpenBLAS, but accelerated estimators run through oneDAL, which uses oneMKL for its dense linear algebra. | Patched estimators (`patch_sklearn()`) with unpatched fallback. | Usually the fastest on Intel Xeon for KMeans and often for RandomForest. |\n\nThe exact ratios depend on data shape, hyperparameters, core count, and thread settings, so measure on your own workload.\n\n# Which BLAS each option uses\n\n- **apt:** `python3-numpy` and `python3-sklearn` link to the system BLAS through `libblas.so.3` / `liblapack.so.3`, which is normally OpenBLAS. If `libopenblas` is not installed, the alternatives system may fall back to the slow reference BLAS.\n- **pip:** NumPy and SciPy wheels ship their own OpenBLAS builds (`numpy.libs/`, `scipy_openblas`). scikit-learn uses those through SciPy. MKL is not involved.\n- **sklearnex:** The patched estimators call into oneDAL, which uses oneMKL internally for GEMM and related routines. Unpatched code paths still use NumPy's OpenBLAS.\n- **conda:** Anaconda's `defaults` channel typically ships MKL-linked NumPy. conda-forge defaults to OpenBLAS, with MKL available through a build-string selector.\n\n## Verify what you actually have\n\n```bash\n# Which BLAS NumPy loaded\npython3 -c \"import numpy; numpy.show_config()\"\n\n# Which BLAS/OpenMP libs are loaded in a live process (covers sklearn + oneDAL)\npython3 - <<'EOF'\nfrom threadpoolctl import threadpool_info\nimport sklearn.ensemble, sklearn.cluster  # load estimators first\nfor lib in threadpool_info():\n    print(f\"{lib['internal_api']:10s} {lib.get('version','?'):10s} {lib['filepath']}\")\nEOF\n\n# Debian/Ubuntu: confirm which BLAS the alternatives system picked\nupdate-alternatives --display libblas.so.3-x86_64-linux-gnu\n```\n\nExpect `libopenblas` for the apt and pip cases. For `sklearnex`, you should also see oneDAL/MKL libraries once the patch is active, and oneDAL's own threading layer (TBB or OpenMP).\n\n# Benchmark script\n\n```python\n# bench.py  \u2014  run as:  python bench.py          (stock sklearn)\n#                       python bench.py --intel  (sklearnex patched)\nimport sys, time\nimport numpy as np\n\nif \"--intel\" in sys.argv:\n    # Must run BEFORE importing the sklearn estimators\n    from sklearnex import patch_sklearn\n    patch_sklearn(verbose=True)   # logs which calls are offloaded vs. fallback\n\nfrom sklearn.ensemble import RandomForestClassifier\nfrom sklearn.cluster import KMeans\nfrom sklearn.datasets import make_classification\n\ndef timed(fn):\n    t0 = time.perf_counter()\n    out = fn()\n    return out, time.perf_counter() - t0\n\nX, y = make_classification(n_samples=500_000, n_features=50,\n                           n_informative=20, random_state=0)\n\n# --- RandomForest: training and batch inference ---\nrf = RandomForestClassifier(n_estimators=100, max_depth=12,\n                            n_jobs=-1, random_state=0)\n_, t_rf_fit = timed(lambda: rf.fit(X, y))\n_, t_rf_batch = timed(lambda: rf.predict(X))\n\n# Single-sample latency (median of many calls)\nlat = []\nx1 = X[:1]\nfor _ in range(300):\n    t0 = time.perf_counter()\n    rf.predict(x1)\n    lat.append(time.perf_counter() - t0)\nrf_latency_ms = float(np.median(lat) * 1e3)\n\n# --- KMeans: training ---\nkm = KMeans(n_clusters=20, n_init=3, random_state=0)\n_, t_km = timed(lambda: km.fit(X))\n\nprint(f\"RF fit (100 trees, 500k x 50):   {t_rf_fit:8.2f} s\")\nprint(f\"RF predict batch (500k rows):    {t_rf_batch:8.3f} s\")\nprint(f\"RF predict single-row latency:   {rf_latency_ms:8.3f} ms (median)\")\nprint(f\"KMeans fit (k=20, n_init=3):     {t_km:8.2f} s\")\n```\n\nRun each variant on the same machine, with the same `OMP_NUM_THREADS` and a warm-up call first if you want stable numbers.\n\n# Expectations\n\n- **RandomForest training:** Tree building is Cython code that doesn't depend on BLAS, so apt and pip should be close. Intel's oneDAL implementation often helps on large datasets and multi-core Xeons. Speedups vary a lot with data size, depth, and `max_features`.\n- **RandomForest batch inference:** Usually faster under sklearnex, especially on large batches.\n- **Single-sample latency:** Mostly Python and dispatch overhead. Intel's patch often doesn't help here and can add a little overhead. If you need low single-row latency, measure it for your specific model. Compiling the trees (for example with Treelite or ONNX Runtime) may serve you better.\n- **KMeans:** This is where the BLAS difference shows most, because distance computation is GEMM-heavy. oneDAL's KMeans is typically the biggest win on Xeon, often several times faster than stock sklearn.\n\n# Caveats\n\n- **Results can differ slightly.** oneDAL's RandomForest and KMeans can produce different trees or centroids even with the same `random_state`. Compare model quality, not bit-identical output.\n- **Fallbacks happen.** Unsupported parameters silently run on stock sklearn. Check the `verbose=True` output, or `sklearnex.get_patch_map()`, to confirm which estimators were offloaded.\n- **Version matching matters.** Keep `scikit-learn` and `scikit-learn-intelex` on compatible versions, and install both into the same virtual environment. Mixing them can break patching.\n- **apt versions lag.** Debian and Ubuntu packages often trail PyPI by one or more releases. Some speed difference may come from newer sklearn code rather than the BLAS.\n- **Thread control.** Set `OMP_NUM_THREADS` (and `MKL_NUM_THREADS` if relevant) explicitly when benchmarking so that different backends use the same core count.",
+          "raw_answer": null,
+          "model": "haiku",
+          "harness": "arms-runner",
+          "plugin_set": "none",
+          "plugin_set_id": "sha256:e3b0c44298fc1c149afbf4c8996fb924",
+          "used_system_prompt": false,
+          "replayed": false,
+          "context_chunks": [],
+          "token_usage": {
+            "prompt_tokens": 775,
+            "completion_tokens": 6202,
+            "total_tokens": 6977
+          },
+          "metrics": {
+            "prompt_tokens": 775,
+            "completion_tokens": 6202,
+            "total_tokens": 6977,
+            "reasoning_tokens": 0,
+            "cache_read_tokens": 0,
+            "cache_write_tokens": 773,
+            "cost_usd": null,
+            "latency_sec": 28.5596,
+            "ttft_sec": null,
+            "n_calls": 1,
+            "cost_known_calls": 0,
+            "role": "main",
+            "resolved_model": "claude-haiku-5-5",
+            "raw_answer_chars": 6060,
+            "final_answer_chars": 6060
+          },
+          "metadata": {
+            "arm_kind": "baseline"
+          },
+          "elapsed_sec": 28.58,
+          "judge_context_sha256": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "docs": {
+          "answer": "## Short answer\n\n| Option | NumPy/SciPy BLAS (default) | OpenMP runtime (default) | Expected effect on RandomForestClassifier | Expected effect on KMeans |\n|---|---|---|---|---|\n| `sudo apt install python3-sklearn` | Usually OpenBLAS (Debian alternatives), unless you've switched to MKL | Usually GNU LibGOMP | Often the slowest of the three on Intel hardware | BLAS and OpenMP both sub-optimal |\n| `pip install scikit-learn` | OpenBLAS (PyPI NumPy/SciPy wheels) | LibGOMP (bundled in wheels) | Stock performance | Stock performance |\n| `scikit-learn-intelex` (`patch_sklearn()`) | Whatever NumPy you installed, so OpenBLAS with pip | Whatever runtime is active; oneDAL does its own threading | Possibly faster, if the estimator is covered | Likely the largest gain, since KMeans is oneDAL-accelerated |\n\nI can't give reliable speedup numbers for your hardware. Benchmark on your own data and Xeon model. The guide doesn't give figures either.\n\n## Key points\n\n**The BLAS backend matters less than you might expect for these two estimators.**\n- The guide says BLAS/LAPACK backends mainly affect linear algebra-heavy estimators, and have no effect on tree-based models like `RandomForestClassifier`. For RandomForest, the OpenMP runtime is what matters.\n- KMeans does use BLAS for distance computations, so the BLAS choice affects it, along with the OpenMP runtime.\n\n**APT is the weakest option on Intel hardware.**\n- The guide says it's not recommended because package versions are out of date.\n- Its default OpenMP backend is typically GNU LibGOMP, which the guide says is less performant on Intel hardware. Switching OpenMP backends on APT installs is not easy unless you build from source.\n- You can point `libblas`/`liblapack` at oneMKL through Debian alternatives after installing oneMKL from APT, but that's more setup than the conda route.\n\n**pip is the baseline.**\n- NumPy and SciPy from PyPI use OpenBLAS, and the guide says OpenBLAS isn't the most optimized for Intel hardware.\n- Intel's pip index can provide MKL-backed NumPy/SciPy, but the guide notes that scikit-learn from PyPI may still use LibGOMP, which can cause runtime conflicts with MKL's Intel OpenMP. Set `MKL_THREADING_LAYER=GNU` in that case.\n\n**Intel Extension for Scikit-learn changes the algorithms, not the NumPy BLAS.**\n- `patch_sklearn()` replaces supported estimators with oneDAL implementations. It doesn't change which BLAS NumPy uses.\n- Check the [supported algorithms list](https://uxlfoundation.github.io/scikit-learn-intelex/latest/algorithms.html) for `RandomForestClassifier` and `KMeans` coverage. Coverage can change between versions.\n- Inference isn't always faster. The gain depends on the estimator, batch size, and threading settings.\n\n## Recommended setup on Xeon\n\nFor the most consistent results, use conda-forge with MKL and LLVM's LibOMP, and add the Extension:\n\n```shell\nconda create -n intelenv -c conda-forge \\\n    python scikit-learn scikit-learn-intelex \\\n    libblas=*=*mkl* liblapack=*=*mkl* \\\n    _openmp_mutex=*=*_llvm\n```\n\nThen enable the Extension in your code:\n\n```python\nfrom sklearnex import patch_sklearn\npatch_sklearn(verbose=True)  # logs which estimators are patched\n\nfrom sklearn.ensemble import RandomForestClassifier\nfrom sklearn.cluster import KMeans\n```\n\n## Verifying what you're actually running\n\n```shell\n# BLAS and OpenMP backends in use\npython -m threadpoolctl -i sklearn\n\n# NumPy's BLAS build\npython -c \"import numpy as np; np.show_config()\"\n```\n\nLook for `libmkl_rt` (MKL) or `libopenblas` (OpenBLAS) in the first command's output, and `libomp` vs `libgomp` for OpenMP.\n\n## Benchmarking\n\nCompare the options on the same machine, with the same data and random seed:\n\n```python\nimport time\nimport numpy as np\nfrom sklearn.ensemble import RandomForestClassifier\nfrom sklearn.cluster import KMeans\n\nX = np.random.RandomState(0).rand(200_000, 50)\ny = (X[:, 0] > 0.5).astype(int)\n\ndef bench(name, fn, repeats=3):\n    times = []\n    for _ in range(repeats):\n        t0 = time.perf_counter()\n        fn()\n        times.append(time.perf_counter() - t0)\n    print(f\"{name}: best {min(times):.3f}s\")\n\nrf = RandomForestClassifier(n_estimators=100, n_jobs=-1, random_state=0)\nbench(\"RF fit\", lambda: rf.fit(X, y))\n\nrf1 = RandomForestClassifier(n_estimators=100, n_jobs=1, random_state=0).fit(X, y)\nbench(\"RF predict (1 row, latency)\", lambda: rf1.predict(X[:1]), repeats=50)\n\nkm = KMeans(n_clusters=10, n_init=3, random_state=0)\nbench(\"KMeans fit\", lambda: km.fit(X))\n```\n\nRun it once per environment (APT, pip, intelex). For single-row inference latency, set `n_jobs=1`, since parallel overhead can dominate on small batches. Run the same script with and without `patch_sklearn()` to isolate the Extension's contribution.",
+          "raw_answer": null,
+          "model": "haiku",
+          "harness": "arms-runner",
+          "plugin_set": "none",
+          "plugin_set_id": "sha256:e3b0c44298fc1c149afbf4c8996fb924",
+          "used_system_prompt": false,
+          "replayed": false,
+          "context_chunks": [
+            {
+              "source": "local",
+              "snippet": "# Scikit-learn Optimization Guide\n\nThis guide describes best practices for ensuring optimal performance in machine learning workflows that use the [scikit-learn](https://scikit-learn.org) Python libra\u2026",
+              "relevance_score": 0.71
+            },
+            {
+              "source": "local",
+              "snippet": "# Intel\u00ae Optimized NumPy With oneMKL\n\nThis guide describes how to get optimal NumPy performance on Intel\u00ae processors, from servers to laptops, by using Intel\u00ae oneAPI Math Kernel Library (oneMKL) as th\u2026",
+              "relevance_score": 0.605
+            },
+            {
+              "source": "local",
+              "snippet": "# Gradient Boosting Inference Optimization on Intel\u00ae Processors\n\n## Introduction\n\n[XGBoost](https://xgboost.readthedocs.io/), [LightGBM](https://lightgbm.readthedocs.io/), and [CatBoost](https://catbo\u2026",
+              "relevance_score": 0.56
+            }
+          ],
+          "token_usage": {
+            "prompt_tokens": 6331,
+            "completion_tokens": 3521,
+            "total_tokens": 9852
+          },
+          "metrics": {
+            "prompt_tokens": 6331,
+            "completion_tokens": 3521,
+            "total_tokens": 9852,
+            "reasoning_tokens": 0,
+            "cache_read_tokens": 0,
+            "cache_write_tokens": 6329,
+            "cost_usd": null,
+            "latency_sec": 16.1888,
+            "ttft_sec": null,
+            "n_calls": 1,
+            "cost_known_calls": 0,
+            "role": "main",
+            "resolved_model": "claude-haiku-5-5",
+            "raw_answer_chars": 4737,
+            "final_answer_chars": 4737
+          },
+          "metadata": {
+            "arm_kind": "docs",
+            "library_id": "local:<lab>/optimization-zone/inputs/docs-pyml",
+            "raw_count": 3,
+            "after_rerank": 3,
+            "top_score": 0.71
+          },
+          "elapsed_sec": 16.19,
+          "judge_context_sha256": "sha256:822395f95bbd891001bb2b5e49b2afcf2c858033984a2834d6120f87d65fe7ea"
+        }
+      }
+    },
+    {
+      "question_id": "q_003",
+      "question_text": "After calling patch_sklearn() from Intel Extension for Scikit-learn on a Xeon server, what speedups can I expect for KMeans and RandomForestClassifier training compared to stock scikit-learn, and which estimators or parameter settings silently fall back to the original implementation with no speedup?",
+      "library_name": "NumPy, scikit-learn and XGBoost on Intel Xeon",
+      "category": null,
+      "difficulty": "intermediate",
+      "persona": null,
+      "arms": {
+        "baseline": {
+          "answer": "I can't give you verified speedup numbers for your Xeon and dataset, and the list of fallback conditions changes between sklearnex releases. Check the current [Intel Extension for Scikit-learn documentation](https://uxlfoundation.github.io/scikit-learn-intelex/) and its release notes for your version. Below is what I can say with reasonable confidence and a way to measure the answer yourself.\n\n## Expected speedups (rough, workload-dependent)\n\n- **KMeans:** This is usually one of the bigger wins. Gains are typically several-fold on large, dense, float32 or float64 data with many samples and features, and they shrink on small datasets, where call overhead dominates.\n- **RandomForestClassifier:** Training is accelerated through oneDAL's decision forest, and gains are often meaningful on multi-core Xeons with large datasets. The size of the gain depends heavily on `n_estimators`, `max_depth`, data size, and thread count, so treat any published \"Nx\" figure as a best case.\n\nIntel's published figures are often best-case and come from specific hardware, data, and versions, so benchmark your own workload.\n\n## Fallback behavior\n\nsklearnex falls back to stock scikit-learn silently unless logging is enabled. Fallback typically happens for:\n\n- Input types the accelerated path doesn't support, such as some sparse matrices or unusual dtypes.\n- Parameter combinations the oneDAL backend doesn't implement. For RandomForestClassifier, options such as `warm_start`, some criteria, or newer tree-shaping options are the kind of thing that may fall back. Verify against your version.\n- Unsupported callables or metrics.\n\nDon't rely on my list for a specific version. Check each estimator at runtime instead.\n\n## Code to verify patching and dispatch\n\n```python\nimport logging\nimport time\nimport numpy as np\n\nfrom sklearnex import patch_sklearn, unpatch_sklearn, is_patched_instance\n\n# Must run before importing sklearn estimators\npatch_sklearn()\n\nfrom sklearn.cluster import KMeans\nfrom sklearn.ensemble import RandomForestClassifier\n\n# Show sklearnex dispatch decisions, including fallbacks\nlogging.basicConfig(level=logging.DEBUG)\nlogging.getLogger(\"sklearnex\").setLevel(logging.DEBUG)\n\nrng = np.random.default_rng(0)\nX = rng.standard_normal((200_000, 50)).astype(np.float32)\ny = (X[:, 0] + X[:, 1] > 0).astype(np.int32)\n\ndef bench(make_est, label):\n    est = make_est()\n    t0 = time.perf_counter()\n    est.fit(X, y) if \"Forest\" in label else est.fit(X)\n    dt = time.perf_counter() - t0\n    print(f\"{label}: {dt:.2f}s  patched={is_patched_instance(est)}\")\n    return dt\n\nkm_patched = bench(lambda: KMeans(n_clusters=10, n_init=1, random_state=0), \"KMeans\")\nrf_patched = bench(lambda: RandomForestClassifier(n_estimators=100, n_jobs=-1, random_state=0),\n                   \"RandomForestClassifier\")\n\n# Baseline with stock scikit-learn in the same process\nunpatch_sklearn()\n# Re-import so the stock classes are used\nimport importlib, sklearn.cluster, sklearn.ensemble\nimportlib.reload(sklearn.cluster)\nimportlib.reload(sklearn.ensemble)\nfrom sklearn.cluster import KMeans as StockKMeans\nfrom sklearn.ensemble import RandomForestClassifier as StockRF\n\nt0 = time.perf_counter(); StockKMeans(n_clusters=10, n_init=1, random_state=0).fit(X)\nprint(f\"Stock KMeans: {time.perf_counter()-t0:.2f}s\")\nt0 = time.perf_counter(); StockRF(n_estimators=100, n_jobs=-1, random_state=0).fit(X, y)\nprint(f\"Stock RF: {time.perf_counter()-t0:.2f}s\")\n```\n\nNotes on this script:\n\n- Run each variant in a separate process for cleaner timings. Reloading modules in one process can leave stale state.\n- Set thread counts consistently for both runs, for example with `threadpoolctl` or the `OMP_NUM_THREADS` environment variable.\n- Watch the DEBUG log output for messages indicating a fallback to stock scikit-learn. Those are the cases that give no speedup.\n- To check which estimators are covered in your version, inspect `sklearnex.get_patch_map()`.\n\nIf you share your sklearnex version and the exact parameters you plan to use, I can help you narrow down which of them are likely to fall back.",
+          "raw_answer": null,
+          "model": "haiku",
+          "harness": "arms-runner",
+          "plugin_set": "none",
+          "plugin_set_id": "sha256:e3b0c44298fc1c149afbf4c8996fb924",
+          "used_system_prompt": false,
+          "replayed": false,
+          "context_chunks": [],
+          "token_usage": {
+            "prompt_tokens": 729,
+            "completion_tokens": 3065,
+            "total_tokens": 3794
+          },
+          "metrics": {
+            "prompt_tokens": 729,
+            "completion_tokens": 3065,
+            "total_tokens": 3794,
+            "reasoning_tokens": 0,
+            "cache_read_tokens": 0,
+            "cache_write_tokens": 727,
+            "cost_usd": null,
+            "latency_sec": 15.2693,
+            "ttft_sec": null,
+            "n_calls": 1,
+            "cost_known_calls": 0,
+            "role": "main",
+            "resolved_model": "claude-haiku-5-5",
+            "raw_answer_chars": 4074,
+            "final_answer_chars": 4074
+          },
+          "metadata": {
+            "arm_kind": "baseline"
+          },
+          "elapsed_sec": 15.29,
+          "judge_context_sha256": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "docs": {
+          "answer": "The guide doesn't give speedup figures for KMeans or RandomForestClassifier, and it doesn't list which parameter combinations fall back to stock scikit-learn. For those details, check the Extension's [supported algorithms page](https://uxlfoundation.github.io/scikit-learn-intelex/latest/algorithms.html) and its benchmark results. Speedups vary with CPU generation, data shape, and library versions, so I wouldn't quote a number without measuring on your own hardware.\n\n**What the guide does tell you:**\n\n- **KMeans** is a linear-algebra-heavy estimator, so its performance also depends on the BLAS/LAPACK backend. Installing oneMKL through conda (`libblas=*=*mkl*`, `liblapack=*=*mkl*`) is recommended for it.\n- **RandomForestClassifier** relies on OpenMP, not BLAS. Its speed depends on the OpenMP runtime, so LLVM's LibOMP is the recommended backend:\n  ```shell\n  conda install -c conda-forge _openmp_mutex=*=*_llvm\n  ```\n- Both benefit from `n_jobs=-1` during fitting, since `n_jobs` controls parallelism for these estimators.\n\n**Checking whether the Extension is actually used:**\n\nFallbacks happen per call, based on the parameters and input types. They don't raise errors by default, so a call can run on stock scikit-learn without any indication. To see what gets dispatched, use verbose logging and check the patch map:\n\n```python\nfrom sklearnex import patch_sklearn, get_patch_map\npatch_sklearn(verbose=True)  # logs which implementation each call uses\n\nfrom sklearn.cluster import KMeans\nfrom sklearn.ensemble import RandomForestClassifier\n\nKMeans(n_clusters=8, n_init=10).fit(X)\nRandomForestClassifier(n_jobs=-1).fit(X, y)\n```\n\nTo make unsupported cases fail loudly instead of falling back, disable host fallback in a config context. I believe the option is `allow_fallback_to_host`, but confirm the name in the docs for your version:\n\n```python\nfrom sklearnex import config_context\n\nwith config_context(allow_fallback_to_host=False):\n    KMeans(n_clusters=8).fit(X)  # raises if this combination isn't accelerated\n```\n\nOnce you know which parameter combinations fall back, you can adjust them (for example, by changing input types or estimator options) to keep the accelerated path. The exact list of unsupported combinations is in the algorithms documentation, which changes between releases.",
+          "raw_answer": null,
+          "model": "haiku",
+          "harness": "arms-runner",
+          "plugin_set": "none",
+          "plugin_set_id": "sha256:e3b0c44298fc1c149afbf4c8996fb924",
+          "used_system_prompt": false,
+          "replayed": false,
+          "context_chunks": [
+            {
+              "source": "local",
+              "snippet": "# Scikit-learn Optimization Guide\n\nThis guide describes best practices for ensuring optimal performance in machine learning workflows that use the [scikit-learn](https://scikit-learn.org) Python libra\u2026",
+              "relevance_score": 0.618
+            },
+            {
+              "source": "local",
+              "snippet": "# Intel\u00ae Optimized NumPy With oneMKL\n\nThis guide describes how to get optimal NumPy performance on Intel\u00ae processors, from servers to laptops, by using Intel\u00ae oneAPI Math Kernel Library (oneMKL) as th\u2026",
+              "relevance_score": 0.527
+            },
+            {
+              "source": "local",
+              "snippet": "# Gradient Boosting Inference Optimization on Intel\u00ae Processors\n\n## Introduction\n\n[XGBoost](https://xgboost.readthedocs.io/), [LightGBM](https://lightgbm.readthedocs.io/), and [CatBoost](https://catbo\u2026",
+              "relevance_score": 0.491
+            }
+          ],
+          "token_usage": {
+            "prompt_tokens": 6285,
+            "completion_tokens": 1664,
+            "total_tokens": 7949
+          },
+          "metrics": {
+            "prompt_tokens": 6285,
+            "completion_tokens": 1664,
+            "total_tokens": 7949,
+            "reasoning_tokens": 0,
+            "cache_read_tokens": 0,
+            "cache_write_tokens": 6283,
+            "cost_usd": null,
+            "latency_sec": 9.02,
+            "ttft_sec": null,
+            "n_calls": 1,
+            "cost_known_calls": 0,
+            "role": "main",
+            "resolved_model": "claude-haiku-5-5",
+            "raw_answer_chars": 2306,
+            "final_answer_chars": 2306
+          },
+          "metadata": {
+            "arm_kind": "docs",
+            "library_id": "local:<lab>/optimization-zone/inputs/docs-pyml",
+            "raw_count": 3,
+            "after_rerank": 3,
+            "top_score": 0.618
+          },
+          "elapsed_sec": 9.02,
+          "judge_context_sha256": "sha256:822395f95bbd891001bb2b5e49b2afcf2c858033984a2834d6120f87d65fe7ea"
+        }
+      }
+    }
+  ],
+  "cost_summary": {
+    "baseline": {
+      "n": 3,
+      "total_cost_usd": null,
+      "cost_known_n": 0,
+      "total_llm_calls": 3,
+      "prompt_tokens": 2228,
+      "completion_tokens": 12801,
+      "total_tokens": 15029,
+      "mean_latency_sec": 20.2462,
+      "mean_ttft_sec": null,
+      "cache_hit_ratio": 0.0
+    },
+    "docs": {
+      "n": 3,
+      "total_cost_usd": null,
+      "cost_known_n": 0,
+      "total_llm_calls": 3,
+      "prompt_tokens": 18896,
+      "completion_tokens": 7231,
+      "total_tokens": 26127,
+      "mean_latency_sec": 11.8792,
+      "mean_ttft_sec": null,
+      "cache_hit_ratio": 0.0
+    }
+  },
+  "agentic_usage_summary": {},
+  "skill_selection_summary": {},
+  "judge_materials": {
+    "sha256:822395f95bbd891001bb2b5e49b2afcf2c858033984a2834d6120f87d65fe7ea": "# Scikit-learn Optimization Guide\n\nThis guide describes best practices for ensuring optimal performance in machine learning workflows that use the [scikit-learn](https://scikit-learn.org) Python library, whether by tuning configurations or by slightly modifying workflows. It covers both training and model serving (inference) workflows.\n\n## Contents\n\n* [Extension for scikit-learn](#extension-for-scikit-learn)\n* [Backends behind scikit-learn](#backends-behind-scikit-learn)\n    * [BLAS and LAPACK](#blas-and-lapack)\n    * [OpenMP](#openmp)\n    * [Verifying backends](#verifying-backends)\n* [Parallelism in scikit-learn](#parallelism-in-scikit-learn)\n    * [Serving models (inference)](#serving-models-inference)\n        * [Asynchronous calls](#asynchronous-calls)\n        * [Concurrent requests in REST frameworks](#concurrent-requests-in-rest-frameworks)\n    * [Risk of overparallelization](#risk-of-overparallelization)\n    * [Meta-estimators](#meta-estimators)\n* [Pipelines and data copies](#pipelines-and-data-copies)\n* [Sparse data representations](#sparse-data-representations)\n* [Feature selection and feature generation](#feature-selection-and-feature-generation)\n* [Natural efficiencies when designing workflows](#natural-efficiencies-when-designing-workflows)\n    * [CV estimators](#cv-estimators)\n    * [Warm starts](#warm-starts)\n    * [Stochastic routines](#stochastic-routines)\n    * [Different solvers and parameters](#different-solvers-and-parameters)\n    * [Equivalent and near-equivalent estimators](#equivalent-and-near-equivalent-estimators)\n        * [Scikit-learn-compatible libraries](#scikit-learn-compatible-libraries)\n\n**********************************************\n\n## Extension for scikit-learn\n\nThe easiest way to unlock optimal performance in scikit-learn is to use the [Extension for scikit-learn](https://uxlfoundation.github.io/scikit-learn-intelex), which can monkeypatch the `sklearn` module to use more optimized versions of classes and functions:\n\n```python\nfrom sklearnex import patch_sklearn\npatch_sklearn()\n\nfrom sklearn.linear_model import LogisticRegression # <- will now run faster!\n\n...\nLogisticRegression().fit(...)\nLogisticRegression().predict(...)\n```\n\nNo further code changes are required - just a call to `patch_sklearn()` that will affect all the functionalities from scikit-learn covered by the Extension.\n\nSee the documentation for more details about what the Extension for scikit-learn covers under its optimizations:\nhttps://uxlfoundation.github.io/scikit-learn-intelex/latest/algorithms.html\n\nThe Extension for scikit-learn can be easily installed through package managers such as `pip` and `conda`/`mamba` as package `scikit-learn-intelex`:\n\n```shell\npip install scikit-learn-intelex\n```\n\n```shell\nconda install -c conda-forge scikit-learn-intelex\n```\n\nIf a particular use-case is not covered by the Extension, or if one still wishes to use the classes / functions from stock scikit-learn, the rest of this guide will cover other considerations for optimal performance.\n\n## Backends behind scikit-learn\n\nScikit-learn, being a Python library, calls other lower-level Python libraries behind the scenes that provide functionalities such as operations on data arrays, matrix multiplications, mathematical algorithms such as linear and quadratic solvers, parallelization of functions through sub-processes and thread pools, among others. Those other Python libraries in turn call lower-level native libraries (written in compiled languages), which typically contain highly optimized code for different hardware but where configurations and versions are not very visible to users.\n\nNote that different versions of lower-level libraries are made available from different vendors, but not all of them offer the same kind of performance on the same hardware. By default, scikit-learn and its dependencies will not install the most performant libraries for Intel hardware, and it's oftentimes possible to make things run much faster just by installing different backend libraries, with no changes on user code.\n\nIn particular, scikit-learn leverages the following key libraries behind the scenes:\n* [NumPy](https://numpy.org).\n* [SciPy](https://scipy.org)\n* [OpenMP runtimes](https://en.wikipedia.org/wiki/OpenMP) through [Cython](https://cython.org).\n\nNumPy and SciPy in turn leverage [BLAS](https://en.wikipedia.org/wiki/Basic_Linear_Algebra_Subprograms) and [LAPACK](https://en.wikipedia.org/wiki/LAPACK) libraries, which may in turn also leverage OpenMP.\n\nIt is highly recommended to use conda environments instead of virtual environments to manage Python packages where possible ([miniforge](https://github.com/conda-forge/miniforge) distribution is recommended), because they allow finer-grained control of key non-Python dependencies used by Python libraries. Alternatively, if using a conda environment is problematic (e.g. Docker containers with complex flows) or not possible due to lacking some dependencies, [Pixi](https://pixi.prefix.dev) might be used as an environment manager that can mix dependencies from different sources such as conda-forge and PyPI.\n\n### BLAS and LAPACK\n\nThese libraries are used by NumPy and SciPy for operations involving matrices and linear algebra concepts (e.g. matrix multiplications, eigenvalue decompositions, among others).\n\nBy default, if NumPy and SciPy are installed through `pip` from the default PyPI index, they will use [OpenBLAS](https://www.openmathlib.org/OpenBLAS/) as backend for them, and this will also be the case if installing them through `conda` on Linux, but OpenBLAS is not the most optimized backend for Intel hardware, and might not provide optimized operations for the most recently-launched hardware models either. Note that scikit-learn might also make direct usage of these libraries, but it takes from SciPy rather than depending on them directly.\n\nIt is highly recommended to use Intel's [oneMKL](https://www.intel.com/content/www/us/en/developer/tools/oneapi/onemkl.html) as BLAS and LAPACK backend for optimal performance, especially when it comes to cutting-edge hardware.\n\nTo make NumPy and SciPy (and by extension scikit-learn) use oneMKL as backend, the easiest way is to use a conda environment ([miniforge](https://github.com/conda-forge/miniforge) distribution is recommended), where these backends are explicitly controllable through metapackages `libblas` and `liblapack`. **It's highly recommended to install them from the conda-forge channel**, where uploads are performed directly by Intel and the most recent versions are always available, compared to the Anaconda channel.\n\n* To create a new environment with oneMKL-backed libraries:\n    ```shell\n    conda create -n intelenv -c conda-forge scikit-learn libblas=*=*mkl* liblapack=*=*mkl*\n    ```\n* To switch libraries to oneMKL in an existing environment:\n    ```shell\n    conda install -c conda-forge libblas=*=*mkl* liblapack=*=*mkl*\n    ```\n\n    **Note:** in order for this to have an effect, NumPy and SciPy must also have been installed through `conda` in the same environment - if installed from `pip` in a conda environment, they will not use the `libblas` and `liblapack` packages.\n\nIf using a conda environment is not possible, versions of NumPy and SciPy using oneMKL can alternatively be installed through the `pip` package manager from Intel's index:\n```shell\npip install --index-url https://software.repos.intel.com/python/pypi numpy scipy mkl-service\n```\n\nNote that, if these were previously installed from PyPI in a given environment, the command above might not have any effect, in which case one might want to uninstall those packages first (`pip uninstall numpy scipy`), or pass additional arguments to `pip install`:\n```shell\npip install -U --force-reinstall --index-url https://software.repos.intel.com/python/pypi numpy scipy mkl-service\n```\n\nIf NumPy and SciPy are installed as system packages from APT (not recommended as versions will be out of date), similar system libraries `libblas` and `liblapack` can be made to be backed by oneMKL through the Debian alternatives system, after [installing oneMKL through APT](https://www.intel.com/content/www/us/en/developer/tools/oneapi/onemkl-download.html?operatingsystem=linux&linux-install=apt) - see this [link section](../R/README.md#linux) for full instructions.\n\nBackends for BLAS and LAPACK mostly affect procedures from scikit-learn that rely on linear algebra, such as linear models and procedures involving covariances, distances, and similar (e.g. [LinearRegression](https://scikit-learn.org/stable/modules/generated/sklearn.linear_model.LinearRegression.html), [LogisticRegression](https://scikit-learn.org/stable/modules/generated/sklearn.linear_model.LogisticRegression.html), [KMeans](https://scikit-learn.org/stable/modules/generated/sklearn.cluster.KMeans.html), [PCA](https://scikit-learn.org/stable/modules/generated/sklearn.decomposition.PCA.html), [EmpiricalCovariance](https://scikit-learn.org/stable/modules/generated/sklearn.covariance.EmpiricalCovariance.html), etc.), but do not have any effect on tree-based models (e.g. [RandomForestClassifier](https://scikit-learn.org/stable/modules/generated/sklearn.ensemble.RandomForestClassifier.html), [HistGradientBoostingRegressor](https://scikit-learn.org/stable/modules/generated/sklearn.ensemble.HistGradientBoostingRegressor.html), etc.), nor on meta-estimators (e.g. [GridSearchCV](https://scikit-learn.org/stable/modules/generated/sklearn.model_selection.GridSearchCV.html)).\n\n### OpenMP\n\nScikit-learn uses different forms of parallelization to scale across multiple CPU cores. Some estimators, such as tree-based models like [RandomForestClassifier](https://scikit-learn.org/stable/modules/generated/sklearn.ensemble.RandomForestClassifier.html) and [HistGradientBoostingRegressor](https://scikit-learn.org/stable/modules/generated/sklearn.ensemble.HistGradientBoostingRegressor.html), rely on OpenMP for efficient parallelization, and the backend used for OpenMP can make a large difference in running times, particularly when it comes to heterogeneous CPU architectures.\n\nIt is highly recommended to use LLVM's [LibOMP](https://openmp.llvm.org/design/Runtimes.html#openmp-runtimes) as OpenMP backend, but depending on how scikit-learn is installed and used, it might not be the default backend. Note that LibOMP was initially developed by Intel as 'Intel OpenMP', but the library was later on upstreamed into the LLVM project. As such, there is also an IntelOMP library providing the same kinds of optimizations, but LibOMP is suggested for broader compatibility with package managers.\n\nIf using scikit-learn in a conda environment on Linux, the OpenMP backend can be controlled through a metapackage `_openmp_mutex`. To make it use LLVM's LibOMP, execute the following command on an existing environment:\n```shell\nconda install -c conda-forge _openmp_mutex=*=*_llvm\n```\n\nOr, to ensure LLVM's LibOMP is used when creating an environment:\n```shell\nconda create -n intelenv -c conda-forge \\\n    scikit-learn \\\n    _openmp_mutex=*=*_llvm \\\n    libblas=*=*mkl* liblapack=*=*mkl* # <- see previous sections\n```\n\nOn Windows, switching of OpenMP backends in conda environments is unfortunately not possible.\n\nWhen packages are installed through Intel's pip index or through APT (e.g. `sudo apt install python3-sklearn`, switching OpenMP backends is unfortunately not as easy unless packages are compiled from source, and the default choice for backend in those channels is usually GNU's LibGOMP, which is not as performant on Intel hardware. Thus, it is recommended to use a conda environment to manage the Python installation (including the NumPy, SciPy, and scikit-learn installations), where the OpenMP backend can be easily changed as needed.\n\nNote that, on Linux, if packages like NumPy and SciPy are not installed in a conda environment but are using MKL through either a system-level library or through the pip-managed Intel builds, then there might be runtime conflicts due to scikit-learn trying to load LibGOMP while MKL tries to load Intel's OMP. In those cases (non-conda-managed MKL), to ensure that a single OpenMP runtime is loaded, MKL can be configured to use LibGOMP by setting an environment variable as follows:\n```shell\nexport MKL_THREADING_LAYER=GNU\n```\n\nTo make this permanent, it can be added to a file like `/etc/environment` as follows:\n```shell\nprintf \"MKL_THREADING_LAYER=GNU\\n\" | sudo tee -a /etc/environment\n```\n\n### Verifying backends\n\nTo verify which backends are being used for BLAS and OpenMP, the following can be executed in the Python environment where scikit-learn will be used:\n```shell\npython -m threadpoolctl -i sklearn\n```\n\nIf MKL is being used, it will show an entry like the following:\n```json\n  {\n    \"user_api\": \"blas\",\n    \"internal_api\": \"mkl\",\n    \"num_threads\": <threads>,\n    \"prefix\": \"libmkl_rt\",\n    \"filepath\": \"/path/to/environment/prefix/lib/libmkl_rt.so.3\",\n    \"version\": \"2026.0-Product\",\n    \"threading_layer\": \"intel\"\n  }\n```\n\nIf LLVM's LibOMP is being used, it will show an entry like the following:\n```json\n  {\n    \"user_api\": \"openmp\",\n    \"internal_api\": \"openmp\",\n    \"num_threads\": <threads>,\n    \"prefix\": \"libomp\",\n    \"filepath\": \"/path/to/environment/prefix/lib/libomp.so\",\n    \"version\": null\n  }\n```\n\nIf the `prefix` entry mentions something different, such as `libgomp`, then it means another backend is in usage. Alternatively, if Intel's OpenMP is being used, it will show as `libiomp`.\n\nNote that the command above might return multiple backends - if that happens, the entry that appears first in the list is most likely to be used in practice by scikit-learn. However, in such cases, it is advisable to set the environment variable `$MKL_THREADING_LAYER` to avoid loading potentially incompatible backends.\n\n## Parallelism in scikit-learn\n\nMany estimators and functions in scikit-learn allow an argument `n_jobs` which is used to control parallelism (i.e. running on multiple CPU cores or threads).\n\nBy default, most estimators will run single-threaded (`n_jobs=None`), but they can be made to use all available threads (thereby running faster) by passing `n_jobs=-1`. For example:\n```python\nfrom sklearn.ensemble import RandomForestRegressor\n\nRandomForestRegressor().fit(...) # <- single threaded, slow\nRandomForestRegressor(n_jobs=-1).fit(...) # <- multi threaded, faster\n```\n\nNote however that the `n_jobs` argument in scikit-learn does not influence parallelism when that parallelism comes from the BLAS and LAPACK libraries. Those in turn can be controlled through the [threadpoolctl](https://github.com/joblib/threadpoolctl) library.\n\nIf using MKL, by default, BLAS and LAPACK operations will be executed using all threads, so no further configuration for them is needed.\n\n### Serving models (inference)\n\nWhile `n_jobs=-1` is usually desirable for model fitting/training, when it comes to serving a model / estimator (i.e. calling `.predict()`, or \"inferencing\") after fitting, this mi",
+    "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855": ""
+  },
+  "evaluations": [
+    {
+      "question_id": "q_001",
+      "question_text": "On an Intel Xeon server, what is the difference between installing scikit-learn via plain `pip install scikit-learn` versus installing `scikit-learn-intelex` and using `patch_sklearn()`, and which one gives faster training for algorithms like KMeans and RandomForest?",
+      "category": null,
+      "difficulty": "intermediate",
+      "scores": {
+        "baseline": {
+          "numeric_claims": [
+            "AVX2/AVX-512 kernels: right",
+            "OMP_NUM_THREADS=16 (example value): right",
+            "n_samples=500_000, n_features=50, n_informative=20, n_clusters=20, n_estimators=100 (benchmark parameters): right",
+            "KMeans 'several times faster': right (qualitative, hedged)"
+          ],
+          "correctness": 85.0,
+          "completeness": 85.0,
+          "specificity": 85.0,
+          "code_quality": 85.0,
+          "actionability": 88.0,
+          "aggregate": 85.6,
+          "reasoning": {
+            "correctness": "Accurately describes oneDAL-backed sklearnex, fallback behavior, and hedged speedups. Minor imprecision: the verification string and the claim that stock wheels use OpenBLAS are loosely stated, and the conda-forge MKL note is plausible but unqualified.",
+            "completeness": "Covers the difference, usage, benchmarking, caveats, and gives a clear bottom line on which is faster, though it gives no concrete measured numbers.",
+            "specificity": "Uses the correct identifiers: sklearnex, patch_sklearn, unpatch_sklearn, python -m sklearnex, and config_context(target_offload). All fit the question.",
+            "code_quality": "The benchmark and patch code are correct and runnable. The module-name check is slightly speculative, and recent sklearnex versions prefer 'from sklearnex import patch_sklearn', which the answer uses.",
+            "actionability": "The user can run the benchmark immediately in both modes, and the thread-count guidance makes the comparison fair."
+          },
+          "judge_context_source": "stored",
+          "judge_context_sha256": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "docs": {
+          "numeric_claims": [
+            "n_clusters=8: right (valid parameter value, not a performance claim)",
+            "n_estimators=300: right (valid parameter value, not a performance claim)"
+          ],
+          "correctness": 82.0,
+          "completeness": 80.0,
+          "specificity": 85.0,
+          "code_quality": 85.0,
+          "actionability": 82.0,
+          "aggregate": 82.2,
+          "reasoning": {
+            "correctness": "Core claims match the docs: oneDAL-backed patching, fallback to stock, OpenBLAS default, and BLAS affecting KMeans but not RandomForest. Minor issues are the loosely worded 'both are covered' and the unsupported claim that the gap is 'often largest for KMeans'. The OpenMP caveat is also imprecise, since pip wheels bundle their own runtime, but nothing is wrong enough to matter much.",
+            "completeness": "It explains the difference between the two installs, says which is usually faster, and covers backends, caveats and benchmarking. It gives no concrete speedup figures and does not clearly separate KMeans from RandomForest results.",
+            "specificity": "It names the correct identifiers: sklearnex, patch_sklearn, scikit-learn-intelex, oneDAL, threadpoolctl, the libblas/_openmp_mutex conda specs and n_jobs. The verbose=True argument to patch_sklearn is questionable and not in the docs, which is a minor concern.",
+            "code_quality": "The code is correct and runnable: patch_sklearn is called before the sklearn imports, and the KMeans and RandomForest calls are valid. It uses undefined X and y placeholders, which is normal for a snippet.",
+            "actionability": "The user can install, patch, verify backends and benchmark right away. The verbose=True suggestion may not work as described, which slightly reduces usability."
+          },
+          "judge_context_source": "stored",
+          "judge_context_sha256": "sha256:822395f95bbd891001bb2b5e49b2afcf2c858033984a2834d6120f87d65fe7ea"
+        }
+      },
+      "deltas_vs_baseline": {
+        "docs": -3.4
+      }
+    },
+    {
+      "question_id": "q_002",
+      "question_text": "On an Intel Xeon server, how does installing scikit-learn via `sudo apt install python3-sklearn` compare to `pip install scikit-learn` or the Intel Extension for Scikit-learn (scikit-learn-intelex) in terms of training speed and inference latency for estimators like RandomForestClassifier and KMeans, and which NumPy BLAS backend (OpenBLAS vs MKL) does each option end up using?",
+      "category": null,
+      "difficulty": "intermediate",
+      "scores": {
+        "baseline": {
+          "numeric_claims": [
+            "~0-20% difference between pip and apt for RF and KMeans: right (hedged estimate, plausible)",
+            "several times faster for oneDAL KMeans: right (hedged, plausible)",
+            "300 iterations of single-row predict in script: right (parameter choice, not a claim)",
+            "500k x 50 dataset, 100 trees, max_depth 12, k=20, n_init=3: right (benchmark configuration)"
+          ],
+          "correctness": 80.0,
+          "completeness": 85.0,
+          "specificity": 88.0,
+          "code_quality": 85.0,
+          "actionability": 85.0,
+          "aggregate": 83.0,
+          "reasoning": {
+            "correctness": "BLAS backends are right: apt uses system OpenBLAS, pip bundles OpenBLAS, and sklearnex uses oneDAL with oneMKL; small imprecisions include the claim that KMeans differences come from BLAS, since pip and apt both use OpenBLAS, and the vague 0-20% figure.",
+            "completeness": "Covers all three options, BLAS backend, training and inference, verification, and caveats, though it gives no concrete benchmark numbers or mention of the Intel-optimized conda/MKL path for NumPy beyond a brief note.",
+            "specificity": "Uses real identifiers: threadpoolctl.threadpool_info, patch_sklearn, sklearnex.get_patch_map, numpy.show_config, update-alternatives, and OMP_NUM_THREADS all fit the question.",
+            "code_quality": "The script is sound and runnable, with patching done before the sklearn imports, a warm-up mentioned only in prose rather than coded, and the verbose flag used correctly.",
+            "actionability": "The user can run the verification commands and the benchmark immediately and compare the three setups on their own machine."
+          },
+          "judge_context_source": "stored",
+          "judge_context_sha256": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "docs": {
+          "numeric_claims": [
+            "n_estimators=100: right (a benchmark parameter, not a factual claim)",
+            "200_000 x 50 data: right (illustrative benchmark size)",
+            "n_clusters=10, n_init=3: right (illustrative parameters)",
+            "50 repeats for latency benchmark: right (illustrative)"
+          ],
+          "correctness": 80.0,
+          "completeness": 78.0,
+          "specificity": 85.0,
+          "code_quality": 80.0,
+          "actionability": 85.0,
+          "aggregate": 80.6,
+          "reasoning": {
+            "correctness": "It matches the guide on BLAS, OpenMP and tree-model behavior, and honestly declines to invent speedup numbers; the claims that oneDAL covers KMeans and gives the 'likely largest gain', and that APT uses OpenBLAS by default, go beyond the guide but are plausible, and the guide doesn't say APT's default BLAS is OpenBLAS.",
+            "completeness": "It covers BLAS and OpenMP per install option, the Extension's effect, setup and verification, but offers no concrete training or inference speed comparison, and it only partly addresses inference latency beyond the benchmark script.",
+            "specificity": "It names the relevant identifiers: patch_sklearn, threadpoolctl -i sklearn, MKL_THREADING_LAYER, the _openmp_mutex and libblas conda metapackages, np.show_config, and the oneDAL algorithms list.",
+            "code_quality": "The benchmark and conda commands are runnable and sensible; the minor flaw is that fitting rf inside the lambda repeatedly and calling predict on a single row is crude, but it works.",
+            "actionability": "The user gets a ready conda command, verification steps, and a per-environment benchmark to run immediately."
+          },
+          "judge_context_source": "stored",
+          "judge_context_sha256": "sha256:822395f95bbd891001bb2b5e49b2afcf2c858033984a2834d6120f87d65fe7ea"
+        }
+      },
+      "deltas_vs_baseline": {
+        "docs": -2.4
+      }
+    },
+    {
+      "question_id": "q_003",
+      "question_text": "After calling patch_sklearn() from Intel Extension for Scikit-learn on a Xeon server, what speedups can I expect for KMeans and RandomForestClassifier training compared to stock scikit-learn, and which estimators or parameter settings silently fall back to the original implementation with no speedup?",
+      "category": null,
+      "difficulty": "intermediate",
+      "scores": {
+        "baseline": {
+          "numeric_claims": [
+            "several-fold speedup for KMeans: right (vague, no specific figure)",
+            "200,000 x 50 float32 benchmark dataset: right (illustrative)",
+            "n_clusters=10, n_estimators=100: right (illustrative)"
+          ],
+          "correctness": 78.0,
+          "completeness": 55.0,
+          "specificity": 70.0,
+          "code_quality": 65.0,
+          "actionability": 70.0,
+          "aggregate": 69.2,
+          "reasoning": {
+            "correctness": "Claims are hedged and mostly accurate (oneDAL-backed KMeans and forest, silent fallback, get_patch_map exists), though the list of fallback causes is vague and speculative, and the sklearnex logging setup is plausible but not verified.",
+            "completeness": "It gives no concrete speedup ranges and no firm list of fallbacks (e.g., sparse input, specific RF parameters such as class_weight, ccp_alpha, or monotonic_cst), so it only partly answers both parts of the question.",
+            "specificity": "It names real identifiers (patch_sklearn, unpatch_sklearn, is_patched_instance, get_patch_map, threadpoolctl, OMP_NUM_THREADS), but the fallback parameters are generic and some, such as warm_start, are guesses.",
+            "code_quality": "The script is mostly runnable, but is_patched_instance may not behave as written after patching, and the unpatch-and-reload approach is fragile, as the answer itself admits; the label-based fit branching is also clumsy.",
+            "actionability": "The user can run the benchmark and enable logging to detect fallbacks, but still has to discover the actual numbers and fallback conditions themselves."
+          },
+          "judge_context_source": "stored",
+          "judge_context_sha256": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "docs": {
+          "numeric_claims": [
+            "No numeric speedup figures quoted: right",
+            "libblas=*=*mkl* / liblapack=*=*mkl*: right (conda spec, not a magnitude)",
+            "n_jobs=-1: right",
+            "n_clusters=8, n_init=10: right (valid parameters)"
+          ],
+          "correctness": 62.0,
+          "completeness": 40.0,
+          "specificity": 55.0,
+          "code_quality": 55.0,
+          "actionability": 55.0,
+          "aggregate": 54.8,
+          "reasoning": {
+            "correctness": "The guide-based claims (MKL for KMeans, LibOMP for RandomForest, n_jobs) are accurate, but the claim that KMeans benefits from n_jobs is dubious, and the answer says fallbacks are silent while also presenting verbose logging and config_context options with uncertain accuracy; the real sklearnex config option is not allow_fallback_to_host in that form, and patch_sklearn(verbose=True) is a plausible but unverified detail.",
+            "completeness": "It declines to give any speedup ranges or concrete fallback lists, which are the two core parts of the question, and only points to external docs.",
+            "specificity": "It names real sklearnex identifiers (patch_sklearn, get_patch_map, config_context), but allow_fallback_to_host is flagged as uncertain and get_patch_map is imported yet unused; the conda and OpenMP specifics are right but concern backends, not the Extension's speedups.",
+            "code_quality": "The patch_sklearn(verbose=True) call is not a valid signature (it takes name/verbose), which is roughly plausible, but the config_context option is likely wrong and the snippet may raise errors, with X and y undefined.",
+            "actionability": "The user can set up MKL/LibOMP and try verbose logging immediately, but they still don't get expected speedups or a fallback list, and one of the key suggestions may fail."
+          },
+          "judge_context_source": "stored",
+          "judge_context_sha256": "sha256:822395f95bbd891001bb2b5e49b2afcf2c858033984a2834d6120f87d65fe7ea"
+        }
+      },
+      "deltas_vs_baseline": {
+        "docs": -14.4
+      }
+    }
+  ],
+  "summary": {
+    "per_arm": {
+      "baseline": {
+        "avg_aggregate": 79.3,
+        "n": 3,
+        "errors": 0,
+        "delta_vs_baseline": null
+      },
+      "docs": {
+        "avg_aggregate": 72.5,
+        "n": 3,
+        "errors": 0,
+        "delta_vs_baseline": -6.7,
+        "significance": {
+          "n": 3,
+          "delta_mean": -6.73,
+          "delta_std": 6.66,
+          "cohens_d": -1.011,
+          "effect": "large",
+          "ci_lo": null,
+          "ci_hi": null,
+          "ci_confidence": 0.95,
+          "ci_method": "sign_flip_inversion",
+          "exact": {
+            "delta_mean": -6.733333333333334,
+            "ci_lo": null,
+            "ci_hi": null,
+            "p_adjusted": null
+          },
+          "p": 0.25,
+          "n_changed": 3,
+          "significant": null,
+          "p_adjusted": null,
+          "significant_adjusted": null,
+          "correction": "holm",
+          "correction_family": "arms",
+          "family_size": 1,
+          "family_tested": 0
+        }
+      }
+    }
+  },
+  "judge_context_sources": {
+    "stored": 6
+  },
+  "judge_context": "treatment_material.v1",
+  "judge_model": "sonnet",
+  "judge_provider": "claude-cli",
+  "judge_temperature": null,
+  "judge_prompt_sha256": "sha256:034292bdc6b360e52d98d0f3424e48fea41c9c8ca16a44c4b938476fc85a8499",
+  "judge_metrics": {
+    "calls": 6,
+    "replayed_calls": 0,
+    "cost_known_calls": 0,
+    "cost_usd": null,
+    "prompt_tokens": 37030,
+    "completion_tokens": 3491,
+    "total_tokens": 40521,
+    "redrawn_judgements": 0
+  },
+  "judge_resolved_models": [
+    "claude-sonnet-5-5"
+  ]
+}

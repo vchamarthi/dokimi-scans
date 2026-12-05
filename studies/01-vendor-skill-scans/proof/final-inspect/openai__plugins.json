@@ -1,0 +1,1531 @@
+{
+  "schema_version": "cli_output.v1",
+  "kind": "repo inspect",
+  "run_id": "20261203T014848Z-28052f9f",
+  "status": "complete",
+  "verdict": null,
+  "reason": null,
+  "error": null,
+  "summary": {
+    "dokimi_version": "0.2.0"
+  },
+  "subjects": [],
+  "artifacts": null,
+  "cost": {
+    "spent_usd": 0.0,
+    "cap_usd": null,
+    "remaining_usd": null,
+    "estimate_kind": null,
+    "calls": 0,
+    "priced": null
+  },
+  "limits": [],
+  "next": [
+    {
+      "argv": [
+        "dokimi",
+        "repo",
+        "budget",
+        "/tmp/task5/openai__plugins"
+      ],
+      "why": "Count the characters of guidance this source loads at the start of a session.",
+      "spends": false,
+      "est_usd": 0,
+      "kind": "sequence"
+    }
+  ],
+  "data": {
+    "schema_version": "repo_environment.v1",
+    "run_id": "20261203T014848Z-28052f9f",
+    "dokimi_version": "0.2.0",
+    "repo": {
+      "tree": "/tmp/task5/openai__plugins",
+      "sha": null
+    },
+    "instructions": [
+      {
+        "path": "plugins/build-web-apps/skills/react-best-practices/AGENTS.md",
+        "harnesses": [
+          "codex",
+          "github-copilot",
+          "cursor",
+          "windsurf",
+          "cline",
+          "generic"
+        ],
+        "scope": "path-specific",
+        "activation": "path-scoped",
+        "directory": "plugins/build-web-apps/skills/react-best-practices",
+        "mode": null,
+        "legacy": false,
+        "local_private": false,
+        "size_bytes": 94496,
+        "notes": []
+      },
+      {
+        "path": "plugins/build-web-apps/skills/supabase-best-practices/AGENTS.md",
+        "harnesses": [
+          "codex",
+          "github-copilot",
+          "cursor",
+          "windsurf",
+          "cline",
+          "generic"
+        ],
+        "scope": "path-specific",
+        "activation": "path-scoped",
+        "directory": "plugins/build-web-apps/skills/supabase-best-practices",
+        "mode": null,
+        "legacy": false,
+        "local_private": false,
+        "size_bytes": 2160,
+        "notes": []
+      },
+      {
+        "path": "plugins/data-analytics/AGENTS.md",
+        "harnesses": [
+          "codex",
+          "github-copilot",
+          "cursor",
+          "windsurf",
+          "cline",
+          "generic"
+        ],
+        "scope": "path-specific",
+        "activation": "path-scoped",
+        "directory": "plugins/data-analytics",
+        "mode": null,
+        "legacy": false,
+        "local_private": false,
+        "size_bytes": 2561,
+        "notes": []
+      },
+      {
+        "path": "plugins/product-design/templates/mobile-app/AGENTS.md",
+        "harnesses": [
+          "codex",
+          "github-copilot",
+          "cursor",
+          "windsurf",
+          "cline",
+          "generic"
+        ],
+        "scope": "path-specific",
+        "activation": "path-scoped",
+        "directory": "plugins/product-design/templates/mobile-app",
+        "mode": null,
+        "legacy": false,
+        "local_private": false,
+        "size_bytes": 10749,
+        "notes": []
+      },
+      {
+        "path": "plugins/product-design/templates/prototype/AGENTS.md",
+        "harnesses": [
+          "codex",
+          "github-copilot",
+          "cursor",
+          "windsurf",
+          "cline",
+          "generic"
+        ],
+        "scope": "path-specific",
+        "activation": "path-scoped",
+        "directory": "plugins/product-design/templates/prototype",
+        "mode": null,
+        "legacy": false,
+        "local_private": false,
+        "size_bytes": 1044,
+        "notes": []
+      },
+      {
+        "path": "plugins/vercel/skills/react-best-practices/AGENTS.md",
+        "harnesses": [
+          "codex",
+          "github-copilot",
+          "cursor",
+          "windsurf",
+          "cline",
+          "generic"
+        ],
+        "scope": "path-specific",
+        "activation": "path-scoped",
+        "directory": "plugins/vercel/skills/react-best-practices",
+        "mode": null,
+        "legacy": false,
+        "local_private": false,
+        "size_bytes": 94347,
+        "notes": []
+      },
+      {
+        "path": "plugins/zoom/AGENTS.md",
+        "harnesses": [
+          "codex",
+          "github-copilot",
+          "cursor",
+          "windsurf",
+          "cline",
+          "generic"
+        ],
+        "scope": "path-specific",
+        "activation": "path-scoped",
+        "directory": "plugins/zoom",
+        "mode": null,
+        "legacy": false,
+        "local_private": false,
+        "size_bytes": 463,
+        "notes": []
+      }
+    ],
+    "checks": [
+      {
+        "ecosystem": "node",
+        "kind": "build",
+        "basis": "declared",
+        "directory": "plugins/data-analytics",
+        "evidence": "plugins/data-analytics/package.json",
+        "name": "build"
+      },
+      {
+        "ecosystem": "node",
+        "kind": "test",
+        "basis": "declared",
+        "directory": "plugins/data-analytics",
+        "evidence": "plugins/data-analytics/package.json",
+        "name": "test"
+      },
+      {
+        "ecosystem": "node",
+        "kind": "typecheck",
+        "basis": "declared",
+        "directory": "plugins/data-analytics",
+        "evidence": "plugins/data-analytics/package.json",
+        "name": "typecheck"
+      },
+      {
+        "ecosystem": "node",
+        "kind": "typecheck",
+        "basis": "toolchain",
+        "directory": "plugins/data-analytics",
+        "evidence": "plugins/data-analytics/tsconfig.json",
+        "name": null
+      },
+      {
+        "ecosystem": "node",
+        "kind": "test",
+        "basis": "declared",
+        "directory": "plugins/plugin-eval",
+        "evidence": "plugins/plugin-eval/package.json",
+        "name": "test"
+      },
+      {
+        "ecosystem": "node",
+        "kind": "build",
+        "basis": "declared",
+        "directory": "plugins/product-design/templates/mobile-app",
+        "evidence": "plugins/product-design/templates/mobile-app/package.json",
+        "name": "build"
+      },
+      {
+        "ecosystem": "node",
+        "kind": "typecheck",
+        "basis": "toolchain",
+        "directory": "plugins/product-design/templates/mobile-app",
+        "evidence": "plugins/product-design/templates/mobile-app/tsconfig.json",
+        "name": null
+      },
+      {
+        "ecosystem": "node",
+        "kind": "build",
+        "basis": "declared",
+        "directory": "plugins/product-design/templates/prototype",
+        "evidence": "plugins/product-design/templates/prototype/package.json",
+        "name": "build"
+      },
+      {
+        "ecosystem": "node",
+        "kind": "build",
+        "basis": "declared",
+        "directory": "plugins/vercel/skills/vercel-services/references/fastapi-vite/frontend",
+        "evidence": "plugins/vercel/skills/vercel-services/references/fastapi-vite/frontend/package.json",
+        "name": "build"
+      }
+    ],
+    "capabilities": [],
+    "scripts": [],
+    "hook_risks": [],
+    "files": {
+      "files": 5459,
+      "bytes": 59110199,
+      "generated": {
+        "files": 4,
+        "bytes": 548604
+      },
+      "minified": [],
+      "test_files": 87,
+      "large_threshold_bytes": 100000,
+      "large": [
+        {
+          "path": "plugins/creative-production/mcp/server.bundle.mjs",
+          "bytes": 2188698
+        },
+        {
+          "path": "plugins/canva/assets/composer-icon.png",
+          "bytes": 1080894
+        },
+        {
+          "path": "plugins/dropbox/assets/screenshot-2.png",
+          "bytes": 915865
+        },
+        {
+          "path": "plugins/shopify/skills/shopify-admin/assets/admin_2026-04.json.gz",
+          "bytes": 854294
+        },
+        {
+          "path": "plugins/shopify/skills/shopify-functions/scripts/validate.mjs",
+          "bytes": 665415
+        },
+        {
+          "path": "plugins/shopify/skills/shopify-storefront-graphql/scripts/validate.mjs",
+          "bytes": 664677
+        },
+        {
+          "path": "plugins/shopify/skills/shopify-payments-apps/scripts/validate.mjs",
+          "bytes": 664662
+        },
+        {
+          "path": "plugins/shopify/skills/shopify-customer/scripts/validate.mjs",
+          "bytes": 664647
+        },
+        {
+          "path": "plugins/shopify/skills/shopify-partner/scripts/validate.mjs",
+          "bytes": 664644
+        },
+        {
+          "path": "plugins/shopify/skills/shopify-admin/scripts/validate.mjs",
+          "bytes": 664638
+        },
+        {
+          "path": "plugins/zoom/assets/screenshot-1.png",
+          "bytes": 633791
+        },
+        {
+          "path": "plugins/codex-security/mcp/native/win32-x64/windows.node",
+          "bytes": 623104
+        },
+        {
+          "path": "plugins/codex-security/mcp/native/win32-arm64/windows.node",
+          "bytes": 571904
+        },
+        {
+          "path": "plugins/codex-security/mcp/native/linux-arm64-gnu/unix.node",
+          "bytes": 531752
+        },
+        {
+          "path": "plugins/dropbox/assets/screenshot-3.png",
+          "bytes": 531333
+        },
+        {
+          "path": "plugins/zoom/assets/screenshot-3.png",
+          "bytes": 526153
+        },
+        {
+          "path": "plugins/codex-security/mcp/native/linux-arm64-musl/unix.node",
+          "bytes": 463536
+        },
+        {
+          "path": "plugins/codex-security/mcp/native/linux-x64-musl/unix.node",
+          "bytes": 459432
+        },
+        {
+          "path": "plugins/codex-security/mcp/native/linux-x64-gnu/unix.node",
+          "bytes": 458464
+        },
+        {
+          "path": "plugins/zoom/assets/screenshot-2.png",
+          "bytes": 455681
+        },
+        {
+          "path": "plugins/figma/skills/figma-use/references/plugin-api-standalone.d.ts",
+          "bytes": 452454
+        },
+        {
+          "path": "plugins/codex-security/mcp/native/darwin-x64/unix.node",
+          "bytes": 430688
+        },
+        {
+          "path": "plugins/codex-security/mcp/native/darwin-arm64/unix.node",
+          "bytes": 421776
+        },
+        {
+          "path": "plugins/zoom/assets/screenshot-4.png",
+          "bytes": 419754
+        },
+        {
+          "path": "plugins/product-design/templates/mobile-app/public/assets/iphone/Bezel.png",
+          "bytes": 353980
+        },
+        {
+          "path": "plugins/codex-security/mcp/server.mjs.br",
+          "bytes": 339502
+        },
+        {
+          "path": "plugins/remotion/skills/remotion-best-practices/remotion-maps/techniques/maptiler/assets/sample-data/country-meta.json",
+          "bytes": 333134
+        },
+        {
+          "path": "plugins/remotion/skills/remotion-best-practices/remotion-markup/remotion-maps/techniques/maptiler/assets/sample-data/country-meta.json",
+          "bytes": 333134
+        },
+        {
+          "path": "plugins/remotion/skills/remotion-maps/techniques/maptiler/assets/sample-data/country-meta.json",
+          "bytes": 333134
+        },
+        {
+          "path": "plugins/remotion/skills/remotion-markup/remotion-maps/techniques/maptiler/assets/sample-data/country-meta.json",
+          "bytes": 333134
+        },
+        {
+          "path": "plugins/codex-security/mcp/native/THIRD_PARTY_NOTICES.txt",
+          "bytes": 286866
+        },
+        {
+          "path": "plugins/codex-security/mcp/native/COPYRIGHT-library.html",
+          "bytes": 279302
+        },
+        {
+          "path": "plugins/product-design/templates/mobile-app/public/assets/android/Pixel10.png",
+          "bytes": 214337
+        },
+        {
+          "path": "plugins/creative-production/skills/produce/helpers/moodboards/assets/mood-board-app/starter-assets/suggestion-cowboy-hat-phone-photo.jpg",
+          "bytes": 206857
+        },
+        {
+          "path": "plugins/data-analytics/src/analytics-app/App.tsx",
+          "bytes": 182748
+        },
+        {
+          "path": "plugins/datadog/assets/composer-icon.png",
+          "bytes": 180194
+        },
+        {
+          "path": "plugins/creative-production/skills/produce/helpers/moodboards/assets/mood-board-app/components/empty-state-grid/assets/bg-images-in-a-style-01.webp",
+          "bytes": 174060
+        },
+        {
+          "path": "plugins/codex-security/mcp/helpers.mjs.br",
+          "bytes": 160967
+        },
+        {
+          "path": "plugins/data-analytics/mcp/server.cjs",
+          "bytes": 155482
+        },
+        {
+          "path": "plugins/codex-security/scripts/workbench_db.py",
+          "bytes": 149908
+        },
+        {
+          "path": "plugins/creative-production/skills/produce/helpers/moodboards/assets/mood-board-app/starter-assets/suggestion-multilingual-social-ad.jpg",
+          "bytes": 149528
+        },
+        {
+          "path": "plugins/codex-security/scripts/workbench/retained_coverage.py",
+          "bytes": 148411
+        },
+        {
+          "path": "plugins/creative-production/skills/produce/helpers/moodboards/assets/mood-board-app/starter-assets/suggestion-waterslide-product-phone-photo.jpg",
+          "bytes": 148287
+        },
+        {
+          "path": "plugins/codex-security/scripts/finalize_scan_contract.py",
+          "bytes": 147094
+        },
+        {
+          "path": "plugins/shopify/skills/shopify-hydrogen/SKILL.md",
+          "bytes": 142557
+        },
+        {
+          "path": "plugins/creative-production/assets/logo.png",
+          "bytes": 133263
+        },
+        {
+          "path": "plugins/ngs-analysis/scripts/run_fastq_assay_package.py",
+          "bytes": 131279
+        },
+        {
+          "path": "plugins/data-analytics/src/datascience-chart-widget.js",
+          "bytes": 125623
+        },
+        {
+          "path": "plugins/data-analytics/src/analytics-app/fonts/SystemSansVariableVF.woff2",
+          "bytes": 124604
+        },
+        {
+          "path": "plugins/product-design/assets/logo.png",
+          "bytes": 121628
+        },
+        {
+          "path": "plugins/data-analytics/assets/datascience-artifact-widget.html.gz.b64.part001",
+          "bytes": 120001
+        },
+        {
+          "path": "plugins/data-analytics/assets/datascience-artifact-widget.html.gz.b64.part002",
+          "bytes": 120001
+        },
+        {
+          "path": "plugins/data-analytics/assets/datascience-artifact-widget.html.gz.b64.part003",
+          "bytes": 120001
+        },
+        {
+          "path": "plugins/data-analytics/assets/datascience-artifact-widget.html.gz.b64.part004",
+          "bytes": 120001
+        },
+        {
+          "path": "plugins/data-analytics/assets/datascience-artifact-widget.html.gz.b64.part005",
+          "bytes": 120001
+        },
+        {
+          "path": "plugins/data-analytics/assets/datascience-chart-widget.html.gz.b64.part001",
+          "bytes": 120001
+        },
+        {
+          "path": "plugins/data-analytics/assets/datascience-chart-widget.html.gz.b64.part002",
+          "bytes": 120001
+        },
+        {
+          "path": "plugins/data-analytics/assets/datascience-chart-widget.html.gz.b64.part003",
+          "bytes": 120001
+        },
+        {
+          "path": "plugins/data-analytics/assets/datascience-chart-widget.html.gz.b64.part004",
+          "bytes": 120001
+        },
+        {
+          "path": "plugins/data-analytics/assets/datascience-chart-widget.html.gz.b64.part005",
+          "bytes": 120001
+        },
+        {
+          "path": "plugins/data-analytics/assets/datascience-chart-widget.html.gz.b64.part006",
+          "bytes": 120001
+        },
+        {
+          "path": "plugins/data-analytics/assets/datascience-table-widget.html.gz.b64.part001",
+          "bytes": 120001
+        },
+        {
+          "path": "plugins/data-analytics/assets/datascience-table-widget.html.gz.b64.part002",
+          "bytes": 120001
+        },
+        {
+          "path": "plugins/data-analytics/assets/datascience-table-widget.html.gz.b64.part003",
+          "bytes": 120001
+        },
+        {
+          "path": "plugins/data-analytics/assets/portable-artifact-reader.html.gz.b64.part001",
+          "bytes": 120001
+        },
+        {
+          "path": "plugins/data-analytics/assets/portable-artifact-reader.html.gz.b64.part002",
+          "bytes": 120001
+        },
+        {
+          "path": "plugins/public-equity-investing/assets/logo.png",
+          "bytes": 112798
+        },
+        {
+          "path": "plugins/shopify/skills/shopify-storefront-graphql/assets/storefront-graphql_2026-04.json.gz",
+          "bytes": 112142
+        },
+        {
+          "path": "plugins/creative-production/skills/produce/helpers/moodboards/assets/mood-board-app/starter-assets/suggestion-seasonal-social-ad.jpg",
+          "bytes": 111210
+        },
+        {
+          "path": "plugins/data-analytics/assets/datascience-artifact-widget.html.gz.b64.part006",
+          "bytes": 107349
+        },
+        {
+          "path": "plugins/data-analytics/skills/build-report/scripts/build_portable_artifact.mjs",
+          "bytes": 107348
+        },
+        {
+          "path": "plugins/temporal/skills/temporal-cloud-setup/scripts/provision.sh",
+          "bytes": 106280
+        },
+        {
+          "path": "plugins/data-analytics/tests/portable-browser.smoke.mjs",
+          "bytes": 106156
+        },
+        {
+          "path": "plugins/creative-production/skills/produce/helpers/moodboards/assets/mood-board-app/starter-assets/suggestion-place-in-screen-hero.jpg",
+          "bytes": 103019
+        }
+      ]
+    },
+    "findings": [
+      {
+        "id": "checks.lint.missing",
+        "rule": "checks.lint.missing",
+        "severity": "warning",
+        "confidence": "medium",
+        "stages": [
+          "verify"
+        ],
+        "path": null,
+        "why": "no lint script, target, config or pre-commit hook found"
+      },
+      {
+        "id": "instructions.missing",
+        "rule": "instructions.missing",
+        "severity": "warning",
+        "confidence": "high",
+        "stages": [
+          "orient",
+          "navigate"
+        ],
+        "path": null,
+        "why": "no AGENTS.md, CLAUDE.md, GEMINI.md, .github/copilot-instructions.md or other root instruction file"
+      },
+      {
+        "id": "files.large:plugins/canva/assets/composer-icon.png",
+        "rule": "files.large",
+        "severity": "info",
+        "confidence": "high",
+        "stages": [
+          "navigate",
+          "edit"
+        ],
+        "path": "plugins/canva/assets/composer-icon.png",
+        "why": "1080894 bytes"
+      },
+      {
+        "id": "files.large:plugins/codex-security/mcp/helpers.mjs.br",
+        "rule": "files.large",
+        "severity": "info",
+        "confidence": "high",
+        "stages": [
+          "navigate",
+          "edit"
+        ],
+        "path": "plugins/codex-security/mcp/helpers.mjs.br",
+        "why": "160967 bytes"
+      },
+      {
+        "id": "files.large:plugins/codex-security/mcp/native/COPYRIGHT-library.html",
+        "rule": "files.large",
+        "severity": "info",
+        "confidence": "high",
+        "stages": [
+          "navigate",
+          "edit"
+        ],
+        "path": "plugins/codex-security/mcp/native/COPYRIGHT-library.html",
+        "why": "279302 bytes"
+      },
+      {
+        "id": "files.large:plugins/codex-security/mcp/native/THIRD_PARTY_NOTICES.txt",
+        "rule": "files.large",
+        "severity": "info",
+        "confidence": "high",
+        "stages": [
+          "navigate",
+          "edit"
+        ],
+        "path": "plugins/codex-security/mcp/native/THIRD_PARTY_NOTICES.txt",
+        "why": "286866 bytes"
+      },
+      {
+        "id": "files.large:plugins/codex-security/mcp/native/darwin-arm64/unix.node",
+        "rule": "files.large",
+        "severity": "info",
+        "confidence": "high",
+        "stages": [
+          "navigate",
+          "edit"
+        ],
+        "path": "plugins/codex-security/mcp/native/darwin-arm64/unix.node",
+        "why": "421776 bytes"
+      },
+      {
+        "id": "files.large:plugins/codex-security/mcp/native/darwin-x64/unix.node",
+        "rule": "files.large",
+        "severity": "info",
+        "confidence": "high",
+        "stages": [
+          "navigate",
+          "edit"
+        ],
+        "path": "plugins/codex-security/mcp/native/darwin-x64/unix.node",
+        "why": "430688 bytes"
+      },
+      {
+        "id": "files.large:plugins/codex-security/mcp/native/linux-arm64-gnu/unix.node",
+        "rule": "files.large",
+        "severity": "info",
+        "confidence": "high",
+        "stages": [
+          "navigate",
+          "edit"
+        ],
+        "path": "plugins/codex-security/mcp/native/linux-arm64-gnu/unix.node",
+        "why": "531752 bytes"
+      },
+      {
+        "id": "files.large:plugins/codex-security/mcp/native/linux-arm64-musl/unix.node",
+        "rule": "files.large",
+        "severity": "info",
+        "confidence": "high",
+        "stages": [
+          "navigate",
+          "edit"
+        ],
+        "path": "plugins/codex-security/mcp/native/linux-arm64-musl/unix.node",
+        "why": "463536 bytes"
+      },
+      {
+        "id": "files.large:plugins/codex-security/mcp/native/linux-x64-gnu/unix.node",
+        "rule": "files.large",
+        "severity": "info",
+        "confidence": "high",
+        "stages": [
+          "navigate",
+          "edit"
+        ],
+        "path": "plugins/codex-security/mcp/native/linux-x64-gnu/unix.node",
+        "why": "458464 bytes"
+      },
+      {
+        "id": "files.large:plugins/codex-security/mcp/native/linux-x64-musl/unix.node",
+        "rule": "files.large",
+        "severity": "info",
+        "confidence": "high",
+        "stages": [
+          "navigate",
+          "edit"
+        ],
+        "path": "plugins/codex-security/mcp/native/linux-x64-musl/unix.node",
+        "why": "459432 bytes"
+      },
+      {
+        "id": "files.large:plugins/codex-security/mcp/native/win32-arm64/windows.node",
+        "rule": "files.large",
+        "severity": "info",
+        "confidence": "high",
+        "stages": [
+          "navigate",
+          "edit"
+        ],
+        "path": "plugins/codex-security/mcp/native/win32-arm64/windows.node",
+        "why": "571904 bytes"
+      },
+      {
+        "id": "files.large:plugins/codex-security/mcp/native/win32-x64/windows.node",
+        "rule": "files.large",
+        "severity": "info",
+        "confidence": "high",
+        "stages": [
+          "navigate",
+          "edit"
+        ],
+        "path": "plugins/codex-security/mcp/native/win32-x64/windows.node",
+        "why": "623104 bytes"
+      },
+      {
+        "id": "files.large:plugins/codex-security/mcp/server.mjs.br",
+        "rule": "files.large",
+        "severity": "info",
+        "confidence": "high",
+        "stages": [
+          "navigate",
+          "edit"
+        ],
+        "path": "plugins/codex-security/mcp/server.mjs.br",
+        "why": "339502 bytes"
+      },
+      {
+        "id": "files.large:plugins/codex-security/scripts/finalize_scan_contract.py",
+        "rule": "files.large",
+        "severity": "info",
+        "confidence": "high",
+        "stages": [
+          "navigate",
+          "edit"
+        ],
+        "path": "plugins/codex-security/scripts/finalize_scan_contract.py",
+        "why": "147094 bytes"
+      },
+      {
+        "id": "files.large:plugins/codex-security/scripts/workbench/retained_coverage.py",
+        "rule": "files.large",
+        "severity": "info",
+        "confidence": "high",
+        "stages": [
+          "navigate",
+          "edit"
+        ],
+        "path": "plugins/codex-security/scripts/workbench/retained_coverage.py",
+        "why": "148411 bytes"
+      },
+      {
+        "id": "files.large:plugins/codex-security/scripts/workbench_db.py",
+        "rule": "files.large",
+        "severity": "info",
+        "confidence": "high",
+        "stages": [
+          "navigate",
+          "edit"
+        ],
+        "path": "plugins/codex-security/scripts/workbench_db.py",
+        "why": "149908 bytes"
+      },
+      {
+        "id": "files.large:plugins/creative-production/assets/logo.png",
+        "rule": "files.large",
+        "severity": "info",
+        "confidence": "high",
+        "stages": [
+          "navigate",
+          "edit"
+        ],
+        "path": "plugins/creative-production/assets/logo.png",
+        "why": "133263 bytes"
+      },
+      {
+        "id": "files.large:plugins/creative-production/mcp/server.bundle.mjs",
+        "rule": "files.large",
+        "severity": "info",
+        "confidence": "high",
+        "stages": [
+          "navigate",
+          "edit"
+        ],
+        "path": "plugins/creative-production/mcp/server.bundle.mjs",
+        "why": "2188698 bytes"
+      },
+      {
+        "id": "files.large:plugins/creative-production/skills/produce/helpers/moodboards/assets/mood-board-app/components/empty-state-grid/assets/bg-images-in-a-style-01.webp",
+        "rule": "files.large",
+        "severity": "info",
+        "confidence": "high",
+        "stages": [
+          "navigate",
+          "edit"
+        ],
+        "path": "plugins/creative-production/skills/produce/helpers/moodboards/assets/mood-board-app/components/empty-state-grid/assets/bg-images-in-a-style-01.webp",
+        "why": "174060 bytes"
+      },
+      {
+        "id": "files.large:plugins/creative-production/skills/produce/helpers/moodboards/assets/mood-board-app/starter-assets/suggestion-cowboy-hat-phone-photo.jpg",
+        "rule": "files.large",
+        "severity": "info",
+        "confidence": "high",
+        "stages": [
+          "navigate",
+          "edit"
+        ],
+        "path": "plugins/creative-production/skills/produce/helpers/moodboards/assets/mood-board-app/starter-assets/suggestion-cowboy-hat-phone-photo.jpg",
+        "why": "206857 bytes"
+      },
+      {
+        "id": "files.large:plugins/creative-production/skills/produce/helpers/moodboards/assets/mood-board-app/starter-assets/suggestion-multilingual-social-ad.jpg",
+        "rule": "files.large",
+        "severity": "info",
+        "confidence": "high",
+        "stages": [
+          "navigate",
+          "edit"
+        ],
+        "path": "plugins/creative-production/skills/produce/helpers/moodboards/assets/mood-board-app/starter-assets/suggestion-multilingual-social-ad.jpg",
+        "why": "149528 bytes"
+      },
+      {
+        "id": "files.large:plugins/creative-production/skills/produce/helpers/moodboards/assets/mood-board-app/starter-assets/suggestion-place-in-screen-hero.jpg",
+        "rule": "files.large",
+        "severity": "info",
+        "confidence": "high",
+        "stages": [
+          "navigate",
+          "edit"
+        ],
+        "path": "plugins/creative-production/skills/produce/helpers/moodboards/assets/mood-board-app/starter-assets/suggestion-place-in-screen-hero.jpg",
+        "why": "103019 bytes"
+      },
+      {
+        "id": "files.large:plugins/creative-production/skills/produce/helpers/moodboards/assets/mood-board-app/starter-assets/suggestion-seasonal-social-ad.jpg",
+        "rule": "files.large",
+        "severity": "info",
+        "confidence": "high",
+        "stages": [
+          "navigate",
+          "edit"
+        ],
+        "path": "plugins/creative-production/skills/produce/helpers/moodboards/assets/mood-board-app/starter-assets/suggestion-seasonal-social-ad.jpg",
+        "why": "111210 bytes"
+      },
+      {
+        "id": "files.large:plugins/creative-production/skills/produce/helpers/moodboards/assets/mood-board-app/starter-assets/suggestion-waterslide-product-phone-photo.jpg",
+        "rule": "files.large",
+        "severity": "info",
+        "confidence": "high",
+        "stages": [
+          "navigate",
+          "edit"
+        ],
+        "path": "plugins/creative-production/skills/produce/helpers/moodboards/assets/mood-board-app/starter-assets/suggestion-waterslide-product-phone-photo.jpg",
+        "why": "148287 bytes"
+      },
+      {
+        "id": "files.large:plugins/data-analytics/assets/datascience-artifact-widget.html.gz.b64.part001",
+        "rule": "files.large",
+        "severity": "info",
+        "confidence": "high",
+        "stages": [
+          "navigate",
+          "edit"
+        ],
+        "path": "plugins/data-analytics/assets/datascience-artifact-widget.html.gz.b64.part001",
+        "why": "120001 bytes"
+      },
+      {
+        "id": "files.large:plugins/data-analytics/assets/datascience-artifact-widget.html.gz.b64.part002",
+        "rule": "files.large",
+        "severity": "info",
+        "confidence": "high",
+        "stages": [
+          "navigate",
+          "edit"
+        ],
+        "path": "plugins/data-analytics/assets/datascience-artifact-widget.html.gz.b64.part002",
+        "why": "120001 bytes"
+      },
+      {
+        "id": "files.large:plugins/data-analytics/assets/datascience-artifact-widget.html.gz.b64.part003",
+        "rule": "files.large",
+        "severity": "info",
+        "confidence": "high",
+        "stages": [
+          "navigate",
+          "edit"
+        ],
+        "path": "plugins/data-analytics/assets/datascience-artifact-widget.html.gz.b64.part003",
+        "why": "120001 bytes"
+      },
+      {
+        "id": "files.large:plugins/data-analytics/assets/datascience-artifact-widget.html.gz.b64.part004",
+        "rule": "files.large",
+        "severity": "info",
+        "confidence": "high",
+        "stages": [
+          "navigate",
+          "edit"
+        ],
+        "path": "plugins/data-analytics/assets/datascience-artifact-widget.html.gz.b64.part004",
+        "why": "120001 bytes"
+      },
+      {
+        "id": "files.large:plugins/data-analytics/assets/datascience-artifact-widget.html.gz.b64.part005",
+        "rule": "files.large",
+        "severity": "info",
+        "confidence": "high",
+        "stages": [
+          "navigate",
+          "edit"
+        ],
+        "path": "plugins/data-analytics/assets/datascience-artifact-widget.html.gz.b64.part005",
+        "why": "120001 bytes"
+      },
+      {
+        "id": "files.large:plugins/data-analytics/assets/datascience-artifact-widget.html.gz.b64.part006",
+        "rule": "files.large",
+        "severity": "info",
+        "confidence": "high",
+        "stages": [
+          "navigate",
+          "edit"
+        ],
+        "path": "plugins/data-analytics/assets/datascience-artifact-widget.html.gz.b64.part006",
+        "why": "107349 bytes"
+      },
+      {
+        "id": "files.large:plugins/data-analytics/assets/datascience-chart-widget.html.gz.b64.part001",
+        "rule": "files.large",
+        "severity": "info",
+        "confidence": "high",
+        "stages": [
+          "navigate",
+          "edit"
+        ],
+        "path": "plugins/data-analytics/assets/datascience-chart-widget.html.gz.b64.part001",
+        "why": "120001 bytes"
+      },
+      {
+        "id": "files.large:plugins/data-analytics/assets/datascience-chart-widget.html.gz.b64.part002",
+        "rule": "files.large",
+        "severity": "info",
+        "confidence": "high",
+        "stages": [
+          "navigate",
+          "edit"
+        ],
+        "path": "plugins/data-analytics/assets/datascience-chart-widget.html.gz.b64.part002",
+        "why": "120001 bytes"
+      },
+      {
+        "id": "files.large:plugins/data-analytics/assets/datascience-chart-widget.html.gz.b64.part003",
+        "rule": "files.large",
+        "severity": "info",
+        "confidence": "high",
+        "stages": [
+          "navigate",
+          "edit"
+        ],
+        "path": "plugins/data-analytics/assets/datascience-chart-widget.html.gz.b64.part003",
+        "why": "120001 bytes"
+      },
+      {
+        "id": "files.large:plugins/data-analytics/assets/datascience-chart-widget.html.gz.b64.part004",
+        "rule": "files.large",
+        "severity": "info",
+        "confidence": "high",
+        "stages": [
+          "navigate",
+          "edit"
+        ],
+        "path": "plugins/data-analytics/assets/datascience-chart-widget.html.gz.b64.part004",
+        "why": "120001 bytes"
+      },
+      {
+        "id": "files.large:plugins/data-analytics/assets/datascience-chart-widget.html.gz.b64.part005",
+        "rule": "files.large",
+        "severity": "info",
+        "confidence": "high",
+        "stages": [
+          "navigate",
+          "edit"
+        ],
+        "path": "plugins/data-analytics/assets/datascience-chart-widget.html.gz.b64.part005",
+        "why": "120001 bytes"
+      },
+      {
+        "id": "files.large:plugins/data-analytics/assets/datascience-chart-widget.html.gz.b64.part006",
+        "rule": "files.large",
+        "severity": "info",
+        "confidence": "high",
+        "stages": [
+          "navigate",
+          "edit"
+        ],
+        "path": "plugins/data-analytics/assets/datascience-chart-widget.html.gz.b64.part006",
+        "why": "120001 bytes"
+      },
+      {
+        "id": "files.large:plugins/data-analytics/assets/datascience-table-widget.html.gz.b64.part001",
+        "rule": "files.large",
+        "severity": "info",
+        "confidence": "high",
+        "stages": [
+          "navigate",
+          "edit"
+        ],
+        "path": "plugins/data-analytics/assets/datascience-table-widget.html.gz.b64.part001",
+        "why": "120001 bytes"
+      },
+      {
+        "id": "files.large:plugins/data-analytics/assets/datascience-table-widget.html.gz.b64.part002",
+        "rule": "files.large",
+        "severity": "info",
+        "confidence": "high",
+        "stages": [
+          "navigate",
+          "edit"
+        ],
+        "path": "plugins/data-analytics/assets/datascience-table-widget.html.gz.b64.part002",
+        "why": "120001 bytes"
+      },
+      {
+        "id": "files.large:plugins/data-analytics/assets/datascience-table-widget.html.gz.b64.part003",
+        "rule": "files.large",
+        "severity": "info",
+        "confidence": "high",
+        "stages": [
+          "navigate",
+          "edit"
+        ],
+        "path": "plugins/data-analytics/assets/datascience-table-widget.html.gz.b64.part003",
+        "why": "120001 bytes"
+      },
+      {
+        "id": "files.large:plugins/data-analytics/assets/portable-artifact-reader.html.gz.b64.part001",
+        "rule": "files.large",
+        "severity": "info",
+        "confidence": "high",
+        "stages": [
+          "navigate",
+          "edit"
+        ],
+        "path": "plugins/data-analytics/assets/portable-artifact-reader.html.gz.b64.part001",
+        "why": "120001 bytes"
+      },
+      {
+        "id": "files.large:plugins/data-analytics/assets/portable-artifact-reader.html.gz.b64.part002",
+        "rule": "files.large",
+        "severity": "info",
+        "confidence": "high",
+        "stages": [
+          "navigate",
+          "edit"
+        ],
+        "path": "plugins/data-analytics/assets/portable-artifact-reader.html.gz.b64.part002",
+        "why": "120001 bytes"
+      },
+      {
+        "id": "files.large:plugins/data-analytics/mcp/server.cjs",
+        "rule": "files.large",
+        "severity": "info",
+        "confidence": "high",
+        "stages": [
+          "navigate",
+          "edit"
+        ],
+        "path": "plugins/data-analytics/mcp/server.cjs",
+        "why": "155482 bytes"
+      },
+      {
+        "id": "files.large:plugins/data-analytics/skills/build-report/scripts/build_portable_artifact.mjs",
+        "rule": "files.large",
+        "severity": "info",
+        "confidence": "high",
+        "stages": [
+          "navigate",
+          "edit"
+        ],
+        "path": "plugins/data-analytics/skills/build-report/scripts/build_portable_artifact.mjs",
+        "why": "107348 bytes"
+      },
+      {
+        "id": "files.large:plugins/data-analytics/src/analytics-app/App.tsx",
+        "rule": "files.large",
+        "severity": "info",
+        "confidence": "high",
+        "stages": [
+          "navigate",
+          "edit"
+        ],
+        "path": "plugins/data-analytics/src/analytics-app/App.tsx",
+        "why": "182748 bytes"
+      },
+      {
+        "id": "files.large:plugins/data-analytics/src/analytics-app/fonts/SystemSansVariableVF.woff2",
+        "rule": "files.large",
+        "severity": "info",
+        "confidence": "high",
+        "stages": [
+          "navigate",
+          "edit"
+        ],
+        "path": "plugins/data-analytics/src/analytics-app/fonts/SystemSansVariableVF.woff2",
+        "why": "124604 bytes"
+      },
+      {
+        "id": "files.large:plugins/data-analytics/src/datascience-chart-widget.js",
+        "rule": "files.large",
+        "severity": "info",
+        "confidence": "high",
+        "stages": [
+          "navigate",
+          "edit"
+        ],
+        "path": "plugins/data-analytics/src/datascience-chart-widget.js",
+        "why": "125623 bytes"
+      },
+      {
+        "id": "files.large:plugins/data-analytics/tests/portable-browser.smoke.mjs",
+        "rule": "files.large",
+        "severity": "info",
+        "confidence": "high",
+        "stages": [
+          "navigate",
+          "edit"
+        ],
+        "path": "plugins/data-analytics/tests/portable-browser.smoke.mjs",
+        "why": "106156 bytes"
+      },
+      {
+        "id": "files.large:plugins/datadog/assets/composer-icon.png",
+        "rule": "files.large",
+        "severity": "info",
+        "confidence": "high",
+        "stages": [
+          "navigate",
+          "edit"
+        ],
+        "path": "plugins/datadog/assets/composer-icon.png",
+        "why": "180194 bytes"
+      },
+      {
+        "id": "files.large:plugins/dropbox/assets/screenshot-2.png",
+        "rule": "files.large",
+        "severity": "info",
+        "confidence": "high",
+        "stages": [
+          "navigate",
+          "edit"
+        ],
+        "path": "plugins/dropbox/assets/screenshot-2.png",
+        "why": "915865 bytes"
+      },
+      {
+        "id": "files.large:plugins/dropbox/assets/screenshot-3.png",
+        "rule": "files.large",
+        "severity": "info",
+        "confidence": "high",
+        "stages": [
+          "navigate",
+          "edit"
+        ],
+        "path": "plugins/dropbox/assets/screenshot-3.png",
+        "why": "531333 bytes"
+      },
+      {
+        "id": "files.large:plugins/figma/skills/figma-use/references/plugin-api-standalone.d.ts",
+        "rule": "files.large",
+        "severity": "info",
+        "confidence": "high",
+        "stages": [
+          "navigate",
+          "edit"
+        ],
+        "path": "plugins/figma/skills/figma-use/references/plugin-api-standalone.d.ts",
+        "why": "452454 bytes"
+      },
+      {
+        "id": "files.large:plugins/ngs-analysis/scripts/run_fastq_assay_package.py",
+        "rule": "files.large",
+        "severity": "info",
+        "confidence": "high",
+        "stages": [
+          "navigate",
+          "edit"
+        ],
+        "path": "plugins/ngs-analysis/scripts/run_fastq_assay_package.py",
+        "why": "131279 bytes"
+      },
+      {
+        "id": "files.large:plugins/product-design/assets/logo.png",
+        "rule": "files.large",
+        "severity": "info",
+        "confidence": "high",
+        "stages": [
+          "navigate",
+          "edit"
+        ],
+        "path": "plugins/product-design/assets/logo.png",
+        "why": "121628 bytes"
+      },
+      {
+        "id": "files.large:plugins/product-design/templates/mobile-app/public/assets/android/Pixel10.png",
+        "rule": "files.large",
+        "severity": "info",
+        "confidence": "high",
+        "stages": [
+          "navigate",
+          "edit"
+        ],
+        "path": "plugins/product-design/templates/mobile-app/public/assets/android/Pixel10.png",
+        "why": "214337 bytes"
+      },
+      {
+        "id": "files.large:plugins/product-design/templates/mobile-app/public/assets/iphone/Bezel.png",
+        "rule": "files.large",
+        "severity": "info",
+        "confidence": "high",
+        "stages": [
+          "navigate",
+          "edit"
+        ],
+        "path": "plugins/product-design/templates/mobile-app/public/assets/iphone/Bezel.png",
+        "why": "353980 bytes"
+      },
+      {
+        "id": "files.large:plugins/public-equity-investing/assets/logo.png",
+        "rule": "files.large",
+        "severity": "info",
+        "confidence": "high",
+        "stages": [
+          "navigate",
+          "edit"
+        ],
+        "path": "plugins/public-equity-investing/assets/logo.png",
+        "why": "112798 bytes"
+      },
+      {
+        "id": "files.large:plugins/remotion/skills/remotion-best-practices/remotion-maps/techniques/maptiler/assets/sample-data/country-meta.json",
+        "rule": "files.large",
+        "severity": "info",
+        "confidence": "high",
+        "stages": [
+          "navigate",
+          "edit"
+        ],
+        "path": "plugins/remotion/skills/remotion-best-practices/remotion-maps/techniques/maptiler/assets/sample-data/country-meta.json",
+        "why": "333134 bytes"
+      },
+      {
+        "id": "files.large:plugins/remotion/skills/remotion-best-practices/remotion-markup/remotion-maps/techniques/maptiler/assets/sample-data/country-meta.json",
+        "rule": "files.large",
+        "severity": "info",
+        "confidence": "high",
+        "stages": [
+          "navigate",
+          "edit"
+        ],
+        "path": "plugins/remotion/skills/remotion-best-practices/remotion-markup/remotion-maps/techniques/maptiler/assets/sample-data/country-meta.json",
+        "why": "333134 bytes"
+      },
+      {
+        "id": "files.large:plugins/remotion/skills/remotion-maps/techniques/maptiler/assets/sample-data/country-meta.json",
+        "rule": "files.large",
+        "severity": "info",
+        "confidence": "high",
+        "stages": [
+          "navigate",
+          "edit"
+        ],
+        "path": "plugins/remotion/skills/remotion-maps/techniques/maptiler/assets/sample-data/country-meta.json",
+        "why": "333134 bytes"
+      },
+      {
+        "id": "files.large:plugins/remotion/skills/remotion-markup/remotion-maps/techniques/maptiler/assets/sample-data/country-meta.json",
+        "rule": "files.large",
+        "severity": "info",
+        "confidence": "high",
+        "stages": [
+          "navigate",
+          "edit"
+        ],
+        "path": "plugins/remotion/skills/remotion-markup/remotion-maps/techniques/maptiler/assets/sample-data/country-meta.json",
+        "why": "333134 bytes"
+      },
+      {
+        "id": "files.large:plugins/shopify/skills/shopify-admin/assets/admin_2026-04.json.gz",
+        "rule": "files.large",
+        "severity": "info",
+        "confidence": "high",
+        "stages": [
+          "navigate",
+          "edit"
+        ],
+        "path": "plugins/shopify/skills/shopify-admin/assets/admin_2026-04.json.gz",
+        "why": "854294 bytes"
+      },
+      {
+        "id": "files.large:plugins/shopify/skills/shopify-admin/scripts/validate.mjs",
+        "rule": "files.large",
+        "severity": "info",
+        "confidence": "high",
+        "stages": [
+          "navigate",
+          "edit"
+        ],
+        "path": "plugins/shopify/skills/shopify-admin/scripts/validate.mjs",
+        "why": "664638 bytes"
+      },
+      {
+        "id": "files.large:plugins/shopify/skills/shopify-customer/scripts/validate.mjs",
+        "rule": "files.large",
+        "severity": "info",
+        "confidence": "high",
+        "stages": [
+          "navigate",
+          "edit"
+        ],
+        "path": "plugins/shopify/skills/shopify-customer/scripts/validate.mjs",
+        "why": "664647 bytes"
+      },
+      {
+        "id": "files.large:plugins/shopify/skills/shopify-functions/scripts/validate.mjs",
+        "rule": "files.large",
+        "severity": "info",
+        "confidence": "high",
+        "stages": [
+          "navigate",
+          "edit"
+        ],
+        "path": "plugins/shopify/skills/shopify-functions/scripts/validate.mjs",
+        "why": "665415 bytes"
+      },
+      {
+        "id": "files.large:plugins/shopify/skills/shopify-hydrogen/SKILL.md",
+        "rule": "files.large",
+        "severity": "info",
+        "confidence": "high",
+        "stages": [
+          "navigate",
+          "edit"
+        ],
+        "path": "plugins/shopify/skills/shopify-hydrogen/SKILL.md",
+        "why": "142557 bytes"
+      },
+      {
+        "id": "files.large:plugins/shopify/skills/shopify-partner/scripts/validate.mjs",
+        "rule": "files.large",
+        "severity": "info",
+        "confidence": "high",
+        "stages": [
+          "navigate",
+          "edit"
+        ],
+        "path": "plugins/shopify/skills/shopify-partner/scripts/validate.mjs",
+        "why": "664644 bytes"
+      },
+      {
+        "id": "files.large:plugins/shopify/skills/shopify-payments-apps/scripts/validate.mjs",
+        "rule": "files.large",
+        "severity": "info",
+        "confidence": "high",
+        "stages": [
+          "navigate",
+          "edit"
+        ],
+        "path": "plugins/shopify/skills/shopify-payments-apps/scripts/validate.mjs",
+        "why": "664662 bytes"
+      },
+      {
+        "id": "files.large:plugins/shopify/skills/shopify-storefront-graphql/assets/storefront-graphql_2026-04.json.gz",
+        "rule": "files.large",
+        "severity": "info",
+        "confidence": "high",
+        "stages": [
+          "navigate",
+          "edit"
+        ],
+        "path": "plugins/shopify/skills/shopify-storefront-graphql/assets/storefront-graphql_2026-04.json.gz",
+        "why": "112142 bytes"
+      },
+      {
+        "id": "files.large:plugins/shopify/skills/shopify-storefront-graphql/scripts/validate.mjs",
+        "rule": "files.large",
+        "severity": "info",
+        "confidence": "high",
+        "stages": [
+          "navigate",
+          "edit"
+        ],
+        "path": "plugins/shopify/skills/shopify-storefront-graphql/scripts/validate.mjs",
+        "why": "664677 bytes"
+      },
+      {
+        "id": "files.large:plugins/temporal/skills/temporal-cloud-setup/scripts/provision.sh",
+        "rule": "files.large",
+        "severity": "info",
+        "confidence": "high",
+        "stages": [
+          "navigate",
+          "edit"
+        ],
+        "path": "plugins/temporal/skills/temporal-cloud-setup/scripts/provision.sh",
+        "why": "106280 bytes"
+      },
+      {
+        "id": "files.large:plugins/zoom/assets/screenshot-1.png",
+        "rule": "files.large",
+        "severity": "info",
+        "confidence": "high",
+        "stages": [
+          "navigate",
+          "edit"
+        ],
+        "path": "plugins/zoom/assets/screenshot-1.png",
+        "why": "633791 bytes"
+      },
+      {
+        "id": "files.large:plugins/zoom/assets/screenshot-2.png",
+        "rule": "files.large",
+        "severity": "info",
+        "confidence": "high",
+        "stages": [
+          "navigate",
+          "edit"
+        ],
+        "path": "plugins/zoom/assets/screenshot-2.png",
+        "why": "455681 bytes"
+      },
+      {
+        "id": "files.large:plugins/zoom/assets/screenshot-3.png",
+        "rule": "files.large",
+        "severity": "info",
+        "confidence": "high",
+        "stages": [
+          "navigate",
+          "edit"
+        ],
+        "path": "plugins/zoom/assets/screenshot-3.png",
+        "why": "526153 bytes"
+      },
+      {
+        "id": "files.large:plugins/zoom/assets/screenshot-4.png",
+        "rule": "files.large",
+        "severity": "info",
+        "confidence": "high",
+        "stages": [
+          "navigate",
+          "edit"
+        ],
+        "path": "plugins/zoom/assets/screenshot-4.png",
+        "why": "419754 bytes"
+      }
+    ],
+    "counts": {
+      "error": 0,
+      "warning": 2,
+      "info": 74
+    },
+    "stages": [
+      {
+        "stage": "orient",
+        "status": "attention",
+        "findings": [
+          "instructions.missing"
+        ]
+      },
+      {
+        "stage": "bootstrap",
+        "status": "no_known_blocker",
+        "findings": []
+      },
+      {
+        "stage": "navigate",
+        "status": "attention",
+        "findings": [
+          "instructions.missing"
+        ]
+      },
+      {
+        "stage": "edit",
+        "status": "no_known_blocker",
+        "findings": []
+      },
+      {
+        "stage": "verify",
+        "status": "attention",
+        "findings": [
+          "checks.lint.missing"
+        ]
+      },
+      {
+        "stage": "deploy",
+        "status": "no_known_blocker",
+        "findings": []
+      }
+    ],
+    "risk": "low",
+    "not_observed": [
+      "whether the commands found run and pass",
+      "CI secrets, runners and required checks",
+      "network access and credentials in the agent's environment",
+      "which instruction files a given harness version loads (measure with `repo reach`)",
+      "how a change is reviewed and merged (branch protection, required reviews)"
+    ]
+  }
+}

@@ -1,0 +1,10 @@
+usage: dokimi report eval [-h] --product PRODUCT --eval EVAL [--name NAME]
+                          [--out OUT]
+
+options:
+  -h, --help         show this help message and exit
+  --product PRODUCT  Product name (e.g., oneDAL)
+  --eval EVAL        Path to eval JSON file
+  --name NAME        Run name (e.g. gpt4o). Auto-sets output path.
+  --out OUT          Output .md file (default:
+                     results/{product}/reports/{product}_full.md)

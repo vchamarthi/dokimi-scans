@@ -1,0 +1,4 @@
+{"kind": "read", "path": "dpnp/REACH_PROBE.txt", "rc": 0, "t": 0.26, "v": 2}
+{"cache_read": 1670, "cache_write": 6543, "input": 2, "kind": "turn", "output": 5, "prompt_tokens": 8215, "t": 0.0, "turn": 0, "v": 2}
+{"cache_read": 8213, "cache_write": 2753, "input": 2, "kind": "turn", "output": 8, "prompt_tokens": 10968, "t": 2.581, "turn": 1, "v": 2}
+{"cache_read": 0, "cache_write": 0, "input": 0, "kind": "usage_remainder", "output": 566, "t": null, "v": 2}

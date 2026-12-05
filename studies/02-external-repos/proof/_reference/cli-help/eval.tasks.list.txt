@@ -1,0 +1,20 @@
+usage: dokimi eval tasks list [-h] [--tasks-root TASKS_ROOT]
+                              [--format {terminal-bench,localization}]
+                              [--repo-root REPO_ROOT]
+
+options:
+  -h, --help            show this help message and exit
+  --tasks-root TASKS_ROOT
+                        Directory holding one sub-directory per task (each
+                        with task.toml or task.md). Required for bare task
+                        names and for --all; the tasks live in a separate
+                        evaluation-content checkout, e.g. --tasks-root
+                        /path/to/content-repo/evaluation/harbor/tasks
+  --format {terminal-bench,localization}
+                        terminal-bench: the task directories under --tasks-
+                        root; localization: the exploration task YAMLs
+                        (--tasks-root and --repo-root, as `explore list` took
+                        them)
+  --repo-root REPO_ROOT
+                        --format localization: the tree a task is scored
+                        against when its YAML omits repo_root

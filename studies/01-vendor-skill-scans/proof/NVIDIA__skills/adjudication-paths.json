@@ -1,0 +1,1679 @@
+[
+  {
+    "source": "catalog check",
+    "code": "path-missing",
+    "subject": "tao-artifacts",
+    "message": "'scripts/tao_job_record.py' (in 'scripts/tao_job_record.py') names no file in the skill directory; add the file or fix the path",
+    "reported": "'scripts/tao_job_record.py' (in 'scripts/tao_job_record.py') names no file in the skill directory; add the file or fix the path",
+    "file": "plugins/nvidia-tao-toolkit/skills/tao-artifacts/SKILL.md",
+    "line": 23,
+    "location": "plugins/nvidia-tao-toolkit/skills/tao-artifacts/SKILL.md:23",
+    "verdict": "info",
+    "proof": "The TAO plugin README explicitly lists shared helpers and templates. plugins/nvidia-tao-toolkit/scripts/tao_job_record.py is tracked in the full plugin. A standalone skill install needs its shared bank.",
+    "source_links": [
+      "https://github.com/NVIDIA/skills/blob/04129ae32f6e67b5ef60a03920cc9ce7745193ef/plugins/nvidia-tao-toolkit/skills/tao-artifacts/SKILL.md#L23",
+      "https://github.com/NVIDIA/skills/blob/04129ae32f6e67b5ef60a03920cc9ce7745193ef/plugins/nvidia-tao-toolkit/scripts/tao_job_record.py",
+      "https://github.com/NVIDIA/skills/blob/04129ae32f6e67b5ef60a03920cc9ce7745193ef/plugins/nvidia-tao-toolkit/README.md#L18"
+    ]
+  },
+  {
+    "source": "catalog check",
+    "code": "path-missing",
+    "subject": "tao-finetune-kumo-anomaly",
+    "message": "'examples/quick_example.py' (in 'examples/quick_example.py') names no file in the skill directory; add the file or fix the path",
+    "reported": "'examples/quick_example.py' (in 'examples/quick_example.py') names no file in the skill directory; add the file or fix the path",
+    "file": "plugins/nvidia-tao-toolkit/skills/tao-finetune-kumo-anomaly/SKILL.md",
+    "line": 254,
+    "location": "plugins/nvidia-tao-toolkit/skills/tao-finetune-kumo-anomaly/SKILL.md:254",
+    "verdict": "false",
+    "proof": "The guide first identifies Kumo-TS as the source and clones it; the example runs in that checkout. The warning to add examples/quick_example.py to this skill uses the wrong scope. The external release was not tested.",
+    "source_links": [
+      "https://github.com/NVIDIA/skills/blob/04129ae32f6e67b5ef60a03920cc9ce7745193ef/plugins/nvidia-tao-toolkit/skills/tao-finetune-kumo-anomaly/SKILL.md#L254"
+    ]
+  },
+  {
+    "source": "catalog check",
+    "code": "path-missing",
+    "subject": "tao-launch-workflow",
+    "message": "'references/skill_info.yaml' (in 'references/skill_info.yaml') names no file in the skill directory; add the file or fix the path",
+    "reported": "'references/skill_info.yaml' (in 'references/skill_info.yaml') names no file in the skill directory; add the file or fix the path",
+    "file": "plugins/nvidia-tao-toolkit/skills/tao-launch-workflow/SKILL.md",
+    "line": 219,
+    "location": "plugins/nvidia-tao-toolkit/skills/tao-launch-workflow/SKILL.md:219",
+    "verdict": "false",
+    "proof": "The guide attributes this reference to the selected model. An example of the matching layout is plugins/nvidia-tao-toolkit/skills/tao-analyze-detection-kpi/references/skill_info.yaml; Dokimi resolved it in the referring skill.",
+    "source_links": [
+      "https://github.com/NVIDIA/skills/blob/04129ae32f6e67b5ef60a03920cc9ce7745193ef/plugins/nvidia-tao-toolkit/skills/tao-launch-workflow/SKILL.md#L219",
+      "https://github.com/NVIDIA/skills/blob/04129ae32f6e67b5ef60a03920cc9ce7745193ef/plugins/nvidia-tao-toolkit/skills/tao-analyze-detection-kpi/references/skill_info.yaml"
+    ]
+  },
+  {
+    "source": "catalog check",
+    "code": "path-missing",
+    "subject": "tao-launch-workflow",
+    "message": "'scripts/cosmos_workflow.py' (in 'scripts/cosmos_workflow.py plan') names no file in the skill directory; add the file or fix the path",
+    "reported": "'scripts/cosmos_workflow.py' (in 'scripts/cosmos_workflow.py plan') names no file in the skill directory; add the file or fix the path",
+    "file": "plugins/nvidia-tao-toolkit/skills/tao-launch-workflow/SKILL.md",
+    "line": 231,
+    "location": "plugins/nvidia-tao-toolkit/skills/tao-launch-workflow/SKILL.md:231",
+    "verdict": "false",
+    "proof": "The guide attributes this reference to the Cosmos model planner. An example of the matching layout is plugins/nvidia-tao-toolkit/skills/tao-finetune-cosmos-reason/scripts/cosmos_workflow.py; Dokimi resolved it in the referring skill.",
+    "source_links": [
+      "https://github.com/NVIDIA/skills/blob/04129ae32f6e67b5ef60a03920cc9ce7745193ef/plugins/nvidia-tao-toolkit/skills/tao-launch-workflow/SKILL.md#L231",
+      "https://github.com/NVIDIA/skills/blob/04129ae32f6e67b5ef60a03920cc9ce7745193ef/plugins/nvidia-tao-toolkit/skills/tao-finetune-cosmos-reason/scripts/cosmos_workflow.py"
+    ]
+  },
+  {
+    "source": "catalog check",
+    "code": "path-missing",
+    "subject": "tao-launch-workflow",
+    "message": "'scripts/check_tao_launch_preflight.py' (in 'scripts/check_tao_launch_preflight.py') names no file in the skill directory; add the file or fix the path",
+    "reported": "'scripts/check_tao_launch_preflight.py' (in 'scripts/check_tao_launch_preflight.py') names no file in the skill directory; add the file or fix the path",
+    "file": "plugins/nvidia-tao-toolkit/skills/tao-launch-workflow/SKILL.md",
+    "line": 354,
+    "location": "plugins/nvidia-tao-toolkit/skills/tao-launch-workflow/SKILL.md:354",
+    "verdict": "info",
+    "proof": "The TAO plugin README explicitly lists shared helpers and templates. plugins/nvidia-tao-toolkit/scripts/check_tao_launch_preflight.py is tracked in the full plugin. A standalone skill install needs its shared bank.",
+    "source_links": [
+      "https://github.com/NVIDIA/skills/blob/04129ae32f6e67b5ef60a03920cc9ce7745193ef/plugins/nvidia-tao-toolkit/skills/tao-launch-workflow/SKILL.md#L354",
+      "https://github.com/NVIDIA/skills/blob/04129ae32f6e67b5ef60a03920cc9ce7745193ef/plugins/nvidia-tao-toolkit/scripts/check_tao_launch_preflight.py",
+      "https://github.com/NVIDIA/skills/blob/04129ae32f6e67b5ef60a03920cc9ce7745193ef/plugins/nvidia-tao-toolkit/README.md#L18"
+    ]
+  },
+  {
+    "source": "catalog check",
+    "code": "path-missing",
+    "subject": "tao-list-capabilities",
+    "message": "'scripts/list_tao_capabilities.py' (in 'scripts/list_tao_capabilities.py') names no file in the skill directory; add the file or fix the path",
+    "reported": "'scripts/list_tao_capabilities.py' (in 'scripts/list_tao_capabilities.py') names no file in the skill directory; add the file or fix the path",
+    "file": "plugins/nvidia-tao-toolkit/skills/tao-list-capabilities/SKILL.md",
+    "line": 30,
+    "location": "plugins/nvidia-tao-toolkit/skills/tao-list-capabilities/SKILL.md:30",
+    "verdict": "info",
+    "proof": "The TAO plugin README explicitly lists shared helpers and templates. plugins/nvidia-tao-toolkit/scripts/list_tao_capabilities.py is tracked in the full plugin. A standalone skill install needs its shared bank.",
+    "source_links": [
+      "https://github.com/NVIDIA/skills/blob/04129ae32f6e67b5ef60a03920cc9ce7745193ef/plugins/nvidia-tao-toolkit/skills/tao-list-capabilities/SKILL.md#L30",
+      "https://github.com/NVIDIA/skills/blob/04129ae32f6e67b5ef60a03920cc9ce7745193ef/plugins/nvidia-tao-toolkit/scripts/list_tao_capabilities.py",
+      "https://github.com/NVIDIA/skills/blob/04129ae32f6e67b5ef60a03920cc9ce7745193ef/plugins/nvidia-tao-toolkit/README.md#L18"
+    ]
+  },
+  {
+    "source": "catalog check",
+    "code": "path-missing",
+    "subject": "tao-list-capabilities",
+    "message": "'scripts/list_tao_models.py' (in 'scripts/list_tao_models.py') names no file in the skill directory; add the file or fix the path",
+    "reported": "'scripts/list_tao_models.py' (in 'scripts/list_tao_models.py') names no file in the skill directory; add the file or fix the path",
+    "file": "plugins/nvidia-tao-toolkit/skills/tao-list-capabilities/SKILL.md",
+    "line": 31,
+    "location": "plugins/nvidia-tao-toolkit/skills/tao-list-capabilities/SKILL.md:31",
+    "verdict": "info",
+    "proof": "The TAO plugin README explicitly lists shared helpers and templates. plugins/nvidia-tao-toolkit/scripts/list_tao_models.py is tracked in the full plugin. A standalone skill install needs its shared bank.",
+    "source_links": [
+      "https://github.com/NVIDIA/skills/blob/04129ae32f6e67b5ef60a03920cc9ce7745193ef/plugins/nvidia-tao-toolkit/skills/tao-list-capabilities/SKILL.md#L31",
+      "https://github.com/NVIDIA/skills/blob/04129ae32f6e67b5ef60a03920cc9ce7745193ef/plugins/nvidia-tao-toolkit/scripts/list_tao_models.py",
+      "https://github.com/NVIDIA/skills/blob/04129ae32f6e67b5ef60a03920cc9ce7745193ef/plugins/nvidia-tao-toolkit/README.md#L18"
+    ]
+  },
+  {
+    "source": "catalog check",
+    "code": "path-missing",
+    "subject": "tao-port-huggingface-model",
+    "message": "'scripts/__init__.py' (in 'scripts/__init__.py') names no file in the skill directory; add the file or fix the path",
+    "reported": "'scripts/__init__.py' (in 'scripts/__init__.py') names no file in the skill directory; add the file or fix the path",
+    "file": "plugins/nvidia-tao-toolkit/skills/tao-port-huggingface-model/SKILL.md",
+    "line": 169,
+    "location": "plugins/nvidia-tao-toolkit/skills/tao-port-huggingface-model/SKILL.md:169",
+    "verdict": "false",
+    "proof": "The checklist describes a package being implemented in the target training repository. The warning to add scripts/__init__.py to this skill uses the wrong scope. The external release was not tested.",
+    "source_links": [
+      "https://github.com/NVIDIA/skills/blob/04129ae32f6e67b5ef60a03920cc9ce7745193ef/plugins/nvidia-tao-toolkit/skills/tao-port-huggingface-model/SKILL.md#L169"
+    ]
+  },
+  {
+    "source": "catalog check",
+    "code": "path-missing",
+    "subject": "tao-run-automl",
+    "message": "'scripts/check_tao_launch_preflight.py' (in 'scripts/check_tao_launch_preflight.py') names no file in the skill directory; add the file or fix the path",
+    "reported": "'scripts/check_tao_launch_preflight.py' (in 'scripts/check_tao_launch_preflight.py') names no file in the skill directory; add the file or fix the path",
+    "file": "plugins/nvidia-tao-toolkit/skills/tao-run-automl/SKILL.md",
+    "line": 199,
+    "location": "plugins/nvidia-tao-toolkit/skills/tao-run-automl/SKILL.md:199",
+    "verdict": "info",
+    "proof": "The TAO plugin README explicitly lists shared helpers and templates. plugins/nvidia-tao-toolkit/scripts/check_tao_launch_preflight.py is tracked in the full plugin. A standalone skill install needs its shared bank.",
+    "source_links": [
+      "https://github.com/NVIDIA/skills/blob/04129ae32f6e67b5ef60a03920cc9ce7745193ef/plugins/nvidia-tao-toolkit/skills/tao-run-automl/SKILL.md#L199",
+      "https://github.com/NVIDIA/skills/blob/04129ae32f6e67b5ef60a03920cc9ce7745193ef/plugins/nvidia-tao-toolkit/scripts/check_tao_launch_preflight.py",
+      "https://github.com/NVIDIA/skills/blob/04129ae32f6e67b5ef60a03920cc9ce7745193ef/plugins/nvidia-tao-toolkit/README.md#L18"
+    ]
+  },
+  {
+    "source": "catalog check",
+    "code": "path-missing",
+    "subject": "tao-run-deft-aoi",
+    "message": "'references/skill_info.yaml' (in 'references/skill_info.yaml') names no file in the skill directory; add the file or fix the path",
+    "reported": "'references/skill_info.yaml' (in 'references/skill_info.yaml') names no file in the skill directory; add the file or fix the path",
+    "file": "plugins/nvidia-tao-toolkit/skills/tao-run-deft-aoi/SKILL.md",
+    "line": 153,
+    "location": "plugins/nvidia-tao-toolkit/skills/tao-run-deft-aoi/SKILL.md:153",
+    "verdict": "false",
+    "proof": "The guide attributes this reference to the selected platform skill. An example of the matching layout is plugins/nvidia-tao-toolkit/skills/tao-run-on-kubernetes/references/skill_info.yaml; Dokimi resolved it in the referring skill.",
+    "source_links": [
+      "https://github.com/NVIDIA/skills/blob/04129ae32f6e67b5ef60a03920cc9ce7745193ef/plugins/nvidia-tao-toolkit/skills/tao-run-deft-aoi/SKILL.md#L153",
+      "https://github.com/NVIDIA/skills/blob/04129ae32f6e67b5ef60a03920cc9ce7745193ef/plugins/nvidia-tao-toolkit/skills/tao-run-on-kubernetes/references/skill_info.yaml"
+    ]
+  },
+  {
+    "source": "catalog check",
+    "code": "path-missing",
+    "subject": "tao-run-deft-aoi-cosmos3",
+    "message": "'scripts/resolve_tao_model.py' (in 'scripts/resolve_tao_model.py') names no file in the skill directory; add the file or fix the path",
+    "reported": "'scripts/resolve_tao_model.py' (in 'scripts/resolve_tao_model.py') names no file in the skill directory; add the file or fix the path",
+    "file": "plugins/nvidia-tao-toolkit/skills/tao-run-deft-aoi-cosmos3/SKILL.md",
+    "line": 40,
+    "location": "plugins/nvidia-tao-toolkit/skills/tao-run-deft-aoi-cosmos3/SKILL.md:40",
+    "verdict": "info",
+    "proof": "The TAO plugin README explicitly lists shared helpers and templates. plugins/nvidia-tao-toolkit/scripts/resolve_tao_model.py is tracked in the full plugin. A standalone skill install needs its shared bank.",
+    "source_links": [
+      "https://github.com/NVIDIA/skills/blob/04129ae32f6e67b5ef60a03920cc9ce7745193ef/plugins/nvidia-tao-toolkit/skills/tao-run-deft-aoi-cosmos3/SKILL.md#L40",
+      "https://github.com/NVIDIA/skills/blob/04129ae32f6e67b5ef60a03920cc9ce7745193ef/plugins/nvidia-tao-toolkit/scripts/resolve_tao_model.py",
+      "https://github.com/NVIDIA/skills/blob/04129ae32f6e67b5ef60a03920cc9ce7745193ef/plugins/nvidia-tao-toolkit/README.md#L18"
+    ]
+  },
+  {
+    "source": "catalog check",
+    "code": "path-missing",
+    "subject": "tao-run-deft-aoi-cosmos3",
+    "message": "'references/skill_info.yaml' (in 'references/skill_info.yaml') names no file in the skill directory; add the file or fix the path",
+    "reported": "'references/skill_info.yaml' (in 'references/skill_info.yaml') names no file in the skill directory; add the file or fix the path",
+    "file": "plugins/nvidia-tao-toolkit/skills/tao-run-deft-aoi-cosmos3/SKILL.md",
+    "line": 169,
+    "location": "plugins/nvidia-tao-toolkit/skills/tao-run-deft-aoi-cosmos3/SKILL.md:169",
+    "verdict": "false",
+    "proof": "The guide attributes this reference to the selected model. An example of the matching layout is plugins/nvidia-tao-toolkit/skills/tao-finetune-cosmos-reason/references/skill_info.yaml; Dokimi resolved it in the referring skill.",
+    "source_links": [
+      "https://github.com/NVIDIA/skills/blob/04129ae32f6e67b5ef60a03920cc9ce7745193ef/plugins/nvidia-tao-toolkit/skills/tao-run-deft-aoi-cosmos3/SKILL.md#L169",
+      "https://github.com/NVIDIA/skills/blob/04129ae32f6e67b5ef60a03920cc9ce7745193ef/plugins/nvidia-tao-toolkit/skills/tao-finetune-cosmos-reason/references/skill_info.yaml"
+    ]
+  },
+  {
+    "source": "catalog check",
+    "code": "path-missing",
+    "subject": "tao-run-deft-cr-its-mining",
+    "message": "'assets/default_nearest_neighbors.yaml' (in 'assets/default_nearest_neighbors.yaml') names no file in the skill directory; add the file or fix the path",
+    "reported": "'assets/default_nearest_neighbors.yaml' (in 'assets/default_nearest_neighbors.yaml') names no file in the skill directory; add the file or fix the path",
+    "file": "plugins/nvidia-tao-toolkit/skills/tao-run-deft-cr-its-mining/SKILL.md",
+    "line": 138,
+    "location": "plugins/nvidia-tao-toolkit/skills/tao-run-deft-cr-its-mining/SKILL.md:138",
+    "verdict": "false",
+    "proof": "The guide attributes this reference to the tao-mine-nearest-neighbors. An example of the matching layout is plugins/nvidia-tao-toolkit/skills/tao-mine-nearest-neighbors/assets/default_nearest_neighbors.yaml; Dokimi resolved it in the referring skill.",
+    "source_links": [
+      "https://github.com/NVIDIA/skills/blob/04129ae32f6e67b5ef60a03920cc9ce7745193ef/plugins/nvidia-tao-toolkit/skills/tao-run-deft-cr-its-mining/SKILL.md#L138",
+      "https://github.com/NVIDIA/skills/blob/04129ae32f6e67b5ef60a03920cc9ce7745193ef/plugins/nvidia-tao-toolkit/skills/tao-mine-nearest-neighbors/assets/default_nearest_neighbors.yaml"
+    ]
+  },
+  {
+    "source": "catalog check",
+    "code": "path-missing",
+    "subject": "tao-run-dinov3-ssl-deft",
+    "message": "'scripts/deft_container_handoff.py' (in 'scripts/deft_container_handoff.py') names no file in the skill directory; add the file or fix the path",
+    "reported": "'scripts/deft_container_handoff.py' (in 'scripts/deft_container_handoff.py') names no file in the skill directory; add the file or fix the path",
+    "file": "plugins/nvidia-tao-toolkit/skills/tao-run-dinov3-ssl-deft/SKILL.md",
+    "line": 45,
+    "location": "plugins/nvidia-tao-toolkit/skills/tao-run-dinov3-ssl-deft/SKILL.md:45",
+    "verdict": "unclear",
+    "proof": "The text refers to a repository-level helper, which is absent under the skill. The target deployment/source checkout was not established from this snapshot.",
+    "source_links": [
+      "https://github.com/NVIDIA/skills/blob/04129ae32f6e67b5ef60a03920cc9ce7745193ef/plugins/nvidia-tao-toolkit/skills/tao-run-dinov3-ssl-deft/SKILL.md#L45"
+    ]
+  },
+  {
+    "source": "catalog check",
+    "code": "path-missing",
+    "subject": "tao-run-inference-service",
+    "message": "'scripts/resolve_tao_image.py' (in 'scripts/resolve_tao_image.py') names no file in the skill directory; add the file or fix the path",
+    "reported": "'scripts/resolve_tao_image.py' (in 'scripts/resolve_tao_image.py') names no file in the skill directory; add the file or fix the path",
+    "file": "plugins/nvidia-tao-toolkit/skills/tao-run-inference-service/SKILL.md",
+    "line": 80,
+    "location": "plugins/nvidia-tao-toolkit/skills/tao-run-inference-service/SKILL.md:80",
+    "verdict": "info",
+    "proof": "The TAO plugin README explicitly lists shared helpers and templates. plugins/nvidia-tao-toolkit/scripts/resolve_tao_image.py is tracked in the full plugin. A standalone skill install needs its shared bank.",
+    "source_links": [
+      "https://github.com/NVIDIA/skills/blob/04129ae32f6e67b5ef60a03920cc9ce7745193ef/plugins/nvidia-tao-toolkit/skills/tao-run-inference-service/SKILL.md#L80",
+      "https://github.com/NVIDIA/skills/blob/04129ae32f6e67b5ef60a03920cc9ce7745193ef/plugins/nvidia-tao-toolkit/scripts/resolve_tao_image.py",
+      "https://github.com/NVIDIA/skills/blob/04129ae32f6e67b5ef60a03920cc9ce7745193ef/plugins/nvidia-tao-toolkit/README.md#L18"
+    ]
+  },
+  {
+    "source": "catalog check",
+    "code": "path-missing",
+    "subject": "tao-run-inference-service",
+    "message": "'scripts/resolve_versions_key.py' (in 'scripts/resolve_versions_key.py') names no file in the skill directory; add the file or fix the path",
+    "reported": "'scripts/resolve_versions_key.py' (in 'scripts/resolve_versions_key.py') names no file in the skill directory; add the file or fix the path",
+    "file": "plugins/nvidia-tao-toolkit/skills/tao-run-inference-service/SKILL.md",
+    "line": 81,
+    "location": "plugins/nvidia-tao-toolkit/skills/tao-run-inference-service/SKILL.md:81",
+    "verdict": "info",
+    "proof": "The TAO plugin README explicitly lists shared helpers and templates. plugins/nvidia-tao-toolkit/scripts/resolve_versions_key.py is tracked in the full plugin. A standalone skill install needs its shared bank.",
+    "source_links": [
+      "https://github.com/NVIDIA/skills/blob/04129ae32f6e67b5ef60a03920cc9ce7745193ef/plugins/nvidia-tao-toolkit/skills/tao-run-inference-service/SKILL.md#L81",
+      "https://github.com/NVIDIA/skills/blob/04129ae32f6e67b5ef60a03920cc9ce7745193ef/plugins/nvidia-tao-toolkit/scripts/resolve_versions_key.py",
+      "https://github.com/NVIDIA/skills/blob/04129ae32f6e67b5ef60a03920cc9ce7745193ef/plugins/nvidia-tao-toolkit/README.md#L18"
+    ]
+  },
+  {
+    "source": "catalog check",
+    "code": "path-missing",
+    "subject": "tao-run-on-kubernetes",
+    "message": "'templates/k8s/single-pod-job.yaml.tmpl' (in 'templates/k8s/single-pod-job.yaml.tmpl') names no file in the skill directory; add the file or fix the path",
+    "reported": "'templates/k8s/single-pod-job.yaml.tmpl' (in 'templates/k8s/single-pod-job.yaml.tmpl') names no file in the skill directory; add the file or fix the path",
+    "file": "plugins/nvidia-tao-toolkit/skills/tao-run-on-kubernetes/SKILL.md",
+    "line": 147,
+    "location": "plugins/nvidia-tao-toolkit/skills/tao-run-on-kubernetes/SKILL.md:147",
+    "verdict": "info",
+    "proof": "The TAO plugin README explicitly lists shared helpers and templates. plugins/nvidia-tao-toolkit/templates/k8s/single-pod-job.yaml.tmpl is tracked in the full plugin. A standalone skill install needs its shared bank.",
+    "source_links": [
+      "https://github.com/NVIDIA/skills/blob/04129ae32f6e67b5ef60a03920cc9ce7745193ef/plugins/nvidia-tao-toolkit/skills/tao-run-on-kubernetes/SKILL.md#L147",
+      "https://github.com/NVIDIA/skills/blob/04129ae32f6e67b5ef60a03920cc9ce7745193ef/plugins/nvidia-tao-toolkit/templates/k8s/single-pod-job.yaml.tmpl",
+      "https://github.com/NVIDIA/skills/blob/04129ae32f6e67b5ef60a03920cc9ce7745193ef/plugins/nvidia-tao-toolkit/README.md#L18"
+    ]
+  },
+  {
+    "source": "catalog check",
+    "code": "path-missing",
+    "subject": "tao-run-on-kubernetes",
+    "message": "'templates/k8s/indexed-job.yaml.tmpl' (in 'templates/k8s/indexed-job.yaml.tmpl') names no file in the skill directory; add the file or fix the path",
+    "reported": "'templates/k8s/indexed-job.yaml.tmpl' (in 'templates/k8s/indexed-job.yaml.tmpl') names no file in the skill directory; add the file or fix the path",
+    "file": "plugins/nvidia-tao-toolkit/skills/tao-run-on-kubernetes/SKILL.md",
+    "line": 197,
+    "location": "plugins/nvidia-tao-toolkit/skills/tao-run-on-kubernetes/SKILL.md:197",
+    "verdict": "info",
+    "proof": "The TAO plugin README explicitly lists shared helpers and templates. plugins/nvidia-tao-toolkit/templates/k8s/indexed-job.yaml.tmpl is tracked in the full plugin. A standalone skill install needs its shared bank.",
+    "source_links": [
+      "https://github.com/NVIDIA/skills/blob/04129ae32f6e67b5ef60a03920cc9ce7745193ef/plugins/nvidia-tao-toolkit/skills/tao-run-on-kubernetes/SKILL.md#L197",
+      "https://github.com/NVIDIA/skills/blob/04129ae32f6e67b5ef60a03920cc9ce7745193ef/plugins/nvidia-tao-toolkit/templates/k8s/indexed-job.yaml.tmpl",
+      "https://github.com/NVIDIA/skills/blob/04129ae32f6e67b5ef60a03920cc9ce7745193ef/plugins/nvidia-tao-toolkit/README.md#L18"
+    ]
+  },
+  {
+    "source": "catalog check",
+    "code": "path-missing",
+    "subject": "tao-run-on-slurm",
+    "message": "'templates/slurm/singlenode.sbatch.tmpl' (in 'templates/slurm/singlenode.sbatch.tmpl') names no file in the skill directory; add the file or fix the path",
+    "reported": "'templates/slurm/singlenode.sbatch.tmpl' (in 'templates/slurm/singlenode.sbatch.tmpl') names no file in the skill directory; add the file or fix the path",
+    "file": "plugins/nvidia-tao-toolkit/skills/tao-run-on-slurm/SKILL.md",
+    "line": 108,
+    "location": "plugins/nvidia-tao-toolkit/skills/tao-run-on-slurm/SKILL.md:108",
+    "verdict": "info",
+    "proof": "The TAO plugin README explicitly lists shared helpers and templates. plugins/nvidia-tao-toolkit/templates/slurm/singlenode.sbatch.tmpl is tracked in the full plugin. A standalone skill install needs its shared bank.",
+    "source_links": [
+      "https://github.com/NVIDIA/skills/blob/04129ae32f6e67b5ef60a03920cc9ce7745193ef/plugins/nvidia-tao-toolkit/skills/tao-run-on-slurm/SKILL.md#L108",
+      "https://github.com/NVIDIA/skills/blob/04129ae32f6e67b5ef60a03920cc9ce7745193ef/plugins/nvidia-tao-toolkit/templates/slurm/singlenode.sbatch.tmpl",
+      "https://github.com/NVIDIA/skills/blob/04129ae32f6e67b5ef60a03920cc9ce7745193ef/plugins/nvidia-tao-toolkit/README.md#L18"
+    ]
+  },
+  {
+    "source": "catalog check",
+    "code": "path-missing",
+    "subject": "tao-run-on-slurm",
+    "message": "'templates/slurm/multinode.sbatch.tmpl' (in 'templates/slurm/multinode.sbatch.tmpl') names no file in the skill directory; add the file or fix the path",
+    "reported": "'templates/slurm/multinode.sbatch.tmpl' (in 'templates/slurm/multinode.sbatch.tmpl') names no file in the skill directory; add the file or fix the path",
+    "file": "plugins/nvidia-tao-toolkit/skills/tao-run-on-slurm/SKILL.md",
+    "line": 166,
+    "location": "plugins/nvidia-tao-toolkit/skills/tao-run-on-slurm/SKILL.md:166",
+    "verdict": "info",
+    "proof": "The TAO plugin README explicitly lists shared helpers and templates. plugins/nvidia-tao-toolkit/templates/slurm/multinode.sbatch.tmpl is tracked in the full plugin. A standalone skill install needs its shared bank.",
+    "source_links": [
+      "https://github.com/NVIDIA/skills/blob/04129ae32f6e67b5ef60a03920cc9ce7745193ef/plugins/nvidia-tao-toolkit/skills/tao-run-on-slurm/SKILL.md#L166",
+      "https://github.com/NVIDIA/skills/blob/04129ae32f6e67b5ef60a03920cc9ce7745193ef/plugins/nvidia-tao-toolkit/templates/slurm/multinode.sbatch.tmpl",
+      "https://github.com/NVIDIA/skills/blob/04129ae32f6e67b5ef60a03920cc9ce7745193ef/plugins/nvidia-tao-toolkit/README.md#L18"
+    ]
+  },
+  {
+    "source": "catalog check",
+    "code": "path-missing",
+    "subject": "tao-run-on-slurm",
+    "message": "'scripts/nccl_allreduce_probe.py' (in 'scripts/nccl_allreduce_probe.py') names no file in the skill directory; add the file or fix the path",
+    "reported": "'scripts/nccl_allreduce_probe.py' (in 'scripts/nccl_allreduce_probe.py') names no file in the skill directory; add the file or fix the path",
+    "file": "plugins/nvidia-tao-toolkit/skills/tao-run-on-slurm/SKILL.md",
+    "line": 171,
+    "location": "plugins/nvidia-tao-toolkit/skills/tao-run-on-slurm/SKILL.md:171",
+    "verdict": "info",
+    "proof": "The TAO plugin README explicitly lists shared helpers and templates. plugins/nvidia-tao-toolkit/scripts/nccl_allreduce_probe.py is tracked in the full plugin. A standalone skill install needs its shared bank.",
+    "source_links": [
+      "https://github.com/NVIDIA/skills/blob/04129ae32f6e67b5ef60a03920cc9ce7745193ef/plugins/nvidia-tao-toolkit/skills/tao-run-on-slurm/SKILL.md#L171",
+      "https://github.com/NVIDIA/skills/blob/04129ae32f6e67b5ef60a03920cc9ce7745193ef/plugins/nvidia-tao-toolkit/scripts/nccl_allreduce_probe.py",
+      "https://github.com/NVIDIA/skills/blob/04129ae32f6e67b5ef60a03920cc9ce7745193ef/plugins/nvidia-tao-toolkit/README.md#L18"
+    ]
+  },
+  {
+    "source": "catalog check",
+    "code": "path-missing",
+    "subject": "tao-setup",
+    "message": "'references/skill_info.yaml' (in 'references/skill_info.yaml') names no file in the skill directory; add the file or fix the path",
+    "reported": "'references/skill_info.yaml' (in 'references/skill_info.yaml') names no file in the skill directory; add the file or fix the path",
+    "file": "plugins/nvidia-tao-toolkit/skills/tao-setup/SKILL.md",
+    "line": 93,
+    "location": "plugins/nvidia-tao-toolkit/skills/tao-setup/SKILL.md:93",
+    "verdict": "false",
+    "proof": "The guide attributes this reference to the selected model. An example of the matching layout is plugins/nvidia-tao-toolkit/skills/tao-analyze-detection-kpi/references/skill_info.yaml; Dokimi resolved it in the referring skill.",
+    "source_links": [
+      "https://github.com/NVIDIA/skills/blob/04129ae32f6e67b5ef60a03920cc9ce7745193ef/plugins/nvidia-tao-toolkit/skills/tao-setup/SKILL.md#L93",
+      "https://github.com/NVIDIA/skills/blob/04129ae32f6e67b5ef60a03920cc9ce7745193ef/plugins/nvidia-tao-toolkit/skills/tao-analyze-detection-kpi/references/skill_info.yaml"
+    ]
+  },
+  {
+    "source": "catalog check",
+    "code": "path-missing",
+    "subject": "tao-setup",
+    "message": "'scripts/tao_job_record.py' (in 'scripts/tao_job_record.py open') names no file in the skill directory; add the file or fix the path",
+    "reported": "'scripts/tao_job_record.py' (in 'scripts/tao_job_record.py open') names no file in the skill directory; add the file or fix the path",
+    "file": "plugins/nvidia-tao-toolkit/skills/tao-setup/SKILL.md",
+    "line": 154,
+    "location": "plugins/nvidia-tao-toolkit/skills/tao-setup/SKILL.md:154",
+    "verdict": "info",
+    "proof": "The TAO plugin README explicitly lists shared helpers and templates. plugins/nvidia-tao-toolkit/scripts/tao_job_record.py is tracked in the full plugin. A standalone skill install needs its shared bank.",
+    "source_links": [
+      "https://github.com/NVIDIA/skills/blob/04129ae32f6e67b5ef60a03920cc9ce7745193ef/plugins/nvidia-tao-toolkit/skills/tao-setup/SKILL.md#L154",
+      "https://github.com/NVIDIA/skills/blob/04129ae32f6e67b5ef60a03920cc9ce7745193ef/plugins/nvidia-tao-toolkit/scripts/tao_job_record.py",
+      "https://github.com/NVIDIA/skills/blob/04129ae32f6e67b5ef60a03920cc9ce7745193ef/plugins/nvidia-tao-toolkit/README.md#L18"
+    ]
+  },
+  {
+    "source": "catalog check",
+    "code": "path-missing",
+    "subject": "tao-setup",
+    "message": "'scripts/nccl_allreduce_probe.py' (in 'scripts/nccl_allreduce_probe.py') names no file in the skill directory; add the file or fix the path",
+    "reported": "'scripts/nccl_allreduce_probe.py' (in 'scripts/nccl_allreduce_probe.py') names no file in the skill directory; add the file or fix the path",
+    "file": "plugins/nvidia-tao-toolkit/skills/tao-setup/SKILL.md",
+    "line": 178,
+    "location": "plugins/nvidia-tao-toolkit/skills/tao-setup/SKILL.md:178",
+    "verdict": "info",
+    "proof": "The TAO plugin README explicitly lists shared helpers and templates. plugins/nvidia-tao-toolkit/scripts/nccl_allreduce_probe.py is tracked in the full plugin. A standalone skill install needs its shared bank.",
+    "source_links": [
+      "https://github.com/NVIDIA/skills/blob/04129ae32f6e67b5ef60a03920cc9ce7745193ef/plugins/nvidia-tao-toolkit/skills/tao-setup/SKILL.md#L178",
+      "https://github.com/NVIDIA/skills/blob/04129ae32f6e67b5ef60a03920cc9ce7745193ef/plugins/nvidia-tao-toolkit/scripts/nccl_allreduce_probe.py",
+      "https://github.com/NVIDIA/skills/blob/04129ae32f6e67b5ef60a03920cc9ce7745193ef/plugins/nvidia-tao-toolkit/README.md#L18"
+    ]
+  },
+  {
+    "source": "catalog check",
+    "code": "path-missing",
+    "subject": "tao-train-single-step",
+    "message": "'scripts/list_tao_models.py' (in 'scripts/list_tao_models.py --scope automl --format json') names no file in the skill directory; add the file or fix the path",
+    "reported": "'scripts/list_tao_models.py' (in 'scripts/list_tao_models.py --scope automl --format json') names no file in the skill directory; add the file or fix the path",
+    "file": "plugins/nvidia-tao-toolkit/skills/tao-train-single-step/SKILL.md",
+    "line": 65,
+    "location": "plugins/nvidia-tao-toolkit/skills/tao-train-single-step/SKILL.md:65",
+    "verdict": "info",
+    "proof": "The TAO plugin README explicitly lists shared helpers and templates. plugins/nvidia-tao-toolkit/scripts/list_tao_models.py is tracked in the full plugin. A standalone skill install needs its shared bank.",
+    "source_links": [
+      "https://github.com/NVIDIA/skills/blob/04129ae32f6e67b5ef60a03920cc9ce7745193ef/plugins/nvidia-tao-toolkit/skills/tao-train-single-step/SKILL.md#L65",
+      "https://github.com/NVIDIA/skills/blob/04129ae32f6e67b5ef60a03920cc9ce7745193ef/plugins/nvidia-tao-toolkit/scripts/list_tao_models.py",
+      "https://github.com/NVIDIA/skills/blob/04129ae32f6e67b5ef60a03920cc9ce7745193ef/plugins/nvidia-tao-toolkit/README.md#L18"
+    ]
+  },
+  {
+    "source": "catalog check",
+    "code": "path-missing",
+    "subject": "tao-train-single-step",
+    "message": "'scripts/resolve_tao_image.py' (in 'scripts/resolve_tao_image.py --model <network> --action train --format text') names no file in the skill directory; add the file or fix the path",
+    "reported": "'scripts/resolve_tao_image.py' (in 'scripts/resolve_tao_image.py --model <network> --action train --format text') names no file in the skill directory; add the file or fix the path",
+    "file": "plugins/nvidia-tao-toolkit/skills/tao-train-single-step/SKILL.md",
+    "line": 76,
+    "location": "plugins/nvidia-tao-toolkit/skills/tao-train-single-step/SKILL.md:76",
+    "verdict": "info",
+    "proof": "The TAO plugin README explicitly lists shared helpers and templates. plugins/nvidia-tao-toolkit/scripts/resolve_tao_image.py is tracked in the full plugin. A standalone skill install needs its shared bank.",
+    "source_links": [
+      "https://github.com/NVIDIA/skills/blob/04129ae32f6e67b5ef60a03920cc9ce7745193ef/plugins/nvidia-tao-toolkit/skills/tao-train-single-step/SKILL.md#L76",
+      "https://github.com/NVIDIA/skills/blob/04129ae32f6e67b5ef60a03920cc9ce7745193ef/plugins/nvidia-tao-toolkit/scripts/resolve_tao_image.py",
+      "https://github.com/NVIDIA/skills/blob/04129ae32f6e67b5ef60a03920cc9ce7745193ef/plugins/nvidia-tao-toolkit/README.md#L18"
+    ]
+  },
+  {
+    "source": "catalog check",
+    "code": "path-missing",
+    "subject": "amc-run-sample-calibration",
+    "message": "'assets/sdg_08_2_sample_data_010926.zip' (in 'assets/sdg_08_2_sample_data_010926.zip') names no file in the skill directory; add the file or fix the path",
+    "reported": "'assets/sdg_08_2_sample_data_010926.zip' (in 'assets/sdg_08_2_sample_data_010926.zip') names no file in the skill directory; add the file or fix the path",
+    "file": "skills/amc-run-sample-calibration/SKILL.md",
+    "line": 29,
+    "location": "skills/amc-run-sample-calibration/SKILL.md:29",
+    "verdict": "false",
+    "proof": "Lines 84\u201388 explicitly check the external auto-magic-calib checkout before looking up this archive. The warning to add assets/sdg_08_2_sample_data_010926.zip to this skill uses the wrong scope. The external release was not tested.",
+    "source_links": [
+      "https://github.com/NVIDIA/skills/blob/04129ae32f6e67b5ef60a03920cc9ce7745193ef/skills/amc-run-sample-calibration/SKILL.md#L29"
+    ]
+  },
+  {
+    "source": "catalog check",
+    "code": "path-missing",
+    "subject": "make-data-pipeline",
+    "message": "'examples/folding/run_demo.py' (in 'examples/folding/run_demo.py') names no file in the skill directory; add the file or fix the path",
+    "reported": "'examples/folding/run_demo.py' (in 'examples/folding/run_demo.py') names no file in the skill directory; add the file or fix the path",
+    "file": "skills/bioir-make-data-pipeline/SKILL.md",
+    "line": 42,
+    "location": "skills/bioir-make-data-pipeline/SKILL.md:42",
+    "verdict": "false",
+    "proof": "The sentence attributes the command to a separate port guide, as a counterexample to the requested validation. The warning to add examples/folding/run_demo.py to this skill uses the wrong scope. The external release was not tested.",
+    "source_links": [
+      "https://github.com/NVIDIA/skills/blob/04129ae32f6e67b5ef60a03920cc9ce7745193ef/skills/bioir-make-data-pipeline/SKILL.md#L42"
+    ]
+  },
+  {
+    "source": "catalog check",
+    "code": "path-missing",
+    "subject": "codonfm-setup",
+    "message": "'scripts/codon_optimize.py' (in 'scripts/codon_optimize.py') names no file in the skill directory; add the file or fix the path",
+    "reported": "'scripts/codon_optimize.py' (in 'scripts/codon_optimize.py') names no file in the skill directory; add the file or fix the path",
+    "file": "skills/bionemo-codonfm-setup/SKILL.md",
+    "line": 254,
+    "location": "skills/bionemo-codonfm-setup/SKILL.md:254",
+    "verdict": "false",
+    "proof": "The file appears in an explicit list of unsupported features. The warning to add scripts/codon_optimize.py to this skill uses the wrong scope. The external release was not tested.",
+    "source_links": [
+      "https://github.com/NVIDIA/skills/blob/04129ae32f6e67b5ef60a03920cc9ce7745193ef/skills/bionemo-codonfm-setup/SKILL.md#L254"
+    ]
+  },
+  {
+    "source": "catalog check",
+    "code": "path-missing",
+    "subject": "cdf-anomalygen",
+    "message": "'scripts/download_checkpoints.sh' (in 'scripts/download_checkpoints.sh') names no file in the skill directory; add the file or fix the path",
+    "reported": "'scripts/download_checkpoints.sh' (in 'scripts/download_checkpoints.sh') names no file in the skill directory; add the file or fix the path",
+    "file": "skills/cdf-anomalygen/SKILL.md",
+    "line": 64,
+    "location": "skills/cdf-anomalygen/SKILL.md:64",
+    "verdict": "false",
+    "proof": "The troubleshooting commands run from the product repository root (line 31). The warning to add scripts/download_checkpoints.sh to this skill uses the wrong scope. The external release was not tested.",
+    "source_links": [
+      "https://github.com/NVIDIA/skills/blob/04129ae32f6e67b5ef60a03920cc9ce7745193ef/skills/cdf-anomalygen/SKILL.md#L64"
+    ]
+  },
+  {
+    "source": "catalog check",
+    "code": "path-missing",
+    "subject": "cdf-anomalygen",
+    "message": "'scripts/env_setup.sh' (in 'bash scripts/env_setup.sh') names no file in the skill directory; add the file or fix the path",
+    "reported": "'scripts/env_setup.sh' (in 'bash scripts/env_setup.sh') names no file in the skill directory; add the file or fix the path",
+    "file": "skills/cdf-anomalygen/SKILL.md",
+    "line": 65,
+    "location": "skills/cdf-anomalygen/SKILL.md:65",
+    "verdict": "false",
+    "proof": "The troubleshooting commands run from the product repository root (line 31). The warning to add scripts/env_setup.sh to this skill uses the wrong scope. The external release was not tested.",
+    "source_links": [
+      "https://github.com/NVIDIA/skills/blob/04129ae32f6e67b5ef60a03920cc9ce7745193ef/skills/cdf-anomalygen/SKILL.md#L65"
+    ]
+  },
+  {
+    "source": "catalog check",
+    "code": "path-missing",
+    "subject": "cdf-anomalygen",
+    "message": "'scripts/agentic_mask_generation_serving/endpoints.example.yaml' (in 'scripts/agentic_mask_generation_serving/endpoints.example.yaml') names no file in the skill directory; add the file or fix the path",
+    "reported": "'scripts/agentic_mask_generation_serving/endpoints.example.yaml' (in 'scripts/agentic_mask_generation_serving/endpoints.example.yaml') names no file in the skill directory; add the file or fix the path",
+    "file": "skills/cdf-anomalygen/SKILL.md",
+    "line": 71,
+    "location": "skills/cdf-anomalygen/SKILL.md:71",
+    "verdict": "false",
+    "proof": "The guide distinguishes the example in the product checkout from the user-owned configuration. The warning to add scripts/agentic_mask_generation_serving/endpoints.example.yaml to this skill uses the wrong scope. The external release was not tested.",
+    "source_links": [
+      "https://github.com/NVIDIA/skills/blob/04129ae32f6e67b5ef60a03920cc9ce7745193ef/skills/cdf-anomalygen/SKILL.md#L71"
+    ]
+  },
+  {
+    "source": "catalog check",
+    "code": "path-missing",
+    "subject": "deepstream-generate-pipeline",
+    "message": "'scripts/demo.sh' (in 'scripts/demo.sh') names no file in the skill directory; add the file or fix the path",
+    "reported": "'scripts/demo.sh' (in 'scripts/demo.sh') names no file in the skill directory; add the file or fix the path",
+    "file": "skills/deepstream-generate-pipeline/SKILL.md",
+    "line": 214,
+    "location": "skills/deepstream-generate-pipeline/SKILL.md:214",
+    "verdict": "false",
+    "proof": "This is an example of a user-selected output filename. The warning to add scripts/demo.sh to this skill uses the wrong scope. The external release was not tested.",
+    "source_links": [
+      "https://github.com/NVIDIA/skills/blob/04129ae32f6e67b5ef60a03920cc9ce7745193ef/skills/deepstream-generate-pipeline/SKILL.md#L214"
+    ]
+  },
+  {
+    "source": "catalog check",
+    "code": "path-missing",
+    "subject": "digital-health-clinical-asr-eval",
+    "message": "'references/manifest-schema.md' (in 'references/manifest-schema.md') names no file in the skill directory; add the file or fix the path",
+    "reported": "'references/manifest-schema.md' (in 'references/manifest-schema.md') names no file in the skill directory; add the file or fix the path",
+    "file": "skills/digital-health-clinical-asr-eval/SKILL.md",
+    "line": 97,
+    "location": "skills/digital-health-clinical-asr-eval/SKILL.md:97",
+    "verdict": "false",
+    "proof": "The guide attributes this reference to the digital-health-clinical-asr-build. An example of the matching layout is skills/digital-health-clinical-asr-build/references/manifest-schema.md; Dokimi resolved it in the referring skill.",
+    "source_links": [
+      "https://github.com/NVIDIA/skills/blob/04129ae32f6e67b5ef60a03920cc9ce7745193ef/skills/digital-health-clinical-asr-eval/SKILL.md#L97",
+      "https://github.com/NVIDIA/skills/blob/04129ae32f6e67b5ef60a03920cc9ce7745193ef/skills/digital-health-clinical-asr-build/references/manifest-schema.md"
+    ]
+  },
+  {
+    "source": "catalog check",
+    "code": "path-missing",
+    "subject": "digital-health-clinical-asr-setup",
+    "message": "'references/pronunciation-pipeline.md' (in 'references/pronunciation-pipeline.md') names no file in the skill directory; add the file or fix the path",
+    "reported": "'references/pronunciation-pipeline.md' (in 'references/pronunciation-pipeline.md') names no file in the skill directory; add the file or fix the path",
+    "file": "skills/digital-health-clinical-asr-setup/SKILL.md",
+    "line": 213,
+    "location": "skills/digital-health-clinical-asr-setup/SKILL.md:213",
+    "verdict": "false",
+    "proof": "The guide attributes this reference to the digital-health-clinical-asr-build. An example of the matching layout is skills/digital-health-clinical-asr-build/references/pronunciation-pipeline.md; Dokimi resolved it in the referring skill.",
+    "source_links": [
+      "https://github.com/NVIDIA/skills/blob/04129ae32f6e67b5ef60a03920cc9ce7745193ef/skills/digital-health-clinical-asr-setup/SKILL.md#L213",
+      "https://github.com/NVIDIA/skills/blob/04129ae32f6e67b5ef60a03920cc9ce7745193ef/skills/digital-health-clinical-asr-build/references/pronunciation-pipeline.md"
+    ]
+  },
+  {
+    "source": "catalog check",
+    "code": "path-missing",
+    "subject": "dynamo-recipe-runner",
+    "message": "'scripts/check_router_health.py' (in 'scripts/check_router_health.py') names no file in the skill directory; add the file or fix the path",
+    "reported": "'scripts/check_router_health.py' (in 'scripts/check_router_health.py') names no file in the skill directory; add the file or fix the path",
+    "file": "skills/dynamo-recipe-runner/SKILL.md",
+    "line": 140,
+    "location": "skills/dynamo-recipe-runner/SKILL.md:140",
+    "verdict": "false",
+    "proof": "The guide attributes this reference to the dynamo-router-starter. An example of the matching layout is skills/dynamo-router-starter/scripts/check_router_health.py; Dokimi resolved it in the referring skill.",
+    "source_links": [
+      "https://github.com/NVIDIA/skills/blob/04129ae32f6e67b5ef60a03920cc9ce7745193ef/skills/dynamo-recipe-runner/SKILL.md#L140",
+      "https://github.com/NVIDIA/skills/blob/04129ae32f6e67b5ef60a03920cc9ce7745193ef/skills/dynamo-router-starter/scripts/check_router_health.py"
+    ]
+  },
+  {
+    "source": "catalog check",
+    "code": "path-missing",
+    "subject": "fastgen-setup",
+    "message": "'scripts/download_data.py' (in 'scripts/download_data.py') names no file in the skill directory; add the file or fix the path",
+    "reported": "'scripts/download_data.py' (in 'scripts/download_data.py') names no file in the skill directory; add the file or fix the path",
+    "file": "skills/fastgen-setup/SKILL.md",
+    "line": 39,
+    "location": "skills/fastgen-setup/SKILL.md:39",
+    "verdict": "false",
+    "proof": "The data downloader is part of a selected FastGen checkout. The skill describes setting up that project. The warning to add scripts/download_data.py to this skill uses the wrong scope. The external release was not tested.",
+    "source_links": [
+      "https://github.com/NVIDIA/skills/blob/04129ae32f6e67b5ef60a03920cc9ce7745193ef/skills/fastgen-setup/SKILL.md#L39"
+    ]
+  },
+  {
+    "source": "catalog check",
+    "code": "path-missing",
+    "subject": "holoscan-install-wheel",
+    "message": "'examples/first_pipeline/python/first_pipeline.py' (in 'examples/first_pipeline/python/first_pipeline.py') names no file in the skill directory; add the file or fix the path",
+    "reported": "'examples/first_pipeline/python/first_pipeline.py' (in 'examples/first_pipeline/python/first_pipeline.py') names no file in the skill directory; add the file or fix the path",
+    "file": "skills/holoscan-install-wheel/SKILL.md",
+    "line": 89,
+    "location": "skills/holoscan-install-wheel/SKILL.md:89",
+    "verdict": "false",
+    "proof": "The guide instructs the reader to obtain the file from the matching SDK release or source. The warning to add examples/first_pipeline/python/first_pipeline.py to this skill uses the wrong scope. The external release was not tested.",
+    "source_links": [
+      "https://github.com/NVIDIA/skills/blob/04129ae32f6e67b5ef60a03920cc9ce7745193ef/skills/holoscan-install-wheel/SKILL.md#L89"
+    ]
+  },
+  {
+    "source": "catalog check",
+    "code": "path-missing",
+    "subject": "hsb-flash",
+    "message": "'scripts/manifest.yaml' (in 'hololink --force program scripts/manifest.yaml --accept-eula') names no file in the skill directory; add the file or fix the path",
+    "reported": "'scripts/manifest.yaml' (in 'hololink --force program scripts/manifest.yaml --accept-eula') names no file in the skill directory; add the file or fix the path",
+    "file": "skills/hsb-flash/SKILL.md",
+    "line": 63,
+    "location": "skills/hsb-flash/SKILL.md:63",
+    "verdict": "false",
+    "proof": "The manifest belongs to the selected HSB release checkout; line 93 distinguishes a development checkout. The warning to add scripts/manifest.yaml to this skill uses the wrong scope. The external release was not tested.",
+    "source_links": [
+      "https://github.com/NVIDIA/skills/blob/04129ae32f6e67b5ef60a03920cc9ce7745193ef/skills/hsb-flash/SKILL.md#L63"
+    ]
+  },
+  {
+    "source": "catalog check",
+    "code": "path-missing",
+    "subject": "i4h-workflow-create",
+    "message": "'scripts/create_blank_environment.py' (in './scripts/create_blank_environment.py') names no file in the skill directory; add the file or fix the path",
+    "reported": "'scripts/create_blank_environment.py' (in './scripts/create_blank_environment.py') names no file in the skill directory; add the file or fix the path",
+    "file": "skills/i4h-workflow-create/SKILL.md",
+    "line": 56,
+    "location": "skills/i4h-workflow-create/SKILL.md:56",
+    "verdict": "false",
+    "proof": "Step 1 requires resolving the I4H workflows checkout before calling its generation tool. The warning to add scripts/create_blank_environment.py to this skill uses the wrong scope. The external release was not tested.",
+    "source_links": [
+      "https://github.com/NVIDIA/skills/blob/04129ae32f6e67b5ef60a03920cc9ce7745193ef/skills/i4h-workflow-create/SKILL.md#L56"
+    ]
+  },
+  {
+    "source": "catalog check",
+    "code": "path-missing",
+    "subject": "isaac-mission-control-showcase",
+    "message": "'scripts/run.py' (in 'scripts/run.py') names no file in the skill directory; add the file or fix the path",
+    "reported": "'scripts/run.py' (in 'scripts/run.py') names no file in the skill directory; add the file or fix the path",
+    "file": "skills/isaac-mission-control-showcase/SKILL.md",
+    "line": 199,
+    "location": "skills/isaac-mission-control-showcase/SKILL.md:199",
+    "verdict": "false",
+    "proof": "The table gives the reference directory and the script in separate cells. Together they resolve to skills/isaac-mission-control-showcase/references/bring-up-cloud-stack/scripts/run.py.",
+    "source_links": [
+      "https://github.com/NVIDIA/skills/blob/04129ae32f6e67b5ef60a03920cc9ce7745193ef/skills/isaac-mission-control-showcase/SKILL.md#L199",
+      "https://github.com/NVIDIA/skills/blob/04129ae32f6e67b5ef60a03920cc9ce7745193ef/skills/isaac-mission-control-showcase/references/bring-up-cloud-stack/scripts/run.py"
+    ]
+  },
+  {
+    "source": "catalog check",
+    "code": "path-missing",
+    "subject": "nemo-mbridge-mlm-bridge-training",
+    "message": "'scripts/training/run_recipe.py' (in 'scripts/training/run_recipe.py') names no file in the skill directory; add the file or fix the path",
+    "reported": "'scripts/training/run_recipe.py' (in 'scripts/training/run_recipe.py') names no file in the skill directory; add the file or fix the path",
+    "file": "skills/nemo-mbridge-mlm-bridge-training/SKILL.md",
+    "line": 19,
+    "location": "skills/nemo-mbridge-mlm-bridge-training/SKILL.md:19",
+    "verdict": "false",
+    "proof": "The guide identifies this as a source path within the Megatron Bridge project. The catalog resolver checked the documentation bundle instead. The warning to add scripts/training/run_recipe.py to this skill uses the wrong scope. The external release was not tested.",
+    "source_links": [
+      "https://github.com/NVIDIA/skills/blob/04129ae32f6e67b5ef60a03920cc9ce7745193ef/skills/nemo-mbridge-mlm-bridge-training/SKILL.md#L19"
+    ]
+  },
+  {
+    "source": "catalog check",
+    "code": "path-missing",
+    "subject": "nemo-mbridge-multi-node-slurm",
+    "message": "'examples/models/glm/glm_45v/slurm_sft.sh' (in 'examples/models/glm/glm_45v/slurm_sft.sh') names no file in the skill directory; add the file or fix the path",
+    "reported": "'examples/models/glm/glm_45v/slurm_sft.sh' (in 'examples/models/glm/glm_45v/slurm_sft.sh') names no file in the skill directory; add the file or fix the path",
+    "file": "skills/nemo-mbridge-multi-node-slurm/SKILL.md",
+    "line": 79,
+    "location": "skills/nemo-mbridge-multi-node-slurm/SKILL.md:79",
+    "verdict": "false",
+    "proof": "The guide identifies this as a source path within the Megatron Bridge project. The catalog resolver checked the documentation bundle instead. The warning to add examples/models/glm/glm_45v/slurm_sft.sh to this skill uses the wrong scope. The external release was not tested.",
+    "source_links": [
+      "https://github.com/NVIDIA/skills/blob/04129ae32f6e67b5ef60a03920cc9ce7745193ef/skills/nemo-mbridge-multi-node-slurm/SKILL.md#L79"
+    ]
+  },
+  {
+    "source": "catalog check",
+    "code": "path-missing",
+    "subject": "nemo-mbridge-multi-node-slurm",
+    "message": "'examples/models/minimax/minimax_m2/slurm_conversion.sh' (in 'examples/models/minimax/minimax_m2/slurm_conversion.sh') names no file in the skill directory; add the file or fix the path",
+    "reported": "'examples/models/minimax/minimax_m2/slurm_conversion.sh' (in 'examples/models/minimax/minimax_m2/slurm_conversion.sh') names no file in the skill directory; add the file or fix the path",
+    "file": "skills/nemo-mbridge-multi-node-slurm/SKILL.md",
+    "line": 79,
+    "location": "skills/nemo-mbridge-multi-node-slurm/SKILL.md:79",
+    "verdict": "false",
+    "proof": "The guide identifies this as a source path within the Megatron Bridge project. The catalog resolver checked the documentation bundle instead. The warning to add examples/models/minimax/minimax_m2/slurm_conversion.sh to this skill uses the wrong scope. The external release was not tested.",
+    "source_links": [
+      "https://github.com/NVIDIA/skills/blob/04129ae32f6e67b5ef60a03920cc9ce7745193ef/skills/nemo-mbridge-multi-node-slurm/SKILL.md#L79"
+    ]
+  },
+  {
+    "source": "catalog check",
+    "code": "path-missing",
+    "subject": "nemo-mbridge-perf-cuda-graphs",
+    "message": "'scripts/performance/argument_parser.py' (in 'scripts/performance/argument_parser.py') names no file in the skill directory; add the file or fix the path",
+    "reported": "'scripts/performance/argument_parser.py' (in 'scripts/performance/argument_parser.py') names no file in the skill directory; add the file or fix the path",
+    "file": "skills/nemo-mbridge-perf-cuda-graphs/SKILL.md",
+    "line": 97,
+    "location": "skills/nemo-mbridge-perf-cuda-graphs/SKILL.md:97",
+    "verdict": "false",
+    "proof": "The guide identifies this as a source path within the Megatron Bridge project. The catalog resolver checked the documentation bundle instead. The warning to add scripts/performance/argument_parser.py to this skill uses the wrong scope. The external release was not tested.",
+    "source_links": [
+      "https://github.com/NVIDIA/skills/blob/04129ae32f6e67b5ef60a03920cc9ce7745193ef/skills/nemo-mbridge-perf-cuda-graphs/SKILL.md#L97"
+    ]
+  },
+  {
+    "source": "catalog check",
+    "code": "path-missing",
+    "subject": "nemo-mbridge-recipe-recommender",
+    "message": "'scripts/training/run_recipe.py' (in 'scripts/training/run_recipe.py') names no file in the skill directory; add the file or fix the path",
+    "reported": "'scripts/training/run_recipe.py' (in 'scripts/training/run_recipe.py') names no file in the skill directory; add the file or fix the path",
+    "file": "skills/nemo-mbridge-recipe-recommender/SKILL.md",
+    "line": 26,
+    "location": "skills/nemo-mbridge-recipe-recommender/SKILL.md:26",
+    "verdict": "false",
+    "proof": "The guide identifies this as a source path within the Megatron Bridge project. The catalog resolver checked the documentation bundle instead. The warning to add scripts/training/run_recipe.py to this skill uses the wrong scope. The external release was not tested.",
+    "source_links": [
+      "https://github.com/NVIDIA/skills/blob/04129ae32f6e67b5ef60a03920cc9ce7745193ef/skills/nemo-mbridge-recipe-recommender/SKILL.md#L26"
+    ]
+  },
+  {
+    "source": "catalog check",
+    "code": "path-missing",
+    "subject": "nemo-mbridge-recipe-recommender",
+    "message": "'scripts/performance/setup_experiment.py' (in 'scripts/performance/setup_experiment.py') names no file in the skill directory; add the file or fix the path",
+    "reported": "'scripts/performance/setup_experiment.py' (in 'scripts/performance/setup_experiment.py') names no file in the skill directory; add the file or fix the path",
+    "file": "skills/nemo-mbridge-recipe-recommender/SKILL.md",
+    "line": 156,
+    "location": "skills/nemo-mbridge-recipe-recommender/SKILL.md:156",
+    "verdict": "false",
+    "proof": "The guide identifies this as a source path within the Megatron Bridge project. The catalog resolver checked the documentation bundle instead. The warning to add scripts/performance/setup_experiment.py to this skill uses the wrong scope. The external release was not tested.",
+    "source_links": [
+      "https://github.com/NVIDIA/skills/blob/04129ae32f6e67b5ef60a03920cc9ce7745193ef/skills/nemo-mbridge-recipe-recommender/SKILL.md#L156"
+    ]
+  },
+  {
+    "source": "catalog check",
+    "code": "path-missing",
+    "subject": "nemo-mbridge-recipe-recommender",
+    "message": "'scripts/performance/utils/utils.py' (in 'scripts/performance/utils/utils.py') names no file in the skill directory; add the file or fix the path",
+    "reported": "'scripts/performance/utils/utils.py' (in 'scripts/performance/utils/utils.py') names no file in the skill directory; add the file or fix the path",
+    "file": "skills/nemo-mbridge-recipe-recommender/SKILL.md",
+    "line": 181,
+    "location": "skills/nemo-mbridge-recipe-recommender/SKILL.md:181",
+    "verdict": "false",
+    "proof": "The guide identifies this as a source path within the Megatron Bridge project. The catalog resolver checked the documentation bundle instead. The warning to add scripts/performance/utils/utils.py to this skill uses the wrong scope. The external release was not tested.",
+    "source_links": [
+      "https://github.com/NVIDIA/skills/blob/04129ae32f6e67b5ef60a03920cc9ce7745193ef/skills/nemo-mbridge-recipe-recommender/SKILL.md#L181"
+    ]
+  },
+  {
+    "source": "catalog check",
+    "code": "path-missing",
+    "subject": "nemo-mbridge-recipe-recommender",
+    "message": "'scripts/training/train.sh' (in 'scripts/training/train.sh') names no file in the skill directory; add the file or fix the path",
+    "reported": "'scripts/training/train.sh' (in 'scripts/training/train.sh') names no file in the skill directory; add the file or fix the path",
+    "file": "skills/nemo-mbridge-recipe-recommender/SKILL.md",
+    "line": 394,
+    "location": "skills/nemo-mbridge-recipe-recommender/SKILL.md:394",
+    "verdict": "false",
+    "proof": "The guide identifies this as a source path within the Megatron Bridge project. The catalog resolver checked the documentation bundle instead. The warning to add scripts/training/train.sh to this skill uses the wrong scope. The external release was not tested.",
+    "source_links": [
+      "https://github.com/NVIDIA/skills/blob/04129ae32f6e67b5ef60a03920cc9ce7745193ef/skills/nemo-mbridge-recipe-recommender/SKILL.md#L394"
+    ]
+  },
+  {
+    "source": "catalog check",
+    "code": "path-missing",
+    "subject": "nemo-mbridge-recipe-recommender",
+    "message": "'scripts/performance/utils/overrides.py' (in 'scripts/performance/utils/overrides.py') names no file in the skill directory; add the file or fix the path",
+    "reported": "'scripts/performance/utils/overrides.py' (in 'scripts/performance/utils/overrides.py') names no file in the skill directory; add the file or fix the path",
+    "file": "skills/nemo-mbridge-recipe-recommender/SKILL.md",
+    "line": 398,
+    "location": "skills/nemo-mbridge-recipe-recommender/SKILL.md:398",
+    "verdict": "false",
+    "proof": "The guide identifies this as a source path within the Megatron Bridge project. The catalog resolver checked the documentation bundle instead. The warning to add scripts/performance/utils/overrides.py to this skill uses the wrong scope. The external release was not tested.",
+    "source_links": [
+      "https://github.com/NVIDIA/skills/blob/04129ae32f6e67b5ef60a03920cc9ce7745193ef/skills/nemo-mbridge-recipe-recommender/SKILL.md#L398"
+    ]
+  },
+  {
+    "source": "catalog check",
+    "code": "path-missing",
+    "subject": "nemo-mbridge-resiliency",
+    "message": "'scripts/performance/nemo-mbridge-resiliency_plugins.py' (in 'scripts/performance/nemo-mbridge-resiliency_plugins.py') names no file in the skill directory; add the file or fix the path",
+    "reported": "'scripts/performance/nemo-mbridge-resiliency_plugins.py' (in 'scripts/performance/nemo-mbridge-resiliency_plugins.py') names no file in the skill directory; add the file or fix the path",
+    "file": "skills/nemo-mbridge-resiliency/SKILL.md",
+    "line": 225,
+    "location": "skills/nemo-mbridge-resiliency/SKILL.md:225",
+    "verdict": "false",
+    "proof": "The guide identifies this as a source path within the Megatron Bridge project. The catalog resolver checked the documentation bundle instead. The warning to add scripts/performance/nemo-mbridge-resiliency_plugins.py to this skill uses the wrong scope. The external release was not tested.",
+    "source_links": [
+      "https://github.com/NVIDIA/skills/blob/04129ae32f6e67b5ef60a03920cc9ce7745193ef/skills/nemo-mbridge-resiliency/SKILL.md#L225"
+    ]
+  },
+  {
+    "source": "catalog check",
+    "code": "path-missing",
+    "subject": "nemo-rl-auto-research",
+    "message": "'examples/run_grpo.py' (in 'examples/run_grpo.py') names no file in the skill directory; add the file or fix the path",
+    "reported": "'examples/run_grpo.py' (in 'examples/run_grpo.py') names no file in the skill directory; add the file or fix the path",
+    "file": "skills/nemo-rl-auto-research/SKILL.md",
+    "line": 24,
+    "location": "skills/nemo-rl-auto-research/SKILL.md:24",
+    "verdict": "false",
+    "proof": "The file is listed among target NeMo RL code paths the researcher should inspect in the project. The warning to add examples/run_grpo.py to this skill uses the wrong scope. The external release was not tested.",
+    "source_links": [
+      "https://github.com/NVIDIA/skills/blob/04129ae32f6e67b5ef60a03920cc9ce7745193ef/skills/nemo-rl-auto-research/SKILL.md#L24"
+    ]
+  },
+  {
+    "source": "catalog check",
+    "code": "path-missing",
+    "subject": "nemotron-voice-agent-builder",
+    "message": "'scripts/smoke.sh' (in 'scripts/smoke.sh') names no file in the skill directory; add the file or fix the path",
+    "reported": "'scripts/smoke.sh' (in 'scripts/smoke.sh') names no file in the skill directory; add the file or fix the path",
+    "file": "skills/nemotron-voice-agent-builder/SKILL.md",
+    "line": 45,
+    "location": "skills/nemotron-voice-agent-builder/SKILL.md:45",
+    "verdict": "false",
+    "proof": "The file is explicitly described as generated. The warning to add scripts/smoke.sh to this skill uses the wrong scope. The external release was not tested.",
+    "source_links": [
+      "https://github.com/NVIDIA/skills/blob/04129ae32f6e67b5ef60a03920cc9ce7745193ef/skills/nemotron-voice-agent-builder/SKILL.md#L45"
+    ]
+  },
+  {
+    "source": "catalog check",
+    "code": "path-missing",
+    "subject": "nv-generate-mr-brain-finetune",
+    "message": "'scripts/diff_model_create_training_data.py' (in 'scripts/diff_model_create_training_data.py') names no file in the skill directory; add the file or fix the path",
+    "reported": "'scripts/diff_model_create_training_data.py' (in 'scripts/diff_model_create_training_data.py') names no file in the skill directory; add the file or fix the path",
+    "file": "skills/nv-generate-mr-brain-finetune/SKILL.md",
+    "line": 74,
+    "location": "skills/nv-generate-mr-brain-finetune/SKILL.md:74",
+    "verdict": "false",
+    "proof": "The step validates a separate training repository supplied by the user. The file is a prerequisite in that checkout. The warning to add scripts/diff_model_create_training_data.py to this skill uses the wrong scope. The external release was not tested.",
+    "source_links": [
+      "https://github.com/NVIDIA/skills/blob/04129ae32f6e67b5ef60a03920cc9ce7745193ef/skills/nv-generate-mr-brain-finetune/SKILL.md#L74"
+    ]
+  },
+  {
+    "source": "catalog check",
+    "code": "path-missing",
+    "subject": "nv-generate-mr-brain-finetune",
+    "message": "'scripts/diff_model_train.py' (in 'scripts/diff_model_train.py') names no file in the skill directory; add the file or fix the path",
+    "reported": "'scripts/diff_model_train.py' (in 'scripts/diff_model_train.py') names no file in the skill directory; add the file or fix the path",
+    "file": "skills/nv-generate-mr-brain-finetune/SKILL.md",
+    "line": 75,
+    "location": "skills/nv-generate-mr-brain-finetune/SKILL.md:75",
+    "verdict": "false",
+    "proof": "The step validates a separate training repository supplied by the user. The file is a prerequisite in that checkout. The warning to add scripts/diff_model_train.py to this skill uses the wrong scope. The external release was not tested.",
+    "source_links": [
+      "https://github.com/NVIDIA/skills/blob/04129ae32f6e67b5ef60a03920cc9ce7745193ef/skills/nv-generate-mr-brain-finetune/SKILL.md#L75"
+    ]
+  },
+  {
+    "source": "catalog check",
+    "code": "path-missing",
+    "subject": "nv-generate-mr-brain-finetune",
+    "message": "'scripts/diff_model_infer.py' (in 'scripts/diff_model_infer.py') names no file in the skill directory; add the file or fix the path",
+    "reported": "'scripts/diff_model_infer.py' (in 'scripts/diff_model_infer.py') names no file in the skill directory; add the file or fix the path",
+    "file": "skills/nv-generate-mr-brain-finetune/SKILL.md",
+    "line": 75,
+    "location": "skills/nv-generate-mr-brain-finetune/SKILL.md:75",
+    "verdict": "false",
+    "proof": "The step validates a separate training repository supplied by the user. The file is a prerequisite in that checkout. The warning to add scripts/diff_model_infer.py to this skill uses the wrong scope. The external release was not tested.",
+    "source_links": [
+      "https://github.com/NVIDIA/skills/blob/04129ae32f6e67b5ef60a03920cc9ce7745193ef/skills/nv-generate-mr-brain-finetune/SKILL.md#L75"
+    ]
+  },
+  {
+    "source": "catalog check",
+    "code": "path-missing",
+    "subject": "nv-generate-vae-finetune",
+    "message": "'scripts/transforms.py' (in 'scripts/transforms.py') names no file in the skill directory; add the file or fix the path",
+    "reported": "'scripts/transforms.py' (in 'scripts/transforms.py') names no file in the skill directory; add the file or fix the path",
+    "file": "skills/nv-generate-vae-finetune/SKILL.md",
+    "line": 71,
+    "location": "skills/nv-generate-vae-finetune/SKILL.md:71",
+    "verdict": "false",
+    "proof": "The step validates a separate training repository supplied by the user. The file is a prerequisite in that checkout. The warning to add scripts/transforms.py to this skill uses the wrong scope. The external release was not tested.",
+    "source_links": [
+      "https://github.com/NVIDIA/skills/blob/04129ae32f6e67b5ef60a03920cc9ce7745193ef/skills/nv-generate-vae-finetune/SKILL.md#L71"
+    ]
+  },
+  {
+    "source": "catalog check",
+    "code": "path-missing",
+    "subject": "nv-generate-vae-finetune",
+    "message": "'scripts/utils.py' (in 'scripts/utils.py') names no file in the skill directory; add the file or fix the path",
+    "reported": "'scripts/utils.py' (in 'scripts/utils.py') names no file in the skill directory; add the file or fix the path",
+    "file": "skills/nv-generate-vae-finetune/SKILL.md",
+    "line": 72,
+    "location": "skills/nv-generate-vae-finetune/SKILL.md:72",
+    "verdict": "false",
+    "proof": "The step validates a separate training repository supplied by the user. The file is a prerequisite in that checkout. The warning to add scripts/utils.py to this skill uses the wrong scope. The external release was not tested.",
+    "source_links": [
+      "https://github.com/NVIDIA/skills/blob/04129ae32f6e67b5ef60a03920cc9ce7745193ef/skills/nv-generate-vae-finetune/SKILL.md#L72"
+    ]
+  },
+  {
+    "source": "catalog check",
+    "code": "path-missing",
+    "subject": "nv-reason-ct",
+    "message": "'examples/example_1.nii.gz' (in 'examples/example_1.nii.gz') names no file in the skill directory; add the file or fix the path",
+    "reported": "'examples/example_1.nii.gz' (in 'examples/example_1.nii.gz') names no file in the skill directory; add the file or fix the path",
+    "file": "skills/nv-reason-ct/SKILL.md",
+    "line": 35,
+    "location": "skills/nv-reason-ct/SKILL.md:35",
+    "verdict": "false",
+    "proof": "The example explicitly requires downloading Git LFS assets into a separate upstream checkout. The warning to add examples/example_1.nii.gz to this skill uses the wrong scope. The external release was not tested.",
+    "source_links": [
+      "https://github.com/NVIDIA/skills/blob/04129ae32f6e67b5ef60a03920cc9ce7745193ef/skills/nv-reason-ct/SKILL.md#L35"
+    ]
+  },
+  {
+    "source": "catalog check",
+    "code": "path-missing",
+    "subject": "nv-reason-pathwsi",
+    "message": "'examples/sample_1.png' (in 'examples/sample_1.png') names no file in the skill directory; add the file or fix the path",
+    "reported": "'examples/sample_1.png' (in 'examples/sample_1.png') names no file in the skill directory; add the file or fix the path",
+    "file": "skills/nv-reason-pathwsi/SKILL.md",
+    "line": 103,
+    "location": "skills/nv-reason-pathwsi/SKILL.md:103",
+    "verdict": "false",
+    "proof": "The guide identifies the examples as upstream Git LFS assets. The warning to add examples/sample_1.png to this skill uses the wrong scope. The external release was not tested.",
+    "source_links": [
+      "https://github.com/NVIDIA/skills/blob/04129ae32f6e67b5ef60a03920cc9ce7745193ef/skills/nv-reason-pathwsi/SKILL.md#L103"
+    ]
+  },
+  {
+    "source": "catalog check",
+    "code": "path-missing",
+    "subject": "nv-reason-pathwsi",
+    "message": "'examples/queries.jsonl' (in 'examples/queries.jsonl') names no file in the skill directory; add the file or fix the path",
+    "reported": "'examples/queries.jsonl' (in 'examples/queries.jsonl') names no file in the skill directory; add the file or fix the path",
+    "file": "skills/nv-reason-pathwsi/SKILL.md",
+    "line": 104,
+    "location": "skills/nv-reason-pathwsi/SKILL.md:104",
+    "verdict": "false",
+    "proof": "The guide identifies the example data as supplied by the upstream project. The warning to add examples/queries.jsonl to this skill uses the wrong scope. The external release was not tested.",
+    "source_links": [
+      "https://github.com/NVIDIA/skills/blob/04129ae32f6e67b5ef60a03920cc9ce7745193ef/skills/nv-reason-pathwsi/SKILL.md#L104"
+    ]
+  },
+  {
+    "source": "catalog check",
+    "code": "path-missing",
+    "subject": "omniverse-cad-to-simready",
+    "message": "'scripts/run.py' (in 'scripts/run.py') names no file in the skill directory; add the file or fix the path",
+    "reported": "'scripts/run.py' (in 'scripts/run.py') names no file in the skill directory; add the file or fix the path",
+    "file": "skills/omniverse-cad-to-simready/SKILL.md",
+    "line": 40,
+    "location": "skills/omniverse-cad-to-simready/SKILL.md:40",
+    "verdict": "false",
+    "proof": "The sentence explicitly says the skill does not ship this file. The warning to add scripts/run.py to this skill uses the wrong scope. The external release was not tested.",
+    "source_links": [
+      "https://github.com/NVIDIA/skills/blob/04129ae32f6e67b5ef60a03920cc9ce7745193ef/skills/omniverse-cad-to-simready/SKILL.md#L40"
+    ]
+  },
+  {
+    "source": "catalog check",
+    "code": "path-missing",
+    "subject": "physical-ai-infrastructure-setup-and-resilient-scaling",
+    "message": "'scripts/scan_transcript_secrets.py' (in 'scripts/scan_transcript_secrets.py') names no file in the skill directory; add the file or fix the path",
+    "reported": "'scripts/scan_transcript_secrets.py' (in 'scripts/scan_transcript_secrets.py') names no file in the skill directory; add the file or fix the path",
+    "file": "skills/physical-ai-infrastructure-setup-and-resilient-scaling/SKILL.md",
+    "line": 66,
+    "location": "skills/physical-ai-infrastructure-setup-and-resilient-scaling/SKILL.md:66",
+    "verdict": "unclear",
+    "proof": "The text refers to a repository-level helper, which is absent under the skill. The target deployment/source checkout was not established from this snapshot.",
+    "source_links": [
+      "https://github.com/NVIDIA/skills/blob/04129ae32f6e67b5ef60a03920cc9ce7745193ef/skills/physical-ai-infrastructure-setup-and-resilient-scaling/SKILL.md#L66"
+    ]
+  },
+  {
+    "source": "catalog check",
+    "code": "path-missing",
+    "subject": "physical-ai-infrastructure-setup-and-resilient-scaling",
+    "message": "'scripts/preflight.sh' (in 'scripts/preflight.sh') names no file in the skill directory; add the file or fix the path",
+    "reported": "'scripts/preflight.sh' (in 'scripts/preflight.sh') names no file in the skill directory; add the file or fix the path",
+    "file": "skills/physical-ai-infrastructure-setup-and-resilient-scaling/SKILL.md",
+    "line": 132,
+    "location": "skills/physical-ai-infrastructure-setup-and-resilient-scaling/SKILL.md:132",
+    "verdict": "unclear",
+    "proof": "The text refers to a repository-level helper, which is absent under the skill. The target deployment/source checkout was not established from this snapshot.",
+    "source_links": [
+      "https://github.com/NVIDIA/skills/blob/04129ae32f6e67b5ef60a03920cc9ce7745193ef/skills/physical-ai-infrastructure-setup-and-resilient-scaling/SKILL.md#L132"
+    ]
+  },
+  {
+    "source": "catalog check",
+    "code": "path-missing",
+    "subject": "physical-ai-neural-reconstruction",
+    "message": "'scripts/validate_setup.py' (in 'scripts/validate_setup.py') names no file in the skill directory; add the file or fix the path",
+    "reported": "'scripts/validate_setup.py' (in 'scripts/validate_setup.py') names no file in the skill directory; add the file or fix the path",
+    "file": "skills/physical-ai-neural-reconstruction/SKILL.md",
+    "line": 110,
+    "location": "skills/physical-ai-neural-reconstruction/SKILL.md:110",
+    "verdict": "false",
+    "proof": "The guide refers to validation scripts in upstream sibling skills. It explicitly says not to duplicate those commands. The warning to add scripts/validate_setup.py to this skill uses the wrong scope. The external release was not tested.",
+    "source_links": [
+      "https://github.com/NVIDIA/skills/blob/04129ae32f6e67b5ef60a03920cc9ce7745193ef/skills/physical-ai-neural-reconstruction/SKILL.md#L110"
+    ]
+  },
+  {
+    "source": "catalog check",
+    "code": "path-missing",
+    "subject": "physicsnemo-shard-tensor",
+    "message": "'examples/weather/stormcast/utils/parallel.py' (in 'examples/weather/stormcast/utils/parallel.py') names no file in the skill directory; add the file or fix the path",
+    "reported": "'examples/weather/stormcast/utils/parallel.py' (in 'examples/weather/stormcast/utils/parallel.py') names no file in the skill directory; add the file or fix the path",
+    "file": "skills/physicsnemo-shard-tensor/SKILL.md",
+    "line": 136,
+    "location": "skills/physicsnemo-shard-tensor/SKILL.md:136",
+    "verdict": "false",
+    "proof": "Lines 23\u201327 state that paths in this guide are relative to a separate PhysicsNeMo clone. The warning to add examples/weather/stormcast/utils/parallel.py to this skill uses the wrong scope. The external release was not tested.",
+    "source_links": [
+      "https://github.com/NVIDIA/skills/blob/04129ae32f6e67b5ef60a03920cc9ce7745193ef/skills/physicsnemo-shard-tensor/SKILL.md#L136"
+    ]
+  },
+  {
+    "source": "catalog check",
+    "code": "path-missing",
+    "subject": "pva-setup",
+    "message": "'references/reference-maintenance.md' (in 'references/reference-maintenance.md') names no file in the skill directory; add the file or fix the path",
+    "reported": "'references/reference-maintenance.md' (in 'references/reference-maintenance.md') names no file in the skill directory; add the file or fix the path",
+    "file": "skills/pva-setup/SKILL.md",
+    "line": 162,
+    "location": "skills/pva-setup/SKILL.md:162",
+    "verdict": "false",
+    "proof": "The guide attributes this reference to the pva-doctor. An example of the matching layout is skills/pva-doctor/references/reference-maintenance.md; Dokimi resolved it in the referring skill.",
+    "source_links": [
+      "https://github.com/NVIDIA/skills/blob/04129ae32f6e67b5ef60a03920cc9ce7745193ef/skills/pva-setup/SKILL.md#L162",
+      "https://github.com/NVIDIA/skills/blob/04129ae32f6e67b5ef60a03920cc9ce7745193ef/skills/pva-doctor/references/reference-maintenance.md"
+    ]
+  },
+  {
+    "source": "catalog check",
+    "code": "path-missing",
+    "subject": "rag-eval",
+    "message": "'scripts/eval/evaluate_rag.py' (in 'scripts/eval/evaluate_rag.py') names no file in the skill directory; add the file or fix the path",
+    "reported": "'scripts/eval/evaluate_rag.py' (in 'scripts/eval/evaluate_rag.py') names no file in the skill directory; add the file or fix the path",
+    "file": "skills/rag-eval/SKILL.md",
+    "line": 38,
+    "location": "skills/rag-eval/SKILL.md:38",
+    "verdict": "false",
+    "proof": "The prerequisites explicitly require a RAG Blueprint checkout and commands run from that repository root. The warning to add scripts/eval/evaluate_rag.py to this skill uses the wrong scope. The external release was not tested.",
+    "source_links": [
+      "https://github.com/NVIDIA/skills/blob/04129ae32f6e67b5ef60a03920cc9ce7745193ef/skills/rag-eval/SKILL.md#L38"
+    ]
+  },
+  {
+    "source": "catalog check",
+    "code": "path-missing",
+    "subject": "rag-eval",
+    "message": "'scripts/eval/README.md' (in 'scripts/eval/README.md') names no file in the skill directory; add the file or fix the path",
+    "reported": "'scripts/eval/README.md' (in 'scripts/eval/README.md') names no file in the skill directory; add the file or fix the path",
+    "file": "skills/rag-eval/SKILL.md",
+    "line": 117,
+    "location": "skills/rag-eval/SKILL.md:117",
+    "verdict": "false",
+    "proof": "The prerequisites explicitly require a RAG Blueprint checkout and commands run from that repository root. The warning to add scripts/eval/README.md to this skill uses the wrong scope. The external release was not tested.",
+    "source_links": [
+      "https://github.com/NVIDIA/skills/blob/04129ae32f6e67b5ef60a03920cc9ce7745193ef/skills/rag-eval/SKILL.md#L117"
+    ]
+  },
+  {
+    "source": "catalog check",
+    "code": "path-missing",
+    "subject": "rag-perf",
+    "message": "'scripts/rag-perf/rag_perf/runner.py' (in 'scripts/rag-perf/rag_perf/runner.py') names no file in the skill directory; add the file or fix the path",
+    "reported": "'scripts/rag-perf/rag_perf/runner.py' (in 'scripts/rag-perf/rag_perf/runner.py') names no file in the skill directory; add the file or fix the path",
+    "file": "skills/rag-perf/SKILL.md",
+    "line": 122,
+    "location": "skills/rag-perf/SKILL.md:122",
+    "verdict": "false",
+    "proof": "The prerequisites explicitly require a RAG Blueprint checkout and commands run from that repository root. The warning to add scripts/rag-perf/rag_perf/runner.py to this skill uses the wrong scope. The external release was not tested.",
+    "source_links": [
+      "https://github.com/NVIDIA/skills/blob/04129ae32f6e67b5ef60a03920cc9ce7745193ef/skills/rag-perf/SKILL.md#L122"
+    ]
+  },
+  {
+    "source": "catalog check",
+    "code": "path-missing",
+    "subject": "rag-perf",
+    "message": "'scripts/rag-perf/examples/queries.jsonl' (in 'scripts/rag-perf/examples/queries.jsonl') names no file in the skill directory; add the file or fix the path",
+    "reported": "'scripts/rag-perf/examples/queries.jsonl' (in 'scripts/rag-perf/examples/queries.jsonl') names no file in the skill directory; add the file or fix the path",
+    "file": "skills/rag-perf/SKILL.md",
+    "line": 143,
+    "location": "skills/rag-perf/SKILL.md:143",
+    "verdict": "false",
+    "proof": "The prerequisites explicitly require a RAG Blueprint checkout and commands run from that repository root. The warning to add scripts/rag-perf/examples/queries.jsonl to this skill uses the wrong scope. The external release was not tested.",
+    "source_links": [
+      "https://github.com/NVIDIA/skills/blob/04129ae32f6e67b5ef60a03920cc9ce7745193ef/skills/rag-perf/SKILL.md#L143"
+    ]
+  },
+  {
+    "source": "catalog check",
+    "code": "path-missing",
+    "subject": "rag-perf",
+    "message": "'scripts/rag-perf/prompts/default_prompts.yaml' (in 'scripts/rag-perf/prompts/default_prompts.yaml') names no file in the skill directory; add the file or fix the path",
+    "reported": "'scripts/rag-perf/prompts/default_prompts.yaml' (in 'scripts/rag-perf/prompts/default_prompts.yaml') names no file in the skill directory; add the file or fix the path",
+    "file": "skills/rag-perf/SKILL.md",
+    "line": 143,
+    "location": "skills/rag-perf/SKILL.md:143",
+    "verdict": "false",
+    "proof": "The prerequisites explicitly require a RAG Blueprint checkout and commands run from that repository root. The warning to add scripts/rag-perf/prompts/default_prompts.yaml to this skill uses the wrong scope. The external release was not tested.",
+    "source_links": [
+      "https://github.com/NVIDIA/skills/blob/04129ae32f6e67b5ef60a03920cc9ce7745193ef/skills/rag-perf/SKILL.md#L143"
+    ]
+  },
+  {
+    "source": "catalog check",
+    "code": "path-missing",
+    "subject": "rag-perf",
+    "message": "'scripts/rag-perf/rag_perf/plugin/nvidia_rag.py' (in 'scripts/rag-perf/rag_perf/plugin/nvidia_rag.py') names no file in the skill directory; add the file or fix the path",
+    "reported": "'scripts/rag-perf/rag_perf/plugin/nvidia_rag.py' (in 'scripts/rag-perf/rag_perf/plugin/nvidia_rag.py') names no file in the skill directory; add the file or fix the path",
+    "file": "skills/rag-perf/SKILL.md",
+    "line": 150,
+    "location": "skills/rag-perf/SKILL.md:150",
+    "verdict": "false",
+    "proof": "The prerequisites explicitly require a RAG Blueprint checkout and commands run from that repository root. The warning to add scripts/rag-perf/rag_perf/plugin/nvidia_rag.py to this skill uses the wrong scope. The external release was not tested.",
+    "source_links": [
+      "https://github.com/NVIDIA/skills/blob/04129ae32f6e67b5ef60a03920cc9ce7745193ef/skills/rag-perf/SKILL.md#L150"
+    ]
+  },
+  {
+    "source": "catalog check",
+    "code": "path-missing",
+    "subject": "rag-perf",
+    "message": "'scripts/rag-perf/rag_perf/cli.py' (in 'scripts/rag-perf/rag_perf/cli.py') names no file in the skill directory; add the file or fix the path",
+    "reported": "'scripts/rag-perf/rag_perf/cli.py' (in 'scripts/rag-perf/rag_perf/cli.py') names no file in the skill directory; add the file or fix the path",
+    "file": "skills/rag-perf/SKILL.md",
+    "line": 158,
+    "location": "skills/rag-perf/SKILL.md:158",
+    "verdict": "false",
+    "proof": "The prerequisites explicitly require a RAG Blueprint checkout and commands run from that repository root. The warning to add scripts/rag-perf/rag_perf/cli.py to this skill uses the wrong scope. The external release was not tested.",
+    "source_links": [
+      "https://github.com/NVIDIA/skills/blob/04129ae32f6e67b5ef60a03920cc9ce7745193ef/skills/rag-perf/SKILL.md#L158"
+    ]
+  },
+  {
+    "source": "catalog check",
+    "code": "path-missing",
+    "subject": "rag-perf",
+    "message": "'scripts/rag-perf/rag_perf/config.py' (in 'scripts/rag-perf/rag_perf/config.py') names no file in the skill directory; add the file or fix the path",
+    "reported": "'scripts/rag-perf/rag_perf/config.py' (in 'scripts/rag-perf/rag_perf/config.py') names no file in the skill directory; add the file or fix the path",
+    "file": "skills/rag-perf/SKILL.md",
+    "line": 159,
+    "location": "skills/rag-perf/SKILL.md:159",
+    "verdict": "false",
+    "proof": "The prerequisites explicitly require a RAG Blueprint checkout and commands run from that repository root. The warning to add scripts/rag-perf/rag_perf/config.py to this skill uses the wrong scope. The external release was not tested.",
+    "source_links": [
+      "https://github.com/NVIDIA/skills/blob/04129ae32f6e67b5ef60a03920cc9ce7745193ef/skills/rag-perf/SKILL.md#L159"
+    ]
+  },
+  {
+    "source": "catalog check",
+    "code": "path-missing",
+    "subject": "rtvi-cv-customize-model",
+    "message": "'references/nvinfer_config.md' (in 'references/nvinfer_config.md') names no file in the skill directory; add the file or fix the path",
+    "reported": "'references/nvinfer_config.md' (in 'references/nvinfer_config.md') names no file in the skill directory; add the file or fix the path",
+    "file": "skills/rtvi-cv-customize-model/SKILL.md",
+    "line": 84,
+    "location": "skills/rtvi-cv-customize-model/SKILL.md:84",
+    "verdict": "false",
+    "proof": "The guide attributes this reference to the deepstream-dev. An example of the matching layout is skills/deepstream-dev/references/nvinfer_config.md; Dokimi resolved it in the referring skill.",
+    "source_links": [
+      "https://github.com/NVIDIA/skills/blob/04129ae32f6e67b5ef60a03920cc9ce7745193ef/skills/rtvi-cv-customize-model/SKILL.md#L84",
+      "https://github.com/NVIDIA/skills/blob/04129ae32f6e67b5ef60a03920cc9ce7745193ef/skills/deepstream-dev/references/nvinfer_config.md"
+    ]
+  },
+  {
+    "source": "catalog check",
+    "code": "path-missing",
+    "subject": "tao-artifacts",
+    "message": "'scripts/tao_job_record.py' (in 'scripts/tao_job_record.py') names no file in the skill directory; add the file or fix the path",
+    "reported": "'scripts/tao_job_record.py' (in 'scripts/tao_job_record.py') names no file in the skill directory; add the file or fix the path",
+    "file": "skills/tao-artifacts/SKILL.md",
+    "line": 23,
+    "location": "skills/tao-artifacts/SKILL.md:23",
+    "verdict": "info",
+    "proof": "The TAO plugin README explicitly lists shared helpers and templates. plugins/nvidia-tao-toolkit/scripts/tao_job_record.py is tracked in the full plugin. A standalone skill install needs its shared bank.",
+    "source_links": [
+      "https://github.com/NVIDIA/skills/blob/04129ae32f6e67b5ef60a03920cc9ce7745193ef/skills/tao-artifacts/SKILL.md#L23",
+      "https://github.com/NVIDIA/skills/blob/04129ae32f6e67b5ef60a03920cc9ce7745193ef/plugins/nvidia-tao-toolkit/scripts/tao_job_record.py",
+      "https://github.com/NVIDIA/skills/blob/04129ae32f6e67b5ef60a03920cc9ce7745193ef/plugins/nvidia-tao-toolkit/README.md#L18"
+    ]
+  },
+  {
+    "source": "catalog check",
+    "code": "path-missing",
+    "subject": "tao-finetune-kumo-anomaly",
+    "message": "'examples/quick_example.py' (in 'examples/quick_example.py') names no file in the skill directory; add the file or fix the path",
+    "reported": "'examples/quick_example.py' (in 'examples/quick_example.py') names no file in the skill directory; add the file or fix the path",
+    "file": "skills/tao-finetune-kumo-anomaly/SKILL.md",
+    "line": 254,
+    "location": "skills/tao-finetune-kumo-anomaly/SKILL.md:254",
+    "verdict": "false",
+    "proof": "The guide first identifies Kumo-TS as the source and clones it; the example runs in that checkout. The warning to add examples/quick_example.py to this skill uses the wrong scope. The external release was not tested.",
+    "source_links": [
+      "https://github.com/NVIDIA/skills/blob/04129ae32f6e67b5ef60a03920cc9ce7745193ef/skills/tao-finetune-kumo-anomaly/SKILL.md#L254"
+    ]
+  },
+  {
+    "source": "catalog check",
+    "code": "path-missing",
+    "subject": "tao-launch-workflow",
+    "message": "'references/skill_info.yaml' (in 'references/skill_info.yaml') names no file in the skill directory; add the file or fix the path",
+    "reported": "'references/skill_info.yaml' (in 'references/skill_info.yaml') names no file in the skill directory; add the file or fix the path",
+    "file": "skills/tao-launch-workflow/SKILL.md",
+    "line": 219,
+    "location": "skills/tao-launch-workflow/SKILL.md:219",
+    "verdict": "false",
+    "proof": "The guide attributes this reference to the selected model. An example of the matching layout is plugins/nvidia-tao-toolkit/skills/tao-analyze-detection-kpi/references/skill_info.yaml; Dokimi resolved it in the referring skill.",
+    "source_links": [
+      "https://github.com/NVIDIA/skills/blob/04129ae32f6e67b5ef60a03920cc9ce7745193ef/skills/tao-launch-workflow/SKILL.md#L219",
+      "https://github.com/NVIDIA/skills/blob/04129ae32f6e67b5ef60a03920cc9ce7745193ef/plugins/nvidia-tao-toolkit/skills/tao-analyze-detection-kpi/references/skill_info.yaml"
+    ]
+  },
+  {
+    "source": "catalog check",
+    "code": "path-missing",
+    "subject": "tao-launch-workflow",
+    "message": "'scripts/cosmos_workflow.py' (in 'scripts/cosmos_workflow.py plan') names no file in the skill directory; add the file or fix the path",
+    "reported": "'scripts/cosmos_workflow.py' (in 'scripts/cosmos_workflow.py plan') names no file in the skill directory; add the file or fix the path",
+    "file": "skills/tao-launch-workflow/SKILL.md",
+    "line": 231,
+    "location": "skills/tao-launch-workflow/SKILL.md:231",
+    "verdict": "false",
+    "proof": "The guide attributes this reference to the Cosmos model planner. An example of the matching layout is plugins/nvidia-tao-toolkit/skills/tao-finetune-cosmos-reason/scripts/cosmos_workflow.py; Dokimi resolved it in the referring skill.",
+    "source_links": [
+      "https://github.com/NVIDIA/skills/blob/04129ae32f6e67b5ef60a03920cc9ce7745193ef/skills/tao-launch-workflow/SKILL.md#L231",
+      "https://github.com/NVIDIA/skills/blob/04129ae32f6e67b5ef60a03920cc9ce7745193ef/plugins/nvidia-tao-toolkit/skills/tao-finetune-cosmos-reason/scripts/cosmos_workflow.py"
+    ]
+  },
+  {
+    "source": "catalog check",
+    "code": "path-missing",
+    "subject": "tao-launch-workflow",
+    "message": "'scripts/check_tao_launch_preflight.py' (in 'scripts/check_tao_launch_preflight.py') names no file in the skill directory; add the file or fix the path",
+    "reported": "'scripts/check_tao_launch_preflight.py' (in 'scripts/check_tao_launch_preflight.py') names no file in the skill directory; add the file or fix the path",
+    "file": "skills/tao-launch-workflow/SKILL.md",
+    "line": 354,
+    "location": "skills/tao-launch-workflow/SKILL.md:354",
+    "verdict": "info",
+    "proof": "The TAO plugin README explicitly lists shared helpers and templates. plugins/nvidia-tao-toolkit/scripts/check_tao_launch_preflight.py is tracked in the full plugin. A standalone skill install needs its shared bank.",
+    "source_links": [
+      "https://github.com/NVIDIA/skills/blob/04129ae32f6e67b5ef60a03920cc9ce7745193ef/skills/tao-launch-workflow/SKILL.md#L354",
+      "https://github.com/NVIDIA/skills/blob/04129ae32f6e67b5ef60a03920cc9ce7745193ef/plugins/nvidia-tao-toolkit/scripts/check_tao_launch_preflight.py",
+      "https://github.com/NVIDIA/skills/blob/04129ae32f6e67b5ef60a03920cc9ce7745193ef/plugins/nvidia-tao-toolkit/README.md#L18"
+    ]
+  },
+  {
+    "source": "catalog check",
+    "code": "path-missing",
+    "subject": "tao-list-capabilities",
+    "message": "'scripts/list_tao_capabilities.py' (in 'scripts/list_tao_capabilities.py') names no file in the skill directory; add the file or fix the path",
+    "reported": "'scripts/list_tao_capabilities.py' (in 'scripts/list_tao_capabilities.py') names no file in the skill directory; add the file or fix the path",
+    "file": "skills/tao-list-capabilities/SKILL.md",
+    "line": 30,
+    "location": "skills/tao-list-capabilities/SKILL.md:30",
+    "verdict": "info",
+    "proof": "The TAO plugin README explicitly lists shared helpers and templates. plugins/nvidia-tao-toolkit/scripts/list_tao_capabilities.py is tracked in the full plugin. A standalone skill install needs its shared bank.",
+    "source_links": [
+      "https://github.com/NVIDIA/skills/blob/04129ae32f6e67b5ef60a03920cc9ce7745193ef/skills/tao-list-capabilities/SKILL.md#L30",
+      "https://github.com/NVIDIA/skills/blob/04129ae32f6e67b5ef60a03920cc9ce7745193ef/plugins/nvidia-tao-toolkit/scripts/list_tao_capabilities.py",
+      "https://github.com/NVIDIA/skills/blob/04129ae32f6e67b5ef60a03920cc9ce7745193ef/plugins/nvidia-tao-toolkit/README.md#L18"
+    ]
+  },
+  {
+    "source": "catalog check",
+    "code": "path-missing",
+    "subject": "tao-list-capabilities",
+    "message": "'scripts/list_tao_models.py' (in 'scripts/list_tao_models.py') names no file in the skill directory; add the file or fix the path",
+    "reported": "'scripts/list_tao_models.py' (in 'scripts/list_tao_models.py') names no file in the skill directory; add the file or fix the path",
+    "file": "skills/tao-list-capabilities/SKILL.md",
+    "line": 31,
+    "location": "skills/tao-list-capabilities/SKILL.md:31",
+    "verdict": "info",
+    "proof": "The TAO plugin README explicitly lists shared helpers and templates. plugins/nvidia-tao-toolkit/scripts/list_tao_models.py is tracked in the full plugin. A standalone skill install needs its shared bank.",
+    "source_links": [
+      "https://github.com/NVIDIA/skills/blob/04129ae32f6e67b5ef60a03920cc9ce7745193ef/skills/tao-list-capabilities/SKILL.md#L31",
+      "https://github.com/NVIDIA/skills/blob/04129ae32f6e67b5ef60a03920cc9ce7745193ef/plugins/nvidia-tao-toolkit/scripts/list_tao_models.py",
+      "https://github.com/NVIDIA/skills/blob/04129ae32f6e67b5ef60a03920cc9ce7745193ef/plugins/nvidia-tao-toolkit/README.md#L18"
+    ]
+  },
+  {
+    "source": "catalog check",
+    "code": "path-missing",
+    "subject": "tao-port-huggingface-model",
+    "message": "'scripts/__init__.py' (in 'scripts/__init__.py') names no file in the skill directory; add the file or fix the path",
+    "reported": "'scripts/__init__.py' (in 'scripts/__init__.py') names no file in the skill directory; add the file or fix the path",
+    "file": "skills/tao-port-huggingface-model/SKILL.md",
+    "line": 180,
+    "location": "skills/tao-port-huggingface-model/SKILL.md:180",
+    "verdict": "false",
+    "proof": "The checklist describes a package being implemented in the target training repository. The warning to add scripts/__init__.py to this skill uses the wrong scope. The external release was not tested.",
+    "source_links": [
+      "https://github.com/NVIDIA/skills/blob/04129ae32f6e67b5ef60a03920cc9ce7745193ef/skills/tao-port-huggingface-model/SKILL.md#L180"
+    ]
+  },
+  {
+    "source": "catalog check",
+    "code": "path-missing",
+    "subject": "tao-run-automl",
+    "message": "'scripts/check_tao_launch_preflight.py' (in 'scripts/check_tao_launch_preflight.py') names no file in the skill directory; add the file or fix the path",
+    "reported": "'scripts/check_tao_launch_preflight.py' (in 'scripts/check_tao_launch_preflight.py') names no file in the skill directory; add the file or fix the path",
+    "file": "skills/tao-run-automl/SKILL.md",
+    "line": 199,
+    "location": "skills/tao-run-automl/SKILL.md:199",
+    "verdict": "info",
+    "proof": "The TAO plugin README explicitly lists shared helpers and templates. plugins/nvidia-tao-toolkit/scripts/check_tao_launch_preflight.py is tracked in the full plugin. A standalone skill install needs its shared bank.",
+    "source_links": [
+      "https://github.com/NVIDIA/skills/blob/04129ae32f6e67b5ef60a03920cc9ce7745193ef/skills/tao-run-automl/SKILL.md#L199",
+      "https://github.com/NVIDIA/skills/blob/04129ae32f6e67b5ef60a03920cc9ce7745193ef/plugins/nvidia-tao-toolkit/scripts/check_tao_launch_preflight.py",
+      "https://github.com/NVIDIA/skills/blob/04129ae32f6e67b5ef60a03920cc9ce7745193ef/plugins/nvidia-tao-toolkit/README.md#L18"
+    ]
+  },
+  {
+    "source": "catalog check",
+    "code": "path-missing",
+    "subject": "tao-run-deft-aoi",
+    "message": "'references/skill_info.yaml' (in 'references/skill_info.yaml') names no file in the skill directory; add the file or fix the path",
+    "reported": "'references/skill_info.yaml' (in 'references/skill_info.yaml') names no file in the skill directory; add the file or fix the path",
+    "file": "skills/tao-run-deft-aoi/SKILL.md",
+    "line": 153,
+    "location": "skills/tao-run-deft-aoi/SKILL.md:153",
+    "verdict": "false",
+    "proof": "The guide attributes this reference to the selected platform skill. An example of the matching layout is plugins/nvidia-tao-toolkit/skills/tao-run-on-kubernetes/references/skill_info.yaml; Dokimi resolved it in the referring skill.",
+    "source_links": [
+      "https://github.com/NVIDIA/skills/blob/04129ae32f6e67b5ef60a03920cc9ce7745193ef/skills/tao-run-deft-aoi/SKILL.md#L153",
+      "https://github.com/NVIDIA/skills/blob/04129ae32f6e67b5ef60a03920cc9ce7745193ef/plugins/nvidia-tao-toolkit/skills/tao-run-on-kubernetes/references/skill_info.yaml"
+    ]
+  },
+  {
+    "source": "catalog check",
+    "code": "path-missing",
+    "subject": "tao-run-deft-aoi-cosmos3",
+    "message": "'scripts/resolve_tao_model.py' (in 'scripts/resolve_tao_model.py') names no file in the skill directory; add the file or fix the path",
+    "reported": "'scripts/resolve_tao_model.py' (in 'scripts/resolve_tao_model.py') names no file in the skill directory; add the file or fix the path",
+    "file": "skills/tao-run-deft-aoi-cosmos3/SKILL.md",
+    "line": 40,
+    "location": "skills/tao-run-deft-aoi-cosmos3/SKILL.md:40",
+    "verdict": "info",
+    "proof": "The TAO plugin README explicitly lists shared helpers and templates. plugins/nvidia-tao-toolkit/scripts/resolve_tao_model.py is tracked in the full plugin. A standalone skill install needs its shared bank.",
+    "source_links": [
+      "https://github.com/NVIDIA/skills/blob/04129ae32f6e67b5ef60a03920cc9ce7745193ef/skills/tao-run-deft-aoi-cosmos3/SKILL.md#L40",
+      "https://github.com/NVIDIA/skills/blob/04129ae32f6e67b5ef60a03920cc9ce7745193ef/plugins/nvidia-tao-toolkit/scripts/resolve_tao_model.py",
+      "https://github.com/NVIDIA/skills/blob/04129ae32f6e67b5ef60a03920cc9ce7745193ef/plugins/nvidia-tao-toolkit/README.md#L18"
+    ]
+  },
+  {
+    "source": "catalog check",
+    "code": "path-missing",
+    "subject": "tao-run-deft-aoi-cosmos3",
+    "message": "'references/skill_info.yaml' (in 'references/skill_info.yaml') names no file in the skill directory; add the file or fix the path",
+    "reported": "'references/skill_info.yaml' (in 'references/skill_info.yaml') names no file in the skill directory; add the file or fix the path",
+    "file": "skills/tao-run-deft-aoi-cosmos3/SKILL.md",
+    "line": 169,
+    "location": "skills/tao-run-deft-aoi-cosmos3/SKILL.md:169",
+    "verdict": "false",
+    "proof": "The guide attributes this reference to the selected model. An example of the matching layout is plugins/nvidia-tao-toolkit/skills/tao-finetune-cosmos-reason/references/skill_info.yaml; Dokimi resolved it in the referring skill.",
+    "source_links": [
+      "https://github.com/NVIDIA/skills/blob/04129ae32f6e67b5ef60a03920cc9ce7745193ef/skills/tao-run-deft-aoi-cosmos3/SKILL.md#L169",
+      "https://github.com/NVIDIA/skills/blob/04129ae32f6e67b5ef60a03920cc9ce7745193ef/plugins/nvidia-tao-toolkit/skills/tao-finetune-cosmos-reason/references/skill_info.yaml"
+    ]
+  },
+  {
+    "source": "catalog check",
+    "code": "path-missing",
+    "subject": "tao-run-deft-cr-its-mining",
+    "message": "'assets/default_nearest_neighbors.yaml' (in 'assets/default_nearest_neighbors.yaml') names no file in the skill directory; add the file or fix the path",
+    "reported": "'assets/default_nearest_neighbors.yaml' (in 'assets/default_nearest_neighbors.yaml') names no file in the skill directory; add the file or fix the path",
+    "file": "skills/tao-run-deft-cr-its-mining/SKILL.md",
+    "line": 138,
+    "location": "skills/tao-run-deft-cr-its-mining/SKILL.md:138",
+    "verdict": "false",
+    "proof": "The guide attributes this reference to the tao-mine-nearest-neighbors. An example of the matching layout is plugins/nvidia-tao-toolkit/skills/tao-mine-nearest-neighbors/assets/default_nearest_neighbors.yaml; Dokimi resolved it in the referring skill.",
+    "source_links": [
+      "https://github.com/NVIDIA/skills/blob/04129ae32f6e67b5ef60a03920cc9ce7745193ef/skills/tao-run-deft-cr-its-mining/SKILL.md#L138",
+      "https://github.com/NVIDIA/skills/blob/04129ae32f6e67b5ef60a03920cc9ce7745193ef/plugins/nvidia-tao-toolkit/skills/tao-mine-nearest-neighbors/assets/default_nearest_neighbors.yaml"
+    ]
+  },
+  {
+    "source": "catalog check",
+    "code": "path-missing",
+    "subject": "tao-run-dinov3-ssl-deft",
+    "message": "'scripts/deft_container_handoff.py' (in 'scripts/deft_container_handoff.py') names no file in the skill directory; add the file or fix the path",
+    "reported": "'scripts/deft_container_handoff.py' (in 'scripts/deft_container_handoff.py') names no file in the skill directory; add the file or fix the path",
+    "file": "skills/tao-run-dinov3-ssl-deft/SKILL.md",
+    "line": 45,
+    "location": "skills/tao-run-dinov3-ssl-deft/SKILL.md:45",
+    "verdict": "unclear",
+    "proof": "The text refers to a repository-level helper, which is absent under the skill. The target deployment/source checkout was not established from this snapshot.",
+    "source_links": [
+      "https://github.com/NVIDIA/skills/blob/04129ae32f6e67b5ef60a03920cc9ce7745193ef/skills/tao-run-dinov3-ssl-deft/SKILL.md#L45"
+    ]
+  },
+  {
+    "source": "catalog check",
+    "code": "path-missing",
+    "subject": "tao-run-inference-service",
+    "message": "'scripts/resolve_tao_image.py' (in 'scripts/resolve_tao_image.py') names no file in the skill directory; add the file or fix the path",
+    "reported": "'scripts/resolve_tao_image.py' (in 'scripts/resolve_tao_image.py') names no file in the skill directory; add the file or fix the path",
+    "file": "skills/tao-run-inference-service/SKILL.md",
+    "line": 80,
+    "location": "skills/tao-run-inference-service/SKILL.md:80",
+    "verdict": "info",
+    "proof": "The TAO plugin README explicitly lists shared helpers and templates. plugins/nvidia-tao-toolkit/scripts/resolve_tao_image.py is tracked in the full plugin. A standalone skill install needs its shared bank.",
+    "source_links": [
+      "https://github.com/NVIDIA/skills/blob/04129ae32f6e67b5ef60a03920cc9ce7745193ef/skills/tao-run-inference-service/SKILL.md#L80",
+      "https://github.com/NVIDIA/skills/blob/04129ae32f6e67b5ef60a03920cc9ce7745193ef/plugins/nvidia-tao-toolkit/scripts/resolve_tao_image.py",
+      "https://github.com/NVIDIA/skills/blob/04129ae32f6e67b5ef60a03920cc9ce7745193ef/plugins/nvidia-tao-toolkit/README.md#L18"
+    ]
+  },
+  {
+    "source": "catalog check",
+    "code": "path-missing",
+    "subject": "tao-run-inference-service",
+    "message": "'scripts/resolve_versions_key.py' (in 'scripts/resolve_versions_key.py') names no file in the skill directory; add the file or fix the path",
+    "reported": "'scripts/resolve_versions_key.py' (in 'scripts/resolve_versions_key.py') names no file in the skill directory; add the file or fix the path",
+    "file": "skills/tao-run-inference-service/SKILL.md",
+    "line": 81,
+    "location": "skills/tao-run-inference-service/SKILL.md:81",
+    "verdict": "info",
+    "proof": "The TAO plugin README explicitly lists shared helpers and templates. plugins/nvidia-tao-toolkit/scripts/resolve_versions_key.py is tracked in the full plugin. A standalone skill install needs its shared bank.",
+    "source_links": [
+      "https://github.com/NVIDIA/skills/blob/04129ae32f6e67b5ef60a03920cc9ce7745193ef/skills/tao-run-inference-service/SKILL.md#L81",
+      "https://github.com/NVIDIA/skills/blob/04129ae32f6e67b5ef60a03920cc9ce7745193ef/plugins/nvidia-tao-toolkit/scripts/resolve_versions_key.py",
+      "https://github.com/NVIDIA/skills/blob/04129ae32f6e67b5ef60a03920cc9ce7745193ef/plugins/nvidia-tao-toolkit/README.md#L18"
+    ]
+  },
+  {
+    "source": "catalog check",
+    "code": "path-missing",
+    "subject": "tao-run-on-kubernetes",
+    "message": "'templates/k8s/single-pod-job.yaml.tmpl' (in 'templates/k8s/single-pod-job.yaml.tmpl') names no file in the skill directory; add the file or fix the path",
+    "reported": "'templates/k8s/single-pod-job.yaml.tmpl' (in 'templates/k8s/single-pod-job.yaml.tmpl') names no file in the skill directory; add the file or fix the path",
+    "file": "skills/tao-run-on-kubernetes/SKILL.md",
+    "line": 147,
+    "location": "skills/tao-run-on-kubernetes/SKILL.md:147",
+    "verdict": "info",
+    "proof": "The TAO plugin README explicitly lists shared helpers and templates. plugins/nvidia-tao-toolkit/templates/k8s/single-pod-job.yaml.tmpl is tracked in the full plugin. A standalone skill install needs its shared bank.",
+    "source_links": [
+      "https://github.com/NVIDIA/skills/blob/04129ae32f6e67b5ef60a03920cc9ce7745193ef/skills/tao-run-on-kubernetes/SKILL.md#L147",
+      "https://github.com/NVIDIA/skills/blob/04129ae32f6e67b5ef60a03920cc9ce7745193ef/plugins/nvidia-tao-toolkit/templates/k8s/single-pod-job.yaml.tmpl",
+      "https://github.com/NVIDIA/skills/blob/04129ae32f6e67b5ef60a03920cc9ce7745193ef/plugins/nvidia-tao-toolkit/README.md#L18"
+    ]
+  },
+  {
+    "source": "catalog check",
+    "code": "path-missing",
+    "subject": "tao-run-on-kubernetes",
+    "message": "'templates/k8s/indexed-job.yaml.tmpl' (in 'templates/k8s/indexed-job.yaml.tmpl') names no file in the skill directory; add the file or fix the path",
+    "reported": "'templates/k8s/indexed-job.yaml.tmpl' (in 'templates/k8s/indexed-job.yaml.tmpl') names no file in the skill directory; add the file or fix the path",
+    "file": "skills/tao-run-on-kubernetes/SKILL.md",
+    "line": 197,
+    "location": "skills/tao-run-on-kubernetes/SKILL.md:197",
+    "verdict": "info",
+    "proof": "The TAO plugin README explicitly lists shared helpers and templates. plugins/nvidia-tao-toolkit/templates/k8s/indexed-job.yaml.tmpl is tracked in the full plugin. A standalone skill install needs its shared bank.",
+    "source_links": [
+      "https://github.com/NVIDIA/skills/blob/04129ae32f6e67b5ef60a03920cc9ce7745193ef/skills/tao-run-on-kubernetes/SKILL.md#L197",
+      "https://github.com/NVIDIA/skills/blob/04129ae32f6e67b5ef60a03920cc9ce7745193ef/plugins/nvidia-tao-toolkit/templates/k8s/indexed-job.yaml.tmpl",
+      "https://github.com/NVIDIA/skills/blob/04129ae32f6e67b5ef60a03920cc9ce7745193ef/plugins/nvidia-tao-toolkit/README.md#L18"
+    ]
+  },
+  {
+    "source": "catalog check",
+    "code": "path-missing",
+    "subject": "tao-run-on-slurm",
+    "message": "'templates/slurm/singlenode.sbatch.tmpl' (in 'templates/slurm/singlenode.sbatch.tmpl') names no file in the skill directory; add the file or fix the path",
+    "reported": "'templates/slurm/singlenode.sbatch.tmpl' (in 'templates/slurm/singlenode.sbatch.tmpl') names no file in the skill directory; add the file or fix the path",
+    "file": "skills/tao-run-on-slurm/SKILL.md",
+    "line": 108,
+    "location": "skills/tao-run-on-slurm/SKILL.md:108",
+    "verdict": "info",
+    "proof": "The TAO plugin README explicitly lists shared helpers and templates. plugins/nvidia-tao-toolkit/templates/slurm/singlenode.sbatch.tmpl is tracked in the full plugin. A standalone skill install needs its shared bank.",
+    "source_links": [
+      "https://github.com/NVIDIA/skills/blob/04129ae32f6e67b5ef60a03920cc9ce7745193ef/skills/tao-run-on-slurm/SKILL.md#L108",
+      "https://github.com/NVIDIA/skills/blob/04129ae32f6e67b5ef60a03920cc9ce7745193ef/plugins/nvidia-tao-toolkit/templates/slurm/singlenode.sbatch.tmpl",
+      "https://github.com/NVIDIA/skills/blob/04129ae32f6e67b5ef60a03920cc9ce7745193ef/plugins/nvidia-tao-toolkit/README.md#L18"
+    ]
+  },
+  {
+    "source": "catalog check",
+    "code": "path-missing",
+    "subject": "tao-run-on-slurm",
+    "message": "'templates/slurm/multinode.sbatch.tmpl' (in 'templates/slurm/multinode.sbatch.tmpl') names no file in the skill directory; add the file or fix the path",
+    "reported": "'templates/slurm/multinode.sbatch.tmpl' (in 'templates/slurm/multinode.sbatch.tmpl') names no file in the skill directory; add the file or fix the path",
+    "file": "skills/tao-run-on-slurm/SKILL.md",
+    "line": 166,
+    "location": "skills/tao-run-on-slurm/SKILL.md:166",
+    "verdict": "info",
+    "proof": "The TAO plugin README explicitly lists shared helpers and templates. plugins/nvidia-tao-toolkit/templates/slurm/multinode.sbatch.tmpl is tracked in the full plugin. A standalone skill install needs its shared bank.",
+    "source_links": [
+      "https://github.com/NVIDIA/skills/blob/04129ae32f6e67b5ef60a03920cc9ce7745193ef/skills/tao-run-on-slurm/SKILL.md#L166",
+      "https://github.com/NVIDIA/skills/blob/04129ae32f6e67b5ef60a03920cc9ce7745193ef/plugins/nvidia-tao-toolkit/templates/slurm/multinode.sbatch.tmpl",
+      "https://github.com/NVIDIA/skills/blob/04129ae32f6e67b5ef60a03920cc9ce7745193ef/plugins/nvidia-tao-toolkit/README.md#L18"
+    ]
+  },
+  {
+    "source": "catalog check",
+    "code": "path-missing",
+    "subject": "tao-run-on-slurm",
+    "message": "'scripts/nccl_allreduce_probe.py' (in 'scripts/nccl_allreduce_probe.py') names no file in the skill directory; add the file or fix the path",
+    "reported": "'scripts/nccl_allreduce_probe.py' (in 'scripts/nccl_allreduce_probe.py') names no file in the skill directory; add the file or fix the path",
+    "file": "skills/tao-run-on-slurm/SKILL.md",
+    "line": 171,
+    "location": "skills/tao-run-on-slurm/SKILL.md:171",
+    "verdict": "info",
+    "proof": "The TAO plugin README explicitly lists shared helpers and templates. plugins/nvidia-tao-toolkit/scripts/nccl_allreduce_probe.py is tracked in the full plugin. A standalone skill install needs its shared bank.",
+    "source_links": [
+      "https://github.com/NVIDIA/skills/blob/04129ae32f6e67b5ef60a03920cc9ce7745193ef/skills/tao-run-on-slurm/SKILL.md#L171",
+      "https://github.com/NVIDIA/skills/blob/04129ae32f6e67b5ef60a03920cc9ce7745193ef/plugins/nvidia-tao-toolkit/scripts/nccl_allreduce_probe.py",
+      "https://github.com/NVIDIA/skills/blob/04129ae32f6e67b5ef60a03920cc9ce7745193ef/plugins/nvidia-tao-toolkit/README.md#L18"
+    ]
+  },
+  {
+    "source": "catalog check",
+    "code": "path-missing",
+    "subject": "tao-setup",
+    "message": "'references/skill_info.yaml' (in 'references/skill_info.yaml') names no file in the skill directory; add the file or fix the path",
+    "reported": "'references/skill_info.yaml' (in 'references/skill_info.yaml') names no file in the skill directory; add the file or fix the path",
+    "file": "skills/tao-setup/SKILL.md",
+    "line": 79,
+    "location": "skills/tao-setup/SKILL.md:79",
+    "verdict": "false",
+    "proof": "The guide attributes this reference to the selected model. An example of the matching layout is plugins/nvidia-tao-toolkit/skills/tao-analyze-detection-kpi/references/skill_info.yaml; Dokimi resolved it in the referring skill.",
+    "source_links": [
+      "https://github.com/NVIDIA/skills/blob/04129ae32f6e67b5ef60a03920cc9ce7745193ef/skills/tao-setup/SKILL.md#L79",
+      "https://github.com/NVIDIA/skills/blob/04129ae32f6e67b5ef60a03920cc9ce7745193ef/plugins/nvidia-tao-toolkit/skills/tao-analyze-detection-kpi/references/skill_info.yaml"
+    ]
+  },
+  {
+    "source": "catalog check",
+    "code": "path-missing",
+    "subject": "tao-setup",
+    "message": "'scripts/tao_job_record.py' (in 'scripts/tao_job_record.py open') names no file in the skill directory; add the file or fix the path",
+    "reported": "'scripts/tao_job_record.py' (in 'scripts/tao_job_record.py open') names no file in the skill directory; add the file or fix the path",
+    "file": "skills/tao-setup/SKILL.md",
+    "line": 140,
+    "location": "skills/tao-setup/SKILL.md:140",
+    "verdict": "info",
+    "proof": "The TAO plugin README explicitly lists shared helpers and templates. plugins/nvidia-tao-toolkit/scripts/tao_job_record.py is tracked in the full plugin. A standalone skill install needs its shared bank.",
+    "source_links": [
+      "https://github.com/NVIDIA/skills/blob/04129ae32f6e67b5ef60a03920cc9ce7745193ef/skills/tao-setup/SKILL.md#L140",
+      "https://github.com/NVIDIA/skills/blob/04129ae32f6e67b5ef60a03920cc9ce7745193ef/plugins/nvidia-tao-toolkit/scripts/tao_job_record.py",
+      "https://github.com/NVIDIA/skills/blob/04129ae32f6e67b5ef60a03920cc9ce7745193ef/plugins/nvidia-tao-toolkit/README.md#L18"
+    ]
+  },
+  {
+    "source": "catalog check",
+    "code": "path-missing",
+    "subject": "tao-setup",
+    "message": "'scripts/nccl_allreduce_probe.py' (in 'scripts/nccl_allreduce_probe.py') names no file in the skill directory; add the file or fix the path",
+    "reported": "'scripts/nccl_allreduce_probe.py' (in 'scripts/nccl_allreduce_probe.py') names no file in the skill directory; add the file or fix the path",
+    "file": "skills/tao-setup/SKILL.md",
+    "line": 164,
+    "location": "skills/tao-setup/SKILL.md:164",
+    "verdict": "info",
+    "proof": "The TAO plugin README explicitly lists shared helpers and templates. plugins/nvidia-tao-toolkit/scripts/nccl_allreduce_probe.py is tracked in the full plugin. A standalone skill install needs its shared bank.",
+    "source_links": [
+      "https://github.com/NVIDIA/skills/blob/04129ae32f6e67b5ef60a03920cc9ce7745193ef/skills/tao-setup/SKILL.md#L164",
+      "https://github.com/NVIDIA/skills/blob/04129ae32f6e67b5ef60a03920cc9ce7745193ef/plugins/nvidia-tao-toolkit/scripts/nccl_allreduce_probe.py",
+      "https://github.com/NVIDIA/skills/blob/04129ae32f6e67b5ef60a03920cc9ce7745193ef/plugins/nvidia-tao-toolkit/README.md#L18"
+    ]
+  },
+  {
+    "source": "catalog check",
+    "code": "path-missing",
+    "subject": "tao-train-single-step",
+    "message": "'scripts/list_tao_models.py' (in 'scripts/list_tao_models.py --scope automl --format json') names no file in the skill directory; add the file or fix the path",
+    "reported": "'scripts/list_tao_models.py' (in 'scripts/list_tao_models.py --scope automl --format json') names no file in the skill directory; add the file or fix the path",
+    "file": "skills/tao-train-single-step/SKILL.md",
+    "line": 65,
+    "location": "skills/tao-train-single-step/SKILL.md:65",
+    "verdict": "info",
+    "proof": "The TAO plugin README explicitly lists shared helpers and templates. plugins/nvidia-tao-toolkit/scripts/list_tao_models.py is tracked in the full plugin. A standalone skill install needs its shared bank.",
+    "source_links": [
+      "https://github.com/NVIDIA/skills/blob/04129ae32f6e67b5ef60a03920cc9ce7745193ef/skills/tao-train-single-step/SKILL.md#L65",
+      "https://github.com/NVIDIA/skills/blob/04129ae32f6e67b5ef60a03920cc9ce7745193ef/plugins/nvidia-tao-toolkit/scripts/list_tao_models.py",
+      "https://github.com/NVIDIA/skills/blob/04129ae32f6e67b5ef60a03920cc9ce7745193ef/plugins/nvidia-tao-toolkit/README.md#L18"
+    ]
+  },
+  {
+    "source": "catalog check",
+    "code": "path-missing",
+    "subject": "tao-train-single-step",
+    "message": "'scripts/resolve_tao_image.py' (in 'scripts/resolve_tao_image.py --model <network> --action train --format text') names no file in the skill directory; add the file or fix the path",
+    "reported": "'scripts/resolve_tao_image.py' (in 'scripts/resolve_tao_image.py --model <network> --action train --format text') names no file in the skill directory; add the file or fix the path",
+    "file": "skills/tao-train-single-step/SKILL.md",
+    "line": 76,
+    "location": "skills/tao-train-single-step/SKILL.md:76",
+    "verdict": "info",
+    "proof": "The TAO plugin README explicitly lists shared helpers and templates. plugins/nvidia-tao-toolkit/scripts/resolve_tao_image.py is tracked in the full plugin. A standalone skill install needs its shared bank.",
+    "source_links": [
+      "https://github.com/NVIDIA/skills/blob/04129ae32f6e67b5ef60a03920cc9ce7745193ef/skills/tao-train-single-step/SKILL.md#L76",
+      "https://github.com/NVIDIA/skills/blob/04129ae32f6e67b5ef60a03920cc9ce7745193ef/plugins/nvidia-tao-toolkit/scripts/resolve_tao_image.py",
+      "https://github.com/NVIDIA/skills/blob/04129ae32f6e67b5ef60a03920cc9ce7745193ef/plugins/nvidia-tao-toolkit/README.md#L18"
+    ]
+  },
+  {
+    "source": "catalog check",
+    "code": "path-missing",
+    "subject": "trtllm-serve-config-guide",
+    "message": "'examples/configs/database/lookup.yaml' (in 'examples/configs/database/lookup.yaml') names no file in the skill directory; add the file or fix the path",
+    "reported": "'examples/configs/database/lookup.yaml' (in 'examples/configs/database/lookup.yaml') names no file in the skill directory; add the file or fix the path",
+    "file": "skills/trtllm-serve-config-guide/SKILL.md",
+    "line": 41,
+    "location": "skills/trtllm-serve-config-guide/SKILL.md:41",
+    "verdict": "false",
+    "proof": "The instructions identify the configuration and examples as belonging to TensorRT-LLM. This scan inspected just the guidance repository. The warning to add examples/configs/database/lookup.yaml to this skill uses the wrong scope. The external release was not tested.",
+    "source_links": [
+      "https://github.com/NVIDIA/skills/blob/04129ae32f6e67b5ef60a03920cc9ce7745193ef/skills/trtllm-serve-config-guide/SKILL.md#L41"
+    ]
+  },
+  {
+    "source": "catalog check",
+    "code": "path-missing",
+    "subject": "trtllm-serve-config-guide",
+    "message": "'examples/configs/curated/lookup.yaml' (in 'examples/configs/curated/lookup.yaml') names no file in the skill directory; add the file or fix the path",
+    "reported": "'examples/configs/curated/lookup.yaml' (in 'examples/configs/curated/lookup.yaml') names no file in the skill directory; add the file or fix the path",
+    "file": "skills/trtllm-serve-config-guide/SKILL.md",
+    "line": 49,
+    "location": "skills/trtllm-serve-config-guide/SKILL.md:49",
+    "verdict": "false",
+    "proof": "The instructions identify the configuration and examples as belonging to TensorRT-LLM. This scan inspected just the guidance repository. The warning to add examples/configs/curated/lookup.yaml to this skill uses the wrong scope. The external release was not tested.",
+    "source_links": [
+      "https://github.com/NVIDIA/skills/blob/04129ae32f6e67b5ef60a03920cc9ce7745193ef/skills/trtllm-serve-config-guide/SKILL.md#L49"
+    ]
+  },
+  {
+    "source": "catalog check",
+    "code": "path-missing",
+    "subject": "trtllm-serve-config-guide",
+    "message": "'examples/models/core/deepseek_v3/README.md' (in 'examples/models/core/deepseek_v3/README.md') names no file in the skill directory; add the file or fix the path",
+    "reported": "'examples/models/core/deepseek_v3/README.md' (in 'examples/models/core/deepseek_v3/README.md') names no file in the skill directory; add the file or fix the path",
+    "file": "skills/trtllm-serve-config-guide/SKILL.md",
+    "line": 63,
+    "location": "skills/trtllm-serve-config-guide/SKILL.md:63",
+    "verdict": "false",
+    "proof": "The instructions identify the configuration and examples as belonging to TensorRT-LLM. This scan inspected just the guidance repository. The warning to add examples/models/core/deepseek_v3/README.md to this skill uses the wrong scope. The external release was not tested.",
+    "source_links": [
+      "https://github.com/NVIDIA/skills/blob/04129ae32f6e67b5ef60a03920cc9ce7745193ef/skills/trtllm-serve-config-guide/SKILL.md#L63"
+    ]
+  },
+  {
+    "source": "catalog check",
+    "code": "path-missing",
+    "subject": "vss-generate-video-report",
+    "message": "'references/services/sop.md' (in 'references/services/sop.md') names no file in the skill directory; add the file or fix the path",
+    "reported": "'references/services/sop.md' (in 'references/services/sop.md') names no file in the skill directory; add the file or fix the path",
+    "file": "skills/vss-generate-video-report/SKILL.md",
+    "line": 110,
+    "location": "skills/vss-generate-video-report/SKILL.md:110",
+    "verdict": "false",
+    "proof": "The guide attributes this reference to the vss-build-vision-ai. An example of the matching layout is skills/vss-build-vision-ai/references/services/sop.md; Dokimi resolved it in the referring skill.",
+    "source_links": [
+      "https://github.com/NVIDIA/skills/blob/04129ae32f6e67b5ef60a03920cc9ce7745193ef/skills/vss-generate-video-report/SKILL.md#L110",
+      "https://github.com/NVIDIA/skills/blob/04129ae32f6e67b5ef60a03920cc9ce7745193ef/skills/vss-build-vision-ai/references/services/sop.md"
+    ]
+  }
+]

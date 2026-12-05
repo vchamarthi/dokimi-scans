@@ -1,0 +1,1523 @@
+{
+  "schema_version": "plan.v1",
+  "run_id": "20261202T220323Z-e5bbd386",
+  "dokimi_version": "0.2.0",
+  "subjects": [
+    {
+      "id": "skill/X MCP guide",
+      "kind": "skill",
+      "sha": "2d63484fd8cfee92618c79d2131d5e53822cb40f",
+      "fingerprint": "5cbca728a9e3d37c9457a2f68aff67903cfe27abc13f863e1e42ae8c316e6235"
+    },
+    {
+      "id": "skill/X Money guide",
+      "kind": "skill",
+      "sha": "2d63484fd8cfee92618c79d2131d5e53822cb40f",
+      "fingerprint": "996f61870c95cecba94058a189e2f9d2d4fe98b887bfd7db78902832c762c7f2"
+    },
+    {
+      "id": "skill/add-dictation",
+      "kind": "skill",
+      "sha": "2d63484fd8cfee92618c79d2131d5e53822cb40f",
+      "fingerprint": "e482765aea72a9cdf350e6e9d709d00a1efd0a9a487f7c6b3d71423d9f53f7bf"
+    },
+    {
+      "id": "skill/add-read-aloud",
+      "kind": "skill",
+      "sha": "2d63484fd8cfee92618c79d2131d5e53822cb40f",
+      "fingerprint": "7f43013c8122805313da415d0aa608ebfd6a522a21ef8e25b76bb335002da146"
+    },
+    {
+      "id": "skill/add-voice",
+      "kind": "skill",
+      "sha": "2d63484fd8cfee92618c79d2131d5e53822cb40f",
+      "fingerprint": "1c588428419b1ea5ed7b1728972cd819200ec33cb01497061393c9f2e6a08072"
+    },
+    {
+      "id": "skill/advisor",
+      "kind": "skill",
+      "sha": "2d63484fd8cfee92618c79d2131d5e53822cb40f",
+      "fingerprint": "89c1fe6b53c168f7ec56197775fe2c085c506d18bf2a53d6168d47c4b009aca8"
+    },
+    {
+      "id": "skill/architect",
+      "kind": "skill",
+      "sha": "2d63484fd8cfee92618c79d2131d5e53822cb40f",
+      "fingerprint": "4fc12e4b28f4a0f189729e00fd9aa82012f1d98b10ded6e55aca44fa330ef504"
+    },
+    {
+      "id": "skill/arena",
+      "kind": "skill",
+      "sha": "2d63484fd8cfee92618c79d2131d5e53822cb40f",
+      "fingerprint": "0499123ba9b3d9b631a0b48e80b7ed77492c982ca02f3e6794ce70878fd574af"
+    },
+    {
+      "id": "skill/automate-me",
+      "kind": "skill",
+      "sha": "2d63484fd8cfee92618c79d2131d5e53822cb40f",
+      "fingerprint": "d4942ed7e9b969a9f0e990f9c96b7db28c70b34422ceb77e1371006ea43e99c0"
+    },
+    {
+      "id": "skill/benchmark-checklist",
+      "kind": "skill",
+      "sha": "2d63484fd8cfee92618c79d2131d5e53822cb40f",
+      "fingerprint": "e4e7144c0a3876f5b77d23be37c0544ee59e127c370d206a69355044798572bf"
+    },
+    {
+      "id": "skill/blast-radius",
+      "kind": "skill",
+      "sha": "2d63484fd8cfee92618c79d2131d5e53822cb40f",
+      "fingerprint": "eaaebe1d75a291ff61cf804ab709b528ba0f873a479791d9b9503195016392fe"
+    },
+    {
+      "id": "skill/bro",
+      "kind": "skill",
+      "sha": "2d63484fd8cfee92618c79d2131d5e53822cb40f",
+      "fingerprint": "c2a57f8750d6cd6dfdfbec3d47d3b69cdd4691573e23a75220629fc50eff32de"
+    },
+    {
+      "id": "skill/build-figma",
+      "kind": "skill",
+      "sha": "2d63484fd8cfee92618c79d2131d5e53822cb40f",
+      "fingerprint": "3da4e084864acf80d119117e9dec32cc7791fe619d3b2123fe25e721272d7ca9"
+    },
+    {
+      "id": "skill/cancel-ralph",
+      "kind": "skill",
+      "sha": "2d63484fd8cfee92618c79d2131d5e53822cb40f",
+      "fingerprint": "e865110e90d32999036bce26d9a13d30847f35286e99fa033f5d255d752065a2"
+    },
+    {
+      "id": "skill/check-agent-compatibility",
+      "kind": "skill",
+      "sha": "2d63484fd8cfee92618c79d2131d5e53822cb40f",
+      "fingerprint": "9501a715f3360faa96878cc657d0a08a8ec9f0cb8428a07ecc3b45a56753ef71"
+    },
+    {
+      "id": "skill/check-compiler-errors",
+      "kind": "skill",
+      "sha": "2d63484fd8cfee92618c79d2131d5e53822cb40f",
+      "fingerprint": "44ae20d77fe96351bc571e5bd92cee7105b291c1b29cf75dfc7a3366f0f39dcf"
+    },
+    {
+      "id": "skill/cli-for-agents",
+      "kind": "skill",
+      "sha": "2d63484fd8cfee92618c79d2131d5e53822cb40f",
+      "fingerprint": "1a815350fc4db88e07f5756466447070e0fcdac87fb1abf517f617ad3febfbed"
+    },
+    {
+      "id": "skill/continual-learning",
+      "kind": "skill",
+      "sha": "2d63484fd8cfee92618c79d2131d5e53822cb40f",
+      "fingerprint": "c489603769fdbcc2da80bc21a1e218a1ecf1ec1979eec4473c5953a58a257e78"
+    },
+    {
+      "id": "skill/control-cli",
+      "kind": "skill",
+      "sha": "2d63484fd8cfee92618c79d2131d5e53822cb40f",
+      "fingerprint": "a45f1e22df76bb814848df10b6228272c6460a72ea901c7b89e37b31148d7bda"
+    },
+    {
+      "id": "skill/control-ui",
+      "kind": "skill",
+      "sha": "2d63484fd8cfee92618c79d2131d5e53822cb40f",
+      "fingerprint": "94ee02284ad75f91f5fefec487d797d9e9e33c451b9719b53bfeae00c865234c"
+    },
+    {
+      "id": "skill/correct",
+      "kind": "skill",
+      "sha": "2d63484fd8cfee92618c79d2131d5e53822cb40f",
+      "fingerprint": "b8f0794cb395f5bdea021888bbd6f52e4808ee3f9359655ed7772889161614b8"
+    },
+    {
+      "id": "skill/create-formal-verification-skill",
+      "kind": "skill",
+      "sha": "2d63484fd8cfee92618c79d2131d5e53822cb40f",
+      "fingerprint": "f00191ae33cfb54045727003cae4131b46547bc0512868543a8e66e0ff674cbe"
+    },
+    {
+      "id": "skill/create-learning-path",
+      "kind": "skill",
+      "sha": "2d63484fd8cfee92618c79d2131d5e53822cb40f",
+      "fingerprint": "4e72e78d177dfe200ab940a2656434f8121acb3cc232f0cb6fff6bb740c3292d"
+    },
+    {
+      "id": "skill/create-plugin-scaffold",
+      "kind": "skill",
+      "sha": "2d63484fd8cfee92618c79d2131d5e53822cb40f",
+      "fingerprint": "c232810a3146e87c280c4212f0259216dd6ebbb34afbaa5b7f2a84952f651df0"
+    },
+    {
+      "id": "skill/create-verification-skill",
+      "kind": "skill",
+      "sha": "2d63484fd8cfee92618c79d2131d5e53822cb40f",
+      "fingerprint": "52f15b7100ae591fe66b26d881fd5734b1931ba2faa1a30903861c75e0972490"
+    },
+    {
+      "id": "skill/cursor-sdk",
+      "kind": "skill",
+      "sha": "2d63484fd8cfee92618c79d2131d5e53822cb40f",
+      "fingerprint": "633e2e959916a0d29742d9a647892d93f31bf24c2a844c7e0441284113ecb8f6"
+    },
+    {
+      "id": "skill/debug-voice",
+      "kind": "skill",
+      "sha": "2d63484fd8cfee92618c79d2131d5e53822cb40f",
+      "fingerprint": "12b5c185744c13ecfaf094d32e6c1d0509e15599a3d74fac7d71ead2dc8e54ae"
+    },
+    {
+      "id": "skill/deslop",
+      "kind": "skill",
+      "sha": "2d63484fd8cfee92618c79d2131d5e53822cb40f",
+      "fingerprint": "a8979da680a85939f86a352d80df842caa4cd0ef8992427417e26de8a0f2b444"
+    },
+    {
+      "id": "skill/docs-canvas",
+      "kind": "skill",
+      "sha": "2d63484fd8cfee92618c79d2131d5e53822cb40f",
+      "fingerprint": "f558c9688cae1c99c42272cce79e537013c1afd558e2ca103cdefdeaaa48efd7"
+    },
+    {
+      "id": "skill/dyl-mode",
+      "kind": "skill",
+      "sha": "2d63484fd8cfee92618c79d2131d5e53822cb40f",
+      "fingerprint": "5acf2f7455a4f47828d7d8019df6749ee678b7c87a8e4d67c5810770d2ce58c8"
+    },
+    {
+      "id": "skill/dyl-ready-pr",
+      "kind": "skill",
+      "sha": "2d63484fd8cfee92618c79d2131d5e53822cb40f",
+      "fingerprint": "c302857b734af98644a51a8b267a9680862c33eefb3e655e4bf5c231e5f194e0"
+    },
+    {
+      "id": "skill/dyl-review",
+      "kind": "skill",
+      "sha": "2d63484fd8cfee92618c79d2131d5e53822cb40f",
+      "fingerprint": "87e965ffa23c28044fd6c452f36db91c31f9c6e6cf58ac5fe18db5c04fcccb3f"
+    },
+    {
+      "id": "skill/figure-it-out",
+      "kind": "skill",
+      "sha": "2d63484fd8cfee92618c79d2131d5e53822cb40f",
+      "fingerprint": "6d13644b47a24aa97cec307c08b7a7a163ec11db0351e86f2929485a0cf733d8"
+    },
+    {
+      "id": "skill/fix-ci",
+      "kind": "skill",
+      "sha": "2d63484fd8cfee92618c79d2131d5e53822cb40f",
+      "fingerprint": "d53b4b27c8c4a69dff3c96f258e4c830fcfdd60a59f3d0a1fe5759d1fd3ffbce"
+    },
+    {
+      "id": "skill/fix-merge-conflicts",
+      "kind": "skill",
+      "sha": "2d63484fd8cfee92618c79d2131d5e53822cb40f",
+      "fingerprint": "7549ecfee6237fb31c46e6d5f0e3c0a77d3ed61316383d54305d8bc4d2cbc243"
+    },
+    {
+      "id": "skill/get-pr-comments",
+      "kind": "skill",
+      "sha": "2d63484fd8cfee92618c79d2131d5e53822cb40f",
+      "fingerprint": "8cceef17914bf7ffe73bf663f7d3f421de0ff087c57cddc54b02caea5aa8efd8"
+    },
+    {
+      "id": "skill/google-docs",
+      "kind": "skill",
+      "sha": "2d63484fd8cfee92618c79d2131d5e53822cb40f",
+      "fingerprint": "66df99b23b20da6a28e81b571337676ea768bce05c1bc1f677f7c54130b1c504"
+    },
+    {
+      "id": "skill/google-drive",
+      "kind": "skill",
+      "sha": "2d63484fd8cfee92618c79d2131d5e53822cb40f",
+      "fingerprint": "5580f212a5d9b4470edd6b960cf0c94dfc37a5b1ad4cafc3c94979cf6f9e173b"
+    },
+    {
+      "id": "skill/google-sheets",
+      "kind": "skill",
+      "sha": "2d63484fd8cfee92618c79d2131d5e53822cb40f",
+      "fingerprint": "3006d3926d7bd773ba65adf07b5092b4c7b4555a29c8838c80ee591c21a98a27"
+    },
+    {
+      "id": "skill/google-slides",
+      "kind": "skill",
+      "sha": "2d63484fd8cfee92618c79d2131d5e53822cb40f",
+      "fingerprint": "236eadc1c50ed3c61337cbe15e705a1543b5b4d0d7785525a08e258835361ec0"
+    },
+    {
+      "id": "skill/how",
+      "kind": "skill",
+      "sha": "2d63484fd8cfee92618c79d2131d5e53822cb40f",
+      "fingerprint": "d2c5e0dbef52128eba35359059f35b03160966160f6c19262e144977f06b7062"
+    },
+    {
+      "id": "skill/in-your-own-words",
+      "kind": "skill",
+      "sha": "2d63484fd8cfee92618c79d2131d5e53822cb40f",
+      "fingerprint": "7d77838cf510f7eb1281f263dcf34c9e8a9f6640ca46556e3508f768b7dcae19"
+    },
+    {
+      "id": "skill/interrogate",
+      "kind": "skill",
+      "sha": "2d63484fd8cfee92618c79d2131d5e53822cb40f",
+      "fingerprint": "ef34a669830543ce237bc14da4437e1142c027b9d9f5c811fbebfe17d388c0c9"
+    },
+    {
+      "id": "skill/ketchup",
+      "kind": "skill",
+      "sha": "2d63484fd8cfee92618c79d2131d5e53822cb40f",
+      "fingerprint": "01b85ff4a506a0ab3137192580c46e00418cfefa79f04f497ed3b42450f30a27"
+    },
+    {
+      "id": "skill/ketchup-video",
+      "kind": "skill",
+      "sha": "2d63484fd8cfee92618c79d2131d5e53822cb40f",
+      "fingerprint": "98c453591f22b907e212245336e376d01e8d5ed873d3fbc2033cfd6c7e1b0157"
+    },
+    {
+      "id": "skill/loop-on-ci",
+      "kind": "skill",
+      "sha": "2d63484fd8cfee92618c79d2131d5e53822cb40f",
+      "fingerprint": "7aa5d02655ee177949a58380dc86a08a9420ac69ef4503660a165e57ded7d98c"
+    },
+    {
+      "id": "skill/maintain-formal-verification-skill",
+      "kind": "skill",
+      "sha": "2d63484fd8cfee92618c79d2131d5e53822cb40f",
+      "fingerprint": "bdc7bd8f6b0dcf822fe58488300d84bbfdaab2beb64e2376a537f98391931824"
+    },
+    {
+      "id": "skill/maintain-verification-skill",
+      "kind": "skill",
+      "sha": "2d63484fd8cfee92618c79d2131d5e53822cb40f",
+      "fingerprint": "845c4fbf87d80be690756338f75e140574824e69086bf3cace8cd87a71ed62ad"
+    },
+    {
+      "id": "skill/make-bot-ui",
+      "kind": "skill",
+      "sha": "2d63484fd8cfee92618c79d2131d5e53822cb40f",
+      "fingerprint": "2db7422626c1c3aa3526fbf3148e1623ac33e625f90441ad0fb7b2211207ffce"
+    },
+    {
+      "id": "skill/make-pr-easy-to-review",
+      "kind": "skill",
+      "sha": "2d63484fd8cfee92618c79d2131d5e53822cb40f",
+      "fingerprint": "0080ddca8cffd6071e1d0020d88ab3c5ead5661111d312117fcfb8134140cd0e"
+    },
+    {
+      "id": "skill/new-branch-and-pr",
+      "kind": "skill",
+      "sha": "2d63484fd8cfee92618c79d2131d5e53822cb40f",
+      "fingerprint": "81b5eeec8bb0789f006d8d7dee773e4a8b077f4ef1fbb41624ff19ec231b9794"
+    },
+    {
+      "id": "skill/no-comments",
+      "kind": "skill",
+      "sha": "2d63484fd8cfee92618c79d2131d5e53822cb40f",
+      "fingerprint": "13f6857e1d111f5d9987fcfa3f1849b12b6394c718845c30bf9f3de3fa152df7"
+    },
+    {
+      "id": "skill/orchestrate",
+      "kind": "skill",
+      "sha": "2d63484fd8cfee92618c79d2131d5e53822cb40f",
+      "fingerprint": "c147adf237d65489da5b69621cf8b59648525dd89b6a9abbd359322149a6aed8"
+    },
+    {
+      "id": "skill/origin-api",
+      "kind": "skill",
+      "sha": "2d63484fd8cfee92618c79d2131d5e53822cb40f",
+      "fingerprint": "24589c3f60ae0e3cd32ece0ae3a7aacafa56b7134c70e88f7390669caa6984c6"
+    },
+    {
+      "id": "skill/port-github-app-to-origin",
+      "kind": "skill",
+      "sha": "2d63484fd8cfee92618c79d2131d5e53822cb40f",
+      "fingerprint": "3e71fda93d52db9e154c47b00d45ccde158ebed3112b0f8a1b7f6ea581e1e51c"
+    },
+    {
+      "id": "skill/poteto-help",
+      "kind": "skill",
+      "sha": "2d63484fd8cfee92618c79d2131d5e53822cb40f",
+      "fingerprint": "216d686f952e0d0f3cb6dafc830891249daba6bba246639439a80ae160c8dd5b"
+    },
+    {
+      "id": "skill/poteto-mode",
+      "kind": "skill",
+      "sha": "2d63484fd8cfee92618c79d2131d5e53822cb40f",
+      "fingerprint": "d93f2b5956fac010dbd001f7c3104caedcd46128a335fd7939bf601d3d4fc180"
+    },
+    {
+      "id": "skill/pr-review-canvas",
+      "kind": "skill",
+      "sha": "2d63484fd8cfee92618c79d2131d5e53822cb40f",
+      "fingerprint": "24f27e8882e00b7d26cbc3cb94b7b257618cda02329b4f329d0cb2932d5a9f54"
+    },
+    {
+      "id": "skill/principle-attack-the-premise",
+      "kind": "skill",
+      "sha": "2d63484fd8cfee92618c79d2131d5e53822cb40f",
+      "fingerprint": "3905020ee1c1fbd5bfcc754d63ec8f529a2f02c92b919bf9d6e27164b90bf14e"
+    },
+    {
+      "id": "skill/principle-boundary-discipline",
+      "kind": "skill",
+      "sha": "2d63484fd8cfee92618c79d2131d5e53822cb40f",
+      "fingerprint": "ed4474701179ea5b0646cb2484b8fa496ffd7b8aa2dabf8d3aeb90db0bff263d"
+    },
+    {
+      "id": "skill/principle-build-the-lever",
+      "kind": "skill",
+      "sha": "2d63484fd8cfee92618c79d2131d5e53822cb40f",
+      "fingerprint": "becdf754fe53412f57dcdceb84a0afd5697606d36bad10007cc70a804bb931ab"
+    },
+    {
+      "id": "skill/principle-encode-lessons-in-structure",
+      "kind": "skill",
+      "sha": "2d63484fd8cfee92618c79d2131d5e53822cb40f",
+      "fingerprint": "3b3d65c99d22537b3a9f2601660d37d54368bb08782c6759e0122a773b97308d"
+    },
+    {
+      "id": "skill/principle-exhaust-the-design-space",
+      "kind": "skill",
+      "sha": "2d63484fd8cfee92618c79d2131d5e53822cb40f",
+      "fingerprint": "8505244d799592eb05d7f5b55fbb76ba79713a4cb6ac7a37c42ff69f8abc4e28"
+    },
+    {
+      "id": "skill/principle-experience-first",
+      "kind": "skill",
+      "sha": "2d63484fd8cfee92618c79d2131d5e53822cb40f",
+      "fingerprint": "3adaf63889a231dff18b00a8486f017dfc7a965587e3d4637fe6618ffda07753"
+    },
+    {
+      "id": "skill/principle-explain-the-number",
+      "kind": "skill",
+      "sha": "2d63484fd8cfee92618c79d2131d5e53822cb40f",
+      "fingerprint": "27ef6f688c8740b7baa281dc474a3a1e2032634d8dc96d922043c134c906bea6"
+    },
+    {
+      "id": "skill/principle-fix-root-causes",
+      "kind": "skill",
+      "sha": "2d63484fd8cfee92618c79d2131d5e53822cb40f",
+      "fingerprint": "2cced57bf990529c73d2e4abd0d2e2198db40cdb45d75857832de5f816edc8f1"
+    },
+    {
+      "id": "skill/principle-foundational-thinking",
+      "kind": "skill",
+      "sha": "2d63484fd8cfee92618c79d2131d5e53822cb40f",
+      "fingerprint": "df7a0096a720cb87b0104605e1a834badb9a820edaa97ac05edf4de67dd203d5"
+    },
+    {
+      "id": "skill/principle-guard-the-context-window",
+      "kind": "skill",
+      "sha": "2d63484fd8cfee92618c79d2131d5e53822cb40f",
+      "fingerprint": "0f4ff088005f44fbebefef919f4117dfc0e88ca4e60d1bbb99ff3088a7110fad"
+    },
+    {
+      "id": "skill/principle-laziness-protocol",
+      "kind": "skill",
+      "sha": "2d63484fd8cfee92618c79d2131d5e53822cb40f",
+      "fingerprint": "9253c92ab576b1c67704723fcf57472d067ea2be2e53834dd9d345e3e7a56e10"
+    },
+    {
+      "id": "skill/principle-make-operations-idempotent",
+      "kind": "skill",
+      "sha": "2d63484fd8cfee92618c79d2131d5e53822cb40f",
+      "fingerprint": "cafe7c439b175da7164794b942908aecfb54aca406ac915356f40de98b3875c8"
+    },
+    {
+      "id": "skill/principle-migrate-callers-then-delete-legacy-apis",
+      "kind": "skill",
+      "sha": "2d63484fd8cfee92618c79d2131d5e53822cb40f",
+      "fingerprint": "16d49824467f410ba4c8cd5240c9ee38f23e298aece140549e3cc8e38219e383"
+    },
+    {
+      "id": "skill/principle-minimize-reader-load",
+      "kind": "skill",
+      "sha": "2d63484fd8cfee92618c79d2131d5e53822cb40f",
+      "fingerprint": "68bc3befcca0b684861f9bf0db70c0f78490fd421689b4fbd2617558528367d3"
+    },
+    {
+      "id": "skill/principle-model-the-domain",
+      "kind": "skill",
+      "sha": "2d63484fd8cfee92618c79d2131d5e53822cb40f",
+      "fingerprint": "bee6641ef646739cc4ac0b4aab58ab08fb8751b6fee3598225389da8c32dd2ef"
+    },
+    {
+      "id": "skill/principle-never-block-on-the-human",
+      "kind": "skill",
+      "sha": "2d63484fd8cfee92618c79d2131d5e53822cb40f",
+      "fingerprint": "fef732afd969fa9a908ae484e4d06f73f3eed63e511748dc369b95998f6e0f52"
+    },
+    {
+      "id": "skill/principle-outcome-oriented-execution",
+      "kind": "skill",
+      "sha": "2d63484fd8cfee92618c79d2131d5e53822cb40f",
+      "fingerprint": "bceea49f944a54d07fb7f2cf033f812d0ffeebf484cb69896358da5eceb0eb71"
+    },
+    {
+      "id": "skill/principle-prove-it-works",
+      "kind": "skill",
+      "sha": "2d63484fd8cfee92618c79d2131d5e53822cb40f",
+      "fingerprint": "20eec1bd70b3cffd2c17353be5d0f0615534994b414261fdfd38e82e00d48294"
+    },
+    {
+      "id": "skill/principle-redesign-from-first-principles",
+      "kind": "skill",
+      "sha": "2d63484fd8cfee92618c79d2131d5e53822cb40f",
+      "fingerprint": "852be29cb173b2570f964e85e1a4692e5f2f8e6278a4566af6056b4530512eb4"
+    },
+    {
+      "id": "skill/principle-separate-before-serializing-shared-state",
+      "kind": "skill",
+      "sha": "2d63484fd8cfee92618c79d2131d5e53822cb40f",
+      "fingerprint": "4c2f3ae2e02644f112023b1c16655f4970cc16cf699459c91e032936742a1cc9"
+    },
+    {
+      "id": "skill/principle-sequence-verifiable-units",
+      "kind": "skill",
+      "sha": "2d63484fd8cfee92618c79d2131d5e53822cb40f",
+      "fingerprint": "6410f5299fb64176fe4d3e0061e14709a6587888f1b7075d65a4b133a1facbb9"
+    },
+    {
+      "id": "skill/principle-subtract-before-you-add",
+      "kind": "skill",
+      "sha": "2d63484fd8cfee92618c79d2131d5e53822cb40f",
+      "fingerprint": "a9a8b64694ddbd265daac3b2bdb7ff9ecc4669480988d85cbb6aab7bbbab648f"
+    },
+    {
+      "id": "skill/principle-test-behavior-not-implementation",
+      "kind": "skill",
+      "sha": "2d63484fd8cfee92618c79d2131d5e53822cb40f",
+      "fingerprint": "1921ffe6e075d73f6aac0b495748d2af8428a52b4fad9a398af0a7dfa862abb7"
+    },
+    {
+      "id": "skill/principle-the-algorithm",
+      "kind": "skill",
+      "sha": "2d63484fd8cfee92618c79d2131d5e53822cb40f",
+      "fingerprint": "0cf2346dc37fd73efdc1521fca2d1528705fec4f9c7fdd22f68bfc1ae1bed0d7"
+    },
+    {
+      "id": "skill/principle-type-system-discipline",
+      "kind": "skill",
+      "sha": "2d63484fd8cfee92618c79d2131d5e53822cb40f",
+      "fingerprint": "f631b79bb93bb244a3f2cbc08dc728082f0bc293771aa2fad79206c85f1babef"
+    },
+    {
+      "id": "skill/ralph-loop",
+      "kind": "skill",
+      "sha": "2d63484fd8cfee92618c79d2131d5e53822cb40f",
+      "fingerprint": "bbb76bb683030827237ec7bf0cb4a3a8b9482408f5b51a1f23574b9ec957cd33"
+    },
+    {
+      "id": "skill/ralph-loop-help",
+      "kind": "skill",
+      "sha": "2d63484fd8cfee92618c79d2131d5e53822cb40f",
+      "fingerprint": "034fc38be85f8a0e01b737aad5e613d770359c225ab55600c32dd276ee424c98"
+    },
+    {
+      "id": "skill/recall",
+      "kind": "skill",
+      "sha": "2d63484fd8cfee92618c79d2131d5e53822cb40f",
+      "fingerprint": "ce947076cc6640cdd37655d635709a5f9ae563c1dc6a178dbf0398b02e5142a2"
+    },
+    {
+      "id": "skill/reflect",
+      "kind": "skill",
+      "sha": "2d63484fd8cfee92618c79d2131d5e53822cb40f",
+      "fingerprint": "bda99f7fbfd72242f845a1d59cde83da16b81003df49ed1e9d1f0ab0e8761077"
+    },
+    {
+      "id": "skill/reframe",
+      "kind": "skill",
+      "sha": "2d63484fd8cfee92618c79d2131d5e53822cb40f",
+      "fingerprint": "a61d80b0cd5a8f7ff2153ca878ba339466de5e301979a94a57b6a7a3c012f8a4"
+    },
+    {
+      "id": "skill/reproduce-and-fix-issues",
+      "kind": "skill",
+      "sha": "2d63484fd8cfee92618c79d2131d5e53822cb40f",
+      "fingerprint": "6536ec4a220056e3188b72d019ac1c7be138f12acaa723a147b9a8bd1f5750ea"
+    },
+    {
+      "id": "skill/review-and-ship",
+      "kind": "skill",
+      "sha": "2d63484fd8cfee92618c79d2131d5e53822cb40f",
+      "fingerprint": "d06d968b252aa40cef46c2568816f9acaaf0564a9230dae3be0539783a82f93c"
+    },
+    {
+      "id": "skill/review-plugin-submission",
+      "kind": "skill",
+      "sha": "2d63484fd8cfee92618c79d2131d5e53822cb40f",
+      "fingerprint": "ce1fa0b61fa1a9d225569e3ccc49f86c8ed99060f694ad8ec356d7047ef9467b"
+    },
+    {
+      "id": "skill/run-learning-retrospective",
+      "kind": "skill",
+      "sha": "2d63484fd8cfee92618c79d2131d5e53822cb40f",
+      "fingerprint": "e0695029a2d0c96e64517c32ee9184108cb248a0d4385cb820e74fbb51a6008a"
+    },
+    {
+      "id": "skill/run-smoke-tests",
+      "kind": "skill",
+      "sha": "2d63484fd8cfee92618c79d2131d5e53822cb40f",
+      "fingerprint": "69e7878d4316d31245343803ac10e9a128bfd8025118c08d41ee04128a37c063"
+    },
+    {
+      "id": "skill/setup-benny",
+      "kind": "skill",
+      "sha": "2d63484fd8cfee92618c79d2131d5e53822cb40f",
+      "fingerprint": "42b3f6e776164c1af885fb00c2d27702062f1d9c926390be8f36af1d9e81f26f"
+    },
+    {
+      "id": "skill/setup-pstack",
+      "kind": "skill",
+      "sha": "2d63484fd8cfee92618c79d2131d5e53822cb40f",
+      "fingerprint": "d0d5ef55b3bd0a839efceb17ca5690008b1806deca50a6dcf63bfcc22a7fba80"
+    },
+    {
+      "id": "skill/sharpen",
+      "kind": "skill",
+      "sha": "2d63484fd8cfee92618c79d2131d5e53822cb40f",
+      "fingerprint": "885fcbc07f2b7942fe41a5cb0b8bac35b349b789d88760be3101a78d433124ae"
+    },
+    {
+      "id": "skill/show-me-your-work",
+      "kind": "skill",
+      "sha": "2d63484fd8cfee92618c79d2131d5e53822cb40f",
+      "fingerprint": "ef44cec9df02dc54d12abfd26c837e98162acb4391093e439e3218b928ed9f3c"
+    },
+    {
+      "id": "skill/statechart",
+      "kind": "skill",
+      "sha": "2d63484fd8cfee92618c79d2131d5e53822cb40f",
+      "fingerprint": "51ad8dcf929311d91e31005518940b49b49d4565ae25f3f2f8c384177c93b7b6"
+    },
+    {
+      "id": "skill/swarm",
+      "kind": "skill",
+      "sha": "2d63484fd8cfee92618c79d2131d5e53822cb40f",
+      "fingerprint": "676905cc7b9eb99486e875542af269079a096f182dce2dd2e792f16bdcc181a9"
+    },
+    {
+      "id": "skill/tailscale-setup",
+      "kind": "skill",
+      "sha": "2d63484fd8cfee92618c79d2131d5e53822cb40f",
+      "fingerprint": "2041bf1aa0402c37487f500582de3ecc9f4511de3b2e606e01c47c425cdf711b"
+    },
+    {
+      "id": "skill/tdd",
+      "kind": "skill",
+      "sha": "2d63484fd8cfee92618c79d2131d5e53822cb40f",
+      "fingerprint": "4845523d241d28c406421d20b9dbf29b8aa1d0c55abe7a10ba93b6539c8f1bc0"
+    },
+    {
+      "id": "skill/teach",
+      "kind": "skill",
+      "sha": "2d63484fd8cfee92618c79d2131d5e53822cb40f",
+      "fingerprint": "eaf3177ad1ffbbcb2a4c0f341bcfbf33d08f9ab1b55f6eb248d081bd36bb1748"
+    },
+    {
+      "id": "skill/technical-writing",
+      "kind": "skill",
+      "sha": "2d63484fd8cfee92618c79d2131d5e53822cb40f",
+      "fingerprint": "45b69fe2cbb57f2fb4c19b657099fdf8c5c53416e532d156000475c1d53d5cf8"
+    },
+    {
+      "id": "skill/thermo-nuclear-code-quality-review",
+      "kind": "skill",
+      "sha": "2d63484fd8cfee92618c79d2131d5e53822cb40f",
+      "fingerprint": "72c8711f9cfbc198f391fc6f3eedbca75bc7b2521397badf2384c3252af1c930"
+    },
+    {
+      "id": "skill/thermo-nuclear-review",
+      "kind": "skill",
+      "sha": "2d63484fd8cfee92618c79d2131d5e53822cb40f",
+      "fingerprint": "3a4bd83166f8c646016634174c80a0c26758a126a25e68e331e780c6cd936126"
+    },
+    {
+      "id": "skill/thermos",
+      "kind": "skill",
+      "sha": "2d63484fd8cfee92618c79d2131d5e53822cb40f",
+      "fingerprint": "26113a64c3248344a92d05cb5d454f2d0ffcb5a6586df93b4c1f6feb903e778c"
+    },
+    {
+      "id": "skill/triage-issue-reports",
+      "kind": "skill",
+      "sha": "2d63484fd8cfee92618c79d2131d5e53822cb40f",
+      "fingerprint": "ce717299d3b3afdce1ed7ecb5bf6005010651c30db862eb18795790adf9a1427"
+    },
+    {
+      "id": "skill/typescript-best-practices",
+      "kind": "skill",
+      "sha": "2d63484fd8cfee92618c79d2131d5e53822cb40f",
+      "fingerprint": "7f878a6d5abdc7b57e160f33dca1b141e8abfbf38e4f02291a563a79fd8c0f54"
+    },
+    {
+      "id": "skill/unslop",
+      "kind": "skill",
+      "sha": "2d63484fd8cfee92618c79d2131d5e53822cb40f",
+      "fingerprint": "fadba068883db7bd8085ae4c30006d27ecfc92c46bd67b40f8e7394bd0747ac8"
+    },
+    {
+      "id": "skill/verify-this",
+      "kind": "skill",
+      "sha": "2d63484fd8cfee92618c79d2131d5e53822cb40f",
+      "fingerprint": "7245c6ac2abb9ba6674b314a8a681d19c925e355f696a9f10409386556654615"
+    },
+    {
+      "id": "skill/weekly-review",
+      "kind": "skill",
+      "sha": "2d63484fd8cfee92618c79d2131d5e53822cb40f",
+      "fingerprint": "38a3d332e09641b32b30d3c9cfe005d5f3e21435dccfb89f09736afa9d1b9ee2"
+    },
+    {
+      "id": "skill/what-did-i-get-done",
+      "kind": "skill",
+      "sha": "2d63484fd8cfee92618c79d2131d5e53822cb40f",
+      "fingerprint": "0f5e2750616e9aaf96b34c76db3211e3bce653707683fca1ef04cc3602d04209"
+    },
+    {
+      "id": "skill/why",
+      "kind": "skill",
+      "sha": "2d63484fd8cfee92618c79d2131d5e53822cb40f",
+      "fingerprint": "41756fa030bf5187090a3d3ba642191056d8c0d507dcb3168276cb82bd72a662"
+    },
+    {
+      "id": "skill/workflow-from-chats",
+      "kind": "skill",
+      "sha": "2d63484fd8cfee92618c79d2131d5e53822cb40f",
+      "fingerprint": "9f256cee267a02a74eaa39aa7b7fbee84e1e5655bc5e864628935189c1eda0e4"
+    }
+  ],
+  "suites": [
+    {
+      "id": "catalog-static",
+      "hash": "ff0548a7d572738299a28175511ecfacb4e54a8cd6df8891d3781e3e5431db90",
+      "reasons": [
+        "deterministic catalog integrity and selected skill checks"
+      ]
+    }
+  ],
+  "models": [
+    null
+  ],
+  "harnesses": [
+    "catalog-static"
+  ],
+  "grader": {
+    "id": "catalog-static",
+    "digest": "sha256:a10aa835f10272cd08ca2e6d118ed31503b00770494c4a37c867476d8c02241a"
+  },
+  "varied_variable": "none-static-checks",
+  "cells": [
+    {
+      "cell_id": "c-ca51761438dc781d",
+      "arm": "catalog-static",
+      "model": null,
+      "task": "catalog-integrity",
+      "rep": 1
+    },
+    {
+      "cell_id": "c-1b695d8266323484",
+      "arm": "catalog-static",
+      "model": null,
+      "task": "skill/X MCP guide",
+      "rep": 1
+    },
+    {
+      "cell_id": "c-0ac94736d9e50d5f",
+      "arm": "catalog-static",
+      "model": null,
+      "task": "skill/X Money guide",
+      "rep": 1
+    },
+    {
+      "cell_id": "c-6ef21abc2cb76bbd",
+      "arm": "catalog-static",
+      "model": null,
+      "task": "skill/add-dictation",
+      "rep": 1
+    },
+    {
+      "cell_id": "c-bd9197035e62bb3b",
+      "arm": "catalog-static",
+      "model": null,
+      "task": "skill/add-read-aloud",
+      "rep": 1
+    },
+    {
+      "cell_id": "c-17ca7e546c9c2f7e",
+      "arm": "catalog-static",
+      "model": null,
+      "task": "skill/add-voice",
+      "rep": 1
+    },
+    {
+      "cell_id": "c-04a44aa75caec83b",
+      "arm": "catalog-static",
+      "model": null,
+      "task": "skill/advisor",
+      "rep": 1
+    },
+    {
+      "cell_id": "c-059757037ce34262",
+      "arm": "catalog-static",
+      "model": null,
+      "task": "skill/architect",
+      "rep": 1
+    },
+    {
+      "cell_id": "c-466e64792c088ae6",
+      "arm": "catalog-static",
+      "model": null,
+      "task": "skill/arena",
+      "rep": 1
+    },
+    {
+      "cell_id": "c-ab9793d9202e7d9e",
+      "arm": "catalog-static",
+      "model": null,
+      "task": "skill/automate-me",
+      "rep": 1
+    },
+    {
+      "cell_id": "c-21074a7cdae9e3e0",
+      "arm": "catalog-static",
+      "model": null,
+      "task": "skill/benchmark-checklist",
+      "rep": 1
+    },
+    {
+      "cell_id": "c-dd92f2bb610c33f7",
+      "arm": "catalog-static",
+      "model": null,
+      "task": "skill/blast-radius",
+      "rep": 1
+    },
+    {
+      "cell_id": "c-1537dd23d775785a",
+      "arm": "catalog-static",
+      "model": null,
+      "task": "skill/bro",
+      "rep": 1
+    },
+    {
+      "cell_id": "c-5978bbe02379e879",
+      "arm": "catalog-static",
+      "model": null,
+      "task": "skill/build-figma",
+      "rep": 1
+    },
+    {
+      "cell_id": "c-523c06940facfcb0",
+      "arm": "catalog-static",
+      "model": null,
+      "task": "skill/cancel-ralph",
+      "rep": 1
+    },
+    {
+      "cell_id": "c-d6c1657e82bb4d34",
+      "arm": "catalog-static",
+      "model": null,
+      "task": "skill/check-agent-compatibility",
+      "rep": 1
+    },
+    {
+      "cell_id": "c-901ed2b63ff179e6",
+      "arm": "catalog-static",
+      "model": null,
+      "task": "skill/check-compiler-errors",
+      "rep": 1
+    },
+    {
+      "cell_id": "c-8ddc6a52fd0cac8e",
+      "arm": "catalog-static",
+      "model": null,
+      "task": "skill/cli-for-agents",
+      "rep": 1
+    },
+    {
+      "cell_id": "c-02b717cebfe03af1",
+      "arm": "catalog-static",
+      "model": null,
+      "task": "skill/continual-learning",
+      "rep": 1
+    },
+    {
+      "cell_id": "c-e03a433e79b4805c",
+      "arm": "catalog-static",
+      "model": null,
+      "task": "skill/control-cli",
+      "rep": 1
+    },
+    {
+      "cell_id": "c-4144940bb6dd0361",
+      "arm": "catalog-static",
+      "model": null,
+      "task": "skill/control-ui",
+      "rep": 1
+    },
+    {
+      "cell_id": "c-d1b7a1003545d6b9",
+      "arm": "catalog-static",
+      "model": null,
+      "task": "skill/correct",
+      "rep": 1
+    },
+    {
+      "cell_id": "c-90000c857a17293a",
+      "arm": "catalog-static",
+      "model": null,
+      "task": "skill/create-formal-verification-skill",
+      "rep": 1
+    },
+    {
+      "cell_id": "c-f0408c903aa40896",
+      "arm": "catalog-static",
+      "model": null,
+      "task": "skill/create-learning-path",
+      "rep": 1
+    },
+    {
+      "cell_id": "c-c9b1839ec968865c",
+      "arm": "catalog-static",
+      "model": null,
+      "task": "skill/create-plugin-scaffold",
+      "rep": 1
+    },
+    {
+      "cell_id": "c-bfda9f0a440929ab",
+      "arm": "catalog-static",
+      "model": null,
+      "task": "skill/create-verification-skill",
+      "rep": 1
+    },
+    {
+      "cell_id": "c-16b9767a7930b380",
+      "arm": "catalog-static",
+      "model": null,
+      "task": "skill/cursor-sdk",
+      "rep": 1
+    },
+    {
+      "cell_id": "c-3080cd8192c443a5",
+      "arm": "catalog-static",
+      "model": null,
+      "task": "skill/debug-voice",
+      "rep": 1
+    },
+    {
+      "cell_id": "c-e2fbf7150f83537d",
+      "arm": "catalog-static",
+      "model": null,
+      "task": "skill/deslop",
+      "rep": 1
+    },
+    {
+      "cell_id": "c-70adbd3d80b68aa3",
+      "arm": "catalog-static",
+      "model": null,
+      "task": "skill/docs-canvas",
+      "rep": 1
+    },
+    {
+      "cell_id": "c-c320cf7f3e8ec47d",
+      "arm": "catalog-static",
+      "model": null,
+      "task": "skill/dyl-mode",
+      "rep": 1
+    },
+    {
+      "cell_id": "c-204b854d81a4dee2",
+      "arm": "catalog-static",
+      "model": null,
+      "task": "skill/dyl-ready-pr",
+      "rep": 1
+    },
+    {
+      "cell_id": "c-d4c56d7c361e6d1a",
+      "arm": "catalog-static",
+      "model": null,
+      "task": "skill/dyl-review",
+      "rep": 1
+    },
+    {
+      "cell_id": "c-3968e6b010c4b3ae",
+      "arm": "catalog-static",
+      "model": null,
+      "task": "skill/figure-it-out",
+      "rep": 1
+    },
+    {
+      "cell_id": "c-c6cf7766962667f6",
+      "arm": "catalog-static",
+      "model": null,
+      "task": "skill/fix-ci",
+      "rep": 1
+    },
+    {
+      "cell_id": "c-127c73e23ccddbb3",
+      "arm": "catalog-static",
+      "model": null,
+      "task": "skill/fix-merge-conflicts",
+      "rep": 1
+    },
+    {
+      "cell_id": "c-23bb21a7c5eec847",
+      "arm": "catalog-static",
+      "model": null,
+      "task": "skill/get-pr-comments",
+      "rep": 1
+    },
+    {
+      "cell_id": "c-84c524d67aa29ddc",
+      "arm": "catalog-static",
+      "model": null,
+      "task": "skill/google-docs",
+      "rep": 1
+    },
+    {
+      "cell_id": "c-817077f2095f8748",
+      "arm": "catalog-static",
+      "model": null,
+      "task": "skill/google-drive",
+      "rep": 1
+    },
+    {
+      "cell_id": "c-19dba1cdd291d75c",
+      "arm": "catalog-static",
+      "model": null,
+      "task": "skill/google-sheets",
+      "rep": 1
+    },
+    {
+      "cell_id": "c-f6d4684e25b235f0",
+      "arm": "catalog-static",
+      "model": null,
+      "task": "skill/google-slides",
+      "rep": 1
+    },
+    {
+      "cell_id": "c-d7b432e61bb3032d",
+      "arm": "catalog-static",
+      "model": null,
+      "task": "skill/how",
+      "rep": 1
+    },
+    {
+      "cell_id": "c-387e2ba6a3e53956",
+      "arm": "catalog-static",
+      "model": null,
+      "task": "skill/in-your-own-words",
+      "rep": 1
+    },
+    {
+      "cell_id": "c-12fb6defd3f2951b",
+      "arm": "catalog-static",
+      "model": null,
+      "task": "skill/interrogate",
+      "rep": 1
+    },
+    {
+      "cell_id": "c-2b1e68b2d6697278",
+      "arm": "catalog-static",
+      "model": null,
+      "task": "skill/ketchup",
+      "rep": 1
+    },
+    {
+      "cell_id": "c-5e35ee8b4b52b329",
+      "arm": "catalog-static",
+      "model": null,
+      "task": "skill/ketchup-video",
+      "rep": 1
+    },
+    {
+      "cell_id": "c-6cc0f0c3122cc3e2",
+      "arm": "catalog-static",
+      "model": null,
+      "task": "skill/loop-on-ci",
+      "rep": 1
+    },
+    {
+      "cell_id": "c-81798bdb8f2a88ee",
+      "arm": "catalog-static",
+      "model": null,
+      "task": "skill/maintain-formal-verification-skill",
+      "rep": 1
+    },
+    {
+      "cell_id": "c-bac1e689d530fad9",
+      "arm": "catalog-static",
+      "model": null,
+      "task": "skill/maintain-verification-skill",
+      "rep": 1
+    },
+    {
+      "cell_id": "c-57cdc41e4d83748b",
+      "arm": "catalog-static",
+      "model": null,
+      "task": "skill/make-bot-ui",
+      "rep": 1
+    },
+    {
+      "cell_id": "c-8e08501b4913e402",
+      "arm": "catalog-static",
+      "model": null,
+      "task": "skill/make-pr-easy-to-review",
+      "rep": 1
+    },
+    {
+      "cell_id": "c-22493e6eea605e18",
+      "arm": "catalog-static",
+      "model": null,
+      "task": "skill/new-branch-and-pr",
+      "rep": 1
+    },
+    {
+      "cell_id": "c-1c9e2128d53b24f9",
+      "arm": "catalog-static",
+      "model": null,
+      "task": "skill/no-comments",
+      "rep": 1
+    },
+    {
+      "cell_id": "c-7ba6afd235170daa",
+      "arm": "catalog-static",
+      "model": null,
+      "task": "skill/orchestrate",
+      "rep": 1
+    },
+    {
+      "cell_id": "c-be584d5b7b72caa1",
+      "arm": "catalog-static",
+      "model": null,
+      "task": "skill/origin-api",
+      "rep": 1
+    },
+    {
+      "cell_id": "c-df63da5f7803f819",
+      "arm": "catalog-static",
+      "model": null,
+      "task": "skill/port-github-app-to-origin",
+      "rep": 1
+    },
+    {
+      "cell_id": "c-2d0233d7953ad46d",
+      "arm": "catalog-static",
+      "model": null,
+      "task": "skill/poteto-help",
+      "rep": 1
+    },
+    {
+      "cell_id": "c-d99192dd3c1f6bd5",
+      "arm": "catalog-static",
+      "model": null,
+      "task": "skill/poteto-mode",
+      "rep": 1
+    },
+    {
+      "cell_id": "c-4e9726f292768885",
+      "arm": "catalog-static",
+      "model": null,
+      "task": "skill/pr-review-canvas",
+      "rep": 1
+    },
+    {
+      "cell_id": "c-0f891f64b2b98e8f",
+      "arm": "catalog-static",
+      "model": null,
+      "task": "skill/principle-attack-the-premise",
+      "rep": 1
+    },
+    {
+      "cell_id": "c-c686be9631bf05fb",
+      "arm": "catalog-static",
+      "model": null,
+      "task": "skill/principle-boundary-discipline",
+      "rep": 1
+    },
+    {
+      "cell_id": "c-83d2cc3e863c9284",
+      "arm": "catalog-static",
+      "model": null,
+      "task": "skill/principle-build-the-lever",
+      "rep": 1
+    },
+    {
+      "cell_id": "c-3408a076d75c8c4b",
+      "arm": "catalog-static",
+      "model": null,
+      "task": "skill/principle-encode-lessons-in-structure",
+      "rep": 1
+    },
+    {
+      "cell_id": "c-13c7b498cb385957",
+      "arm": "catalog-static",
+      "model": null,
+      "task": "skill/principle-exhaust-the-design-space",
+      "rep": 1
+    },
+    {
+      "cell_id": "c-6bb542e32af29619",
+      "arm": "catalog-static",
+      "model": null,
+      "task": "skill/principle-experience-first",
+      "rep": 1
+    },
+    {
+      "cell_id": "c-eb71025ebd64d80e",
+      "arm": "catalog-static",
+      "model": null,
+      "task": "skill/principle-explain-the-number",
+      "rep": 1
+    },
+    {
+      "cell_id": "c-b7db3dca38752c25",
+      "arm": "catalog-static",
+      "model": null,
+      "task": "skill/principle-fix-root-causes",
+      "rep": 1
+    },
+    {
+      "cell_id": "c-f334fa787bde3c59",
+      "arm": "catalog-static",
+      "model": null,
+      "task": "skill/principle-foundational-thinking",
+      "rep": 1
+    },
+    {
+      "cell_id": "c-0a8569ac7c09ce68",
+      "arm": "catalog-static",
+      "model": null,
+      "task": "skill/principle-guard-the-context-window",
+      "rep": 1
+    },
+    {
+      "cell_id": "c-d90c3b3bca54b084",
+      "arm": "catalog-static",
+      "model": null,
+      "task": "skill/principle-laziness-protocol",
+      "rep": 1
+    },
+    {
+      "cell_id": "c-4beffe0c7bcdc266",
+      "arm": "catalog-static",
+      "model": null,
+      "task": "skill/principle-make-operations-idempotent",
+      "rep": 1
+    },
+    {
+      "cell_id": "c-192af58a22f9160e",
+      "arm": "catalog-static",
+      "model": null,
+      "task": "skill/principle-migrate-callers-then-delete-legacy-apis",
+      "rep": 1
+    },
+    {
+      "cell_id": "c-32bd52945089e29d",
+      "arm": "catalog-static",
+      "model": null,
+      "task": "skill/principle-minimize-reader-load",
+      "rep": 1
+    },
+    {
+      "cell_id": "c-7cc995ca39e32ee3",
+      "arm": "catalog-static",
+      "model": null,
+      "task": "skill/principle-model-the-domain",
+      "rep": 1
+    },
+    {
+      "cell_id": "c-b1fb950a050dc7d8",
+      "arm": "catalog-static",
+      "model": null,
+      "task": "skill/principle-never-block-on-the-human",
+      "rep": 1
+    },
+    {
+      "cell_id": "c-ebcae2cc9d7a4ceb",
+      "arm": "catalog-static",
+      "model": null,
+      "task": "skill/principle-outcome-oriented-execution",
+      "rep": 1
+    },
+    {
+      "cell_id": "c-aec42cec6db3cc66",
+      "arm": "catalog-static",
+      "model": null,
+      "task": "skill/principle-prove-it-works",
+      "rep": 1
+    },
+    {
+      "cell_id": "c-81ff54f2947f0ab2",
+      "arm": "catalog-static",
+      "model": null,
+      "task": "skill/principle-redesign-from-first-principles",
+      "rep": 1
+    },
+    {
+      "cell_id": "c-ae528bfdfca4721c",
+      "arm": "catalog-static",
+      "model": null,
+      "task": "skill/principle-separate-before-serializing-shared-state",
+      "rep": 1
+    },
+    {
+      "cell_id": "c-7f91190ffc21ba47",
+      "arm": "catalog-static",
+      "model": null,
+      "task": "skill/principle-sequence-verifiable-units",
+      "rep": 1
+    },
+    {
+      "cell_id": "c-bd014c1b81c6ceab",
+      "arm": "catalog-static",
+      "model": null,
+      "task": "skill/principle-subtract-before-you-add",
+      "rep": 1
+    },
+    {
+      "cell_id": "c-57e49770426c2eb4",
+      "arm": "catalog-static",
+      "model": null,
+      "task": "skill/principle-test-behavior-not-implementation",
+      "rep": 1
+    },
+    {
+      "cell_id": "c-29f945656f6750dd",
+      "arm": "catalog-static",
+      "model": null,
+      "task": "skill/principle-the-algorithm",
+      "rep": 1
+    },
+    {
+      "cell_id": "c-b382f1c693d4c492",
+      "arm": "catalog-static",
+      "model": null,
+      "task": "skill/principle-type-system-discipline",
+      "rep": 1
+    },
+    {
+      "cell_id": "c-fe39e805bf77b14a",
+      "arm": "catalog-static",
+      "model": null,
+      "task": "skill/ralph-loop",
+      "rep": 1
+    },
+    {
+      "cell_id": "c-1b1438e72813c1fd",
+      "arm": "catalog-static",
+      "model": null,
+      "task": "skill/ralph-loop-help",
+      "rep": 1
+    },
+    {
+      "cell_id": "c-c19e403907841e44",
+      "arm": "catalog-static",
+      "model": null,
+      "task": "skill/recall",
+      "rep": 1
+    },
+    {
+      "cell_id": "c-7dda89912f273942",
+      "arm": "catalog-static",
+      "model": null,
+      "task": "skill/reflect",
+      "rep": 1
+    },
+    {
+      "cell_id": "c-c68f9e5aed404f0d",
+      "arm": "catalog-static",
+      "model": null,
+      "task": "skill/reframe",
+      "rep": 1
+    },
+    {
+      "cell_id": "c-a60fdd01b91c57f5",
+      "arm": "catalog-static",
+      "model": null,
+      "task": "skill/reproduce-and-fix-issues",
+      "rep": 1
+    },
+    {
+      "cell_id": "c-b1aff3d968998675",
+      "arm": "catalog-static",
+      "model": null,
+      "task": "skill/review-and-ship",
+      "rep": 1
+    },
+    {
+      "cell_id": "c-9d4250a769bab1f2",
+      "arm": "catalog-static",
+      "model": null,
+      "task": "skill/review-plugin-submission",
+      "rep": 1
+    },
+    {
+      "cell_id": "c-02925fac5004727e",
+      "arm": "catalog-static",
+      "model": null,
+      "task": "skill/run-learning-retrospective",
+      "rep": 1
+    },
+    {
+      "cell_id": "c-aaba4fdee5f037ae",
+      "arm": "catalog-static",
+      "model": null,
+      "task": "skill/run-smoke-tests",
+      "rep": 1
+    },
+    {
+      "cell_id": "c-65b38b268fbfe789",
+      "arm": "catalog-static",
+      "model": null,
+      "task": "skill/setup-benny",
+      "rep": 1
+    },
+    {
+      "cell_id": "c-fbd3316068ea9f02",
+      "arm": "catalog-static",
+      "model": null,
+      "task": "skill/setup-pstack",
+      "rep": 1
+    },
+    {
+      "cell_id": "c-8f33d0fedcd7822a",
+      "arm": "catalog-static",
+      "model": null,
+      "task": "skill/sharpen",
+      "rep": 1
+    },
+    {
+      "cell_id": "c-3fed60b1bdc74550",
+      "arm": "catalog-static",
+      "model": null,
+      "task": "skill/show-me-your-work",
+      "rep": 1
+    },
+    {
+      "cell_id": "c-127d570fb26740f1",
+      "arm": "catalog-static",
+      "model": null,
+      "task": "skill/statechart",
+      "rep": 1
+    },
+    {
+      "cell_id": "c-5a1a39394ee00adc",
+      "arm": "catalog-static",
+      "model": null,
+      "task": "skill/swarm",
+      "rep": 1
+    },
+    {
+      "cell_id": "c-599e26d2e65ea91b",
+      "arm": "catalog-static",
+      "model": null,
+      "task": "skill/tailscale-setup",
+      "rep": 1
+    },
+    {
+      "cell_id": "c-4934621c2cb106f4",
+      "arm": "catalog-static",
+      "model": null,
+      "task": "skill/tdd",
+      "rep": 1
+    },
+    {
+      "cell_id": "c-546d6507027bb034",
+      "arm": "catalog-static",
+      "model": null,
+      "task": "skill/teach",
+      "rep": 1
+    },
+    {
+      "cell_id": "c-abe2a097a14ad86b",
+      "arm": "catalog-static",
+      "model": null,
+      "task": "skill/technical-writing",
+      "rep": 1
+    },
+    {
+      "cell_id": "c-bea957041abd4d85",
+      "arm": "catalog-static",
+      "model": null,
+      "task": "skill/thermo-nuclear-code-quality-review",
+      "rep": 1
+    },
+    {
+      "cell_id": "c-360c2a5828859042",
+      "arm": "catalog-static",
+      "model": null,
+      "task": "skill/thermo-nuclear-review",
+      "rep": 1
+    },
+    {
+      "cell_id": "c-5615bdf646fec004",
+      "arm": "catalog-static",
+      "model": null,
+      "task": "skill/thermos",
+      "rep": 1
+    },
+    {
+      "cell_id": "c-9dbe40a08aa9ed88",
+      "arm": "catalog-static",
+      "model": null,
+      "task": "skill/triage-issue-reports",
+      "rep": 1
+    },
+    {
+      "cell_id": "c-a677a6f81232aa6e",
+      "arm": "catalog-static",
+      "model": null,
+      "task": "skill/typescript-best-practices",
+      "rep": 1
+    },
+    {
+      "cell_id": "c-70fd518a7d7f2a90",
+      "arm": "catalog-static",
+      "model": null,
+      "task": "skill/unslop",
+      "rep": 1
+    },
+    {
+      "cell_id": "c-6362956a5e325485",
+      "arm": "catalog-static",
+      "model": null,
+      "task": "skill/verify-this",
+      "rep": 1
+    },
+    {
+      "cell_id": "c-45643113a28ef3ad",
+      "arm": "catalog-static",
+      "model": null,
+      "task": "skill/weekly-review",
+      "rep": 1
+    },
+    {
+      "cell_id": "c-f2a7e79a2a7be6dd",
+      "arm": "catalog-static",
+      "model": null,
+      "task": "skill/what-did-i-get-done",
+      "rep": 1
+    },
+    {
+      "cell_id": "c-f0afeee6b0c32e9c",
+      "arm": "catalog-static",
+      "model": null,
+      "task": "skill/why",
+      "rep": 1
+    },
+    {
+      "cell_id": "c-1cb10da3b82a21d3",
+      "arm": "catalog-static",
+      "model": null,
+      "task": "skill/workflow-from-chats",
+      "rep": 1
+    }
+  ],
+  "budget": {
+    "cells": 115,
+    "agent_calls": 0,
+    "cost_usd": 0
+  }
+}

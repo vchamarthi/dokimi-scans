@@ -1,0 +1,33 @@
+usage: dokimi eval personas discover [-h] --product PRODUCT [--repo REPO]
+                                     [--description DESCRIPTION]
+                                     [--out OUTPUT] [--count COUNT]
+                                     [--model MODEL]
+                                     [--provider {openai,anthropic,amazon-bedrock,google-vertex,openrouter,claude-cli,codex-cli,copilot-cli}]
+                                     [--github-token GITHUB_TOKEN]
+                                     [--save-analysis] [--dry-run]
+                                     [--max-usd X]
+
+options:
+  -h, --help            show this help message and exit
+  --product PRODUCT     Product name (e.g., oneTBB)
+  --repo REPO           GitHub repo (e.g., uxlfoundation/oneTBB). Optional if
+                        --description is given.
+  --description DESCRIPTION
+                        Plain-text product description (used when --repo is
+                        not available).
+  --out OUTPUT          Output file (default: personas/{product}.json)
+  --count COUNT         Target number of personas (5-8)
+  --model MODEL         LLM model for generation
+  --provider {openai,anthropic,amazon-bedrock,google-vertex,openrouter,claude-cli,codex-cli,copilot-cli}
+  --github-token GITHUB_TOKEN
+                        GitHub token (or set GITHUB_TOKEN env)
+  --save-analysis       Save intermediate analysis JSON
+  --dry-run             Read the repo and price the one generation call at
+                        list prices; call no model, build no client, write
+                        nothing. Output paths are checked when writing files
+  --max-usd X           Refuse before any call when the estimated list-price
+                        cost exceeds this (USD). Not a metered cap yet:
+                        metering comes with #1183. Above it, or for a model
+                        with no list price, no call is made and the command
+                        exits 3. The estimate is not the bill (default: no
+                        cap)

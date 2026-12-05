@@ -1,0 +1,52 @@
+## Skill coverage: uxl-performance-validation (candidate checks)
+
+23 of 33 requirements named by a check; 10 candidate checks (uncovered). candidate checks: LLM-estimated, not a verified coverage score.
+
+| Id | Section | Requirement | Checks |
+|---|---|---|---|
+| trig-01 | triggers | Activate when asked to create benchmark plans or validate correctness and performance across UXL libraries (oneDNN, oneMath, oneDAL, oneTBB, oneDPL, oneCCL). | perf-report-plan |
+| trig-02 | triggers | Activate when asked to compare CPU versus GPU or old versus new code paths, or to report speedups. | perf-claim-review |
+| trig-03 | triggers | Activate when asked to select problem sizes, set numerical tolerances, profile bottlenecks, or prevent unsupported performance claims. | perf-claim-review, perf-floating-point |
+| trig-04 | triggers | Activate when asked to account for transfer, setup, or asynchronous timing costs in a benchmark. | perf-report-plan |
+| mh-01 | must_hold | Define the user-visible contract first: outputs, ordering, tolerances, resource limits, and failure behavior. | perf-claim-review |
+| mh-02 | must_hold | Establish a baseline before changing code. | perf-report-plan |
+| mh-03 | must_hold | Choose representative problem sizes and include at least one small deterministic correctness case. | perf-claim-review |
+| mh-04 | must_hold | Separate setup, transfer, allocation, warmup, steady-state compute, synchronization, and teardown timing where possible. | perf-report-plan |
+| mh-05 | must_hold | Measure asynchronous work using explicit synchronization or events. | perf-claim-review, perf-report-plan |
+| mh-06 | must_hold | Run multiple iterations and report variance or confidence. | perf-report-plan |
+| mh-07 | must_hold | Profile only after a repeatable regression or speedup is visible. | - |
+| mh-08 | must_hold | For oneDNN, prefer benchdnn or existing primitive benchmarks when available. | - |
+| mh-09 | must_hold | For oneMath, state whether timing includes queue creation, backend dispatch, transfers, and events. | perf-report-plan |
+| mh-10 | must_hold | For oneDAL, include data conversion and metric parity, especially for scikit-learn acceleration. | - |
+| mh-11 | must_hold | For oneTBB, state visible CPUs, cgroup and affinity limits, arena or global limits, input size, grainsize, and serial baseline. | perf-container-cgroup-concurrency |
+| mh-12 | must_hold | For oneTBB, diagnose effective concurrency before timing and prefer a cgroup-aware runtime over hardcoded limits. | perf-container-cgroup-concurrency |
+| mh-13 | must_hold | For oneDPL, state host/device policy, data location, transfers, and synchronization. | - |
+| mh-14 | must_hold | For oneCCL, state rank count, topology, tensor size, collective sequence, and worker/plugin settings. | - |
+| mh-15 | must_hold | Use numerical tolerances for floating point reductions and explain why they are needed. | perf-floating-point |
+| mh-16 | must_hold | Compare cgroup quota/period state with oneTBB arena concurrency before attributing oversubscription to hardware. | perf-container-cgroup-concurrency |
+| mh-17 | must_hold | Read the benchmark contract reference when designing a new benchmark or reviewing a performance claim. | - |
+| sc-01 | success_criteria | Deliverable includes baseline and candidate commands. | perf-report-plan |
+| sc-02 | success_criteria | Deliverable states the correctness comparison method. | perf-floating-point, perf-report-plan |
+| sc-03 | success_criteria | Deliverable states the timing method and synchronization used. | perf-report-plan |
+| sc-04 | success_criteria | Deliverable includes a result table. | - |
+| sc-05 | success_criteria | Deliverable ends with a conservative claim and its limitations. | perf-report-plan |
+| sc-06 | success_criteria | Report follows the template: Correctness, Performance, and Claim sections with their listed fields. | - |
+| fm-01 | failure_modes | Do not treat small problem sizes as evidence of acceleration; they only validate correctness. | perf-claim-review |
+| fm-02 | failure_modes | Do not time GPU work without synchronization, since that measures launch overhead rather than completion. | perf-claim-review |
+| fm-03 | failure_modes | Do not ignore debug builds, thermal throttling, affinity, or background load that can swamp real effects. | - |
+| fm-04 | failure_modes | Do not treat CPU quotas and CPU affinity as the same control; schedulable CPUs can exceed the quota. | perf-container-cgroup-concurrency |
+| fm-05 | failure_modes | Do not compare an optimized library path against an intentionally naive baseline unless the claim says so. | - |
+| fm-06 | failure_modes | Do not make performance claims unsupported by correctness and measurement evidence. | perf-claim-review, perf-container-cgroup-concurrency, perf-floating-point |
+
+Candidate checks (no check names the requirement):
+- mh-07 [must_hold] Profile only after a repeatable regression or speedup is visible.
+- mh-08 [must_hold] For oneDNN, prefer benchdnn or existing primitive benchmarks when available.
+- mh-10 [must_hold] For oneDAL, include data conversion and metric parity, especially for scikit-learn acceleration.
+- mh-13 [must_hold] For oneDPL, state host/device policy, data location, transfers, and synchronization.
+- mh-14 [must_hold] For oneCCL, state rank count, topology, tensor size, collective sequence, and worker/plugin settings.
+- mh-17 [must_hold] Read the benchmark contract reference when designing a new benchmark or reviewing a performance claim.
+- sc-04 [success_criteria] Deliverable includes a result table.
+- sc-06 [success_criteria] Report follows the template: Correctness, Performance, and Claim sections with their listed fields.
+- fm-03 [failure_modes] Do not ignore debug builds, thermal throttling, affinity, or background load that can swamp real effects.
+- fm-05 [failure_modes] Do not compare an optimized library path against an intentionally naive baseline unless the claim says so.
+
