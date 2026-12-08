@@ -1,4 +1,4 @@
-# Dokimi evidence
+# Dokimi scans
 
 **What [Dokimi](https://github.com/intel/dokimi) found in the instruction files AI coding assistants read: 14 vendor skill catalogs and 15 open-source repositories. Every number links to its proof.**
 

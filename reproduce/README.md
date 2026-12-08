@@ -9,11 +9,11 @@ The scans use only free checks, so no AI model is called and no account or key i
 **You need:** Linux (tested) or macOS (untested), `git`, and Python 3.11 or newer.
 
 ```bash
-git clone https://github.com/vchamarthi/dokimi-evidence
+git clone https://github.com/vchamarthi/dokimi-scans
 ```
 
 ```bash
-cd dokimi-evidence && ./reproduce/vendor-scan.sh
+cd dokimi-scans && ./reproduce/vendor-scan.sh
 ```
 
 The script does three things:
